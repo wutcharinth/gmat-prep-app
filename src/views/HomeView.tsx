@@ -201,6 +201,51 @@ export const HomeView: React.FC<HomeViewProps> = ({
         </div>
       </div>
 
+      {/* Core 3-Step Flow: Learn -> Practice -> Mock Exam */}
+      <div className="core-loop-strip" aria-label="Core Study Flow">
+        <button
+          type="button"
+          className={`loop-step-btn ${state.completedLessons.length === 0 ? 'primary' : ''}`}
+          onClick={() => onNavigate('learn')}
+        >
+          <span className="loop-num">1</span>
+          <div>
+            <strong style={{ display: 'block', fontSize: 14 }}>{isThai ? 'เรียนรู้ (บทเรียนภาพ)' : '1. Learn Visually'}</strong>
+            <span style={{ fontSize: 12, color: 'var(--muted)' }}>
+              {isThai ? `${state.completedLessons.length}/${CURRICULUM_LESSONS.length} บท • สูตร & กับดัก` : `${state.completedLessons.length}/${CURRICULUM_LESSONS.length} lessons • Diagrams`}
+            </span>
+          </div>
+        </button>
+
+        <button
+          type="button"
+          className={`loop-step-btn ${state.completedLessons.length > 0 && state.attempts.length < 10 ? 'primary' : ''}`}
+          onClick={() => onNavigate('practice')}
+        >
+          <span className="loop-num">2</span>
+          <div>
+            <strong style={{ display: 'block', fontSize: 14 }}>{isThai ? 'ฝึกโจทย์ปรับระดับ' : '2. Practice Drills'}</strong>
+            <span style={{ fontSize: 12, color: 'var(--muted)' }}>
+              {isThai ? `${state.attempts.length} ข้อที่ฝึก • ครบ 8 แบบ` : `${state.attempts.length} solved • 8 formats`}
+            </span>
+          </div>
+        </button>
+
+        <button
+          type="button"
+          className={`loop-step-btn ${state.attempts.length >= 10 ? 'primary' : ''}`}
+          onClick={() => onNavigate('mocks')}
+        >
+          <span className="loop-num">3</span>
+          <div>
+            <strong style={{ display: 'block', fontSize: 14 }}>{isThai ? 'สอบจำลอง CAT' : '3. CAT Mock Exam'}</strong>
+            <span style={{ fontSize: 12, color: 'var(--muted)' }}>
+              {isThai ? `${state.mockResults.length}/6 ชุด • จับเวลาจริง` : `${state.mockResults.length}/6 mocks • 3-edit review`}
+            </span>
+          </div>
+        </button>
+      </div>
+
       {/* Hero Score & Daily Momentum Quests */}
       <div className="grid-2">
         <div

@@ -1426,3 +1426,93 @@ button.card:hover, .choice-item:hover {
 .svg-fill-rise {
   animation: svgFillRise 2.6s ease-in-out infinite;
 }
+
+/* ==================== RESPONSIVE LEARN LAYOUT ==================== */
+.learn-layout {
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+
+.lesson-rail {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.core-loop-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.loop-step-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 14px;
+  border-radius: 14px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  text-align: left;
+  transition: all 0.16s ease;
+}
+
+.loop-step-btn:hover {
+  border-color: var(--teal);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-sm);
+}
+
+.loop-step-btn.primary {
+  background: var(--teal-soft);
+  border-color: var(--teal);
+}
+
+.loop-num {
+  width: 28px;
+  height: 28px;
+  min-width: 28px;
+  border-radius: 9px;
+  background: var(--navy);
+  color: #2DD4BF;
+  font-weight: 800;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.loop-step-btn.primary .loop-num {
+  background: var(--teal);
+  color: #FFFFFF;
+}
+
+@media (max-width: 900px) {
+  .learn-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+  .lesson-rail {
+    flex-direction: row;
+    overflow-x: auto;
+    padding-bottom: 6px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .lesson-rail::-webkit-scrollbar {
+    display: none;
+  }
+  .lesson-rail > button {
+    min-width: 215px;
+    max-width: 235px;
+    flex: 0 0 auto;
+  }
+}
+
+@media (max-width: 640px) {
+  .core-loop-strip {
+    grid-template-columns: 1fr;
+  }
+}

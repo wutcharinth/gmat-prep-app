@@ -172,10 +172,10 @@ export const LearnView: React.FC<LearnViewProps> = ({
         ))}
       </div>
 
-      {/* Master-Detail Curriculum Layout */}
-      <div style={{ display: 'grid', gridTemplateColumns: 'minmax(240px, 320px) 1fr', gap: 18, alignItems: 'start' }} className="exam-split">
+      {/* Master-Detail Curriculum Layout (Swipeable rail on Mobile, 2-col on Desktop) */}
+      <div className="learn-layout">
         {/* Lesson List */}
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
+        <div className="lesson-rail">
           {visibleLessons.map((lesson) => {
             const done = completedLessons.includes(lesson.id);
             const active = lesson.id === activeLesson.id;
