@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import confetti from 'canvas-confetti';
 import {
   AlertTriangle,
@@ -8,9 +8,12 @@ import {
   Clock,
   Eye,
   EyeOff,
+  Gauge,
   Headphones,
   Lightbulb,
   BookOpen,
+  Mic,
+  Radio,
   Sparkles,
   PlayCircle,
   Info,
@@ -26,9 +29,21 @@ import type { LanguageMode, Lesson, SectionId, StudyTrack } from '../types/gmat'
 import { VoiceButton } from '../components/VoiceButton';
 import { ExamGuide } from '../components/ExamGuide';
 import { LessonVisual } from '../components/LessonVisual';
+import { DeepDiveVisual } from '../components/DeepDiveVisual';
+import { AudioOverviewStudio } from '../components/AudioOverviewStudio';
 import { TrickAnimator } from '../components/TrickAnimator';
 import { TipsPlaybook } from '../components/TipsPlaybook';
 import { StudyOwlMascot } from '../components/StudyOwlMascot';
+import {
+  getPlaybackSpeed,
+  getVoiceProfile,
+  PLAYBACK_SPEEDS,
+  setPlaybackSpeed,
+  setVoiceProfile,
+  subscribeVoicePrefs,
+  type PlaybackSpeed,
+  type VoiceProfile
+} from '../utils/voice';
 
 interface LearnViewProps {
   languageMode: LanguageMode;
@@ -53,6 +68,18 @@ export const LearnView: React.FC<LearnViewProps> = ({
   const [sectionFilter, setSectionFilter] = useState<'ALL' | SectionId>('ALL');
   const [selectedId, setSelectedId] = useState<string>(CURRICULUM_LESSONS[0].id);
   const [commuteMode, setCommuteMode] = useState(false);
+  const [podcastOpen, setPodcastOpen] = useState(false);
+
+  // Global Voice Profile (Oui Wutcharin Thai / Oui Wutcharin EN) & Playback Speed
+  const [voiceSpeed, setVoiceSpeedState] = useState<PlaybackSpeed>(() => getPlaybackSpeed());
+  const [voiceProfile, setVoiceProfileState] = useState<VoiceProfile>(() => getVoiceProfile());
+
+  useEffect(() => {
+    return subscribeVoicePrefs(() => {
+      setVoiceSpeedState(getPlaybackSpeed());
+      setVoiceProfileState(getVoiceProfile());
+    });
+  }, []);
 
   // Interactive Step-by-Step Storyboard State (default) + Full Scroll option
   const [viewMode, setViewMode] = useState<'STEPPER' | 'FULL'>('STEPPER');
@@ -169,13 +196,30 @@ export const LearnView: React.FC<LearnViewProps> = ({
               }}
             >
               <div style={{ marginBottom: 14 }}>
-                <strong style={{ fontSize: 17, display: 'flex', alignItems: 'center', gap: 8 }}>
-                  <PlayCircle size={19} color="#2DD4BF" />
-                  {isThai ? 'เพลย์ลิสต์เสียงสรุป (ไทย / อังกฤษ)' : 'Commute Audio Briefings (TH / EN)'}
-                </strong>
-                <p style={{ fontSize: 13, color: '#CBD5E1', marginTop: 3 }}>
-                  {isThai ? 'กดฟังสรุปสูตรและกับดักสำคัญแต่ละบทได้ทันทีระหว่างเดินทาง' : 'Hands-free 1-minute audio briefings for every core GMAT Focus domain.'}
-                </p>
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 10 }}>
+                  <div>
+                    <strong style={{ fontSize: 17, display: 'flex', alignItems: 'center', gap: 8 }}>
+                      <PlayCircle size={19} color="#2DD4BF" />
+                      {isThai ? 'เพลย์ลิสต์เสียงสรุป (Oui Wutcharin Thai / EN)' : 'Commute Audio Briefings (Oui Wutcharin TH / EN)'}
+                    </strong>
+                    <p style={{ fontSize: 13, color: '#CBD5E1', marginTop: 3 }}>
+                      {isThai ? 'กดฟังสรุปสูตรและกับดักสำคัญแต่ละบทได้ทันทีระหว่างเดินทาง ปรับความเร็วได้ตามต้องการ' : 'Hands-free audio briefings for every core GMAT Focus domain with adjustable speed.'}
+                    </p>
+                  </div>
+                  <div className="podcast-speed-bar">
+                    <Gauge size={13} color="#5EEAD4" />
+                    {PLAYBACK_SPEEDS.map((s) => (
+                      <button
+                        key={s}
+                        type="button"
+                        className={`podcast-speed-pill mono ${voiceSpeed === s ? 'active' : ''}`}
+                        onClick={() => setPlaybackSpeed(s)}
+                      >
+                        {s}×
+                      </button>
+                    ))}
+                  </div>
+                </div>
               </div>
 
               <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(250px, 1fr))', gap: 10 }}>
@@ -193,12 +237,12 @@ export const LearnView: React.FC<LearnViewProps> = ({
                   >
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 6 }}>
                       <span className="badge badge-teal">{l.section}</span>
-                      <span style={{ fontSize: 11.5, color: '#94A3B8' }}>~2 min</span>
+                      <span style={{ fontSize: 11.5, color: '#94A3B8' }}>~2 min • {voiceSpeed}×</span>
                     </div>
                     <strong style={{ fontSize: 14, lineHeight: 1.35 }}>{l.title[langKey]}</strong>
-                    <div style={{ display: 'flex', gap: 6, marginTop: 'auto' }}>
-                      <VoiceButton text={l.audioScript.th} lang="th" label="TH ฟังไทย" />
-                      <VoiceButton text={l.audioScript.en} lang="en" label="EN Listen" />
+                    <div style={{ display: 'flex', gap: 6, marginTop: 'auto', flexWrap: 'wrap' }}>
+                      <VoiceButton text={l.audioScript.th} lang="th" voiceProfile="oui-th" label="Oui Thai" />
+                      <VoiceButton text={l.audioScript.en} lang="en" voiceProfile="oui-en" label="Oui EN" />
                     </div>
                   </div>
                 ))}
@@ -294,8 +338,17 @@ export const LearnView: React.FC<LearnViewProps> = ({
                   <VoiceButton
                     text={activeLesson.audioScript[langKey]}
                     lang={langKey}
+                    voiceProfile={voiceProfile}
                     label={isThai ? 'ฟังสรุปบทนี้' : 'Audio Briefing'}
                   />
+                  <button
+                    type="button"
+                    className={`btn btn-sm ${podcastOpen ? 'btn-primary' : 'btn-navy'}`}
+                    onClick={() => setPodcastOpen((v) => !v)}
+                  >
+                    <Radio size={14} />
+                    <span>{isThai ? 'พอดแคสต์ 2 พิธีกร' : '2-Host Podcast'}</span>
+                  </button>
                   <button
                     type="button"
                     className="btn btn-secondary btn-sm"
@@ -308,6 +361,56 @@ export const LearnView: React.FC<LearnViewProps> = ({
                   </button>
                 </div>
               </div>
+
+              {/* Voice Selector (Oui Wutcharin Thai / Oui Wutcharin) & Playback Speed Controls */}
+              <div className="voice-control-bar">
+                <div className="voice-chip-group" role="group" aria-label="Voice selection">
+                  <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4, fontSize: 12, fontWeight: 700, color: 'var(--muted)', marginRight: 2 }}>
+                    <Mic size={13} color="var(--teal)" />
+                    {isThai ? 'เสียงพากย์:' : 'Voice:'}
+                  </span>
+                  <button
+                    type="button"
+                    className={`voice-mini-pill ${voiceProfile === 'oui-th' ? 'active' : ''}`}
+                    onClick={() => setVoiceProfile('oui-th')}
+                  >
+                    Oui Wutcharin Thai
+                  </button>
+                  <button
+                    type="button"
+                    className={`voice-mini-pill ${voiceProfile === 'oui-en' ? 'active' : ''}`}
+                    onClick={() => setVoiceProfile('oui-en')}
+                  >
+                    Oui Wutcharin
+                  </button>
+                </div>
+
+                <div className="voice-chip-group" role="group" aria-label="Playback speed">
+                  <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4, fontSize: 12, fontWeight: 700, color: 'var(--muted)', marginRight: 2 }}>
+                    <Gauge size={13} color="var(--teal)" />
+                    {isThai ? 'ความเร็ว:' : 'Speed:'}
+                  </span>
+                  {PLAYBACK_SPEEDS.map((s) => (
+                    <button
+                      key={s}
+                      type="button"
+                      className={`voice-mini-pill mono ${voiceSpeed === s ? 'active' : ''}`}
+                      onClick={() => setPlaybackSpeed(s)}
+                    >
+                      {s}×
+                    </button>
+                  ))}
+                </div>
+              </div>
+
+              {/* NotebookLM-Style Interactive 2-Host Audio Overview Studio */}
+              {podcastOpen && (
+                <AudioOverviewStudio
+                  lesson={activeLesson}
+                  enrichment={enrichment}
+                  isThai={isThai}
+                />
+              )}
 
               {/* Interactive Storyboard Progress Bar */}
               {viewMode === 'STEPPER' && (
@@ -464,29 +567,43 @@ export const LearnView: React.FC<LearnViewProps> = ({
 
                   {enrichment ? (
                     <>
-                      <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+                      <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
                         {enrichment.deepDiveSections.map((sec, idx) => (
                           <div
                             key={sec.heading.en}
                             style={{
                               padding: 16,
-                              borderRadius: 14,
+                              borderRadius: 16,
                               background: 'var(--surface-2)',
                               border: '1px solid var(--border)',
                               display: 'flex',
                               flexDirection: 'column',
-                              gap: 8,
+                              gap: 11,
                               animation: `itemStaggerIn 0.3s var(--ease-spring) ${idx * 65}ms both`
                             }}
                           >
-                            <strong style={{ fontSize: 15.5, color: 'var(--ink)' }}>{sec.heading[langKey]}</strong>
-                            <p style={{ fontSize: 14.3, lineHeight: 1.66, color: 'var(--ink-2)' }}>{sec.body[langKey]}</p>
-                            <div style={{ padding: '8px 12px', borderRadius: 9, background: 'var(--teal-soft)', color: 'var(--teal-ink)', fontSize: 13.2, fontWeight: 700, display: 'flex', alignItems: 'flex-start', gap: 6 }}>
+                            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>
+                              <strong style={{ fontSize: 16, color: 'var(--ink)' }}>{sec.heading[langKey]}</strong>
+                              <VoiceButton
+                                text={`${sec.heading[langKey]}. ${sec.body[langKey]} ${sec.keyTakeaway[langKey]}`}
+                                lang={langKey}
+                                voiceProfile={voiceProfile}
+                                label={isThai ? 'ฟังอธิบาย' : 'Listen'}
+                              />
+                            </div>
+
+                            {/* Visual-First Concept Infographic */}
+                            <DeepDiveVisual lessonId={activeLesson.id} subIdx={idx} isThai={isThai} />
+
+                            {/* Crystal-Clear Intuition Prose */}
+                            <p style={{ fontSize: 14.4, lineHeight: 1.7, color: 'var(--ink-2)' }}>{sec.body[langKey]}</p>
+
+                            <div style={{ padding: '9px 12px', borderRadius: 10, background: 'var(--teal-soft)', color: 'var(--teal-ink)', fontSize: 13.3, fontWeight: 700, display: 'flex', alignItems: 'flex-start', gap: 6 }}>
                               <Zap size={14} style={{ flexShrink: 0, marginTop: 2 }} />
                               <span>{sec.keyTakeaway[langKey]}</span>
                             </div>
                             {sec.miniExample && (
-                              <div className="mono" style={{ fontSize: 12.8, padding: '8px 11px', borderRadius: 8, background: 'var(--surface)', border: '1px solid var(--border)', color: 'var(--ink-2)' }}>
+                              <div className="mono" style={{ fontSize: 12.8, padding: '9px 12px', borderRadius: 9, background: 'var(--navy)', color: '#2DD4BF', fontWeight: 700, overflowX: 'auto' }}>
                                 {sec.miniExample}
                               </div>
                             )}

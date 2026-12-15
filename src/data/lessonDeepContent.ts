@@ -20,13 +20,13 @@ const QUANT_ENRICHMENT: Record<string, LessonEnrichment> = {
     },
     deepDiveSections: [
       {
-        heading: { en: '1. Prime Factorization & Factor Counting', th: '1. การแยกตัวประกอบเฉพาะ & นับจำนวนตัวประกอบ' },
+        heading: { en: '1. Prime Factorization & Factor Counting (Why "+1" Works)', th: '1. การแยกตัวประกอบเฉพาะ & นับตัวประกอบ (ทำไมต้อง "+1"?)' },
         body: {
-          en: 'Write any integer > 1 as p₁^a · p₂^b · p₃^c. Total positive factors = (a+1)(b+1)(c+1). Perfect squares have ALL even exponents—and therefore ALWAYS have an ODD number of positive factors.',
-          th: 'จำนวนเต็มที่มากกว่า 1 เขียนได้เป็น p₁^a · p₂^b · p₃^c จำนวนตัวประกอบบวกทั้งหมด = (a+1)(b+1)(c+1) และจำนวนกำลังสองสมบูรณ์จะมีเลขชี้กำลังเป็นคู่ทุกตัว ทำให้มีจำนวนตัวประกอบทั้งหมดเป็น "เลขคี่ตัว" เสมอ!'
+          en: 'To build any factor of a number, you decide how many copies of each prime to include—from 0 copies (skip it) up to its full exponent. For 180 = 2² × 3² × 5¹, you have 3 choices for 2 (2⁰, 2¹, 2²), 3 choices for 3 (3⁰, 3¹, 3²), and 2 choices for 5 (5⁰, 5¹) → 3 × 3 × 2 = 18 factors! For any perfect square (like 36 = 6²), every factor pairs up except √n which pairs with itself—guaranteeing an ODD total number of factors.',
+          th: 'หัวใจของการนับตัวประกอบคือ "การเลือกหยิบตัวประกอบเฉพาะมาประกอบร่าง" เช่น 180 = 2² × 3² × 5¹ เลข 2 เลือกหยิบได้ 0, 1 หรือ 2 ตัว (รวม 2+1 = 3 แบบ เพราะนับกรณี "ไม่หยิบเลย = 2⁰" ด้วย!) เลข 3 เลือกได้ 3 แบบ และเลข 5 เลือกได้ 2 แบบ นำจำนวนวิธีมาคูณกันได้ 3 × 3 × 2 = 18 ตัวพอดี! ส่วนกำลังสองสมบูรณ์อย่าง 36 (6²) ตัวประกอบทุกตัวจะจับคู่กันหมด (1×36, 2×18, 3×12, 4×9) ยกเว้น 6 ที่จับคู่ตัวเอง (6×6) ทำให้มีจำนวนตัวประกอบรวมเป็น "เลขคี่ตัว" เสมอ!'
         },
-        keyTakeaway: { en: 'Odd # of factors ⇔ Perfect Square! (36 = 2²·3² → 3×3 = 9 factors).', th: 'ตัวประกอบเป็นเลขคี่ตัว ⇔ กำลังสองสมบูรณ์เสมอ! (36 มี 9 ตัวประกอบ)' },
-        miniExample: '180 = 2² × 3² × 5¹  ⇒  (2+1)(2+1)(1+1) = 18 positive factors.'
+        keyTakeaway: { en: 'Add +1 to every prime exponent to include power 0 • Odd # of factors ⇔ Perfect Square (36 has 9).', th: 'บวก 1 ที่เลขชี้กำลังทุกตัวเพื่อนับกรณีกำลัง 0 • ตัวประกอบเป็นเลขคี่ตัว ⇔ กำลังสองสมบูรณ์เสมอ (36 มี 9 ตัว)' },
+        miniExample: '180 = 2² × 3² × 5¹  ⇒  Choices: (2+1) × (2+1) × (1+1) = 3 × 3 × 2 = 18 positive factors.'
       },
       {
         heading: { en: '2. Units-Digit Cyclicity (Powers like 7²⁰²⁶)', th: '2. วัฏจักรหลักหน่วยของเลขยกกำลัง (เช่น 7²⁰²⁶)' },

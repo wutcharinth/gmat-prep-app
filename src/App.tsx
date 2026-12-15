@@ -2,7 +2,8 @@ import { useEffect, useRef, useState } from 'react';
 import { CheckCircle2 } from 'lucide-react';
 import { Layout } from './components/Layout';
 import { OnboardingModal } from './components/OnboardingModal';
-import { GoogleSignInPanel, type SignedInUser } from './components/GoogleSignInPanel';
+import type { SignedInUser } from './components/GoogleSignInPanel';
+import { SignInModal, type SignInModalReason } from './components/SignInModal';
 import { HomeView } from './views/HomeView';
 import { LearnView } from './views/LearnView';
 import { PracticeView } from './views/PracticeView';
@@ -19,17 +20,31 @@ import {
 import { computeFocusTotalScore, estimateSectionScore } from './utils/catEngine';
 import { reviewCardSM2 } from './utils/sm2';
 
+const NUDGE_SEEN_KEY = 'gmat_signin_nudge_seen_v1';
+const MILESTONE_NUDGE_KEY = 'gmat_signin_milestone_seen_v1';
+
 export function App() {
   const [state, setState] = useState<UserState>(() => loadUserState());
   const [user, setUser] = useState<SignedInUser | null>(null);
+  const [authChecked, setAuthChecked] = useState(false);
   const [activeTab, setActiveTab] = useState<NavTab>('home');
   const [learnInitialTab, setLearnInitialTab] = useState<'LESSONS' | 'GUIDE'>('LESSONS');
   const [practiceSection, setPracticeSection] = useState<'ALL' | SectionId>('ALL');
   const [syncStatus, setSyncStatus] = useState<'idle' | 'syncing' | 'synced'>('idle');
   const [syncModalOpen, setSyncModalOpen] = useState(false);
+  const [signInReason, setSignInReason] = useState<SignInModalReason>('manual');
+  const [welcomeToast, setWelcomeToast] = useState<string | null>(null);
   const [showOnboarding, setShowOnboarding] = useState<boolean>(() => !loadUserState().hasCompletedOnboarding);
-  const [importCode, setImportCode] = useState('');
   const autoSyncTimer = useRef<number | null>(null);
+
+  const isThai = state.languageMode !== 'EN_EXAM';
+
+  const triggerToast = (msg: string) => {
+    setWelcomeToast(msg);
+    window.setTimeout(() => {
+      setWelcomeToast((curr) => (curr === msg ? null : curr));
+    }, 3600);
+  };
 
   // Check existing Google/Gmail session cookie on mount and hydrate cloud state
   useEffect(() => {
@@ -48,8 +63,33 @@ export function App() {
           setSyncStatus('synced');
         }
       })
-      .catch(() => {});
+      .catch(() => {})
+      .finally(() => {
+        setAuthChecked(true);
+      });
   }, []);
+
+  // Encouraging auto-popup if user is still not signed in (after onboarding is done)
+  useEffect(() => {
+    if (!authChecked || user || showOnboarding || syncModalOpen) return;
+    try {
+      if (sessionStorage.getItem(NUDGE_SEEN_KEY) === '1') return;
+    } catch {
+      // ignore storage errors
+    }
+
+    const timer = window.setTimeout(() => {
+      try {
+        sessionStorage.setItem(NUDGE_SEEN_KEY, '1');
+      } catch {
+        // ignore
+      }
+      setSignInReason('nudge');
+      setSyncModalOpen(true);
+    }, 1800);
+
+    return () => window.clearTimeout(timer);
+  }, [authChecked, user, showOnboarding, syncModalOpen]);
 
   // Save locally + debounced automatic Cloudflare KV sync when signed in
   useEffect(() => {
@@ -70,31 +110,51 @@ export function App() {
     };
   }, [state, user]);
 
+  const maybeNudgeAtMilestone = () => {
+    if (user || syncModalOpen) return;
+    try {
+      if (sessionStorage.getItem(MILESTONE_NUDGE_KEY) === '1') return;
+      sessionStorage.setItem(MILESTONE_NUDGE_KEY, '1');
+    } catch {
+      // ignore
+    }
+    window.setTimeout(() => {
+      setSignInReason('milestone');
+      setSyncModalOpen(true);
+    }, 900);
+  };
+
   const qr = estimateSectionScore(state.attempts, 'QR');
   const vr = estimateSectionScore(state.attempts, 'VR');
   const di = estimateSectionScore(state.attempts, 'DI');
   const projectedScore = computeFocusTotalScore(qr, vr, di);
 
-  const handleSyncNow = async () => {
+  const openSignInModal = (reason: SignInModalReason = 'manual') => {
+    setSignInReason(reason);
     setSyncModalOpen(true);
+  };
+
+  const handleManualSync = async () => {
     setSyncStatus('syncing');
     const res = await pushCloudSync(state);
     if (res.ok) {
       setState((prev) => ({ ...prev, lastSyncedAt: res.syncedAt }));
       setSyncStatus('synced');
+      triggerToast(isThai ? 'ซิงค์ข้อมูลขึ้น Cloud เรียบร้อยแล้ว!' : 'Progress synced to Cloud!');
     } else {
       setSyncStatus('idle');
     }
   };
 
-  const handlePullSync = async () => {
-    if (!importCode.trim()) return;
+  const handlePullSync = async (code: string) => {
+    if (!code.trim()) return;
     setSyncStatus('syncing');
-    const remote = await pullCloudSync(importCode.trim().toUpperCase());
+    const remote = await pullCloudSync(code.trim().toUpperCase());
     if (remote) {
       setState(remote);
       setSyncStatus('synced');
       setSyncModalOpen(false);
+      triggerToast(isThai ? 'โหลดความคืบหน้าจากรหัสซิงค์เรียบร้อย!' : 'Progress loaded from Sync Code!');
     } else {
       setSyncStatus('idle');
       window.alert('No cloud backup found for that sync code yet.');
@@ -105,6 +165,22 @@ export function App() {
     await fetch('/api/auth/session', { method: 'DELETE' }).catch(() => {});
     setUser(null);
     setSyncStatus('idle');
+  };
+
+  const handleSignedIn = (signedUser: SignedInUser, savedState: UserState | null) => {
+    setUser(signedUser);
+    if (savedState) {
+      setState((prev) => ({ ...prev, ...savedState, hasCompletedOnboarding: true }));
+    } else {
+      pushCloudSync(state);
+    }
+    setSyncStatus('synced');
+    setSyncModalOpen(false);
+    triggerToast(
+      isThai
+        ? `ยินดีต้อนรับคุณ ${signedUser.name} — ซิงค์ Cloud อัตโนมัติแล้ว!`
+        : `Welcome, ${signedUser.name} — Cloud Sync is now active!`
+    );
   };
 
   return (
@@ -121,7 +197,8 @@ export function App() {
       projectedScore={projectedScore}
       targetScore={state.targetScore}
       syncStatus={syncStatus}
-      onSyncNow={handleSyncNow}
+      user={user}
+      onSyncNow={() => openSignInModal('manual')}
     >
       {activeTab === 'home' && (
         <HomeView
@@ -132,7 +209,7 @@ export function App() {
             setLearnInitialTab('GUIDE');
             setActiveTab('learn');
           }}
-          onOpenSignIn={() => setSyncModalOpen(true)}
+          onOpenSignIn={() => openSignInModal('manual')}
           onReplayOnboarding={() => setShowOnboarding(true)}
           onSelectTrack={(track) => setState((prev) => ({ ...prev, studyTrack: track }))}
           onUpdateTargetScore={(score) => setState((prev) => ({ ...prev, targetScore: score }))}
@@ -147,7 +224,8 @@ export function App() {
           completedLessons={state.completedLessons}
           initialTab={learnInitialTab}
           onOpenMocks={() => setActiveTab('mocks')}
-          onToggleLessonComplete={(id) =>
+          onToggleLessonComplete={(id) => {
+            const wasDone = state.completedLessons.includes(id);
             setState((prev) => {
               const exists = prev.completedLessons.includes(id);
               return {
@@ -157,8 +235,9 @@ export function App() {
                   : [...prev.completedLessons, id],
                 studyMinutesLogged: prev.studyMinutesLogged + (exists ? 0 : 25)
               };
-            })
-          }
+            });
+            if (!wasDone) maybeNudgeAtMilestone();
+          }}
           onPracticeSubtopic={(sec) => {
             setPracticeSection(sec);
             setActiveTab('practice');
@@ -173,13 +252,15 @@ export function App() {
           bookmarkedIds={state.bookmarkedQuestions}
           sm2States={state.sm2States}
           initialSection={practiceSection}
-          onRecordAttempt={(attempt) =>
+          onRecordAttempt={(attempt) => {
+            const nextCount = state.attempts.length + 1;
             setState((prev) => ({
               ...prev,
               attempts: [attempt, ...prev.attempts],
               studyMinutesLogged: prev.studyMinutesLogged + Math.max(1, Math.round(attempt.timeSec / 60))
-            }))
-          }
+            }));
+            if (nextCount >= 2) maybeNudgeAtMilestone();
+          }}
           onUpdateErrorCause={(attemptId, cause) =>
             setState((prev) => ({
               ...prev,
@@ -221,14 +302,15 @@ export function App() {
                 : [...prev.bookmarkedQuestions, qid]
             }))
           }
-          onCompleteMock={(res, newAttempts) =>
+          onCompleteMock={(res, newAttempts) => {
             setState((prev) => ({
               ...prev,
               mockResults: [res, ...prev.mockResults],
               attempts: [...newAttempts, ...prev.attempts],
               studyMinutesLogged: prev.studyMinutesLogged + Math.max(10, Math.round(res.totalTimeSec / 60))
-            }))
-          }
+            }));
+            maybeNudgeAtMilestone();
+          }}
           onAddOfficialMock={(entry) =>
             setState((prev) => ({
               ...prev,
@@ -257,83 +339,26 @@ export function App() {
         />
       )}
 
-      {/* Account & Cloud Sync Modal */}
-      {syncModalOpen && (
-        <div
-          style={{
-            position: 'fixed',
-            inset: 0,
-            background: 'rgba(11, 18, 32, 0.55)',
-            backdropFilter: 'blur(6px)',
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'center',
-            padding: 16,
-            zIndex: 80
-          }}
-          onClick={() => setSyncModalOpen(false)}
-        >
-          <div
-            className="card-elevated"
-            style={{ maxWidth: 460, width: '100%', display: 'flex', flexDirection: 'column', gap: 14 }}
-            onClick={(e) => e.stopPropagation()}
-          >
-            <h3 style={{ fontSize: 18, fontWeight: 800 }}>
-              {user ? 'Cloud Sync Active' : 'Sign In to Save Progress (Mobile ↔ Desktop)'}
-            </h3>
+      {/* Visual Encouraging Sign-In & Cloud Sync Modal */}
+      <SignInModal
+        open={syncModalOpen}
+        reason={signInReason}
+        user={user}
+        state={state}
+        isThai={isThai}
+        syncStatus={syncStatus}
+        onClose={() => setSyncModalOpen(false)}
+        onSuccess={handleSignedIn}
+        onSignOut={handleSignOut}
+        onManualSync={handleManualSync}
+        onPullCode={handlePullSync}
+      />
 
-            {user ? (
-              <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
-                <div style={{ padding: '12px 14px', borderRadius: 12, background: 'var(--teal-soft)', color: 'var(--teal-ink)', fontSize: 14, fontWeight: 700, display: 'flex', alignItems: 'center', gap: 8 }}>
-                  <CheckCircle2 size={16} /> Signed in as {user.email}
-                </div>
-                <p style={{ fontSize: 13.5, color: 'var(--muted)' }}>
-                  Your progress, Error Log, SM-2 flashcards, and CAT Mock scores automatically sync to Cloudflare KV every time you study.
-                </p>
-                <div style={{ display: 'flex', justifyContent: 'space-between', gap: 8 }}>
-                  <button type="button" className="btn btn-secondary btn-sm" onClick={handleSignOut}>
-                    Sign Out
-                  </button>
-                  <button type="button" className="btn btn-primary btn-sm" onClick={() => setSyncModalOpen(false)}>
-                    Done
-                  </button>
-                </div>
-              </div>
-            ) : (
-              <>
-                <GoogleSignInPanel
-                  isThai={state.languageMode !== 'EN_EXAM'}
-                  onSuccess={(signedUser, savedState) => {
-                    setUser(signedUser);
-                    if (savedState) {
-                      setState((prev) => ({ ...prev, ...savedState, hasCompletedOnboarding: true }));
-                    } else {
-                      pushCloudSync(state);
-                    }
-                    setSyncStatus('synced');
-                    setSyncModalOpen(false);
-                  }}
-                />
-                <div style={{ borderTop: '1px solid var(--border)', paddingTop: 12, display: 'flex', flexDirection: 'column', gap: 8 }}>
-                  <span style={{ fontSize: 12, color: 'var(--muted)', fontWeight: 700 }}>
-                    Or transfer via Guest Sync Code ({state.syncCode}):
-                  </span>
-                  <div style={{ display: 'flex', gap: 8 }}>
-                    <input
-                      type="text"
-                      className="input mono"
-                      placeholder="GMAT-XXXXXX"
-                      value={importCode}
-                      onChange={(e) => setImportCode(e.target.value)}
-                    />
-                    <button type="button" className="btn btn-secondary btn-sm" onClick={handlePullSync}>
-                      Load
-                    </button>
-                  </div>
-                </div>
-              </>
-            )}
-          </div>
+      {/* Celebratory Sign-In / Sync Toast */}
+      {welcomeToast && (
+        <div className="floating-toast" role="status">
+          <CheckCircle2 size={16} color="#2DD4BF" />
+          <span>{welcomeToast}</span>
         </div>
       )}
 
@@ -346,6 +371,17 @@ export function App() {
           if (signedInUser) {
             setUser(signedInUser);
             setSyncStatus('synced');
+            triggerToast(
+              languageMode !== 'EN_EXAM'
+                ? `ยินดีต้อนรับคุณ ${signedInUser.name} — ซิงค์ Cloud อัตโนมัติแล้ว!`
+                : `Welcome, ${signedInUser.name} — Cloud Sync is now active!`
+            );
+          } else {
+            try {
+              sessionStorage.setItem(NUDGE_SEEN_KEY, '1');
+            } catch {
+              // ignore
+            }
           }
           setState((prev) => {
             const merged = savedState

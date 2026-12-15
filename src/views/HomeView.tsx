@@ -256,6 +256,39 @@ export const HomeView: React.FC<HomeViewProps> = ({
         </button>
       </div>
 
+      {/* Encouraging Sign-In & Cross-Device Sync Banner (hidden once signed in) */}
+      {!user && (
+        <div className="signin-encourage-banner">
+          <div style={{ display: 'flex', alignItems: 'center', gap: 12, flex: 1, minWidth: 220 }}>
+            <div className="signin-encourage-icon">
+              <Cloud size={20} />
+            </div>
+            <div>
+              <strong style={{ display: 'block', fontSize: 14.5, color: 'var(--ink)' }}>
+                {isThai
+                  ? `บันทึกสถิติสู่ ${state.targetScore}+ ข้ามมือถือและคอมพ์อัตโนมัติ`
+                  : `Keep your ${state.targetScore}+ progress safe across phone & desktop`}
+              </strong>
+              <span style={{ fontSize: 12.8, color: 'var(--muted)' }}>
+                {isThai
+                  ? 'เข้าสู่ระบบ Google ใน 1 คลิก — เก็บ XP บทเรียน สมุดข้อผิด และผลสอบ CAT ฟรีตลอดชีพ'
+                  : '1-tap Google Sign-In auto-saves your streak, lessons, Error Log & CAT mocks for free.'}
+              </span>
+            </div>
+          </div>
+          <button
+            type="button"
+            className="btn btn-primary btn-sm btn-sheen hover-lift"
+            onClick={onOpenSignIn}
+            style={{ whiteSpace: 'nowrap' }}
+          >
+            <Cloud size={14} />
+            <span>{isThai ? 'เข้าสู่ระบบด้วย Google' : 'Sign in with Google'}</span>
+            <ArrowRight size={14} />
+          </button>
+        </div>
+      )}
+
       {/* Hero Score & Daily Momentum Quests */}
       <div className="grid-2">
         <div

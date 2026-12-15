@@ -13,6 +13,7 @@ import {
   PanelLeftOpen
 } from 'lucide-react';
 import type { LanguageMode, NavTab } from '../types/gmat';
+import type { SignedInUser } from './GoogleSignInPanel';
 
 interface LayoutProps {
   activeTab: NavTab;
@@ -24,6 +25,7 @@ interface LayoutProps {
   projectedScore: number;
   targetScore: number;
   syncStatus: 'idle' | 'syncing' | 'synced';
+  user?: SignedInUser | null;
   onSyncNow: () => void;
   children: React.ReactNode;
 }
@@ -46,6 +48,7 @@ export const Layout: React.FC<LayoutProps> = ({
   projectedScore,
   targetScore,
   syncStatus,
+  user,
   onSyncNow,
   children
 }) => {
@@ -98,18 +101,35 @@ export const Layout: React.FC<LayoutProps> = ({
           <button
             type="button"
             className="nav-btn"
-            style={{ fontSize: 13, padding: '8px 12px' }}
+            style={{
+              fontSize: 13,
+              padding: '8px 12px',
+              background: !user ? 'rgba(45, 212, 191, 0.14)' : undefined,
+              color: !user ? '#5EEAD4' : undefined
+            }}
             onClick={onSyncNow}
-            title={sidebarCollapsed ? 'Cloud Sync' : undefined}
+            title={sidebarCollapsed ? (user ? user.email : 'Sign in to Cloud Sync') : undefined}
           >
-            {syncStatus === 'synced' ? <CheckCircle2 size={16} /> : <Cloud size={16} />}
+            {user?.picture ? (
+              <img
+                src={user.picture}
+                alt={user.name}
+                style={{ width: 20, height: 20, borderRadius: '50%', objectFit: 'cover' }}
+              />
+            ) : syncStatus === 'synced' ? (
+              <CheckCircle2 size={16} color="#2DD4BF" />
+            ) : (
+              <Cloud size={16} />
+            )}
             {!sidebarCollapsed && (
-              <span>
-                {syncStatus === 'syncing'
-                  ? 'Syncing...'
-                  : syncStatus === 'synced'
-                    ? isThaiUI ? 'ซิงค์ออนไลน์แล้ว' : 'Cloud Synced'
-                    : isThaiUI ? 'ซิงค์มือถือ ↔ คอม' : 'Sync Devices'}
+              <span style={{ overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                {user
+                  ? syncStatus === 'syncing'
+                    ? isThaiUI ? 'กำลังซิงค์...' : 'Syncing...'
+                    : user.name
+                  : isThaiUI
+                    ? 'เข้าสู่ระบบ Google'
+                    : 'Sign in with Google'}
               </span>
             )}
           </button>
@@ -172,12 +192,24 @@ export const Layout: React.FC<LayoutProps> = ({
 
             <button
               type="button"
-              className="icon-btn"
+              className={`icon-btn ${!user ? 'icon-btn-pulse' : ''}`}
               onClick={onSyncNow}
-              title="Cloud Sync across Mobile & Desktop"
-              aria-label="Cloud Sync"
+              title={user ? `Synced as ${user.email}` : 'Sign in with Google to Sync'}
+              aria-label={user ? 'Account & Cloud Sync' : 'Sign in with Google'}
+              style={{ position: 'relative' }}
             >
-              {syncStatus === 'synced' ? <CheckCircle2 size={17} /> : <Cloud size={17} />}
+              {user?.picture ? (
+                <img
+                  src={user.picture}
+                  alt={user.name}
+                  style={{ width: 22, height: 22, borderRadius: '50%', objectFit: 'cover' }}
+                />
+              ) : syncStatus === 'synced' ? (
+                <CheckCircle2 size={17} color="var(--teal)" />
+              ) : (
+                <Cloud size={17} color="var(--teal)" />
+              )}
+              {!user && <span className="signin-dot" aria-hidden="true" />}
             </button>
 
             <button
