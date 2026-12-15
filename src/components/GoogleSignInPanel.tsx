@@ -21,7 +21,11 @@ declare global {
     google?: {
       accounts?: {
         id?: {
-          initialize: (cfg: { client_id: string; callback: (resp: { credential: string }) => void }) => void;
+          initialize: (cfg: {
+            client_id: string;
+            ux_mode?: 'popup' | 'redirect';
+            callback: (resp: { credential: string }) => void;
+          }) => void;
           renderButton: (el: HTMLElement, opts: Record<string, unknown>) => void;
         };
       };
@@ -40,10 +44,12 @@ export const GoogleSignInPanel: React.FC<GoogleSignInPanelProps> = ({
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const googleBtnRef = useRef<HTMLDivElement>(null);
+  const onSuccessRef = useRef(onSuccess);
+  onSuccessRef.current = onSuccess;
 
   useEffect(() => {
     let active = true;
-    fetch('/api/auth/config')
+    fetch('/api/auth/config', { cache: 'no-store' })
       .then((r) => r.json())
       .then((d: { googleClientId?: string | null }) => {
         if (active && d.googleClientId) {
@@ -63,6 +69,7 @@ export const GoogleSignInPanel: React.FC<GoogleSignInPanelProps> = ({
       if (!window.google?.accounts?.id || !googleBtnRef.current) return;
       window.google.accounts.id.initialize({
         client_id: googleClientId,
+        ux_mode: 'popup',
         callback: async (resp: { credential: string }) => {
           setLoading(true);
           setError(null);
@@ -79,7 +86,7 @@ export const GoogleSignInPanel: React.FC<GoogleSignInPanelProps> = ({
               error?: string;
             };
             if (r.ok && data.user) {
-              onSuccess(data.user, data.savedState ?? null);
+              onSuccessRef.current(data.user, data.savedState ?? null);
             } else {
               setError(data.error || 'Google Sign-In failed');
             }
@@ -90,11 +97,13 @@ export const GoogleSignInPanel: React.FC<GoogleSignInPanelProps> = ({
           }
         }
       });
+      const containerWidth = googleBtnRef.current.parentElement?.clientWidth ?? 300;
+      const btnWidth = Math.min(320, Math.max(240, containerWidth - 4));
       googleBtnRef.current.innerHTML = '';
       window.google.accounts.id.renderButton(googleBtnRef.current, {
         theme: 'outline',
         size: 'large',
-        width: 300,
+        width: btnWidth,
         text: 'signin_with',
         shape: 'pill'
       });
@@ -105,13 +114,21 @@ export const GoogleSignInPanel: React.FC<GoogleSignInPanelProps> = ({
       return;
     }
 
+    const existingScript = document.querySelector<HTMLScriptElement>(
+      'script[src="https://accounts.google.com/gsi/client"]'
+    );
+    if (existingScript) {
+      existingScript.addEventListener('load', initGis, { once: true });
+      return;
+    }
+
     const script = document.createElement('script');
     script.src = 'https://accounts.google.com/gsi/client';
     script.async = true;
     script.defer = true;
     script.onload = initGis;
     document.head.appendChild(script);
-  }, [googleClientId, onSuccess]);
+  }, [googleClientId]);
 
   const handleGmailPinSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -145,11 +162,18 @@ export const GoogleSignInPanel: React.FC<GoogleSignInPanelProps> = ({
     <div style={{ width: '100%', display: 'flex', flexDirection: 'column', gap: 14, textAlign: 'left' }}>
       {/* Official Google Identity Button (renders when GOOGLE_CLIENT_ID is set) */}
       {googleClientId ? (
-        <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 8 }}>
-          <div ref={googleBtnRef} />
-          <span style={{ fontSize: 12, color: 'var(--muted)' }}>
-            {isThai ? 'หรือใช้อีเมล Gmail + รหัส PIN ด้านล่าง' : 'or sign in with Gmail + 6-digit PIN below'}
-          </span>
+        <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 12, width: '100%' }}>
+          <div
+            ref={googleBtnRef}
+            style={{ minHeight: 44, display: 'flex', alignItems: 'center', justifyContent: 'center', width: '100%' }}
+          />
+          <div style={{ display: 'flex', alignItems: 'center', gap: 10, width: '100%' }}>
+            <span style={{ flex: 1, height: 1, background: 'var(--border)' }} />
+            <span style={{ fontSize: 12, color: 'var(--muted)', whiteSpace: 'nowrap' }}>
+              {isThai ? 'หรือใช้อีเมล Gmail + PIN' : 'or use Gmail + PIN'}
+            </span>
+            <span style={{ flex: 1, height: 1, background: 'var(--border)' }} />
+          </div>
         </div>
       ) : (
         <div

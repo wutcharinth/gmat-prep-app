@@ -37,7 +37,7 @@ export const onRequestPost = async (context: { request: Request; env: AuthEnv })
     return new Response(JSON.stringify({ error: 'Incomplete Google profile' }), { status: 401 });
   }
 
-  if (env.GOOGLE_CLIENT_ID && info.aud !== env.GOOGLE_CLIENT_ID) {
+  if (env.GOOGLE_CLIENT_ID && info.aud !== env.GOOGLE_CLIENT_ID.trim()) {
     return new Response(JSON.stringify({ error: 'Google token audience mismatch' }), { status: 401 });
   }
 
