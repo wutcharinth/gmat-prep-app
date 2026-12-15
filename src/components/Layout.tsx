@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import {
   Home,
   BookOpen,
@@ -8,7 +8,9 @@ import {
   Moon,
   Sun,
   Cloud,
-  CheckCircle2
+  CheckCircle2,
+  PanelLeftClose,
+  PanelLeftOpen
 } from 'lucide-react';
 import type { LanguageMode, NavTab } from '../types/gmat';
 
@@ -47,23 +49,27 @@ export const Layout: React.FC<LayoutProps> = ({
   onSyncNow,
   children
 }) => {
+  const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
   const isThaiUI = languageMode === 'TH_ASSIST';
 
   return (
-    <div className="app-shell">
-      {/* Desktop Sidebar */}
+    <div className={`app-shell ${sidebarCollapsed ? 'sidebar-collapsed' : ''}`}>
+      {/* Desktop Sidebar (Collapsible) */}
       <aside className="sidebar" aria-label="Main navigation">
         <div className="brand">
           <div className="brand-mark">705+</div>
-          <div className="brand-text">
-            <strong>GMAT Focus</strong>
-            <span>Hybrid Adaptive Prep</span>
-          </div>
+          {!sidebarCollapsed && (
+            <div className="brand-text">
+              <strong>GMAT Focus</strong>
+              <span>Hybrid Adaptive Prep</span>
+            </div>
+          )}
         </div>
 
         <nav className="nav-list">
           {NAV_ITEMS.map((item) => {
             const Icon = item.icon;
+            const label = isThaiUI ? item.labelTh : item.labelEn;
             return (
               <button
                 key={item.id}
@@ -71,35 +77,54 @@ export const Layout: React.FC<LayoutProps> = ({
                 id={`nav-desktop-${item.id}`}
                 className={`nav-btn ${activeTab === item.id ? 'active' : ''}`}
                 onClick={() => onTabChange(item.id)}
+                title={sidebarCollapsed ? label : undefined}
               >
                 <Icon size={19} />
-                <span>{isThaiUI ? item.labelTh : item.labelEn}</span>
+                {!sidebarCollapsed && <span>{label}</span>}
               </button>
             );
           })}
         </nav>
 
         <div className="sidebar-footer">
-          <div className="target-chip">
-            <span>{isThaiUI ? 'คาดการณ์คะแนนปัจจุบัน' : 'Projected Focus Score'}</span>
-            <strong>
-              {projectedScore} <span style={{ fontSize: 12, color: '#94A3B8', fontWeight: 600 }}>/ {targetScore}+</span>
-            </strong>
-          </div>
+          {!sidebarCollapsed && (
+            <div className="target-chip">
+              <span>{isThaiUI ? 'คาดการณ์คะแนนปัจจุบัน' : 'Projected Focus Score'}</span>
+              <strong>
+                {projectedScore} <span style={{ fontSize: 12, color: '#94A3B8', fontWeight: 600 }}>/ {targetScore}+</span>
+              </strong>
+            </div>
+          )}
           <button
             type="button"
             className="nav-btn"
             style={{ fontSize: 13, padding: '8px 12px' }}
             onClick={onSyncNow}
+            title={sidebarCollapsed ? 'Cloud Sync' : undefined}
           >
             {syncStatus === 'synced' ? <CheckCircle2 size={16} /> : <Cloud size={16} />}
-            <span>
-              {syncStatus === 'syncing'
-                ? 'Syncing...'
-                : syncStatus === 'synced'
-                  ? isThaiUI ? 'ซิงค์ออนไลน์แล้ว' : 'Cloud Synced'
-                  : isThaiUI ? 'ซิงค์มือถือ ↔ คอม' : 'Sync Devices'}
-            </span>
+            {!sidebarCollapsed && (
+              <span>
+                {syncStatus === 'syncing'
+                  ? 'Syncing...'
+                  : syncStatus === 'synced'
+                    ? isThaiUI ? 'ซิงค์ออนไลน์แล้ว' : 'Cloud Synced'
+                    : isThaiUI ? 'ซิงค์มือถือ ↔ คอม' : 'Sync Devices'}
+              </span>
+            )}
+          </button>
+
+          <button
+            type="button"
+            id="btn-toggle-sidebar"
+            className="nav-btn"
+            style={{ fontSize: 13, padding: '8px 12px' }}
+            onClick={() => setSidebarCollapsed((c) => !c)}
+            title={sidebarCollapsed ? 'Expand sidebar' : 'Collapse sidebar'}
+            aria-label={sidebarCollapsed ? 'Expand sidebar' : 'Collapse sidebar'}
+          >
+            {sidebarCollapsed ? <PanelLeftOpen size={17} /> : <PanelLeftClose size={17} />}
+            {!sidebarCollapsed && <span>{isThaiUI ? 'ย่อแถบเมนู' : 'Collapse'}</span>}
           </button>
         </div>
       </aside>

@@ -1516,3 +1516,37 @@ button.card:hover, .choice-item:hover {
     grid-template-columns: 1fr;
   }
 }
+
+/* ==================== COLLAPSIBLE DESKTOP SIDEBAR ==================== */
+.sidebar {
+  transition: width 0.22s cubic-bezier(0.22, 1, 0.36, 1), padding 0.22s ease;
+}
+
+.main-area {
+  transition: margin-left 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.app-shell.sidebar-collapsed .sidebar {
+  width: 72px;
+  padding: 20px 10px;
+}
+
+.app-shell.sidebar-collapsed .main-area {
+  margin-left: 72px;
+}
+
+.app-shell.sidebar-collapsed .brand {
+  justify-content: center;
+  padding: 4px 0 18px;
+}
+
+.app-shell.sidebar-collapsed .nav-btn {
+  justify-content: center;
+  padding: 11px 0;
+}
+
+@media (max-width: 768px) {
+  .app-shell.sidebar-collapsed .main-area {
+    margin-left: 0;
+  }
+}
