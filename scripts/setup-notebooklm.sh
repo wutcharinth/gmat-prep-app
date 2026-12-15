@@ -97,19 +97,23 @@ done
 wait_and_push_audio() {
   local lesson_id="$1"
   local art_id="$2"
+  local upload_key="$lesson_id"
+  if [ "$LANG_CODE" = "en" ]; then
+    upload_key="${lesson_id}-en"
+  fi
   local out_file="$OUT_DIR/${lesson_id}-${LANG_CODE}-notebooklm.m4a"
 
-  echo "  -> Waiting for NotebookLM long-form audio ($lesson_id, artifact $art_id)..."
+  echo "  -> Waiting for NotebookLM long-form audio ($upload_key, artifact $art_id)..."
   for _ in $(seq 1 40); do
     if nlm download audio "$NB_ID" --id "$art_id" --output "$out_file" --no-progress >/dev/null 2>&1 && [ -s "$out_file" ]; then
       echo "  -> Downloaded $(du -h "$out_file" | cut -f1): $out_file"
-      echo "  -> Uploading directly into GMAT Prep App ($APP_URL)..."
-      "$REPO_ROOT/scripts/upload-notebooklm-audio.sh" "$lesson_id" "$out_file"
+      echo "  -> Uploading directly into GMAT Prep App ($APP_URL) as $upload_key..."
+      "$REPO_ROOT/scripts/upload-notebooklm-audio.sh" "$upload_key" "$out_file"
       return 0
     fi
     sleep 15
   done
-  echo "  !! Timed out waiting for $lesson_id — check 'nlm studio status $NB_ID' and upload manually with ./scripts/upload-notebooklm-audio.sh $lesson_id <file.m4a>"
+  echo "  !! Timed out waiting for $upload_key — check 'nlm studio status $NB_ID' and upload manually with ./scripts/upload-notebooklm-audio.sh $upload_key <file.m4a>"
   return 1
 }
 

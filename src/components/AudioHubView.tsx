@@ -8,6 +8,7 @@ import {
   Download,
   FileText,
   Gauge,
+  Globe,
   Headphones,
   Link2,
   Loader2,
@@ -55,10 +56,13 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
 }) => {
   const isThai = languageMode === 'TH_ASSIST';
   const langKey: 'th' | 'en' = isThai ? 'th' : 'en';
+  const initialIsEn = Boolean(initialPodcastId?.endsWith('-en'));
+  const normalizedInitialId = initialPodcastId ? initialPodcastId.replace(/-en$/, '') : null;
 
+  const [podcastLang, setPodcastLang] = useState<'th' | 'en'>(() => (initialIsEn ? 'en' : isThai ? 'th' : 'en'));
   const [activeLesson, setActiveLesson] = useState<Lesson>(() => {
-    if (initialPodcastId && initialPodcastId !== 'master-overview') {
-      const matched = CURRICULUM_LESSONS.find((l) => l.id === initialPodcastId);
+    if (normalizedInitialId && normalizedInitialId !== 'master-overview') {
+      const matched = CURRICULUM_LESSONS.find((l) => l.id === normalizedInitialId);
       if (matched) return matched;
     }
     return CURRICULUM_LESSONS[0];
@@ -88,17 +92,18 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
 
   const turns = GMAT_MASTER_OVERVIEW_PODCAST_TH.turns;
 
-  // If user opened a deep link to a specific lesson podcast (?podcast=qr-number-properties), scroll right to its player
+  // If user opened a deep link to a specific lesson podcast (?podcast=qr-number-properties or -en), scroll right to its player
   useEffect(() => {
-    if (!initialPodcastId || initialPodcastId === 'master-overview') return;
-    const matched = CURRICULUM_LESSONS.find((l) => l.id === initialPodcastId);
+    if (!normalizedInitialId || normalizedInitialId === 'master-overview') return;
+    const matched = CURRICULUM_LESSONS.find((l) => l.id === normalizedInitialId);
     if (!matched) return;
     setActiveLesson(matched);
+    if (initialIsEn) setPodcastLang('en');
     const timer = window.setTimeout(() => {
       studioSectionRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }, 280);
     return () => window.clearTimeout(timer);
-  }, [initialPodcastId]);
+  }, [normalizedInitialId, initialIsEn]);
 
   const handleShareEpisode = async (podcastId: string, title: string) => {
     await shareOrCopyPodcastUrl(podcastId, title, isThai);
@@ -108,10 +113,13 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
     }, 2400);
   };
 
-  const handleSelectActiveLesson = (lesson: Lesson) => {
+  const handleSelectActiveLesson = (lesson: Lesson, overrideLang?: 'th' | 'en') => {
+    const targetLang = overrideLang ?? podcastLang;
+    if (overrideLang) setPodcastLang(overrideLang);
     setActiveLesson(lesson);
     try {
-      const nextUrl = `/?podcast=${encodeURIComponent(lesson.id)}`;
+      const shareKey = targetLang === 'en' ? `${lesson.id}-en` : lesson.id;
+      const nextUrl = `/?podcast=${encodeURIComponent(shareKey)}`;
       window.history.replaceState(null, '', nextUrl);
     } catch {
       // ignore history errors
@@ -618,22 +626,83 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
         </div>
       </div>
 
+      {/* Dual-Language Podcast Track Bar (Thai vs English across all 10 NotebookLM Episodes) */}
+      <div
+        className="card"
+        style={{
+          padding: '12px 16px',
+          display: 'flex',
+          justifyContent: 'space-between',
+          alignItems: 'center',
+          flexWrap: 'wrap',
+          gap: 10
+        }}
+      >
+        <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+          <Globe size={17} color="var(--teal)" />
+          <div>
+            <strong style={{ fontSize: 14.5, display: 'block', lineHeight: 1.25 }}>
+              {isThai ? 'เลือกภาษาพอดแคสต์รายบท (NotebookLM 10 บท)' : 'Lesson Podcast Track Language (All 10 Episodes)'}
+            </strong>
+            <span style={{ fontSize: 12, color: 'var(--muted)' }}>
+              {isThai
+                ? 'สลับฟังได้ทั้งพอดแคสต์ภาษาไทยและภาษาอังกฤษแยกอิสระ ไม่ทับไฟล์กัน'
+                : 'Switch seamlessly between full Thai and English NotebookLM podcasts.'}
+            </span>
+          </div>
+        </div>
+
+        <div className="seg-tabs" role="tablist" aria-label="Podcast language track">
+          <button
+            type="button"
+            className={`seg-tab ${podcastLang === 'th' ? 'active' : ''}`}
+            onClick={() => handleSelectActiveLesson(activeLesson, 'th')}
+            style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}
+          >
+            <span>{isThai ? 'พอดแคสต์ไทย (TH)' : 'Thai (TH)'}</span>
+            <span className="mono" style={{ fontSize: 11, opacity: 0.85 }}>
+              {CURRICULUM_LESSONS.filter((l) => Boolean(uploadedMap[l.id])).length}/10
+            </span>
+          </button>
+          <button
+            type="button"
+            className={`seg-tab ${podcastLang === 'en' ? 'active' : ''}`}
+            onClick={() => handleSelectActiveLesson(activeLesson, 'en')}
+            style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}
+          >
+            <span>English (EN)</span>
+            <span className="mono" style={{ fontSize: 11, opacity: 0.85 }}>
+              {CURRICULUM_LESSONS.filter((l) => Boolean(uploadedMap[`${l.id}-en`])).length}/10
+            </span>
+          </button>
+        </div>
+      </div>
+
       {/* Active Lesson Studio Player (10 Core Lessons with Live Visual, Synced Transcript & Share URL) */}
       <div ref={studioSectionRef}>
         <AudioOverviewStudio
           lesson={activeLesson}
           enrichment={LESSON_ENRICHMENT[activeLesson.id]}
           isThai={isThai}
+          podcastLang={podcastLang}
+          onPodcastLangChange={(next) => handleSelectActiveLesson(activeLesson, next)}
+          onAudioUploaded={refreshUploadedList}
           autoLoadCached
         />
       </div>
 
-      {/* 10-Episode Interactive Playlist with 1-Tap Share Link per Episode */}
+      {/* 10-Episode Interactive Playlist with TH/EN Status Badges & 1-Tap Share Link per Episode */}
       <div className="card" style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>
           <strong style={{ fontSize: 15.5, display: 'inline-flex', alignItems: 'center', gap: 7 }}>
             <Radio size={16} color="var(--teal)" />
-            {isThai ? 'เพลย์ลิสต์พอดแคสต์รายบททั้ง 10 บท (แตะเพื่อเล่น หรือกดแชร์ลิงก์แต่ละตอน)' : 'All 10 Lesson Podcast Episodes (Tap to Stream or Share Link)'}
+            {podcastLang === 'en'
+              ? isThai
+                ? 'เพลย์ลิสต์พอดแคสต์ภาษาอังกฤษทั้ง 10 บท (English Track)'
+                : 'All 10 Lesson Podcast Episodes — English Track'
+              : isThai
+                ? 'เพลย์ลิสต์พอดแคสต์รายบททั้ง 10 บท (ภาษาไทย)'
+                : 'All 10 Lesson Podcast Episodes — Thai Track'}
           </strong>
           <span className="badge badge-muted">
             <Sparkles size={11} /> {isThai ? 'โหลดไวจาก Cloudflare Cloud' : 'Cached on Cloudflare Cloud'}
@@ -643,8 +712,10 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
         <div className="grid-2" style={{ gap: 10 }}>
           {CURRICULUM_LESSONS.map((lesson, idx) => {
             const isSelected = lesson.id === activeLesson.id;
-            const hasCustom = Boolean(uploadedMap[lesson.id]);
-            const isJustShared = sharedId === lesson.id;
+            const hasThNlm = Boolean(uploadedMap[lesson.id]);
+            const hasEnNlm = Boolean(uploadedMap[`${lesson.id}-en`]);
+            const shareKey = podcastLang === 'en' ? `${lesson.id}-en` : lesson.id;
+            const isJustShared = sharedId === shareKey;
             return (
               <div
                 key={lesson.id}
@@ -683,16 +754,23 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
                   <div style={{ minWidth: 0 }}>
                     <div style={{ display: 'flex', gap: 5, alignItems: 'center', flexWrap: 'wrap', marginBottom: 2 }}>
                       <span className="badge badge-blue" style={{ fontSize: 10 }}>{lesson.section}</span>
-                      {hasCustom ? (
+                      {hasThNlm && (
                         <span className="badge badge-success" style={{ fontSize: 10 }}>
-                          <CheckCircle2 size={10} /> NotebookLM
+                          <CheckCircle2 size={10} /> TH
+                        </span>
+                      )}
+                      {hasEnNlm ? (
+                        <span className="badge badge-success" style={{ fontSize: 10 }}>
+                          <CheckCircle2 size={10} /> EN
                         </span>
                       ) : (
-                        <span className="badge badge-teal" style={{ fontSize: 10 }}>2-Host AI</span>
+                        <span className="badge badge-muted" style={{ fontSize: 10 }}>
+                          EN • Pending
+                        </span>
                       )}
                     </div>
                     <strong style={{ display: 'block', fontSize: 13.8, color: 'var(--ink)', lineHeight: 1.32 }}>
-                      {lesson.title[langKey]}
+                      {podcastLang === 'en' ? lesson.title.en : lesson.title[langKey]}
                     </strong>
                   </div>
                 </div>
@@ -703,9 +781,12 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
                     className="btn btn-ghost btn-sm"
                     onClick={(e) => {
                       e.stopPropagation();
-                      void handleShareEpisode(lesson.id, lesson.title[langKey]);
+                      void handleShareEpisode(
+                        shareKey,
+                        `${podcastLang === 'en' ? lesson.title.en : lesson.title[langKey]} (${podcastLang.toUpperCase()})`
+                      );
                     }}
-                    title={buildPodcastShareUrl(lesson.id)}
+                    title={buildPodcastShareUrl(shareKey)}
                     aria-label={`Share ${lesson.title.en}`}
                     style={{
                       padding: '6px 8px',
