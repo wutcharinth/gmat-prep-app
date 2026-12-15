@@ -23,18 +23,29 @@ import { reviewCardSM2 } from './utils/sm2';
 const NUDGE_SEEN_KEY = 'gmat_signin_nudge_seen_v1';
 const MILESTONE_NUDGE_KEY = 'gmat_signin_milestone_seen_v1';
 
+function readInitialPodcastParam(): string | null {
+  if (typeof window === 'undefined') return null;
+  const raw = new URLSearchParams(window.location.search).get('podcast');
+  return raw ? raw.replace(/[^a-zA-Z0-9_-]/g, '').slice(0, 64) : null;
+}
+
 export function App() {
+  const [initialPodcastId] = useState<string | null>(() => readInitialPodcastParam());
   const [state, setState] = useState<UserState>(() => loadUserState());
   const [user, setUser] = useState<SignedInUser | null>(null);
   const [authChecked, setAuthChecked] = useState(false);
-  const [activeTab, setActiveTab] = useState<NavTab>('home');
-  const [learnInitialTab, setLearnInitialTab] = useState<'LESSONS' | 'AUDIO' | 'GUIDE' | 'TIPS'>('LESSONS');
+  const [activeTab, setActiveTab] = useState<NavTab>(() => (initialPodcastId ? 'learn' : 'home'));
+  const [learnInitialTab, setLearnInitialTab] = useState<'LESSONS' | 'AUDIO' | 'GUIDE' | 'TIPS'>(() =>
+    initialPodcastId ? 'AUDIO' : 'LESSONS'
+  );
   const [practiceSection, setPracticeSection] = useState<'ALL' | SectionId>('ALL');
   const [syncStatus, setSyncStatus] = useState<'idle' | 'syncing' | 'synced'>('idle');
   const [syncModalOpen, setSyncModalOpen] = useState(false);
   const [signInReason, setSignInReason] = useState<SignInModalReason>('manual');
   const [welcomeToast, setWelcomeToast] = useState<string | null>(null);
-  const [showOnboarding, setShowOnboarding] = useState<boolean>(() => !loadUserState().hasCompletedOnboarding);
+  const [showOnboarding, setShowOnboarding] = useState<boolean>(() =>
+    initialPodcastId ? false : !loadUserState().hasCompletedOnboarding
+  );
   const autoSyncTimer = useRef<number | null>(null);
 
   const isThai = state.languageMode !== 'EN_EXAM';
@@ -69,9 +80,9 @@ export function App() {
       });
   }, []);
 
-  // Encouraging auto-popup if user is still not signed in (after onboarding is done)
+  // Encouraging auto-popup if user is still not signed in (skip when opening a shared podcast link)
   useEffect(() => {
-    if (!authChecked || user || showOnboarding || syncModalOpen) return;
+    if (!authChecked || user || showOnboarding || syncModalOpen || initialPodcastId) return;
     try {
       if (sessionStorage.getItem(NUDGE_SEEN_KEY) === '1') return;
     } catch {
@@ -89,7 +100,7 @@ export function App() {
     }, 1800);
 
     return () => window.clearTimeout(timer);
-  }, [authChecked, user, showOnboarding, syncModalOpen]);
+  }, [authChecked, user, showOnboarding, syncModalOpen, initialPodcastId]);
 
   // Save locally + debounced automatic Cloudflare KV sync when signed in
   useEffect(() => {
@@ -222,11 +233,12 @@ export function App() {
 
       {activeTab === 'learn' && (
         <LearnView
-          key={learnInitialTab}
+          key={`${learnInitialTab}-${initialPodcastId || ''}`}
           languageMode={state.languageMode}
           studyTrack={state.studyTrack}
           completedLessons={state.completedLessons}
           initialTab={learnInitialTab}
+          initialPodcastId={initialPodcastId}
           onOpenMocks={() => setActiveTab('mocks')}
           onToggleLessonComplete={(id) => {
             const wasDone = state.completedLessons.includes(id);

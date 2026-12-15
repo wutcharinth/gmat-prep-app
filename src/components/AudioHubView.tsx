@@ -9,11 +9,13 @@ import {
   FileText,
   Gauge,
   Headphones,
+  Link2,
   Loader2,
   Mic,
   Pause,
   Play,
   Radio,
+  Share2,
   Sparkles,
   Upload,
   Volume2
@@ -24,6 +26,7 @@ import { GMAT_MASTER_OVERVIEW_PODCAST_TH } from '../data/masterPodcastOverview';
 import type { LanguageMode, Lesson } from '../types/gmat';
 import { AudioOverviewStudio } from './AudioOverviewStudio';
 import { PodcastVisualNarrative } from './PodcastVisualNarrative';
+import { buildPodcastShareUrl, shareOrCopyPodcastUrl } from '../utils/sharePodcast';
 import {
   getPlaybackSpeed,
   PLAYBACK_SPEEDS,
@@ -41,16 +44,30 @@ interface UploadedAudioMeta {
 
 interface AudioHubViewProps {
   languageMode: LanguageMode;
+  initialPodcastId?: string | null;
   onSelectLesson?: (lessonId: string) => void;
 }
 
-export const AudioHubView: React.FC<AudioHubViewProps> = ({ languageMode, onSelectLesson }) => {
+export const AudioHubView: React.FC<AudioHubViewProps> = ({
+  languageMode,
+  initialPodcastId = null,
+  onSelectLesson
+}) => {
   const isThai = languageMode === 'TH_ASSIST';
   const langKey: 'th' | 'en' = isThai ? 'th' : 'en';
 
-  const [activeLesson, setActiveLesson] = useState<Lesson>(CURRICULUM_LESSONS[0]);
+  const [activeLesson, setActiveLesson] = useState<Lesson>(() => {
+    if (initialPodcastId && initialPodcastId !== 'master-overview') {
+      const matched = CURRICULUM_LESSONS.find((l) => l.id === initialPodcastId);
+      if (matched) return matched;
+    }
+    return CURRICULUM_LESSONS[0];
+  });
   const [uploadedMap, setUploadedMap] = useState<Record<string, UploadedAudioMeta>>({});
   const [speed, setSpeed] = useState<PlaybackSpeed>(() => getPlaybackSpeed());
+
+  // Share button feedback state (tracks which podcastId was just copied/shared)
+  const [sharedId, setSharedId] = useState<string | null>(null);
 
   // Master EP 00 GMAT Focus 2026 Overview (Thai) player + synchronized visual story state
   const [masterUploading, setMasterUploading] = useState(false);
@@ -67,8 +84,39 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({ languageMode, onSele
   const masterAudioRef = useRef<HTMLAudioElement | null>(null);
   const transcriptBoxRef = useRef<HTMLDivElement | null>(null);
   const turnButtonRefs = useRef<(HTMLButtonElement | null)[]>([]);
+  const studioSectionRef = useRef<HTMLDivElement | null>(null);
 
   const turns = GMAT_MASTER_OVERVIEW_PODCAST_TH.turns;
+
+  // If user opened a deep link to a specific lesson podcast (?podcast=qr-number-properties), scroll right to its player
+  useEffect(() => {
+    if (!initialPodcastId || initialPodcastId === 'master-overview') return;
+    const matched = CURRICULUM_LESSONS.find((l) => l.id === initialPodcastId);
+    if (!matched) return;
+    setActiveLesson(matched);
+    const timer = window.setTimeout(() => {
+      studioSectionRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }, 280);
+    return () => window.clearTimeout(timer);
+  }, [initialPodcastId]);
+
+  const handleShareEpisode = async (podcastId: string, title: string) => {
+    await shareOrCopyPodcastUrl(podcastId, title, isThai);
+    setSharedId(podcastId);
+    window.setTimeout(() => {
+      setSharedId((curr) => (curr === podcastId ? null : curr));
+    }, 2400);
+  };
+
+  const handleSelectActiveLesson = (lesson: Lesson) => {
+    setActiveLesson(lesson);
+    try {
+      const nextUrl = `/?podcast=${encodeURIComponent(lesson.id)}`;
+      window.history.replaceState(null, '', nextUrl);
+    } catch {
+      // ignore history errors
+    }
+  };
 
   // Determine the currently active dialogue turn & visual story scene from masterTime
   const activeTurnIndex = useMemo(() => {
@@ -218,6 +266,8 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({ languageMode, onSele
     URL.revokeObjectURL(url);
   };
 
+  const ep00ShareUrl = buildPodcastShareUrl('master-overview');
+
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
       <input
@@ -279,6 +329,26 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({ languageMode, onSele
                 </button>
               ))}
             </div>
+
+            <button
+              type="button"
+              className={`btn btn-sm ${sharedId === 'master-overview' ? 'btn-primary' : 'btn-secondary'}`}
+              onClick={() =>
+                handleShareEpisode(
+                  'master-overview',
+                  isThai ? GMAT_MASTER_OVERVIEW_PODCAST_TH.titleTh : GMAT_MASTER_OVERVIEW_PODCAST_TH.titleEn
+                )
+              }
+              title={ep00ShareUrl}
+            >
+              {sharedId === 'master-overview' ? <Check size={14} /> : <Share2 size={14} />}
+              <span>
+                {sharedId === 'master-overview'
+                  ? isThai ? 'คัดลอกลิงก์แล้ว!' : 'Link Copied!'
+                  : isThai ? 'แชร์ลิงก์ EP 00' : 'Share EP 00'}
+              </span>
+            </button>
+
             <button
               type="button"
               className="btn btn-ghost btn-sm"
@@ -291,6 +361,54 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({ languageMode, onSele
               <span>{isThai ? 'อัปโหลดเสียงเอง' : 'Custom Audio'}</span>
             </button>
           </div>
+        </div>
+
+        {/* Direct Copyable Share URL Pill for EP 00 */}
+        <div
+          style={{
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between',
+            gap: 8,
+            flexWrap: 'wrap',
+            padding: '6px 10px',
+            borderRadius: 10,
+            background: 'var(--surface-2)',
+            border: '1px solid var(--border)',
+            fontSize: 11.8
+          }}
+        >
+          <span
+            className="mono"
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: 6,
+              color: 'var(--ink-2)',
+              minWidth: 0,
+              overflow: 'hidden',
+              textOverflow: 'ellipsis',
+              whiteSpace: 'nowrap',
+              flex: '1 1 200px'
+            }}
+          >
+            <Link2 size={13} color="var(--teal)" style={{ flexShrink: 0 }} />
+            <span style={{ overflow: 'hidden', textOverflow: 'ellipsis' }}>{ep00ShareUrl}</span>
+          </span>
+          <button
+            type="button"
+            className="btn btn-ghost btn-sm"
+            style={{ padding: '3px 8px', fontSize: 11.5 }}
+            onClick={() =>
+              handleShareEpisode(
+                'master-overview',
+                isThai ? GMAT_MASTER_OVERVIEW_PODCAST_TH.titleTh : GMAT_MASTER_OVERVIEW_PODCAST_TH.titleEn
+              )
+            }
+          >
+            {sharedId === 'master-overview' ? <Check size={12} color="var(--success)" /> : <Copy size={12} />}
+            <span>{sharedId === 'master-overview' ? (isThai ? 'คัดลอกแล้ว' : 'Copied') : (isThai ? 'คัดลอก URL' : 'Copy URL')}</span>
+          </button>
         </div>
 
         {/* Embedded Sleek Master Audio Player Bar */}
@@ -361,7 +479,7 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({ languageMode, onSele
               <input
                 type="range"
                 min={0}
-                max={masterDuration || 285}
+                max={masterDuration || 1445}
                 step={0.5}
                 value={masterTime}
                 onChange={(e) => {
@@ -378,7 +496,7 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({ languageMode, onSele
               download={masterFilename}
               className="btn btn-secondary btn-sm"
               style={{ background: 'rgba(255,255,255,0.1)', color: '#FFFFFF', borderColor: 'rgba(255,255,255,0.2)' }}
-              title={isThai ? 'ดาวน์โหลดไฟล์เสียง .wav' : 'Download .wav Audio'}
+              title={isThai ? 'ดาวน์โหลดไฟล์เสียง' : 'Download Audio'}
             >
               <Download size={14} />
             </a>
@@ -500,20 +618,22 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({ languageMode, onSele
         </div>
       </div>
 
-      {/* Active Lesson Studio Player (10 Core Lessons with Live Visual & Synced Transcript) */}
-      <AudioOverviewStudio
-        lesson={activeLesson}
-        enrichment={LESSON_ENRICHMENT[activeLesson.id]}
-        isThai={isThai}
-        autoLoadCached
-      />
+      {/* Active Lesson Studio Player (10 Core Lessons with Live Visual, Synced Transcript & Share URL) */}
+      <div ref={studioSectionRef}>
+        <AudioOverviewStudio
+          lesson={activeLesson}
+          enrichment={LESSON_ENRICHMENT[activeLesson.id]}
+          isThai={isThai}
+          autoLoadCached
+        />
+      </div>
 
-      {/* 10-Episode Interactive Playlist */}
+      {/* 10-Episode Interactive Playlist with 1-Tap Share Link per Episode */}
       <div className="card" style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>
           <strong style={{ fontSize: 15.5, display: 'inline-flex', alignItems: 'center', gap: 7 }}>
             <Radio size={16} color="var(--teal)" />
-            {isThai ? 'เพลย์ลิสต์พอดแคสต์รายบททั้ง 10 บท (แตะเพื่อเล่นทันที)' : 'All 10 Lesson Podcast Episodes (Tap to Stream)'}
+            {isThai ? 'เพลย์ลิสต์พอดแคสต์รายบททั้ง 10 บท (แตะเพื่อเล่น หรือกดแชร์ลิงก์แต่ละตอน)' : 'All 10 Lesson Podcast Episodes (Tap to Stream or Share Link)'}
           </strong>
           <span className="badge badge-muted">
             <Sparkles size={11} /> {isThai ? 'โหลดไวจาก Cloudflare Cloud' : 'Cached on Cloudflare Cloud'}
@@ -524,15 +644,16 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({ languageMode, onSele
           {CURRICULUM_LESSONS.map((lesson, idx) => {
             const isSelected = lesson.id === activeLesson.id;
             const hasCustom = Boolean(uploadedMap[lesson.id]);
+            const isJustShared = sharedId === lesson.id;
             return (
               <div
                 key={lesson.id}
                 className="card pressable"
-                onClick={() => setActiveLesson(lesson)}
+                onClick={() => handleSelectActiveLesson(lesson)}
                 role="button"
                 tabIndex={0}
                 onKeyDown={(e) => {
-                  if (e.key === 'Enter' || e.key === ' ') setActiveLesson(lesson);
+                  if (e.key === 'Enter' || e.key === ' ') handleSelectActiveLesson(lesson);
                 }}
                 style={{
                   padding: '13px 14px',
@@ -541,7 +662,7 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({ languageMode, onSele
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'space-between',
-                  gap: 10,
+                  gap: 8,
                   cursor: 'pointer'
                 }}
               >
@@ -576,19 +697,40 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({ languageMode, onSele
                   </div>
                 </div>
 
-                {onSelectLesson && (
+                <div style={{ display: 'flex', alignItems: 'center', gap: 4, flexShrink: 0 }}>
                   <button
                     type="button"
                     className="btn btn-ghost btn-sm"
                     onClick={(e) => {
                       e.stopPropagation();
-                      onSelectLesson(lesson.id);
+                      void handleShareEpisode(lesson.id, lesson.title[langKey]);
                     }}
-                    style={{ flexShrink: 0, fontSize: 11.5 }}
+                    title={buildPodcastShareUrl(lesson.id)}
+                    aria-label={`Share ${lesson.title.en}`}
+                    style={{
+                      padding: '6px 8px',
+                      fontSize: 11.5,
+                      color: isJustShared ? 'var(--success)' : 'var(--teal-dark)'
+                    }}
                   >
-                    {isThai ? 'อ่านบท' : 'Read'}
+                    {isJustShared ? <Check size={14} /> : <Share2 size={14} />}
+                    {isJustShared && <span>{isThai ? 'คัดลอกแล้ว' : 'Copied'}</span>}
                   </button>
-                )}
+
+                  {onSelectLesson && (
+                    <button
+                      type="button"
+                      className="btn btn-ghost btn-sm"
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        onSelectLesson(lesson.id);
+                      }}
+                      style={{ flexShrink: 0, fontSize: 11.5, padding: '6px 8px' }}
+                    >
+                      {isThai ? 'อ่านบท' : 'Read'}
+                    </button>
+                  )}
+                </div>
               </div>
             );
           })}

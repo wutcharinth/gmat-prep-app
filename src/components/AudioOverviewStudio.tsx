@@ -8,6 +8,7 @@ import {
   FileText,
   Gauge,
   Headphones,
+  Link2,
   Loader2,
   MessageSquare,
   Mic,
@@ -15,6 +16,7 @@ import {
   Play,
   Radio,
   Send,
+  Share2,
   Sparkles,
   Trash2,
   Upload,
@@ -23,6 +25,7 @@ import {
 import type { Lesson } from '../types/gmat';
 import type { LessonEnrichment } from '../data/lessonDeepContent';
 import { LessonVisual } from './LessonVisual';
+import { buildPodcastShareUrl, shareOrCopyPodcastUrl } from '../utils/sharePodcast';
 import {
   getPlaybackSpeed,
   PLAYBACK_SPEEDS,
@@ -121,6 +124,7 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
   const [asking, setAsking] = useState(false);
   const [copiedSource, setCopiedSource] = useState(false);
   const [copiedTranscript, setCopiedTranscript] = useState(false);
+  const [copiedShareUrl, setCopiedShareUrl] = useState(false);
   const [showVisualStory, setShowVisualStory] = useState(true);
 
   const audioRef = useRef<HTMLAudioElement | null>(null);
@@ -494,7 +498,69 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
                 : isThai ? 'เล่นพอดแคสต์ 2 พิธีกร' : 'Play 2-Host Podcast'}
             </span>
           </button>
+
+          <button
+            type="button"
+            className="podcast-export-btn"
+            style={{ padding: '7px 11px', borderColor: copiedShareUrl ? '#2DD4BF' : undefined, color: copiedShareUrl ? '#5EEAD4' : undefined }}
+            onClick={async () => {
+              await shareOrCopyPodcastUrl(lesson.id, lesson.title[lang], isThai);
+              setCopiedShareUrl(true);
+              window.setTimeout(() => setCopiedShareUrl(false), 2400);
+            }}
+            title={buildPodcastShareUrl(lesson.id)}
+          >
+            {copiedShareUrl ? <Check size={13} color="#2DD4BF" /> : <Share2 size={13} />}
+            <span>{copiedShareUrl ? (isThai ? 'คัดลอกลิงก์แล้ว!' : 'Link Copied!') : (isThai ? 'แชร์ลิงก์ตอนนี้' : 'Share Link')}</span>
+          </button>
         </div>
+      </div>
+
+      {/* Copyable Share URL Pill for this Lesson Episode */}
+      <div
+        style={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
+          gap: 8,
+          flexWrap: 'wrap',
+          padding: '6px 10px',
+          borderRadius: 10,
+          background: 'rgba(255, 255, 255, 0.06)',
+          border: '1px solid rgba(255, 255, 255, 0.14)',
+          fontSize: 11.5
+        }}
+      >
+        <span
+          className="mono"
+          style={{
+            display: 'inline-flex',
+            alignItems: 'center',
+            gap: 6,
+            color: '#CBD5E1',
+            minWidth: 0,
+            overflow: 'hidden',
+            textOverflow: 'ellipsis',
+            whiteSpace: 'nowrap',
+            flex: '1 1 200px'
+          }}
+        >
+          <Link2 size={12} color="#5EEAD4" style={{ flexShrink: 0 }} />
+          <span style={{ overflow: 'hidden', textOverflow: 'ellipsis' }}>{buildPodcastShareUrl(lesson.id)}</span>
+        </span>
+        <button
+          type="button"
+          className="podcast-export-btn"
+          style={{ padding: '3px 8px', fontSize: 11 }}
+          onClick={async () => {
+            await shareOrCopyPodcastUrl(lesson.id, lesson.title[lang], isThai);
+            setCopiedShareUrl(true);
+            window.setTimeout(() => setCopiedShareUrl(false), 2400);
+          }}
+        >
+          {copiedShareUrl ? <Check size={11} color="#2DD4BF" /> : <Copy size={11} />}
+          <span>{copiedShareUrl ? (isThai ? 'คัดลอกแล้ว' : 'Copied') : (isThai ? 'คัดลอก URL' : 'Copy URL')}</span>
+        </button>
       </div>
 
       {error && (

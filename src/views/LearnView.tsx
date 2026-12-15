@@ -53,6 +53,7 @@ interface LearnViewProps {
   studyTrack: StudyTrack;
   completedLessons: string[];
   initialTab?: 'LESSONS' | 'AUDIO' | 'GUIDE' | 'TIPS';
+  initialPodcastId?: string | null;
   onToggleLessonComplete: (lessonId: string) => void;
   onPracticeSubtopic: (section: SectionId, subtopicId: string) => void;
   onOpenMocks?: () => void;
@@ -63,6 +64,7 @@ export const LearnView: React.FC<LearnViewProps> = ({
   studyTrack,
   completedLessons,
   initialTab = 'LESSONS',
+  initialPodcastId = null,
   onToggleLessonComplete,
   onPracticeSubtopic,
   onOpenMocks
@@ -187,6 +189,7 @@ export const LearnView: React.FC<LearnViewProps> = ({
       {learnTab === 'AUDIO' ? (
         <AudioHubView
           languageMode={languageMode}
+          initialPodcastId={initialPodcastId}
           onSelectLesson={(lessonId) => {
             setSelectedId(lessonId);
             setLessonStep(0);
