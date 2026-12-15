@@ -35,6 +35,10 @@ interface DialogueTurn {
   speaker: 'MaleHost' | 'FemaleHost' | string;
   text: string;
   style?: string;
+  startSec?: number;
+  endSec?: number;
+  chapter?: string;
+  keyTakeaway?: string;
 }
 
 type PodcastFormat = 'deep_dive' | 'brief' | 'trap_quiz';
@@ -123,9 +127,18 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
   const uploadInputRef = useRef<HTMLInputElement | null>(null);
   const lang: 'th' | 'en' = isThai ? 'th' : 'en';
 
-  // Compute proportional speaking timestamps for each turn based on character length & audio duration
+  // Use exact NotebookLM timestamps when available, otherwise compute proportional speaking timestamps
   const timedTurns = useMemo(() => {
     if (turns.length === 0) return [];
+    const hasExact = turns.every((t) => typeof t.startSec === 'number');
+    if (hasExact) {
+      const totalDur = duration > 0 ? duration : (turns[turns.length - 1]?.endSec || turns.length * 60);
+      return turns.map((t, idx) => ({
+        ...t,
+        startSec: t.startSec ?? 0,
+        endSec: t.endSec ?? (idx < turns.length - 1 ? (turns[idx + 1].startSec ?? totalDur) : totalDur)
+      }));
+    }
     const totalDur = duration > 0 ? duration : turns.length * 10;
     const totalChars = Math.max(1, turns.reduce((acc, t) => acc + Math.max(20, t.text.length), 0));
     let cursor = 0;
@@ -156,7 +169,7 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
     });
   }, []);
 
-  // Check if user already uploaded a NotebookLM audio file for this lesson
+  // Check if user already uploaded a NotebookLM audio file for this lesson + auto-load its synced transcript
   useEffect(() => {
     let active = true;
     if (audioRef.current) audioRef.current.pause();
@@ -177,6 +190,15 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
           setUploadedMeta(hit);
           setAudioUrl(`/api/lesson-audio?lessonId=${encodeURIComponent(lesson.id)}&v=${hit.uploadedAt || 1}`);
           setActiveTrackLabel(`NotebookLM: ${hit.filename || lesson.title.en}`);
+          // Also fetch synced NotebookLM timestamped transcript if available in Cloudflare KV
+          fetch(`/api/lesson-transcript?lessonId=${encodeURIComponent(lesson.id)}`)
+            .then((tr) => (tr.ok ? tr.json() : null))
+            .then((td: { turns?: DialogueTurn[] } | null) => {
+              if (active && td?.turns && td.turns.length > 0) {
+                setTurns(td.turns);
+              }
+            })
+            .catch(() => {});
         } else if (autoLoadCached) {
           // Auto-fetch pre-warmed 2-host episode from KV cache
           void generateEpisode(undefined, false);
@@ -619,23 +641,34 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
           {/* Synchronized Visual Story Beat + Lesson SVG Diagram */}
           {showVisualStory && (() => {
             const pct = duration > 0 ? currentTime / duration : 0;
+            const activeT = timedTurns[activeTurnIdx];
             const beatIndex =
               timedTurns.length > 0
-                ? activeTurnIdx < 2 ? 0 : activeTurnIdx < 4 ? 1 : 2
-                : pct < 0.35 ? 0 : pct < 0.72 ? 1 : 2;
+                ? activeTurnIdx < Math.ceil(timedTurns.length / 3)
+                  ? 0
+                  : activeTurnIdx < Math.ceil((timedTurns.length * 2) / 3)
+                    ? 1
+                    : 2
+                : pct < 0.35
+                  ? 0
+                  : pct < 0.72
+                    ? 1
+                    : 2;
             return (
               <div className="studio-visual-narrative">
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 6 }}>
                   <span className="badge badge-teal" style={{ fontSize: 11 }}>
-                    {beatIndex === 0
-                      ? isThai ? 'ช่วงที่ 1 • แก่นวิธีคิด (Core Intuition)' : 'Beat 1 • Core Intuition'
-                      : beatIndex === 1
-                        ? isThai ? 'ช่วงที่ 2 • ทางลัด & สูตร 705+' : 'Beat 2 • 705+ Formula & Shortcut'
-                        : isThai ? 'ช่วงที่ 3 • กับดักที่คนสอบพลาดบ่อย' : 'Beat 3 • Classic Trap Alert'}
+                    {activeT?.chapter
+                      ? activeT.chapter
+                      : beatIndex === 0
+                        ? isThai ? 'ช่วงที่ 1 • แก่นวิธีคิด (Core Intuition)' : 'Beat 1 • Core Intuition'
+                        : beatIndex === 1
+                          ? isThai ? 'ช่วงที่ 2 • ทางลัด & สูตร 705+' : 'Beat 2 • 705+ Formula & Shortcut'
+                          : isThai ? 'ช่วงที่ 3 • กับดักที่คนสอบพลาดบ่อย' : 'Beat 3 • Classic Trap Alert'}
                   </span>
                   <span className="mono" style={{ fontSize: 11, fontWeight: 700, color: 'var(--teal-dark)' }}>
                     {timedTurns.length > 0
-                      ? `${activeTurnIdx + 1} / ${timedTurns.length} • ${fmtTime(timedTurns[activeTurnIdx]?.startSec || 0)}`
+                      ? `${activeTurnIdx + 1} / ${timedTurns.length} • ${fmtTime(activeT?.startSec || 0)}`
                       : `${fmtTime(currentTime)} / ${fmtTime(duration)}`}
                   </span>
                 </div>
@@ -653,67 +686,74 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
                     lineHeight: 1.48
                   }}
                 >
-                  {beatIndex === 0
-                    ? enrichment?.intuition?.[lang] || lesson.summary[lang]
-                    : beatIndex === 1
-                      ? (lesson.keyRules[0]?.[lang] || lesson.formulas?.join(' • ') || lesson.summary[lang])
-                      : (isThai ? `กับดักต้องระวัง: ${lesson.thaiTrapCallout.th}` : `Trap Watch: ${lesson.thaiTrapCallout.en}`)}
+                  {activeT?.keyTakeaway
+                    ? activeT.keyTakeaway
+                    : beatIndex === 0
+                      ? enrichment?.intuition?.[lang] || lesson.summary[lang]
+                      : beatIndex === 1
+                        ? (lesson.keyRules[0]?.[lang] || lesson.formulas?.join(' • ') || lesson.summary[lang])
+                        : (isThai ? `กับดักต้องระวัง: ${lesson.thaiTrapCallout.th}` : `Trap Watch: ${lesson.thaiTrapCallout.en}`)}
                 </div>
               </div>
             );
           })()}
 
           {/* Click-to-Seek Timestamped Transcript */}
-          <div className="podcast-transcript">
-            {timedTurns.map((turn, idx) => {
-              const isMale = turn.speaker === 'MaleHost' || turn.speaker === 'CoachOui';
-              const isActive = idx === activeTurnIdx && (playing || currentTime > 0);
-              return (
-                <button
-                  key={idx}
-                  type="button"
-                  className={`podcast-turn podcast-turn-seek ${isMale ? 'host-oui' : 'host-pim'} ${isActive ? 'active-live' : ''}`}
-                  onClick={() => {
-                    setCurrentTime(turn.startSec);
-                    if (audioRef.current) {
-                      audioRef.current.currentTime = turn.startSec;
-                      audioRef.current.playbackRate = speed;
-                      audioRef.current.play().then(() => setPlaying(true)).catch(() => {});
-                    }
-                  }}
-                >
-                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', width: '100%', gap: 8 }}>
-                    <span className="podcast-speaker-tag">
-                      <Mic size={11} /> {isMale ? 'Male Voice' : 'Female Voice'}
-                      {isActive && playing && (
-                        <span className="eq-bars" aria-hidden="true">
-                          <i />
-                          <i />
-                          <i />
-                        </span>
-                      )}
-                    </span>
-                    <span
-                      className="mono"
-                      style={{
-                        fontSize: 10.5,
-                        fontWeight: 700,
-                        padding: '1px 6px',
-                        borderRadius: 6,
-                        background: isActive ? '#2DD4BF' : 'rgba(255,255,255,0.1)',
-                        color: isActive ? '#05262B' : '#CBD5E1'
-                      }}
-                    >
-                      {fmtTime(turn.startSec)}
-                    </span>
-                  </div>
-                  <p style={{ fontSize: 13.4, lineHeight: 1.56, color: '#F1F5F9', marginTop: 4 }}>
-                    {turn.text}
-                  </p>
-                </button>
-              );
-            })}
-          </div>
+          {timedTurns.length > 0 && (
+            <div className="podcast-transcript">
+              {timedTurns.map((turn, idx) => {
+                const isMale = turn.speaker === 'MaleHost' || turn.speaker === 'CoachOui';
+                const isActive = idx === activeTurnIdx && (playing || currentTime > 0);
+                return (
+                  <button
+                    key={idx}
+                    type="button"
+                    className={`podcast-turn podcast-turn-seek ${isMale ? 'host-oui' : 'host-pim'} ${isActive ? 'active-live' : ''}`}
+                    onClick={() => {
+                      setCurrentTime(turn.startSec);
+                      if (audioRef.current) {
+                        audioRef.current.currentTime = turn.startSec;
+                        audioRef.current.playbackRate = speed;
+                        audioRef.current.play().then(() => setPlaying(true)).catch(() => {});
+                      }
+                    }}
+                  >
+                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', width: '100%', gap: 8 }}>
+                      <span className="podcast-speaker-tag">
+                        <Mic size={11} /> {isMale ? 'Male Voice' : 'Female Voice'}
+                        {turn.chapter && (
+                          <span style={{ opacity: 0.85, fontWeight: 600, textTransform: 'none' }}>• {turn.chapter}</span>
+                        )}
+                        {isActive && playing && (
+                          <span className="eq-bars" aria-hidden="true">
+                            <i />
+                            <i />
+                            <i />
+                          </span>
+                        )}
+                      </span>
+                      <span
+                        className="mono"
+                        style={{
+                          fontSize: 10.5,
+                          fontWeight: 700,
+                          padding: '1px 6px',
+                          borderRadius: 6,
+                          background: isActive ? '#2DD4BF' : 'rgba(255,255,255,0.1)',
+                          color: isActive ? '#05262B' : '#CBD5E1'
+                        }}
+                      >
+                        {fmtTime(turn.startSec)}
+                      </span>
+                    </div>
+                    <p style={{ fontSize: 13.4, lineHeight: 1.56, color: '#F1F5F9', marginTop: 4 }}>
+                      {turn.text}
+                    </p>
+                  </button>
+                );
+              })}
+            </div>
+          )}
         </div>
       )}
 
