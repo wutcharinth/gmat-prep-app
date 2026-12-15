@@ -907,7 +907,18 @@ button.card:hover, .choice-item:hover {
   }
   .topbar {
     padding: 0 12px;
-    height: 58px;
+    height: 56px;
+    flex-wrap: nowrap;
+  }
+  .topbar-left .badge {
+    display: none !important;
+  }
+  .topbar-controls {
+    flex-wrap: nowrap;
+    gap: 6px;
+  }
+  .mobile-brand span {
+    display: none;
   }
   .lang-opt {
     padding: 4px 7px;
