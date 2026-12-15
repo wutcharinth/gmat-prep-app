@@ -138,8 +138,23 @@ async function sha256Hex(input: string): Promise<string> {
     .slice(0, 28);
 }
 
-export const onRequestPost = async (context: { request: Request; env: Env }) => {
+export const onRequestPost = async (context: {
+  request: Request;
+  env: Env;
+  waitUntil?: (p: Promise<unknown>) => void;
+}) => {
   const { request, env } = context;
+  const cachePut = (key: string, data: ArrayBuffer | Uint8Array, contentType: string, provider: string) => {
+    if (!env.GMAT_SYNC) return;
+    const len = data.byteLength;
+    if (len <= 200 || len >= 10 * 1024 * 1024) return;
+    const p = env.GMAT_SYNC
+      .put(key, data, { expirationTtl: 60 * 60 * 24 * 30, metadata: { contentType, provider } })
+      .catch(() => {});
+    if (typeof context.waitUntil === 'function') {
+      context.waitUntil(p);
+    }
+  };
 
   let body: { text?: string; voiceProfile?: string; voiceId?: string; lang?: string };
   try {
@@ -218,11 +233,7 @@ export const onRequestPost = async (context: { request: Request; env: Env }) => 
       if (v4Resp.ok) {
         const bytes = await v4Resp.arrayBuffer();
         const provider = `elevenlabs-v4:${chosen.label}`;
-        if (env.GMAT_SYNC && bytes.byteLength > 200 && bytes.byteLength < 10 * 1024 * 1024) {
-          env.GMAT_SYNC
-            .put(cacheKey, bytes, { expirationTtl: 60 * 60 * 24 * 30, metadata: { contentType: 'audio/mpeg', provider } })
-            .catch(() => {});
-        }
+        cachePut(cacheKey, bytes, 'audio/mpeg', provider);
         return new Response(bytes, {
           status: 200,
           headers: {
@@ -266,11 +277,7 @@ export const onRequestPost = async (context: { request: Request; env: Env }) => 
       if (v3Resp.ok) {
         const bytes = await v3Resp.arrayBuffer();
         const provider = `elevenlabs-v3:${chosen.label}`;
-        if (env.GMAT_SYNC && bytes.byteLength > 200 && bytes.byteLength < 10 * 1024 * 1024) {
-          env.GMAT_SYNC
-            .put(cacheKey, bytes, { expirationTtl: 60 * 60 * 24 * 30, metadata: { contentType: 'audio/mpeg', provider } })
-            .catch(() => {});
-        }
+        cachePut(cacheKey, bytes, 'audio/mpeg', provider);
         return new Response(bytes, {
           status: 200,
           headers: {
@@ -331,11 +338,7 @@ export const onRequestPost = async (context: { request: Request; env: Env }) => 
             const audioBytes = base64ToUint8Array(inline.data);
             const mimeType = inline.mimeType || 'audio/wav';
             const provider = `${model}:${chosen.label}`;
-            if (env.GMAT_SYNC && audioBytes.byteLength > 200 && audioBytes.byteLength < 10 * 1024 * 1024) {
-              env.GMAT_SYNC
-                .put(cacheKey, audioBytes, { expirationTtl: 60 * 60 * 24 * 30, metadata: { contentType: mimeType, provider } })
-                .catch(() => {});
-            }
+            cachePut(cacheKey, audioBytes, mimeType, provider);
             return new Response(audioBytes, {
               status: 200,
               headers: {
