@@ -18,6 +18,7 @@ interface HomeViewProps {
   state: UserState;
   onNavigate: (tab: NavTab) => void;
   onOpenExamGuide: () => void;
+  onReplayOnboarding?: () => void;
   onSelectTrack: (track: StudyTrack) => void;
   onUpdateTargetScore: (score: number) => void;
 }
@@ -26,6 +27,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
   state,
   onNavigate,
   onOpenExamGuide,
+  onReplayOnboarding,
   onSelectTrack,
   onUpdateTargetScore
 }) => {
@@ -250,6 +252,11 @@ export const HomeView: React.FC<HomeViewProps> = ({
             <button type="button" className="btn btn-secondary btn-sm" onClick={() => onNavigate('mocks')}>
               <Timer size={14} /> {isThai ? 'สอบจำลอง CAT' : 'CAT Mock'}
             </button>
+            {onReplayOnboarding && (
+              <button type="button" className="btn btn-ghost btn-sm" onClick={onReplayOnboarding}>
+                ✨ {isThai ? 'ดูแนะนำแอป' : 'Replay Tour'}
+              </button>
+            )}
           </div>
         </div>
       </div>

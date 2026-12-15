@@ -198,4 +198,5 @@ export interface UserState {
   tutorHistory: TutorMessage[];
   syncCode: string;
   lastSyncedAt?: number;
+  hasCompletedOnboarding?: boolean;
 }

@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Layout } from './components/Layout';
+import { OnboardingModal } from './components/OnboardingModal';
 import { HomeView } from './views/HomeView';
 import { LearnView } from './views/LearnView';
 import { PracticeView } from './views/PracticeView';
@@ -23,6 +24,7 @@ export function App() {
   const [practiceSection, setPracticeSection] = useState<'ALL' | SectionId>('ALL');
   const [syncStatus, setSyncStatus] = useState<'idle' | 'syncing' | 'synced'>('idle');
   const [syncModalOpen, setSyncModalOpen] = useState(false);
+  const [showOnboarding, setShowOnboarding] = useState<boolean>(() => !loadUserState().hasCompletedOnboarding);
   const [importCode, setImportCode] = useState('');
 
   useEffect(() => {
@@ -85,6 +87,7 @@ export function App() {
             setLearnInitialTab('GUIDE');
             setActiveTab('learn');
           }}
+          onReplayOnboarding={() => setShowOnboarding(true)}
           onSelectTrack={(track) => setState((prev) => ({ ...prev, studyTrack: track }))}
           onUpdateTargetScore={(score) => setState((prev) => ({ ...prev, targetScore: score }))}
         />
@@ -258,6 +261,27 @@ export function App() {
           </div>
         </div>
       )}
+
+      <OnboardingModal
+        open={showOnboarding}
+        initialTargetScore={state.targetScore}
+        initialLanguageMode={state.languageMode}
+        initialStudyTrack={state.studyTrack}
+        onComplete={({ targetScore, languageMode, studyTrack }) => {
+          setState((prev) => ({
+            ...prev,
+            targetScore,
+            languageMode,
+            studyTrack,
+            hasCompletedOnboarding: true
+          }));
+          setShowOnboarding(false);
+        }}
+        onSkip={() => {
+          setState((prev) => ({ ...prev, hasCompletedOnboarding: true }));
+          setShowOnboarding(false);
+        }}
+      />
     </Layout>
   );
 }
