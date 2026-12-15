@@ -11,17 +11,19 @@ interface StudyOwlMascotProps {
 }
 
 const BOOP_QUOTES_TH = [
-  'ลุยทีละบท เดี๋ยว 705+ ก็มา!',
-  'เช็ก 0 กับ 1 ก่อนตอบเสมอนะ!',
-  'อย่าลืม: Always NO ใน DS = เพียงพอ!',
-  'ปักธงไว้ก่อน ห้ามจมเกิน 3 นาที!'
+  'ค่อยๆ เก็บทีละบท ทำสม่ำเสมอทุกวัน คะแนน 705+ อยู่ไม่ไกล!',
+  'เจอโจทย์เลข อย่าลืมลองแทนค่า 0, 1 หรือเลขติดลบเช็กดูด้วยนะ',
+  'ข้อ Data Sufficiency ถ้าพิสูจน์ได้ว่า "ไม่ใช่แน่นอน" ก็ถือว่าตอบได้แล้ว!',
+  'ข้อไหนติดเกิน 2 นาที ให้เดาแล้วปักธงไว้ก่อน ค่อยกลับมาแก้ทีหลังนะ',
+  'กลับมาทบทวนข้อที่เคยตอบผิด ช่วยดันคะแนนขึ้นไวกว่าทำโจทย์ใหม่อย่างเดียว!'
 ];
 
 const BOOP_QUOTES_EN = [
-  'One topic at a time → 705+!',
-  'Watch 0 & 1 traps on Quant!',
-  'Remember: Always NO = Sufficient in DS!',
-  'Hard 3-min cap—bookmark & move on!'
+  'Steady daily practice gets you to 705+!',
+  'Always test 0, 1, fractions, and negatives on Quant!',
+  'In Data Sufficiency, a definite NO is still sufficient!',
+  'Stuck past 2 minutes? Guess, flag it, and move on!',
+  'Reviewing missed questions raises scores fastest!'
 ];
 
 export const StudyOwlMascot: React.FC<StudyOwlMascotProps> = ({
@@ -55,21 +57,21 @@ export const StudyOwlMascot: React.FC<StudyOwlMascotProps> = ({
       const spaceLeft = center - sidebarRight;
       const spaceRight = window.innerWidth - center;
 
-      if (spaceLeft < 155) {
+      if (spaceLeft < 170) {
         setAlign('left');
-      } else if (spaceRight < 155) {
+      } else if (spaceRight < 170) {
         setAlign('right');
       } else {
         setAlign('center');
       }
 
-      setPlaceBelow(rect.top - topbarBottom < 46);
+      setPlaceBelow(rect.top - topbarBottom < 68);
     }
 
     setBoopCount((c) => c + 1);
     setShowBubble(true);
     if (hideTimerRef.current) window.clearTimeout(hideTimerRef.current);
-    hideTimerRef.current = window.setTimeout(() => setShowBubble(false), 2600);
+    hideTimerRef.current = window.setTimeout(() => setShowBubble(false), 4200);
   };
 
   const quotes = isThai ? BOOP_QUOTES_TH : BOOP_QUOTES_EN;

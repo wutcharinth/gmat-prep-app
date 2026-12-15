@@ -2,10 +2,12 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import {
   Check,
   CheckCircle2,
+  CheckSquare,
   ChevronDown,
   ChevronLeft,
   ChevronRight,
   Download,
+  Eye,
   Film,
   Gauge,
   HelpCircle,
@@ -18,11 +20,13 @@ import {
   Share2,
   Shuffle,
   Sparkles,
+  Square,
   Upload,
   X,
   XCircle
 } from 'lucide-react';
 import type { LanguageMode } from '../types/gmat';
+import { MathText } from './MathText';
 import {
   getPlaybackSpeed,
   PLAYBACK_SPEEDS,
@@ -44,10 +48,17 @@ interface StudioItemMeta {
   uploadedAt: number;
 }
 
+type QuizKind = 'multiple_choice' | 'multiple_select' | 'fill_in_the_blank' | 'short_answer';
+
 interface NormalizedQuizQuestion {
+  kind: QuizKind;
   question: string;
   hint?: string;
   options: { text: string; isCorrect: boolean; rationale?: string }[];
+  bestAnswer?: string;
+  acceptableAnswers?: string[];
+  modelAnswer?: string;
+  rationale?: string;
 }
 
 interface NormalizedFlashcard {
@@ -93,8 +104,10 @@ function normalizeQuizPayload(raw: unknown): NormalizedQuizQuestion[] {
       const q = entry as Record<string, unknown>;
       const questionText = String(q.question || q.prompt || q.stem || '').trim();
       if (!questionText) return null;
+      const rawType = String(q.type || '').toLowerCase();
+      const hint = q.hint ? String(q.hint) : undefined;
 
-      // Format A: NotebookLM native { answerOptions: [{ text, isCorrect, rationale }] }
+      // Format A: NotebookLM native multiple_choice / multiple_select
       if (Array.isArray(q.answerOptions)) {
         const options = q.answerOptions
           .map((o) => {
@@ -107,11 +120,56 @@ function normalizeQuizPayload(raw: unknown): NormalizedQuizQuestion[] {
           })
           .filter((o) => o.text.length > 0);
         if (options.length >= 2) {
-          return { question: questionText, hint: q.hint ? String(q.hint) : undefined, options };
+          const correctTotal = options.filter((o) => o.isCorrect).length;
+          const kind: QuizKind =
+            rawType === 'multiple_select' || correctTotal > 1 ? 'multiple_select' : 'multiple_choice';
+          return { kind, question: questionText, hint, options };
         }
       }
 
-      // Format B: Generic { options: string[], answer / correctIndex, explanation }
+      // Format B: NotebookLM fill_in_the_blank
+      if (rawType === 'fill_in_the_blank' || typeof q.bestAnswer === 'string') {
+        const bestAnswer = String(q.bestAnswer || '').trim();
+        const acceptableAnswers = Array.isArray(q.acceptableAnswers)
+          ? q.acceptableAnswers.map((a) => String(a).trim()).filter(Boolean)
+          : bestAnswer
+            ? [bestAnswer]
+            : [];
+        if (bestAnswer || acceptableAnswers.length > 0) {
+          return {
+            kind: 'fill_in_the_blank',
+            question: questionText,
+            hint,
+            options: [],
+            bestAnswer: bestAnswer || acceptableAnswers[0],
+            acceptableAnswers,
+            rationale: q.rationale ? String(q.rationale) : undefined
+          };
+        }
+      }
+
+      // Format C: NotebookLM short_answer
+      if (rawType === 'short_answer' || (q.grading && typeof q.grading === 'object')) {
+        const grading = (q.grading || {}) as Record<string, unknown>;
+        const modelAnswer = String(grading.modelAnswer || q.modelAnswer || q.answer || '').trim();
+        const rationale = grading.rationale
+          ? String(grading.rationale)
+          : q.rationale
+            ? String(q.rationale)
+            : undefined;
+        if (modelAnswer || rationale) {
+          return {
+            kind: 'short_answer',
+            question: questionText,
+            hint,
+            options: [],
+            modelAnswer,
+            rationale
+          };
+        }
+      }
+
+      // Format D: Generic { options: string[], answer / correctIndex, explanation }
       if (Array.isArray(q.options)) {
         const correctVal = q.correctIndex ?? q.answerIndex ?? q.answer;
         const explanation = q.explanation ? String(q.explanation) : undefined;
@@ -126,7 +184,7 @@ function normalizeQuizPayload(raw: unknown): NormalizedQuizQuestion[] {
           return { text, isCorrect, rationale: isCorrect ? explanation : undefined };
         });
         if (options.length >= 2) {
-          return { question: questionText, hint: q.hint ? String(q.hint) : undefined, options };
+          return { kind: 'multiple_choice', question: questionText, hint, options };
         }
       }
       return null;
@@ -212,7 +270,7 @@ const MindMapBranch: React.FC<{ node: MindMapNode; depth?: number; expandAll: bo
           open ? <ChevronDown size={14} color={depth === 0 ? '#5EEAD4' : accent} /> : <ChevronRight size={14} color={depth === 0 ? '#5EEAD4' : accent} />
         )}
         <span style={{ width: 7, height: 7, borderRadius: '50%', background: accent, flexShrink: 0 }} />
-        <span>{node.name}</span>
+        <MathText text={node.name} />
       </div>
 
       {hasChildren && open && (
@@ -240,10 +298,15 @@ export const NotebookStudioHub: React.FC<NotebookStudioHubProps> = ({
   // Active selected item per section
   const [activeKey, setActiveKey] = useState<string>('master-overview');
 
-  // Interactive Quiz state
+  // Interactive Quiz state (supports multiple_choice, multiple_select, fill_in_the_blank, short_answer)
   const [quizData, setQuizData] = useState<NormalizedQuizQuestion[]>([]);
   const [quizLoading, setQuizLoading] = useState(false);
   const [quizAnswers, setQuizAnswers] = useState<Record<number, number>>({});
+  const [multiDraft, setMultiDraft] = useState<Record<number, number[]>>({});
+  const [multiSubmitted, setMultiSubmitted] = useState<Record<number, boolean>>({});
+  const [blankDraft, setBlankDraft] = useState<Record<number, string>>({});
+  const [blankSubmitted, setBlankSubmitted] = useState<Record<number, boolean>>({});
+  const [shortGrade, setShortGrade] = useState<Record<number, 'shown' | 'correct' | 'review'>>({});
   const [quizShowHint, setQuizShowHint] = useState<Record<number, boolean>>({});
 
   // Interactive Flashcards state
@@ -308,6 +371,16 @@ export const NotebookStudioHub: React.FC<NotebookStudioHubProps> = ({
   const activeItem =
     currentTypeItems.find((x) => x.key === activeKey) || currentTypeItems[0] || null;
 
+  const resetQuizState = () => {
+    setQuizAnswers({});
+    setMultiDraft({});
+    setMultiSubmitted({});
+    setBlankDraft({});
+    setBlankSubmitted({});
+    setShortGrade({});
+    setQuizShowHint({});
+  };
+
   // Fetch JSON payload when switching Quiz / Flashcards / MindMap item
   useEffect(() => {
     if (!activeItem) {
@@ -322,8 +395,7 @@ export const NotebookStudioHub: React.FC<NotebookStudioHubProps> = ({
 
     if (activeItem.type === 'quiz') {
       setQuizLoading(true);
-      setQuizAnswers({});
-      setQuizShowHint({});
+      resetQuizState();
       fetch(url)
         .then((r) => r.json())
         .then((data) => {
@@ -425,13 +497,37 @@ export const NotebookStudioHub: React.FC<NotebookStudioHubProps> = ({
     { id: 'mindmap', labelTh: 'Mind Map', labelEn: 'Mind Map', icon: <Network size={14} />, count: itemsByType.mindmap.length }
   ];
 
+  const isBlankCorrect = (q: NormalizedQuizQuestion, rawInput: string): boolean => {
+    const norm = rawInput.trim().toLowerCase().replace(/[%\s]+/g, '');
+    if (!norm) return false;
+    const allowed = (q.acceptableAnswers && q.acceptableAnswers.length > 0 ? q.acceptableAnswers : [q.bestAnswer || '']).map(
+      (a) => a.trim().toLowerCase().replace(/[%\s]+/g, '')
+    );
+    return allowed.includes(norm);
+  };
+
   const quizCorrectCount = useMemo(() => {
     return quizData.reduce((acc, q, idx) => {
-      const picked = quizAnswers[idx];
-      if (picked !== undefined && q.options[picked]?.isCorrect) return acc + 1;
+      if (q.kind === 'multiple_choice') {
+        const picked = quizAnswers[idx];
+        return picked !== undefined && q.options[picked]?.isCorrect ? acc + 1 : acc;
+      }
+      if (q.kind === 'multiple_select') {
+        if (!multiSubmitted[idx]) return acc;
+        const selected = new Set(multiDraft[idx] || []);
+        const exact = q.options.every((o, oIdx) => o.isCorrect === selected.has(oIdx));
+        return exact ? acc + 1 : acc;
+      }
+      if (q.kind === 'fill_in_the_blank') {
+        if (!blankSubmitted[idx]) return acc;
+        return isBlankCorrect(q, blankDraft[idx] || '') ? acc + 1 : acc;
+      }
+      if (q.kind === 'short_answer') {
+        return shortGrade[idx] === 'correct' ? acc + 1 : acc;
+      }
       return acc;
     }, 0);
-  }, [quizData, quizAnswers]);
+  }, [quizData, quizAnswers, multiDraft, multiSubmitted, blankDraft, blankSubmitted, shortGrade]);
 
   const acceptForSection =
     section === 'video'
@@ -512,10 +608,11 @@ export const NotebookStudioHub: React.FC<NotebookStudioHubProps> = ({
                 className="mono"
                 style={{
                   fontSize: 10.5,
+                  fontWeight: 700,
                   padding: '1px 6px',
                   borderRadius: 99,
-                  background: section === t.id ? 'rgba(255,255,255,0.2)' : 'var(--surface-2)',
-                  color: section === t.id ? '#FFFFFF' : 'var(--teal-dark)'
+                  background: section === t.id ? 'var(--teal-soft)' : 'var(--surface-2)',
+                  color: 'var(--teal-dark)'
                 }}
               >
                 {t.count}
@@ -678,9 +775,9 @@ export const NotebookStudioHub: React.FC<NotebookStudioHubProps> = ({
                 <span className={`badge ${flipped ? 'badge-teal' : 'badge-blue'}`}>
                   {flipped ? (isThai ? 'คำตอบ / เฉลย (แตะเพื่อพลิกกลับ)' : 'ANSWER (Tap to flip)') : (isThai ? 'คำถาม / แนวคิด (แตะเพื่อดูเฉลย)' : 'QUESTION (Tap to reveal)')}
                 </span>
-                <p style={{ fontSize: 16.5, fontWeight: flipped ? 600 : 700, lineHeight: 1.6, maxWidth: 680 }}>
-                  {flipped ? cards[cardIndex].back : cards[cardIndex].front}
-                </p>
+                <div style={{ fontSize: 17, fontWeight: flipped ? 600 : 700, lineHeight: 1.7, maxWidth: 680 }}>
+                  <MathText text={flipped ? cards[cardIndex].back : cards[cardIndex].front} />
+                </div>
               </button>
 
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>
@@ -742,28 +839,39 @@ export const NotebookStudioHub: React.FC<NotebookStudioHubProps> = ({
                     {isThai ? 'คะแนน' : 'Score'}: {quizCorrectCount} / {quizData.length}
                   </span>
                 </div>
-                <button
-                  type="button"
-                  className="btn btn-ghost btn-sm"
-                  onClick={() => {
-                    setQuizAnswers({});
-                    setQuizShowHint({});
-                  }}
-                >
+                <button type="button" className="btn btn-ghost btn-sm" onClick={resetQuizState}>
                   <RotateCcw size={13} /> {isThai ? 'ทำใหม่' : 'Reset'}
                 </button>
               </div>
 
               {quizData.map((q, qIdx) => {
-                const picked = quizAnswers[qIdx];
-                const answered = picked !== undefined;
+                const kindLabel =
+                  q.kind === 'multiple_select'
+                    ? isThai
+                      ? 'เลือกได้หลายข้อ'
+                      : 'Select all that apply'
+                    : q.kind === 'fill_in_the_blank'
+                      ? isThai
+                        ? 'เติมคำตอบ'
+                        : 'Fill in the blank'
+                      : q.kind === 'short_answer'
+                        ? isThai
+                          ? 'คำตอบสั้น'
+                          : 'Short answer'
+                        : null;
+
                 return (
                   <div key={qIdx} className="card" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
                     <div style={{ display: 'flex', justifyContent: 'space-between', gap: 8, alignItems: 'flex-start' }}>
-                      <strong style={{ fontSize: 14.8, lineHeight: 1.5 }}>
+                      <div style={{ fontSize: 14.8, fontWeight: 700, lineHeight: 1.6 }}>
                         <span className="mono" style={{ color: 'var(--teal)', marginRight: 6 }}>Q{qIdx + 1}.</span>
-                        {q.question}
-                      </strong>
+                        {kindLabel && (
+                          <span className="badge badge-blue" style={{ marginRight: 7, fontSize: 10.5, verticalAlign: 'middle' }}>
+                            {kindLabel}
+                          </span>
+                        )}
+                        <MathText text={q.question} />
+                      </div>
                       {q.hint && (
                         <button
                           type="button"
@@ -777,54 +885,258 @@ export const NotebookStudioHub: React.FC<NotebookStudioHubProps> = ({
                     </div>
 
                     {q.hint && quizShowHint[qIdx] && (
-                      <div style={{ padding: '8px 11px', borderRadius: 10, background: 'var(--amber-soft)', color: 'var(--amber-ink)', fontSize: 12.6 }}>
-                        {q.hint}
+                      <div style={{ padding: '8px 11px', borderRadius: 10, background: 'var(--amber-soft)', color: 'var(--amber-ink)', fontSize: 12.6, lineHeight: 1.55 }}>
+                        <MathText text={q.hint} />
                       </div>
                     )}
 
-                    <div style={{ display: 'flex', flexDirection: 'column', gap: 7 }}>
-                      {q.options.map((opt, oIdx) => {
-                        const isPicked = picked === oIdx;
-                        const showRight = answered && opt.isCorrect;
-                        const showWrong = answered && isPicked && !opt.isCorrect;
-                        return (
-                          <button
-                            key={oIdx}
-                            type="button"
-                            onClick={() => setQuizAnswers((prev) => ({ ...prev, [qIdx]: oIdx }))}
-                            style={{
-                              width: '100%',
-                              textAlign: 'left',
-                              padding: '10px 12px',
-                              borderRadius: 12,
-                              border: `1.5px solid ${showRight ? 'var(--success)' : showWrong ? 'var(--danger)' : isPicked ? 'var(--teal)' : 'var(--border)'}`,
-                              background: showRight ? 'var(--success-soft)' : showWrong ? 'var(--danger-soft)' : 'var(--surface-2)',
-                              display: 'flex',
-                              flexDirection: 'column',
-                              gap: 4
-                            }}
-                          >
-                            <div style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: 13.8, fontWeight: 600 }}>
-                              {showRight ? (
-                                <CheckCircle2 size={15} color="var(--success)" style={{ flexShrink: 0 }} />
-                              ) : showWrong ? (
-                                <XCircle size={15} color="var(--danger)" style={{ flexShrink: 0 }} />
-                              ) : (
-                                <span className="mono" style={{ fontSize: 12, color: 'var(--muted)' }}>
-                                  {String.fromCharCode(65 + oIdx)}.
-                                </span>
-                              )}
-                              <span>{opt.text}</span>
+                    {/* Multiple Choice */}
+                    {q.kind === 'multiple_choice' && (() => {
+                      const picked = quizAnswers[qIdx];
+                      const answered = picked !== undefined;
+                      return (
+                        <div style={{ display: 'flex', flexDirection: 'column', gap: 7 }}>
+                          {q.options.map((opt, oIdx) => {
+                            const isPicked = picked === oIdx;
+                            const showRight = answered && opt.isCorrect;
+                            const showWrong = answered && isPicked && !opt.isCorrect;
+                            return (
+                              <button
+                                key={oIdx}
+                                type="button"
+                                onClick={() => setQuizAnswers((prev) => ({ ...prev, [qIdx]: oIdx }))}
+                                style={{
+                                  width: '100%',
+                                  textAlign: 'left',
+                                  padding: '10px 12px',
+                                  borderRadius: 12,
+                                  border: `1.5px solid ${showRight ? 'var(--success)' : showWrong ? 'var(--danger)' : isPicked ? 'var(--teal)' : 'var(--border)'}`,
+                                  background: showRight ? 'var(--success-soft)' : showWrong ? 'var(--danger-soft)' : 'var(--surface-2)',
+                                  display: 'flex',
+                                  flexDirection: 'column',
+                                  gap: 4
+                                }}
+                              >
+                                <div style={{ display: 'flex', alignItems: 'flex-start', gap: 8, fontSize: 13.8, fontWeight: 600, lineHeight: 1.55 }}>
+                                  {showRight ? (
+                                    <CheckCircle2 size={15} color="var(--success)" style={{ flexShrink: 0, marginTop: 3 }} />
+                                  ) : showWrong ? (
+                                    <XCircle size={15} color="var(--danger)" style={{ flexShrink: 0, marginTop: 3 }} />
+                                  ) : (
+                                    <span className="mono" style={{ fontSize: 12, color: 'var(--muted)', marginTop: 2 }}>
+                                      {String.fromCharCode(65 + oIdx)}.
+                                    </span>
+                                  )}
+                                  <MathText text={opt.text} />
+                                </div>
+                                {answered && (isPicked || opt.isCorrect) && opt.rationale && (
+                                  <div style={{ fontSize: 12.4, color: 'var(--ink-2)', lineHeight: 1.55, paddingLeft: 23 }}>
+                                    <MathText text={opt.rationale} />
+                                  </div>
+                                )}
+                              </button>
+                            );
+                          })}
+                        </div>
+                      );
+                    })()}
+
+                    {/* Multiple Select */}
+                    {q.kind === 'multiple_select' && (() => {
+                      const pickedList = multiDraft[qIdx] || [];
+                      const submitted = Boolean(multiSubmitted[qIdx]);
+                      const toggleIdx = (oIdx: number) => {
+                        if (submitted) return;
+                        setMultiDraft((prev) => {
+                          const cur = prev[qIdx] || [];
+                          const next = cur.includes(oIdx) ? cur.filter((x) => x !== oIdx) : [...cur, oIdx];
+                          return { ...prev, [qIdx]: next };
+                        });
+                      };
+                      return (
+                        <div style={{ display: 'flex', flexDirection: 'column', gap: 7 }}>
+                          {q.options.map((opt, oIdx) => {
+                            const isPicked = pickedList.includes(oIdx);
+                            const showRight = submitted && opt.isCorrect;
+                            const showWrong = submitted && isPicked && !opt.isCorrect;
+                            return (
+                              <button
+                                key={oIdx}
+                                type="button"
+                                onClick={() => toggleIdx(oIdx)}
+                                style={{
+                                  width: '100%',
+                                  textAlign: 'left',
+                                  padding: '10px 12px',
+                                  borderRadius: 12,
+                                  border: `1.5px solid ${showRight ? 'var(--success)' : showWrong ? 'var(--danger)' : isPicked ? 'var(--teal)' : 'var(--border)'}`,
+                                  background: showRight ? 'var(--success-soft)' : showWrong ? 'var(--danger-soft)' : isPicked ? 'rgba(13,148,136,0.06)' : 'var(--surface-2)',
+                                  display: 'flex',
+                                  flexDirection: 'column',
+                                  gap: 4
+                                }}
+                              >
+                                <div style={{ display: 'flex', alignItems: 'flex-start', gap: 8, fontSize: 13.8, fontWeight: 600, lineHeight: 1.55 }}>
+                                  {showRight ? (
+                                    <CheckCircle2 size={15} color="var(--success)" style={{ flexShrink: 0, marginTop: 3 }} />
+                                  ) : showWrong ? (
+                                    <XCircle size={15} color="var(--danger)" style={{ flexShrink: 0, marginTop: 3 }} />
+                                  ) : isPicked ? (
+                                    <CheckSquare size={15} color="var(--teal)" style={{ flexShrink: 0, marginTop: 3 }} />
+                                  ) : (
+                                    <Square size={15} color="var(--muted)" style={{ flexShrink: 0, marginTop: 3 }} />
+                                  )}
+                                  <MathText text={opt.text} />
+                                </div>
+                                {submitted && (isPicked || opt.isCorrect) && opt.rationale && (
+                                  <div style={{ fontSize: 12.4, color: 'var(--ink-2)', lineHeight: 1.55, paddingLeft: 23 }}>
+                                    <MathText text={opt.rationale} />
+                                  </div>
+                                )}
+                              </button>
+                            );
+                          })}
+                          {!submitted && (
+                            <div style={{ display: 'flex', justifyContent: 'flex-end', marginTop: 2 }}>
+                              <button
+                                type="button"
+                                className="btn btn-primary btn-sm"
+                                disabled={pickedList.length === 0}
+                                onClick={() => setMultiSubmitted((prev) => ({ ...prev, [qIdx]: true }))}
+                              >
+                                {isThai ? 'ตรวจคำตอบ' : 'Check Answer'}
+                              </button>
                             </div>
-                            {answered && (isPicked || opt.isCorrect) && opt.rationale && (
-                              <span style={{ fontSize: 12.4, color: 'var(--ink-2)', lineHeight: 1.5, paddingLeft: 23 }}>
-                                {opt.rationale}
-                              </span>
+                          )}
+                        </div>
+                      );
+                    })()}
+
+                    {/* Fill in the Blank */}
+                    {q.kind === 'fill_in_the_blank' && (() => {
+                      const val = blankDraft[qIdx] || '';
+                      const submitted = Boolean(blankSubmitted[qIdx]);
+                      const correct = submitted && isBlankCorrect(q, val);
+                      return (
+                        <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
+                          <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+                            <input
+                              type="text"
+                              className="input"
+                              value={val}
+                              disabled={submitted}
+                              placeholder={isThai ? 'พิมพ์คำตอบของคุณที่นี่...' : 'Type your answer...'}
+                              onChange={(e) => setBlankDraft((prev) => ({ ...prev, [qIdx]: e.target.value }))}
+                              onKeyDown={(e) => {
+                                if (e.key === 'Enter' && val.trim() && !submitted) {
+                                  setBlankSubmitted((prev) => ({ ...prev, [qIdx]: true }));
+                                }
+                              }}
+                              style={{ flex: 1, minWidth: 180 }}
+                            />
+                            {!submitted && (
+                              <button
+                                type="button"
+                                className="btn btn-primary btn-sm"
+                                disabled={!val.trim()}
+                                onClick={() => setBlankSubmitted((prev) => ({ ...prev, [qIdx]: true }))}
+                              >
+                                {isThai ? 'ตรวจคำตอบ' : 'Check'}
+                              </button>
                             )}
-                          </button>
-                        );
-                      })}
-                    </div>
+                          </div>
+                          {submitted && (
+                            <div
+                              style={{
+                                padding: '10px 12px',
+                                borderRadius: 12,
+                                border: `1.5px solid ${correct ? 'var(--success)' : 'var(--danger)'}`,
+                                background: correct ? 'var(--success-soft)' : 'var(--danger-soft)',
+                                fontSize: 13,
+                                lineHeight: 1.55,
+                                display: 'flex',
+                                flexDirection: 'column',
+                                gap: 4
+                              }}
+                            >
+                              <strong style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}>
+                                {correct ? <CheckCircle2 size={15} color="var(--success)" /> : <XCircle size={15} color="var(--danger)" />}
+                                <span>
+                                  {isThai ? 'คำตอบที่ถูกต้อง:' : 'Correct answer:'}{' '}
+                                  <MathText text={q.bestAnswer || ''} />
+                                </span>
+                              </strong>
+                              {q.rationale && <MathText text={q.rationale} />}
+                            </div>
+                          )}
+                        </div>
+                      );
+                    })()}
+
+                    {/* Short Answer (Self-Check) */}
+                    {q.kind === 'short_answer' && (() => {
+                      const state = shortGrade[qIdx];
+                      return (
+                        <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
+                          {!state ? (
+                            <div>
+                              <button
+                                type="button"
+                                className="btn btn-secondary btn-sm"
+                                onClick={() => setShortGrade((prev) => ({ ...prev, [qIdx]: 'shown' }))}
+                              >
+                                <Eye size={14} />
+                                <span>{isThai ? 'ดูเฉลยและวิธีคิด' : 'Reveal Model Answer'}</span>
+                              </button>
+                            </div>
+                          ) : (
+                            <div
+                              style={{
+                                padding: '12px 14px',
+                                borderRadius: 12,
+                                background: 'var(--surface-2)',
+                                border: `1.5px solid ${state === 'correct' ? 'var(--success)' : state === 'review' ? 'var(--amber)' : 'var(--teal)'}`,
+                                display: 'flex',
+                                flexDirection: 'column',
+                                gap: 8,
+                                fontSize: 13.2,
+                                lineHeight: 1.6
+                              }}
+                            >
+                              {q.modelAnswer && (
+                                <div>
+                                  <strong style={{ color: 'var(--teal-dark)', display: 'block', marginBottom: 2 }}>
+                                    {isThai ? 'แนวคำตอบที่ถูกต้อง' : 'Model Answer'}
+                                  </strong>
+                                  <MathText text={q.modelAnswer} />
+                                </div>
+                              )}
+                              {q.rationale && (
+                                <div style={{ color: 'var(--ink-2)', fontSize: 12.6 }}>
+                                  <MathText text={q.rationale} />
+                                </div>
+                              )}
+                              <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', marginTop: 2 }}>
+                                <button
+                                  type="button"
+                                  className={`btn btn-sm ${state === 'correct' ? 'btn-primary' : 'btn-secondary'}`}
+                                  onClick={() => setShortGrade((prev) => ({ ...prev, [qIdx]: 'correct' }))}
+                                >
+                                  <CheckCircle2 size={13} /> {isThai ? 'คิดได้ตรงเฉลย' : 'Got it right'}
+                                </button>
+                                <button
+                                  type="button"
+                                  className={`btn btn-sm ${state === 'review' ? 'btn-primary' : 'btn-ghost'}`}
+                                  onClick={() => setShortGrade((prev) => ({ ...prev, [qIdx]: 'review' }))}
+                                >
+                                  {isThai ? 'เก็บไว้ทบทวนเพิ่ม' : 'Need review'}
+                                </button>
+                              </div>
+                            </div>
+                          )}
+                        </div>
+                      );
+                    })()}
                   </div>
                 );
               })}

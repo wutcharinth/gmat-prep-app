@@ -185,8 +185,8 @@ export const HomeView: React.FC<HomeViewProps> = ({
             </h1>
             <p className="page-sub">
               {isThai
-                ? 'แตะที่นกฮูกเพื่อดูทิปส์ลับ! สะสมโมเมนตัมทุกวันด้วยบทเรียนแบบภาพ โจทย์ปรับระดับ และ CAT Mocks'
-                : 'Tap the Study Owl for a 705+ tip! Build daily momentum with visual lessons, drills & CAT mocks.'}
+                ? 'กดที่นกฮูกเพื่อดูเทคนิคสั้นๆ ได้เลย — เรียนจากภาพประกอบ ฝึกทำโจทย์ และจับเวลาสอบจริงได้ครบในที่เดียว'
+                : 'Tap the Study Owl for quick GMAT tips — visual lessons, adaptive practice, and timed CAT mocks in one place.'}
             </p>
           </div>
         </div>
@@ -315,7 +315,17 @@ export const HomeView: React.FC<HomeViewProps> = ({
                   {total}
                 </span>
                 <span style={{ fontSize: 14, color: '#CBD5E1', fontWeight: 600 }}>
-                  ({percentile}th %ile)
+                  ({percentile}
+                  {percentile % 100 >= 11 && percentile % 100 <= 13
+                    ? 'th'
+                    : percentile % 10 === 1
+                      ? 'st'
+                      : percentile % 10 === 2
+                        ? 'nd'
+                        : percentile % 10 === 3
+                          ? 'rd'
+                          : 'th'}{' '}
+                  percentile)
                 </span>
               </div>
             </div>

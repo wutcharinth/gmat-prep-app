@@ -193,7 +193,17 @@ export const MocksView: React.FC<MocksViewProps> = ({
                 {latest.totalScore}
               </div>
               <div style={{ color: 'var(--muted)', fontWeight: 600 }}>
-                {latest.percentile}th Percentile • {latest.correctCount}/{latest.questionCount} Correct
+                {latest.percentile}
+                {latest.percentile % 100 >= 11 && latest.percentile % 100 <= 13
+                  ? 'th'
+                  : latest.percentile % 10 === 1
+                    ? 'st'
+                    : latest.percentile % 10 === 2
+                      ? 'nd'
+                      : latest.percentile % 10 === 3
+                        ? 'rd'
+                        : 'th'}{' '}
+                Percentile • {latest.correctCount}/{latest.questionCount} Correct
               </div>
               <div className="grid-3">
                 <div className="card"><strong>QR</strong><div className="mono" style={{ fontSize: 22, fontWeight: 800 }}>{latest.qrScore}</div></div>

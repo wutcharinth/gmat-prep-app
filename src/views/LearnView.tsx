@@ -321,6 +321,9 @@ export const LearnView: React.FC<LearnViewProps> = ({
                     onClick={() => {
                       setSelectedId(lesson.id);
                       setLessonStep(0);
+                      if (window.scrollY > 180) {
+                        window.scrollTo({ top: 0, behavior: 'smooth' });
+                      }
                     }}
                     style={{
                       textAlign: 'left',

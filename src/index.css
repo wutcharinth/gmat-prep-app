@@ -102,7 +102,7 @@ html, body {
   line-height: 1.55;
   -webkit-font-smoothing: antialiased;
   min-height: 100dvh;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 button, input, select, textarea {
@@ -1427,6 +1427,12 @@ button.card:hover, .choice-item:hover {
   animation: svgFillRise 2.6s ease-in-out infinite;
 }
 
+.morph-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
 /* ==================== RESPONSIVE LEARN LAYOUT ==================== */
 .learn-layout {
   display: grid;
@@ -1439,6 +1445,14 @@ button.card:hover, .choice-item:hover {
   display: flex;
   flex-direction: column;
   gap: 8px;
+  position: sticky;
+  top: calc(var(--header-h) + 14px);
+  max-height: calc(100dvh - var(--header-h) - 28px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding-right: 4px;
+  padding-bottom: 12px;
+  scrollbar-width: thin;
 }
 
 .core-loop-strip {
@@ -1495,8 +1509,12 @@ button.card:hover, .choice-item:hover {
     gap: 14px;
   }
   .lesson-rail {
+    position: static;
+    max-height: none;
     flex-direction: row;
     overflow-x: auto;
+    overflow-y: visible;
+    padding-right: 0;
     padding-bottom: 6px;
     -webkit-overflow-scrolling: touch;
     scrollbar-width: none;
@@ -1676,23 +1694,37 @@ body {
 
 .mascot-bubble {
   position: absolute;
-  bottom: calc(100% + 6px);
+  bottom: calc(100% + 8px);
   left: 0;
-  white-space: nowrap;
-  max-width: min(290px, calc(100vw - 44px));
-  overflow: hidden;
-  text-overflow: ellipsis;
+  width: max-content;
+  max-width: min(320px, calc(100vw - 44px));
+  white-space: normal;
+  line-height: 1.45;
+  text-align: left;
   background: var(--navy);
   color: #FFFFFF;
-  font-size: 12px;
-  font-weight: 700;
-  padding: 6px 12px;
-  border-radius: 999px;
+  font-size: 12.2px;
+  font-weight: 600;
+  padding: 8px 13px;
+  border-radius: 14px;
   box-shadow: var(--shadow-md);
-  border: 1px solid rgba(45, 212, 191, 0.28);
+  border: 1px solid rgba(45, 212, 191, 0.32);
   z-index: 35;
   pointer-events: none;
   animation: bubblePopEdge 0.22s var(--ease-spring);
+}
+
+.katex-inline-wrap .katex {
+  font-size: 1.04em;
+  color: inherit;
+}
+
+.katex-display-wrap {
+  display: block;
+  margin: 8px 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
 }
 
 .mascot-bubble.align-center {
