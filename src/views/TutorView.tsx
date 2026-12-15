@@ -24,16 +24,22 @@ const QUICK_PROMPTS = [
     text: 'ช่วยสรุปสูตรลัดและกับดักที่คนไทยมักพลาดในบท Number Properties & Remainders สำหรับเป้า 675-705+ แบบเข้าใจง่าย'
   },
   {
-    labelTh: '🧠 วิธีทำ CR Assumption ด้วย Negation Test',
+    labelTh: '🧠 วิธีทำ CR Assumption (Negation Test)',
     labelEn: '🧠 CR Negation Test Walkthrough',
     text: 'อธิบายวิธีใช้ Negation Test สำหรับโจทย์ Critical Reasoning Necessary Assumption พร้อมตัวอย่างสั้น ๆ'
   },
   {
-    labelTh: '📊 เทคนิคทำ Data Sufficiency ไม่ติดกับดัก C',
+    labelTh: '📊 เลี่ยงกับดัก C ใน Data Sufficiency',
     labelEn: '📊 Avoid the Data Sufficiency C-Trap',
     text: 'สอนเทคนิคเช็ก Data Sufficiency แบบ AD/BCE และวิธีเลี่ยงกับดักข้อ C กับโจทย์ Yes/No'
   }
 ];
+
+function extractBase64Payload(dataUrl: string): { mime: string; base64: string } | null {
+  const match = dataUrl.match(/^data:([^;]+);base64,(.+)$/);
+  if (!match) return null;
+  return { mime: match[1], base64: match[2] };
+}
 
 export const TutorView: React.FC<TutorViewProps> = ({
   languageMode,
@@ -43,8 +49,9 @@ export const TutorView: React.FC<TutorViewProps> = ({
 }) => {
   const [input, setInput] = useState('');
   const [imageFile, setImageFile] = useState<{ name: string; dataUrl: string } | null>(null);
-  const [pdfFile, setPdfFile] = useState<{ name: string; excerpt: string } | null>(null);
+  const [pdfFile, setPdfFile] = useState<{ name: string; base64: string } | null>(null);
   const [loading, setLoading] = useState(false);
+  const [activeModelLabel, setActiveModelLabel] = useState<string>('Gemini 3.8 Flash + 3.5 Flash-Lite OCR');
 
   const imgInputRef = useRef<HTMLInputElement>(null);
   const pdfInputRef = useRef<HTMLInputElement>(null);
@@ -55,27 +62,34 @@ export const TutorView: React.FC<TutorViewProps> = ({
   const handleImagePick = (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
     if (!file) return;
+    if (file.size > 6 * 1024 * 1024) {
+      window.alert('Please choose an image smaller than 6 MB.');
+      return;
+    }
     const reader = new FileReader();
     reader.onload = () => {
       setImageFile({ name: file.name, dataUrl: String(reader.result || '') });
     };
     reader.readAsDataURL(file);
+    e.target.value = '';
   };
 
   const handlePdfPick = (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
     if (!file) return;
+    if (file.size > 8 * 1024 * 1024) {
+      window.alert('Please choose a PDF smaller than 8 MB.');
+      return;
+    }
     const reader = new FileReader();
     reader.onload = () => {
-      // Extract readable ASCII/UTF-8 text snippets safely for lightweight PDF/TXT analysis
-      const raw = String(reader.result || '');
-      const printable = raw.replace(/[^\x20-\x7E\u0E00-\u0E7F\n]/g, ' ').replace(/\s+/g, ' ').trim();
-      setPdfFile({
-        name: file.name,
-        excerpt: printable.slice(0, 1800) || `Uploaded PDF document: ${file.name}`
-      });
+      const parsed = extractBase64Payload(String(reader.result || ''));
+      if (parsed) {
+        setPdfFile({ name: file.name, base64: parsed.base64 });
+      }
     };
-    reader.readAsText(file);
+    reader.readAsDataURL(file);
+    e.target.value = '';
   };
 
   const sendQuestion = async (overrideText?: string) => {
@@ -85,18 +99,29 @@ export const TutorView: React.FC<TutorViewProps> = ({
     const userMsg: TutorMessage = {
       id: `u-${Date.now()}`,
       role: 'user',
-      text: text || (imageFile ? `ช่วยอธิบายโจทย์จากรูปภาพ: ${imageFile.name}` : `ช่วยสรุปและอธิบายไฟล์ PDF: ${pdfFile?.name}`),
+      text:
+        text ||
+        (imageFile
+          ? isThai
+            ? `ช่วยอ่านโจทย์จากรูปภาพและอธิบายทีละขั้น: ${imageFile.name}`
+            : `Please OCR and solve this problem photo: ${imageFile.name}`
+          : isThai
+            ? `ช่วยสรุปและอธิบายไฟล์ PDF: ${pdfFile?.name}`
+            : `Please analyze and explain this PDF: ${pdfFile?.name}`),
       imageName: imageFile?.name,
       pdfName: pdfFile?.name,
       timestamp: Date.now()
     };
     onAddMessage(userMsg);
     setInput('');
+
     const sentImage = imageFile;
     const sentPdf = pdfFile;
     setImageFile(null);
     setPdfFile(null);
     setLoading(true);
+
+    const parsedImg = sentImage ? extractBase64Payload(sentImage.dataUrl) : null;
 
     try {
       const resp = await fetch('/api/tutor', {
@@ -105,13 +130,18 @@ export const TutorView: React.FC<TutorViewProps> = ({
         body: JSON.stringify({
           message: userMsg.text,
           languageMode,
-          hasImage: Boolean(sentImage),
+          history: history.slice(-6).map((m) => ({ role: m.role, text: m.text })),
+          imageBase64: parsedImg?.base64,
+          imageMimeType: parsedImg?.mime,
           imageName: sentImage?.name,
-          pdfName: sentPdf?.name,
-          pdfExcerpt: sentPdf?.excerpt
+          pdfBase64: sentPdf?.base64,
+          pdfName: sentPdf?.name
         })
       });
-      const data = (await resp.json()) as { reply?: string; audioSummary?: string };
+      const data = (await resp.json()) as { reply?: string; modelUsed?: string; audioSummary?: string };
+      if (data.modelUsed) {
+        setActiveModelLabel(data.modelUsed);
+      }
       onAddMessage({
         id: `a-${Date.now()}`,
         role: 'assistant',
@@ -124,8 +154,8 @@ export const TutorView: React.FC<TutorViewProps> = ({
         id: `a-${Date.now()}`,
         role: 'assistant',
         text: isThai
-          ? 'วิเคราะห์โจทย์เบื้องต้น:\n1. แยกสิ่งที่โจทย์กำหนด (Given) และสิ่งที่โจทย์ถาม (Target) ให้ชัด\n2. เช็กเงื่อนไขพิเศษเช่น จำนวนเต็ม / ค่าบวก-ลบ / หน่วยเวลา\n3. ลองแทนค่าตัวเลขง่าย ๆ หรือใช้การตัดช้อยส์ก่อนตั้งสมการยาวครับ'
-          : 'Structured GMAT Approach:\n1. Separate Given constraints from the exact Target question.\n2. Check integer/sign/unit traps.\n3. Try backsolving or smart numbers before heavy algebra.',
+          ? 'เชื่อมต่อเซิร์ฟเวอร์ไม่สำเร็จชั่วคราว กรุณาลองส่งคำถามใหม่อีกครั้งครับ'
+          : 'Temporary connection issue—please try sending your question again.',
         timestamp: Date.now()
       });
     } finally {
@@ -137,21 +167,26 @@ export const TutorView: React.FC<TutorViewProps> = ({
     <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
       <div className="page-header" style={{ marginBottom: 4 }}>
         <div>
-          <h1 className="page-title">{isThai ? 'ติวเตอร์แชท AI 24 ชม. & ผู้ช่วยอ่านไฟล์ PDF' : '24/7 AI Chat Tutor & PDF / Photo Solver'}</h1>
+          <h1 className="page-title">{isThai ? 'ติวเตอร์แชท AI 24 ชม. & ผู้ช่วยอ่านรูป/PDF' : '24/7 Gemini AI Tutor & Photo/PDF OCR'}</h1>
           <p className="page-sub">
             {isThai
-              ? 'ส่งรูปโจทย์ (เหมือนแชท LINE) หรืออัปโหลดไฟล์ PDF ชีทเรียน เพื่อรับเฉลยทีละขั้นพร้อมเสียงพากย์ ElevenLabs'
-              : 'LINE-style mobile tutor: upload problem photos or GMAT PDFs for bilingual step-by-step breakdowns and voice explanations.'}
+              ? 'ถ่ายรูปโจทย์หรืออัปโหลดไฟล์ PDF — อ่านโจทย์ด้วย Gemini 3.5 Flash-Lite และวิเคราะห์ลึกด้วย Gemini 3.8 Flash'
+              : 'Snap problem photos or upload GMAT PDFs—powered by Gemini 3.5 Flash-Lite (OCR) & Gemini 3.8 Flash (705+ reasoning).'}
           </p>
         </div>
 
-        <button type="button" className="btn btn-secondary btn-sm" onClick={onClearHistory}>
-          <Trash2 size={14} /> {isThai ? 'ล้างแชท' : 'Clear Chat'}
-        </button>
+        <div style={{ display: 'flex', gap: 8, alignItems: 'center', flexWrap: 'wrap' }}>
+          <span className="badge badge-teal">
+            <Sparkles size={12} /> {activeModelLabel}
+          </span>
+          <button type="button" className="btn btn-secondary btn-sm" onClick={onClearHistory}>
+            <Trash2 size={14} /> {isThai ? 'ล้างแชท' : 'Clear'}
+          </button>
+        </div>
       </div>
 
       {/* Quick Prompt Chips */}
-      <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+      <div className="h-scroll-row">
         {QUICK_PROMPTS.map((qp) => (
           <button
             key={qp.labelEn}
@@ -170,7 +205,7 @@ export const TutorView: React.FC<TutorViewProps> = ({
           {history.map((msg) => (
             <div key={msg.id} className={`chat-bubble ${msg.role}`}>
               {(msg.imageName || msg.pdfName) && (
-                <div style={{ display: 'flex', gap: 6, marginBottom: 6 }}>
+                <div style={{ display: 'flex', gap: 6, marginBottom: 6, flexWrap: 'wrap' }}>
                   {msg.imageName && <span className="badge badge-amber">📷 {msg.imageName}</span>}
                   {msg.pdfName && <span className="badge badge-blue">📄 {msg.pdfName}</span>}
                 </div>
@@ -190,75 +225,80 @@ export const TutorView: React.FC<TutorViewProps> = ({
           {loading && (
             <div className="chat-bubble assistant" style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
               <Sparkles size={15} color="var(--teal)" />
-              <span>{isThai ? 'ติวเตอร์กำลังวิเคราะห์โจทย์และเตรียมทางลัดให้...' : 'Analyzing problem & preparing 705+ shortcut...'}</span>
+              <span>{isThai ? 'Gemini AI กำลังอ่านโจทย์และวิเคราะห์ทางลัดระดับ 705+...' : 'Gemini AI is analyzing & preparing your 705+ walkthrough...'}</span>
             </div>
           )}
         </div>
 
         {/* Attachment Preview */}
         {(imageFile || pdfFile) && (
-          <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+          <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', alignItems: 'center' }}>
             {imageFile && (
-              <span className="badge badge-amber" style={{ padding: '5px 10px' }}>
-                📷 {imageFile.name}
-                <button type="button" onClick={() => setImageFile(null)} style={{ marginLeft: 6 }}><X size={13} /></button>
-              </span>
+              <div style={{ display: 'inline-flex', alignItems: 'center', gap: 8, padding: '6px 10px', borderRadius: 10, background: 'var(--amber-soft)' }}>
+                <img src={imageFile.dataUrl} alt="Preview" style={{ width: 34, height: 34, objectFit: 'cover', borderRadius: 6 }} />
+                <span style={{ fontSize: 12.5, fontWeight: 700, color: 'var(--amber-ink)' }}>{imageFile.name}</span>
+                <button type="button" onClick={() => setImageFile(null)} aria-label="Remove image"><X size={14} /></button>
+              </div>
             )}
             {pdfFile && (
-              <span className="badge badge-blue" style={{ padding: '5px 10px' }}>
+              <span className="badge badge-blue" style={{ padding: '6px 10px' }}>
                 📄 {pdfFile.name}
-                <button type="button" onClick={() => setPdfFile(null)} style={{ marginLeft: 6 }}><X size={13} /></button>
+                <button type="button" onClick={() => setPdfFile(null)} style={{ marginLeft: 6 }} aria-label="Remove PDF"><X size={13} /></button>
               </span>
             )}
           </div>
         )}
 
         {/* Composer */}
-        <div style={{ display: 'flex', gap: 8, alignItems: 'center', flexWrap: 'wrap' }}>
-          <input ref={imgInputRef} type="file" accept="image/*" hidden onChange={handleImagePick} />
-          <input ref={pdfInputRef} type="file" accept=".pdf,.txt,.md" hidden onChange={handlePdfPick} />
+        <div className="tutor-composer">
+          <input ref={imgInputRef} type="file" accept="image/*" capture="environment" hidden onChange={handleImagePick} />
+          <input ref={pdfInputRef} type="file" accept=".pdf" hidden onChange={handlePdfPick} />
 
-          <button
-            type="button"
-            className="btn btn-secondary btn-sm"
-            onClick={() => imgInputRef.current?.click()}
-            title="Upload / snap photo of a GMAT question"
-          >
-            <ImageIcon size={16} /> {isThai ? 'รูปโจทย์' : 'Photo'}
-          </button>
+          <div className="tutor-attach-row">
+            <button
+              type="button"
+              className="btn btn-secondary btn-sm"
+              onClick={() => imgInputRef.current?.click()}
+              title="Snap or upload a photo of any GMAT problem (Gemini 3.5 Flash-Lite OCR)"
+            >
+              <ImageIcon size={16} /> {isThai ? 'ถ่ายรูป/อัปโหลดโจทย์' : 'Photo OCR'}
+            </button>
 
-          <button
-            type="button"
-            className="btn btn-secondary btn-sm"
-            onClick={() => pdfInputRef.current?.click()}
-            title="Upload GMAT PDF or Official Guide excerpt"
-          >
-            <FileText size={16} /> PDF
-          </button>
+            <button
+              type="button"
+              className="btn btn-secondary btn-sm"
+              onClick={() => pdfInputRef.current?.click()}
+              title="Upload a GMAT PDF or Official Guide excerpt"
+            >
+              <FileText size={16} /> {isThai ? 'อัปโหลด PDF' : 'PDF'}
+            </button>
+          </div>
 
-          <input
-            type="text"
-            className="input"
-            style={{ flex: 1, minWidth: 200 }}
-            placeholder={isThai ? 'พิมพ์โจทย์ หรือถามจุดที่ไม่เข้าใจได้เลย (ไทย/อังกฤษ)...' : 'Paste a GMAT question or ask a follow-up (EN/TH)...'}
-            value={input}
-            onChange={(e) => setInput(e.target.value)}
-            onKeyDown={(e) => {
-              if (e.key === 'Enter' && !e.shiftKey) {
-                e.preventDefault();
-                sendQuestion();
-              }
-            }}
-          />
+          <div className="tutor-input-row">
+            <input
+              type="text"
+              className="input"
+              style={{ flex: 1, minWidth: 0 }}
+              placeholder={isThai ? 'พิมพ์โจทย์ หรือถามจุดที่ไม่เข้าใจได้เลย...' : 'Paste a GMAT question or ask a follow-up...'}
+              value={input}
+              onChange={(e) => setInput(e.target.value)}
+              onKeyDown={(e) => {
+                if (e.key === 'Enter' && !e.shiftKey) {
+                  e.preventDefault();
+                  sendQuestion();
+                }
+              }}
+            />
 
-          <button
-            type="button"
-            className="btn btn-primary"
-            disabled={loading || (!input.trim() && !imageFile && !pdfFile)}
-            onClick={() => sendQuestion()}
-          >
-            <Send size={15} /> {isThai ? 'ส่ง' : 'Send'}
-          </button>
+            <button
+              type="button"
+              className="btn btn-primary"
+              disabled={loading || (!input.trim() && !imageFile && !pdfFile)}
+              onClick={() => sendQuestion()}
+            >
+              <Send size={15} /> {isThai ? 'ส่ง' : 'Send'}
+            </button>
+          </div>
         </div>
       </div>
     </div>

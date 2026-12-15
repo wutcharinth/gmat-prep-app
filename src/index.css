@@ -892,6 +892,36 @@ button.card:hover, .choice-item:hover {
   }
 }
 
+.h-scroll-row {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+.h-scroll-row::-webkit-scrollbar {
+  display: none;
+}
+
+.tutor-composer {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tutor-attach-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.tutor-input-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
 @media (max-width: 768px) {
   .sidebar {
     display: none;
@@ -921,17 +951,48 @@ button.card:hover, .choice-item:hover {
     display: none;
   }
   .lang-opt {
-    padding: 4px 7px;
-    font-size: 11px;
+    padding: 5px 8px;
+    font-size: 11.5px;
   }
   .page-content {
-    padding: 16px 14px calc(var(--bottom-nav-h) + 28px);
+    padding: 16px 14px calc(var(--bottom-nav-h) + 32px);
   }
-  .grid-2, .grid-3 {
+  .page-header {
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+  .seg-tabs {
+    width: 100%;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .seg-tabs::-webkit-scrollbar {
+    display: none;
+  }
+  .seg-tab {
+    flex: 0 0 auto;
+    padding: 9px 12px;
+    font-size: 13px;
+  }
+  .grid-2, .grid-3, .grid-4 {
     grid-template-columns: 1fr;
   }
   .card, .card-elevated {
-    padding: 16px;
+    padding: 15px;
+  }
+  .btn {
+    min-height: 40px;
+  }
+  .btn-sm {
+    min-height: 36px;
+  }
+  .input, .select, .textarea {
+    font-size: 16px; /* Prevents iOS Safari auto-zoom on focus */
+  }
+  .choice-item {
+    padding: 12px 13px;
   }
   .calc-floating {
     right: 12px;
@@ -939,7 +1000,11 @@ button.card:hover, .choice-item:hover {
     width: auto;
     bottom: calc(var(--bottom-nav-h) + 12px);
   }
+  .chat-feed {
+    max-height: 46dvh;
+  }
   .chat-bubble {
     max-width: 92%;
+    font-size: 14px;
   }
 }
