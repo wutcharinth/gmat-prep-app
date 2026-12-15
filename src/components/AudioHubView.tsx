@@ -1,10 +1,12 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import {
+  Check,
   CheckCircle2,
   ChevronDown,
   ChevronUp,
+  Copy,
   Download,
-  FileAudio,
+  FileText,
   Gauge,
   Headphones,
   Loader2,
@@ -21,6 +23,7 @@ import { LESSON_ENRICHMENT } from '../data/lessonDeepContent';
 import { GMAT_MASTER_OVERVIEW_PODCAST_TH } from '../data/masterPodcastOverview';
 import type { LanguageMode, Lesson } from '../types/gmat';
 import { AudioOverviewStudio } from './AudioOverviewStudio';
+import { PodcastVisualNarrative } from './PodcastVisualNarrative';
 import {
   getPlaybackSpeed,
   PLAYBACK_SPEEDS,
@@ -49,18 +52,45 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({ languageMode, onSele
   const [uploadedMap, setUploadedMap] = useState<Record<string, UploadedAudioMeta>>({});
   const [speed, setSpeed] = useState<PlaybackSpeed>(() => getPlaybackSpeed());
 
-  // Master EP 00 GMAT Focus 2026 Overview (Thai) player state
+  // Master EP 00 GMAT Focus 2026 Overview (Thai) player + synchronized visual story state
   const [masterUploading, setMasterUploading] = useState(false);
   const [masterAudioUrl, setMasterAudioUrl] = useState<string>('/api/lesson-audio?lessonId=master-overview');
   const [masterFilename, setMasterFilename] = useState<string>('GMAT-Focus-2026-Overview-TH.wav');
   const [masterPlaying, setMasterPlaying] = useState(false);
   const [masterTime, setMasterTime] = useState(0);
-  const [masterDuration, setMasterDuration] = useState(0);
+  const [masterDuration, setMasterDuration] = useState<number>(GMAT_MASTER_OVERVIEW_PODCAST_TH.durationSec);
   const [masterAudioReady, setMasterAudioReady] = useState(true);
-  const [showMasterTranscript, setShowMasterTranscript] = useState(false);
+  const [showMasterTranscript, setShowMasterTranscript] = useState(true);
+  const [copiedTranscript, setCopiedTranscript] = useState(false);
 
   const masterInputRef = useRef<HTMLInputElement | null>(null);
   const masterAudioRef = useRef<HTMLAudioElement | null>(null);
+  const transcriptBoxRef = useRef<HTMLDivElement | null>(null);
+  const turnButtonRefs = useRef<(HTMLButtonElement | null)[]>([]);
+
+  const turns = GMAT_MASTER_OVERVIEW_PODCAST_TH.turns;
+
+  // Determine the currently active dialogue turn & visual story scene from masterTime
+  const activeTurnIndex = useMemo(() => {
+    const idx = turns.findIndex((t, i) =>
+      i === turns.length - 1
+        ? masterTime >= t.startSec
+        : masterTime >= t.startSec && masterTime < t.endSec
+    );
+    return idx >= 0 ? idx : 0;
+  }, [masterTime, turns]);
+
+  const activeTurn = turns[activeTurnIndex];
+
+  // Smoothly keep the active spoken transcript turn centered inside its scrollable box (without scrolling the outer page)
+  useEffect(() => {
+    if (!masterPlaying || !showMasterTranscript) return;
+    const box = transcriptBoxRef.current;
+    const item = turnButtonRefs.current[activeTurnIndex];
+    if (!box || !item) return;
+    const targetTop = item.offsetTop - box.offsetTop - box.clientHeight / 2 + item.clientHeight / 2;
+    box.scrollTo({ top: Math.max(0, targetTop), behavior: 'smooth' });
+  }, [activeTurnIndex, masterPlaying, showMasterTranscript]);
 
   useEffect(() => {
     return subscribeVoicePrefs(() => {
@@ -138,9 +168,54 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({ languageMode, onSele
     }
   };
 
+  const seekMasterTo = (sec: number, autoPlay = true) => {
+    setMasterTime(sec);
+    const el = masterAudioRef.current;
+    if (!el) return;
+    el.currentTime = sec;
+    if (autoPlay) {
+      el.playbackRate = speed;
+      el.play()
+        .then(() => setMasterPlaying(true))
+        .catch(() => {});
+    }
+  };
+
   const fmtTime = (sec: number) => {
     const s = Math.floor(sec || 0);
     return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+  };
+
+  const buildPlainTranscript = () =>
+    [
+      GMAT_MASTER_OVERVIEW_PODCAST_TH.titleTh,
+      '====================================================',
+      '',
+      ...turns.map(
+        (t, idx) =>
+          `[${fmtTime(t.startSec)} - ${fmtTime(t.endSec)}] ${idx + 1}. ${t.speaker === 'CoachOui' ? 'Coach Oui' : 'Host Pim'} (${t.chapter}):\n${t.text}\n`
+      )
+    ].join('\n');
+
+  const handleCopyTranscript = async () => {
+    const text = buildPlainTranscript();
+    try {
+      await navigator.clipboard.writeText(text);
+      setCopiedTranscript(true);
+      window.setTimeout(() => setCopiedTranscript(false), 2200);
+    } catch {
+      handleDownloadTranscript();
+    }
+  };
+
+  const handleDownloadTranscript = () => {
+    const blob = new Blob([buildPlainTranscript()], { type: 'text/plain;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'GMAT-Focus-2026-Overview-TH-Transcript.txt';
+    a.click();
+    URL.revokeObjectURL(url);
   };
 
   return (
@@ -153,7 +228,7 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({ languageMode, onSele
         onChange={handleUploadMaster}
       />
 
-      {/* EP 00 Featured Master Overview Podcast Card (Thai GMAT Focus 2026 Overview) */}
+      {/* EP 00 Featured Master Overview Visual Story Podcast Theater */}
       <div
         className="card-elevated"
         style={{
@@ -168,7 +243,7 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({ languageMode, onSele
           <div style={{ minWidth: 0, flex: '1 1 260px' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap', marginBottom: 4 }}>
               <span className="badge badge-success">
-                <CheckCircle2 size={11} /> {isThai ? 'พร้อมฟังในแอปทันที • ไม่ต้องเข้า NotebookLM' : 'Ready In-App • No NotebookLM Required'}
+                <CheckCircle2 size={11} /> {isThai ? 'พร้อมฟังในแอปทันที • ภาพเล่าเรื่อง + สคริปต์ซิงค์' : 'Ready In-App • Visual Story + Live Transcript'}
               </span>
               <span className="badge badge-teal">
                 <Headphones size={11} /> Coach Oui & Host Pim
@@ -213,28 +288,12 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({ languageMode, onSele
               style={{ fontSize: 12 }}
             >
               {masterUploading ? <Loader2 size={13} className="spin-icon" /> : <Upload size={13} />}
-              <span>{isThai ? 'อัปโหลดเสียงเอง (ตัวเลือก)' : 'Custom Audio'}</span>
+              <span>{isThai ? 'อัปโหลดเสียงเอง' : 'Custom Audio'}</span>
             </button>
           </div>
         </div>
 
-        {/* Chapter Highlights */}
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
-          {GMAT_MASTER_OVERVIEW_PODCAST_TH.chapters.map((ch, i) => (
-            <span
-              key={ch}
-              className="badge badge-muted"
-              style={{ fontSize: 11.5, background: 'var(--surface)', border: '1px solid var(--border)' }}
-            >
-              <span className="mono" style={{ color: 'var(--teal)', fontWeight: 800 }}>
-                {i + 1}.
-              </span>{' '}
-              {ch}
-            </span>
-          ))}
-        </div>
-
-        {/* Embedded Sleek Master Podcast Player */}
+        {/* Embedded Sleek Master Audio Player Bar */}
         {masterAudioReady && (
           <div
             className="podcast-player-bar"
@@ -249,7 +308,9 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({ languageMode, onSele
               preload="metadata"
               onTimeUpdate={(e) => setMasterTime(e.currentTarget.currentTime)}
               onLoadedMetadata={(e) => {
-                setMasterDuration(e.currentTarget.duration);
+                if (e.currentTarget.duration && Number.isFinite(e.currentTarget.duration)) {
+                  setMasterDuration(e.currentTarget.duration);
+                }
                 e.currentTarget.playbackRate = speed;
               }}
               onEnded={() => setMasterPlaying(false)}
@@ -300,7 +361,7 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({ languageMode, onSele
               <input
                 type="range"
                 min={0}
-                max={masterDuration || 100}
+                max={masterDuration || 285}
                 step={0.5}
                 value={masterTime}
                 onChange={(e) => {
@@ -317,73 +378,129 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({ languageMode, onSele
               download={masterFilename}
               className="btn btn-secondary btn-sm"
               style={{ background: 'rgba(255,255,255,0.1)', color: '#FFFFFF', borderColor: 'rgba(255,255,255,0.2)' }}
-              title={isThai ? 'ดาวน์โหลดไฟล์เสียง' : 'Download Audio'}
+              title={isThai ? 'ดาวน์โหลดไฟล์เสียง .wav' : 'Download .wav Audio'}
             >
               <Download size={14} />
             </a>
           </div>
         )}
 
-        {/* Expandable 12-Turn Thai Script */}
-        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>
-          <button
-            type="button"
-            className="btn btn-ghost btn-sm"
-            onClick={() => setShowMasterTranscript((v) => !v)}
-          >
-            <FileAudio size={14} color="var(--teal)" />
-            <span>
-              {showMasterTranscript
-                ? isThai
-                  ? 'ซ่อนสคริปต์พอดแคสต์ EP 00'
-                  : 'Hide EP 00 Transcript'
-                : isThai
-                  ? `อ่านสคริปต์พอดแคสต์เต็ม (${GMAT_MASTER_OVERVIEW_PODCAST_TH.turns.length} ช่วง)`
-                  : `Read Full Overview Transcript (${GMAT_MASTER_OVERVIEW_PODCAST_TH.turns.length} Turns)`}
-            </span>
-            {showMasterTranscript ? <ChevronUp size={14} /> : <ChevronDown size={14} />}
-          </button>
-          <span style={{ fontSize: 11.8, color: 'var(--muted)' }}>
-            {isThai ? 'ซิงค์บน Cloudflare Cloud • ปรับความเร็ว 0.75×–1.75× ได้ทันที' : 'Synced on Cloudflare Cloud • 0.75×–1.75× speed'}
-          </span>
-        </div>
+        {/* Split Synchronized Visual Storyboard + Interactive Timestamped Transcript */}
+        <div className="ep00-story-layout">
+          <PodcastVisualNarrative
+            activeSceneId={activeTurn.sceneId}
+            activeTurn={activeTurn}
+            activeTurnIndex={activeTurnIndex}
+            totalTurns={turns.length}
+            isPlaying={masterPlaying}
+            isThai={isThai}
+            onSelectScene={(sec) => seekMasterTo(sec, true)}
+          />
 
-        {showMasterTranscript && (
-          <div style={{ display: 'flex', flexDirection: 'column', gap: 8, maxHeight: 360, overflowY: 'auto', paddingRight: 4 }}>
-            {GMAT_MASTER_OVERVIEW_PODCAST_TH.turns.map((turn, idx) => (
-              <div
-                key={idx}
-                style={{
-                  padding: '10px 12px',
-                  borderRadius: 12,
-                  background: turn.speaker === 'CoachOui' ? 'var(--teal-soft)' : 'var(--surface-2)',
-                  border: `1px solid ${turn.speaker === 'CoachOui' ? 'rgba(13,148,136,0.25)' : 'var(--border)'}`
-                }}
+          {/* Live Synced Transcript Column */}
+          <div className="transcript-panel">
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 6 }}>
+              <button
+                type="button"
+                className="btn btn-ghost btn-sm"
+                style={{ padding: '4px 6px', fontSize: 12.5 }}
+                onClick={() => setShowMasterTranscript((v) => !v)}
               >
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8, marginBottom: 4, flexWrap: 'wrap' }}>
-                  <span
-                    style={{
-                      display: 'inline-flex',
-                      alignItems: 'center',
-                      gap: 5,
-                      fontSize: 11,
-                      fontWeight: 800,
-                      color: turn.speaker === 'CoachOui' ? 'var(--teal-ink)' : 'var(--coral)',
-                      textTransform: 'uppercase'
-                    }}
-                  >
-                    <Mic size={11} /> {turn.speaker === 'CoachOui' ? 'Coach Oui' : 'Host Pim'}
-                  </span>
-                  <span style={{ fontSize: 11, color: 'var(--muted)', fontWeight: 600 }}>{turn.chapter}</span>
-                </div>
-                <p style={{ fontSize: 13.4, color: 'var(--ink)', lineHeight: 1.55 }}>{turn.text}</p>
+                <FileText size={14} color="var(--teal)" />
+                <strong>{isThai ? `ถอดเสียงตามเวลาจริง (${turns.length} ช่วง)` : `Synced Transcript (${turns.length})`}</strong>
+                {showMasterTranscript ? <ChevronUp size={13} /> : <ChevronDown size={13} />}
+              </button>
+
+              <div style={{ display: 'flex', gap: 4 }}>
+                <button
+                  type="button"
+                  className="btn btn-ghost btn-sm"
+                  style={{ padding: '4px 8px', fontSize: 11.5 }}
+                  onClick={handleCopyTranscript}
+                >
+                  {copiedTranscript ? <Check size={12} color="var(--success)" /> : <Copy size={12} />}
+                  <span>{copiedTranscript ? (isThai ? 'คัดลอกแล้ว' : 'Copied') : (isThai ? 'คัดลอก' : 'Copy')}</span>
+                </button>
+                <button
+                  type="button"
+                  className="btn btn-ghost btn-sm"
+                  style={{ padding: '4px 8px', fontSize: 11.5 }}
+                  onClick={handleDownloadTranscript}
+                  title={isThai ? 'ดาวน์โหลดบทถอดเสียง .txt' : 'Download transcript .txt'}
+                >
+                  <Download size={12} />
+                  <span>.txt</span>
+                </button>
               </div>
-            ))}
+            </div>
+
+            {showMasterTranscript && (
+              <div ref={transcriptBoxRef} className="transcript-scroll">
+                {turns.map((turn, idx) => {
+                  const isActive = idx === activeTurnIndex;
+                  const isCoach = turn.speaker === 'CoachOui';
+                  return (
+                    <button
+                      key={idx}
+                      ref={(el) => {
+                        turnButtonRefs.current[idx] = el;
+                      }}
+                      type="button"
+                      className={`transcript-turn-btn ${isActive ? 'active' : ''}`}
+                      onClick={() => seekMasterTo(turn.startSec, true)}
+                    >
+                      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', width: '100%', gap: 6 }}>
+                        <span
+                          style={{
+                            display: 'inline-flex',
+                            alignItems: 'center',
+                            gap: 5,
+                            fontSize: 11,
+                            fontWeight: 800,
+                            color: isCoach ? 'var(--teal-ink)' : 'var(--coral)',
+                            textTransform: 'uppercase'
+                          }}
+                        >
+                          <Mic size={11} />
+                          {isCoach ? 'Coach Oui' : 'Host Pim'}
+                          {isActive && masterPlaying && (
+                            <span className="eq-bars" aria-hidden="true">
+                              <i />
+                              <i />
+                              <i />
+                            </span>
+                          )}
+                        </span>
+                        <span
+                          className="mono"
+                          style={{
+                            fontSize: 10.5,
+                            fontWeight: 700,
+                            padding: '2px 6px',
+                            borderRadius: 6,
+                            background: isActive ? 'var(--teal)' : 'var(--surface)',
+                            color: isActive ? '#FFFFFF' : 'var(--muted)'
+                          }}
+                        >
+                          {fmtTime(turn.startSec)}
+                        </span>
+                      </div>
+                      <span style={{ fontSize: 11, fontWeight: 700, color: 'var(--teal-dark)' }}>
+                        {turn.chapter}
+                      </span>
+                      <p style={{ fontSize: 12.8, color: 'var(--ink)', lineHeight: 1.52, marginTop: 1 }}>
+                        {turn.text}
+                      </p>
+                    </button>
+                  );
+                })}
+              </div>
+            )}
           </div>
-        )}
+        </div>
       </div>
 
-      {/* Active Lesson Studio Player (10 Core Lessons) */}
+      {/* Active Lesson Studio Player (10 Core Lessons with Live Visual & Synced Transcript) */}
       <AudioOverviewStudio
         lesson={activeLesson}
         enrichment={LESSON_ENRICHMENT[activeLesson.id]}
@@ -447,7 +564,7 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({ languageMode, onSele
                       <span className="badge badge-blue" style={{ fontSize: 10 }}>{lesson.section}</span>
                       {hasCustom ? (
                         <span className="badge badge-success" style={{ fontSize: 10 }}>
-                          <CheckCircle2 size={10} /> NotebookLM
+                          <CheckCircle2 size={10} /> Custom Audio
                         </span>
                       ) : (
                         <span className="badge badge-teal" style={{ fontSize: 10 }}>2-Host AI</span>

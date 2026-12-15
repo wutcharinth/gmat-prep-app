@@ -1,10 +1,11 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import {
   Check,
   Copy,
   Download,
   ExternalLink,
   FileAudio,
+  FileText,
   Gauge,
   Headphones,
   Loader2,
@@ -21,6 +22,7 @@ import {
 } from 'lucide-react';
 import type { Lesson } from '../types/gmat';
 import type { LessonEnrichment } from '../data/lessonDeepContent';
+import { LessonVisual } from './LessonVisual';
 import {
   getPlaybackSpeed,
   PLAYBACK_SPEEDS,
@@ -114,10 +116,37 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
   const [question, setQuestion] = useState('');
   const [asking, setAsking] = useState(false);
   const [copiedSource, setCopiedSource] = useState(false);
+  const [copiedTranscript, setCopiedTranscript] = useState(false);
+  const [showVisualStory, setShowVisualStory] = useState(true);
 
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const uploadInputRef = useRef<HTMLInputElement | null>(null);
   const lang: 'th' | 'en' = isThai ? 'th' : 'en';
+
+  // Compute proportional speaking timestamps for each turn based on character length & audio duration
+  const timedTurns = useMemo(() => {
+    if (turns.length === 0) return [];
+    const totalDur = duration > 0 ? duration : turns.length * 10;
+    const totalChars = Math.max(1, turns.reduce((acc, t) => acc + Math.max(20, t.text.length), 0));
+    let cursor = 0;
+    return turns.map((t, idx) => {
+      const startSec = cursor;
+      const weight = Math.max(20, t.text.length) / totalChars;
+      const endSec = idx === turns.length - 1 ? totalDur : cursor + totalDur * weight;
+      cursor = endSec;
+      return { ...t, startSec, endSec };
+    });
+  }, [turns, duration]);
+
+  const activeTurnIdx = useMemo(() => {
+    if (timedTurns.length === 0) return 0;
+    const idx = timedTurns.findIndex((t, i) =>
+      i === timedTurns.length - 1
+        ? currentTime >= t.startSec
+        : currentTime >= t.startSec && currentTime < t.endSec
+    );
+    return idx >= 0 ? idx : 0;
+  }, [timedTurns, currentTime]);
 
   useEffect(() => {
     return subscribeVoicePrefs(() => {
@@ -505,22 +534,175 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
         </div>
       )}
 
-      {/* Synchronized 2-Host Transcript */}
-      {turns.length > 0 && (
-        <div className="podcast-transcript">
-          {turns.map((turn, idx) => {
-            const isOui = turn.speaker === 'CoachOui';
-            return (
-              <div key={idx} className={`podcast-turn ${isOui ? 'host-oui' : 'host-pim'}`}>
-                <span className="podcast-speaker-tag">
-                  <Mic size={11} /> {isOui ? 'Coach Oui' : 'Host Pim'}
+      {/* Synchronized Visual Narrative + Click-to-Seek Timestamped Transcript */}
+      {timedTurns.length > 0 && (
+        <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+          {/* Visual Story Header + Transcript Export Controls */}
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>
+            <button
+              type="button"
+              className="podcast-export-btn"
+              onClick={() => setShowVisualStory((v) => !v)}
+            >
+              <Sparkles size={12} color="#2DD4BF" />
+              <span>
+                {showVisualStory
+                  ? isThai ? 'ซ่อนภาพประกอบเล่าเรื่อง' : 'Hide Visual Story'
+                  : isThai ? 'แสดงภาพประกอบเล่าเรื่อง' : 'Show Visual Story'}
+              </span>
+            </button>
+
+            <div style={{ display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
+              <span style={{ fontSize: 11.5, color: '#94A3B8', display: 'inline-flex', alignItems: 'center', gap: 4 }}>
+                <FileText size={12} color="#5EEAD4" />
+                {isThai ? 'แตะบรรทัดใดก็ได้เพื่อข้ามเสียงไปจุดนั้น' : 'Tap any turn to jump audio'}
+              </span>
+              <button
+                type="button"
+                className="podcast-export-btn"
+                onClick={async () => {
+                  const text = [
+                    `${lesson.title[lang]} (2-Host Podcast Transcript)`,
+                    '-----------------------------------------',
+                    ...timedTurns.map(
+                      (t, i) =>
+                        `[${fmtTime(t.startSec)}] ${i + 1}. ${t.speaker === 'CoachOui' ? 'Coach Oui' : 'Host Pim'}: ${t.text}`
+                    )
+                  ].join('\n\n');
+                  try {
+                    await navigator.clipboard.writeText(text);
+                    setCopiedTranscript(true);
+                    window.setTimeout(() => setCopiedTranscript(false), 2200);
+                  } catch {
+                    const blob = new Blob([text], { type: 'text/plain;charset=utf-8' });
+                    const url = URL.createObjectURL(blob);
+                    const a = document.createElement('a');
+                    a.href = url;
+                    a.download = `gmat-${lesson.id}-${lang}-transcript.txt`;
+                    a.click();
+                    URL.revokeObjectURL(url);
+                  }
+                }}
+              >
+                {copiedTranscript ? <Check size={12} color="#2DD4BF" /> : <Copy size={12} />}
+                <span>{copiedTranscript ? (isThai ? 'คัดลอกแล้ว' : 'Copied') : (isThai ? 'คัดลอกสคริปต์' : 'Copy Transcript')}</span>
+              </button>
+              <button
+                type="button"
+                className="podcast-export-btn"
+                onClick={() => {
+                  const text = [
+                    `${lesson.title[lang]} (2-Host Podcast Transcript)`,
+                    '-----------------------------------------',
+                    ...timedTurns.map(
+                      (t, i) =>
+                        `[${fmtTime(t.startSec)}] ${i + 1}. ${t.speaker === 'CoachOui' ? 'Coach Oui' : 'Host Pim'}: ${t.text}`
+                    )
+                  ].join('\n\n');
+                  const blob = new Blob([text], { type: 'text/plain;charset=utf-8' });
+                  const url = URL.createObjectURL(blob);
+                  const a = document.createElement('a');
+                  a.href = url;
+                  a.download = `gmat-${lesson.id}-${lang}-transcript.txt`;
+                  a.click();
+                  URL.revokeObjectURL(url);
+                }}
+              >
+                <Download size={12} />
+                <span>.txt</span>
+              </button>
+            </div>
+          </div>
+
+          {/* Synchronized Visual Story Beat + Lesson SVG Diagram */}
+          {showVisualStory && (
+            <div className="studio-visual-narrative">
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 6 }}>
+                <span className="badge badge-teal" style={{ fontSize: 11 }}>
+                  {activeTurnIdx < 2
+                    ? isThai ? 'ช่วงที่ 1 • แก่นวิธีคิด (Core Intuition)' : 'Beat 1 • Core Intuition'
+                    : activeTurnIdx < 4
+                      ? isThai ? 'ช่วงที่ 2 • ทางลัด & สูตร 705+' : 'Beat 2 • 705+ Formula & Shortcut'
+                      : isThai ? 'ช่วงที่ 3 • กับดักที่คนสอบพลาดบ่อย' : 'Beat 3 • Classic Trap Alert'}
                 </span>
-                <p style={{ fontSize: 13.4, lineHeight: 1.56, color: '#F1F5F9', marginTop: 3 }}>
-                  {turn.text}
-                </p>
+                <span className="mono" style={{ fontSize: 11, fontWeight: 700, color: 'var(--teal-dark)' }}>
+                  {activeTurnIdx + 1} / {timedTurns.length} • {fmtTime(timedTurns[activeTurnIdx]?.startSec || 0)}
+                </span>
               </div>
-            );
-          })}
+
+              <LessonVisual lessonId={lesson.id} isThai={isThai} />
+
+              <div
+                style={{
+                  padding: '8px 10px',
+                  borderRadius: 10,
+                  background: activeTurnIdx >= 4 ? 'var(--amber-soft)' : 'var(--teal-soft)',
+                  color: activeTurnIdx >= 4 ? 'var(--amber-ink)' : 'var(--teal-ink)',
+                  fontSize: 12.4,
+                  fontWeight: 600,
+                  lineHeight: 1.48
+                }}
+              >
+                {activeTurnIdx < 2
+                  ? enrichment?.intuition?.[lang] || lesson.summary[lang]
+                  : activeTurnIdx < 4
+                    ? (lesson.keyRules[0]?.[lang] || lesson.formulas?.join(' • ') || lesson.summary[lang])
+                    : (isThai ? `กับดักต้องระวัง: ${lesson.thaiTrapCallout.th}` : `Trap Watch: ${lesson.thaiTrapCallout.en}`)}
+              </div>
+            </div>
+          )}
+
+          {/* Click-to-Seek Timestamped Transcript */}
+          <div className="podcast-transcript">
+            {timedTurns.map((turn, idx) => {
+              const isOui = turn.speaker === 'CoachOui';
+              const isActive = idx === activeTurnIdx && (playing || currentTime > 0);
+              return (
+                <button
+                  key={idx}
+                  type="button"
+                  className={`podcast-turn podcast-turn-seek ${isOui ? 'host-oui' : 'host-pim'} ${isActive ? 'active-live' : ''}`}
+                  onClick={() => {
+                    setCurrentTime(turn.startSec);
+                    if (audioRef.current) {
+                      audioRef.current.currentTime = turn.startSec;
+                      audioRef.current.playbackRate = speed;
+                      audioRef.current.play().then(() => setPlaying(true)).catch(() => {});
+                    }
+                  }}
+                >
+                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', width: '100%', gap: 8 }}>
+                    <span className="podcast-speaker-tag">
+                      <Mic size={11} /> {isOui ? 'Coach Oui' : 'Host Pim'}
+                      {isActive && playing && (
+                        <span className="eq-bars" aria-hidden="true">
+                          <i />
+                          <i />
+                          <i />
+                        </span>
+                      )}
+                    </span>
+                    <span
+                      className="mono"
+                      style={{
+                        fontSize: 10.5,
+                        fontWeight: 700,
+                        padding: '1px 6px',
+                        borderRadius: 6,
+                        background: isActive ? '#2DD4BF' : 'rgba(255,255,255,0.1)',
+                        color: isActive ? '#05262B' : '#CBD5E1'
+                      }}
+                    >
+                      {fmtTime(turn.startSec)}
+                    </span>
+                  </div>
+                  <p style={{ fontSize: 13.4, lineHeight: 1.56, color: '#F1F5F9', marginTop: 4 }}>
+                    {turn.text}
+                  </p>
+                </button>
+              );
+            })}
+          </div>
         </div>
       )}
 
