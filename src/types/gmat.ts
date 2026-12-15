@@ -92,6 +92,21 @@ export interface Question {
   targetTimeSec: number;
 }
 
+export interface LessonDeepDive {
+  heading: BilingualText;
+  body: BilingualText;
+  keyTakeaway: BilingualText;
+  miniExample?: string;
+}
+
+export interface LessonQuickCheck {
+  prompt: string;
+  promptTh: string;
+  options: string[];
+  correctIndex: number;
+  explanation: BilingualText;
+}
+
 export interface Lesson {
   id: string;
   section: SectionId;
@@ -99,14 +114,27 @@ export interface Lesson {
   track: 'BOTH' | 'DEEP_ONLY';
   estMinutes: number;
   summary: BilingualText;
+  intuition?: BilingualText;
   keyRules: BilingualText[];
   formulas?: string[];
+  deepDiveSections?: LessonDeepDive[];
+  comparisonTable?: {
+    headers: string[];
+    rows: string[][];
+  };
   thaiTrapCallout: BilingualText;
   workedExample: {
     problem: string;
     formal: BilingualText;
     shortcut: BilingualText;
   };
+  extraWorkedExamples?: {
+    level: string;
+    problem: string;
+    formal: BilingualText;
+    shortcut: BilingualText;
+  }[];
+  quickCheck?: LessonQuickCheck[];
   audioScript: BilingualText;
 }
 
