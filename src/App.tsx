@@ -19,6 +19,7 @@ import { reviewCardSM2 } from './utils/sm2';
 export function App() {
   const [state, setState] = useState<UserState>(() => loadUserState());
   const [activeTab, setActiveTab] = useState<NavTab>('home');
+  const [learnInitialTab, setLearnInitialTab] = useState<'LESSONS' | 'GUIDE'>('LESSONS');
   const [practiceSection, setPracticeSection] = useState<'ALL' | SectionId>('ALL');
   const [syncStatus, setSyncStatus] = useState<'idle' | 'syncing' | 'synced'>('idle');
   const [syncModalOpen, setSyncModalOpen] = useState(false);
@@ -63,7 +64,10 @@ export function App() {
   return (
     <Layout
       activeTab={activeTab}
-      onTabChange={setActiveTab}
+      onTabChange={(tab) => {
+        if (tab === 'learn') setLearnInitialTab('LESSONS');
+        setActiveTab(tab);
+      }}
       languageMode={state.languageMode}
       onLanguageChange={(mode) => setState((prev) => ({ ...prev, languageMode: mode }))}
       darkMode={state.darkMode}
@@ -77,6 +81,10 @@ export function App() {
         <HomeView
           state={state}
           onNavigate={setActiveTab}
+          onOpenExamGuide={() => {
+            setLearnInitialTab('GUIDE');
+            setActiveTab('learn');
+          }}
           onSelectTrack={(track) => setState((prev) => ({ ...prev, studyTrack: track }))}
           onUpdateTargetScore={(score) => setState((prev) => ({ ...prev, targetScore: score }))}
         />
@@ -84,9 +92,12 @@ export function App() {
 
       {activeTab === 'learn' && (
         <LearnView
+          key={learnInitialTab}
           languageMode={state.languageMode}
           studyTrack={state.studyTrack}
           completedLessons={state.completedLessons}
+          initialTab={learnInitialTab}
+          onOpenMocks={() => setActiveTab('mocks')}
           onToggleLessonComplete={(id) =>
             setState((prev) => {
               const exists = prev.completedLessons.includes(id);

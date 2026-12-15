@@ -17,6 +17,7 @@ import { CURRICULUM_LESSONS } from '../data/curriculum';
 interface HomeViewProps {
   state: UserState;
   onNavigate: (tab: NavTab) => void;
+  onOpenExamGuide: () => void;
   onSelectTrack: (track: StudyTrack) => void;
   onUpdateTargetScore: (score: number) => void;
 }
@@ -24,6 +25,7 @@ interface HomeViewProps {
 export const HomeView: React.FC<HomeViewProps> = ({
   state,
   onNavigate,
+  onOpenExamGuide,
   onSelectTrack,
   onUpdateTargetScore
 }) => {
@@ -236,6 +238,9 @@ export const HomeView: React.FC<HomeViewProps> = ({
           </div>
 
           <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+            <button type="button" className="btn btn-primary btn-sm" onClick={onOpenExamGuide}>
+              <BookOpen size={14} /> {isThai ? 'คู่มือสอบ GMAT 2026' : '2026 GMAT Guide'}
+            </button>
             <button type="button" className="btn btn-secondary btn-sm" onClick={() => onNavigate('learn')}>
               <Headphones size={14} /> {isThai ? 'โหมดฟังสรุปเดินทาง' : 'Commute Audio'}
             </button>

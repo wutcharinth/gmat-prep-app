@@ -5,27 +5,34 @@ import {
   Lightbulb,
   BookOpen,
   Sparkles,
-  PlayCircle
+  PlayCircle,
+  Info
 } from 'lucide-react';
 import { CURRICULUM_LESSONS } from '../data/curriculum';
 import type { LanguageMode, Lesson, SectionId, StudyTrack } from '../types/gmat';
 import { VoiceButton } from '../components/VoiceButton';
+import { ExamGuide } from '../components/ExamGuide';
 
 interface LearnViewProps {
   languageMode: LanguageMode;
   studyTrack: StudyTrack;
   completedLessons: string[];
+  initialTab?: 'LESSONS' | 'GUIDE';
   onToggleLessonComplete: (lessonId: string) => void;
   onPracticeSubtopic: (section: SectionId, subtopicId: string) => void;
+  onOpenMocks?: () => void;
 }
 
 export const LearnView: React.FC<LearnViewProps> = ({
   languageMode,
   studyTrack,
   completedLessons,
+  initialTab = 'LESSONS',
   onToggleLessonComplete,
-  onPracticeSubtopic
+  onPracticeSubtopic,
+  onOpenMocks
 }) => {
+  const [learnTab, setLearnTab] = useState<'LESSONS' | 'GUIDE'>(initialTab);
   const [sectionFilter, setSectionFilter] = useState<'ALL' | SectionId>('ALL');
   const [selectedId, setSelectedId] = useState<string>(CURRICULUM_LESSONS[0].id);
   const [commuteMode, setCommuteMode] = useState(false);
@@ -50,23 +57,49 @@ export const LearnView: React.FC<LearnViewProps> = ({
     <div style={{ display: 'flex', flexDirection: 'column', gap: 18 }}>
       <div className="page-header">
         <div>
-          <h1 className="page-title">{isThai ? 'บทเรียนหลัก & คลังสูตรลัด' : 'Curriculum & Commute Audio Hub'}</h1>
+          <h1 className="page-title">{isThai ? 'บทเรียนหลัก & คู่มือข้อสอบ GMAT 2026' : 'Curriculum & Latest GMAT Exam Guide'}</h1>
           <p className="page-sub">
-            {studyTrack === 'FAST_TRACK'
-              ? isThai ? 'โหมดเร่งรัด 20 ชม. — เน้นสูตรลัดและจุดออกสอบสูงสุด' : 'Fast-Track 20h Mode — highest-yield core lessons & shortcuts.'
-              : isThai ? 'โหมดเจาะลึก 3–6 เดือน — ครบทุกบทและเทคนิคระดับ 675–705+' : 'Deep Mastery Track — full 675–705+ syllabus with mastery gates.'}
+            {learnTab === 'GUIDE'
+              ? isThai ? 'เข้าใจโครงสร้างข้อสอบ GMAT ล่าสุด (Focus Edition) ตั้งแต่ต้นจนจบในหน้าเดียว' : 'End-to-end overview of the latest GMAT Focus Edition format, timing, scoring & rules.'
+              : studyTrack === 'FAST_TRACK'
+                ? isThai ? 'โหมดเร่งรัด 20 ชม. — เน้นสูตรลัดและจุดออกสอบสูงสุด' : 'Fast-Track 20h Mode — highest-yield core lessons & shortcuts.'
+                : isThai ? 'โหมดเจาะลึก 3–6 เดือน — ครบทุกบทและเทคนิคระดับ 675–705+' : 'Deep Mastery Track — full 675–705+ syllabus with mastery gates.'}
           </p>
         </div>
 
-        <button
-          type="button"
-          className={`btn ${commuteMode ? 'btn-primary' : 'btn-secondary'}`}
-          onClick={() => setCommuteMode((v) => !v)}
-        >
-          <Headphones size={16} />
-          <span>{isThai ? 'โหมดฟังสรุปตอนเดินทาง' : 'Commute Audio Mode'}</span>
-        </button>
+        <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', alignItems: 'center' }}>
+          <div className="seg-tabs">
+            <button type="button" className={`seg-tab ${learnTab === 'LESSONS' ? 'active' : ''}`} onClick={() => setLearnTab('LESSONS')}>
+              <BookOpen size={14} style={{ marginRight: 5, verticalAlign: '-2px' }} />
+              {isThai ? 'บทเรียน & สูตร' : 'Lessons'}
+            </button>
+            <button type="button" className={`seg-tab ${learnTab === 'GUIDE' ? 'active' : ''}`} onClick={() => setLearnTab('GUIDE')}>
+              <Info size={14} style={{ marginRight: 5, verticalAlign: '-2px' }} />
+              {isThai ? 'คู่มือสอบ GMAT 2026' : 'Latest GMAT Guide'}
+            </button>
+          </div>
+
+          {learnTab === 'LESSONS' && (
+            <button
+              type="button"
+              className={`btn btn-sm ${commuteMode ? 'btn-primary' : 'btn-secondary'}`}
+              onClick={() => setCommuteMode((v) => !v)}
+            >
+              <Headphones size={15} />
+              <span>{isThai ? 'ฟังสรุปเดินทาง' : 'Commute Audio'}</span>
+            </button>
+          )}
+        </div>
       </div>
+
+      {learnTab === 'GUIDE' ? (
+        <ExamGuide
+          languageMode={languageMode}
+          onStartPractice={() => onPracticeSubtopic('QR', 'qr-number-properties')}
+          onStartMock={onOpenMocks}
+        />
+      ) : (
+        <>
 
       {/* Commute Audio Playlist Drawer */}
       {commuteMode && (
@@ -299,6 +332,8 @@ export const LearnView: React.FC<LearnViewProps> = ({
           </div>
         </article>
       </div>
+        </>
+      )}
     </div>
   );
 };
