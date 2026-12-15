@@ -2,7 +2,7 @@
 set -euo pipefail
 
 # Turnkey Google NotebookLM Long-Form (10+ min) Podcast Generator & Auto-Uploader for GMAT Focus 705+ Prep App
-# Uses jacob-bd/notebooklm-mcp-cli (`nlm` CLI + `notebooklm-mcp` MCP server)
+# Compatible with macOS default Bash 3.2+ and Linux Bash 4/5+.
 #
 # Usage:
 #   ./scripts/setup-notebooklm.sh th          # Generate 10+ min Thai NotebookLM Audio Overviews + upload to app
@@ -12,11 +12,17 @@ set -euo pipefail
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 SOURCES_DIR="$REPO_ROOT/notebooklm-sources"
 OUT_DIR="$REPO_ROOT/notebooklm-audio-out"
+SOURCE_MAP="$OUT_DIR/.source_ids.tsv"
 APP_URL="${GMAT_APP_URL:-https://gmat-prep-app-6af.pages.dev}"
 LANG_CODE="${1:-th}"
 MODE="${2:-all}" # "all" (EP 00 + all 10 lessons) or "master" (EP 00 only)
 
+# Ensure common macOS / Linux tool bin paths are on PATH
+USER_PY_BIN="$(python3 -c 'import site; print(site.USER_BASE + "/bin")' 2>/dev/null || true)"
+export PATH="$HOME/.local/bin:$HOME/.cargo/bin:/opt/homebrew/bin:/usr/local/bin:${USER_PY_BIN:+$USER_PY_BIN:}$PATH"
+
 mkdir -p "$OUT_DIR"
+: > "$SOURCE_MAP"
 
 echo "=== 1. Checking notebooklm-mcp-cli (nlm) ==="
 if ! command -v nlm >/dev/null 2>&1; then
@@ -25,11 +31,17 @@ if ! command -v nlm >/dev/null 2>&1; then
   elif command -v pipx >/dev/null 2>&1; then
     pipx install notebooklm-mcp-cli
   else
-    python3 -m pip install --user notebooklm-mcp-cli
+    python3 -m pip install --user --break-system-packages notebooklm-mcp-cli 2>/dev/null \
+      || python3 -m pip install --user notebooklm-mcp-cli
   fi
-else
-  echo "nlm found: $(command -v nlm)"
+  hash -r 2>/dev/null || true
 fi
+
+if ! command -v nlm >/dev/null 2>&1; then
+  echo "Could not find 'nlm' on PATH after install. Try installing uv first: curl -LsSf https://astral.sh/uv/install.sh | sh"
+  exit 1
+fi
+echo "nlm found: $(command -v nlm)"
 
 echo ""
 echo "=== 2. Checking Google NotebookLM Authentication ==="
@@ -51,8 +63,6 @@ echo "Created Notebook ID: $NB_ID"
 
 echo ""
 echo "=== 4. Uploading GMAT Focus 2026 Master Guide + All 10 Lesson Sources ==="
-declare -A SOURCE_IDS
-
 upload_source() {
   local key="$1"
   local file="$2"
@@ -67,7 +77,12 @@ try:
     print(d.get("id") or d.get("source_id") or d.get("source",{}).get("id",""))
 except Exception:
     print("")' <<< "$res")
-  SOURCE_IDS["$key"]="$sid"
+  printf '%s\t%s\n' "$key" "$sid" >> "$SOURCE_MAP"
+}
+
+get_source_id() {
+  local key="$1"
+  awk -F '\t' -v k="$key" '$1 == k { print $2; exit }' "$SOURCE_MAP"
 }
 
 upload_source "master-overview" "$SOURCES_DIR/00-gmat-focus-705-master-guide.md"
@@ -123,7 +138,7 @@ if [ "$MODE" = "all" ]; then
     [[ "$base" == 00-* ]] && continue
     lesson_id="${base#[0-9][0-9]-}"
     lesson_id="${lesson_id%.md}"
-    sid="${SOURCE_IDS[$lesson_id]:-}"
+    sid="$(get_source_id "$lesson_id")"
     echo ""
     echo "-> Creating NotebookLM Long Audio for lesson: $lesson_id (source: ${sid:-all})"
     if [ -n "$sid" ]; then
