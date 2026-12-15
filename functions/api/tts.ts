@@ -24,8 +24,7 @@ const VOICE_MAP: Record<string, VoiceConfig> = {
     gender: 'male',
     lang: 'th',
     geminiVoice: 'Charon',
-    styleHint:
-      'Speak as a warm, natural, fluent native Thai male GMAT coach having a relaxed one-on-one conversation—clear Thai tones, natural breathing pauses, zero robotic cadence'
+    styleHint: 'warm, clear, conversational'
   },
   'male-en': {
     id: 'nnthePCX6vYRLXKINRBo',
@@ -33,8 +32,7 @@ const VOICE_MAP: Record<string, VoiceConfig> = {
     gender: 'male',
     lang: 'en',
     geminiVoice: 'Puck',
-    styleHint:
-      'Speak as a warm, confident male GMAT strategist explaining concepts naturally like a top podcast host, with natural cadence and conversational pauses'
+    styleHint: 'warm, confident, conversational'
   },
   'female-th': {
     id: 'hpp4J3VqNfWAUOO0d1Us',
@@ -42,8 +40,7 @@ const VOICE_MAP: Record<string, VoiceConfig> = {
     gender: 'female',
     lang: 'th',
     geminiVoice: 'Kore',
-    styleHint:
-      'Speak as a warm, friendly, fluent native Thai female GMAT educator explaining clearly with natural Thai intonation, smooth phrasing, and lively conversational rhythm'
+    styleHint: 'warm, friendly, conversational'
   },
   'female-en': {
     id: 'EXAVITQu4vr4xnSDxMaL',
@@ -51,8 +48,7 @@ const VOICE_MAP: Record<string, VoiceConfig> = {
     gender: 'female',
     lang: 'en',
     geminiVoice: 'Aoede',
-    styleHint:
-      'Speak as a reassuring, articulate female GMAT coach explaining ideas conversationally with natural inflection and clear pacing'
+    styleHint: 'reassuring, clear, conversational'
   }
 };
 
@@ -191,7 +187,7 @@ export const onRequestPost = async (context: {
   const spokenText = normalizeForSpeech(rawText, chosen.lang);
 
   // 0. Check Cloudflare KV Audio Cache (instant replay & saves ElevenLabs/Gemini quota!)
-  const cacheKey = `tts_v4:${profileKey}:${elevenVoiceId}:${await sha256Hex(spokenText)}`;
+  const cacheKey = `tts_v5:${profileKey}:${elevenVoiceId}:${await sha256Hex(spokenText)}`;
   if (env.GMAT_SYNC) {
     try {
       const hit = await env.GMAT_SYNC.getWithMetadata(cacheKey, 'arrayBuffer');
@@ -306,9 +302,17 @@ export const onRequestPost = async (context: {
     }
   }
 
-  // 2. High-quality Studio Fallback: Full Gemini 3.8 Flash TTS first, then Flash-Lite TTS
+  // 2. High-quality Studio Fallback: Full Gemini 3.8 Flash TTS first (with runaway-duration guard), then Flash-Lite TTS
   if (env.GEMINI_API_KEY) {
-    for (const model of ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts']) {
+    const bcp47 = chosen.lang === 'th' ? 'th-TH' : 'en-US';
+    // Guard against occasional generative TTS looping: max ~1.8x normal speaking time
+    const maxAllowedSec = Math.max(48, Math.ceil(spokenText.length * 0.115));
+    const attempts = ['gemini-3.8-flash-tts', 'gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts'];
+    let fallbackBytes: Uint8Array | null = null;
+    let fallbackMime = 'audio/wav';
+    let fallbackProvider = '';
+
+    for (const model of attempts) {
       try {
         const gmUrl = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`;
         const gmResp = await fetch(gmUrl, {
@@ -331,6 +335,7 @@ export const onRequestPost = async (context: {
             generationConfig: {
               responseModalities: ['AUDIO'],
               speechConfig: {
+                languageCode: bcp47,
                 voiceConfig: {
                   prebuiltVoiceConfig: { voiceName: chosen.geminiVoice }
                 }
@@ -348,6 +353,18 @@ export const onRequestPost = async (context: {
             const audioBytes = base64ToUint8Array(inline.data);
             const mimeType = inline.mimeType || 'audio/wav';
             const provider = `${model}:${chosen.label}`;
+            const estWavSec = mimeType.includes('wav') ? (audioBytes.byteLength - 44) / 48000 : 0;
+
+            if (estWavSec > maxAllowedSec) {
+              // Keep shortest fallback only if all retries fail, but do NOT cache runaway audio
+              if (!fallbackBytes || audioBytes.byteLength < fallbackBytes.byteLength) {
+                fallbackBytes = audioBytes;
+                fallbackMime = mimeType;
+                fallbackProvider = provider;
+              }
+              continue;
+            }
+
             cachePut(cacheKey, audioBytes, mimeType, provider);
             return new Response(audioBytes, {
               status: 200,
@@ -363,6 +380,18 @@ export const onRequestPost = async (context: {
       } catch {
         // Try next Gemini model
       }
+    }
+
+    if (fallbackBytes) {
+      return new Response(fallbackBytes, {
+        status: 200,
+        headers: {
+          'Content-Type': fallbackMime,
+          'Cache-Control': 'no-store',
+          'X-TTS-Provider': `${fallbackProvider}:UNVERIFIED`,
+          ...(elDiag ? { 'X-ElevenLabs-Diag': elDiag } : {})
+        }
+      });
     }
   }
 

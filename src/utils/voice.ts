@@ -129,7 +129,7 @@ export function stopVoicePlayback(): void {
  * Splits long 5+ minute scripts into smooth ~680-char chunks along paragraph and sentence boundaries
  * so playback starts in ~1.5s while subsequent chunks prefetch seamlessly in the background.
  */
-function splitIntoSpeechChunks(text: string, maxChars = 680): string[] {
+export function splitIntoSpeechChunks(text: string, maxChars = 480): string[] {
   const cleaned = text.trim();
   if (cleaned.length <= maxChars) return [cleaned];
 
@@ -258,7 +258,8 @@ export async function speakText(
     overrideProfile ?? (lang === 'en' ? `${preferredGender}-en` : `${preferredGender}-th`);
   const effectiveLang: 'en' | 'th' = getVoiceProfileLang(profile);
 
-  const chunks = splitIntoSpeechChunks(cleanText, 680);
+  const maxChars = effectiveLang === 'en' ? 460 : 580;
+  const chunks = splitIntoSpeechChunks(cleanText, maxChars);
   onProgress?.(1, chunks.length);
 
   // Fetch chunk 0 immediately so playback begins quickly

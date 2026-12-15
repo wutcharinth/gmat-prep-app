@@ -128,19 +128,19 @@ export const LessonVisual: React.FC<LessonVisualProps> = ({ lessonId, isThai }) 
             <path d="M184 135 C235 135, 240 95, 290 95" fill="none" stroke="#2563EB" strokeWidth="5" className="svg-dash" />
 
             {/* Combined Tank */}
-            <rect x="296" y="34" width="144" height="122" rx="16" fill="#0B1F3A" stroke="#2DD4BF" strokeWidth="2.5" />
-            <rect x="302" y="92" width="132" height="58" rx="10" fill="rgba(45,212,191,0.35)" className="svg-fill-rise" />
-            <text x="368" y="68" textAnchor="middle" fill="#FFF" fontSize="14" fontWeight="700">1/6 + 1/3</text>
-            <text x="368" y="92" textAnchor="middle" fill="#2DD4BF" fontSize="20" fontWeight="800">= 1/2 / hr</text>
-            <text x="368" y="136" textAnchor="middle" fill="#FFF" fontSize="15" fontWeight="800">Total: 2 hrs</text>
+            <rect x="292" y="32" width="146" height="126" rx="16" fill="#0B1F3A" stroke="#2DD4BF" strokeWidth="2.5" />
+            <rect x="298" y="108" width="134" height="44" rx="10" fill="rgba(45,212,191,0.32)" className="svg-fill-rise" />
+            <text x="365" y="62" textAnchor="middle" fill="#E2E8F0" fontSize="13.5" fontWeight="700">1/6 + 1/3</text>
+            <text x="365" y="88" textAnchor="middle" fill="#2DD4BF" fontSize="18.5" fontWeight="800">= 1/2 / hr</text>
+            <text x="365" y="136" textAnchor="middle" fill="#FFF" fontSize="15" fontWeight="800">Total: 2 hrs</text>
 
             {/* Formula Box */}
-            <rect x="462" y="44" width="154" height="102" rx="14" fill="rgba(234,88,12,0.12)" stroke="#EA580C" strokeWidth="1.5" />
-            <text x="539" y="72" textAnchor="middle" fill="#EA580C" fontSize="13" fontWeight="800">705+ SHORTCUT</text>
-            <text x="539" y="102" textAnchor="middle" fill="#0F172A" fontSize="18" fontWeight="800" fontFamily="JetBrains Mono, monospace">
+            <rect x="454" y="42" width="168" height="106" rx="14" fill="rgba(234,88,12,0.12)" stroke="#EA580C" strokeWidth="1.5" />
+            <text x="538" y="70" textAnchor="middle" fill="#EA580C" fontSize="12.5" fontWeight="800">705+ SHORTCUT</text>
+            <text x="538" y="99" textAnchor="middle" fill="#0F172A" fontSize="14.5" fontWeight="800" fontFamily="JetBrains Mono, monospace">
               (A × B) / (A + B)
             </text>
-            <text x="539" y="128" textAnchor="middle" fill="#475569" fontSize="13">(6×3)/(6+3) = 2h</text>
+            <text x="538" y="126" textAnchor="middle" fill="#475569" fontSize="12.5">(6 × 3) / (6 + 3) = 2h</text>
           </svg>
         </div>
       );
