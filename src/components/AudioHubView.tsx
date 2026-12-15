@@ -243,10 +243,10 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({ languageMode, onSele
           <div style={{ minWidth: 0, flex: '1 1 260px' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap', marginBottom: 4 }}>
               <span className="badge badge-success">
-                <CheckCircle2 size={11} /> {isThai ? 'พร้อมฟังในแอปทันที • ภาพเล่าเรื่อง + สคริปต์ซิงค์' : 'Ready In-App • Visual Story + Live Transcript'}
+                <CheckCircle2 size={11} /> {isThai ? 'Google NotebookLM • 24:05 นาที • ภาพเล่าเรื่อง + ถอดเสียงซิงค์' : 'Google NotebookLM • 24:05 • Visual Story + Synced Transcript'}
               </span>
               <span className="badge badge-teal">
-                <Headphones size={11} /> Male & Female Voices
+                <Headphones size={11} /> Male &amp; Female Voices
               </span>
             </div>
             <h2 style={{ fontSize: 18.5, fontWeight: 800, lineHeight: 1.3 }}>
@@ -564,7 +564,7 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({ languageMode, onSele
                       <span className="badge badge-blue" style={{ fontSize: 10 }}>{lesson.section}</span>
                       {hasCustom ? (
                         <span className="badge badge-success" style={{ fontSize: 10 }}>
-                          <CheckCircle2 size={10} /> Custom Audio
+                          <CheckCircle2 size={10} /> NotebookLM
                         </span>
                       ) : (
                         <span className="badge badge-teal" style={{ fontSize: 10 }}>2-Host AI</span>

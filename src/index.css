@@ -2426,6 +2426,10 @@ body {
   gap: 6px;
 }
 
+.story-timeline.story-timeline-7 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
 .story-scene-pill {
   display: flex;
   flex-direction: column;
@@ -2830,6 +2834,9 @@ body {
   }
   .story-timeline {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .story-timeline.story-timeline-7 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .story-grid-compare {
     grid-template-columns: 1fr;

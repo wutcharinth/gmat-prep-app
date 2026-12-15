@@ -4,9 +4,13 @@ import {
   BookmarkCheck,
   Calculator,
   CheckCircle2,
-  Clock,
-  Layers,
+  Compass,
+  Eye,
+  GitBranch,
+  Grid,
+  Map,
   Mic,
+  Scale,
   ShieldAlert,
   Sparkles,
   Target,
@@ -47,8 +51,8 @@ export const PodcastVisualNarrative: React.FC<PodcastVisualNarrativeProps> = ({
 
   return (
     <div className="story-stage">
-      {/* Top 6-Scene Interactive Story Timeline */}
-      <div className="story-timeline" role="tablist" aria-label="Podcast visual story chapters">
+      {/* Top 7-Scene Interactive Story Timeline */}
+      <div className="story-timeline story-timeline-7" role="tablist" aria-label="Podcast visual story chapters">
         {MASTER_OVERVIEW_SCENES.map((scene) => {
           const isCurrent = scene.id === activeSceneId;
           const isPast = scene.index < activeScene.index;
@@ -61,7 +65,9 @@ export const PodcastVisualNarrative: React.FC<PodcastVisualNarrativeProps> = ({
               onClick={() => onSelectScene(scene.startSec)}
               className={`story-scene-pill ${isCurrent ? 'active' : isPast ? 'past' : ''}`}
             >
-              <span className="story-scene-num mono">{scene.index}</span>
+              <span className="story-scene-num mono">
+                {scene.index} • {formatSec(scene.startSec)}
+              </span>
               <span className="story-scene-label">{isThai ? scene.shortTh : scene.shortEn}</span>
             </button>
           );
@@ -74,7 +80,7 @@ export const PodcastVisualNarrative: React.FC<PodcastVisualNarrativeProps> = ({
         <div className="story-canvas-top">
           <div style={{ display: 'flex', alignItems: 'center', gap: 7, flexWrap: 'wrap' }}>
             <span className="story-badge-teal mono">
-              SCENE {activeScene.index}/6 • {formatSec(activeScene.startSec)}–{formatSec(activeScene.endSec)}
+              SCENE {activeScene.index}/{MASTER_OVERVIEW_SCENES.length} • {formatSec(activeScene.startSec)}–{formatSec(activeScene.endSec)}
             </span>
             <span className="story-badge-amber">{activeScene.statBadge}</span>
           </div>
@@ -96,21 +102,21 @@ export const PodcastVisualNarrative: React.FC<PodcastVisualNarrativeProps> = ({
           {isThai ? activeScene.headlineTh : activeScene.headlineEn}
         </h3>
 
-        {/* Bespoke Animated Visual Infographic per Scene */}
+        {/* Bespoke Animated Visual Infographic matching each of the 7 real NotebookLM scenes */}
         <div className="story-graphic-box">
           {activeSceneId === 'evolution' && (
             <div className="story-grid-compare">
               <div className="story-mini-card muted">
-                <span className="story-mini-eyebrow">GMAT รุ่นเก่า (Classic)</span>
-                <strong className="mono" style={{ fontSize: 20, color: '#94A3B8', textDecoration: 'line-through' }}>
-                  3 ชม. 7 น.
+                <span className="story-mini-eyebrow">ภาพจำแบบเดิม</span>
+                <strong style={{ fontSize: 16, color: '#94A3B8', textDecoration: 'line-through' }}>
+                  ท่องสูตร 100 หน้า • คิดเลขถึกทน
                 </strong>
                 <div className="story-mini-list">
                   <span className="story-strike">
-                    <XCircle size={13} color="#F87171" /> AWA (เขียนเรียงความ)
+                    <XCircle size={13} color="#F87171" /> กดปุ่มรัวสู้บอสแบบไร้แผน
                   </span>
                   <span className="story-strike">
-                    <XCircle size={13} color="#F87171" /> Sentence Correction
+                    <XCircle size={13} color="#F87171" /> แข่งคิดเลขเร็วทีละขั้น
                   </span>
                 </div>
               </div>
@@ -120,138 +126,173 @@ export const PodcastVisualNarrative: React.FC<PodcastVisualNarrativeProps> = ({
               </div>
 
               <div className="story-mini-card highlight">
-                <span className="story-mini-eyebrow" style={{ color: '#5EEAD4' }}>GMAT Focus 2026</span>
-                <strong className="mono" style={{ fontSize: 22, color: '#FFFFFF' }}>
-                  2 ชม. 15 น.
+                <span className="story-mini-eyebrow" style={{ color: '#5EEAD4' }}>GMAT Focus 2026 (205–805)</span>
+                <strong style={{ fontSize: 17, color: '#FFFFFF' }}>
+                  Executive Decision Making
                 </strong>
                 <div className="story-mini-list">
                   <span>
-                    <CheckCircle2 size={13} color="#2DD4BF" /> ตัดเรื่องท่องจำ เหลือ 3 ทักษะธุรกิจ
+                    <CheckCircle2 size={13} color="#2DD4BF" /> เป้า 675–705+ ด้วยโมเดลความคิด
                   </span>
                   <span>
-                    <CheckCircle2 size={13} color="#2DD4BF" /> ใช้จริงสำหรับ Harvard / Wharton / INSEAD
+                    <CheckCircle2 size={13} color="#2DD4BF" /> Roadmap 8–12 สัปดาห์ 3 พาร์ต (QR 21 • VR 23 • DI 20)
                   </span>
                 </div>
               </div>
             </div>
           )}
 
-          {activeSceneId === 'sections' && (
+          {activeSceneId === 'quant_tricks' && (
             <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
-              <div className="story-grid-3">
-                {[
-                  { code: 'QR', name: 'Quantitative', q: '21 ข้อ', time: '45 น.', note: 'เลข & ตรรกะ (ไม่ใช้ Calc)', color: '#2DD4BF' },
-                  { code: 'VR', name: 'Verbal', q: '23 ข้อ', time: '45 น.', note: 'CR + RC (ไร้แกรมมาร์ SC)', color: '#60A5FA' },
-                  { code: 'DI', name: 'Data Insights', q: '20 ข้อ', time: '45 น.', note: 'DS • MSR • ตาราง • กราฟ', color: '#FB923C' }
-                ].map((sec) => (
-                  <div key={sec.code} className="story-pillar" style={{ borderColor: `${sec.color}55` }}>
-                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-                      <span className="mono" style={{ fontWeight: 800, fontSize: 12, color: sec.color }}>{sec.code}</span>
-                      <span className="mono" style={{ fontSize: 11, color: '#CBD5E1' }}>{sec.time}</span>
-                    </div>
-                    <strong style={{ fontSize: 18, color: '#FFFFFF', marginTop: 2 }}>{sec.q}</strong>
-                    <span style={{ fontSize: 11.5, color: '#CBD5E1' }}>{sec.name}</span>
-                    <span style={{ fontSize: 11, color: '#94A3B8', marginTop: 2 }}>{sec.note}</span>
+              <div className="story-grid-2-even">
+                <div className="story-mini-card highlight" style={{ padding: 11 }}>
+                  <span className="story-mini-eyebrow" style={{ color: '#5EEAD4', display: 'inline-flex', alignItems: 'center', gap: 5 }}>
+                    <Eye size={13} /> แว่นเอกซเรย์ DNA ตัวเลข
+                  </span>
+                  <strong className="mono" style={{ fontSize: 16.5, color: '#FFFFFF', marginTop: 2 }}>
+                    180 = 2² × 3² × 5¹
+                  </strong>
+                  <span className="mono" style={{ fontSize: 12, color: '#5EEAD4', marginTop: 2 }}>
+                    (2+1) × (2+1) × (1+1) = 18 ตัวประกอบ!
+                  </span>
+                  <span style={{ fontSize: 11, color: '#CBD5E1', marginTop: 2 }}>
+                    +1 คือทางเลือก &ldquo;ไม่หยิบเลขนั้นเลย (กำลัง 0)&rdquo; • ตัวประกอบคี่ = กำลังสองสมบูรณ์
+                  </span>
+                </div>
+
+                <div className="story-mini-card" style={{ padding: 11 }}>
+                  <span className="story-mini-eyebrow" style={{ color: '#FDBA74', display: 'inline-flex', alignItems: 'center', gap: 5 }}>
+                    <Target size={13} /> วัฏจักรหลักหน่วย (วนรอบ 4)
+                  </span>
+                  <div style={{ display: 'flex', gap: 6, marginTop: 6, flexWrap: 'wrap' }}>
+                    {['7¹ → 7', '7² → 9', '7³ → 3', '7⁴ → 1'].map((step, i) => (
+                      <span
+                        key={step}
+                        className="mono"
+                        style={{
+                          padding: '4px 8px',
+                          borderRadius: 8,
+                          fontSize: 11.5,
+                          fontWeight: 800,
+                          background: i === 1 ? 'rgba(45,212,191,0.22)' : 'rgba(255,255,255,0.08)',
+                          border: `1px solid ${i === 1 ? '#2DD4BF' : 'rgba(255,255,255,0.14)'}`,
+                          color: i === 1 ? '#5EEAD4' : '#E2E8F0'
+                        }}
+                      >
+                        {step}
+                      </span>
+                    ))}
                   </div>
-                ))}
-              </div>
-              <div className="story-footer-strip">
-                <span><Layers size={13} color="#2DD4BF" /> เลือกเรียงลำดับพาร์ตเองได้ 6 แบบ</span>
-                <span><Clock size={13} color="#FBBF24" /> พักเบรก 10 นาที 1 ครั้ง</span>
+                  <span style={{ fontSize: 11.5, color: '#CBD5E1', marginTop: 6 }}>
+                    หาหลักหน่วยใน 15 วิ: เอาเลขชี้กำลังหาร 4 ดูเศษ!
+                  </span>
+                </div>
               </div>
             </div>
           )}
 
           {activeSceneId === 'scoring' && (
-            <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
-              {/* Precision 205-805 Scale Bar */}
-              <div>
-                <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 11, color: '#94A3B8', marginBottom: 6 }} className="mono">
-                  <span>205</span>
-                  <span>565 (Avg)</span>
-                  <span style={{ color: '#5EEAD4', fontWeight: 800 }}>675 (Top 5%)</span>
-                  <span style={{ color: '#FBBF24', fontWeight: 800 }}>705+ (Top 1%)</span>
-                  <span>805</span>
-                </div>
-                <div className="story-scale-track">
-                  <div className="story-scale-fill" style={{ width: '84%' }} />
-                  <span className="story-scale-dot" style={{ left: '78%' }} title="675" />
-                  <span className="story-scale-dot gold" style={{ left: '84%' }} title="705+" />
-                </div>
+            <div className="story-grid-3">
+              <div className="story-pillar" style={{ borderColor: '#2DD4BF55' }}>
+                <span className="mono" style={{ fontSize: 11, color: '#5EEAD4', fontWeight: 800 }}>TRAP #1 • หลักหน่วย</span>
+                <strong className="mono" style={{ fontSize: 16, color: '#FFFFFF', marginTop: 3 }}>7²⁰²⁶ → 9</strong>
+                <span style={{ fontSize: 11.2, color: '#CBD5E1', marginTop: 3 }}>
+                  2026 ÷ 4 เหลือเศษ 2 → ตกตัวที่ 2 ของลูป [7, 9, 3, 1]
+                </span>
               </div>
 
-              {/* Equal-Weight 3-Section Split for 695-705+ */}
-              <div className="story-grid-3">
-                {[
-                  { label: 'Quant เป้า', val: '85+', sub: 'สเกล 60–90', pct: 84, color: '#2DD4BF' },
-                  { label: 'Verbal เป้า', val: '84+', sub: 'สเกล 60–90', pct: 80, color: '#60A5FA' },
-                  { label: 'DI เป้า', val: '82+', sub: 'สเกล 60–90', pct: 74, color: '#FB923C' }
-                ].map((b) => (
-                  <div key={b.label} className="story-pillar" style={{ borderColor: `${b.color}45` }}>
-                    <span style={{ fontSize: 11.5, color: '#CBD5E1' }}>{b.label}</span>
-                    <strong className="mono" style={{ fontSize: 20, color: b.color }}>{b.val}</strong>
-                    <div style={{ height: 5, borderRadius: 99, background: 'rgba(255,255,255,0.1)', overflow: 'hidden', marginTop: 4 }}>
-                      <div style={{ height: '100%', width: `${b.pct}%`, background: b.color, borderRadius: 99 }} />
-                    </div>
-                    <span style={{ fontSize: 10.5, color: '#94A3B8', marginTop: 2 }}>{b.sub} • น้ำหนักเท่ากัน</span>
-                  </div>
-                ))}
+              <div className="story-pillar" style={{ borderColor: '#60A5FA55' }}>
+                <span className="mono" style={{ fontSize: 11, color: '#93C5FD', fontWeight: 800 }}>TRAP #2 • พีชคณิต</span>
+                <strong className="mono" style={{ fontSize: 16, color: '#FFFFFF', marginTop: 3 }}>√(x²) = |x|</strong>
+                <span style={{ fontSize: 11.2, color: '#CBD5E1', marginTop: 3 }}>
+                  และถ้า x² &lt; x แปลว่า x อยู่ในช่วงเศษส่วน 0 &lt; x &lt; 1 เท่านั้น
+                </span>
+              </div>
+
+              <div className="story-pillar" style={{ borderColor: '#FB923C55' }}>
+                <span className="mono" style={{ fontSize: 11, color: '#FDBA74', fontWeight: 800 }}>TRAP #3 • โยโย่ %</span>
+                <strong className="mono" style={{ fontSize: 16, color: '#FFFFFF', marginTop: 3 }}>1.2 × 0.8 = 0.96</strong>
+                <span style={{ fontSize: 11.2, color: '#CBD5E1', marginTop: 3 }}>
+                  100 → +20% (120) → −20% เหลือ 96! ห้ามบวกลบ % ตรงๆ
+                </span>
               </div>
             </div>
           )}
 
           {activeSceneId === 'cat_edit' && (
             <div className="story-grid-2-even">
-              {/* SVG Adaptive CAT Curve + Unanswered Cliff */}
-              <div className="story-mini-card" style={{ padding: 12 }}>
+              {/* Teeter-Totter Alligation Lever Visual */}
+              <div className="story-mini-card highlight" style={{ padding: 12 }}>
                 <span className="story-mini-eyebrow" style={{ color: '#5EEAD4', display: 'inline-flex', alignItems: 'center', gap: 5 }}>
-                  <TrendingUp size={13} /> เส้นทาง CAT ปรับระดับอัตโนมัติ
+                  <Scale size={13} /> โมเดลคานงัด Teeter-Totter (ไร้สมการ)
                 </span>
-                <svg viewBox="0 0 260 104" width="100%" style={{ marginTop: 4, display: 'block' }} aria-label="CAT adaptive curve">
-                  <line x1="16" y1="86" x2="246" y2="86" stroke="rgba(255,255,255,0.14)" strokeWidth="1" />
-                  <line x1="16" y1="24" x2="246" y2="24" stroke="rgba(45,212,191,0.22)" strokeDasharray="3 3" strokeWidth="1" />
-                  <text x="195" y="19" fill="#5EEAD4" fontSize="9.5" fontWeight="700">โซน 705+</text>
-                  <path
-                    d="M 20 72 L 62 56 L 104 42 L 142 48 L 182 28 L 222 22"
-                    fill="none"
-                    stroke="#2DD4BF"
-                    strokeWidth="3"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                  />
-                  <path
-                    d="M 182 28 L 238 82"
-                    fill="none"
-                    stroke="#F87171"
-                    strokeWidth="2.4"
-                    strokeDasharray="4 3"
-                    strokeLinecap="round"
-                  />
-                  <circle cx="222" cy="22" r="4.5" fill="#2DD4BF" />
-                  <circle cx="238" cy="82" r="4.5" fill="#F87171" />
-                  <text x="160" y="97" fill="#FCA5A5" fontSize="9.5" fontWeight="700">ปล่อยว่าง = ดิ่งแรง!</text>
+                <svg viewBox="0 0 260 92" width="100%" style={{ marginTop: 4, display: 'block' }} aria-label="Teeter totter mixture lever">
+                  <line x1="28" y1="48" x2="232" y2="48" stroke="#2DD4BF" strokeWidth="3.5" strokeLinecap="round" />
+                  <polygon points="104,50 94,68 114,68" fill="#FBBF24" />
+                  <circle cx="28" cy="48" r="6" fill="#60A5FA" />
+                  <circle cx="232" cy="48" r="6" fill="#FB923C" />
+                  <text x="16" y="34" fill="#93C5FD" fontSize="11" fontWeight="800">30%</text>
+                  <text x="90" y="34" fill="#FBBF24" fontSize="11.5" fontWeight="800">50%</text>
+                  <text x="210" y="34" fill="#FDBA74" fontSize="11" fontWeight="800">100%</text>
+                  <text x="54" y="64" fill="#CBD5E1" fontSize="10" fontWeight="700">ห่าง 20</text>
+                  <text x="154" y="64" fill="#CBD5E1" fontSize="10" fontWeight="700">ห่าง 50</text>
+                  <text x="48" y="84" fill="#5EEAD4" fontSize="10.5" fontWeight="800">สลับฝั่ง → สัดส่วน 50 : 20 = 5 : 2</text>
                 </svg>
               </div>
 
-              {/* Bookmark & 3-Edit Shield */}
-              <div className="story-mini-card highlight" style={{ padding: 12, justifyContent: 'space-between' }}>
-                <span className="story-mini-eyebrow" style={{ color: '#5EEAD4', display: 'inline-flex', alignItems: 'center', gap: 5 }}>
-                  <BookmarkCheck size={13} /> Question Review & Edit
+              {/* CAT + Double-Set Matrix */}
+              <div className="story-mini-card" style={{ padding: 12, justifyContent: 'space-between' }}>
+                <span className="story-mini-eyebrow" style={{ color: '#FDBA74', display: 'inline-flex', alignItems: 'center', gap: 5 }}>
+                  <BookmarkCheck size={13} /> CAT 3-Edit &amp; Double-Set Matrix
                 </span>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: 7, marginTop: 6 }}>
                   <div className="story-rule-row">
-                    <ShieldAlert size={14} color="#FCA5A5" style={{ flexShrink: 0 }} />
-                    <span>ห้ามปล่อยข้อว่างเด็ดขาด — ต้องกดเลือกคำตอบทุกข้อ</span>
+                    <TrendingUp size={14} color="#2DD4BF" style={{ flexShrink: 0 }} />
+                    <span><strong>Review &amp; Edit (3 ข้อ):</strong> ตอบรอบแรกให้แม่นก่อน เพราะ CAT ประเมินทันที</span>
                   </div>
                   <div className="story-rule-row">
-                    <Clock size={14} color="#FBBF24" style={{ flexShrink: 0 }} />
-                    <span>ห้ามจมข้อยากเกิน <strong>2.5 นาที</strong> — ปักธงแล้วไปต่อ</span>
+                    <CheckCircle2 size={14} color="#60A5FA" style={{ flexShrink: 0 }} />
+                    <span><strong>At least 1:</strong> ใช้ 1 − P(ไม่เกิดเลย) • จัดกลุ่มให้มัดกาวแล้วคลาย</span>
                   </div>
                   <div className="story-rule-row">
-                    <CheckCircle2 size={14} color="#2DD4BF" style={{ flexShrink: 0 }} />
-                    <span>ย้อนกลับมาแก้คำตอบได้สูงสุด <strong>3 ข้อ / พาร์ต</strong></span>
+                    <Grid size={14} color="#FBBF24" style={{ flexShrink: 0 }} />
+                    <span><strong>Matrix 2×2:</strong> แทนวงกลมเวนน์ แก้โจทย์เซตซ้อนทับเร็วกว่า 3 เท่า</span>
                   </div>
                 </div>
+              </div>
+            </div>
+          )}
+
+          {activeSceneId === 'verbal_tricks' && (
+            <div className="story-grid-3">
+              <div className="story-pillar" style={{ borderColor: '#2DD4BF55' }}>
+                <span className="mono" style={{ fontSize: 11, color: '#5EEAD4', fontWeight: 800, display: 'inline-flex', alignItems: 'center', gap: 4 }}>
+                  <GitBranch size={12} /> NEGATION TEST
+                </span>
+                <strong style={{ fontSize: 14, color: '#FFFFFF', marginTop: 3 }}>เติมคำว่า &ldquo;ไม่&rdquo; ทดสอบ Assumption</strong>
+                <span style={{ fontSize: 11.2, color: '#CBD5E1', marginTop: 3 }}>
+                  ถ้าปฏิเสธช้อยส์แล้วข้อสรุปพังทลาย = คำตอบที่ใช่ (ระวัง ปฏิเสธ &ldquo;ทั้งหมด&rdquo; ≠ &ldquo;ไม่มีเลย&rdquo;)
+                </span>
+              </div>
+
+              <div className="story-pillar" style={{ borderColor: '#60A5FA55' }}>
+                <span className="mono" style={{ fontSize: 11, color: '#93C5FD', fontWeight: 800, display: 'inline-flex', alignItems: 'center', gap: 4 }}>
+                  <Scale size={12} /> VARIANCE TEST
+                </span>
+                <strong style={{ fontSize: 14, color: '#FFFFFF', marginTop: 3 }}>ทดสอบสองขั้ว ใช่ / ไม่ใช่</strong>
+                <span style={{ fontSize: 11.2, color: '#CBD5E1', marginTop: 3 }}>
+                  ใช้กับโจทย์ Evaluate: ถ้าตอบสองขั้วแล้วแผนเหวี่ยงสำเร็จ vs พังพินาศ = ช้อยส์ถูก
+                </span>
+              </div>
+
+              <div className="story-pillar" style={{ borderColor: '#FB923C55' }}>
+                <span className="mono" style={{ fontSize: 11, color: '#FDBA74', fontWeight: 800, display: 'inline-flex', alignItems: 'center', gap: 4 }}>
+                  <Map size={12} /> RC 5-WORD MAP
+                </span>
+                <strong style={{ fontSize: 14, color: '#FFFFFF', marginTop: 3 }}>ย่อหน้าละ 5 คำ + Pivot Words</strong>
+                <span style={{ fontSize: 11.2, color: '#CBD5E1', marginTop: 3 }}>
+                  อ่านแบบ Google Maps จับตา However / Yet — 80% ของคำถามออกตรงจุดเปลี่ยนทิศ!
+                </span>
               </div>
             </div>
           )}
@@ -259,34 +300,33 @@ export const PodcastVisualNarrative: React.FC<PodcastVisualNarrativeProps> = ({
           {activeSceneId === 'data_insights' && (
             <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
               <div className="story-grid-2-even">
-                <div className="story-mini-card muted" style={{ padding: 11 }}>
-                  <span className="story-mini-eyebrow" style={{ color: '#FCA5A5', display: 'inline-flex', alignItems: 'center', gap: 5 }}>
-                    <XCircle size={13} /> Quantitative Reasoning
-                  </span>
-                  <strong style={{ fontSize: 15, color: '#FFFFFF', marginTop: 2 }}>ห้ามใช้เครื่องคิดเลข</strong>
-                  <span style={{ fontSize: 11.5, color: '#94A3B8', marginTop: 2 }}>เน้นประมาณค่า เลขสวย และตัดช้อยส์ไว</span>
-                </div>
                 <div className="story-mini-card highlight" style={{ padding: 11 }}>
                   <span className="story-mini-eyebrow" style={{ color: '#5EEAD4', display: 'inline-flex', alignItems: 'center', gap: 5 }}>
-                    <Calculator size={13} /> Data Insights (DI)
+                    <CheckCircle2 size={13} /> กฎเหล็ก Data Sufficiency
                   </span>
-                  <strong style={{ fontSize: 15, color: '#FFFFFF', marginTop: 2 }}>มีเครื่องคิดเลขบนหน้าจอ!</strong>
-                  <span style={{ fontSize: 11.5, color: '#CCFBF1', marginTop: 2 }}>กด Sort ตาราง • เช็กหน่วย K/M • ตัด AD/BCE</span>
+                  <strong style={{ fontSize: 14.5, color: '#FFFFFF', marginTop: 2 }}>
+                    Definite NO = เพียงพอ (Sufficient)
+                  </strong>
+                  <span style={{ fontSize: 11.5, color: '#CCFBF1', marginTop: 2 }}>
+                    ล้างข้อมูลเงื่อนไข (1) ทิ้งก่อนเช็ก (2) เพื่อป้องกัน C-Trap • ประมาณค่าแทนกด Calc
+                  </span>
+                </div>
+
+                <div className="story-mini-card" style={{ padding: 11 }}>
+                  <span className="story-mini-eyebrow" style={{ color: '#FDBA74', display: 'inline-flex', alignItems: 'center', gap: 5 }}>
+                    <ShieldAlert size={13} /> เทคนิคเขย่าอสมการ FROZEN
+                  </span>
+                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: 5, marginTop: 6 }}>
+                    {['F: Fractions', 'R: Repeats', 'O: One', 'Z: Zero', 'E: Extremes', 'N: Negatives'].map((tag) => (
+                      <span key={tag} className="story-di-chip">
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
                 </div>
               </div>
-
-              <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
-                {[
-                  'Data Sufficiency (AD/BCE)',
-                  'Multi-Source Reasoning',
-                  'Table Analysis (Sort)',
-                  'Graphics Interpretation',
-                  'Two-Part Analysis'
-                ].map((tag) => (
-                  <span key={tag} className="story-di-chip">
-                    {tag}
-                  </span>
-                ))}
+              <div className="story-footer-strip">
+                <span><Calculator size={13} color="#2DD4BF" /> DI 20 ข้อมี On-Screen Calc แต่ Top 1% เน้นประมาณค่าไว</span>
               </div>
             </div>
           )}
@@ -295,31 +335,31 @@ export const PodcastVisualNarrative: React.FC<PodcastVisualNarrativeProps> = ({
             <div className="story-grid-3">
               {[
                 {
-                  step: 'ขั้น 1',
-                  title: 'เรียนบทภาพ 10 บท',
-                  desc: 'เข้าใจแก่น ทางลัด 705+ และกับดักหลักก่อนลุยโจทย์',
+                  step: 'MSR 45 วิ',
+                  title: 'สแกนสารบัญทุกแท็บ',
+                  desc: 'ทำดัชนี 3 แท็บก่อนอ่านโจทย์ ลดแพนิก + กด Sort ตารางหามัธยฐานทันที',
                   color: '#2DD4BF'
                 },
                 {
-                  step: 'ขั้น 2',
-                  title: 'ฝึกจับเวลา + Error Log',
-                  desc: 'จดสาเหตุทุกข้อที่พลาด อุดรอยรั่วซ้ำซากให้หมด',
+                  step: 'ถอย 1 ก้าว',
+                  title: 'มองเห็นแพทเทิร์นเบื้องหลัง',
+                  desc: 'แยก % Change ออกจากมูลค่าจริง และมองโครงสร้างก่อนลงมือคำนวณ',
                   color: '#60A5FA'
                 },
                 {
-                  step: 'ขั้น 3',
-                  title: 'สอบ CAT 4–6 ชุด + ฟังทวน',
-                  desc: 'จำลองเวลาจริง 2 ชม. 15 น. + เปิดพอดแคสต์ทบทวนระหว่างเดินทาง',
+                  step: 'EXECUTIVE LENS',
+                  title: 'จากผู้รับ → ผู้ควบคุมข้อมูล',
+                  desc: 'นำโมเดลการตัดสินใจ 705+ ไปใช้ได้จริงทั้งห้องสอบและการบริหารงาน',
                   color: '#FB923C'
                 }
               ].map((st) => (
                 <div key={st.step} className="story-pillar" style={{ borderColor: `${st.color}55` }}>
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-                    <span className="mono" style={{ fontSize: 11.5, fontWeight: 800, color: st.color }}>{st.step}</span>
-                    <Target size={14} color={st.color} />
+                    <span className="mono" style={{ fontSize: 11, fontWeight: 800, color: st.color }}>{st.step}</span>
+                    <Compass size={14} color={st.color} />
                   </div>
-                  <strong style={{ fontSize: 14.5, color: '#FFFFFF', marginTop: 4 }}>{st.title}</strong>
-                  <span style={{ fontSize: 11.8, color: '#CBD5E1', lineHeight: 1.45, marginTop: 3 }}>{st.desc}</span>
+                  <strong style={{ fontSize: 14, color: '#FFFFFF', marginTop: 4 }}>{st.title}</strong>
+                  <span style={{ fontSize: 11.5, color: '#CBD5E1', lineHeight: 1.45, marginTop: 3 }}>{st.desc}</span>
                 </div>
               ))}
             </div>

@@ -524,7 +524,7 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
 
           <a
             href={audioUrl}
-            download={`gmat-${lesson.id}-${lang}.wav`}
+            download={uploadedMeta?.filename || `gmat-${lesson.id}-${lang}.wav`}
             className="btn btn-secondary btn-sm"
             style={{ background: 'rgba(255,255,255,0.1)', color: '#FFFFFF', borderColor: 'rgba(255,255,255,0.2)' }}
             title="Download Audio"
@@ -534,8 +534,8 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
         </div>
       )}
 
-      {/* Synchronized Visual Narrative + Click-to-Seek Timestamped Transcript */}
-      {timedTurns.length > 0 && (
+      {/* Synchronized Visual Narrative (works for BOTH real uploaded NotebookLM 10+ min audio AND 2-host episodes) */}
+      {(audioUrl || timedTurns.length > 0) && (
         <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
           {/* Visual Story Header + Transcript Export Controls */}
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>
@@ -552,28 +552,54 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
               </span>
             </button>
 
-            <div style={{ display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
-              <span style={{ fontSize: 11.5, color: '#94A3B8', display: 'inline-flex', alignItems: 'center', gap: 4 }}>
-                <FileText size={12} color="#5EEAD4" />
-                {isThai ? 'แตะบรรทัดใดก็ได้เพื่อข้ามเสียงไปจุดนั้น' : 'Tap any turn to jump audio'}
-              </span>
-              <button
-                type="button"
-                className="podcast-export-btn"
-                onClick={async () => {
-                  const text = [
-                    `${lesson.title[lang]} (2-Host Podcast Transcript)`,
-                    '-----------------------------------------',
-                    ...timedTurns.map(
-                      (t, i) =>
-                        `[${fmtTime(t.startSec)}] ${i + 1}. ${t.speaker === 'MaleHost' || t.speaker === 'CoachOui' ? 'Male Voice' : 'Female Voice'}: ${t.text}`
-                    )
-                  ].join('\n\n');
-                  try {
-                    await navigator.clipboard.writeText(text);
-                    setCopiedTranscript(true);
-                    window.setTimeout(() => setCopiedTranscript(false), 2200);
-                  } catch {
+            {timedTurns.length > 0 && (
+              <div style={{ display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
+                <span style={{ fontSize: 11.5, color: '#94A3B8', display: 'inline-flex', alignItems: 'center', gap: 4 }}>
+                  <FileText size={12} color="#5EEAD4" />
+                  {isThai ? 'แตะบรรทัดใดก็ได้เพื่อข้ามเสียงไปจุดนั้น' : 'Tap any turn to jump audio'}
+                </span>
+                <button
+                  type="button"
+                  className="podcast-export-btn"
+                  onClick={async () => {
+                    const text = [
+                      `${lesson.title[lang]} (2-Host Podcast Transcript)`,
+                      '-----------------------------------------',
+                      ...timedTurns.map(
+                        (t, i) =>
+                          `[${fmtTime(t.startSec)}] ${i + 1}. ${t.speaker === 'MaleHost' || t.speaker === 'CoachOui' ? 'Male Voice' : 'Female Voice'}: ${t.text}`
+                      )
+                    ].join('\n\n');
+                    try {
+                      await navigator.clipboard.writeText(text);
+                      setCopiedTranscript(true);
+                      window.setTimeout(() => setCopiedTranscript(false), 2200);
+                    } catch {
+                      const blob = new Blob([text], { type: 'text/plain;charset=utf-8' });
+                      const url = URL.createObjectURL(blob);
+                      const a = document.createElement('a');
+                      a.href = url;
+                      a.download = `gmat-${lesson.id}-${lang}-transcript.txt`;
+                      a.click();
+                      URL.revokeObjectURL(url);
+                    }
+                  }}
+                >
+                  {copiedTranscript ? <Check size={12} color="#2DD4BF" /> : <Copy size={12} />}
+                  <span>{copiedTranscript ? (isThai ? 'คัดลอกแล้ว' : 'Copied') : (isThai ? 'คัดลอกสคริปต์' : 'Copy Transcript')}</span>
+                </button>
+                <button
+                  type="button"
+                  className="podcast-export-btn"
+                  onClick={() => {
+                    const text = [
+                      `${lesson.title[lang]} (2-Host Podcast Transcript)`,
+                      '-----------------------------------------',
+                      ...timedTurns.map(
+                        (t, i) =>
+                          `[${fmtTime(t.startSec)}] ${i + 1}. ${t.speaker === 'MaleHost' || t.speaker === 'CoachOui' ? 'Male Voice' : 'Female Voice'}: ${t.text}`
+                      )
+                    ].join('\n\n');
                     const blob = new Blob([text], { type: 'text/plain;charset=utf-8' });
                     const url = URL.createObjectURL(blob);
                     const a = document.createElement('a');
@@ -581,76 +607,61 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
                     a.download = `gmat-${lesson.id}-${lang}-transcript.txt`;
                     a.click();
                     URL.revokeObjectURL(url);
-                  }
-                }}
-              >
-                {copiedTranscript ? <Check size={12} color="#2DD4BF" /> : <Copy size={12} />}
-                <span>{copiedTranscript ? (isThai ? 'คัดลอกแล้ว' : 'Copied') : (isThai ? 'คัดลอกสคริปต์' : 'Copy Transcript')}</span>
-              </button>
-              <button
-                type="button"
-                className="podcast-export-btn"
-                onClick={() => {
-                  const text = [
-                    `${lesson.title[lang]} (2-Host Podcast Transcript)`,
-                    '-----------------------------------------',
-                    ...timedTurns.map(
-                      (t, i) =>
-                        `[${fmtTime(t.startSec)}] ${i + 1}. ${t.speaker === 'MaleHost' || t.speaker === 'CoachOui' ? 'Male Voice' : 'Female Voice'}: ${t.text}`
-                    )
-                  ].join('\n\n');
-                  const blob = new Blob([text], { type: 'text/plain;charset=utf-8' });
-                  const url = URL.createObjectURL(blob);
-                  const a = document.createElement('a');
-                  a.href = url;
-                  a.download = `gmat-${lesson.id}-${lang}-transcript.txt`;
-                  a.click();
-                  URL.revokeObjectURL(url);
-                }}
-              >
-                <Download size={12} />
-                <span>.txt</span>
-              </button>
-            </div>
+                  }}
+                >
+                  <Download size={12} />
+                  <span>.txt</span>
+                </button>
+              </div>
+            )}
           </div>
 
           {/* Synchronized Visual Story Beat + Lesson SVG Diagram */}
-          {showVisualStory && (
-            <div className="studio-visual-narrative">
-              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 6 }}>
-                <span className="badge badge-teal" style={{ fontSize: 11 }}>
-                  {activeTurnIdx < 2
-                    ? isThai ? 'ช่วงที่ 1 • แก่นวิธีคิด (Core Intuition)' : 'Beat 1 • Core Intuition'
-                    : activeTurnIdx < 4
-                      ? isThai ? 'ช่วงที่ 2 • ทางลัด & สูตร 705+' : 'Beat 2 • 705+ Formula & Shortcut'
-                      : isThai ? 'ช่วงที่ 3 • กับดักที่คนสอบพลาดบ่อย' : 'Beat 3 • Classic Trap Alert'}
-                </span>
-                <span className="mono" style={{ fontSize: 11, fontWeight: 700, color: 'var(--teal-dark)' }}>
-                  {activeTurnIdx + 1} / {timedTurns.length} • {fmtTime(timedTurns[activeTurnIdx]?.startSec || 0)}
-                </span>
-              </div>
+          {showVisualStory && (() => {
+            const pct = duration > 0 ? currentTime / duration : 0;
+            const beatIndex =
+              timedTurns.length > 0
+                ? activeTurnIdx < 2 ? 0 : activeTurnIdx < 4 ? 1 : 2
+                : pct < 0.35 ? 0 : pct < 0.72 ? 1 : 2;
+            return (
+              <div className="studio-visual-narrative">
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 6 }}>
+                  <span className="badge badge-teal" style={{ fontSize: 11 }}>
+                    {beatIndex === 0
+                      ? isThai ? 'ช่วงที่ 1 • แก่นวิธีคิด (Core Intuition)' : 'Beat 1 • Core Intuition'
+                      : beatIndex === 1
+                        ? isThai ? 'ช่วงที่ 2 • ทางลัด & สูตร 705+' : 'Beat 2 • 705+ Formula & Shortcut'
+                        : isThai ? 'ช่วงที่ 3 • กับดักที่คนสอบพลาดบ่อย' : 'Beat 3 • Classic Trap Alert'}
+                  </span>
+                  <span className="mono" style={{ fontSize: 11, fontWeight: 700, color: 'var(--teal-dark)' }}>
+                    {timedTurns.length > 0
+                      ? `${activeTurnIdx + 1} / ${timedTurns.length} • ${fmtTime(timedTurns[activeTurnIdx]?.startSec || 0)}`
+                      : `${fmtTime(currentTime)} / ${fmtTime(duration)}`}
+                  </span>
+                </div>
 
-              <LessonVisual lessonId={lesson.id} isThai={isThai} />
+                <LessonVisual lessonId={lesson.id} isThai={isThai} />
 
-              <div
-                style={{
-                  padding: '8px 10px',
-                  borderRadius: 10,
-                  background: activeTurnIdx >= 4 ? 'var(--amber-soft)' : 'var(--teal-soft)',
-                  color: activeTurnIdx >= 4 ? 'var(--amber-ink)' : 'var(--teal-ink)',
-                  fontSize: 12.4,
-                  fontWeight: 600,
-                  lineHeight: 1.48
-                }}
-              >
-                {activeTurnIdx < 2
-                  ? enrichment?.intuition?.[lang] || lesson.summary[lang]
-                  : activeTurnIdx < 4
-                    ? (lesson.keyRules[0]?.[lang] || lesson.formulas?.join(' • ') || lesson.summary[lang])
-                    : (isThai ? `กับดักต้องระวัง: ${lesson.thaiTrapCallout.th}` : `Trap Watch: ${lesson.thaiTrapCallout.en}`)}
+                <div
+                  style={{
+                    padding: '8px 10px',
+                    borderRadius: 10,
+                    background: beatIndex === 2 ? 'var(--amber-soft)' : 'var(--teal-soft)',
+                    color: beatIndex === 2 ? 'var(--amber-ink)' : 'var(--teal-ink)',
+                    fontSize: 12.4,
+                    fontWeight: 600,
+                    lineHeight: 1.48
+                  }}
+                >
+                  {beatIndex === 0
+                    ? enrichment?.intuition?.[lang] || lesson.summary[lang]
+                    : beatIndex === 1
+                      ? (lesson.keyRules[0]?.[lang] || lesson.formulas?.join(' • ') || lesson.summary[lang])
+                      : (isThai ? `กับดักต้องระวัง: ${lesson.thaiTrapCallout.th}` : `Trap Watch: ${lesson.thaiTrapCallout.en}`)}
+                </div>
               </div>
-            </div>
-          )}
+            );
+          })()}
 
           {/* Click-to-Seek Timestamped Transcript */}
           <div className="podcast-transcript">
