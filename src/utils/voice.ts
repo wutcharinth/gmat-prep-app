@@ -1,7 +1,23 @@
-// Dual-Engine Voice Client: ElevenLabs (Oui Wutcharin Thai / Oui Wutcharin) + Gemini 3.8 Neural TTS + Web Speech fallback
-// Includes persistent global Playback Speed (0.75x - 1.75x) and Voice Profile preferences.
+// Dual-Engine Voice Client: ElevenLabs + Gemini 3.8 Neural TTS + Web Speech fallback
+// 4 Voice Profiles: Male Thai, Male Eng, Female Thai, Female Eng + persistent Playback Speed (0.75x - 1.75x).
 
-export type VoiceProfile = 'oui-th' | 'oui-en';
+export type VoiceProfile = 'male-th' | 'male-en' | 'female-th' | 'female-en';
+
+export interface VoiceProfileOption {
+  id: VoiceProfile;
+  label: string;
+  labelTh: string;
+  lang: 'th' | 'en';
+  gender: 'male' | 'female';
+}
+
+export const VOICE_PROFILES: readonly VoiceProfileOption[] = [
+  { id: 'male-th', label: 'Male Thai', labelTh: 'Male Thai', lang: 'th', gender: 'male' },
+  { id: 'male-en', label: 'Male Eng', labelTh: 'Male Eng', lang: 'en', gender: 'male' },
+  { id: 'female-th', label: 'Female Thai', labelTh: 'Female Thai', lang: 'th', gender: 'female' },
+  { id: 'female-en', label: 'Female Eng', labelTh: 'Female Eng', lang: 'en', gender: 'female' }
+] as const;
+
 export const PLAYBACK_SPEEDS = [0.75, 1, 1.25, 1.5, 1.75] as const;
 export type PlaybackSpeed = (typeof PLAYBACK_SPEEDS)[number];
 
@@ -25,15 +41,20 @@ function loadSpeed(): PlaybackSpeed {
 function loadVoiceProfile(): VoiceProfile {
   try {
     const raw = localStorage.getItem(VOICE_KEY);
-    if (raw === 'oui-th' || raw === 'oui-en') return raw;
+    if (raw === 'male-th' || raw === 'male-en' || raw === 'female-th' || raw === 'female-en') {
+      return raw;
+    }
+    // Migrate legacy saved preferences cleanly
+    if (raw === 'oui-th') return 'male-th';
+    if (raw === 'oui-en') return 'male-en';
   } catch {
     // ignore
   }
-  return 'oui-th';
+  return 'male-th';
 }
 
 let currentSpeed: PlaybackSpeed = typeof window !== 'undefined' ? loadSpeed() : 1;
-let currentVoiceProfile: VoiceProfile = typeof window !== 'undefined' ? loadVoiceProfile() : 'oui-th';
+let currentVoiceProfile: VoiceProfile = typeof window !== 'undefined' ? loadVoiceProfile() : 'male-th';
 
 function emitChange(): void {
   listeners.forEach((fn) => fn());
@@ -63,6 +84,10 @@ export function setPlaybackSpeed(speed: PlaybackSpeed): void {
 
 export function getVoiceProfile(): VoiceProfile {
   return currentVoiceProfile;
+}
+
+export function getVoiceProfileLang(profile: VoiceProfile): 'th' | 'en' {
+  return profile.endsWith('-en') ? 'en' : 'th';
 }
 
 export function setVoiceProfile(profile: VoiceProfile): void {
@@ -104,8 +129,12 @@ export async function speakText(
     return { engine: 'webspeech' };
   }
 
-  const profile: VoiceProfile = overrideProfile ?? (lang === 'th' ? 'oui-th' : currentVoiceProfile);
-  const cacheKey = `${profile}:${lang}:${cleanText}`;
+  // Respect the user's selected Male/Female gender preference matched to the spoken language
+  const preferredGender: 'male' | 'female' = currentVoiceProfile.startsWith('female') ? 'female' : 'male';
+  const profile: VoiceProfile =
+    overrideProfile ?? (lang === 'en' ? `${preferredGender}-en` : `${preferredGender}-th`);
+  const effectiveLang: 'en' | 'th' = getVoiceProfileLang(profile);
+  const cacheKey = `${profile}:${effectiveLang}:${cleanText}`;
   let cached = audioCache.get(cacheKey);
 
   if (!cached) {
@@ -115,7 +144,7 @@ export async function speakText(
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           text: cleanText,
-          lang,
+          lang: effectiveLang,
           voiceProfile: profile
         })
       });
@@ -147,19 +176,19 @@ export async function speakText(
       };
       audio.onerror = () => {
         activeAudio = null;
-        fallbackWebSpeech(cleanText, lang, currentSpeed, onEnd);
+        fallbackWebSpeech(cleanText, effectiveLang, currentSpeed, onEnd);
       };
       audio
         .play()
         .then(() => resolve({ engine, providerLabel: provider }))
         .catch(() => {
-          fallbackWebSpeech(cleanText, lang, currentSpeed, onEnd);
+          fallbackWebSpeech(cleanText, effectiveLang, currentSpeed, onEnd);
           resolve({ engine: 'webspeech' });
         });
     });
   }
 
-  fallbackWebSpeech(cleanText, lang, currentSpeed, onEnd);
+  fallbackWebSpeech(cleanText, effectiveLang, currentSpeed, onEnd);
   return { engine: 'webspeech' };
 }
 

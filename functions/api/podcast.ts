@@ -7,7 +7,7 @@ interface Env {
 }
 
 interface DialogueTurn {
-  speaker: 'CoachOui' | 'HostPim';
+  speaker: 'MaleHost' | 'FemaleHost';
   text: string;
   style?: string;
 }
@@ -68,34 +68,34 @@ export const onRequestPost = async (context: { request: Request; env: Env }) => 
     }
   }
 
-  // Step 1: Script a lively NotebookLM-style 2-host conversation using Gemini 3.8 Flash
+  // Step 1: Script a lively 2-host conversation using Gemini 3.8 Flash
   const formatDirective =
     format === 'brief'
       ? 'Keep it crisp and commute-friendly: exactly 5 turns total, max 2 short sentences per turn (~45 seconds spoken).'
       : format === 'trap_quiz'
-        ? 'Format as a fun 6-turn GMAT Trap Challenge: HostPim guesses a common 600-level trap answer, CoachOui playfully catches the trap and reveals the 705+ shortcut with a tiny numerical example.'
-        : 'Format as a warm, engaging 6-turn NotebookLM-style Deep Dive: explain WHY the concept works intuitively using concrete everyday numbers, highlight the fastest 705+ shortcut, and warn about the #1 trap.';
+        ? 'Format as a fun 6-turn GMAT Trap Challenge: FemaleHost guesses a common 600-level trap answer, MaleHost playfully catches the trap and reveals the 705+ shortcut with a tiny numerical example.'
+        : 'Format as a warm, engaging 6-turn Deep Dive: explain WHY the concept works intuitively using concrete everyday numbers, highlight the fastest 705+ shortcut, and warn about the #1 trap.';
 
   const scriptPrompt = followUp
     ? lang === 'th'
-      ? `คุณกำลังเขียนบทสนทนาสั้น 4 รอบระหว่าง 2 พิธีกรพอดแคสต์ GMAT ("CoachOui" โค้ชชายสายกลยุทธ์ 705+ และ "HostPim" พิธีกรร่วมหญิงช่างสงสัย) เพื่อตอบคำถามที่ผู้เรียนยกมือถามกลางรายการ
+      ? `คุณกำลังเขียนบทสนทนาสั้น 4 รอบระหว่าง 2 พิธีกรพอดแคสต์ GMAT ("MaleHost" พิธีกรชายสายกลยุทธ์ 705+ และ "FemaleHost" พิธีกรหญิงช่างสงสัย) เพื่อตอบคำถามที่ผู้เรียนยกมือถามกลางรายการ
 บทเรียน: ${body.title || lessonId}
 สรุปบทเรียน: ${body.summary || ''}
 คำถามของผู้เรียน: "${followUp}"
 กติกา:
 - ตอบภาษาไทยที่เป็นธรรมชาติ ฟังสนุก ชัดเจน ยกตัวอย่างตัวเลขจริงสั้น ๆ ให้เห็นภาพทันที
-- ห้ามใช้อีโมจิหรือสัญลักษณ์ Markdown พิเศษ (ให้อ่านออกเสียงลื่นไหล)
-- ส่งกลับเป็น JSON array เท่านั้น: [{"speaker":"CoachOui"|"HostPim","text":"...","style":"warm and clear"}]`
-      : `Write a lively 4-turn NotebookLM Interactive Q&A dialogue between two GMAT podcast hosts ("CoachOui", warm 705+ strategist, and "HostPim", curious co-host) answering a listener who just jumped in!
+- ห้ามเรียกชื่อเฉพาะส่วนตัวและห้ามใช้อีโมจิหรือสัญลักษณ์ Markdown พิเศษ
+- ส่งกลับเป็น JSON array เท่านั้น: [{"speaker":"MaleHost"|"FemaleHost","text":"...","style":"warm and clear"}]`
+      : `Write a lively 4-turn Interactive Q&A dialogue between two GMAT podcast hosts ("MaleHost", warm 705+ strategist, and "FemaleHost", curious co-host) answering a listener who just jumped in!
 Lesson: ${body.title || lessonId}
 Summary: ${body.summary || ''}
 Listener Question: "${followUp}"
 Rules:
 - Natural spoken English with a concrete tiny number example for crystal clarity.
-- No markdown symbols or emojis (pure clean spoken text).
-- Return ONLY a JSON array: [{"speaker":"CoachOui"|"HostPim","text":"...","style":"warm and engaging"}]`
+- Do not use personal host names, markdown symbols, or emojis.
+- Return ONLY a JSON array: [{"speaker":"MaleHost"|"FemaleHost","text":"...","style":"warm and engaging"}]`
     : lang === 'th'
-      ? `เขียนบทสนทนาพอดแคสต์สไตล์ NotebookLM Audio Overview ระหว่าง 2 พิธีกร ("CoachOui" โค้ชชายสาย GMAT 705+ เสียงอบอุ่นเข้าใจง่าย และ "HostPim" พิธีกรร่วมหญิงช่างซักถามแทนคนเรียน)
+      ? `เขียนบทสนทนาพอดแคสต์ระหว่าง 2 พิธีกร ("MaleHost" พิธีกรชายสาย GMAT 705+ เสียงอบอุ่นเข้าใจง่าย และ "FemaleHost" พิธีกรหญิงช่างซักถามแทนคนเรียน)
 บทเรียน: ${body.title || lessonId}
 ภาพรวม: ${body.summary || ''}
 กฎหลัก: ${(body.rules || []).slice(0, 4).join(' | ')}
@@ -104,10 +104,10 @@ Rules:
 รูปแบบ: ${formatDirective}
 กติกา:
 - ภาษาไทยธรรมชาติ สนุก กระชับ อธิบาย "ทำไม" ไม่ใช่แค่ท่องสูตร พร้อมตัวอย่างเลขง่าย ๆ ที่คิดตามในหัวได้ทันที
+- ห้ามใส่ชื่อเฉพาะส่วนตัวของพิธีกร และห้ามใช้สัญลักษณ์ Markdown เช่น *, #, backtick หรืออีโมจิ
 - แต่ละรอบไม่เกิน 2 ประโยคสั้น ๆ เพื่อให้เสียงพากย์คมชัดและโหลดไว
-- ห้ามใช้สัญลักษณ์ Markdown เช่น *, #, backtick หรืออีโมจิ
-- ส่งกลับเป็น JSON array เท่านั้น: [{"speaker":"CoachOui"|"HostPim","text":"...","style":"warm and energetic"}]`
-      : `Write a lively NotebookLM-style Audio Overview podcast script between two hosts ("CoachOui", an encouraging 705+ GMAT strategist, and "HostPim", an insightful co-host asking clarifying questions).
+- ส่งกลับเป็น JSON array เท่านั้น: [{"speaker":"MaleHost"|"FemaleHost","text":"...","style":"warm and energetic"}]`
+      : `Write a lively 2-host Audio Overview podcast script between two hosts ("MaleHost", an encouraging 705+ GMAT strategist, and "FemaleHost", an insightful co-host asking clarifying questions).
 Lesson: ${body.title || lessonId}
 Summary: ${body.summary || ''}
 Core Rules: ${(body.rules || []).slice(0, 4).join(' | ')}
@@ -116,9 +116,9 @@ Classic Trap: ${body.trap || ''}
 Format: ${formatDirective}
 Rules:
 - Conversational, crystal-clear spoken English explaining WHY the trick works with quick mental-math numbers.
+- Do not invent personal names for the hosts. No markdown asterisks, hashes, or emojis.
 - Keep each turn to 1–2 punchy sentences so audio generates quickly.
-- No markdown asterisks, hashes, or emojis.
-- Return ONLY a JSON array: [{"speaker":"CoachOui"|"HostPim","text":"...","style":"warm and energetic"}]`;
+- Return ONLY a JSON array: [{"speaker":"MaleHost"|"FemaleHost","text":"...","style":"warm and energetic"}]`;
 
   let turns: DialogueTurn[] = [];
   try {
@@ -155,11 +155,15 @@ Rules:
         turns = parsed
           .filter((t) => t && typeof t.text === 'string' && t.text.trim().length > 0)
           .slice(0, 8)
-          .map((t, idx) => ({
-            speaker: t.speaker === 'HostPim' ? 'HostPim' : idx % 2 === 1 && t.speaker !== 'CoachOui' ? 'HostPim' : 'CoachOui',
-            text: t.text.replace(/[*_`#]/g, '').trim(),
-            style: t.style || (t.speaker === 'HostPim' ? 'curious and upbeat' : 'warm, confident coach')
-          }));
+          .map((t, idx) => {
+            const isFemale =
+              t.speaker === 'FemaleHost' || (idx % 2 === 1 && t.speaker !== 'MaleHost');
+            return {
+              speaker: isFemale ? 'FemaleHost' : 'MaleHost',
+              text: t.text.replace(/[*_`#]/g, '').trim(),
+              style: t.style || (isFemale ? 'curious and upbeat' : 'warm, confident coach')
+            };
+          });
       }
     }
   } catch {
@@ -171,34 +175,34 @@ Rules:
       lang === 'th'
         ? [
             {
-              speaker: 'CoachOui',
-              text: `สวัสดีครับ ยินดีต้อนรับสู่ GMAT Audio Overview วันนี้เราจะมาเจาะลึกเรื่อง ${body.title || 'บทเรียนนี้'} กันแบบเข้าใจแก่นในหนึ่งนาทีครับ`,
+              speaker: 'MaleHost',
+              text: `สวัสดีครับ ยินดีต้อนรับสู่ GMAT Audio Overview วันนี้เราจะมาเจาะลึกเรื่อง ${body.title || 'บทเรียนนี้'} กันแบบเข้าใจแก่นครับ`,
               style: 'warm and energetic'
             },
             {
-              speaker: 'HostPim',
+              speaker: 'FemaleHost',
               text: `หัวใจสำคัญของบทนี้คืออะไรคะ แล้วจุดไหนที่คนสอบมักเสียคะแนนฟรีบ่อยที่สุด?`,
               style: 'curious and bright'
             },
             {
-              speaker: 'CoachOui',
+              speaker: 'MaleHost',
               text: `${body.summary || ''} และอย่าลืมระวังกับดักสำคัญครับ: ${body.trap || 'เช็กเงื่อนไขโจทย์ให้ครบก่อนเลือกคำตอบเสมอครับ'}`,
               style: 'clear, encouraging coach'
             }
           ]
         : [
             {
-              speaker: 'CoachOui',
+              speaker: 'MaleHost',
               text: `Welcome to your GMAT Focus Audio Overview! Today we are breaking down ${body.title || 'this core topic'} so the trick clicks permanently.`,
               style: 'warm and energetic'
             },
             {
-              speaker: 'HostPim',
+              speaker: 'FemaleHost',
               text: `Love it! What is the biggest mental shortcut and the classic trap we need to watch out for?`,
               style: 'curious and bright'
             },
             {
-              speaker: 'CoachOui',
+              speaker: 'MaleHost',
               text: `${body.summary || ''} And watch this high-frequency trap: ${body.trap || 'Always double-check boundary cases before locking in your answer.'}`,
               style: 'clear, encouraging coach'
             }
@@ -210,11 +214,14 @@ Rules:
   let mimeType = 'audio/wav';
   let ttsModelUsed = 'gemini-3.8-flash-tts';
 
+  const maleVoice = lang === 'en' ? 'Puck' : 'Charon';
+  const femaleVoice = lang === 'en' ? 'Aoede' : 'Kore';
+
   const ttsParts = turns.map((t) => ({
     text: t.text,
     speechMetadata: {
       speaker: t.speaker,
-      style: t.style || (t.speaker === 'CoachOui' ? 'warm and confident coach' : 'curious and upbeat')
+      style: t.style || (t.speaker === 'MaleHost' ? 'warm and confident coach' : 'curious and upbeat')
     }
   }));
 
@@ -232,8 +239,8 @@ Rules:
               speechConfig: {
                 multiSpeakerVoiceConfig: {
                   speakerVoiceConfigs: [
-                    { speaker: 'CoachOui', voiceConfig: { prebuiltVoiceConfig: { voiceName: 'Charon' } } },
-                    { speaker: 'HostPim', voiceConfig: { prebuiltVoiceConfig: { voiceName: 'Kore' } } }
+                    { speaker: 'MaleHost', voiceConfig: { prebuiltVoiceConfig: { voiceName: maleVoice } } },
+                    { speaker: 'FemaleHost', voiceConfig: { prebuiltVoiceConfig: { voiceName: femaleVoice } } }
                   ]
                 }
               }

@@ -3,17 +3,54 @@ interface Env {
   GEMINI_API_KEY?: string;
 }
 
-const VOICE_MAP: Record<string, { id: string; label: string; geminiVoice: string }> = {
-  'oui-th': {
+interface VoiceConfig {
+  id: string;
+  label: string;
+  gender: 'male' | 'female';
+  lang: 'th' | 'en';
+  geminiVoice: string;
+  styleHint: string;
+}
+
+const VOICE_MAP: Record<string, VoiceConfig> = {
+  'male-th': {
     id: 'd2sp22XmLZjgH0d7NWap',
-    label: 'Oui Wutcharin Thai',
-    geminiVoice: 'Charon'
+    label: 'Male Thai',
+    gender: 'male',
+    lang: 'th',
+    geminiVoice: 'Charon',
+    styleHint: 'Warm, articulate Thai male GMAT coach speaking naturally, clearly, and encouragingly'
   },
-  'oui-en': {
+  'male-en': {
     id: 'nnthePCX6vYRLXKINRBo',
-    label: 'Oui Wutcharin',
-    geminiVoice: 'Puck'
+    label: 'Male Eng',
+    gender: 'male',
+    lang: 'en',
+    geminiVoice: 'Puck',
+    styleHint: 'Warm, confident male GMAT coach speaking clear English at a natural study pace'
+  },
+  'female-th': {
+    id: 'hpp4J3VqNfWAUOO0d1Us', // Bella — Professional, Bright, Warm (multilingual v2)
+    label: 'Female Thai',
+    gender: 'female',
+    lang: 'th',
+    geminiVoice: 'Kore',
+    styleHint: 'Warm, bright, articulate Thai female GMAT educator speaking naturally, clearly, and encouragingly'
+  },
+  'female-en': {
+    id: 'EXAVITQu4vr4xnSDxMaL', // Sarah — Mature, Reassuring, Confident
+    label: 'Female Eng',
+    gender: 'female',
+    lang: 'en',
+    geminiVoice: 'Aoede',
+    styleHint: 'Warm, reassuring, articulate female GMAT educator speaking clear English at a natural study pace'
   }
+};
+
+// Backward-compatible aliases for any cached older sessions
+const PROFILE_ALIAS: Record<string, string> = {
+  'oui-th': 'male-th',
+  'oui-en': 'male-en'
 };
 
 function base64ToUint8Array(b64: string): Uint8Array {
@@ -41,16 +78,17 @@ export const onRequestPost = async (context: { request: Request; env: Env }) => 
   }
 
   const lang = body.lang === 'en' ? 'en' : 'th';
+  const normalizedReq = body.voiceProfile ? (PROFILE_ALIAS[body.voiceProfile] || body.voiceProfile) : '';
   const profileKey =
-    body.voiceProfile && VOICE_MAP[body.voiceProfile]
-      ? body.voiceProfile
+    normalizedReq && VOICE_MAP[normalizedReq]
+      ? normalizedReq
       : lang === 'th'
-        ? 'oui-th'
-        : 'oui-en';
+        ? 'male-th'
+        : 'male-en';
   const chosen = VOICE_MAP[profileKey];
   const elevenVoiceId = body.voiceId || chosen.id;
 
-  // 1. Primary: ElevenLabs custom cloned voices (Oui Wutcharin Thai / Oui Wutcharin)
+  // 1. Primary: ElevenLabs multilingual voices (Male Thai / Male Eng / Female Thai / Female Eng)
   if (env.ELEVENLABS_API_KEY) {
     try {
       const elResp = await fetch(
@@ -88,25 +126,23 @@ export const onRequestPost = async (context: { request: Request; env: Env }) => 
     }
   }
 
-  // 2. High-quality Neural Studio Fallback: Gemini 3.8 Flash-Lite TTS (132 languages incl. Thai)
+  // 2. High-quality Neural Studio Fallback: Gemini 3.8 Flash-Lite TTS (132 languages incl. Thai & English)
   if (env.GEMINI_API_KEY) {
     try {
-      const gmUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash-lite-tts:generateContent?key=${encodeURIComponent(env.GEMINI_API_KEY.trim())}`;
-      const styleHint =
-        lang === 'th'
-          ? 'Warm, articulate Thai male GMAT coach speaking naturally, clearly, and encouragingly'
-          : 'Warm, confident GMAT coach speaking clearly and encouragingly at a natural study pace';
-
+      const gmUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash-lite-tts:generateContent`;
       const gmResp = await fetch(gmUrl, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: {
+          'Content-Type': 'application/json',
+          'x-goog-api-key': env.GEMINI_API_KEY.trim()
+        },
         body: JSON.stringify({
           contents: [
             {
               parts: [
                 {
                   text,
-                  speechMetadata: { style: styleHint }
+                  speechMetadata: { style: chosen.styleHint }
                 }
               ]
             }
@@ -134,7 +170,7 @@ export const onRequestPost = async (context: { request: Request; env: Env }) => 
             headers: {
               'Content-Type': inline.mimeType || 'audio/wav',
               'Cache-Control': 'public, max-age=86400',
-              'X-TTS-Provider': 'gemini-3.8-flash-lite-tts'
+              'X-TTS-Provider': `gemini-3.8-flash-lite-tts:${chosen.label}`
             }
           });
         }

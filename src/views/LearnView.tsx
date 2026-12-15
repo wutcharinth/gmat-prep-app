@@ -38,10 +38,12 @@ import { StudyOwlMascot } from '../components/StudyOwlMascot';
 import {
   getPlaybackSpeed,
   getVoiceProfile,
+  getVoiceProfileLang,
   PLAYBACK_SPEEDS,
   setPlaybackSpeed,
   setVoiceProfile,
   subscribeVoicePrefs,
+  VOICE_PROFILES,
   type PlaybackSpeed,
   type VoiceProfile
 } from '../utils/voice';
@@ -216,10 +218,10 @@ export const LearnView: React.FC<LearnViewProps> = ({
                   <div>
                     <strong style={{ fontSize: 17, display: 'flex', alignItems: 'center', gap: 8 }}>
                       <PlayCircle size={19} color="#2DD4BF" />
-                      {isThai ? 'เพลย์ลิสต์เสียงสรุป (Oui Wutcharin Thai / EN)' : 'Commute Audio Briefings (Oui Wutcharin TH / EN)'}
+                      {isThai ? 'เพลย์ลิสต์เสียงสรุป 4 เสียง (Male / Female • TH / EN)' : 'Commute Audio Briefings (4 Voices: Male / Female • TH / EN)'}
                     </strong>
                     <p style={{ fontSize: 13, color: '#CBD5E1', marginTop: 3 }}>
-                      {isThai ? 'กดฟังสรุปสูตรและกับดักสำคัญแต่ละบทได้ทันทีระหว่างเดินทาง ปรับความเร็วได้ตามต้องการ' : 'Hands-free audio briefings for every core GMAT Focus domain with adjustable speed.'}
+                      {isThai ? 'เลือกฟังเสียงผู้ชายหรือผู้หญิง (ไทย/อังกฤษ) ปรับความเร็ว 0.75×–1.75× ได้ทันที' : 'Choose Male or Female voice in Thai or English with live 0.75×–1.75× speed control.'}
                     </p>
                   </div>
                   <div className="podcast-speed-bar">
@@ -238,7 +240,7 @@ export const LearnView: React.FC<LearnViewProps> = ({
                 </div>
               </div>
 
-              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(250px, 1fr))', gap: 10 }}>
+              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))', gap: 10 }}>
                 {CURRICULUM_LESSONS.map((l) => (
                   <div
                     key={l.id}
@@ -253,12 +255,14 @@ export const LearnView: React.FC<LearnViewProps> = ({
                   >
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 6 }}>
                       <span className="badge badge-teal">{l.section}</span>
-                      <span style={{ fontSize: 11.5, color: '#94A3B8' }}>~2 min • {voiceSpeed}×</span>
+                      <span style={{ fontSize: 11.5, color: '#94A3B8' }}>{voiceSpeed}×</span>
                     </div>
                     <strong style={{ fontSize: 14, lineHeight: 1.35 }}>{l.title[langKey]}</strong>
                     <div style={{ display: 'flex', gap: 6, marginTop: 'auto', flexWrap: 'wrap' }}>
-                      <VoiceButton text={l.audioScript.th} lang="th" voiceProfile="oui-th" label="Oui Thai" />
-                      <VoiceButton text={l.audioScript.en} lang="en" voiceProfile="oui-en" label="Oui EN" />
+                      <VoiceButton text={l.audioScript.th} lang="th" voiceProfile="male-th" label="Male Thai" />
+                      <VoiceButton text={l.audioScript.en} lang="en" voiceProfile="male-en" label="Male Eng" />
+                      <VoiceButton text={l.audioScript.th} lang="th" voiceProfile="female-th" label="Female Thai" />
+                      <VoiceButton text={l.audioScript.en} lang="en" voiceProfile="female-en" label="Female Eng" />
                     </div>
                   </div>
                 ))}
@@ -352,8 +356,8 @@ export const LearnView: React.FC<LearnViewProps> = ({
 
                 <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
                   <VoiceButton
-                    text={activeLesson.audioScript[langKey]}
-                    lang={langKey}
+                    text={activeLesson.audioScript[getVoiceProfileLang(voiceProfile)]}
+                    lang={getVoiceProfileLang(voiceProfile)}
                     voiceProfile={voiceProfile}
                     label={isThai ? 'ฟังสรุปบทนี้' : 'Audio Briefing'}
                   />
@@ -378,27 +382,23 @@ export const LearnView: React.FC<LearnViewProps> = ({
                 </div>
               </div>
 
-              {/* Voice Selector (Oui Wutcharin Thai / Oui Wutcharin) & Playback Speed Controls */}
+              {/* 4-Voice Selector (Male Thai, Male Eng, Female Thai, Female Eng) & Playback Speed */}
               <div className="voice-control-bar">
                 <div className="voice-chip-group" role="group" aria-label="Voice selection">
                   <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4, fontSize: 12, fontWeight: 700, color: 'var(--muted)', marginRight: 2 }}>
                     <Mic size={13} color="var(--teal)" />
                     {isThai ? 'เสียงพากย์:' : 'Voice:'}
                   </span>
-                  <button
-                    type="button"
-                    className={`voice-mini-pill ${voiceProfile === 'oui-th' ? 'active' : ''}`}
-                    onClick={() => setVoiceProfile('oui-th')}
-                  >
-                    Oui Wutcharin Thai
-                  </button>
-                  <button
-                    type="button"
-                    className={`voice-mini-pill ${voiceProfile === 'oui-en' ? 'active' : ''}`}
-                    onClick={() => setVoiceProfile('oui-en')}
-                  >
-                    Oui Wutcharin
-                  </button>
+                  {VOICE_PROFILES.map((vp) => (
+                    <button
+                      key={vp.id}
+                      type="button"
+                      className={`voice-mini-pill ${voiceProfile === vp.id ? 'active' : ''}`}
+                      onClick={() => setVoiceProfile(vp.id)}
+                    >
+                      {vp.label}
+                    </button>
+                  ))}
                 </div>
 
                 <div className="voice-chip-group" role="group" aria-label="Playback speed">

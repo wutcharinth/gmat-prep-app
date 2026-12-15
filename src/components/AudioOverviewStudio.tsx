@@ -32,7 +32,7 @@ import {
 } from '../utils/voice';
 
 interface DialogueTurn {
-  speaker: 'CoachOui' | 'HostPim';
+  speaker: 'MaleHost' | 'FemaleHost' | string;
   text: string;
   style?: string;
 }
@@ -107,7 +107,7 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
   const [error, setError] = useState<string | null>(null);
   const [turns, setTurns] = useState<DialogueTurn[]>([]);
   const [audioUrl, setAudioUrl] = useState<string | null>(null);
-  const [activeTrackLabel, setActiveTrackLabel] = useState<string>('Coach Oui & Host Pim');
+  const [activeTrackLabel, setActiveTrackLabel] = useState<string>('Male & Female Voices');
   const [uploadedMeta, setUploadedMeta] = useState<UploadedAudioMeta | null>(null);
   const [playing, setPlaying] = useState(false);
   const [currentTime, setCurrentTime] = useState(0);
@@ -230,7 +230,7 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
       if (data.audioBase64) {
         const nextUrl = base64ToBlobUrl(data.audioBase64, data.mimeType || 'audio/wav');
         setAudioUrl(nextUrl);
-        setActiveTrackLabel(isThai ? 'Coach Oui & Host Pim' : 'Coach Oui & Host Pim');
+        setActiveTrackLabel(isThai ? 'Male & Female Voices (ไทย)' : 'Male & Female Voices (EN)');
         if (autoPlay) {
           window.setTimeout(() => {
             if (audioRef.current) {
@@ -252,8 +252,8 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
     const file = e.target.files?.[0];
     e.target.value = '';
     if (!file) return;
-    if (file.size > 18 * 1024 * 1024) {
-      setError(isThai ? 'ไฟล์เสียงใหญ่เกิน 18 MB กรุณาเลือกไฟล์ .mp3/.m4a/.wav ขนาดไม่เกิน 18 MB' : 'Audio file exceeds 18 MB limit.');
+    if (file.size > 23 * 1024 * 1024) {
+      setError(isThai ? 'ไฟล์เสียงใหญ่เกิน 23 MB กรุณาเลือกไฟล์ .m4a/.mp3/.wav ขนาดไม่เกิน 23 MB' : 'Audio file exceeds 23 MB limit.');
       return;
     }
 
@@ -566,7 +566,7 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
                     '-----------------------------------------',
                     ...timedTurns.map(
                       (t, i) =>
-                        `[${fmtTime(t.startSec)}] ${i + 1}. ${t.speaker === 'CoachOui' ? 'Coach Oui' : 'Host Pim'}: ${t.text}`
+                        `[${fmtTime(t.startSec)}] ${i + 1}. ${t.speaker === 'MaleHost' || t.speaker === 'CoachOui' ? 'Male Voice' : 'Female Voice'}: ${t.text}`
                     )
                   ].join('\n\n');
                   try {
@@ -596,7 +596,7 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
                     '-----------------------------------------',
                     ...timedTurns.map(
                       (t, i) =>
-                        `[${fmtTime(t.startSec)}] ${i + 1}. ${t.speaker === 'CoachOui' ? 'Coach Oui' : 'Host Pim'}: ${t.text}`
+                        `[${fmtTime(t.startSec)}] ${i + 1}. ${t.speaker === 'MaleHost' || t.speaker === 'CoachOui' ? 'Male Voice' : 'Female Voice'}: ${t.text}`
                     )
                   ].join('\n\n');
                   const blob = new Blob([text], { type: 'text/plain;charset=utf-8' });
@@ -655,13 +655,13 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
           {/* Click-to-Seek Timestamped Transcript */}
           <div className="podcast-transcript">
             {timedTurns.map((turn, idx) => {
-              const isOui = turn.speaker === 'CoachOui';
+              const isMale = turn.speaker === 'MaleHost' || turn.speaker === 'CoachOui';
               const isActive = idx === activeTurnIdx && (playing || currentTime > 0);
               return (
                 <button
                   key={idx}
                   type="button"
-                  className={`podcast-turn podcast-turn-seek ${isOui ? 'host-oui' : 'host-pim'} ${isActive ? 'active-live' : ''}`}
+                  className={`podcast-turn podcast-turn-seek ${isMale ? 'host-oui' : 'host-pim'} ${isActive ? 'active-live' : ''}`}
                   onClick={() => {
                     setCurrentTime(turn.startSec);
                     if (audioRef.current) {
@@ -673,7 +673,7 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
                 >
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', width: '100%', gap: 8 }}>
                     <span className="podcast-speaker-tag">
-                      <Mic size={11} /> {isOui ? 'Coach Oui' : 'Host Pim'}
+                      <Mic size={11} /> {isMale ? 'Male Voice' : 'Female Voice'}
                       {isActive && playing && (
                         <span className="eq-bars" aria-hidden="true">
                           <i />

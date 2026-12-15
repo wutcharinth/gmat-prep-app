@@ -128,11 +128,11 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({ languageMode, onSele
     const file = e.target.files?.[0];
     e.target.value = '';
     if (!file) return;
-    if (file.size > 18 * 1024 * 1024) {
+    if (file.size > 23 * 1024 * 1024) {
       window.alert(
         isThai
-          ? 'ไฟล์ใหญ่เกิน 18 MB กรุณาเลือกไฟล์ .mp3/.m4a/.wav ขนาดไม่เกิน 18 MB'
-          : 'Please upload an audio file under 18 MB.'
+          ? 'ไฟล์ใหญ่เกิน 23 MB กรุณาเลือกไฟล์ .m4a/.mp3/.wav ขนาดไม่เกิน 23 MB'
+          : 'Please upload an audio file under 23 MB.'
       );
       return;
     }
@@ -193,7 +193,7 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({ languageMode, onSele
       '',
       ...turns.map(
         (t, idx) =>
-          `[${fmtTime(t.startSec)} - ${fmtTime(t.endSec)}] ${idx + 1}. ${t.speaker === 'CoachOui' ? 'Coach Oui' : 'Host Pim'} (${t.chapter}):\n${t.text}\n`
+          `[${fmtTime(t.startSec)} - ${fmtTime(t.endSec)}] ${idx + 1}. ${t.speaker === 'MaleHost' ? 'Male Voice' : 'Female Voice'} (${t.chapter}):\n${t.text}\n`
       )
     ].join('\n');
 
@@ -246,7 +246,7 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({ languageMode, onSele
                 <CheckCircle2 size={11} /> {isThai ? 'พร้อมฟังในแอปทันที • ภาพเล่าเรื่อง + สคริปต์ซิงค์' : 'Ready In-App • Visual Story + Live Transcript'}
               </span>
               <span className="badge badge-teal">
-                <Headphones size={11} /> Coach Oui & Host Pim
+                <Headphones size={11} /> Male & Female Voices
               </span>
             </div>
             <h2 style={{ fontSize: 18.5, fontWeight: 800, lineHeight: 1.3 }}>
@@ -438,7 +438,7 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({ languageMode, onSele
               <div ref={transcriptBoxRef} className="transcript-scroll">
                 {turns.map((turn, idx) => {
                   const isActive = idx === activeTurnIndex;
-                  const isCoach = turn.speaker === 'CoachOui';
+                  const isMale = turn.speaker === 'MaleHost';
                   return (
                     <button
                       key={idx}
@@ -457,12 +457,12 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({ languageMode, onSele
                             gap: 5,
                             fontSize: 11,
                             fontWeight: 800,
-                            color: isCoach ? 'var(--teal-ink)' : 'var(--coral)',
+                            color: isMale ? 'var(--teal-ink)' : 'var(--coral)',
                             textTransform: 'uppercase'
                           }}
                         >
                           <Mic size={11} />
-                          {isCoach ? 'Coach Oui' : 'Host Pim'}
+                          {isMale ? 'Male Voice' : 'Female Voice'}
                           {isActive && masterPlaying && (
                             <span className="eq-bars" aria-hidden="true">
                               <i />

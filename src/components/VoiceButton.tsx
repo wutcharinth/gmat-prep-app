@@ -58,7 +58,7 @@ export const VoiceButton: React.FC<VoiceButtonProps> = ({
         type="button"
         onClick={handleToggle}
         className={`btn btn-secondary ${size === 'sm' ? 'btn-sm' : ''}`}
-        title={lang === 'th' ? 'ฟังเสียงพากย์ (Oui Wutcharin Thai / Studio AI)' : 'Listen (Oui Wutcharin / Studio AI)'}
+        title={lang === 'th' ? 'ฟังเสียงพากย์ (Male / Female Studio Voice)' : 'Listen (Male / Female Studio Voice)'}
       >
         {status === 'loading' ? (
           <Loader2 size={14} className="spin-icon" />

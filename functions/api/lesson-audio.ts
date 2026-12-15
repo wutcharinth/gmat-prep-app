@@ -26,7 +26,7 @@ interface AudioMeta {
 }
 
 const PREFIX = 'nlm_audio:';
-const MAX_BYTES = 18 * 1024 * 1024; // 18 MB safe margin under Cloudflare KV 25 MiB limit
+const MAX_BYTES = 23 * 1024 * 1024; // 23 MB safe margin under Cloudflare KV 25 MiB limit (fits 10-25+ min NotebookLM .m4a/.mp3)
 
 function cleanLessonId(raw: string | null): string {
   return (raw || '').replace(/[^a-zA-Z0-9_-]/g, '').slice(0, 64);

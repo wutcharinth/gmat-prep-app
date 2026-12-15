@@ -43,7 +43,7 @@ export const PodcastVisualNarrative: React.FC<PodcastVisualNarrativeProps> = ({
   const activeScene =
     MASTER_OVERVIEW_SCENES.find((s) => s.id === activeSceneId) || MASTER_OVERVIEW_SCENES[0];
 
-  const isCoach = activeTurn.speaker === 'CoachOui';
+  const isMale = activeTurn.speaker === 'MaleHost';
 
   return (
     <div className="story-stage">
@@ -79,9 +79,9 @@ export const PodcastVisualNarrative: React.FC<PodcastVisualNarrativeProps> = ({
             <span className="story-badge-amber">{activeScene.statBadge}</span>
           </div>
 
-          <div className={`story-speaker-pill ${isCoach ? 'coach' : 'pim'}`}>
+          <div className={`story-speaker-pill ${isMale ? 'coach' : 'pim'}`}>
             <Mic size={11} />
-            <span>{isCoach ? 'Coach Oui' : 'Host Pim'}</span>
+            <span>{isMale ? (isThai ? 'Male Voice (ชาย)' : 'Male Voice') : (isThai ? 'Female Voice (หญิง)' : 'Female Voice')}</span>
             {isPlaying && (
               <span className="eq-bars" aria-hidden="true">
                 <i />
