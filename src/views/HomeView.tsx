@@ -27,6 +27,7 @@ interface HomeViewProps {
   user: SignedInUser | null;
   onNavigate: (tab: NavTab) => void;
   onOpenExamGuide: () => void;
+  onOpenAudioHub?: () => void;
   onOpenSignIn: () => void;
   onReplayOnboarding?: () => void;
   onSelectTrack: (track: StudyTrack) => void;
@@ -38,6 +39,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
   user,
   onNavigate,
   onOpenExamGuide,
+  onOpenAudioHub,
   onOpenSignIn,
   onReplayOnboarding,
   onSelectTrack,
@@ -451,8 +453,8 @@ export const HomeView: React.FC<HomeViewProps> = ({
             <button type="button" className="btn btn-primary btn-sm" onClick={onOpenExamGuide}>
               <BookOpen size={14} /> {isThai ? 'คู่มือสอบ GMAT 2026' : '2026 GMAT Guide'}
             </button>
-            <button type="button" className="btn btn-secondary btn-sm" onClick={() => onNavigate('learn')}>
-              <Headphones size={14} /> {isThai ? 'โหมดฟังสรุปเดินทาง' : 'Commute Audio'}
+            <button type="button" className="btn btn-secondary btn-sm" onClick={() => (onOpenAudioHub ? onOpenAudioHub() : onNavigate('learn'))}>
+              <Headphones size={14} /> {isThai ? 'พอดแคสต์ & โหมดฟังเดินทาง' : 'Audio Hub & Commute'}
             </button>
             <button type="button" className="btn btn-secondary btn-sm" onClick={() => onNavigate('practice')}>
               <Target size={14} /> {isThai ? `สมุดข้อผิด (${wrongCount})` : `Error Log (${wrongCount})`}

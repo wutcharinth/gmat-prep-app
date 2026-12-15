@@ -48,7 +48,7 @@ export const onRequestPost = async (context: { request: Request; env: Env }) => 
     body.format === 'brief' || body.format === 'trap_quiz' ? body.format : 'deep_dive';
   const followUp = (body.followUpQuestion || '').trim().slice(0, 300);
 
-  const cacheKey = `podcast:v1:${lessonId}:${lang}:${format}`;
+  const cacheKey = `podcast:v2:${lessonId}:${lang}:${format}`;
 
   // Serve cached full episode immediately (skip cache for interactive follow-up Q&A)
   if (!followUp && env.GMAT_SYNC) {
@@ -123,16 +123,20 @@ Rules:
   let turns: DialogueTurn[] = [];
   try {
     const scriptResp = await fetch(
-      `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent?key=${encodeURIComponent(apiKey)}`,
+      `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent`,
       {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: {
+          'Content-Type': 'application/json',
+          'x-goog-api-key': apiKey
+        },
         body: JSON.stringify({
           contents: [{ role: 'user', parts: [{ text: scriptPrompt }] }],
           generationConfig: {
             temperature: 0.7,
-            maxOutputTokens: 1200,
-            responseMimeType: 'application/json'
+            maxOutputTokens: 3200,
+            responseMimeType: 'application/json',
+            thinkingConfig: { thinkingBudget: 0 }
           }
         })
       }
@@ -140,10 +144,13 @@ Rules:
 
     if (scriptResp.ok) {
       const sData = (await scriptResp.json()) as {
-        candidates?: { content?: { parts?: { text?: string }[] } }[];
+        candidates?: { content?: { parts?: { text?: string; thought?: boolean }[] } }[];
       };
-      const rawJson = sData.candidates?.[0]?.content?.parts?.[0]?.text || '[]';
-      const parsed = JSON.parse(rawJson) as DialogueTurn[];
+      const parts = sData.candidates?.[0]?.content?.parts || [];
+      const textPart = parts.find((p) => !p.thought && typeof p.text === 'string' && p.text.trim().length > 0);
+      const rawJson = textPart?.text || '[]';
+      const jsonMatch = rawJson.match(/\[[\s\S]*\]/);
+      const parsed = JSON.parse(jsonMatch ? jsonMatch[0] : rawJson) as DialogueTurn[];
       if (Array.isArray(parsed)) {
         turns = parsed
           .filter((t) => t && typeof t.text === 'string' && t.text.trim().length > 0)

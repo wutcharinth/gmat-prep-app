@@ -28,7 +28,7 @@ export function App() {
   const [user, setUser] = useState<SignedInUser | null>(null);
   const [authChecked, setAuthChecked] = useState(false);
   const [activeTab, setActiveTab] = useState<NavTab>('home');
-  const [learnInitialTab, setLearnInitialTab] = useState<'LESSONS' | 'GUIDE'>('LESSONS');
+  const [learnInitialTab, setLearnInitialTab] = useState<'LESSONS' | 'AUDIO' | 'GUIDE' | 'TIPS'>('LESSONS');
   const [practiceSection, setPracticeSection] = useState<'ALL' | SectionId>('ALL');
   const [syncStatus, setSyncStatus] = useState<'idle' | 'syncing' | 'synced'>('idle');
   const [syncModalOpen, setSyncModalOpen] = useState(false);
@@ -207,6 +207,10 @@ export function App() {
           onNavigate={setActiveTab}
           onOpenExamGuide={() => {
             setLearnInitialTab('GUIDE');
+            setActiveTab('learn');
+          }}
+          onOpenAudioHub={() => {
+            setLearnInitialTab('AUDIO');
             setActiveTab('learn');
           }}
           onOpenSignIn={() => openSignInModal('manual')}

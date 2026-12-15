@@ -201,7 +201,7 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
       if (data.audioBase64) {
         const nextUrl = base64ToBlobUrl(data.audioBase64, data.mimeType || 'audio/wav');
         setAudioUrl(nextUrl);
-        setActiveTrackLabel(isThai ? 'Coach Oui & Host Pim (พอดแคสต์ 2 พิธีกร)' : 'Coach Oui & Host Pim (2-Host Studio)');
+        setActiveTrackLabel(isThai ? 'Coach Oui & Host Pim' : 'Coach Oui & Host Pim');
         if (autoPlay) {
           window.setTimeout(() => {
             if (audioRef.current) {
@@ -481,11 +481,11 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
           </button>
 
           <div style={{ flex: 1, minWidth: 0 }}>
-            <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 11.5, color: '#CBD5E1', marginBottom: 4, gap: 8 }}>
-              <span style={{ display: 'inline-flex', alignItems: 'center', gap: 5, fontWeight: 700, color: '#5EEAD4', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', fontSize: 11.5, color: '#CBD5E1', marginBottom: 4, gap: 6 }}>
+              <span style={{ display: 'inline-flex', alignItems: 'center', gap: 5, fontWeight: 700, color: '#5EEAD4', minWidth: 0, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
                 <Volume2 size={13} style={{ flexShrink: 0 }} /> {activeTrackLabel}
               </span>
-              <span className="mono" style={{ flexShrink: 0 }}>
+              <span className="mono" style={{ flexShrink: 0, fontSize: 11 }}>
                 {fmtTime(currentTime)} / {fmtTime(duration)} • {speed}×
               </span>
             </div>
