@@ -547,10 +547,8 @@ export const PodcastPlayerProvider: React.FC<{ children: React.ReactNode }> = ({
     if (typeof navigator === 'undefined' || !('mediaSession' in navigator) || !currentEpisode) return;
 
     const origin = typeof window !== 'undefined' ? window.location.origin : 'https://gmat-prep-app-6af.pages.dev';
-    const title =
-      trackLang === 'en'
-        ? `${currentEpisode.epNumber} · ${currentEpisode.titleEn}`
-        : `${currentEpisode.epNumber} · ${currentEpisode.titleTh}`;
+    const rawTitle = trackLang === 'en' ? currentEpisode.titleEn : currentEpisode.titleTh;
+    const title = `${currentEpisode.epNumber} · ${rawTitle.replace(/^EP\s*\d+\s*[:·-]\s*/i, '')}`;
 
     try {
       navigator.mediaSession.metadata = new MediaMetadata({

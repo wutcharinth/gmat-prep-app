@@ -135,7 +135,8 @@ export const GlobalPodcastDock: React.FC<GlobalPodcastDockProps> = ({ isThai }) 
 
   const progressPct = duration > 0 ? Math.min(100, (currentTime / duration) * 100) : 0;
   const remainingSec = Math.max(0, (duration || 0) - currentTime);
-  const title = trackLang === 'en' ? currentEpisode.titleEn : isThai ? currentEpisode.titleTh : currentEpisode.titleEn;
+  const rawTitle = trackLang === 'en' ? currentEpisode.titleEn : isThai ? currentEpisode.titleTh : currentEpisode.titleEn;
+  const title = rawTitle.replace(/^EP\s*\d+\s*[:·-]\s*/i, '');
   const shareKey = trackLang === 'en' ? `${currentEpisode.id}-en` : currentEpisode.id;
 
   const handleShare = async () => {
@@ -277,7 +278,8 @@ export const GlobalPodcastDock: React.FC<GlobalPodcastDockProps> = ({ isThai }) 
         <div
           className="sp-sheet-overlay"
           style={{
-            background: `linear-gradient(165deg, ${currentEpisode.accentFrom}44 0%, #09172A 34%, #050D1A 100%)`
+            backgroundColor: '#061121',
+            backgroundImage: `radial-gradient(circle at 50% 0%, ${currentEpisode.accentFrom}55 0%, rgba(9, 23, 42, 0.96) 46%, #050D1A 100%)`
           }}
           role="dialog"
           aria-modal="true"
