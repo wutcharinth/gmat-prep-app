@@ -1365,3 +1365,64 @@ button.card:hover, .choice-item:hover {
     font-size: 19px;
   }
 }
+
+/* ==================== VISUAL LESSON DIAGRAMS ==================== */
+.visual-stage {
+  background: var(--surface-2);
+  border: 1.5px solid var(--border);
+  border-radius: 16px;
+  padding: 14px 16px;
+  overflow: hidden;
+}
+
+.visual-caption {
+  font-size: 12.5px;
+  font-weight: 800;
+  color: var(--teal);
+  margin-bottom: 8px;
+  letter-spacing: 0.2px;
+}
+
+.lesson-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+@keyframes svgFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+
+@keyframes svgDash {
+  from { stroke-dashoffset: 36; }
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes svgTilt {
+  0%, 100% { transform: rotate(-1.5deg); }
+  50% { transform: rotate(1.5deg); }
+}
+
+@keyframes svgFillRise {
+  0%, 100% { opacity: 0.35; }
+  50% { opacity: 0.68; }
+}
+
+.svg-float {
+  animation: svgFloat 3.4s ease-in-out infinite;
+}
+
+.svg-dash {
+  stroke-dasharray: 8 6;
+  animation: svgDash 1.8s linear infinite;
+}
+
+.svg-tilt {
+  transform-origin: 320px 120px;
+  animation: svgTilt 4s ease-in-out infinite;
+}
+
+.svg-fill-rise {
+  animation: svgFillRise 2.6s ease-in-out infinite;
+}

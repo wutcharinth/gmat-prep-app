@@ -12,6 +12,7 @@ import { CURRICULUM_LESSONS } from '../data/curriculum';
 import type { LanguageMode, Lesson, SectionId, StudyTrack } from '../types/gmat';
 import { VoiceButton } from '../components/VoiceButton';
 import { ExamGuide } from '../components/ExamGuide';
+import { LessonVisual } from '../components/LessonVisual';
 
 interface LearnViewProps {
   languageMode: LanguageMode;
@@ -248,6 +249,9 @@ export const LearnView: React.FC<LearnViewProps> = ({
           <p style={{ fontSize: 15, lineHeight: 1.65, color: 'var(--ink-2)' }}>
             {activeLesson.summary[langKey]}
           </p>
+
+          {/* Animated Visual Concept Diagram */}
+          <LessonVisual lessonId={activeLesson.id} isThai={isThai} />
 
           {/* Core Rules */}
           <div>

@@ -1,3 +1,7 @@
 name = "gmat-prep-app"
 compatibility_date = "2025-12-01"
 pages_build_output_dir = "dist"
+
+[[kv_namespaces]]
+binding = "GMAT_SYNC"
+id = "753224999605495296c0a22b7e3f4c17"

@@ -11,8 +11,9 @@ import {
   Timer,
   Zap
 } from 'lucide-react';
-import type { LanguageMode, StudyTrack } from '../types/gmat';
+import type { LanguageMode, StudyTrack, UserState } from '../types/gmat';
 import { OnboardingIntro } from '../remotion/OnboardingIntro';
+import { GoogleSignInPanel, type SignedInUser } from './GoogleSignInPanel';
 
 interface OnboardingModalProps {
   open: boolean;
@@ -23,6 +24,8 @@ interface OnboardingModalProps {
     targetScore: number;
     languageMode: LanguageMode;
     studyTrack: StudyTrack;
+    signedInUser?: SignedInUser;
+    savedState?: UserState | null;
   }) => void;
   onSkip: () => void;
 }
@@ -51,10 +54,10 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({
   if (!open) return null;
 
   const isThai = languageMode !== 'EN_EXAM';
-  const totalSteps = 4;
+  const totalSteps = 5;
 
-  const handleFinish = () => {
-    onComplete({ targetScore, languageMode, studyTrack });
+  const handleFinish = (signedInUser?: SignedInUser, savedState?: UserState | null) => {
+    onComplete({ targetScore, languageMode, studyTrack, signedInUser, savedState });
   };
 
   return (
@@ -63,7 +66,7 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({
         {/* Top Progress & Skip */}
         <div className="onboard-top">
           <div className="onboard-dots" aria-label={`Step ${step + 1} of ${totalSteps}`}>
-            {[0, 1, 2, 3].map((idx) => (
+            {[0, 1, 2, 3, 4].map((idx) => (
               <span
                 key={idx}
                 className={`onboard-dot ${idx === step ? 'active' : idx < step ? 'done' : ''}`}
@@ -296,6 +299,28 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({
               </div>
             </div>
           )}
+
+          {step === 4 && (
+            <div className="onboard-center">
+              <div className="onboard-icon-badge teal">
+                <Check size={28} />
+              </div>
+              <h2 className="onboard-title">
+                {isThai ? 'เข้าสู่ระบบเพื่อบันทึกความคืบหน้าอัตโนมัติ' : 'Sign In to Save & Sync Your Progress'}
+              </h2>
+              <p className="onboard-desc">
+                {isThai
+                  ? 'ซิงค์คะแนน สมุดจดข้อผิด และผลสอบจำลองระหว่างมือถือกับคอมพิวเตอร์แบบอัตโนมัติ'
+                  : 'Keep your projected score, Error Log, and CAT Mocks synced seamlessly across phone & computer.'}
+              </p>
+
+              <GoogleSignInPanel
+                isThai={isThai}
+                onSuccess={(user, savedState) => handleFinish(user, savedState)}
+                onContinueGuest={() => handleFinish()}
+              />
+            </div>
+          )}
         </div>
 
         {/* Footer Nav Buttons */}
@@ -310,11 +335,14 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({
 
           {step < totalSteps - 1 ? (
             <button type="button" className="btn btn-primary" onClick={() => setStep((s) => s + 1)}>
-              {isThai ? 'ถัดไป' : 'Next'} <ArrowRight size={16} />
+              {step === 3
+                ? isThai ? 'ถัดไป: บันทึกความคืบหน้า' : 'Next: Save Progress'
+                : isThai ? 'ถัดไป' : 'Next'}{' '}
+              <ArrowRight size={16} />
             </button>
           ) : (
-            <button type="button" className="btn btn-primary" onClick={handleFinish}>
-              <Sparkles size={16} /> {isThai ? 'เริ่มเตรียมสอบเลย!' : 'Start My Prep!'}
+            <button type="button" className="btn btn-ghost btn-sm" onClick={() => handleFinish()}>
+              {isThai ? 'เริ่มใช้งานแบบไม่ล็อกอิน →' : 'Start as Guest →'}
             </button>
           )}
         </div>

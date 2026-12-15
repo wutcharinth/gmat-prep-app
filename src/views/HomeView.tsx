@@ -8,16 +8,23 @@ import {
   Target,
   Timer,
   TrendingUp,
-  CheckCircle2
+  CheckCircle2,
+  Trophy,
+  Zap,
+  Sparkles,
+  UserCheck
 } from 'lucide-react';
 import type { NavTab, StudyTrack, UserState } from '../types/gmat';
+import type { SignedInUser } from '../components/GoogleSignInPanel';
 import { computeFocusTotalScore, estimateSectionScore, getFocusPercentile } from '../utils/catEngine';
 import { CURRICULUM_LESSONS } from '../data/curriculum';
 
 interface HomeViewProps {
   state: UserState;
+  user: SignedInUser | null;
   onNavigate: (tab: NavTab) => void;
   onOpenExamGuide: () => void;
+  onOpenSignIn: () => void;
   onReplayOnboarding?: () => void;
   onSelectTrack: (track: StudyTrack) => void;
   onUpdateTargetScore: (score: number) => void;
@@ -25,8 +32,10 @@ interface HomeViewProps {
 
 export const HomeView: React.FC<HomeViewProps> = ({
   state,
+  user,
   onNavigate,
   onOpenExamGuide,
+  onOpenSignIn,
   onReplayOnboarding,
   onSelectTrack,
   onUpdateTargetScore
@@ -41,7 +50,60 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
   const lessonPct = Math.round((state.completedLessons.length / CURRICULUM_LESSONS.length) * 100);
   const wrongCount = state.attempts.filter((a) => !a.isCorrect).length;
+  const correctCount = state.attempts.filter((a) => a.isCorrect).length;
   const weeklyHoursDone = Math.round((state.studyMinutesLogged / 60) * 10) / 10;
+
+  // Gamification XP, Level & Rank
+  const xp =
+    state.completedLessons.length * 40 +
+    correctCount * 20 +
+    state.attempts.length * 5 +
+    Object.keys(state.sm2States).length * 15 +
+    state.mockResults.length * 120;
+  const level = Math.floor(xp / 150) + 1;
+  const xpInLevel = xp % 150;
+  const xpPct = Math.round((xpInLevel / 150) * 100);
+
+  const rankTitle =
+    total >= 705
+      ? '705+ Elite'
+      : total >= 675
+        ? '675+ Contender'
+        : total >= 635
+          ? '655+ Tactician'
+          : 'Rising Strategist';
+
+  const dailyQuests = [
+    {
+      id: 'q-lesson',
+      title: isThai ? 'เรียนจบบทเรียนแบบภาพอย่างน้อย 1 บท' : 'Complete 1 Visual Concept Lesson',
+      xp: '+40 XP',
+      done: state.completedLessons.length >= 1,
+      action: () => onNavigate('learn')
+    },
+    {
+      id: 'q-drill',
+      title: isThai ? 'ฝึกโจทย์ปรับระดับอย่างน้อย 3 ข้อ' : 'Solve 3 Adaptive Practice Questions',
+      xp: '+60 XP',
+      done: state.attempts.length >= 3,
+      action: () => onNavigate('practice')
+    },
+    {
+      id: 'q-mock',
+      title: isThai ? 'ลองทำข้อสอบจำลอง CAT หรือบันทึก mba.com' : 'Run 1 CAT Mock or Log mba.com Score',
+      xp: '+120 XP',
+      done: state.mockResults.length >= 1 || state.officialMocks.length >= 1,
+      action: () => onNavigate('mocks')
+    }
+  ];
+  const questsDone = dailyQuests.filter((q) => q.done).length;
+
+  const badges = [
+    { id: 'b1', icon: '⚡', label: isThai ? 'เริ่มต้นไว' : 'First Step', unlocked: state.completedLessons.length >= 1 || state.attempts.length >= 1 },
+    { id: 'b2', icon: '🎯', label: isThai ? 'แม่นระดับ 700+' : '700+ Sniper', unlocked: state.attempts.some((a) => a.isCorrect && a.difficultyRating >= 675) },
+    { id: 'b3', icon: '🧠', label: isThai ? 'นักปราบจุดอ่อน' : 'Error Hunter', unlocked: state.attempts.some((a) => Boolean(a.rootCause)) },
+    { id: 'b4', icon: '🏆', label: isThai ? 'ผู้พิชิต CAT' : 'CAT Finisher', unlocked: state.mockResults.length >= 1 }
+  ];
 
   const phases = [
     {
@@ -88,15 +150,36 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
+      {/* Personalized Greeting Header */}
       <div className="page-header">
         <div>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 4, flexWrap: 'wrap' }}>
+            <span className="badge badge-teal">
+              <Trophy size={12} /> Lv.{level} • {rankTitle}
+            </span>
+            {user ? (
+              <span className="badge badge-success">
+                <UserCheck size={12} /> {user.email}
+              </span>
+            ) : (
+              <button type="button" className="badge badge-amber" onClick={onOpenSignIn} style={{ cursor: 'pointer' }}>
+                ☁️ {isThai ? 'เข้าสู่ระบบเพื่อบันทึกอัตโนมัติ' : 'Sign in to Cloud Sync'}
+              </button>
+            )}
+          </div>
           <h1 className="page-title">
-            {isThai ? 'แผนเตรียมสอบ GMAT Focus สู่ 675–705+' : 'GMAT Focus 675–705+ Command Center'}
+            {user
+              ? isThai
+                ? `สวัสดีคุณ ${user.name} — ลุยสู่ ${state.targetScore}+ กัน!`
+                : `Welcome back, ${user.name} — Road to ${state.targetScore}+`
+              : isThai
+                ? `แดชบอร์ดเตรียมสอบ GMAT Focus สู่ ${state.targetScore}+`
+                : `GMAT Focus ${state.targetScore}+ Personal Dashboard`}
           </h1>
           <p className="page-sub">
             {isThai
-              ? 'รวมจุดแข็งการปูพื้นฐานภาษาไทย + ระบบฝึกเข้มระดับโลก + เสียงพากย์ ElevenLabs'
-              : 'Hybrid study system combining Thai-assisted foundation clarity with global 700+ adaptive mastery.'}
+              ? 'สะสมโมเมนตัมทุกวันด้วยบทเรียนแบบภาพ โจทย์ปรับระดับ และติวเตอร์ Gemini AI 24 ชม.'
+              : 'Build daily momentum with visual lessons, adaptive drills, and 24/7 Gemini AI coaching.'}
           </p>
         </div>
 
@@ -118,7 +201,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
         </div>
       </div>
 
-      {/* Hero Score & Section Breakdown */}
+      {/* Hero Score & Daily Momentum Quests */}
       <div className="grid-2">
         <div
           className="card-elevated"
@@ -207,36 +290,66 @@ export const HomeView: React.FC<HomeViewProps> = ({
           </div>
         </div>
 
-        {/* Daily Study Stats & Quick Launch */}
+        {/* Gamified Momentum & Daily Quests Card */}
         <div className="card" style={{ display: 'flex', flexDirection: 'column', justifyContent: 'space-between', gap: 14 }}>
-          <div className="grid-2" style={{ gap: 12 }}>
-            <div style={{ background: 'var(--surface-2)', padding: 14, borderRadius: 12, border: '1px solid var(--border)' }}>
-              <div style={{ display: 'flex', alignItems: 'center', gap: 6, color: 'var(--coral)', fontWeight: 700, fontSize: 12.5 }}>
-                <Flame size={15} /> {isThai ? 'สถิติเรียนต่อเนื่อง' : 'Study Streak'}
+          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10 }}>
+            <div style={{ background: 'var(--surface-2)', padding: '12px 14px', borderRadius: 12, border: '1px solid var(--border)' }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: 5, color: 'var(--coral)', fontWeight: 700, fontSize: 12 }}>
+                <Flame size={14} /> {isThai ? 'สถิติต่อเนื่อง' : 'Momentum Streak'}
               </div>
-              <div className="mono" style={{ fontSize: 24, fontWeight: 800, marginTop: 4 }}>
+              <div className="mono" style={{ fontSize: 22, fontWeight: 800, marginTop: 2 }}>
                 {state.streakDays} {isThai ? 'วัน' : 'days'}
               </div>
             </div>
 
-            <div style={{ background: 'var(--surface-2)', padding: 14, borderRadius: 12, border: '1px solid var(--border)' }}>
-              <div style={{ display: 'flex', alignItems: 'center', gap: 6, color: 'var(--teal)', fontWeight: 700, fontSize: 12.5 }}>
-                <TrendingUp size={15} /> {isThai ? 'ชั่วโมงฝึกสัปดาห์นี้' : 'Weekly Study'}
+            <div style={{ background: 'var(--surface-2)', padding: '12px 14px', borderRadius: 12, border: '1px solid var(--border)' }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: 5, color: 'var(--teal)', fontWeight: 700, fontSize: 12 }}>
+                <Zap size={14} /> {isThai ? `เลเวล ${level} (${xp} XP)` : `Level ${level} (${xp} XP)`}
               </div>
-              <div className="mono" style={{ fontSize: 24, fontWeight: 800, marginTop: 4 }}>
-                {weeklyHoursDone}h <span style={{ fontSize: 13, color: 'var(--muted)' }}>/ {state.weeklyHoursGoal}h</span>
+              <div className="progress-track" style={{ marginTop: 10 }}>
+                <div className="progress-fill" style={{ width: `${Math.max(8, xpPct)}%` }} />
+              </div>
+              <div style={{ fontSize: 11, color: 'var(--muted)', marginTop: 4 }}>
+                {150 - xpInLevel} XP {isThai ? 'สู่เลเวลถัดไป' : 'to next level'}
               </div>
             </div>
           </div>
 
-          <div>
-            <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 13, fontWeight: 700, marginBottom: 6 }}>
-              <span>{isThai ? 'ความคืบหน้าบทเรียนหลัก' : 'Core Curriculum Progress'}</span>
-              <span className="mono">{lessonPct}%</span>
+          {/* Daily Momentum Quests */}
+          <div style={{ display: 'flex', flexDirection: 'column', gap: 7 }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', fontSize: 13, fontWeight: 800 }}>
+              <span style={{ display: 'flex', alignItems: 'center', gap: 5 }}>
+                <Sparkles size={14} color="var(--teal)" />
+                {isThai ? 'ภารกิจสร้างโมเมนตัมวันนี้' : 'Today’s Momentum Quests'}
+              </span>
+              <span className="badge badge-teal">{questsDone}/3</span>
             </div>
-            <div className="progress-track">
-              <div className="progress-fill" style={{ width: `${lessonPct}%` }} />
-            </div>
+            {dailyQuests.map((q) => (
+              <button
+                key={q.id}
+                type="button"
+                onClick={q.action}
+                style={{
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'space-between',
+                  gap: 8,
+                  padding: '9px 12px',
+                  borderRadius: 10,
+                  background: q.done ? 'var(--success-soft)' : 'var(--surface-2)',
+                  border: `1px solid ${q.done ? 'var(--success)' : 'var(--border)'}`,
+                  fontSize: 13,
+                  textAlign: 'left',
+                  width: '100%'
+                }}
+              >
+                <span style={{ display: 'flex', alignItems: 'center', gap: 8, fontWeight: 600 }}>
+                  <CheckCircle2 size={15} color={q.done ? 'var(--success)' : 'var(--muted)'} />
+                  <span style={{ textDecoration: q.done ? 'line-through' : 'none', opacity: q.done ? 0.8 : 1 }}>{q.title}</span>
+                </span>
+                <span className="mono" style={{ fontSize: 11.5, fontWeight: 800, color: 'var(--teal)' }}>{q.xp}</span>
+              </button>
+            ))}
           </div>
 
           <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
@@ -249,15 +362,36 @@ export const HomeView: React.FC<HomeViewProps> = ({
             <button type="button" className="btn btn-secondary btn-sm" onClick={() => onNavigate('practice')}>
               <Target size={14} /> {isThai ? `สมุดข้อผิด (${wrongCount})` : `Error Log (${wrongCount})`}
             </button>
-            <button type="button" className="btn btn-secondary btn-sm" onClick={() => onNavigate('mocks')}>
-              <Timer size={14} /> {isThai ? 'สอบจำลอง CAT' : 'CAT Mock'}
-            </button>
             {onReplayOnboarding && (
               <button type="button" className="btn btn-ghost btn-sm" onClick={onReplayOnboarding}>
                 ✨ {isThai ? 'ดูแนะนำแอป' : 'Replay Tour'}
               </button>
             )}
           </div>
+        </div>
+      </div>
+
+      {/* Achievements & Weekly Study Bar */}
+      <div className="card" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 14 }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
+          <strong style={{ fontSize: 14, display: 'flex', alignItems: 'center', gap: 6 }}>
+            <Award size={16} color="var(--coral)" /> {isThai ? 'เหรียญความสำเร็จ:' : 'Achievements:'}
+          </strong>
+          {badges.map((b) => (
+            <span
+              key={b.id}
+              className={`badge ${b.unlocked ? 'badge-teal' : 'badge-muted'}`}
+              style={{ opacity: b.unlocked ? 1 : 0.55 }}
+            >
+              {b.icon} {b.label}
+            </span>
+          ))}
+        </div>
+        <div style={{ fontSize: 13, color: 'var(--muted)', display: 'flex', alignItems: 'center', gap: 6 }}>
+          <TrendingUp size={15} color="var(--teal)" />
+          <span>
+            {isThai ? `สัปดาห์นี้: ${weeklyHoursDone} / ${state.weeklyHoursGoal} ชม. • บทเรียน ${lessonPct}%` : `Weekly: ${weeklyHoursDone}/${state.weeklyHoursGoal}h • Lessons ${lessonPct}%`}
+          </span>
         </div>
       </div>
 
@@ -308,12 +442,12 @@ export const HomeView: React.FC<HomeViewProps> = ({
         <div className="card" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 8, fontWeight: 800, fontSize: 16 }}>
             <BookOpen size={18} color="var(--teal)" />
-            <span>{isThai ? 'คอร์ส & คลังสูตรลัด' : 'Lessons & Formula Vault'}</span>
+            <span>{isThai ? 'บทเรียนแบบภาพ & คลังสูตรลัด' : 'Visual Lessons & Formula Vault'}</span>
           </div>
           <p style={{ fontSize: 13.5, color: 'var(--muted)' }}>
             {isThai
-              ? 'บทเรียนครบทั้ง QR, VR, DI พร้อมคำอธิบายไทย กับดักที่คนไทยมักพลาด และเสียงพากย์ ElevenLabs'
-              : 'Structured bilingual lessons with Thai trap warnings, worked shortcuts, and ElevenLabs audio.'}
+              ? 'แผนภาพเคลื่อนไหวทุกบท เข้าใจง่ายจำแม่น พร้อมคำอธิบายไทยและเสียงสรุปตอนเดินทาง'
+              : 'Animated visual diagrams for every topic, Thai trap callouts, and audio briefings.'}
           </p>
           <button type="button" className="btn btn-secondary btn-sm" style={{ alignSelf: 'flex-start' }} onClick={() => onNavigate('learn')}>
             {isThai ? 'เปิดบทเรียน' : 'Browse Lessons'}
