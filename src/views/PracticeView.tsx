@@ -5,7 +5,8 @@ import {
   RefreshCw,
   SlidersHorizontal,
   Sparkles,
-  RotateCcw
+  RotateCcw,
+  Zap
 } from 'lucide-react';
 import type {
   AttemptRecord,
@@ -416,8 +417,9 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
               {fcFlipped ? currentCard.back[langKey] : currentCard.front[langKey]}
             </div>
             {fcFlipped && (
-              <div style={{ fontSize: 14, color: 'var(--teal-ink)', fontWeight: 600 }}>
-                ⚡ {currentCard.shortcut[langKey]}
+              <div style={{ fontSize: 14, color: 'var(--teal-ink)', fontWeight: 600, display: 'flex', alignItems: 'flex-start', gap: 6 }}>
+                <Zap size={15} style={{ flexShrink: 0, marginTop: 3 }} />
+                <span>{currentCard.shortcut[langKey]}</span>
               </div>
             )}
           </div>

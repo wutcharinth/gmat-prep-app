@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Sparkles } from 'lucide-react';
 
 export type MascotMood = 'hero' | 'peek' | 'thinking' | 'celebrate';
 
@@ -10,17 +11,17 @@ interface StudyOwlMascotProps {
 }
 
 const BOOP_QUOTES_TH = [
-  'ลุยทีละบท เดี๋ยว 705+ ก็มา! 🎯',
-  'เช็ก 0 กับ 1 ก่อนตอบเสมอนะ! ⚡',
+  'ลุยทีละบท เดี๋ยว 705+ ก็มา!',
+  'เช็ก 0 กับ 1 ก่อนตอบเสมอนะ!',
   'อย่าลืม: Always NO ใน DS = เพียงพอ!',
-  'ปักธงไว้ก่อน ห้ามจมเกิน 3 นาที! ⏱️'
+  'ปักธงไว้ก่อน ห้ามจมเกิน 3 นาที!'
 ];
 
 const BOOP_QUOTES_EN = [
-  'One topic at a time → 705+! 🎯',
-  'Watch 0 & 1 traps on Quant! ⚡',
+  'One topic at a time → 705+!',
+  'Watch 0 & 1 traps on Quant!',
   'Remember: Always NO = Sufficient in DS!',
-  'Hard 3-min cap—bookmark & move on! ⏱️'
+  'Hard 3-min cap—bookmark & move on!'
 ];
 
 export const StudyOwlMascot: React.FC<StudyOwlMascotProps> = ({
@@ -52,8 +53,9 @@ export const StudyOwlMascot: React.FC<StudyOwlMascotProps> = ({
       style={{ width: size, height: size }}
     >
       {showBubble && (
-        <div className="mascot-bubble" role="status">
-          {quote}
+        <div className="mascot-bubble" role="status" style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}>
+          <Sparkles size={12} color="#2DD4BF" />
+          <span>{quote}</span>
         </div>
       )}
 

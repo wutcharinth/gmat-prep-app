@@ -151,8 +151,8 @@ export const onRequestPost = async (context: { request: Request; env: Env }) => 
 
   // Graceful fallback if Gemini key is unavailable or temporarily unreachable
   const fallback = isThai
-    ? '🎯 แนวทางวิเคราะห์โจทย์ GMAT 705+:\n1. แยกสิ่งที่โจทย์กำหนด (Given) และสิ่งที่โจทย์ถาม (Target) ให้ชัด\n2. เช็กกับดักหลัก: 0 เป็นเลขคู่, 1 ไม่ใช่จำนวนเฉพาะ, √(x²) = |x|, และใน DS คำตอบ "No เสมอ" ถือว่าเพียงพอ\n3. ลองแทนเลขสวย (Smart Numbers) หรือตัดช้อยส์ก่อนตั้งสมการยาวครับ'
-    : '🎯 GMAT 705+ Approach:\n1. Separate Given constraints from the exact Target question.\n2. Check classic traps: 0 is even, 1 is not prime, √(x²)=|x|, and Definite NO is sufficient in DS.\n3. Try Smart Numbers or Backsolving before heavy algebra.';
+    ? 'แนวทางวิเคราะห์โจทย์ GMAT 705+:\n1. แยกสิ่งที่โจทย์กำหนด (Given) และสิ่งที่โจทย์ถาม (Target) ให้ชัด\n2. เช็กกับดักหลัก: 0 เป็นเลขคู่, 1 ไม่ใช่จำนวนเฉพาะ, √(x²) = |x|, และใน DS คำตอบ "No เสมอ" ถือว่าเพียงพอ\n3. ลองแทนเลขสวย (Smart Numbers) หรือตัดช้อยส์ก่อนตั้งสมการยาวครับ'
+    : 'GMAT 705+ Approach:\n1. Separate Given constraints from the exact Target question.\n2. Check classic traps: 0 is even, 1 is not prime, √(x²)=|x|, and Definite NO is sufficient in DS.\n3. Try Smart Numbers or Backsolving before heavy algebra.';
 
   return new Response(
     JSON.stringify({

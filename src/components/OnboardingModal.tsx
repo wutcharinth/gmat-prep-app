@@ -10,7 +10,8 @@ import {
   Check,
   Clock,
   Sparkles,
-  Target
+  Target,
+  Zap
 } from 'lucide-react';
 import type { LanguageMode, StudyTrack, UserState } from '../types/gmat';
 import { OnboardingIntro } from '../remotion/OnboardingIntro';
@@ -392,18 +393,18 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({
                   <button
                     type="button"
                     className={`seg-tab ${studyTrack === 'FAST_TRACK' ? 'active' : ''}`}
-                    style={{ flex: 1, padding: '6px 8px', fontSize: 12 }}
+                    style={{ flex: 1, padding: '6px 8px', fontSize: 12, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: 4 }}
                     onClick={() => setStudyTrack('FAST_TRACK')}
                   >
-                    ⚡ 20h Core
+                    <Zap size={12} /> 20h Core
                   </button>
                   <button
                     type="button"
                     className={`seg-tab ${studyTrack === 'DEEP_MASTERY' ? 'active' : ''}`}
-                    style={{ flex: 1, padding: '6px 8px', fontSize: 12 }}
+                    style={{ flex: 1, padding: '6px 8px', fontSize: 12, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: 4 }}
                     onClick={() => setStudyTrack('DEEP_MASTERY')}
                   >
-                    🎯 3–6 Mo
+                    <Target size={12} /> 3–6 Mo
                   </button>
                 </div>
               </div>

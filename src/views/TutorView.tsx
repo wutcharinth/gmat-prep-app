@@ -1,11 +1,15 @@
 import React, { useRef, useState } from 'react';
 import {
+  BarChart3,
+  Brain,
+  Camera,
   FileText,
   Image as ImageIcon,
   Send,
   Sparkles,
   Trash2,
-  X
+  X,
+  Zap
 } from 'lucide-react';
 import type { LanguageMode, TutorMessage } from '../types/gmat';
 import { VoiceButton } from '../components/VoiceButton';
@@ -17,20 +21,28 @@ interface TutorViewProps {
   onClearHistory: () => void;
 }
 
-const QUICK_PROMPTS = [
+const QUICK_PROMPTS: {
+  icon: 'zap' | 'brain' | 'chart';
+  labelTh: string;
+  labelEn: string;
+  text: string;
+}[] = [
   {
-    labelTh: '⚡ สรุปสูตรลัด Number Properties',
-    labelEn: '⚡ Number Properties 705+ Shortcuts',
+    icon: 'zap',
+    labelTh: 'สรุปสูตรลัด Number Properties',
+    labelEn: 'Number Properties 705+ Shortcuts',
     text: 'ช่วยสรุปสูตรลัดและกับดักที่คนไทยมักพลาดในบท Number Properties & Remainders สำหรับเป้า 675-705+ แบบเข้าใจง่าย'
   },
   {
-    labelTh: '🧠 วิธีทำ CR Assumption (Negation Test)',
-    labelEn: '🧠 CR Negation Test Walkthrough',
+    icon: 'brain',
+    labelTh: 'วิธีทำ CR Assumption (Negation Test)',
+    labelEn: 'CR Negation Test Walkthrough',
     text: 'อธิบายวิธีใช้ Negation Test สำหรับโจทย์ Critical Reasoning Necessary Assumption พร้อมตัวอย่างสั้น ๆ'
   },
   {
-    labelTh: '📊 เลี่ยงกับดัก C ใน Data Sufficiency',
-    labelEn: '📊 Avoid the Data Sufficiency C-Trap',
+    icon: 'chart',
+    labelTh: 'เลี่ยงกับดัก C ใน Data Sufficiency',
+    labelEn: 'Avoid the Data Sufficiency C-Trap',
     text: 'สอนเทคนิคเช็ก Data Sufficiency แบบ AD/BCE และวิธีเลี่ยงกับดักข้อ C กับโจทย์ Yes/No'
   }
 ];
@@ -194,7 +206,14 @@ export const TutorView: React.FC<TutorViewProps> = ({
             className="btn btn-secondary btn-sm"
             onClick={() => sendQuestion(qp.text)}
           >
-            {isThai ? qp.labelTh : qp.labelEn}
+            {qp.icon === 'zap' ? (
+              <Zap size={13} color="var(--teal)" />
+            ) : qp.icon === 'brain' ? (
+              <Brain size={13} color="var(--blue)" />
+            ) : (
+              <BarChart3 size={13} color="var(--coral)" />
+            )}
+            <span>{isThai ? qp.labelTh : qp.labelEn}</span>
           </button>
         ))}
       </div>
@@ -206,8 +225,16 @@ export const TutorView: React.FC<TutorViewProps> = ({
             <div key={msg.id} className={`chat-bubble ${msg.role}`}>
               {(msg.imageName || msg.pdfName) && (
                 <div style={{ display: 'flex', gap: 6, marginBottom: 6, flexWrap: 'wrap' }}>
-                  {msg.imageName && <span className="badge badge-amber">📷 {msg.imageName}</span>}
-                  {msg.pdfName && <span className="badge badge-blue">📄 {msg.pdfName}</span>}
+                  {msg.imageName && (
+                    <span className="badge badge-amber">
+                      <Camera size={12} /> {msg.imageName}
+                    </span>
+                  )}
+                  {msg.pdfName && (
+                    <span className="badge badge-blue">
+                      <FileText size={12} /> {msg.pdfName}
+                    </span>
+                  )}
                 </div>
               )}
               <div>{msg.text}</div>
@@ -242,7 +269,7 @@ export const TutorView: React.FC<TutorViewProps> = ({
             )}
             {pdfFile && (
               <span className="badge badge-blue" style={{ padding: '6px 10px' }}>
-                📄 {pdfFile.name}
+                <FileText size={13} /> {pdfFile.name}
                 <button type="button" onClick={() => setPdfFile(null)} style={{ marginLeft: 6 }} aria-label="Remove PDF"><X size={13} /></button>
               </span>
             )}

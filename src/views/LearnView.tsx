@@ -1,15 +1,20 @@
 import React, { useMemo, useState } from 'react';
 import confetti from 'canvas-confetti';
 import {
+  AlertTriangle,
   ArrowLeft,
   ArrowRight,
   CheckCircle2,
+  Clock,
+  Eye,
+  EyeOff,
   Headphones,
   Lightbulb,
   BookOpen,
   Sparkles,
   PlayCircle,
   Info,
+  RotateCcw,
   Zap,
   Layers,
   XCircle,
@@ -21,6 +26,7 @@ import type { LanguageMode, Lesson, SectionId, StudyTrack } from '../types/gmat'
 import { VoiceButton } from '../components/VoiceButton';
 import { ExamGuide } from '../components/ExamGuide';
 import { LessonVisual } from '../components/LessonVisual';
+import { TrickAnimator } from '../components/TrickAnimator';
 import { TipsPlaybook } from '../components/TipsPlaybook';
 import { StudyOwlMascot } from '../components/StudyOwlMascot';
 
@@ -52,6 +58,7 @@ export const LearnView: React.FC<LearnViewProps> = ({
   const [viewMode, setViewMode] = useState<'STEPPER' | 'FULL'>('STEPPER');
   const [lessonStep, setLessonStep] = useState<number>(0); // 0..4
   const [revealedShortcuts, setRevealedShortcuts] = useState<Record<string, boolean>>({});
+  const [exampleStepsShown, setExampleStepsShown] = useState<Record<string, number>>({});
   const [quickAnswers, setQuickAnswers] = useState<Record<string, number>>({});
 
   const isThai = languageMode === 'TH_ASSIST';
@@ -352,13 +359,25 @@ export const LearnView: React.FC<LearnViewProps> = ({
                   >
                     <StudyOwlMascot mood="hero" size={64} isThai={isThai} />
                     <div style={{ flex: 1, minWidth: 210, fontSize: 14.3, lineHeight: 1.62 }}>
-                      <strong style={{ display: 'block', marginBottom: 4 }}>
-                        💡 {isThai ? 'แก่นวิธีคิดให้จำได้ตลอด (705+ Mental Model)' : '705+ Intuitive Mental Model'}
+                      <strong style={{ display: 'flex', alignItems: 'center', gap: 6, marginBottom: 4 }}>
+                        <Lightbulb size={15} strokeWidth={2} />
+                        {isThai ? 'แก่นวิธีคิดให้จำได้ตลอด (705+ Mental Model)' : '705+ Intuitive Mental Model'}
                       </strong>
                       {enrichment?.intuition
                         ? enrichment.intuition[langKey]
                         : activeLesson.keyRules[0]?.[langKey]}
                     </div>
+                    {viewMode === 'STEPPER' && (
+                      <button
+                        type="button"
+                        className="btn btn-secondary btn-sm pressable"
+                        onClick={() => setLessonStep(3)}
+                        style={{ whiteSpace: 'nowrap' }}
+                      >
+                        <PlayCircle size={14} />
+                        {isThai ? 'ดูแอนิเมชันทางลัด' : 'Watch Trick Demo'}
+                      </button>
+                    )}
                   </div>
                 </div>
               )}
@@ -426,8 +445,8 @@ export const LearnView: React.FC<LearnViewProps> = ({
                   )}
 
                   <div className="trap-box">
-                    <strong>
-                      <Lightbulb size={15} style={{ display: 'inline', verticalAlign: '-2px', marginRight: 5 }} />
+                    <strong style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+                      <AlertTriangle size={15} />
                       {isThai ? 'กับดักที่คนไทยมักพลาด (675–705+)' : 'High-Frequency 700+ Trap'}
                     </strong>
                     <div>{activeLesson.thaiTrapCallout[langKey]}</div>
@@ -462,8 +481,9 @@ export const LearnView: React.FC<LearnViewProps> = ({
                           >
                             <strong style={{ fontSize: 15.5, color: 'var(--ink)' }}>{sec.heading[langKey]}</strong>
                             <p style={{ fontSize: 14.3, lineHeight: 1.66, color: 'var(--ink-2)' }}>{sec.body[langKey]}</p>
-                            <div style={{ padding: '8px 12px', borderRadius: 9, background: 'var(--teal-soft)', color: 'var(--teal-ink)', fontSize: 13.2, fontWeight: 700 }}>
-                              ⚡ {sec.keyTakeaway[langKey]}
+                            <div style={{ padding: '8px 12px', borderRadius: 9, background: 'var(--teal-soft)', color: 'var(--teal-ink)', fontSize: 13.2, fontWeight: 700, display: 'flex', alignItems: 'flex-start', gap: 6 }}>
+                              <Zap size={14} style={{ flexShrink: 0, marginTop: 2 }} />
+                              <span>{sec.keyTakeaway[langKey]}</span>
                             </div>
                             {sec.miniExample && (
                               <div className="mono" style={{ fontSize: 12.8, padding: '8px 11px', borderRadius: 8, background: 'var(--surface)', border: '1px solid var(--border)', color: 'var(--ink-2)' }}>
@@ -498,53 +518,221 @@ export const LearnView: React.FC<LearnViewProps> = ({
                   ) : (
                     <div style={{ padding: 16, borderRadius: 14, background: 'var(--surface-2)', border: '1px solid var(--border)', fontSize: 14.5, lineHeight: 1.65 }}>
                       <p>{activeLesson.summary[langKey]}</p>
-                      <p style={{ marginTop: 10, color: 'var(--teal)', fontWeight: 700 }}>
-                        ⚡ {activeLesson.thaiTrapCallout[langKey]}
+                      <p style={{ marginTop: 10, color: 'var(--teal)', fontWeight: 700, display: 'flex', alignItems: 'flex-start', gap: 6 }}>
+                        <Zap size={15} style={{ flexShrink: 0, marginTop: 3 }} />
+                        <span>{activeLesson.thaiTrapCallout[langKey]}</span>
                       </p>
                     </div>
                   )}
                 </div>
               )}
 
-              {/* STEP 4: INTERACTIVE WORKED EXAMPLES (FORMAL VS 705+ SHORTCUT) */}
+              {/* STEP 4: ANIMATED TRICK WALKTHROUGH & INTERACTIVE STEP-BY-STEP EXAMPLES */}
               {showStep(3) && (
                 <div key={`st3-${activeLesson.id}`} className="lesson-stage-card">
-                  <h3 style={{ fontSize: 16.5, fontWeight: 800, display: 'flex', alignItems: 'center', gap: 7 }}>
-                    <Sparkles size={17} color="var(--teal)" />
-                    {isThai ? 'ตัวอย่างโจทย์จริงทีละขั้น: ลองคิดก่อนกดดูทางลัด!' : 'Interactive Worked Examples: Formal vs. 705+ Shortcut'}
-                  </h3>
+                  {/* Live Animated Trick Walkthrough */}
+                  <TrickAnimator lessonId={activeLesson.id} isThai={isThai} />
 
-                  {[
-                    { level: 'Core 605 Example', ...activeLesson.workedExample },
-                    ...(enrichment?.extraWorkedExamples ?? [])
-                  ].map((ex, idx) => {
-                    const exKey = `${activeLesson.id}-ex-${idx}`;
-                    const shown = Boolean(revealedShortcuts[exKey]);
+                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8, marginTop: 4 }}>
+                    <h3 style={{ fontSize: 16.5, fontWeight: 800, display: 'flex', alignItems: 'center', gap: 7 }}>
+                      <Sparkles size={17} color="var(--teal)" />
+                      {isThai ? 'ตัวอย่างโจทย์จริงทีละขั้น (Formal vs ทางลัด 705+)' : 'Step-by-Step Worked Examples (Formal vs. 705+ Trick)'}
+                    </h3>
+                    <span className="badge badge-muted">
+                      {1 + (enrichment?.extraWorkedExamples.length ?? 0)} {isThai ? 'ตัวอย่างในบทนี้' : 'Examples in Lesson'}
+                    </span>
+                  </div>
+
+                  {/* Core Worked Example */}
+                  {(() => {
+                    const coreKey = `${activeLesson.id}-core`;
+                    const shown = Boolean(revealedShortcuts[coreKey]);
                     return (
-                      <div key={exKey} style={{ padding: 16, borderRadius: 14, background: 'var(--surface-2)', border: '1px solid var(--border)', display: 'flex', flexDirection: 'column', gap: 12 }}>
-                        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8 }}>
-                          <span className={`badge ${idx === 0 ? 'badge-teal' : 'badge-coral'}`}>{ex.level}</span>
+                      <div style={{ padding: 16, borderRadius: 14, background: 'var(--surface-2)', border: '1px solid var(--border)', display: 'flex', flexDirection: 'column', gap: 12 }}>
+                        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>
+                          <span className="badge badge-teal">Core 605 Example</span>
                           <button
                             type="button"
-                            className="btn btn-secondary btn-sm"
-                            onClick={() => setRevealedShortcuts((prev) => ({ ...prev, [exKey]: !prev[exKey] }))}
+                            className="btn btn-secondary btn-sm pressable"
+                            onClick={() => setRevealedShortcuts((prev) => ({ ...prev, [coreKey]: !prev[coreKey] }))}
                           >
+                            {shown ? <EyeOff size={14} /> : <Eye size={14} />}
                             {shown
                               ? isThai ? 'ซ่อนวิธีทำ' : 'Hide Solution'
-                              : isThai ? '👀 กดดูวิธีทำ + ทางลัด 705+' : '👀 Reveal Formal + 705+ Shortcut'}
+                              : isThai ? 'ดูวิธีเต็ม + ทางลัด 705+' : 'Reveal Formal + 705+ Shortcut'}
                           </button>
                         </div>
-                        <p style={{ fontWeight: 700, fontSize: 15, lineHeight: 1.55 }}>{ex.problem}</p>
+                        <p style={{ fontWeight: 700, fontSize: 15, lineHeight: 1.55 }}>{activeLesson.workedExample.problem}</p>
 
                         {shown && (
                           <div className="grid-2" style={{ animation: 'fadeSlideUp 0.25s var(--ease-spring)' }}>
                             <div style={{ background: 'var(--surface)', padding: 13, borderRadius: 12, border: '1px solid var(--border)', fontSize: 13.8, lineHeight: 1.58 }}>
-                              <strong style={{ display: 'block', marginBottom: 4, color: 'var(--blue)' }}>📘 Formal Method</strong>
-                              {ex.formal[langKey]}
+                              <strong style={{ display: 'flex', alignItems: 'center', gap: 6, marginBottom: 4, color: 'var(--blue)' }}>
+                                <BookOpen size={14} /> Formal Method
+                              </strong>
+                              {activeLesson.workedExample.formal[langKey]}
                             </div>
                             <div style={{ background: 'var(--teal-soft)', padding: 13, borderRadius: 12, border: '1px solid var(--teal)', fontSize: 13.8, lineHeight: 1.58, color: 'var(--teal-ink)' }}>
-                              <strong style={{ display: 'block', marginBottom: 4 }}>⚡ 705+ Fast Shortcut</strong>
-                              {ex.shortcut[langKey]}
+                              <strong style={{ display: 'flex', alignItems: 'center', gap: 6, marginBottom: 4 }}>
+                                <Zap size={14} /> 705+ Fast Shortcut
+                              </strong>
+                              {activeLesson.workedExample.shortcut[langKey]}
+                            </div>
+                          </div>
+                        )}
+                      </div>
+                    );
+                  })()}
+
+                  {/* Rich Multi-Step Interactive Examples */}
+                  {(enrichment?.extraWorkedExamples ?? []).map((ex, idx) => {
+                    const exKey = `${activeLesson.id}-stepex-${idx}`;
+                    const totalSteps = ex.trickSteps.length;
+                    const shownCount = exampleStepsShown[exKey] ?? 1;
+                    const allRevealed = shownCount >= totalSteps;
+                    const levelBadgeClass = ex.level.includes('705') ? 'badge-coral' : ex.level.includes('655') ? 'badge-amber' : 'badge-teal';
+
+                    return (
+                      <div
+                        key={exKey}
+                        style={{
+                          padding: 16,
+                          borderRadius: 16,
+                          background: 'var(--surface-2)',
+                          border: '1px solid var(--border)',
+                          display: 'flex',
+                          flexDirection: 'column',
+                          gap: 12
+                        }}
+                      >
+                        {/* Badges & Time-Saved Strip */}
+                        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>
+                          <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap', alignItems: 'center' }}>
+                            <span className={`badge ${levelBadgeClass}`}>{ex.level}</span>
+                            <span className="badge badge-blue" style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}>
+                              <Zap size={11} /> {ex.trickTag}
+                            </span>
+                          </div>
+                          <span
+                            className="mono"
+                            style={{
+                              fontSize: 12,
+                              fontWeight: 700,
+                              color: 'var(--teal-ink)',
+                              background: 'var(--teal-soft)',
+                              padding: '4px 10px',
+                              borderRadius: 999,
+                              display: 'inline-flex',
+                              alignItems: 'center',
+                              gap: 5
+                            }}
+                          >
+                            <Clock size={12} />
+                            {ex.formalTimeSec}s → {ex.shortcutTimeSec}s
+                          </span>
+                        </div>
+
+                        {/* Problem Statement */}
+                        <div>
+                          <p style={{ fontWeight: 700, fontSize: 15, lineHeight: 1.55, color: 'var(--ink)' }}>
+                            {isThai ? ex.problemTh : ex.problem}
+                          </p>
+                          {languageMode === 'TH_ASSIST' && (
+                            <p style={{ fontSize: 13, color: 'var(--muted)', marginTop: 4, lineHeight: 1.48 }}>
+                              {ex.problem}
+                            </p>
+                          )}
+                        </div>
+
+                        {/* Step-by-Step Animated Trick Cards */}
+                        <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
+                          {ex.trickSteps.slice(0, shownCount).map((st, sIdx) => (
+                            <div key={sIdx} className="ex-step-item">
+                              <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+                                <span className="loop-num" style={{ width: 22, height: 22, minWidth: 22, fontSize: 11.5 }}>
+                                  {sIdx + 1}
+                                </span>
+                                <strong style={{ fontSize: 14, color: 'var(--ink)' }}>{st.label[langKey]}</strong>
+                              </div>
+                              <div className="ex-step-visual">{st.visual}</div>
+                              <p style={{ fontSize: 13.5, lineHeight: 1.55, color: 'var(--ink-2)' }}>{st.detail[langKey]}</p>
+                            </div>
+                          ))}
+                        </div>
+
+                        {/* Step Reveal Controls */}
+                        <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', alignItems: 'center' }}>
+                          {!allRevealed ? (
+                            <>
+                              <button
+                                type="button"
+                                className="btn btn-primary btn-sm btn-sheen pressable"
+                                onClick={() =>
+                                  setExampleStepsShown((prev) => ({
+                                    ...prev,
+                                    [exKey]: Math.min(totalSteps, (prev[exKey] ?? 1) + 1)
+                                  }))
+                                }
+                              >
+                                {isThai
+                                  ? `ดูขั้นถัดไป (${shownCount + 1}/${totalSteps})`
+                                  : `Next Step (${shownCount + 1}/${totalSteps})`}
+                                <ArrowRight size={14} />
+                              </button>
+                              <button
+                                type="button"
+                                className="btn btn-secondary btn-sm pressable"
+                                onClick={() =>
+                                  setExampleStepsShown((prev) => ({
+                                    ...prev,
+                                    [exKey]: totalSteps
+                                  }))
+                                }
+                              >
+                                <Eye size={14} />
+                                {isThai ? 'เปิดครบทุกขั้น' : 'Show All Steps'}
+                              </button>
+                            </>
+                          ) : (
+                            <button
+                              type="button"
+                              className="btn btn-ghost btn-sm"
+                              onClick={() =>
+                                setExampleStepsShown((prev) => ({
+                                  ...prev,
+                                  [exKey]: 1
+                                }))
+                              }
+                            >
+                              <RotateCcw size={13} />
+                              {isThai ? 'เริ่มดูทีละขั้นใหม่' : 'Replay Step-by-Step'}
+                            </button>
+                          )}
+                        </div>
+
+                        {/* Formal vs Shortcut Comparison + Trap Alert (once all steps revealed) */}
+                        {allRevealed && (
+                          <div style={{ display: 'flex', flexDirection: 'column', gap: 10, animation: 'fadeSlideUp 0.28s var(--ease-spring)' }}>
+                            <div className="grid-2">
+                              <div style={{ background: 'var(--surface)', padding: 13, borderRadius: 12, border: '1px solid var(--border)', fontSize: 13.6, lineHeight: 1.56 }}>
+                                <strong style={{ display: 'flex', alignItems: 'center', gap: 6, marginBottom: 4, color: 'var(--blue)' }}>
+                                  <BookOpen size={14} /> Formal Method (~{ex.formalTimeSec}s)
+                                </strong>
+                                {ex.formal[langKey]}
+                              </div>
+                              <div style={{ background: 'var(--teal-soft)', padding: 13, borderRadius: 12, border: '1px solid var(--teal)', fontSize: 13.6, lineHeight: 1.56, color: 'var(--teal-ink)' }}>
+                                <strong style={{ display: 'flex', alignItems: 'center', gap: 6, marginBottom: 4 }}>
+                                  <Zap size={14} /> 705+ Fast Shortcut (~{ex.shortcutTimeSec}s)
+                                </strong>
+                                {ex.shortcut[langKey]}
+                              </div>
+                            </div>
+                            <div className="trap-box" style={{ padding: '10px 13px' }}>
+                              <strong style={{ display: 'flex', alignItems: 'center', gap: 6, fontSize: 13 }}>
+                                <AlertTriangle size={14} />
+                                {isThai ? 'ระวังกับดักข้อสอบจริง' : 'Exam Trap Alert'}
+                              </strong>
+                              <div style={{ fontSize: 13.3 }}>{ex.trapWarning[langKey]}</div>
                             </div>
                           </div>
                         )}
@@ -560,8 +748,9 @@ export const LearnView: React.FC<LearnViewProps> = ({
                   <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
                     <StudyOwlMascot mood={isDone ? 'celebrate' : 'peek'} size={62} isThai={isThai} />
                     <div>
-                      <h3 style={{ fontSize: 16.5, fontWeight: 800 }}>
-                        ✅ {isThai ? 'เช็กความเข้าใจก่อนลุยคลังโจทย์จริง' : 'Quick Mastery Check Before Drilling'}
+                      <h3 style={{ fontSize: 16.5, fontWeight: 800, display: 'flex', alignItems: 'center', gap: 7 }}>
+                        <CheckCircle2 size={18} color="var(--teal)" />
+                        {isThai ? 'เช็กความเข้าใจก่อนลุยคลังโจทย์จริง' : 'Quick Mastery Check Before Drilling'}
                       </h3>
                       <p style={{ fontSize: 13.2, color: 'var(--muted)' }}>
                         {isThai ? 'ตอบถูกแล้วรับ +40 XP เพื่อปลดล็อกโมเมนตัมวันนี้!' : 'Pass the quick check and claim +40 XP toward your daily streak!'}
@@ -623,7 +812,7 @@ export const LearnView: React.FC<LearnViewProps> = ({
                       onClick={handleMarkComplete}
                     >
                       <CheckCircle2 size={16} />
-                      {isDone ? (isThai ? 'เรียนจบบทนี้แล้ว ✓' : 'Lesson Mastered ✓') : (isThai ? 'จบการเรียนบทนี้ (+40 XP)' : 'Complete Lesson (+40 XP)')}
+                      {isDone ? (isThai ? 'เรียนจบบทนี้แล้ว' : 'Lesson Mastered') : (isThai ? 'จบการเรียนบทนี้ (+40 XP)' : 'Complete Lesson (+40 XP)')}
                     </button>
                     <button
                       type="button"

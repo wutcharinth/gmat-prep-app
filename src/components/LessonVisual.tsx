@@ -213,7 +213,12 @@ export const LessonVisual: React.FC<LessonVisualProps> = ({ lessonId, isThai }) 
 
             {/* Logical Gap */}
             <rect x="218" y="34" width="204" height="102" rx="18" fill="rgba(234,88,12,0.14)" stroke="#EA580C" strokeWidth="2.5" strokeDasharray="7 5" className="svg-float" />
-            <text x="320" y="68" textAnchor="middle" fill="#EA580C" fontSize="14.5" fontWeight="800">⚠ LOGICAL GAP</text>
+            <g transform="translate(248, 55)">
+              <path d="M7 1 L13 12 H1 Z" fill="none" stroke="#EA580C" strokeWidth="1.8" strokeLinejoin="round" />
+              <line x1="7" y1="5" x2="7" y2="8.2" stroke="#EA580C" strokeWidth="1.6" strokeLinecap="round" />
+              <circle cx="7" cy="10.3" r="0.9" fill="#EA580C" />
+            </g>
+            <text x="330" y="68" textAnchor="middle" fill="#EA580C" fontSize="14.5" fontWeight="800">LOGICAL GAP</text>
             <text x="320" y="92" textAnchor="middle" fill="#0F172A" fontSize="13" fontWeight="700">Assumption = Bridge</text>
             <text x="320" y="114" textAnchor="middle" fill="#475569" fontSize="12">Weaken = Break Bridge</text>
 
@@ -226,7 +231,7 @@ export const LessonVisual: React.FC<LessonVisualProps> = ({ lessonId, isThai }) 
             <path d="M424 85 L450 85" stroke="#0D9488" strokeWidth="3.5" />
 
             <text x="320" y="168" textAnchor="middle" fill="#0D9488" fontSize="13.5" fontWeight="800">
-              {isThai ? '⚡ Negation Test: ปฏิเสธช้อยส์แล้วสะพานพัง → คือ Necessary Assumption!' : '⚡ Negation Test: Negate choice → if the bridge collapses, lock it in!'}
+              {isThai ? 'Negation Test: ปฏิเสธช้อยส์แล้วสะพานพัง → คือ Necessary Assumption!' : 'Negation Test: Negate choice → if the bridge collapses, lock it in!'}
             </text>
           </svg>
         </div>

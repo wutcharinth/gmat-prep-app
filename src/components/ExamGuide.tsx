@@ -10,7 +10,8 @@ import {
   Globe,
   Layers,
   ShieldCheck,
-  Sparkles
+  Sparkles,
+  XCircle
 } from 'lucide-react';
 import type { LanguageMode } from '../types/gmat';
 import { VoiceButton } from './VoiceButton';
@@ -108,8 +109,9 @@ export const ExamGuide: React.FC<ExamGuideProps> = ({
                 ? 'วัดการแก้โจทย์เลข: เลขคณิต, สมบัติจำนวน, พีชคณิต, อัตราส่วน/ร้อยละ, อัตราเร็ว/งาน, สถิติ/เซต, ความน่าจะเป็น'
                 : 'Tests Arithmetic, Number Properties, Algebra, Ratios/Percents, Rates/Work, Stats/Sets, and Combinatorics & Probability.'}
             </p>
-            <div style={{ fontSize: 12.5, color: 'var(--coral)', fontWeight: 700 }}>
-              ✗ {isThai ? 'ไม่มีเรขาคณิต • ไม่มี Data Sufficiency • ห้ามใช้เครื่องคิดเลข' : 'No Geometry • No Data Sufficiency • No Calculator'}
+            <div style={{ fontSize: 12.5, color: 'var(--coral)', fontWeight: 700, display: 'flex', alignItems: 'flex-start', gap: 5 }}>
+              <XCircle size={13} style={{ flexShrink: 0, marginTop: 2 }} />
+              <span>{isThai ? 'ไม่มีเรขาคณิต • ไม่มี Data Sufficiency • ห้ามใช้เครื่องคิดเลข' : 'No Geometry • No Data Sufficiency • No Calculator'}</span>
             </div>
           </div>
 
@@ -125,8 +127,9 @@ export const ExamGuide: React.FC<ExamGuideProps> = ({
                 ? 'แบ่งเป็น 2 แนวหลัก: Critical Reasoning (วิเคราะห์สมมติฐาน/หักล้าง/สนับสนุน) และ Reading Comprehension (อ่านบทความวิชาการ)'
                 : 'Two question types: Critical Reasoning (Assumptions, Weaken, Strengthen, Evaluate, Inference) and Reading Comprehension passages.'}
             </p>
-            <div style={{ fontSize: 12.5, color: 'var(--coral)', fontWeight: 700 }}>
-              ✗ {isThai ? 'ตัด Sentence Correction (แกรมมาร์) และ Essay ออกแล้ว' : 'No Sentence Correction • No AWA Essay'}
+            <div style={{ fontSize: 12.5, color: 'var(--coral)', fontWeight: 700, display: 'flex', alignItems: 'flex-start', gap: 5 }}>
+              <XCircle size={13} style={{ flexShrink: 0, marginTop: 2 }} />
+              <span>{isThai ? 'ตัด Sentence Correction (แกรมมาร์) และ Essay ออกแล้ว' : 'No Sentence Correction • No AWA Essay'}</span>
             </div>
           </div>
 

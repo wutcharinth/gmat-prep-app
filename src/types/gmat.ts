@@ -107,6 +107,23 @@ export interface LessonQuickCheck {
   explanation: BilingualText;
 }
 
+export interface StepWorkedExample {
+  level: string;
+  trickTag: string;
+  formalTimeSec: number;
+  shortcutTimeSec: number;
+  problem: string;
+  problemTh: string;
+  trickSteps: {
+    label: BilingualText;
+    visual: string;
+    detail: BilingualText;
+  }[];
+  formal: BilingualText;
+  shortcut: BilingualText;
+  trapWarning: BilingualText;
+}
+
 export interface Lesson {
   id: string;
   section: SectionId;
@@ -128,12 +145,7 @@ export interface Lesson {
     formal: BilingualText;
     shortcut: BilingualText;
   };
-  extraWorkedExamples?: {
-    level: string;
-    problem: string;
-    formal: BilingualText;
-    shortcut: BilingualText;
-  }[];
+  extraWorkedExamples?: StepWorkedExample[];
   quickCheck?: LessonQuickCheck[];
   audioScript: BilingualText;
 }

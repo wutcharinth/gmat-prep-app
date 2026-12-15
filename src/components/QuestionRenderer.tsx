@@ -1,14 +1,19 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import {
   Bookmark,
+  BookOpen,
   Calculator,
+  Check,
   CheckCircle2,
   Clock,
   Eye,
   Lightbulb,
+  ListOrdered,
+  X,
   XCircle,
   ArrowUpDown,
-  ChevronRight
+  ChevronRight,
+  Zap
 } from 'lucide-react';
 import type { LanguageMode, Question } from '../types/gmat';
 import { DICalculator } from './DICalculator';
@@ -275,15 +280,17 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
 
         {/* Thai Hint (based on 3-mode language switcher) */}
         {question.stemThHint && languageMode === 'TH_ASSIST' && (
-          <div style={{ marginTop: 12, padding: '10px 12px', borderRadius: 10, background: 'var(--teal-soft)', color: 'var(--teal-ink)', fontSize: 13.5, fontWeight: 600 }}>
-            💡 สรุปโจทย์ (TH): {question.stemThHint}
+          <div style={{ marginTop: 12, padding: '10px 12px', borderRadius: 10, background: 'var(--teal-soft)', color: 'var(--teal-ink)', fontSize: 13.5, fontWeight: 600, display: 'flex', alignItems: 'flex-start', gap: 7 }}>
+            <Lightbulb size={15} style={{ flexShrink: 0, marginTop: 2 }} />
+            <span>สรุปโจทย์ (TH): {question.stemThHint}</span>
           </div>
         )}
         {question.stemThHint && languageMode === 'EN_HINT' && (
           <div style={{ marginTop: 10 }}>
             {showHint ? (
-              <div style={{ padding: '10px 12px', borderRadius: 10, background: 'var(--teal-soft)', color: 'var(--teal-ink)', fontSize: 13.5, fontWeight: 600 }}>
-                💡 {question.stemThHint}
+              <div style={{ padding: '10px 12px', borderRadius: 10, background: 'var(--teal-soft)', color: 'var(--teal-ink)', fontSize: 13.5, fontWeight: 600, display: 'flex', alignItems: 'flex-start', gap: 7 }}>
+                <Lightbulb size={15} style={{ flexShrink: 0, marginTop: 2 }} />
+                <span>{question.stemThHint}</span>
               </div>
             ) : (
               <button type="button" className="btn btn-ghost btn-sm" onClick={() => setShowHint(true)}>
@@ -319,8 +326,14 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
                 </select>
                 <span>{dd.promptAfter ?? ''}</span>
                 {showRight && (
-                  <span style={{ marginLeft: 8, fontWeight: 700, color: val === dd.correctIndex ? 'var(--success)' : 'var(--danger)' }}>
-                    {val === dd.correctIndex ? '✓' : `✗ (${dd.options[dd.correctIndex]})`}
+                  <span style={{ marginLeft: 8, fontWeight: 700, color: val === dd.correctIndex ? 'var(--success)' : 'var(--danger)', display: 'inline-flex', alignItems: 'center', gap: 4, verticalAlign: 'middle' }}>
+                    {val === dd.correctIndex ? (
+                      <Check size={15} />
+                    ) : (
+                      <>
+                        <X size={15} /> ({dd.options[dd.correctIndex]})
+                      </>
+                    )}
                   </span>
                 )}
               </div>
@@ -362,10 +375,14 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
                     <td style={{ fontWeight: 700 }}>
                       {label}
                       {submitted && mode === 'TUTOR' && idx === question.tpaData!.correctCol1Index && (
-                        <span className="badge badge-success" style={{ marginLeft: 8 }}>Col 1 ✓</span>
+                        <span className="badge badge-success" style={{ marginLeft: 8 }}>
+                          <Check size={11} /> Col 1
+                        </span>
                       )}
                       {submitted && mode === 'TUTOR' && idx === question.tpaData!.correctCol2Index && (
-                        <span className="badge badge-teal" style={{ marginLeft: 6 }}>Col 2 ✓</span>
+                        <span className="badge badge-teal" style={{ marginLeft: 6 }}>
+                          <Check size={11} /> Col 2
+                        </span>
                       )}
                     </td>
                   </tr>
@@ -451,14 +468,14 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
         <div className="card-elevated" style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 10 }}>
             <div className="seg-tabs">
-              <button type="button" className={`seg-tab ${solutionTab === 'SHORTCUT' ? 'active' : ''}`} onClick={() => setSolutionTab('SHORTCUT')}>
-                ⚡ Shortcut
+              <button type="button" className={`seg-tab ${solutionTab === 'SHORTCUT' ? 'active' : ''}`} onClick={() => setSolutionTab('SHORTCUT')} style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}>
+                <Zap size={13} /> Shortcut
               </button>
-              <button type="button" className={`seg-tab ${solutionTab === 'FORMAL' ? 'active' : ''}`} onClick={() => setSolutionTab('FORMAL')}>
-                📘 Formal
+              <button type="button" className={`seg-tab ${solutionTab === 'FORMAL' ? 'active' : ''}`} onClick={() => setSolutionTab('FORMAL')} style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}>
+                <BookOpen size={13} /> Formal
               </button>
-              <button type="button" className={`seg-tab ${solutionTab === 'STEPS' ? 'active' : ''}`} onClick={() => setSolutionTab('STEPS')}>
-                🪜 Step-by-Step
+              <button type="button" className={`seg-tab ${solutionTab === 'STEPS' ? 'active' : ''}`} onClick={() => setSolutionTab('STEPS')} style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}>
+                <ListOrdered size={13} /> Step-by-Step
               </button>
             </div>
             <VoiceButton

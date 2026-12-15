@@ -3,6 +3,8 @@ import {
   ArrowRight,
   Award,
   BookOpen,
+  Brain,
+  Cloud,
   Flame,
   Headphones,
   Target,
@@ -100,10 +102,10 @@ export const HomeView: React.FC<HomeViewProps> = ({
   const questsDone = dailyQuests.filter((q) => q.done).length;
 
   const badges = [
-    { id: 'b1', icon: '⚡', label: isThai ? 'เริ่มต้นไว' : 'First Step', unlocked: state.completedLessons.length >= 1 || state.attempts.length >= 1 },
-    { id: 'b2', icon: '🎯', label: isThai ? 'แม่นระดับ 700+' : '700+ Sniper', unlocked: state.attempts.some((a) => a.isCorrect && a.difficultyRating >= 675) },
-    { id: 'b3', icon: '🧠', label: isThai ? 'นักปราบจุดอ่อน' : 'Error Hunter', unlocked: state.attempts.some((a) => Boolean(a.rootCause)) },
-    { id: 'b4', icon: '🏆', label: isThai ? 'ผู้พิชิต CAT' : 'CAT Finisher', unlocked: state.mockResults.length >= 1 }
+    { id: 'b1', icon: <Zap size={12} />, label: isThai ? 'เริ่มต้นไว' : 'First Step', unlocked: state.completedLessons.length >= 1 || state.attempts.length >= 1 },
+    { id: 'b2', icon: <Target size={12} />, label: isThai ? 'แม่นระดับ 700+' : '700+ Sniper', unlocked: state.attempts.some((a) => a.isCorrect && a.difficultyRating >= 675) },
+    { id: 'b3', icon: <Brain size={12} />, label: isThai ? 'นักปราบจุดอ่อน' : 'Error Hunter', unlocked: state.attempts.some((a) => Boolean(a.rootCause)) },
+    { id: 'b4', icon: <Trophy size={12} />, label: isThai ? 'ผู้พิชิต CAT' : 'CAT Finisher', unlocked: state.mockResults.length >= 1 }
   ];
 
   const phases = [
@@ -166,7 +168,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 </span>
               ) : (
                 <button type="button" className="badge badge-amber" onClick={onOpenSignIn} style={{ cursor: 'pointer' }}>
-                  ☁️ {isThai ? 'เข้าสู่ระบบเพื่อบันทึกอัตโนมัติ' : 'Sign in to Cloud Sync'}
+                  <Cloud size={12} /> {isThai ? 'เข้าสู่ระบบเพื่อบันทึกอัตโนมัติ' : 'Sign in to Cloud Sync'}
                 </button>
               )}
             </div>
@@ -192,15 +194,19 @@ export const HomeView: React.FC<HomeViewProps> = ({
             type="button"
             className={`seg-tab ${state.studyTrack === 'FAST_TRACK' ? 'active' : ''}`}
             onClick={() => onSelectTrack('FAST_TRACK')}
+            style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}
           >
-            {isThai ? '⚡ เร่งรัด 20 ชม.' : '⚡ Fast-Track (20h)'}
+            <Zap size={13} />
+            {isThai ? 'เร่งรัด 20 ชม.' : 'Fast-Track (20h)'}
           </button>
           <button
             type="button"
             className={`seg-tab ${state.studyTrack === 'DEEP_MASTERY' ? 'active' : ''}`}
             onClick={() => onSelectTrack('DEEP_MASTERY')}
+            style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}
           >
-            {isThai ? '🎯 เจาะลึก 3–6 เดือน' : '🎯 Deep Mastery (3–6 Mo)'}
+            <Target size={13} />
+            {isThai ? 'เจาะลึก 3–6 เดือน' : 'Deep Mastery (3–6 Mo)'}
           </button>
         </div>
       </div>
@@ -328,10 +334,17 @@ export const HomeView: React.FC<HomeViewProps> = ({
           </div>
 
           <div style={{ fontSize: 13.5, color: '#CBD5E1', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>
-            <span>
-              {gap === 0
-                ? isThai ? '🎉 ถึงเป้าหมายแล้ว! รักษาความสม่ำเสมอด้วย CAT Mocks' : '🎉 Target reached! Lock consistency with CAT Mocks.'
-                : isThai ? `อีก ${gap} คะแนนจะถึงเป้า ${state.targetScore}+` : `${gap} points to reach your ${state.targetScore}+ goal`}
+            <span style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}>
+              {gap === 0 ? (
+                <>
+                  <Trophy size={15} color="#2DD4BF" />
+                  <span>{isThai ? 'ถึงเป้าหมายแล้ว! รักษาความสม่ำเสมอด้วย CAT Mocks' : 'Target reached! Lock consistency with CAT Mocks.'}</span>
+                </>
+              ) : isThai ? (
+                `อีก ${gap} คะแนนจะถึงเป้า ${state.targetScore}+`
+              ) : (
+                `${gap} points to reach your ${state.targetScore}+ goal`
+              )}
             </span>
             <button type="button" className="btn btn-primary btn-sm" onClick={() => onNavigate('practice')}>
               {isThai ? 'เริ่มฝึกเลย' : 'Start Drill'} <ArrowRight size={14} />
@@ -413,7 +426,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
             </button>
             {onReplayOnboarding && (
               <button type="button" className="btn btn-ghost btn-sm" onClick={onReplayOnboarding}>
-                ✨ {isThai ? 'ดูแนะนำแอป' : 'Replay Tour'}
+                <Sparkles size={14} /> {isThai ? 'ดูแนะนำแอป' : 'Replay Tour'}
               </button>
             )}
           </div>

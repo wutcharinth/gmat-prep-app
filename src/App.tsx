@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { CheckCircle2 } from 'lucide-react';
 import { Layout } from './components/Layout';
 import { OnboardingModal } from './components/OnboardingModal';
 import { GoogleSignInPanel, type SignedInUser } from './components/GoogleSignInPanel';
@@ -283,8 +284,8 @@ export function App() {
 
             {user ? (
               <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
-                <div style={{ padding: '12px 14px', borderRadius: 12, background: 'var(--teal-soft)', color: 'var(--teal-ink)', fontSize: 14, fontWeight: 700 }}>
-                  ✓ Signed in as {user.email}
+                <div style={{ padding: '12px 14px', borderRadius: 12, background: 'var(--teal-soft)', color: 'var(--teal-ink)', fontSize: 14, fontWeight: 700, display: 'flex', alignItems: 'center', gap: 8 }}>
+                  <CheckCircle2 size={16} /> Signed in as {user.email}
                 </div>
                 <p style={{ fontSize: 13.5, color: 'var(--muted)' }}>
                   Your progress, Error Log, SM-2 flashcards, and CAT Mock scores automatically sync to Cloudflare KV every time you study.
