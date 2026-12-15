@@ -36,6 +36,7 @@ import { NotebookStudioHub, type StudioArtifactType } from '../components/Notebo
 import { TrickAnimator } from '../components/TrickAnimator';
 import { TipsPlaybook } from '../components/TipsPlaybook';
 import { StudyOwlMascot } from '../components/StudyOwlMascot';
+import { buildFiveMinuteBriefing } from '../utils/longBriefing';
 import {
   getPlaybackSpeed,
   getVoiceProfile,
@@ -233,10 +234,10 @@ export const LearnView: React.FC<LearnViewProps> = ({
                   <div>
                     <strong style={{ fontSize: 17, display: 'flex', alignItems: 'center', gap: 8 }}>
                       <PlayCircle size={19} color="#2DD4BF" />
-                      {isThai ? 'เพลย์ลิสต์เสียงสรุป 4 เสียง (Male / Female • TH / EN)' : 'Commute Audio Briefings (4 Voices: Male / Female • TH / EN)'}
+                      {isThai ? 'เพลย์ลิสต์เสียงสรุปเจาะลึก 5+ นาที/บท (เริ่มจาก Male Thai)' : 'Deep Audio Briefings — 5+ Mins Each (Male Thai First)'}
                     </strong>
                     <p style={{ fontSize: 13, color: '#CBD5E1', marginTop: 3 }}>
-                      {isThai ? 'เลือกฟังเสียงผู้ชายหรือผู้หญิง (ไทย/อังกฤษ) ปรับความเร็ว 0.75×–1.75× ได้ทันที' : 'Choose Male or Female voice in Thai or English with live 0.75×–1.75× speed control.'}
+                      {isThai ? 'สรุปครบทุกกฎ ตัวอย่างจริง ทางลัด 705+ และกับดัก ยาว 5–6 นาที/บท เล่นต่อเนื่องอัตโนมัติ ปรับความเร็ว 0.75×–1.75× ได้ทันที' : 'Full 5–6 minute spoken walkthroughs covering rules, examples, shortcuts & traps with seamless playback and 0.75×–1.75× speed control.'}
                     </p>
                   </div>
                   <div className="podcast-speed-bar">
@@ -256,31 +257,37 @@ export const LearnView: React.FC<LearnViewProps> = ({
               </div>
 
               <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))', gap: 10 }}>
-                {CURRICULUM_LESSONS.map((l) => (
-                  <div
-                    key={l.id}
-                    style={{
-                      background: 'rgba(255,255,255,0.08)',
-                      borderRadius: 12,
-                      padding: '12px 14px',
-                      display: 'flex',
-                      flexDirection: 'column',
-                      gap: 8
-                    }}
-                  >
-                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 6 }}>
-                      <span className="badge badge-teal">{l.section}</span>
-                      <span style={{ fontSize: 11.5, color: '#94A3B8' }}>{voiceSpeed}×</span>
+                {CURRICULUM_LESSONS.map((l) => {
+                  const thScript = buildFiveMinuteBriefing(l, LESSON_ENRICHMENT[l.id], 'th');
+                  const enScript = buildFiveMinuteBriefing(l, LESSON_ENRICHMENT[l.id], 'en');
+                  return (
+                    <div
+                      key={l.id}
+                      style={{
+                        background: 'rgba(255,255,255,0.08)',
+                        borderRadius: 12,
+                        padding: '12px 14px',
+                        display: 'flex',
+                        flexDirection: 'column',
+                        gap: 8
+                      }}
+                    >
+                      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 6 }}>
+                        <span className="badge badge-teal">{l.section}</span>
+                        <span className="mono" style={{ fontSize: 11.5, color: '#5EEAD4', fontWeight: 700 }}>
+                          ~5–6 min • {voiceSpeed}×
+                        </span>
+                      </div>
+                      <strong style={{ fontSize: 14, lineHeight: 1.35 }}>{l.title[langKey]}</strong>
+                      <div style={{ display: 'flex', gap: 6, marginTop: 'auto', flexWrap: 'wrap' }}>
+                        <VoiceButton text={thScript} lang="th" voiceProfile="male-th" label="Male Thai" primary />
+                        <VoiceButton text={enScript} lang="en" voiceProfile="male-en" label="Male Eng" />
+                        <VoiceButton text={thScript} lang="th" voiceProfile="female-th" label="Female Thai" />
+                        <VoiceButton text={enScript} lang="en" voiceProfile="female-en" label="Female Eng" />
+                      </div>
                     </div>
-                    <strong style={{ fontSize: 14, lineHeight: 1.35 }}>{l.title[langKey]}</strong>
-                    <div style={{ display: 'flex', gap: 6, marginTop: 'auto', flexWrap: 'wrap' }}>
-                      <VoiceButton text={l.audioScript.th} lang="th" voiceProfile="male-th" label="Male Thai" />
-                      <VoiceButton text={l.audioScript.en} lang="en" voiceProfile="male-en" label="Male Eng" />
-                      <VoiceButton text={l.audioScript.th} lang="th" voiceProfile="female-th" label="Female Thai" />
-                      <VoiceButton text={l.audioScript.en} lang="en" voiceProfile="female-en" label="Female Eng" />
-                    </div>
-                  </div>
-                ))}
+                  );
+                })}
               </div>
             </div>
           )}
@@ -374,10 +381,14 @@ export const LearnView: React.FC<LearnViewProps> = ({
 
                 <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
                   <VoiceButton
-                    text={activeLesson.audioScript[getVoiceProfileLang(voiceProfile)]}
+                    text={buildFiveMinuteBriefing(
+                      activeLesson,
+                      LESSON_ENRICHMENT[activeLesson.id],
+                      getVoiceProfileLang(voiceProfile)
+                    )}
                     lang={getVoiceProfileLang(voiceProfile)}
                     voiceProfile={voiceProfile}
-                    label={isThai ? 'ฟังสรุปบทนี้' : 'Audio Briefing'}
+                    label={isThai ? 'ฟังสรุปบทนี้ (5+ นาที)' : 'Audio Briefing (5m+)'}
                   />
                   <button
                     type="button"
@@ -385,7 +396,7 @@ export const LearnView: React.FC<LearnViewProps> = ({
                     onClick={() => setPodcastOpen((v) => !v)}
                   >
                     <Radio size={14} />
-                    <span>{isThai ? 'พอดแคสต์ 2 พิธีกร' : '2-Host Podcast'}</span>
+                    <span>{isThai ? 'พอดแคสต์ 2 พิธีกร (20+ นาที)' : '2-Host Podcast (20m+)'}</span>
                   </button>
                   <button
                     type="button"

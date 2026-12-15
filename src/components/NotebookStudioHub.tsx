@@ -13,6 +13,7 @@ import {
   HelpCircle,
   Image as ImageIcon,
   Layers,
+  Lightbulb,
   Loader2,
   Network,
   RefreshCw,
@@ -23,7 +24,8 @@ import {
   Square,
   Upload,
   X,
-  XCircle
+  XCircle,
+  Zap
 } from 'lucide-react';
 import type { LanguageMode } from '../types/gmat';
 import { MathText } from './MathText';
@@ -75,6 +77,16 @@ interface NotebookStudioHubProps {
   languageMode: LanguageMode;
   initialSection?: StudioArtifactType | null;
 }
+
+interface StructuredVisualExplanation {
+  goal?: string;
+  visualDiagram?: string;
+  steps?: { title: string; equation?: string; detail: string }[];
+  shortcut?: string;
+  trap?: string;
+}
+
+const PACK_ORDER: readonly string[] = ['master-overview', 'quant-pack', 'verbal-pack', 'di-pack'];
 
 const PACK_LABELS: Record<string, { th: string; en: string }> = {
   'master-overview': { th: 'GMAT Focus 705+ ภาพรวมทั้งหมด', en: 'GMAT Focus 705+ Master Pack' },
@@ -308,6 +320,9 @@ export const NotebookStudioHub: React.FC<NotebookStudioHubProps> = ({
   const [blankSubmitted, setBlankSubmitted] = useState<Record<number, boolean>>({});
   const [shortGrade, setShortGrade] = useState<Record<number, 'shown' | 'correct' | 'review'>>({});
   const [quizShowHint, setQuizShowHint] = useState<Record<number, boolean>>({});
+  const [quizRevealed, setQuizRevealed] = useState<Record<number, boolean>>({});
+  const [visualExplains, setVisualExplains] = useState<Record<number, StructuredVisualExplanation>>({});
+  const [visualLoading, setVisualLoading] = useState<Record<number, boolean>>({});
 
   // Interactive Flashcards state
   const [cards, setCards] = useState<NormalizedFlashcard[]>([]);
@@ -364,12 +379,27 @@ export const NotebookStudioHub: React.FC<NotebookStudioHubProps> = ({
     items.forEach((it) => {
       if (grouped[it.type]) grouped[it.type].push(it);
     });
+    const orderRank = (k: string) => {
+      const idx = PACK_ORDER.indexOf(k);
+      return idx === -1 ? 99 : idx;
+    };
+    (Object.keys(grouped) as StudioArtifactType[]).forEach((t) => {
+      grouped[t].sort((a, b) => orderRank(a.key) - orderRank(b.key) || a.key.localeCompare(b.key));
+    });
     return grouped;
   }, [items]);
 
   const currentTypeItems = itemsByType[section] || [];
   const activeItem =
     currentTypeItems.find((x) => x.key === activeKey) || currentTypeItems[0] || null;
+
+  // Ensure video player immediately loads new stream whenever user switches pack
+  useEffect(() => {
+    if (section === 'video' && videoRef.current) {
+      videoRef.current.load();
+      videoRef.current.playbackRate = speed;
+    }
+  }, [section, activeItem?.key, activeItem?.uploadedAt, speed]);
 
   const resetQuizState = () => {
     setQuizAnswers({});
@@ -379,6 +409,49 @@ export const NotebookStudioHub: React.FC<NotebookStudioHubProps> = ({
     setBlankSubmitted({});
     setShortGrade({});
     setQuizShowHint({});
+    setQuizRevealed({});
+  };
+
+  const requestVisualSolution = async (qIdx: number, q: NormalizedQuizQuestion) => {
+    if (visualLoading[qIdx] || visualExplains[qIdx]) return;
+    setVisualLoading((prev) => ({ ...prev, [qIdx]: true }));
+    try {
+      const correctSummary =
+        q.kind === 'fill_in_the_blank'
+          ? q.bestAnswer || ''
+          : q.kind === 'short_answer'
+            ? q.modelAnswer || ''
+            : q.options
+                .map((o, i) => `${String.fromCharCode(65 + i)}. ${o.text}${o.isCorrect ? ' [CORRECT]' : ''}`)
+                .join('\n');
+      const rationaleNote =
+        q.rationale ||
+        q.options
+          .filter((o) => o.isCorrect && o.rationale)
+          .map((o) => o.rationale)
+          .join(' ');
+      const payload = `Question:\n${q.question}\n\nChoices / Answer:\n${correctSummary}\n\nReference Rationale:\n${rationaleNote}`;
+
+      const resp = await fetch('/api/tutor', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          message: payload,
+          languageMode,
+          structuredExplain: true
+        })
+      });
+      if (resp.ok) {
+        const data = (await resp.json()) as { structured?: StructuredVisualExplanation };
+        if (data.structured) {
+          setVisualExplains((prev) => ({ ...prev, [qIdx]: data.structured! }));
+        }
+      }
+    } catch {
+      // ignore network failure
+    } finally {
+      setVisualLoading((prev) => ({ ...prev, [qIdx]: false }));
+    }
   };
 
   // Fetch JSON payload when switching Quiz / Flashcards / MindMap item
@@ -396,6 +469,8 @@ export const NotebookStudioHub: React.FC<NotebookStudioHubProps> = ({
     if (activeItem.type === 'quiz') {
       setQuizLoading(true);
       resetQuizState();
+      setVisualExplains({});
+      setVisualLoading({});
       fetch(url)
         .then((r) => r.json())
         .then((data) => {
@@ -1131,6 +1206,267 @@ export const NotebookStudioHub: React.FC<NotebookStudioHubProps> = ({
                                 >
                                   {isThai ? 'เก็บไว้ทบทวนเพิ่ม' : 'Need review'}
                                 </button>
+                              </div>
+                            </div>
+                          )}
+                        </div>
+                      );
+                    })()}
+
+                    {/* Visual Solution & Step-by-Step Breakdown Panel */}
+                    {(() => {
+                      const isDone =
+                        (q.kind === 'multiple_choice' && quizAnswers[qIdx] !== undefined) ||
+                        (q.kind === 'multiple_select' && Boolean(multiSubmitted[qIdx])) ||
+                        (q.kind === 'fill_in_the_blank' && Boolean(blankSubmitted[qIdx])) ||
+                        (q.kind === 'short_answer' && Boolean(shortGrade[qIdx])) ||
+                        Boolean(quizRevealed[qIdx]);
+
+                      const correctOptions = q.options
+                        .map((o, idx) => ({ ...o, letter: String.fromCharCode(65 + idx), idx }))
+                        .filter((o) => o.isCorrect);
+                      const pickedWrong =
+                        q.kind === 'multiple_choice' &&
+                        quizAnswers[qIdx] !== undefined &&
+                        !q.options[quizAnswers[qIdx]]?.isCorrect
+                          ? q.options[quizAnswers[qIdx]]
+                          : null;
+                      const aiExp = visualExplains[qIdx];
+                      const aiBusy = Boolean(visualLoading[qIdx]);
+
+                      if (!isDone) {
+                        return (
+                          <div style={{ display: 'flex', justifyContent: 'flex-end', paddingTop: 2 }}>
+                            <button
+                              type="button"
+                              className="btn btn-ghost btn-sm"
+                              style={{ fontSize: 12 }}
+                              onClick={() => setQuizRevealed((prev) => ({ ...prev, [qIdx]: true }))}
+                            >
+                              <Eye size={13} />
+                              <span>{isThai ? 'ดูเฉลยและวิธีคิด' : 'Show Solution'}</span>
+                            </button>
+                          </div>
+                        );
+                      }
+
+                      return (
+                        <div
+                          style={{
+                            marginTop: 4,
+                            padding: '14px 15px',
+                            borderRadius: 14,
+                            background: 'linear-gradient(180deg, rgba(13, 148, 136, 0.06) 0%, var(--surface) 100%)',
+                            border: '1.5px solid rgba(13, 148, 136, 0.38)',
+                            display: 'flex',
+                            flexDirection: 'column',
+                            gap: 10
+                          }}
+                        >
+                          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>
+                            <span className="badge badge-teal" style={{ fontSize: 11.5 }}>
+                              <CheckCircle2 size={12} />
+                              {isThai ? 'เฉลยและวิธีคิดแบบเห็นภาพ' : 'Clear Visual Solution'}
+                            </span>
+                            <button
+                              type="button"
+                              className="btn btn-primary btn-sm"
+                              disabled={aiBusy}
+                              onClick={() => requestVisualSolution(qIdx, q)}
+                            >
+                              {aiBusy ? <Loader2 size={13} className="spin-icon" /> : <Sparkles size={13} />}
+                              <span>
+                                {aiBusy
+                                  ? isThai
+                                    ? 'กำลังสร้างแผนภาพวิธีคิด...'
+                                    : 'Building visual steps...'
+                                  : aiExp
+                                    ? isThai
+                                      ? 'แสดงแผนภาพวิธีคิดภาษาไทยแล้ว'
+                                      : 'Visual Breakdown Ready'
+                                    : isThai
+                                      ? 'อธิบายวิธีคิดทีละขั้นแบบเห็นภาพ (ภาษาไทย)'
+                                      : 'Visual Step-by-Step Breakdown'}
+                              </span>
+                            </button>
+                          </div>
+
+                          {/* Highlighted Correct Answer Summary */}
+                          {correctOptions.length > 0 && (
+                            <div
+                              style={{
+                                padding: '9px 12px',
+                                borderRadius: 10,
+                                background: 'var(--success-soft)',
+                                border: '1px solid var(--success)',
+                                display: 'flex',
+                                flexDirection: 'column',
+                                gap: 4,
+                                fontSize: 13.2
+                              }}
+                            >
+                              <strong style={{ color: 'var(--teal-dark)', fontSize: 12.2 }}>
+                                {isThai ? 'คำตอบที่ถูกต้อง' : 'Correct Answer'}
+                              </strong>
+                              {correctOptions.map((co) => (
+                                <div key={co.idx} style={{ display: 'flex', flexDirection: 'column', gap: 3 }}>
+                                  <div style={{ fontWeight: 700 }}>
+                                    <span className="mono" style={{ marginRight: 6 }}>{co.letter}.</span>
+                                    <MathText text={co.text} />
+                                  </div>
+                                  {co.rationale && (
+                                    <div style={{ fontSize: 12.6, color: 'var(--ink-2)', lineHeight: 1.55 }}>
+                                      <MathText text={co.rationale} />
+                                    </div>
+                                  )}
+                                </div>
+                              ))}
+                            </div>
+                          )}
+
+                          {/* Contrast with picked wrong choice */}
+                          {pickedWrong?.rationale && (
+                            <div
+                              style={{
+                                padding: '9px 12px',
+                                borderRadius: 10,
+                                background: 'var(--danger-soft)',
+                                border: '1px solid rgba(220, 38, 38, 0.35)',
+                                fontSize: 12.6,
+                                lineHeight: 1.55
+                              }}
+                            >
+                              <strong style={{ color: 'var(--danger)', display: 'block', marginBottom: 2, fontSize: 12 }}>
+                                {isThai ? 'ทำไมข้อที่คุณเลือกถึงยังไม่ใช่' : 'Why your selected choice is a trap'}
+                              </strong>
+                              <MathText text={pickedWrong.rationale} />
+                            </div>
+                          )}
+
+                          {/* AI Visual Step-by-Step Schematic & Timeline */}
+                          {aiExp && (
+                            <div style={{ display: 'flex', flexDirection: 'column', gap: 10, marginTop: 2 }}>
+                              {aiExp.goal && (
+                                <div style={{ fontSize: 13.4, fontWeight: 700, color: 'var(--ink)' }}>
+                                  <MathText text={aiExp.goal} />
+                                </div>
+                              )}
+
+                              {aiExp.visualDiagram && (
+                                <div
+                                  className="mono"
+                                  style={{
+                                    padding: '10px 13px',
+                                    borderRadius: 10,
+                                    background: 'var(--navy)',
+                                    color: '#2DD4BF',
+                                    fontSize: 12.6,
+                                    lineHeight: 1.6,
+                                    whiteSpace: 'pre-wrap',
+                                    overflowX: 'auto'
+                                  }}
+                                >
+                                  {aiExp.visualDiagram}
+                                </div>
+                              )}
+
+                              {Array.isArray(aiExp.steps) && aiExp.steps.length > 0 && (
+                                <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
+                                  {aiExp.steps.map((st, sIdx) => (
+                                    <div
+                                      key={sIdx}
+                                      style={{
+                                        display: 'flex',
+                                        gap: 10,
+                                        alignItems: 'flex-start',
+                                        padding: '10px 12px',
+                                        borderRadius: 11,
+                                        background: 'var(--surface)',
+                                        border: '1px solid var(--border)'
+                                      }}
+                                    >
+                                      <span
+                                        className="mono"
+                                        style={{
+                                          width: 24,
+                                          height: 24,
+                                          borderRadius: 99,
+                                          background: 'var(--teal)',
+                                          color: '#FFFFFF',
+                                          fontWeight: 800,
+                                          fontSize: 12,
+                                          display: 'inline-flex',
+                                          alignItems: 'center',
+                                          justifyContent: 'center',
+                                          flexShrink: 0,
+                                          marginTop: 1
+                                        }}
+                                      >
+                                        {sIdx + 1}
+                                      </span>
+                                      <div style={{ display: 'flex', flexDirection: 'column', gap: 4, flex: 1, minWidth: 0 }}>
+                                        <strong style={{ fontSize: 13.4, color: 'var(--ink)' }}>
+                                          <MathText text={st.title} />
+                                        </strong>
+                                        {st.equation && (
+                                          <div
+                                            style={{
+                                              padding: '5px 10px',
+                                              borderRadius: 8,
+                                              background: 'var(--surface-2)',
+                                              border: '1px solid var(--border-strong)',
+                                              fontSize: 13.5,
+                                              fontWeight: 700,
+                                              color: 'var(--navy)'
+                                            }}
+                                          >
+                                            <MathText text={st.equation} />
+                                          </div>
+                                        )}
+                                        <div style={{ fontSize: 13, color: 'var(--ink-2)', lineHeight: 1.55 }}>
+                                          <MathText text={st.detail} />
+                                        </div>
+                                      </div>
+                                    </div>
+                                  ))}
+                                </div>
+                              )}
+
+                              <div className="grid-2" style={{ gap: 8 }}>
+                                {aiExp.shortcut && (
+                                  <div
+                                    style={{
+                                      padding: '9px 12px',
+                                      borderRadius: 10,
+                                      background: 'var(--teal-soft)',
+                                      border: '1px solid var(--teal)',
+                                      fontSize: 12.6,
+                                      lineHeight: 1.55
+                                    }}
+                                  >
+                                    <strong style={{ display: 'inline-flex', alignItems: 'center', gap: 4, color: 'var(--teal-dark)', marginBottom: 2 }}>
+                                      <Zap size={12} /> {isThai ? 'ทางลัด 705+' : '705+ Shortcut'}
+                                    </strong>
+                                    <div><MathText text={aiExp.shortcut} /></div>
+                                  </div>
+                                )}
+                                {aiExp.trap && (
+                                  <div
+                                    style={{
+                                      padding: '9px 12px',
+                                      borderRadius: 10,
+                                      background: 'var(--amber-soft)',
+                                      border: '1px solid var(--amber)',
+                                      fontSize: 12.6,
+                                      lineHeight: 1.55
+                                    }}
+                                  >
+                                    <strong style={{ display: 'inline-flex', alignItems: 'center', gap: 4, color: 'var(--amber-ink)', marginBottom: 2 }}>
+                                      <Lightbulb size={12} /> {isThai ? 'กับดักที่ต้องระวัง' : 'Trap Warning'}
+                                    </strong>
+                                    <div><MathText text={aiExp.trap} /></div>
+                                  </div>
+                                )}
                               </div>
                             </div>
                           )}

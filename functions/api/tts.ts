@@ -1,6 +1,11 @@
 interface Env {
   ELEVENLABS_API_KEY?: string;
   GEMINI_API_KEY?: string;
+  GMAT_SYNC?: {
+    get(key: string, type: 'arrayBuffer'): Promise<ArrayBuffer | null>;
+    getWithMetadata(key: string, type: 'arrayBuffer'): Promise<{ value: ArrayBuffer | null; metadata: Record<string, string> | null }>;
+    put(key: string, value: ArrayBuffer | Uint8Array, opts?: { expirationTtl?: number; metadata?: Record<string, string> }): Promise<void>;
+  };
 }
 
 interface VoiceConfig {
@@ -19,7 +24,8 @@ const VOICE_MAP: Record<string, VoiceConfig> = {
     gender: 'male',
     lang: 'th',
     geminiVoice: 'Charon',
-    styleHint: 'Warm, articulate Thai male GMAT coach speaking naturally, clearly, and encouragingly'
+    styleHint:
+      'Speak as a warm, natural, fluent native Thai male GMAT coach having a relaxed one-on-one conversation—clear Thai tones, natural breathing pauses, zero robotic cadence'
   },
   'male-en': {
     id: 'nnthePCX6vYRLXKINRBo',
@@ -27,31 +33,93 @@ const VOICE_MAP: Record<string, VoiceConfig> = {
     gender: 'male',
     lang: 'en',
     geminiVoice: 'Puck',
-    styleHint: 'Warm, confident male GMAT coach speaking clear English at a natural study pace'
+    styleHint:
+      'Speak as a warm, confident male GMAT strategist explaining concepts naturally like a top podcast host, with natural cadence and conversational pauses'
   },
   'female-th': {
-    id: 'hpp4J3VqNfWAUOO0d1Us', // Bella — Professional, Bright, Warm (multilingual v2)
+    id: 'hpp4J3VqNfWAUOO0d1Us',
     label: 'Female Thai',
     gender: 'female',
     lang: 'th',
     geminiVoice: 'Kore',
-    styleHint: 'Warm, bright, articulate Thai female GMAT educator speaking naturally, clearly, and encouragingly'
+    styleHint:
+      'Speak as a warm, friendly, fluent native Thai female GMAT educator explaining clearly with natural Thai intonation, smooth phrasing, and lively conversational rhythm'
   },
   'female-en': {
-    id: 'EXAVITQu4vr4xnSDxMaL', // Sarah — Mature, Reassuring, Confident
+    id: 'EXAVITQu4vr4xnSDxMaL',
     label: 'Female Eng',
     gender: 'female',
     lang: 'en',
     geminiVoice: 'Aoede',
-    styleHint: 'Warm, reassuring, articulate female GMAT educator speaking clear English at a natural study pace'
+    styleHint:
+      'Speak as a reassuring, articulate female GMAT coach explaining ideas conversationally with natural inflection and clear pacing'
   }
 };
 
-// Backward-compatible aliases for any cached older sessions
 const PROFILE_ALIAS: Record<string, string> = {
   'oui-th': 'male-th',
   'oui-en': 'male-en'
 };
+
+/**
+ * Normalize GMAT math symbols, formulas, and markdown so TTS voices read smoothly
+ * and naturally instead of stumbling or sounding mechanical.
+ */
+function normalizeForSpeech(raw: string, lang: 'th' | 'en'): string {
+  let s = raw
+    .replace(/\*\*|__|`|#{1,6}\s*/g, '')
+    .replace(/\$([^$]+)\$/g, '$1')
+    .replace(/\\text\{([^}]+)\}/g, '$1')
+    .replace(/\\times/g, lang === 'th' ? ' คูณ ' : ' times ')
+    .replace(/\\cdot/g, lang === 'th' ? ' คูณ ' : ' times ')
+    .replace(/\\frac\{([^}]+)\}\{([^}]+)\}/g, lang === 'th' ? '$1 ส่วน $2' : '$1 over $2')
+    .replace(/\\sqrt\{([^}]+)\}/g, lang === 'th' ? 'รากที่สองของ $1' : 'square root of $1')
+    .replace(/\\le|\\leq/g, lang === 'th' ? ' น้อยกว่าหรือเท่ากับ ' : ' less than or equal to ')
+    .replace(/\\ge|\\geq/g, lang === 'th' ? ' มากกว่าหรือเท่ากับ ' : ' greater than or equal to ')
+    .replace(/\\rightarrow/g, lang === 'th' ? ' นำไปสู่ ' : ' leads to ');
+
+  if (lang === 'th') {
+    s = s
+      .replace(/(\d)\s*[–—-]\s*(\d)/g, '$1 ถึง $2')
+      .replace(/705\+/g, '705 บวก')
+      .replace(/675\+/g, '675 บวก')
+      .replace(/695\+/g, '695 บวก')
+      .replace(/⇒|→|⟶/g, ' จะได้ว่า ')
+      .replace(/⇔/g, ' ก็ต่อเมื่อ ')
+      .replace(/≠/g, ' ไม่เท่ากับ ')
+      .replace(/≤/g, ' น้อยกว่าหรือเท่ากับ ')
+      .replace(/≥/g, ' มากกว่าหรือเท่ากับ ')
+      .replace(/×/g, ' คูณ ')
+      .replace(/÷/g, ' หารด้วย ')
+      .replace(/√/g, 'รากที่สองของ ')
+      .replace(/²/g, ' กำลังสอง')
+      .replace(/³/g, ' กำลังสาม')
+      .replace(/⁴/g, ' กำลังสี่')
+      .replace(/¹/g, ' กำลังหนึ่ง')
+      .replace(/•|\|/g, ', ')
+      .replace(/\s+/g, ' ');
+  } else {
+    s = s
+      .replace(/(\d)\s*[–—]\s*(\d)/g, '$1 to $2')
+      .replace(/705\+/g, '705 plus')
+      .replace(/675\+/g, '675 plus')
+      .replace(/⇒|→|⟶/g, ', which gives ')
+      .replace(/⇔/g, ' if and only if ')
+      .replace(/≠/g, ' is not equal to ')
+      .replace(/≤/g, ' less than or equal to ')
+      .replace(/≥/g, ' greater than or equal to ')
+      .replace(/×/g, ' times ')
+      .replace(/÷/g, ' divided by ')
+      .replace(/√/g, 'square root of ')
+      .replace(/²/g, ' squared')
+      .replace(/³/g, ' cubed')
+      .replace(/⁴/g, ' to the fourth')
+      .replace(/•|\|/g, ', ')
+      .replace(/\s+/g, ' ');
+  }
+
+  return s.trim();
+}
 
 function base64ToUint8Array(b64: string): Uint8Array {
   const bin = atob(b64);
@@ -60,6 +128,14 @@ function base64ToUint8Array(b64: string): Uint8Array {
     bytes[i] = bin.charCodeAt(i);
   }
   return bytes;
+}
+
+async function sha256Hex(input: string): Promise<string> {
+  const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(input));
+  return Array.from(new Uint8Array(buf))
+    .map((b) => b.toString(16).padStart(2, '0'))
+    .join('')
+    .slice(0, 28);
 }
 
 export const onRequestPost = async (context: { request: Request; env: Env }) => {
@@ -72,8 +148,8 @@ export const onRequestPost = async (context: { request: Request; env: Env }) => 
     return new Response(JSON.stringify({ error: 'Invalid JSON body' }), { status: 400 });
   }
 
-  const text = (body.text ?? '').trim().slice(0, 1400);
-  if (!text) {
+  const rawText = (body.text ?? '').trim().slice(0, 4800);
+  if (!rawText) {
     return new Response(JSON.stringify({ error: 'Text is required' }), { status: 400 });
   }
 
@@ -87,100 +163,197 @@ export const onRequestPost = async (context: { request: Request; env: Env }) => 
         : 'male-en';
   const chosen = VOICE_MAP[profileKey];
   const elevenVoiceId = body.voiceId || chosen.id;
+  const spokenText = normalizeForSpeech(rawText, chosen.lang);
 
-  // 1. Primary: ElevenLabs multilingual voices (Male Thai / Male Eng / Female Thai / Female Eng)
-  if (env.ELEVENLABS_API_KEY) {
+  // 0. Check Cloudflare KV Audio Cache (instant replay & saves ElevenLabs/Gemini quota!)
+  const cacheKey = `tts_v4:${profileKey}:${elevenVoiceId}:${await sha256Hex(spokenText)}`;
+  if (env.GMAT_SYNC) {
     try {
-      const elResp = await fetch(
-        `https://api.elevenlabs.io/v1/text-to-speech/${encodeURIComponent(elevenVoiceId)}`,
+      const hit = await env.GMAT_SYNC.getWithMetadata(cacheKey, 'arrayBuffer');
+      if (hit?.value && hit.value.byteLength > 200) {
+        return new Response(hit.value, {
+          status: 200,
+          headers: {
+            'Content-Type': hit.metadata?.contentType || 'audio/mpeg',
+            'Cache-Control': 'public, max-age=86400',
+            'X-TTS-Provider': `${hit.metadata?.provider || 'cached'}:HIT`
+          }
+        });
+      }
+    } catch {
+      // Proceed to synthesize
+    }
+  }
+
+  let elDiag = '';
+
+  // 1. Primary: ElevenLabs Latest Models with Official Thai & English Support!
+  //    (a) Eleven v4 (/v1/text-to-dialogue, 90+ languages incl. Thai, most natural & expressive)
+  //    (b) Eleven v3 (/v1/text-to-speech/{id}, 70+ languages incl. Thai, language_code enforced)
+  if (env.ELEVENLABS_API_KEY) {
+    const elKey = env.ELEVENLABS_API_KEY.trim();
+
+    // 1a. Try Eleven v4 via Text to Dialogue API (supports single-speaker & 90+ langs incl. Thai)
+    try {
+      const v4Resp = await fetch('https://api.elevenlabs.io/v1/text-to-dialogue?output_format=mp3_44100_128', {
+        method: 'POST',
+        headers: {
+          'xi-api-key': elKey,
+          'Content-Type': 'application/json',
+          Accept: 'audio/mpeg'
+        },
+        body: JSON.stringify({
+          model_id: 'eleven_v4',
+          language_code: chosen.lang,
+          apply_text_normalization: 'auto',
+          inputs: [
+            {
+              text: spokenText.slice(0, 1950),
+              voice_id: elevenVoiceId
+            }
+          ]
+        })
+      });
+
+      if (v4Resp.ok) {
+        const bytes = await v4Resp.arrayBuffer();
+        const provider = `elevenlabs-v4:${chosen.label}`;
+        if (env.GMAT_SYNC && bytes.byteLength > 200 && bytes.byteLength < 10 * 1024 * 1024) {
+          env.GMAT_SYNC
+            .put(cacheKey, bytes, { expirationTtl: 60 * 60 * 24 * 30, metadata: { contentType: 'audio/mpeg', provider } })
+            .catch(() => {});
+        }
+        return new Response(bytes, {
+          status: 200,
+          headers: {
+            'Content-Type': 'audio/mpeg',
+            'Cache-Control': 'public, max-age=86400',
+            'X-TTS-Provider': provider
+          }
+        });
+      } else {
+        const errBody = await v4Resp.text().catch(() => '');
+        const codeMatch = errBody.match(/"status"\s*:\s*"([^"]+)"/) || errBody.match(/"code"\s*:\s*"([^"]+)"/);
+        elDiag = `v4:${v4Resp.status}:${codeMatch ? codeMatch[1] : 'err'}`;
+      }
+    } catch {
+      elDiag = 'v4:network_err';
+    }
+
+    // 1b. Try Eleven v3 via standard Text to Speech API (70+ languages incl. Thai!)
+    try {
+      const v3Resp = await fetch(
+        `https://api.elevenlabs.io/v1/text-to-speech/${encodeURIComponent(elevenVoiceId)}?output_format=mp3_44100_128`,
         {
           method: 'POST',
           headers: {
-            'xi-api-key': env.ELEVENLABS_API_KEY.trim(),
+            'xi-api-key': elKey,
             'Content-Type': 'application/json',
             Accept: 'audio/mpeg'
           },
           body: JSON.stringify({
-            text,
-            model_id: 'eleven_multilingual_v2',
+            text: spokenText,
+            model_id: 'eleven_v3',
+            language_code: chosen.lang,
             voice_settings: {
-              stability: 0.48,
-              similarity_boost: 0.8
+              stability: 0.5,
+              similarity_boost: 0.78
             }
           })
         }
       );
 
-      if (elResp.ok) {
-        return new Response(elResp.body, {
+      if (v3Resp.ok) {
+        const bytes = await v3Resp.arrayBuffer();
+        const provider = `elevenlabs-v3:${chosen.label}`;
+        if (env.GMAT_SYNC && bytes.byteLength > 200 && bytes.byteLength < 10 * 1024 * 1024) {
+          env.GMAT_SYNC
+            .put(cacheKey, bytes, { expirationTtl: 60 * 60 * 24 * 30, metadata: { contentType: 'audio/mpeg', provider } })
+            .catch(() => {});
+        }
+        return new Response(bytes, {
           status: 200,
           headers: {
             'Content-Type': 'audio/mpeg',
             'Cache-Control': 'public, max-age=86400',
-            'X-TTS-Provider': `elevenlabs:${chosen.label}`
+            'X-TTS-Provider': provider
           }
         });
+      } else {
+        const errBody = await v3Resp.text().catch(() => '');
+        const codeMatch = errBody.match(/"status"\s*:\s*"([^"]+)"/) || errBody.match(/"code"\s*:\s*"([^"]+)"/);
+        elDiag += `${elDiag ? ';' : ''}v3:${v3Resp.status}:${codeMatch ? codeMatch[1] : 'err'}`;
       }
     } catch {
-      // Fall through cleanly to Gemini 3.8 Neural TTS
+      elDiag += `${elDiag ? ';' : ''}v3:network_err`;
     }
   }
 
-  // 2. High-quality Neural Studio Fallback: Gemini 3.8 Flash-Lite TTS (132 languages incl. Thai & English)
+  // 2. High-quality Studio Fallback: Full Gemini 3.8 Flash TTS first, then Flash-Lite TTS
   if (env.GEMINI_API_KEY) {
-    try {
-      const gmUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash-lite-tts:generateContent`;
-      const gmResp = await fetch(gmUrl, {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          'x-goog-api-key': env.GEMINI_API_KEY.trim()
-        },
-        body: JSON.stringify({
-          contents: [
-            {
-              parts: [
-                {
-                  text,
-                  speechMetadata: { style: chosen.styleHint }
+    for (const model of ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts']) {
+      try {
+        const gmUrl = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`;
+        const gmResp = await fetch(gmUrl, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'x-goog-api-key': env.GEMINI_API_KEY.trim()
+          },
+          body: JSON.stringify({
+            contents: [
+              {
+                parts: [
+                  {
+                    text: spokenText,
+                    speechMetadata: { style: chosen.styleHint }
+                  }
+                ]
+              }
+            ],
+            generationConfig: {
+              responseModalities: ['AUDIO'],
+              speechConfig: {
+                voiceConfig: {
+                  prebuiltVoiceConfig: { voiceName: chosen.geminiVoice }
                 }
-              ]
-            }
-          ],
-          generationConfig: {
-            responseModalities: ['AUDIO'],
-            speechConfig: {
-              voiceConfig: {
-                prebuiltVoiceConfig: { voiceName: chosen.geminiVoice }
               }
             }
-          }
-        })
-      });
+          })
+        });
 
-      if (gmResp.ok) {
-        const data = (await gmResp.json()) as {
-          candidates?: { content?: { parts?: { inlineData?: { mimeType?: string; data?: string } }[] } }[];
-        };
-        const inline = data.candidates?.[0]?.content?.parts?.[0]?.inlineData;
-        if (inline?.data) {
-          const audioBytes = base64ToUint8Array(inline.data);
-          return new Response(audioBytes, {
-            status: 200,
-            headers: {
-              'Content-Type': inline.mimeType || 'audio/wav',
-              'Cache-Control': 'public, max-age=86400',
-              'X-TTS-Provider': `gemini-3.8-flash-lite-tts:${chosen.label}`
+        if (gmResp.ok) {
+          const data = (await gmResp.json()) as {
+            candidates?: { content?: { parts?: { inlineData?: { mimeType?: string; data?: string } }[] } }[];
+          };
+          const inline = data.candidates?.[0]?.content?.parts?.[0]?.inlineData;
+          if (inline?.data) {
+            const audioBytes = base64ToUint8Array(inline.data);
+            const mimeType = inline.mimeType || 'audio/wav';
+            const provider = `${model}:${chosen.label}`;
+            if (env.GMAT_SYNC && audioBytes.byteLength > 200 && audioBytes.byteLength < 10 * 1024 * 1024) {
+              env.GMAT_SYNC
+                .put(cacheKey, audioBytes, { expirationTtl: 60 * 60 * 24 * 30, metadata: { contentType: mimeType, provider } })
+                .catch(() => {});
             }
-          });
+            return new Response(audioBytes, {
+              status: 200,
+              headers: {
+                'Content-Type': mimeType,
+                'Cache-Control': 'public, max-age=86400',
+                'X-TTS-Provider': provider,
+                ...(elDiag ? { 'X-ElevenLabs-Diag': elDiag } : {})
+              }
+            });
+          }
         }
+      } catch {
+        // Try next Gemini model
       }
-    } catch {
-      // Fall through to client Web Speech fallback
     }
   }
 
-  return new Response(JSON.stringify({ error: 'TTS providers unavailable' }), {
+  return new Response(JSON.stringify({ error: 'TTS providers unavailable', diag: elDiag }), {
     status: 502,
     headers: { 'Content-Type': 'application/json' }
   });

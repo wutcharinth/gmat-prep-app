@@ -7,6 +7,7 @@ import {
   CheckCircle2,
   Clock,
   Eye,
+  Layers,
   Lightbulb,
   ListOrdered,
   X,
@@ -17,6 +18,8 @@ import {
 } from 'lucide-react';
 import type { LanguageMode, Question } from '../types/gmat';
 import { DICalculator } from './DICalculator';
+import { LessonVisual } from './LessonVisual';
+import { MathText } from './MathText';
 import { VoiceButton } from './VoiceButton';
 
 interface QuestionRendererProps {
@@ -55,8 +58,7 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
   const [activeMsrTab, setActiveMsrTab] = useState(0);
   const [sortCol, setSortCol] = useState<number | null>(null);
   const [sortAsc, setSortAsc] = useState(true);
-  const [solutionTab, setSolutionTab] = useState<'SHORTCUT' | 'FORMAL' | 'STEPS'>('SHORTCUT');
-  const [revealedSteps, setRevealedSteps] = useState(1);
+  const [solutionTab, setSolutionTab] = useState<'STEPS' | 'SHORTCUT' | 'FORMAL' | 'DIAGRAM'>('STEPS');
 
   useEffect(() => {
     setSelectedChoice(null);
@@ -71,7 +73,7 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
     setActiveMsrTab(0);
     setSortCol(null);
     setSortAsc(true);
-    setRevealedSteps(1);
+    setSolutionTab('STEPS');
   }, [question.id, initialSubmitted]);
 
   useEffect(() => {
@@ -463,86 +465,183 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
         )}
       </div>
 
-      {/* Narrated Solution Walkthrough (Tutor Mode after submit) */}
-      {submitted && mode === 'TUTOR' && (
-        <div className="card-elevated" style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 10 }}>
-            <div className="seg-tabs">
+      {/* Visual Solution Walkthrough (Tutor Mode after submit) */}
+      {submitted && mode === 'TUTOR' && (() => {
+        const correctChoiceLabel =
+          question.choices && typeof question.correctIndex === 'number' && question.choices[question.correctIndex]
+            ? `${String.fromCharCode(65 + question.correctIndex)}. ${question.choices[question.correctIndex]}`
+            : null;
+        return (
+          <div className="card-elevated" style={{ display: 'flex', flexDirection: 'column', gap: 14, border: '1.5px solid rgba(13, 148, 136, 0.35)' }}>
+            {/* Correct Answer & Timing Hero Strip */}
+            <div
+              style={{
+                padding: '12px 14px',
+                borderRadius: 12,
+                background: isCorrect ? 'var(--success-soft)' : 'linear-gradient(135deg, rgba(13,148,136,0.09) 0%, var(--surface-2) 100%)',
+                border: `1.5px solid ${isCorrect ? 'var(--success)' : 'var(--teal)'}`,
+                display: 'flex',
+                justifyContent: 'space-between',
+                alignItems: 'center',
+                flexWrap: 'wrap',
+                gap: 10
+              }}
+            >
+              <div style={{ display: 'flex', flexDirection: 'column', gap: 3 }}>
+                <span style={{ fontSize: 11.5, fontWeight: 800, color: 'var(--teal-dark)', textTransform: 'uppercase', letterSpacing: 0.5 }}>
+                  {preferThai ? 'เฉลยคำตอบที่ถูกต้อง' : 'Correct Answer'}
+                </span>
+                {correctChoiceLabel ? (
+                  <strong style={{ fontSize: 15, color: 'var(--ink)' }}>
+                    <MathText text={correctChoiceLabel} />
+                  </strong>
+                ) : (
+                  <strong style={{ fontSize: 14.5, color: 'var(--ink)' }}>
+                    {preferThai ? 'ดูคำตอบที่ถูกต้องในช่องสีเขียวด้านบน' : 'See highlighted correct selections above'}
+                  </strong>
+                )}
+              </div>
+              <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+                <span className="badge badge-navy mono" style={{ fontSize: 11.5 }}>
+                  <Clock size={12} /> {formatTimer(elapsedSec)} / {formatTimer(question.targetTimeSec)}
+                </span>
+                <VoiceButton
+                  text={
+                    solutionTab === 'FORMAL'
+                      ? question.explanationFormal[langKey]
+                      : question.explanationShortcut[langKey]
+                  }
+                  lang={langKey}
+                  label={preferThai ? 'ฟังเฉลย' : 'Narrate'}
+                />
+              </div>
+            </div>
+
+            {/* Solution Mode Tabs */}
+            <div className="seg-tabs" style={{ width: 'fit-content' }}>
+              <button type="button" className={`seg-tab ${solutionTab === 'STEPS' ? 'active' : ''}`} onClick={() => setSolutionTab('STEPS')} style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}>
+                <ListOrdered size={13} /> {preferThai ? 'วิธีคิดทีละขั้น' : 'Step-by-Step'}
+              </button>
               <button type="button" className={`seg-tab ${solutionTab === 'SHORTCUT' ? 'active' : ''}`} onClick={() => setSolutionTab('SHORTCUT')} style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}>
-                <Zap size={13} /> Shortcut
+                <Zap size={13} /> {preferThai ? 'ทางลัด 705+' : '705+ Shortcut'}
               </button>
               <button type="button" className={`seg-tab ${solutionTab === 'FORMAL' ? 'active' : ''}`} onClick={() => setSolutionTab('FORMAL')} style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}>
-                <BookOpen size={13} /> Formal
+                <BookOpen size={13} /> {preferThai ? 'วิธีเต็ม' : 'Formal'}
               </button>
-              <button type="button" className={`seg-tab ${solutionTab === 'STEPS' ? 'active' : ''}`} onClick={() => setSolutionTab('STEPS')} style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}>
-                <ListOrdered size={13} /> Step-by-Step
+              <button type="button" className={`seg-tab ${solutionTab === 'DIAGRAM' ? 'active' : ''}`} onClick={() => setSolutionTab('DIAGRAM')} style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}>
+                <Layers size={13} /> {preferThai ? 'แผนภาพประกอบ' : 'Concept Visual'}
               </button>
             </div>
-            <VoiceButton
-              text={
-                solutionTab === 'SHORTCUT'
-                  ? question.explanationShortcut[langKey]
-                  : question.explanationFormal[langKey]
-              }
-              lang={langKey}
-              label={preferThai ? 'ฟังเฉลย (ElevenLabs)' : 'Narrate Solution'}
-            />
-          </div>
 
-          {solutionTab === 'SHORTCUT' && (
-            <div style={{ fontSize: 14.8, lineHeight: 1.62 }}>
-              <p>{question.explanationShortcut[langKey]}</p>
-              {languageMode === 'TH_ASSIST' && (
-                <p style={{ marginTop: 8, color: 'var(--muted)', fontSize: 13.5 }}>
-                  <strong>EN:</strong> {question.explanationShortcut.en}
-                </p>
-              )}
-            </div>
-          )}
-
-          {solutionTab === 'FORMAL' && (
-            <div style={{ fontSize: 14.8, lineHeight: 1.62 }}>
-              <p>{question.explanationFormal[langKey]}</p>
-              {languageMode === 'TH_ASSIST' && (
-                <p style={{ marginTop: 8, color: 'var(--muted)', fontSize: 13.5 }}>
-                  <strong>EN:</strong> {question.explanationFormal.en}
-                </p>
-              )}
-            </div>
-          )}
-
-          {solutionTab === 'STEPS' && (
-            <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
-              {question.steps.slice(0, revealedSteps).map((step, i) => (
-                <div key={i} style={{ padding: '10px 14px', borderRadius: 10, background: 'var(--surface-2)', border: '1px solid var(--border)' }}>
-                  <strong style={{ display: 'block', fontSize: 13.5, color: 'var(--teal)', marginBottom: 3 }}>
-                    Step {i + 1}: {step.title[langKey]}
-                  </strong>
-                  <div style={{ fontSize: 14.2 }}>{step.body[langKey]}</div>
+            {/* 1. Connected Visual Step-by-Step Timeline + Quick Shortcut Banner */}
+            {solutionTab === 'STEPS' && (
+              <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+                <div style={{ display: 'flex', flexDirection: 'column', gap: 0 }}>
+                  {question.steps.map((step, i) => (
+                    <div key={i} style={{ display: 'flex', gap: 12, alignItems: 'stretch' }}>
+                      <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', flexShrink: 0 }}>
+                        <span
+                          className="mono"
+                          style={{
+                            width: 28,
+                            height: 28,
+                            borderRadius: 99,
+                            background: i === question.steps.length - 1 ? 'var(--navy)' : 'var(--teal)',
+                            color: i === question.steps.length - 1 ? '#2DD4BF' : '#FFFFFF',
+                            fontWeight: 800,
+                            fontSize: 12.5,
+                            display: 'inline-flex',
+                            alignItems: 'center',
+                            justifyContent: 'center',
+                            border: '2px solid var(--surface)',
+                            boxShadow: 'var(--shadow-sm)'
+                          }}
+                        >
+                          {i + 1}
+                        </span>
+                        {i < question.steps.length - 1 && (
+                          <div style={{ width: 2, flex: 1, minHeight: 16, background: 'rgba(13, 148, 136, 0.35)', margin: '3px 0' }} />
+                        )}
+                      </div>
+                      <div
+                        style={{
+                          flex: 1,
+                          padding: '10px 14px',
+                          borderRadius: 12,
+                          marginBottom: i < question.steps.length - 1 ? 10 : 0,
+                          background: i === question.steps.length - 1 ? 'var(--teal-soft)' : 'var(--surface-2)',
+                          border: `1.5px solid ${i === question.steps.length - 1 ? 'var(--teal)' : 'var(--border)'}`
+                        }}
+                      >
+                        <strong style={{ display: 'block', fontSize: 13.5, color: 'var(--teal-dark)', marginBottom: 3 }}>
+                          {preferThai ? `ขั้นที่ ${i + 1}: ` : `Step ${i + 1}: `}
+                          {step.title[langKey]}
+                        </strong>
+                        <div style={{ fontSize: 14.2, lineHeight: 1.58, color: 'var(--ink)' }}>
+                          <MathText text={step.body[langKey]} />
+                        </div>
+                      </div>
+                    </div>
+                  ))}
                 </div>
-              ))}
-              {revealedSteps < question.steps.length && (
-                <button
-                  type="button"
-                  className="btn btn-secondary btn-sm"
-                  style={{ alignSelf: 'flex-start' }}
-                  onClick={() => setRevealedSteps((n) => n + 1)}
-                >
-                  Reveal Next Step ({revealedSteps}/{question.steps.length})
-                </button>
-              )}
-            </div>
-          )}
 
-          <div className="trap-box">
-            <strong>
-              <Lightbulb size={14} style={{ display: 'inline', verticalAlign: '-2px', marginRight: 5 }} />
-              {preferThai ? 'กับดักระดับ 675–705+' : '675–705+ Trap Warning'}
-            </strong>
-            <div>{question.trapNote[langKey]}</div>
+                {/* Quick 705+ Shortcut Callout */}
+                <div
+                  style={{
+                    padding: '11px 14px',
+                    borderRadius: 12,
+                    background: 'var(--navy)',
+                    color: '#E2E8F0',
+                    fontSize: 13.6,
+                    lineHeight: 1.6
+                  }}
+                >
+                  <strong style={{ display: 'inline-flex', alignItems: 'center', gap: 5, color: '#2DD4BF', marginBottom: 3 }}>
+                    <Zap size={13} /> {preferThai ? 'สรุปทางลัดคิดไวระดับ 705+' : '705+ Fast Shortcut'}
+                  </strong>
+                  <div><MathText text={question.explanationShortcut[langKey]} /></div>
+                </div>
+              </div>
+            )}
+
+            {solutionTab === 'SHORTCUT' && (
+              <div style={{ fontSize: 14.8, lineHeight: 1.65 }}>
+                <p><MathText text={question.explanationShortcut[langKey]} /></p>
+                {languageMode === 'TH_ASSIST' && (
+                  <p style={{ marginTop: 8, color: 'var(--muted)', fontSize: 13.5 }}>
+                    <strong>EN:</strong> <MathText text={question.explanationShortcut.en} />
+                  </p>
+                )}
+              </div>
+            )}
+
+            {solutionTab === 'FORMAL' && (
+              <div style={{ fontSize: 14.8, lineHeight: 1.65 }}>
+                <p><MathText text={question.explanationFormal[langKey]} /></p>
+                {languageMode === 'TH_ASSIST' && (
+                  <p style={{ marginTop: 8, color: 'var(--muted)', fontSize: 13.5 }}>
+                    <strong>EN:</strong> <MathText text={question.explanationFormal.en} />
+                  </p>
+                )}
+              </div>
+            )}
+
+            {solutionTab === 'DIAGRAM' && (
+              <div style={{ borderRadius: 14, overflow: 'hidden', border: '1px solid var(--border)', background: 'var(--surface-2)', padding: 10 }}>
+                <LessonVisual lessonId={question.subtopicId} isThai={preferThai} />
+              </div>
+            )}
+
+            <div className="trap-box">
+              <strong>
+                <Lightbulb size={14} style={{ display: 'inline', verticalAlign: '-2px', marginRight: 5 }} />
+                {preferThai ? 'กับดักระดับ 675–705+' : '675–705+ Trap Warning'}
+              </strong>
+              <div><MathText text={question.trapNote[langKey]} /></div>
+            </div>
           </div>
-        </div>
-      )}
+        );
+      })()}
     </div>
   );
 

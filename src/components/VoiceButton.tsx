@@ -18,6 +18,7 @@ interface VoiceButtonProps {
   size?: 'sm' | 'md';
   showSpeedToggle?: boolean;
   voiceProfile?: VoiceProfile;
+  primary?: boolean;
 }
 
 export const VoiceButton: React.FC<VoiceButtonProps> = ({
@@ -26,9 +27,11 @@ export const VoiceButton: React.FC<VoiceButtonProps> = ({
   label,
   size = 'sm',
   showSpeedToggle = false,
-  voiceProfile
+  voiceProfile,
+  primary = false
 }) => {
   const [status, setStatus] = useState<'idle' | 'loading' | 'playing'>('idle');
+  const [progress, setProgress] = useState<{ cur: number; total: number } | null>(null);
   const [speed, setSpeed] = useState<PlaybackSpeed>(() => getPlaybackSpeed());
 
   useEffect(() => {
@@ -39,10 +42,23 @@ export const VoiceButton: React.FC<VoiceButtonProps> = ({
     if (status === 'playing' || status === 'loading') {
       stopVoicePlayback();
       setStatus('idle');
+      setProgress(null);
       return;
     }
     setStatus('loading');
-    await speakText(text, lang, () => setStatus('idle'), voiceProfile);
+    setProgress(null);
+    await speakText(
+      text,
+      lang,
+      () => {
+        setStatus('idle');
+        setProgress(null);
+      },
+      voiceProfile,
+      (cur, total) => {
+        if (total > 1) setProgress({ cur, total });
+      }
+    );
     setStatus('playing');
   };
 
@@ -52,13 +68,22 @@ export const VoiceButton: React.FC<VoiceButtonProps> = ({
     setPlaybackSpeed(next);
   };
 
+  const playingLabel =
+    progress && progress.total > 1
+      ? lang === 'th'
+        ? `หยุด (${progress.cur}/${progress.total})`
+        : `Stop (${progress.cur}/${progress.total})`
+      : lang === 'th'
+        ? 'หยุดเสียง'
+        : 'Stop';
+
   return (
     <span style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}>
       <button
         type="button"
         onClick={handleToggle}
-        className={`btn btn-secondary ${size === 'sm' ? 'btn-sm' : ''}`}
-        title={lang === 'th' ? 'ฟังเสียงพากย์ (Male / Female Studio Voice)' : 'Listen (Male / Female Studio Voice)'}
+        className={`btn ${status === 'playing' || primary ? 'btn-primary' : 'btn-secondary'} ${size === 'sm' ? 'btn-sm' : ''}`}
+        title={lang === 'th' ? 'ฟังเสียงพากย์สรุปบทเรียน (5+ นาที)' : 'Listen to 5+ min lesson audio briefing'}
       >
         {status === 'loading' ? (
           <Loader2 size={14} className="spin-icon" />
@@ -67,11 +92,7 @@ export const VoiceButton: React.FC<VoiceButtonProps> = ({
         ) : (
           <Volume2 size={14} />
         )}
-        <span>
-          {status === 'playing'
-            ? lang === 'th' ? 'หยุดเสียง' : 'Stop'
-            : label ?? (lang === 'th' ? 'ฟังเสียง' : 'Listen')}
-        </span>
+        <span>{status === 'playing' ? playingLabel : label ?? (lang === 'th' ? 'ฟังเสียง' : 'Listen')}</span>
       </button>
 
       {showSpeedToggle && (
