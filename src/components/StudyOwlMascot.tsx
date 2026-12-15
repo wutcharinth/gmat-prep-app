@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useRef, useState } from 'react';
 import { Sparkles } from 'lucide-react';
 
 export type MascotMood = 'hero' | 'peek' | 'thinking' | 'celebrate';
@@ -32,12 +32,44 @@ export const StudyOwlMascot: React.FC<StudyOwlMascotProps> = ({
 }) => {
   const [boopCount, setBoopCount] = useState(0);
   const [showBubble, setShowBubble] = useState(false);
+  const [align, setAlign] = useState<'left' | 'center' | 'right'>('left');
+  const [placeBelow, setPlaceBelow] = useState(false);
+  const wrapRef = useRef<HTMLDivElement | null>(null);
+  const hideTimerRef = useRef<number | null>(null);
 
   const handleBoop = () => {
     if (!interactive) return;
+
+    // Measure against sidebar, sticky topbar, and viewport edges so bubble never gets covered
+    if (wrapRef.current) {
+      const rect = wrapRef.current.getBoundingClientRect();
+      const sidebar = document.querySelector('.sidebar');
+      const sidebarRight =
+        sidebar && window.getComputedStyle(sidebar).display !== 'none'
+          ? sidebar.getBoundingClientRect().right
+          : 0;
+      const topbar = document.querySelector('.topbar');
+      const topbarBottom = topbar ? topbar.getBoundingClientRect().bottom : 0;
+
+      const center = rect.left + rect.width / 2;
+      const spaceLeft = center - sidebarRight;
+      const spaceRight = window.innerWidth - center;
+
+      if (spaceLeft < 155) {
+        setAlign('left');
+      } else if (spaceRight < 155) {
+        setAlign('right');
+      } else {
+        setAlign('center');
+      }
+
+      setPlaceBelow(rect.top - topbarBottom < 46);
+    }
+
     setBoopCount((c) => c + 1);
     setShowBubble(true);
-    window.setTimeout(() => setShowBubble(false), 2600);
+    if (hideTimerRef.current) window.clearTimeout(hideTimerRef.current);
+    hideTimerRef.current = window.setTimeout(() => setShowBubble(false), 2600);
   };
 
   const quotes = isThai ? BOOP_QUOTES_TH : BOOP_QUOTES_EN;
@@ -45,6 +77,7 @@ export const StudyOwlMascot: React.FC<StudyOwlMascotProps> = ({
 
   return (
     <div
+      ref={wrapRef}
       className={`mascot-wrap mood-${mood} ${interactive ? 'pressable' : ''}`}
       onClick={handleBoop}
       role={interactive ? 'button' : undefined}
@@ -53,8 +86,12 @@ export const StudyOwlMascot: React.FC<StudyOwlMascotProps> = ({
       style={{ width: size, height: size }}
     >
       {showBubble && (
-        <div className="mascot-bubble" role="status" style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}>
-          <Sparkles size={12} color="#2DD4BF" />
+        <div
+          className={`mascot-bubble align-${align} ${placeBelow ? 'place-below' : ''}`}
+          role="status"
+          style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}
+        >
+          <Sparkles size={12} color="#2DD4BF" style={{ flexShrink: 0 }} />
           <span>{quote}</span>
         </div>
       )}

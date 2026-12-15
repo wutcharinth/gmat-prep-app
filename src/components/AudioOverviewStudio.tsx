@@ -337,15 +337,15 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
         <div>
           <span className="podcast-eyebrow">
             <Radio size={12} />
-            {isThai ? 'NotebookLM-Style Audio Overview • พอดแคสต์ในแอป' : 'In-App Audio Overview & NotebookLM Player'}
+            {isThai ? 'พอดแคสต์ 2 พิธีกรในแอป • พร้อมฟังทันที' : 'In-App 2-Host Audio Studio • Ready Now'}
           </span>
           <h3 style={{ fontSize: 17, fontWeight: 800, color: '#FFFFFF', marginTop: 3 }}>
             {isThai ? `ฟังคุยเจาะลึก: ${lesson.title.th}` : `2-Host Deep Dive: ${lesson.title.en}`}
           </h3>
           <p style={{ fontSize: 12.8, color: '#CBD5E1', marginTop: 2 }}>
             {isThai
-              ? 'กดฟังพอดแคสต์ 2 พิธีกรทันทีในแอป หรืออัปโหลดไฟล์เสียงจาก NotebookLM (.mp3/.wav/.m4a) มาเก็บไว้ฟังข้ามเครื่อง!'
-              : 'Stream instant 2-host studio podcasts right here, or upload your own NotebookLM audio file to sync across devices.'}
+              ? 'กดเล่นฟังพอดแคสต์ 2 พิธีกรได้ทันทีในแอป (ไม่ต้องเข้า NotebookLM) ปรับความเร็ว หรือพิมพ์ถามพิธีกรกลางรายการได้เลย!'
+              : 'Stream 2-host studio podcasts directly inside the app—no NotebookLM needed. Adjust speed or ask the hosts live!'}
           </p>
         </div>
 
@@ -442,17 +442,6 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
                 ? isThai ? 'กำลังโหลดเสียง...' : 'Loading Audio...'
                 : isThai ? 'เล่นพอดแคสต์ 2 พิธีกร' : 'Play 2-Host Podcast'}
             </span>
-          </button>
-
-          <button
-            type="button"
-            className="podcast-export-btn"
-            style={{ padding: '7px 11px' }}
-            disabled={uploading}
-            onClick={() => uploadInputRef.current?.click()}
-          >
-            {uploading ? <Loader2 size={13} className="spin-icon" /> : <Upload size={13} />}
-            <span>{uploading ? (isThai ? 'กำลังอัปโหลด...' : 'Uploading...') : (isThai ? 'นำเข้าเสียง NotebookLM' : 'Import NotebookLM Audio')}</span>
           </button>
         </div>
       </div>
@@ -574,20 +563,29 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
         </div>
       </div>
 
-      {/* NotebookLM Direct Export Footer */}
+      {/* Optional Tools Footer */}
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8, paddingTop: 8, borderTop: '1px solid rgba(255,255,255,0.12)' }}>
         <span style={{ fontSize: 11.8, color: '#94A3B8', display: 'inline-flex', alignItems: 'center', gap: 5 }}>
           <Sparkles size={12} color="#2DD4BF" />
-          {isThai ? 'ส่งออกไป Google NotebookLM หรืออัปโหลดไฟล์เสียงกลับเข้าแอปได้ทันที:' : 'Export to NotebookLM or import generated audio back here:'}
+          {isThai ? 'ฟังได้ครบทุกบทในแอปทันที • ตัวเลือกเสริม:' : 'All episodes stream natively in-app • Optional tools:'}
         </span>
         <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
+          <button
+            type="button"
+            className="podcast-export-btn"
+            disabled={uploading}
+            onClick={() => uploadInputRef.current?.click()}
+          >
+            {uploading ? <Loader2 size={12} className="spin-icon" /> : <Upload size={12} />}
+            <span>{uploading ? (isThai ? 'กำลังอัปโหลด...' : 'Uploading...') : (isThai ? 'อัปโหลดเสียงเอง' : 'Upload Audio')}</span>
+          </button>
           <button
             type="button"
             className="podcast-export-btn"
             onClick={handleCopyNotebookSource}
           >
             {copiedSource ? <Check size={12} /> : <Copy size={12} />}
-            <span>{copiedSource ? (isThai ? 'คัดลอกแล้ว!' : 'Copied!') : (isThai ? 'คัดลอก Source' : 'Copy Source')}</span>
+            <span>{copiedSource ? (isThai ? 'คัดลอกแล้ว!' : 'Copied!') : (isThai ? 'คัดลอกสรุป' : 'Copy Notes')}</span>
           </button>
           <button type="button" className="podcast-export-btn" onClick={handleDownloadMarkdown}>
             <Download size={12} />

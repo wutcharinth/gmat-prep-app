@@ -1639,9 +1639,19 @@ body {
   96% { transform: scaleY(0.12); }
 }
 
-@keyframes bubblePop {
-  from { opacity: 0; transform: translate(-50%, 6px) scale(0.92); }
+@keyframes bubblePopCenter {
+  from { opacity: 0; transform: translate(-50%, 6px) scale(0.94); }
   to { opacity: 1; transform: translate(-50%, 0) scale(1); }
+}
+
+@keyframes bubblePopEdge {
+  from { opacity: 0; transform: translateY(6px) scale(0.94); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes bubblePopBelow {
+  from { opacity: 0; transform: translateY(-6px) scale(0.94); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
 }
 
 .mascot-wrap {
@@ -1651,6 +1661,7 @@ body {
   justify-content: center;
   cursor: pointer;
   user-select: none;
+  flex-shrink: 0;
 }
 
 .mascot-svg {
@@ -1666,9 +1677,11 @@ body {
 .mascot-bubble {
   position: absolute;
   bottom: calc(100% + 6px);
-  left: 50%;
-  transform: translateX(-50%);
+  left: 0;
   white-space: nowrap;
+  max-width: min(290px, calc(100vw - 44px));
+  overflow: hidden;
+  text-overflow: ellipsis;
   background: var(--navy);
   color: #FFFFFF;
   font-size: 12px;
@@ -1676,8 +1689,35 @@ body {
   padding: 6px 12px;
   border-radius: 999px;
   box-shadow: var(--shadow-md);
-  z-index: 20;
-  animation: bubblePop 0.22s var(--ease-spring);
+  border: 1px solid rgba(45, 212, 191, 0.28);
+  z-index: 35;
+  pointer-events: none;
+  animation: bubblePopEdge 0.22s var(--ease-spring);
+}
+
+.mascot-bubble.align-center {
+  left: 50%;
+  transform: translateX(-50%);
+  animation: bubblePopCenter 0.22s var(--ease-spring);
+}
+
+.mascot-bubble.align-right {
+  left: auto;
+  right: 0;
+  transform: none;
+  animation: bubblePopEdge 0.22s var(--ease-spring);
+}
+
+.mascot-bubble.place-below {
+  bottom: auto;
+  top: calc(100% + 6px);
+  animation: bubblePopBelow 0.22s var(--ease-spring);
+}
+
+.mascot-bubble.align-center.place-below {
+  left: 50%;
+  transform: translateX(-50%);
+  animation: bubblePopCenter 0.22s var(--ease-spring);
 }
 
 /* ==================== INTERACTIVE STEP-BY-STEP LESSON PLAYER ==================== */

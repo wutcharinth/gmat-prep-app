@@ -167,10 +167,12 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({ languageMode, onSele
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: 10 }}>
           <div style={{ minWidth: 0, flex: '1 1 260px' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap', marginBottom: 4 }}>
-              <span className="badge badge-teal">
-                <Headphones size={11} /> {isThai ? 'EP 00 • พอดแคสต์แนะนำภาพรวม (ภาษาไทย)' : 'EP 00 • Featured Master Overview (TH)'}
+              <span className="badge badge-success">
+                <CheckCircle2 size={11} /> {isThai ? 'พร้อมฟังในแอปทันที • ไม่ต้องเข้า NotebookLM' : 'Ready In-App • No NotebookLM Required'}
               </span>
-              <span className="badge badge-blue">Coach Oui & Host Pim</span>
+              <span className="badge badge-teal">
+                <Headphones size={11} /> Coach Oui & Host Pim
+              </span>
             </div>
             <h2 style={{ fontSize: 18.5, fontWeight: 800, lineHeight: 1.3 }}>
               {isThai ? GMAT_MASTER_OVERVIEW_PODCAST_TH.titleTh : GMAT_MASTER_OVERVIEW_PODCAST_TH.titleEn}
@@ -204,12 +206,14 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({ languageMode, onSele
             </div>
             <button
               type="button"
-              className="btn btn-secondary btn-sm"
+              className="btn btn-ghost btn-sm"
               disabled={masterUploading}
               onClick={() => masterInputRef.current?.click()}
+              title={isThai ? 'อัปโหลดไฟล์เสียงอื่นมาแทนที่ (ไม่บังคับ)' : 'Optional: upload custom audio'}
+              style={{ fontSize: 12 }}
             >
-              {masterUploading ? <Loader2 size={14} className="spin-icon" /> : <Upload size={14} />}
-              <span>{isThai ? 'แทนที่ด้วยไฟล์ NotebookLM' : 'Replace with NotebookLM File'}</span>
+              {masterUploading ? <Loader2 size={13} className="spin-icon" /> : <Upload size={13} />}
+              <span>{isThai ? 'อัปโหลดเสียงเอง (ตัวเลือก)' : 'Custom Audio'}</span>
             </button>
           </div>
         </div>
