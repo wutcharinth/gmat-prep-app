@@ -234,10 +234,10 @@ export const LearnView: React.FC<LearnViewProps> = ({
                   <div>
                     <strong style={{ fontSize: 17, display: 'flex', alignItems: 'center', gap: 8 }}>
                       <PlayCircle size={19} color="#2DD4BF" />
-                      {isThai ? 'เพลย์ลิสต์เสียงสรุปเจาะลึก 5+ นาที/บท (เริ่มจาก Male Thai)' : 'Deep Audio Briefings — 5+ Mins Each (Male Thai First)'}
+                      {isThai ? 'เพลย์ลิสต์เสียงสรุปเจาะลึก 5–7 นาที/บท (Male Thai & Male Eng พร้อมฟัง)' : 'Deep Audio Briefings — 5–7 Mins Each (Male Thai & Male Eng Ready)'}
                     </strong>
                     <p style={{ fontSize: 13, color: '#CBD5E1', marginTop: 3 }}>
-                      {isThai ? 'สรุปครบทุกกฎ ตัวอย่างจริง ทางลัด 705+ และกับดัก ยาว 5–6 นาที/บท เล่นต่อเนื่องอัตโนมัติ ปรับความเร็ว 0.75×–1.75× ได้ทันที' : 'Full 5–6 minute spoken walkthroughs covering rules, examples, shortcuts & traps with seamless playback and 0.75×–1.75× speed control.'}
+                      {isThai ? 'สรุปครบทุกกฎ ตัวอย่างจริง ทางลัด 705+ และกับดัก ยาว 5.5–7 นาที/บท เล่นต่อเนื่องอัตโนมัติ ปรับความเร็ว 0.75×–1.75× ได้ทันที' : 'Full 5.5–7 minute spoken walkthroughs covering rules, examples, mental drills & traps with seamless playback and 0.75×–1.75× speed control.'}
                     </p>
                   </div>
                   <div className="podcast-speed-bar">
@@ -275,13 +275,13 @@ export const LearnView: React.FC<LearnViewProps> = ({
                       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 6 }}>
                         <span className="badge badge-teal">{l.section}</span>
                         <span className="mono" style={{ fontSize: 11.5, color: '#5EEAD4', fontWeight: 700 }}>
-                          ~5–6 min • {voiceSpeed}×
+                          ~5.5–7 min • {voiceSpeed}×
                         </span>
                       </div>
                       <strong style={{ fontSize: 14, lineHeight: 1.35 }}>{l.title[langKey]}</strong>
                       <div style={{ display: 'flex', gap: 6, marginTop: 'auto', flexWrap: 'wrap' }}>
                         <VoiceButton text={thScript} lang="th" voiceProfile="male-th" label="Male Thai" primary />
-                        <VoiceButton text={enScript} lang="en" voiceProfile="male-en" label="Male Eng" />
+                        <VoiceButton text={enScript} lang="en" voiceProfile="male-en" label="Male Eng" primary />
                         <VoiceButton text={thScript} lang="th" voiceProfile="female-th" label="Female Thai" />
                         <VoiceButton text={enScript} lang="en" voiceProfile="female-en" label="Female Eng" />
                       </div>

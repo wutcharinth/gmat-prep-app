@@ -601,6 +601,15 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
                   </strong>
                   <div><MathText text={question.explanationShortcut[langKey]} /></div>
                 </div>
+
+                {/* Inline Concept Visual Diagram so every Check Answer is immediately visual */}
+                <div style={{ borderRadius: 14, overflow: 'hidden', border: '1px solid var(--border)', background: 'var(--surface-2)', padding: 10 }}>
+                  <div style={{ fontSize: 12, fontWeight: 800, color: 'var(--teal-dark)', marginBottom: 6, display: 'inline-flex', alignItems: 'center', gap: 5 }}>
+                    <Layers size={13} />
+                    {preferThai ? 'แผนภาพช่วยจำคอนเซ็ปต์ของข้อนี้' : 'Visual Concept Diagram for This Problem'}
+                  </div>
+                  <LessonVisual lessonId={question.subtopicId} isThai={preferThai} />
+                </div>
               </div>
             )}
 

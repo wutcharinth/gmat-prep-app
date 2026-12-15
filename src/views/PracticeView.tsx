@@ -71,6 +71,9 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
   const [fcIndex, setFcIndex] = useState(0);
   const [fcFlipped, setFcFlipped] = useState(false);
 
+  // Error log inline visual solution viewer
+  const [reviewErrorId, setReviewErrorId] = useState<string | null>(null);
+
   const isThai = languageMode === 'TH_ASSIST';
   const langKey: 'th' | 'en' = languageMode === 'TH_ASSIST' ? 'th' : 'en';
 
@@ -84,10 +87,14 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
       : fullPool.filter((q) => q.section === sectionFilter);
   }, [fullPool, sectionFilter]);
 
-  const currentAdaptiveQuestion = useMemo(() => {
-    const next = pickNextAdaptiveQuestion(adaptivePool, usedIds, ability);
-    return next ?? adaptivePool[0] ?? CURATED_QUESTIONS[0];
-  }, [adaptivePool, usedIds, ability]);
+  // Lock the currently displayed adaptive question so updating ability on Check Answer
+  // NEVER replaces the question before the user sees the visual step-by-step explanation!
+  const [lockedAdaptiveQ, setLockedAdaptiveQ] = useState<Question | null>(() => {
+    const initialPool = [...CURATED_QUESTIONS];
+    return pickNextAdaptiveQuestion(initialPool, new Set(), 625) ?? initialPool[0] ?? null;
+  });
+
+  const currentAdaptiveQuestion = lockedAdaptiveQ ?? adaptivePool[0] ?? CURATED_QUESTIONS[0];
 
   const handleAdaptiveSubmit = (q: Question, isCorrect: boolean, timeSec: number) => {
     setAbility((prev) => updateAbilityEstimate(prev, q.difficultyRating, isCorrect));
@@ -111,11 +118,36 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
     nextUsed.add(currentAdaptiveQuestion.id);
     if (nextUsed.size >= adaptivePool.length) {
       // Replenish parametric bank so drills never run out!
-      setDynamicPool(generateParametricQuestions(8, sectionFilter));
+      const fresh = generateParametricQuestions(8, sectionFilter);
+      setDynamicPool(fresh);
       setUsedIds(new Set());
+      const nextPool =
+        sectionFilter === 'ALL'
+          ? [...CURATED_QUESTIONS, ...fresh]
+          : [...CURATED_QUESTIONS, ...fresh].filter((q) => q.section === sectionFilter);
+      setLockedAdaptiveQ(pickNextAdaptiveQuestion(nextPool, new Set(), ability) ?? nextPool[0] ?? CURATED_QUESTIONS[0]);
     } else {
       setUsedIds(nextUsed);
+      setLockedAdaptiveQ(pickNextAdaptiveQuestion(adaptivePool, nextUsed, ability) ?? adaptivePool[0] ?? CURATED_QUESTIONS[0]);
     }
+  };
+
+  const handleSwitchSection = (sec: 'ALL' | SectionId) => {
+    setSectionFilter(sec);
+    setUsedIds(new Set());
+    const nextPool = sec === 'ALL' ? fullPool : fullPool.filter((q) => q.section === sec);
+    setLockedAdaptiveQ(pickNextAdaptiveQuestion(nextPool, new Set(), ability) ?? nextPool[0] ?? CURATED_QUESTIONS[0]);
+  };
+
+  const handleRefreshDynamic = () => {
+    const fresh = generateParametricQuestions(8, sectionFilter);
+    setDynamicPool(fresh);
+    setUsedIds(new Set());
+    const nextPool =
+      sectionFilter === 'ALL'
+        ? [...CURATED_QUESTIONS, ...fresh]
+        : [...CURATED_QUESTIONS, ...fresh].filter((q) => q.section === sectionFilter);
+    setLockedAdaptiveQ(pickNextAdaptiveQuestion(nextPool, new Set(), ability) ?? nextPool[0] ?? CURATED_QUESTIONS[0]);
   };
 
   const buildCustomQuiz = () => {
@@ -153,8 +185,8 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
           <h1 className="page-title">{isThai ? 'ศูนย์ฝึกโจทย์ปรับระดับ & ทบทวน' : 'Adaptive Practice & Mastery Studio'}</h1>
           <p className="page-sub">
             {isThai
-              ? 'ฝึกโจทย์ครบ 8 รูปแบบ GMAT Focus สร้างควิซเอง จดข้อผิด และท่องสูตรด้วยเสียง ElevenLabs'
-              : 'IRT adaptive drills, Custom Quiz Builder, Smart Error Log, and SM-2 Voice Flashcards.'}
+              ? 'ฝึกโจทย์ครบ 8 รูปแบบ GMAT Focus พร้อมเฉลยแบบเห็นภาพทีละขั้น สร้างควิซเอง และสมุดทบทวนข้อผิด'
+              : 'IRT adaptive drills with visual step-by-step solutions, Custom Quiz Builder, Smart Error Log & SM-2 Flashcards.'}
           </p>
         </div>
 
@@ -188,10 +220,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                   key={sec}
                   type="button"
                   className={`btn btn-sm ${sectionFilter === sec ? 'btn-primary' : 'btn-secondary'}`}
-                  onClick={() => {
-                    setSectionFilter(sec);
-                    setUsedIds(new Set());
-                  }}
+                  onClick={() => handleSwitchSection(sec)}
                 >
                   {sec === 'ALL' ? (isThai ? 'ทุกพาร์ท' : 'All') : sec}
                 </button>
@@ -199,7 +228,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
               <button
                 type="button"
                 className="btn btn-ghost btn-sm"
-                onClick={() => setDynamicPool(generateParametricQuestions(8, sectionFilter))}
+                onClick={handleRefreshDynamic}
               >
                 <RefreshCw size={14} /> {isThai ? 'สุ่มโจทย์เลข/DI ใหม่' : 'Fresh Dynamic Set'}
               </button>
@@ -328,48 +357,87 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
             </div>
           ) : (
             <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
-              {errorAttempts.map((att) => (
-                <div
-                  key={att.id}
-                  style={{
-                    padding: 14,
-                    borderRadius: 12,
-                    background: 'var(--surface-2)',
-                    border: '1px solid var(--border)',
-                    display: 'flex',
-                    justifyContent: 'space-between',
-                    alignItems: 'center',
-                    flexWrap: 'wrap',
-                    gap: 10
-                  }}
-                >
-                  <div>
-                    <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap', marginBottom: 4 }}>
-                      <span className="badge badge-teal">{att.section}</span>
-                      <span className="badge badge-blue">{att.format}</span>
-                      <span className={`badge ${att.isCorrect ? 'badge-amber' : 'badge-danger'}`}>
-                        {att.isCorrect ? `Slow (${att.timeSec}s)` : `Wrong (${att.timeSec}s)`}
-                      </span>
-                      <span className="badge badge-muted">{att.difficultyBand}</span>
-                    </div>
-                    <div style={{ fontSize: 13.5, fontWeight: 700 }}>{att.subtopicId}</div>
-                  </div>
-
-                  <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-                    <select
-                      className="select"
-                      style={{ width: 'auto', padding: '6px 10px', fontSize: 13 }}
-                      value={att.rootCause ?? ''}
-                      onChange={(e) => onUpdateErrorCause(att.id, e.target.value as ErrorRootCause)}
+              {errorAttempts.map((att) => {
+                const matchedQ = fullPool.find((q) => q.id === att.questionId) || CURATED_QUESTIONS.find((q) => q.subtopicId === att.subtopicId);
+                const isOpen = reviewErrorId === att.id;
+                return (
+                  <div
+                    key={att.id}
+                    style={{
+                      padding: 14,
+                      borderRadius: 12,
+                      background: 'var(--surface-2)',
+                      border: `1px solid ${isOpen ? 'var(--teal)' : 'var(--border)'}`,
+                      display: 'flex',
+                      flexDirection: 'column',
+                      gap: 12
+                    }}
+                  >
+                    <div
+                      style={{
+                        display: 'flex',
+                        justifyContent: 'space-between',
+                        alignItems: 'center',
+                        flexWrap: 'wrap',
+                        gap: 10
+                      }}
                     >
-                      <option value="" disabled>{isThai ? 'ระบุสาเหตุที่พลาด...' : 'Tag root cause...'}</option>
-                      {(Object.keys(ROOT_CAUSE_LABELS) as ErrorRootCause[]).map((rc) => (
-                        <option key={rc} value={rc}>{ROOT_CAUSE_LABELS[rc][langKey]}</option>
-                      ))}
-                    </select>
+                      <div>
+                        <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap', marginBottom: 4 }}>
+                          <span className="badge badge-teal">{att.section}</span>
+                          <span className="badge badge-blue">{att.format}</span>
+                          <span className={`badge ${att.isCorrect ? 'badge-amber' : 'badge-danger'}`}>
+                            {att.isCorrect ? `Slow (${att.timeSec}s)` : `Wrong (${att.timeSec}s)`}
+                          </span>
+                          <span className="badge badge-muted">{att.difficultyBand}</span>
+                        </div>
+                        <div style={{ fontSize: 13.8, fontWeight: 700 }}>
+                          {matchedQ ? matchedQ.subtopicName : att.subtopicId}
+                        </div>
+                      </div>
+
+                      <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
+                        {matchedQ && (
+                          <button
+                            type="button"
+                            className={`btn btn-sm ${isOpen ? 'btn-primary' : 'btn-secondary'}`}
+                            onClick={() => setReviewErrorId(isOpen ? null : att.id)}
+                          >
+                            {isOpen
+                              ? isThai ? 'ซ่อนเฉลย' : 'Hide Solution'
+                              : isThai ? 'ดูเฉลยและวิธีคิดแบบเห็นภาพ' : 'View Visual Solution'}
+                          </button>
+                        )}
+                        <select
+                          className="select"
+                          style={{ width: 'auto', padding: '6px 10px', fontSize: 13 }}
+                          value={att.rootCause ?? ''}
+                          onChange={(e) => onUpdateErrorCause(att.id, e.target.value as ErrorRootCause)}
+                        >
+                          <option value="" disabled>{isThai ? 'ระบุสาเหตุที่พลาด...' : 'Tag root cause...'}</option>
+                          {(Object.keys(ROOT_CAUSE_LABELS) as ErrorRootCause[]).map((rc) => (
+                            <option key={rc} value={rc}>{ROOT_CAUSE_LABELS[rc][langKey]}</option>
+                          ))}
+                        </select>
+                      </div>
+                    </div>
+
+                    {isOpen && matchedQ && (
+                      <div style={{ borderTop: '1px solid var(--border)', paddingTop: 12 }}>
+                        <QuestionRenderer
+                          question={matchedQ}
+                          languageMode={languageMode}
+                          mode="TUTOR"
+                          isBookmarked={bookmarkedIds.includes(matchedQ.id)}
+                          onToggleBookmark={() => onToggleBookmark(matchedQ.id)}
+                          onSubmitAnswer={() => {}}
+                          initialSubmitted
+                        />
+                      </div>
+                    )}
                   </div>
-                </div>
-              ))}
+                );
+              })}
             </div>
           )}
         </div>

@@ -100,9 +100,17 @@ function normalizeForSpeech(raw: string, lang: 'th' | 'en'): string {
       .replace(/\s+/g, ' ');
   } else {
     s = s
-      .replace(/(\d)\s*[–—]\s*(\d)/g, '$1 to $2')
+      .replace(/\|([^|]{1,24})\|/g, 'absolute value of $1')
+      .replace(/⌊([^⌋]+)⌋/g, 'floor of $1')
+      .replace(/\b(\w+)!/g, '$1 factorial')
+      .replace(/\bnC_?r\b/g, 'n choose r')
+      .replace(/\bnP_?r\b/g, 'n permute r')
+      .replace(/\bkm\/hr?\b/gi, 'kilometers per hour')
+      .replace(/\bAD\s*\/\s*BCE\b/g, 'A D over B C E')
+      .replace(/(\d)\s*[–—-]\s*(\d)/g, '$1 to $2')
       .replace(/705\+/g, '705 plus')
       .replace(/675\+/g, '675 plus')
+      .replace(/695\+/g, '695 plus')
       .replace(/⇒|→|⟶/g, ', which gives ')
       .replace(/⇔/g, ' if and only if ')
       .replace(/≠/g, ' is not equal to ')
@@ -114,6 +122,8 @@ function normalizeForSpeech(raw: string, lang: 'th' | 'en'): string {
       .replace(/²/g, ' squared')
       .replace(/³/g, ' cubed')
       .replace(/⁴/g, ' to the fourth')
+      .replace(/¹/g, ' to the first')
+      .replace(/—/g, ', ')
       .replace(/•|\|/g, ', ')
       .replace(/\s+/g, ' ');
   }
