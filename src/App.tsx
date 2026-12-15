@@ -4,6 +4,7 @@ import { Layout } from './components/Layout';
 import { OnboardingModal } from './components/OnboardingModal';
 import type { SignedInUser } from './components/GoogleSignInPanel';
 import { SignInModal, type SignInModalReason } from './components/SignInModal';
+import { PodcastPlayerProvider } from './context/PodcastPlayerContext';
 import { HomeView } from './views/HomeView';
 import { LearnView } from './views/LearnView';
 import { PracticeView } from './views/PracticeView';
@@ -208,12 +209,13 @@ export function App() {
   };
 
   return (
-    <Layout
-      activeTab={activeTab}
-      onTabChange={(tab) => {
-        if (tab === 'learn') setLearnInitialTab('LESSONS');
-        setActiveTab(tab);
-      }}
+    <PodcastPlayerProvider>
+      <Layout
+        activeTab={activeTab}
+        onTabChange={(tab) => {
+          if (tab === 'learn') setLearnInitialTab('LESSONS');
+          setActiveTab(tab);
+        }}
       languageMode={state.languageMode}
       onLanguageChange={(mode) => setState((prev) => ({ ...prev, languageMode: mode }))}
       darkMode={state.darkMode}
@@ -429,7 +431,8 @@ export function App() {
           setShowOnboarding(false);
         }}
       />
-    </Layout>
+      </Layout>
+    </PodcastPlayerProvider>
   );
 }
 

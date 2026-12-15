@@ -11,6 +11,7 @@ import {
   Globe,
   Headphones,
   Link2,
+  ListMusic,
   Loader2,
   MessageSquare,
   Mic,
@@ -28,6 +29,7 @@ import type { Lesson } from '../types/gmat';
 import type { LessonEnrichment } from '../data/lessonDeepContent';
 import { LessonVisual } from './LessonVisual';
 import { buildPodcastShareUrl, shareOrCopyPodcastUrl } from '../utils/sharePodcast';
+import { usePodcastPlayer } from '../context/PodcastPlayerContext';
 import {
   getPlaybackSpeed,
   PLAYBACK_SPEEDS,
@@ -149,6 +151,15 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const uploadInputRef = useRef<HTMLInputElement | null>(null);
   const uploadedMeta = uploadedByLang[trackLang];
+  const globalPlayer = usePodcastPlayer();
+
+  // Pause local preview audio whenever global continuous player starts
+  useEffect(() => {
+    if (globalPlayer.isPlaying && audioRef.current && !audioRef.current.paused) {
+      audioRef.current.pause();
+      setPlaying(false);
+    }
+  }, [globalPlayer.isPlaying]);
 
   // Use exact NotebookLM timestamps when available, otherwise compute proportional speaking timestamps
   const timedTurns = useMemo(() => {
@@ -360,12 +371,21 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
   };
 
   const togglePlay = () => {
+    if (uploadedMeta && activeTrackLabel.startsWith('NotebookLM')) {
+      if (globalPlayer.currentEpisode?.id === lesson.id && globalPlayer.trackLang === trackLang) {
+        globalPlayer.togglePlay();
+      } else {
+        globalPlayer.playEpisode(lesson.id, trackLang, currentTime);
+      }
+      return;
+    }
     const el = audioRef.current;
     if (!el) return;
     if (playing) {
       el.pause();
       setPlaying(false);
     } else {
+      globalPlayer.pausePlayback();
       el.playbackRate = speed;
       el.play().then(() => setPlaying(true)).catch(() => {});
     }
@@ -502,17 +522,10 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
               type="button"
               className="podcast-export-btn"
               onClick={() => {
-                setAudioUrl(`/api/lesson-audio?lessonId=${encodeURIComponent(audioKey)}&v=${uploadedMeta.uploadedAt || 1}`);
-                setActiveTrackLabel(`NotebookLM (${trackLang === 'en' ? 'EN' : 'TH'}): ${uploadedMeta.filename}`);
-                window.setTimeout(() => {
-                  if (audioRef.current) {
-                    audioRef.current.playbackRate = speed;
-                    audioRef.current.play().then(() => setPlaying(true)).catch(() => {});
-                  }
-                }, 60);
+                globalPlayer.playEpisode(lesson.id, trackLang, 0);
               }}
             >
-              <Play size={11} /> {isThai ? 'เล่นไฟล์นี้' : 'Play File'}
+              <ListMusic size={12} color="#2DD4BF" /> {isThai ? 'เล่นต่อเนื่อง / ล็อกจอได้' : 'Play Continuous'}
             </button>
             <button type="button" className="podcast-export-btn" onClick={handleDeleteUploadedAudio} title="Remove uploaded file">
               <Trash2 size={12} />

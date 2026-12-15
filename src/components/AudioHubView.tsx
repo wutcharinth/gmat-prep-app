@@ -11,12 +11,15 @@ import {
   Globe,
   Headphones,
   Link2,
+  ListMusic,
   Loader2,
+  Maximize2,
   Mic,
   Pause,
   Play,
   Radio,
   Share2,
+  Smartphone,
   Sparkles,
   Upload,
   Volume2
@@ -28,6 +31,7 @@ import type { LanguageMode, Lesson } from '../types/gmat';
 import { AudioOverviewStudio } from './AudioOverviewStudio';
 import { PodcastVisualNarrative } from './PodcastVisualNarrative';
 import { buildPodcastShareUrl, shareOrCopyPodcastUrl } from '../utils/sharePodcast';
+import { usePodcastPlayer } from '../context/PodcastPlayerContext';
 import {
   getPlaybackSpeed,
   PLAYBACK_SPEEDS,
@@ -59,6 +63,8 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
   const initialIsEn = Boolean(initialPodcastId?.endsWith('-en'));
   const normalizedInitialId = initialPodcastId ? initialPodcastId.replace(/-en$/, '') : null;
 
+  const globalPlayer = usePodcastPlayer();
+
   const [podcastLang, setPodcastLang] = useState<'th' | 'en'>(() => (initialIsEn ? 'en' : isThai ? 'th' : 'en'));
   const [activeLesson, setActiveLesson] = useState<Lesson>(() => {
     if (normalizedInitialId && normalizedInitialId !== 'master-overview') {
@@ -79,7 +85,7 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
   const [masterFilename, setMasterFilename] = useState<string>('GMAT-Focus-2026-Overview-TH.wav');
   const [masterPlaying, setMasterPlaying] = useState(false);
   const [masterTime, setMasterTime] = useState(0);
-  const [masterDuration, setMasterDuration] = useState<number>(GMAT_MASTER_OVERVIEW_PODCAST_TH.durationSec);
+  const masterDuration = GMAT_MASTER_OVERVIEW_PODCAST_TH.durationSec;
   const [masterAudioReady, setMasterAudioReady] = useState(true);
   const [showMasterTranscript, setShowMasterTranscript] = useState(true);
   const [copiedTranscript, setCopiedTranscript] = useState(false);
@@ -91,6 +97,14 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
   const studioSectionRef = useRef<HTMLDivElement | null>(null);
 
   const turns = GMAT_MASTER_OVERVIEW_PODCAST_TH.turns;
+
+  // Pause local EP 00 <audio> whenever the global Spotify-style player starts so two audios never overlap
+  useEffect(() => {
+    if (globalPlayer.isPlaying && masterAudioRef.current && !masterAudioRef.current.paused) {
+      masterAudioRef.current.pause();
+      setMasterPlaying(false);
+    }
+  }, [globalPlayer.isPlaying]);
 
   // If user opened a deep link to a specific lesson podcast (?podcast=qr-number-properties or -en), scroll right to its player
   useEffect(() => {
@@ -126,27 +140,32 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
     }
   };
 
-  // Determine the currently active dialogue turn & visual story scene from masterTime
+  // Determine the currently active dialogue turn & visual story scene from masterTime (sync with global EP 00 if playing there!)
+  const effectiveMasterTime =
+    globalPlayer.currentEpisode?.id === 'master-overview' ? globalPlayer.currentTime : masterTime;
+  const effectiveMasterPlaying =
+    globalPlayer.currentEpisode?.id === 'master-overview' ? globalPlayer.isPlaying : masterPlaying;
+
   const activeTurnIndex = useMemo(() => {
     const idx = turns.findIndex((t, i) =>
       i === turns.length - 1
-        ? masterTime >= t.startSec
-        : masterTime >= t.startSec && masterTime < t.endSec
+        ? effectiveMasterTime >= t.startSec
+        : effectiveMasterTime >= t.startSec && effectiveMasterTime < t.endSec
     );
     return idx >= 0 ? idx : 0;
-  }, [masterTime, turns]);
+  }, [effectiveMasterTime, turns]);
 
   const activeTurn = turns[activeTurnIndex];
 
   // Smoothly keep the active spoken transcript turn centered inside its scrollable box (without scrolling the outer page)
   useEffect(() => {
-    if (!masterPlaying || !showMasterTranscript) return;
+    if (!effectiveMasterPlaying || !showMasterTranscript) return;
     const box = transcriptBoxRef.current;
     const item = turnButtonRefs.current[activeTurnIndex];
     if (!box || !item) return;
     const targetTop = item.offsetTop - box.offsetTop - box.clientHeight / 2 + item.clientHeight / 2;
     box.scrollTo({ top: Math.max(0, targetTop), behavior: 'smooth' });
-  }, [activeTurnIndex, masterPlaying, showMasterTranscript]);
+  }, [activeTurnIndex, effectiveMasterPlaying, showMasterTranscript]);
 
   useEffect(() => {
     return subscribeVoicePrefs(() => {
@@ -157,6 +176,7 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
   }, []);
 
   const refreshUploadedList = () => {
+    globalPlayer.refreshUploadedMap();
     fetch('/api/lesson-audio?list=1', { cache: 'no-store' })
       .then((r) => r.json())
       .then((d: { items?: UploadedAudioMeta[] }) => {
@@ -178,6 +198,7 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
 
   useEffect(() => {
     refreshUploadedList();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   const handleUploadMaster = async (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -210,30 +231,22 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
     }
   };
 
+  // Route EP 00 Play/Seek through the global continuous player so lock-screen widget & continuous queue work automatically!
   const toggleMasterPlay = () => {
-    const el = masterAudioRef.current;
-    if (!el) return;
-    if (masterPlaying) {
-      el.pause();
-      setMasterPlaying(false);
+    if (globalPlayer.currentEpisode?.id === 'master-overview') {
+      globalPlayer.togglePlay();
     } else {
-      el.playbackRate = speed;
-      el.play()
-        .then(() => setMasterPlaying(true))
-        .catch(() => {});
+      globalPlayer.playEpisode('master-overview', 'th', masterTime);
     }
   };
 
   const seekMasterTo = (sec: number, autoPlay = true) => {
     setMasterTime(sec);
-    const el = masterAudioRef.current;
-    if (!el) return;
-    el.currentTime = sec;
-    if (autoPlay) {
-      el.playbackRate = speed;
-      el.play()
-        .then(() => setMasterPlaying(true))
-        .catch(() => {});
+    if (globalPlayer.currentEpisode?.id === 'master-overview') {
+      globalPlayer.seekTo(sec);
+      if (autoPlay && !globalPlayer.isPlaying) globalPlayer.togglePlay();
+    } else if (autoPlay) {
+      globalPlayer.playEpisode('master-overview', 'th', sec);
     }
   };
 
@@ -275,6 +288,8 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
   };
 
   const ep00ShareUrl = buildPodcastShareUrl('master-overview');
+  const thUploadedCount = CURRICULUM_LESSONS.filter((l) => Boolean(uploadedMap[l.id])).length;
+  const enUploadedCount = CURRICULUM_LESSONS.filter((l) => Boolean(uploadedMap[`${l.id}-en`])).length;
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
@@ -285,6 +300,124 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
         hidden
         onChange={handleUploadMaster}
       />
+
+      {/* SPOTIFY / YOUTUBE MUSIC CONTINUOUS SERIES HERO */}
+      <div className="sp-hub-hero">
+        <div className="sp-hub-hero-top">
+          <img
+            src="/podcast-cover-192.png"
+            alt="GMAT Focus 705+ Audio Series"
+            className="sp-hub-cover"
+          />
+          <div style={{ flex: 1, minWidth: 210 }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap', marginBottom: 4 }}>
+              <span className="badge badge-teal" style={{ fontSize: 10.5 }}>
+                <ListMusic size={11} /> {isThai ? 'เพลย์ลิสต์เล่นต่อเนื่อง • สไตล์ Spotify' : 'Continuous Series • Spotify Style'}
+              </span>
+              <span
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: 4,
+                  fontSize: 10.8,
+                  fontWeight: 700,
+                  color: '#5EEAD4',
+                  background: 'rgba(45, 212, 191, 0.14)',
+                  border: '1px solid rgba(45, 212, 191, 0.35)',
+                  padding: '2px 8px',
+                  borderRadius: 999
+                }}
+              >
+                <Smartphone size={11} />
+                {isThai ? 'ปิดหน้าจอฟังต่อ + คุมบนหน้าจอล็อกได้' : 'Background & Lock-Screen Widget'}
+              </span>
+            </div>
+
+            <h2 style={{ fontSize: 21, fontWeight: 900, lineHeight: 1.22, color: '#FFFFFF' }}>
+              {isThai ? 'GMAT Focus 705+ พอดแคสต์ครบชุด (EP 00 – EP 10)' : 'GMAT Focus 705+ Complete Audio Series (EP 00 – EP 10)'}
+            </h2>
+            <p style={{ fontSize: 13, color: '#CBD5E1', marginTop: 4, lineHeight: 1.48 }}>
+              {isThai
+                ? `เล่นต่อเนื่องครบทั้ง 11 ตอน (TH ${thUploadedCount}/10 บท + EP 00 • EN ${enUploadedCount}/10 บท) ปรับความเร็ว 0.75×–1.75× ตั้งเวลาปิด และล็อกหน้าจอมือถือฟังระหว่างเดินทางได้ทันที`
+                : `Stream all 11 episodes continuously (TH ${thUploadedCount}/10 + EP 00 • EN ${enUploadedCount}/10) with persistent mini-player, lock-screen controls, sleep timer & synced transcript.`}
+            </p>
+          </div>
+        </div>
+
+        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 10 }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
+            <button
+              type="button"
+              className="btn btn-primary btn-sheen hover-lift"
+              style={{
+                borderRadius: 999,
+                padding: '10px 20px',
+                background: '#2DD4BF',
+                color: '#05262B',
+                fontWeight: 800,
+                boxShadow: '0 8px 22px rgba(45, 212, 191, 0.35)'
+              }}
+              onClick={() => {
+                if (globalPlayer.currentEpisode) {
+                  globalPlayer.togglePlay();
+                } else {
+                  globalPlayer.playContinuousQueue(podcastLang);
+                }
+              }}
+            >
+              {globalPlayer.isPlaying ? <Pause size={16} /> : <Play size={16} />}
+              <span>
+                {globalPlayer.isPlaying
+                  ? isThai ? 'พักการเล่นชั่วคราว' : 'Pause Continuous Play'
+                  : globalPlayer.currentEpisode
+                    ? isThai ? 'เล่นต่อจากจุดเดิม' : 'Resume Queue'
+                    : isThai ? 'เล่นต่อเนื่องทั้งหมด (11 ตอน)' : 'Play Continuous Queue (11 EPs)'}
+              </span>
+            </button>
+
+            {globalPlayer.currentEpisode && (
+              <button
+                type="button"
+                className="podcast-export-btn"
+                style={{ padding: '9px 13px', borderRadius: 999 }}
+                onClick={() => globalPlayer.setExpanded(true)}
+              >
+                <Maximize2 size={13} color="#5EEAD4" />
+                <span>{isThai ? 'เปิดหน้าจอเต็ม (Now Playing)' : 'Open Now Playing'}</span>
+              </button>
+            )}
+          </div>
+
+          {/* Language Track Pill Switcher right in Hero */}
+          <div className="podcast-speed-bar" role="tablist" aria-label="Series language track">
+            <Globe size={13} color="#5EEAD4" />
+            <button
+              type="button"
+              className={`podcast-speed-pill ${podcastLang === 'th' ? 'active' : ''}`}
+              onClick={() => {
+                setPodcastLang('th');
+                if (globalPlayer.currentEpisode) globalPlayer.setTrackLang('th');
+              }}
+              style={{ padding: '5px 11px', display: 'inline-flex', alignItems: 'center', gap: 5 }}
+            >
+              <span>Thai (TH)</span>
+              <span className="mono" style={{ fontSize: 10.5, opacity: 0.85 }}>{thUploadedCount}/10</span>
+            </button>
+            <button
+              type="button"
+              className={`podcast-speed-pill ${podcastLang === 'en' ? 'active' : ''}`}
+              onClick={() => {
+                setPodcastLang('en');
+                if (globalPlayer.currentEpisode) globalPlayer.setTrackLang('en');
+              }}
+              style={{ padding: '5px 11px', display: 'inline-flex', alignItems: 'center', gap: 5 }}
+            >
+              <span>English (EN)</span>
+              <span className="mono" style={{ fontSize: 10.5, opacity: 0.85 }}>{enUploadedCount}/10</span>
+            </button>
+          </div>
+        </div>
+      </div>
 
       {/* EP 00 Featured Master Overview Visual Story Podcast Theater */}
       <div
@@ -419,7 +552,7 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
           </button>
         </div>
 
-        {/* Embedded Sleek Master Audio Player Bar */}
+        {/* Embedded Sleek Master Audio Player Bar (synced to Global Continuous Player + Lock-Screen Widget) */}
         {masterAudioReady && (
           <div
             className="podcast-player-bar"
@@ -428,27 +561,13 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
               borderColor: 'rgba(45, 212, 191, 0.35)'
             }}
           >
-            <audio
-              ref={masterAudioRef}
-              src={masterAudioUrl}
-              preload="metadata"
-              onTimeUpdate={(e) => setMasterTime(e.currentTarget.currentTime)}
-              onLoadedMetadata={(e) => {
-                if (e.currentTarget.duration && Number.isFinite(e.currentTarget.duration)) {
-                  setMasterDuration(e.currentTarget.duration);
-                }
-                e.currentTarget.playbackRate = speed;
-              }}
-              onEnded={() => setMasterPlaying(false)}
-              onError={() => setMasterAudioReady(false)}
-            />
             <button
               type="button"
               className="podcast-play-btn pressable"
               onClick={toggleMasterPlay}
-              aria-label={masterPlaying ? 'Pause master podcast' : 'Play master podcast'}
+              aria-label={effectiveMasterPlaying ? 'Pause master podcast' : 'Play master podcast'}
             >
-              {masterPlaying ? <Pause size={18} /> : <Play size={18} style={{ marginLeft: 2 }} />}
+              {effectiveMasterPlaying ? <Pause size={18} /> : <Play size={18} style={{ marginLeft: 2 }} />}
             </button>
 
             <div style={{ flex: 1, minWidth: 0 }}>
@@ -481,19 +600,18 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
                   {isThai ? 'GMAT Focus 2026 Overview (ไทย)' : masterFilename}
                 </span>
                 <span className="mono" style={{ flexShrink: 0, fontSize: 11 }}>
-                  {fmtTime(masterTime)} / {fmtTime(masterDuration)} • {speed}×
+                  {fmtTime(effectiveMasterTime)} / {fmtTime(globalPlayer.currentEpisode?.id === 'master-overview' && globalPlayer.duration > 0 ? globalPlayer.duration : masterDuration)} • {speed}×
                 </span>
               </div>
               <input
                 type="range"
                 min={0}
-                max={masterDuration || 1445}
+                max={(globalPlayer.currentEpisode?.id === 'master-overview' && globalPlayer.duration > 0 ? globalPlayer.duration : masterDuration) || 1445}
                 step={0.5}
-                value={masterTime}
+                value={effectiveMasterTime}
                 onChange={(e) => {
                   const t = Number(e.target.value);
-                  setMasterTime(t);
-                  if (masterAudioRef.current) masterAudioRef.current.currentTime = t;
+                  seekMasterTo(t, effectiveMasterPlaying);
                 }}
                 style={{ width: '100%', accentColor: '#2DD4BF', cursor: 'pointer' }}
               />
@@ -518,7 +636,7 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
             activeTurn={activeTurn}
             activeTurnIndex={activeTurnIndex}
             totalTurns={turns.length}
-            isPlaying={masterPlaying}
+            isPlaying={effectiveMasterPlaying}
             isThai={isThai}
             onSelectScene={(sec) => seekMasterTo(sec, true)}
           />
@@ -679,7 +797,7 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
       </div>
 
       {/* Active Lesson Studio Player (10 Core Lessons with Live Visual, Synced Transcript & Share URL) */}
-      <div ref={studioSectionRef}>
+      <div ref={studioSectionRef} style={{ scrollMarginTop: 76 }}>
         <AudioOverviewStudio
           lesson={activeLesson}
           enrichment={LESSON_ENRICHMENT[activeLesson.id]}
@@ -691,27 +809,29 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
         />
       </div>
 
-      {/* 10-Episode Interactive Playlist with TH/EN Status Badges & 1-Tap Share Link per Episode */}
+      {/* 10-Episode Spotify-Style Continuous Playlist with Live Playing EQ, TH/EN Status Badges & Share URL */}
       <div className="card" style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>
           <strong style={{ fontSize: 15.5, display: 'inline-flex', alignItems: 'center', gap: 7 }}>
             <Radio size={16} color="var(--teal)" />
             {podcastLang === 'en'
               ? isThai
-                ? 'เพลย์ลิสต์พอดแคสต์ภาษาอังกฤษทั้ง 10 บท (English Track)'
-                : 'All 10 Lesson Podcast Episodes — English Track'
+                ? 'เพลย์ลิสต์พอดแคสต์ภาษาอังกฤษทั้ง 10 บท (แตะเล่นต่อเนื่อง)'
+                : 'All 10 Lesson Episodes — Continuous Queue (EN)'
               : isThai
-                ? 'เพลย์ลิสต์พอดแคสต์รายบททั้ง 10 บท (ภาษาไทย)'
-                : 'All 10 Lesson Podcast Episodes — Thai Track'}
+                ? 'เพลย์ลิสต์พอดแคสต์รายบททั้ง 10 บท (แตะเล่นต่อเนื่อง)'
+                : 'All 10 Lesson Episodes — Continuous Queue (TH)'}
           </strong>
           <span className="badge badge-muted">
-            <Sparkles size={11} /> {isThai ? 'โหลดไวจาก Cloudflare Cloud' : 'Cached on Cloudflare Cloud'}
+            <Sparkles size={11} /> {isThai ? 'เล่นต่อเนื่อง + ล็อกหน้าจอได้' : 'Auto-Next + Lock-Screen Ready'}
           </span>
         </div>
 
         <div className="grid-2" style={{ gap: 10 }}>
           {CURRICULUM_LESSONS.map((lesson, idx) => {
             const isSelected = lesson.id === activeLesson.id;
+            const isGlobalActive = globalPlayer.currentEpisode?.id === lesson.id;
+            const isGlobalPlaying = isGlobalActive && globalPlayer.isPlaying;
             const hasThNlm = Boolean(uploadedMap[lesson.id]);
             const hasEnNlm = Boolean(uploadedMap[`${lesson.id}-en`]);
             const shareKey = podcastLang === 'en' ? `${lesson.id}-en` : lesson.id;
@@ -720,16 +840,26 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
               <div
                 key={lesson.id}
                 className="card pressable"
-                onClick={() => handleSelectActiveLesson(lesson)}
+                onClick={() => {
+                  handleSelectActiveLesson(lesson);
+                  if (isGlobalActive) {
+                    globalPlayer.togglePlay();
+                  } else {
+                    globalPlayer.playEpisode(lesson.id, podcastLang, 0);
+                  }
+                }}
                 role="button"
                 tabIndex={0}
                 onKeyDown={(e) => {
-                  if (e.key === 'Enter' || e.key === ' ') handleSelectActiveLesson(lesson);
+                  if (e.key === 'Enter' || e.key === ' ') {
+                    handleSelectActiveLesson(lesson);
+                    globalPlayer.playEpisode(lesson.id, podcastLang, 0);
+                  }
                 }}
                 style={{
                   padding: '13px 14px',
-                  borderColor: isSelected ? 'var(--teal)' : 'var(--border)',
-                  background: isSelected ? 'var(--teal-soft)' : 'var(--surface-2)',
+                  borderColor: isGlobalActive || isSelected ? 'var(--teal)' : 'var(--border)',
+                  background: isGlobalActive ? 'var(--teal-soft)' : isSelected ? 'var(--surface)' : 'var(--surface-2)',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'space-between',
@@ -741,15 +871,25 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
                   <span
                     className="loop-num"
                     style={{
-                      width: 30,
-                      height: 30,
-                      minWidth: 30,
-                      background: isSelected ? 'var(--teal)' : 'var(--navy)',
+                      width: 34,
+                      height: 34,
+                      minWidth: 34,
+                      background: isGlobalActive ? 'var(--teal)' : isSelected ? 'var(--navy-2)' : 'var(--navy)',
                       color: '#FFFFFF',
                       fontSize: 12
                     }}
                   >
-                    {isSelected ? <Play size={13} /> : idx + 1}
+                    {isGlobalPlaying ? (
+                      <span className="eq-bars" aria-hidden="true">
+                        <i />
+                        <i />
+                        <i />
+                      </span>
+                    ) : isGlobalActive ? (
+                      <Play size={14} style={{ marginLeft: 2 }} />
+                    ) : (
+                      idx + 1
+                    )}
                   </span>
                   <div style={{ minWidth: 0 }}>
                     <div style={{ display: 'flex', gap: 5, alignItems: 'center', flexWrap: 'wrap', marginBottom: 2 }}>
@@ -765,11 +905,11 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
                         </span>
                       ) : (
                         <span className="badge badge-muted" style={{ fontSize: 10 }}>
-                          EN • Pending
+                          EN • AI
                         </span>
                       )}
                     </div>
-                    <strong style={{ display: 'block', fontSize: 13.8, color: 'var(--ink)', lineHeight: 1.32 }}>
+                    <strong style={{ display: 'block', fontSize: 13.8, color: isGlobalActive ? 'var(--teal-dark)' : 'var(--ink)', lineHeight: 1.32 }}>
                       {podcastLang === 'en' ? lesson.title.en : lesson.title[langKey]}
                     </strong>
                   </div>

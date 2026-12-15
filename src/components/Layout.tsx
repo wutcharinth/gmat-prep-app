@@ -14,6 +14,8 @@ import {
 } from 'lucide-react';
 import type { LanguageMode, NavTab } from '../types/gmat';
 import type { SignedInUser } from './GoogleSignInPanel';
+import { GlobalPodcastDock } from './GlobalPodcastDock';
+import { usePodcastPlayer } from '../context/PodcastPlayerContext';
 
 interface LayoutProps {
   activeTab: NavTab;
@@ -53,10 +55,11 @@ export const Layout: React.FC<LayoutProps> = ({
   children
 }) => {
   const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
+  const { currentEpisode } = usePodcastPlayer();
   const isThaiUI = languageMode === 'TH_ASSIST';
 
   return (
-    <div className={`app-shell ${sidebarCollapsed ? 'sidebar-collapsed' : ''}`}>
+    <div className={`app-shell ${sidebarCollapsed ? 'sidebar-collapsed' : ''} ${currentEpisode ? 'has-mini-player' : ''}`}>
       {/* Desktop Sidebar (Collapsible) */}
       <aside className="sidebar" aria-label="Main navigation">
         <div className="brand">
@@ -226,6 +229,9 @@ export const Layout: React.FC<LayoutProps> = ({
 
         <main className="page-content">{children}</main>
       </div>
+
+      {/* Persistent Spotify / YouTube Music Mini-Player & Full-Screen Sheet */}
+      <GlobalPodcastDock isThai={isThaiUI} />
 
       {/* Mobile Bottom Navigation */}
       <nav className="bottom-nav" aria-label="Mobile navigation">
