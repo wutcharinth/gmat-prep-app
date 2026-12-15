@@ -32,6 +32,7 @@ import { LessonVisual } from '../components/LessonVisual';
 import { DeepDiveVisual } from '../components/DeepDiveVisual';
 import { AudioOverviewStudio } from '../components/AudioOverviewStudio';
 import { AudioHubView } from '../components/AudioHubView';
+import { NotebookStudioHub, type StudioArtifactType } from '../components/NotebookStudioHub';
 import { TrickAnimator } from '../components/TrickAnimator';
 import { TipsPlaybook } from '../components/TipsPlaybook';
 import { StudyOwlMascot } from '../components/StudyOwlMascot';
@@ -52,8 +53,9 @@ interface LearnViewProps {
   languageMode: LanguageMode;
   studyTrack: StudyTrack;
   completedLessons: string[];
-  initialTab?: 'LESSONS' | 'AUDIO' | 'GUIDE' | 'TIPS';
+  initialTab?: 'LESSONS' | 'AUDIO' | 'STUDIO' | 'GUIDE' | 'TIPS';
   initialPodcastId?: string | null;
+  initialStudioSection?: StudioArtifactType | null;
   onToggleLessonComplete: (lessonId: string) => void;
   onPracticeSubtopic: (section: SectionId, subtopicId: string) => void;
   onOpenMocks?: () => void;
@@ -65,11 +67,12 @@ export const LearnView: React.FC<LearnViewProps> = ({
   completedLessons,
   initialTab = 'LESSONS',
   initialPodcastId = null,
+  initialStudioSection = null,
   onToggleLessonComplete,
   onPracticeSubtopic,
   onOpenMocks
 }) => {
-  const [learnTab, setLearnTab] = useState<'LESSONS' | 'AUDIO' | 'TIPS' | 'GUIDE'>(initialTab);
+  const [learnTab, setLearnTab] = useState<'LESSONS' | 'AUDIO' | 'STUDIO' | 'TIPS' | 'GUIDE'>(initialTab);
   const [sectionFilter, setSectionFilter] = useState<'ALL' | SectionId>('ALL');
   const [selectedId, setSelectedId] = useState<string>(CURRICULUM_LESSONS[0].id);
   const [commuteMode, setCommuteMode] = useState(false);
@@ -163,6 +166,10 @@ export const LearnView: React.FC<LearnViewProps> = ({
               <Radio size={14} style={{ marginRight: 5, verticalAlign: '-2px' }} />
               {isThai ? 'พอดแคสต์เสียง' : 'Audio Hub'}
             </button>
+            <button type="button" className={`seg-tab ${learnTab === 'STUDIO' ? 'active' : ''}`} onClick={() => setLearnTab('STUDIO')}>
+              <Sparkles size={14} style={{ marginRight: 5, verticalAlign: '-2px' }} />
+              {isThai ? 'สตูดิโอ NotebookLM' : 'NotebookLM Studio'}
+            </button>
             <button type="button" className={`seg-tab ${learnTab === 'TIPS' ? 'active' : ''}`} onClick={() => setLearnTab('TIPS')}>
               <Zap size={14} style={{ marginRight: 5, verticalAlign: '-2px' }} />
               {isThai ? 'เทคนิค 705+' : '705+ Tips'}
@@ -195,6 +202,11 @@ export const LearnView: React.FC<LearnViewProps> = ({
             setLessonStep(0);
             setLearnTab('LESSONS');
           }}
+        />
+      ) : learnTab === 'STUDIO' ? (
+        <NotebookStudioHub
+          languageMode={languageMode}
+          initialSection={initialStudioSection}
         />
       ) : learnTab === 'GUIDE' ? (
         <ExamGuide

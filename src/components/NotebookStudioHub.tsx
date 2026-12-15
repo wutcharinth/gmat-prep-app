@@ -1,0 +1,926 @@
+import React, { useEffect, useMemo, useRef, useState } from 'react';
+import {
+  Check,
+  CheckCircle2,
+  ChevronDown,
+  ChevronLeft,
+  ChevronRight,
+  Download,
+  Film,
+  Gauge,
+  HelpCircle,
+  Image as ImageIcon,
+  Layers,
+  Loader2,
+  Network,
+  RefreshCw,
+  RotateCcw,
+  Share2,
+  Shuffle,
+  Sparkles,
+  Upload,
+  X,
+  XCircle
+} from 'lucide-react';
+import type { LanguageMode } from '../types/gmat';
+import {
+  getPlaybackSpeed,
+  PLAYBACK_SPEEDS,
+  setPlaybackSpeed,
+  subscribeVoicePrefs,
+  type PlaybackSpeed
+} from '../utils/voice';
+
+export type StudioArtifactType = 'video' | 'quiz' | 'flashcards' | 'infographic' | 'mindmap' | 'slides';
+
+interface StudioItemMeta {
+  type: StudioArtifactType;
+  key: string;
+  title: string;
+  filename: string;
+  contentType: string;
+  sizeBytes: number;
+  chunkCount: number;
+  uploadedAt: number;
+}
+
+interface NormalizedQuizQuestion {
+  question: string;
+  hint?: string;
+  options: { text: string; isCorrect: boolean; rationale?: string }[];
+}
+
+interface NormalizedFlashcard {
+  front: string;
+  back: string;
+}
+
+interface MindMapNode {
+  name: string;
+  children?: MindMapNode[];
+}
+
+interface NotebookStudioHubProps {
+  languageMode: LanguageMode;
+  initialSection?: StudioArtifactType | null;
+}
+
+const PACK_LABELS: Record<string, { th: string; en: string }> = {
+  'master-overview': { th: 'GMAT Focus 705+ ภาพรวมทั้งหมด', en: 'GMAT Focus 705+ Master Pack' },
+  'quant-pack': { th: 'Quantitative Reasoning (5 บท)', en: 'Quantitative Reasoning Pack' },
+  'verbal-pack': { th: 'Verbal Reasoning (CR + RC)', en: 'Verbal Reasoning Pack' },
+  'di-pack': { th: 'Data Insights (DS + MSR + TA/GI/TPA)', en: 'Data Insights Pack' }
+};
+
+function labelForPack(key: string, fallbackTitle: string, isThai: boolean): string {
+  const hit = PACK_LABELS[key];
+  if (hit) return isThai ? hit.th : hit.en;
+  return fallbackTitle || key;
+}
+
+function normalizeQuizPayload(raw: unknown): NormalizedQuizQuestion[] {
+  const obj = raw as Record<string, unknown> | unknown[];
+  const list: unknown[] = Array.isArray(obj)
+    ? obj
+    : Array.isArray((obj as Record<string, unknown>)?.questions)
+      ? ((obj as Record<string, unknown>).questions as unknown[])
+      : Array.isArray((obj as Record<string, unknown>)?.quiz)
+        ? ((obj as Record<string, unknown>).quiz as unknown[])
+        : [];
+
+  return list
+    .map((entry): NormalizedQuizQuestion | null => {
+      const q = entry as Record<string, unknown>;
+      const questionText = String(q.question || q.prompt || q.stem || '').trim();
+      if (!questionText) return null;
+
+      // Format A: NotebookLM native { answerOptions: [{ text, isCorrect, rationale }] }
+      if (Array.isArray(q.answerOptions)) {
+        const options = q.answerOptions
+          .map((o) => {
+            const opt = o as Record<string, unknown>;
+            return {
+              text: String(opt.text || opt.option || '').trim(),
+              isCorrect: Boolean(opt.isCorrect ?? opt.correct),
+              rationale: opt.rationale ? String(opt.rationale) : opt.explanation ? String(opt.explanation) : undefined
+            };
+          })
+          .filter((o) => o.text.length > 0);
+        if (options.length >= 2) {
+          return { question: questionText, hint: q.hint ? String(q.hint) : undefined, options };
+        }
+      }
+
+      // Format B: Generic { options: string[], answer / correctIndex, explanation }
+      if (Array.isArray(q.options)) {
+        const correctVal = q.correctIndex ?? q.answerIndex ?? q.answer;
+        const explanation = q.explanation ? String(q.explanation) : undefined;
+        const options = q.options.map((optRaw, idx) => {
+          const text = typeof optRaw === 'string' ? optRaw : String((optRaw as Record<string, unknown>)?.text || '');
+          const isCorrect =
+            typeof correctVal === 'number'
+              ? idx === correctVal
+              : typeof correctVal === 'string'
+                ? text === correctVal || String.fromCharCode(65 + idx) === correctVal.trim().toUpperCase()
+                : Boolean((optRaw as Record<string, unknown>)?.isCorrect);
+          return { text, isCorrect, rationale: isCorrect ? explanation : undefined };
+        });
+        if (options.length >= 2) {
+          return { question: questionText, hint: q.hint ? String(q.hint) : undefined, options };
+        }
+      }
+      return null;
+    })
+    .filter((x): x is NormalizedQuizQuestion => x !== null);
+}
+
+function normalizeFlashcardsPayload(raw: unknown): NormalizedFlashcard[] {
+  const obj = raw as Record<string, unknown> | unknown[];
+  const list: unknown[] = Array.isArray(obj)
+    ? obj
+    : Array.isArray((obj as Record<string, unknown>)?.cards)
+      ? ((obj as Record<string, unknown>).cards as unknown[])
+      : Array.isArray((obj as Record<string, unknown>)?.flashcards)
+        ? ((obj as Record<string, unknown>).flashcards as unknown[])
+        : [];
+
+  return list
+    .map((entry) => {
+      const c = entry as Record<string, unknown>;
+      const front = String(c.front || c.question || c.term || c.prompt || '').trim();
+      const back = String(c.back || c.answer || c.definition || c.explanation || '').trim();
+      if (!front || !back) return null;
+      return { front, back };
+    })
+    .filter((x): x is NormalizedFlashcard => x !== null);
+}
+
+function normalizeMindMap(raw: unknown): MindMapNode | null {
+  if (!raw || typeof raw !== 'object') return null;
+  const obj = raw as Record<string, unknown>;
+  const root = (obj.mind_map || obj.mindMap || obj.root || obj) as Record<string, unknown>;
+  const convert = (node: unknown): MindMapNode | null => {
+    if (!node || typeof node !== 'object') return null;
+    const n = node as Record<string, unknown>;
+    const name = String(n.name || n.title || n.label || n.text || '').trim();
+    if (!name) return null;
+    const rawChildren = Array.isArray(n.children) ? n.children : Array.isArray(n.nodes) ? n.nodes : [];
+    const children = rawChildren.map(convert).filter((c): c is MindMapNode => c !== null);
+    return { name, children: children.length > 0 ? children : undefined };
+  };
+  return convert(root);
+}
+
+const MindMapBranch: React.FC<{ node: MindMapNode; depth?: number; expandAll: boolean }> = ({
+  node,
+  depth = 0,
+  expandAll
+}) => {
+  const [open, setOpen] = useState(depth < 2);
+  useEffect(() => {
+    setOpen(expandAll || depth === 0);
+  }, [expandAll, depth]);
+
+  const hasChildren = Boolean(node.children && node.children.length > 0);
+  const colors = ['#0D9488', '#2563EB', '#EA580C', '#7C3AED'];
+  const accent = colors[depth % colors.length];
+
+  return (
+    <div style={{ marginLeft: depth === 0 ? 0 : 18, marginTop: depth === 0 ? 0 : 6 }}>
+      <div
+        onClick={() => hasChildren && setOpen((v) => !v)}
+        role={hasChildren ? 'button' : undefined}
+        tabIndex={hasChildren ? 0 : undefined}
+        onKeyDown={(e) => {
+          if (hasChildren && (e.key === 'Enter' || e.key === ' ')) setOpen((v) => !v);
+        }}
+        style={{
+          display: 'inline-flex',
+          alignItems: 'center',
+          gap: 7,
+          padding: depth === 0 ? '9px 14px' : '6px 11px',
+          borderRadius: 11,
+          background: depth === 0 ? 'var(--navy)' : 'var(--surface)',
+          color: depth === 0 ? '#FFFFFF' : 'var(--ink)',
+          border: `1.5px solid ${depth === 0 ? 'var(--teal)' : `${accent}55`}`,
+          cursor: hasChildren ? 'pointer' : 'default',
+          fontSize: depth === 0 ? 14 : 13,
+          fontWeight: depth <= 1 ? 700 : 500
+        }}
+      >
+        {hasChildren && (
+          open ? <ChevronDown size={14} color={depth === 0 ? '#5EEAD4' : accent} /> : <ChevronRight size={14} color={depth === 0 ? '#5EEAD4' : accent} />
+        )}
+        <span style={{ width: 7, height: 7, borderRadius: '50%', background: accent, flexShrink: 0 }} />
+        <span>{node.name}</span>
+      </div>
+
+      {hasChildren && open && (
+        <div style={{ borderLeft: `2px dashed ${accent}40`, paddingLeft: 4, marginLeft: 10 }}>
+          {node.children!.map((child, idx) => (
+            <MindMapBranch key={`${child.name}-${idx}`} node={child} depth={depth + 1} expandAll={expandAll} />
+          ))}
+        </div>
+      )}
+    </div>
+  );
+};
+
+export const NotebookStudioHub: React.FC<NotebookStudioHubProps> = ({
+  languageMode,
+  initialSection = null
+}) => {
+  const isThai = languageMode === 'TH_ASSIST';
+  const [section, setSection] = useState<StudioArtifactType>(initialSection || 'video');
+  const [items, setItems] = useState<StudioItemMeta[]>([]);
+  const [loadingList, setLoadingList] = useState(true);
+  const [speed, setSpeed] = useState<PlaybackSpeed>(() => getPlaybackSpeed());
+  const [copiedShare, setCopiedShare] = useState(false);
+
+  // Active selected item per section
+  const [activeKey, setActiveKey] = useState<string>('master-overview');
+
+  // Interactive Quiz state
+  const [quizData, setQuizData] = useState<NormalizedQuizQuestion[]>([]);
+  const [quizLoading, setQuizLoading] = useState(false);
+  const [quizAnswers, setQuizAnswers] = useState<Record<number, number>>({});
+  const [quizShowHint, setQuizShowHint] = useState<Record<number, boolean>>({});
+
+  // Interactive Flashcards state
+  const [cards, setCards] = useState<NormalizedFlashcard[]>([]);
+  const [cardsLoading, setCardsLoading] = useState(false);
+  const [cardIndex, setCardIndex] = useState(0);
+  const [flipped, setFlipped] = useState(false);
+  const [masteredCards, setMasteredCards] = useState<Record<number, boolean>>({});
+
+  // Mind Map state
+  const [mindMap, setMindMap] = useState<MindMapNode | null>(null);
+  const [mindMapLoading, setMindMapLoading] = useState(false);
+  const [expandAllNodes, setExpandAllNodes] = useState(true);
+
+  // Infographic lightbox
+  const [zoomImageUrl, setZoomImageUrl] = useState<string | null>(null);
+
+  // Manual upload state
+  const [uploading, setUploading] = useState(false);
+  const fileInputRef = useRef<HTMLInputElement | null>(null);
+  const videoRef = useRef<HTMLVideoElement | null>(null);
+
+  useEffect(() => {
+    return subscribeVoicePrefs(() => {
+      const next = getPlaybackSpeed();
+      setSpeed(next);
+      if (videoRef.current) videoRef.current.playbackRate = next;
+    });
+  }, []);
+
+  const refreshList = () => {
+    setLoadingList(true);
+    fetch('/api/studio-media?list=1', { cache: 'no-store' })
+      .then((r) => r.json())
+      .then((d: { items?: StudioItemMeta[] }) => {
+        setItems(d.items || []);
+      })
+      .catch(() => {})
+      .finally(() => setLoadingList(false));
+  };
+
+  useEffect(() => {
+    refreshList();
+  }, []);
+
+  const itemsByType = useMemo(() => {
+    const grouped: Record<StudioArtifactType, StudioItemMeta[]> = {
+      video: [],
+      quiz: [],
+      flashcards: [],
+      infographic: [],
+      mindmap: [],
+      slides: []
+    };
+    items.forEach((it) => {
+      if (grouped[it.type]) grouped[it.type].push(it);
+    });
+    return grouped;
+  }, [items]);
+
+  const currentTypeItems = itemsByType[section] || [];
+  const activeItem =
+    currentTypeItems.find((x) => x.key === activeKey) || currentTypeItems[0] || null;
+
+  // Fetch JSON payload when switching Quiz / Flashcards / MindMap item
+  useEffect(() => {
+    if (!activeItem) {
+      setQuizData([]);
+      setCards([]);
+      setMindMap(null);
+      return;
+    }
+
+    const url = `/api/studio-media?type=${encodeURIComponent(activeItem.type)}&key=${encodeURIComponent(activeItem.key)}&v=${activeItem.uploadedAt || 1}`;
+    let alive = true;
+
+    if (activeItem.type === 'quiz') {
+      setQuizLoading(true);
+      setQuizAnswers({});
+      setQuizShowHint({});
+      fetch(url)
+        .then((r) => r.json())
+        .then((data) => {
+          if (alive) setQuizData(normalizeQuizPayload(data));
+        })
+        .catch(() => {
+          if (alive) setQuizData([]);
+        })
+        .finally(() => {
+          if (alive) setQuizLoading(false);
+        });
+    } else if (activeItem.type === 'flashcards') {
+      setCardsLoading(true);
+      setCardIndex(0);
+      setFlipped(false);
+      setMasteredCards({});
+      fetch(url)
+        .then((r) => r.json())
+        .then((data) => {
+          if (alive) setCards(normalizeFlashcardsPayload(data));
+        })
+        .catch(() => {
+          if (alive) setCards([]);
+        })
+        .finally(() => {
+          if (alive) setCardsLoading(false);
+        });
+    } else if (activeItem.type === 'mindmap') {
+      setMindMapLoading(true);
+      fetch(url)
+        .then((r) => r.json())
+        .then((data) => {
+          if (alive) setMindMap(normalizeMindMap(data));
+        })
+        .catch(() => {
+          if (alive) setMindMap(null);
+        })
+        .finally(() => {
+          if (alive) setMindMapLoading(false);
+        });
+    }
+
+    return () => {
+      alive = false;
+    };
+  }, [activeItem?.type, activeItem?.key, activeItem?.uploadedAt]);
+
+  const handleManualUpload = async (e: React.ChangeEvent<HTMLInputElement>) => {
+    const file = e.target.files?.[0];
+    e.target.value = '';
+    if (!file) return;
+    setUploading(true);
+    try {
+      const targetKey = activeKey || 'master-overview';
+      const chunkSize = 8 * 1024 * 1024;
+      if (file.size <= 15 * 1024 * 1024) {
+        const form = new FormData();
+        form.append('file', file);
+        await fetch(
+          `/api/studio-media?type=${encodeURIComponent(section)}&key=${encodeURIComponent(targetKey)}&title=${encodeURIComponent(file.name)}`,
+          { method: 'POST', body: form }
+        );
+      } else {
+        const totalChunks = Math.ceil(file.size / chunkSize);
+        for (let i = 0; i < totalChunks; i++) {
+          const slice = file.slice(i * chunkSize, Math.min(file.size, (i + 1) * chunkSize));
+          await fetch(
+            `/api/studio-media?type=${encodeURIComponent(section)}&key=${encodeURIComponent(targetKey)}&title=${encodeURIComponent(file.name)}&filename=${encodeURIComponent(file.name)}&chunkIndex=${i}&totalChunks=${totalChunks}&totalSize=${file.size}&chunkSize=${chunkSize}`,
+            {
+              method: 'POST',
+              headers: { 'Content-Type': file.type || 'application/octet-stream' },
+              body: slice
+            }
+          );
+        }
+      }
+      refreshList();
+    } finally {
+      setUploading(false);
+    }
+  };
+
+  const handleShareSection = async () => {
+    const shareUrl = `${window.location.origin}/?studio=${encodeURIComponent(section)}`;
+    try {
+      await navigator.clipboard.writeText(shareUrl);
+      setCopiedShare(true);
+      window.setTimeout(() => setCopiedShare(false), 2200);
+    } catch {
+      // ignore
+    }
+  };
+
+  const tabs: { id: StudioArtifactType; labelTh: string; labelEn: string; icon: React.ReactNode; count: number }[] = [
+    { id: 'video', labelTh: 'วิดีโอสรุป', labelEn: 'Video Overview', icon: <Film size={14} />, count: itemsByType.video.length },
+    { id: 'flashcards', labelTh: 'แฟลชการ์ด', labelEn: 'Flashcards', icon: <Layers size={14} />, count: itemsByType.flashcards.length },
+    { id: 'quiz', labelTh: 'ควิซ NotebookLM', labelEn: 'Quiz', icon: <HelpCircle size={14} />, count: itemsByType.quiz.length },
+    { id: 'infographic', labelTh: 'อินโฟกราฟิก', labelEn: 'Infographics', icon: <ImageIcon size={14} />, count: itemsByType.infographic.length },
+    { id: 'mindmap', labelTh: 'Mind Map', labelEn: 'Mind Map', icon: <Network size={14} />, count: itemsByType.mindmap.length }
+  ];
+
+  const quizCorrectCount = useMemo(() => {
+    return quizData.reduce((acc, q, idx) => {
+      const picked = quizAnswers[idx];
+      if (picked !== undefined && q.options[picked]?.isCorrect) return acc + 1;
+      return acc;
+    }, 0);
+  }, [quizData, quizAnswers]);
+
+  const acceptForSection =
+    section === 'video'
+      ? 'video/mp4,.mp4,.webm'
+      : section === 'infographic'
+        ? 'image/png,image/jpeg,.png,.jpg'
+        : '.json,application/json';
+
+  return (
+    <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
+      <input ref={fileInputRef} type="file" accept={acceptForSection} hidden onChange={handleManualUpload} />
+
+      {/* Studio Header Banner */}
+      <div
+        className="card-elevated"
+        style={{
+          display: 'flex',
+          flexDirection: 'column',
+          gap: 12,
+          background: 'linear-gradient(135deg, rgba(13, 148, 136, 0.08) 0%, var(--surface) 60%)',
+          border: '1.5px solid var(--teal)'
+        }}
+      >
+        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: 10 }}>
+          <div>
+            <span className="eyebrow" style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}>
+              <Sparkles size={12} />
+              {isThai ? 'Google NotebookLM Studio • ซิงค์ตรงเข้าแอป' : 'Google NotebookLM Studio • Live In-App Sync'}
+            </span>
+            <h2 style={{ fontSize: 18.5, fontWeight: 800, marginTop: 2 }}>
+              {isThai
+                ? 'วิดีโอสรุป, แฟลชการ์ด, ควิซ, อินโฟกราฟิก และ Mind Map'
+                : 'Video Overviews, Flashcards, Quizzes, Infographics & Mind Maps'}
+            </h2>
+            <p style={{ fontSize: 13, color: 'var(--ink-soft)', marginTop: 3 }}>
+              {isThai
+                ? 'ทุกชิ้นงานที่สร้างจาก NotebookLM จะอัปโหลดขึ้น Cloud และเปิดเรียนได้ทันทีทั้งมือถือและคอมพ์'
+                : 'Every artifact generated from NotebookLM syncs automatically to Cloudflare Cloud for mobile & desktop study.'}
+            </p>
+          </div>
+
+          <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
+            <button type="button" className="btn btn-secondary btn-sm" onClick={refreshList} disabled={loadingList}>
+              <RefreshCw size={13} className={loadingList ? 'spin-icon' : ''} />
+              <span>{isThai ? 'รีเฟรช' : 'Refresh'}</span>
+            </button>
+            <button type="button" className="btn btn-secondary btn-sm" onClick={handleShareSection}>
+              {copiedShare ? <Check size={13} color="var(--success)" /> : <Share2 size={13} />}
+              <span>{copiedShare ? (isThai ? 'คัดลอกแล้ว!' : 'Copied!') : (isThai ? 'แชร์หน้านี้' : 'Share')}</span>
+            </button>
+            <button
+              type="button"
+              className="btn btn-ghost btn-sm"
+              onClick={() => fileInputRef.current?.click()}
+              disabled={uploading}
+            >
+              {uploading ? <Loader2 size={13} className="spin-icon" /> : <Upload size={13} />}
+              <span>{isThai ? 'อัปโหลดเอง' : 'Upload'}</span>
+            </button>
+          </div>
+        </div>
+
+        {/* 5 Studio Artifact Sub-Tabs */}
+        <div className="seg-tabs" role="tablist" style={{ width: '100%' }}>
+          {tabs.map((t) => (
+            <button
+              key={t.id}
+              type="button"
+              role="tab"
+              aria-selected={section === t.id}
+              className={`seg-tab ${section === t.id ? 'active' : ''}`}
+              onClick={() => setSection(t.id)}
+              style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}
+            >
+              {t.icon}
+              <span>{isThai ? t.labelTh : t.labelEn}</span>
+              <span
+                className="mono"
+                style={{
+                  fontSize: 10.5,
+                  padding: '1px 6px',
+                  borderRadius: 99,
+                  background: section === t.id ? 'rgba(255,255,255,0.2)' : 'var(--surface-2)',
+                  color: section === t.id ? '#FFFFFF' : 'var(--teal-dark)'
+                }}
+              >
+                {t.count}
+              </span>
+            </button>
+          ))}
+        </div>
+      </div>
+
+      {/* Pack Switcher Bar (when multiple packs exist for this artifact type) */}
+      {currentTypeItems.length > 0 && (
+        <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', alignItems: 'center' }}>
+          {currentTypeItems.map((it) => {
+            const isSel = activeItem?.key === it.key;
+            return (
+              <button
+                key={it.key}
+                type="button"
+                className={`btn btn-sm ${isSel ? 'btn-primary' : 'btn-secondary'}`}
+                onClick={() => setActiveKey(it.key)}
+              >
+                <CheckCircle2 size={13} />
+                <span>{labelForPack(it.key, it.title, isThai)}</span>
+              </button>
+            );
+          })}
+        </div>
+      )}
+
+      {/* Empty State (before Mac script finishes uploading this type) */}
+      {!loadingList && currentTypeItems.length === 0 && (
+        <div className="card" style={{ padding: 24, textAlign: 'center', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 10 }}>
+          <Sparkles size={26} color="var(--teal)" />
+          <strong style={{ fontSize: 15.5 }}>
+            {isThai
+              ? `ยังไม่มีข้อมูล ${tabs.find((t) => t.id === section)?.labelTh} จาก NotebookLM ใน Cloud`
+              : `No NotebookLM ${tabs.find((t) => t.id === section)?.labelEn} synced yet`}
+          </strong>
+          <p style={{ fontSize: 13, color: 'var(--muted)', maxWidth: 520, lineHeight: 1.55 }}>
+            {isThai
+              ? 'รันคำสั่งเดียวบน Terminal ของ Mac (`./scripts/sync-notebooklm-studio.sh th`) ระบบจะสร้าง Video Overview, แฟลชการ์ด, ควิซ, อินโฟกราฟิก และ Mind Map จาก NotebookLM แล้วอัปโหลดเข้ามาหน้านี้โดยอัตโนมัติ หรือกดปุ่ม "อัปโหลดเอง" ด้านบนได้เลย'
+              : 'Run `./scripts/sync-notebooklm-studio.sh th` in your Mac Terminal to auto-generate and sync Video Overviews, Flashcards, Quizzes, Infographics & Mind Maps straight into this screen.'}
+          </p>
+        </div>
+      )}
+
+      {/* 1. VIDEO OVERVIEWS PLAYER */}
+      {section === 'video' && activeItem && (
+        <div className="card-elevated" style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>
+            <div>
+              <span className="badge badge-success">
+                <Film size={11} /> NotebookLM Video Overview
+              </span>
+              <h3 style={{ fontSize: 17, fontWeight: 800, marginTop: 4 }}>
+                {labelForPack(activeItem.key, activeItem.title, isThai)}
+              </h3>
+            </div>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
+              <div className="voice-chip-group" style={{ background: 'var(--surface-2)', padding: '4px 8px', borderRadius: 999, border: '1px solid var(--border)' }}>
+                <Gauge size={13} color="var(--teal)" />
+                {PLAYBACK_SPEEDS.map((s) => (
+                  <button
+                    key={s}
+                    type="button"
+                    className={`voice-mini-pill mono ${speed === s ? 'active' : ''}`}
+                    onClick={() => setPlaybackSpeed(s)}
+                  >
+                    {s}×
+                  </button>
+                ))}
+              </div>
+              <a
+                href={`/api/studio-media?type=video&key=${encodeURIComponent(activeItem.key)}&v=${activeItem.uploadedAt || 1}`}
+                download={activeItem.filename || `${activeItem.key}.mp4`}
+                className="btn btn-secondary btn-sm"
+              >
+                <Download size={13} /> <span>MP4</span>
+              </a>
+            </div>
+          </div>
+
+          <video
+            ref={videoRef}
+            key={`${activeItem.key}-${activeItem.uploadedAt}`}
+            controls
+            playsInline
+            preload="metadata"
+            src={`/api/studio-media?type=video&key=${encodeURIComponent(activeItem.key)}&v=${activeItem.uploadedAt || 1}`}
+            onLoadedMetadata={(e) => {
+              e.currentTarget.playbackRate = speed;
+            }}
+            style={{
+              width: '100%',
+              maxHeight: 520,
+              borderRadius: 14,
+              background: '#09182D',
+              border: '1px solid var(--border)'
+            }}
+          />
+        </div>
+      )}
+
+      {/* 2. INTERACTIVE FLASHCARDS DECK */}
+      {section === 'flashcards' && activeItem && (
+        <div className="card-elevated" style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
+          {cardsLoading ? (
+            <div style={{ padding: 28, textAlign: 'center', color: 'var(--muted)' }}>
+              <Loader2 size={20} className="spin-icon" />
+            </div>
+          ) : cards.length === 0 ? (
+            <p style={{ fontSize: 13.5, color: 'var(--muted)' }}>No cards parsed from this deck.</p>
+          ) : (
+            <>
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>
+                <div style={{ display: 'flex', gap: 8, alignItems: 'center', flexWrap: 'wrap' }}>
+                  <span className="badge badge-teal mono">
+                    {cardIndex + 1} / {cards.length}
+                  </span>
+                  <span className="badge badge-success">
+                    <CheckCircle2 size={11} /> {isThai ? 'จำได้แล้ว' : 'Mastered'}: {Object.values(masteredCards).filter(Boolean).length}/{cards.length}
+                  </span>
+                </div>
+                <button
+                  type="button"
+                  className="btn btn-ghost btn-sm"
+                  onClick={() => {
+                    setCards((prev) => [...prev].sort(() => Math.random() - 0.5));
+                    setCardIndex(0);
+                    setFlipped(false);
+                  }}
+                >
+                  <Shuffle size={13} /> <span>{isThai ? 'สุ่มลำดับการ์ด' : 'Shuffle'}</span>
+                </button>
+              </div>
+
+              <button
+                type="button"
+                onClick={() => setFlipped((f) => !f)}
+                className="pressable"
+                style={{
+                  minHeight: 220,
+                  width: '100%',
+                  padding: '26px 22px',
+                  borderRadius: 18,
+                  textAlign: 'center',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  gap: 12,
+                  background: flipped
+                    ? 'linear-gradient(145deg, #09182D 0%, #0F2948 100%)'
+                    : 'var(--surface-2)',
+                  color: flipped ? '#FFFFFF' : 'var(--ink)',
+                  border: `2px solid ${flipped ? 'var(--teal)' : 'var(--border-strong)'}`,
+                  boxShadow: 'var(--shadow-md)'
+                }}
+              >
+                <span className={`badge ${flipped ? 'badge-teal' : 'badge-blue'}`}>
+                  {flipped ? (isThai ? 'คำตอบ / เฉลย (แตะเพื่อพลิกกลับ)' : 'ANSWER (Tap to flip)') : (isThai ? 'คำถาม / แนวคิด (แตะเพื่อดูเฉลย)' : 'QUESTION (Tap to reveal)')}
+                </span>
+                <p style={{ fontSize: 16.5, fontWeight: flipped ? 600 : 700, lineHeight: 1.6, maxWidth: 680 }}>
+                  {flipped ? cards[cardIndex].back : cards[cardIndex].front}
+                </p>
+              </button>
+
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>
+                <button
+                  type="button"
+                  className="btn btn-secondary btn-sm"
+                  disabled={cardIndex === 0}
+                  onClick={() => {
+                    setCardIndex((i) => Math.max(0, i - 1));
+                    setFlipped(false);
+                  }}
+                >
+                  <ChevronLeft size={15} /> {isThai ? 'ก่อนหน้า' : 'Prev'}
+                </button>
+
+                <button
+                  type="button"
+                  className={`btn btn-sm ${masteredCards[cardIndex] ? 'btn-primary' : 'btn-secondary'}`}
+                  onClick={() =>
+                    setMasteredCards((prev) => ({ ...prev, [cardIndex]: !prev[cardIndex] }))
+                  }
+                >
+                  <CheckCircle2 size={14} />
+                  <span>{masteredCards[cardIndex] ? (isThai ? 'จำแม่นแล้ว!' : 'Mastered!') : (isThai ? 'ทำเครื่องหมายว่าจำได้' : 'Mark Mastered')}</span>
+                </button>
+
+                <button
+                  type="button"
+                  className="btn btn-primary btn-sm"
+                  disabled={cardIndex >= cards.length - 1}
+                  onClick={() => {
+                    setCardIndex((i) => Math.min(cards.length - 1, i + 1));
+                    setFlipped(false);
+                  }}
+                >
+                  {isThai ? 'ถัดไป' : 'Next'} <ChevronRight size={15} />
+                </button>
+              </div>
+            </>
+          )}
+        </div>
+      )}
+
+      {/* 3. INTERACTIVE NOTEBOOKLM QUIZ */}
+      {section === 'quiz' && activeItem && (
+        <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+          {quizLoading ? (
+            <div className="card" style={{ padding: 28, textAlign: 'center', color: 'var(--muted)' }}>
+              <Loader2 size={20} className="spin-icon" />
+            </div>
+          ) : (
+            <>
+              <div className="card" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
+                  <strong style={{ fontSize: 15.5 }}>
+                    {labelForPack(activeItem.key, activeItem.title, isThai)}
+                  </strong>
+                  <span className="badge badge-teal mono">
+                    {isThai ? 'คะแนน' : 'Score'}: {quizCorrectCount} / {quizData.length}
+                  </span>
+                </div>
+                <button
+                  type="button"
+                  className="btn btn-ghost btn-sm"
+                  onClick={() => {
+                    setQuizAnswers({});
+                    setQuizShowHint({});
+                  }}
+                >
+                  <RotateCcw size={13} /> {isThai ? 'ทำใหม่' : 'Reset'}
+                </button>
+              </div>
+
+              {quizData.map((q, qIdx) => {
+                const picked = quizAnswers[qIdx];
+                const answered = picked !== undefined;
+                return (
+                  <div key={qIdx} className="card" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+                    <div style={{ display: 'flex', justifyContent: 'space-between', gap: 8, alignItems: 'flex-start' }}>
+                      <strong style={{ fontSize: 14.8, lineHeight: 1.5 }}>
+                        <span className="mono" style={{ color: 'var(--teal)', marginRight: 6 }}>Q{qIdx + 1}.</span>
+                        {q.question}
+                      </strong>
+                      {q.hint && (
+                        <button
+                          type="button"
+                          className="btn btn-ghost btn-sm"
+                          style={{ flexShrink: 0, fontSize: 11.5 }}
+                          onClick={() => setQuizShowHint((p) => ({ ...p, [qIdx]: !p[qIdx] }))}
+                        >
+                          {isThai ? 'คำใบ้' : 'Hint'}
+                        </button>
+                      )}
+                    </div>
+
+                    {q.hint && quizShowHint[qIdx] && (
+                      <div style={{ padding: '8px 11px', borderRadius: 10, background: 'var(--amber-soft)', color: 'var(--amber-ink)', fontSize: 12.6 }}>
+                        {q.hint}
+                      </div>
+                    )}
+
+                    <div style={{ display: 'flex', flexDirection: 'column', gap: 7 }}>
+                      {q.options.map((opt, oIdx) => {
+                        const isPicked = picked === oIdx;
+                        const showRight = answered && opt.isCorrect;
+                        const showWrong = answered && isPicked && !opt.isCorrect;
+                        return (
+                          <button
+                            key={oIdx}
+                            type="button"
+                            onClick={() => setQuizAnswers((prev) => ({ ...prev, [qIdx]: oIdx }))}
+                            style={{
+                              width: '100%',
+                              textAlign: 'left',
+                              padding: '10px 12px',
+                              borderRadius: 12,
+                              border: `1.5px solid ${showRight ? 'var(--success)' : showWrong ? 'var(--danger)' : isPicked ? 'var(--teal)' : 'var(--border)'}`,
+                              background: showRight ? 'var(--success-soft)' : showWrong ? 'var(--danger-soft)' : 'var(--surface-2)',
+                              display: 'flex',
+                              flexDirection: 'column',
+                              gap: 4
+                            }}
+                          >
+                            <div style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: 13.8, fontWeight: 600 }}>
+                              {showRight ? (
+                                <CheckCircle2 size={15} color="var(--success)" style={{ flexShrink: 0 }} />
+                              ) : showWrong ? (
+                                <XCircle size={15} color="var(--danger)" style={{ flexShrink: 0 }} />
+                              ) : (
+                                <span className="mono" style={{ fontSize: 12, color: 'var(--muted)' }}>
+                                  {String.fromCharCode(65 + oIdx)}.
+                                </span>
+                              )}
+                              <span>{opt.text}</span>
+                            </div>
+                            {answered && (isPicked || opt.isCorrect) && opt.rationale && (
+                              <span style={{ fontSize: 12.4, color: 'var(--ink-2)', lineHeight: 1.5, paddingLeft: 23 }}>
+                                {opt.rationale}
+                              </span>
+                            )}
+                          </button>
+                        );
+                      })}
+                    </div>
+                  </div>
+                );
+              })}
+            </>
+          )}
+        </div>
+      )}
+
+      {/* 4. INFOGRAPHICS GALLERY */}
+      {section === 'infographic' && currentTypeItems.length > 0 && (
+        <div className="grid-2" style={{ gap: 14 }}>
+          {currentTypeItems.map((it) => {
+            const imgUrl = `/api/studio-media?type=infographic&key=${encodeURIComponent(it.key)}&v=${it.uploadedAt || 1}`;
+            return (
+              <div key={it.key} className="card-elevated" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8 }}>
+                  <strong style={{ fontSize: 14.5 }}>{labelForPack(it.key, it.title, isThai)}</strong>
+                  <a href={imgUrl} download={it.filename || `${it.key}.png`} className="btn btn-secondary btn-sm">
+                    <Download size={13} /> PNG
+                  </a>
+                </div>
+                <img
+                  src={imgUrl}
+                  alt={it.title}
+                  onClick={() => setZoomImageUrl(imgUrl)}
+                  style={{
+                    width: '100%',
+                    borderRadius: 12,
+                    border: '1px solid var(--border)',
+                    cursor: 'zoom-in',
+                    objectFit: 'cover'
+                  }}
+                />
+              </div>
+            );
+          })}
+        </div>
+      )}
+
+      {/* 5. INTERACTIVE MIND MAP */}
+      {section === 'mindmap' && activeItem && (
+        <div className="card-elevated" style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>
+            <strong style={{ fontSize: 15.5, display: 'inline-flex', alignItems: 'center', gap: 7 }}>
+              <Network size={16} color="var(--teal)" />
+              {labelForPack(activeItem.key, activeItem.title, isThai)}
+            </strong>
+            <button type="button" className="btn btn-secondary btn-sm" onClick={() => setExpandAllNodes((v) => !v)}>
+              {expandAllNodes ? (isThai ? 'ย่อทั้งหมด' : 'Collapse All') : (isThai ? 'ขยายทั้งหมด' : 'Expand All')}
+            </button>
+          </div>
+          {mindMapLoading ? (
+            <div style={{ padding: 24, textAlign: 'center', color: 'var(--muted)' }}>
+              <Loader2 size={20} className="spin-icon" />
+            </div>
+          ) : mindMap ? (
+            <div style={{ overflowX: 'auto', padding: '6px 2px' }}>
+              <MindMapBranch node={mindMap} expandAll={expandAllNodes} />
+            </div>
+          ) : (
+            <p style={{ fontSize: 13.5, color: 'var(--muted)' }}>Could not parse mind map structure.</p>
+          )}
+        </div>
+      )}
+
+      {/* Lightbox Modal for Infographics */}
+      {zoomImageUrl && (
+        <div
+          onClick={() => setZoomImageUrl(null)}
+          style={{
+            position: 'fixed',
+            inset: 0,
+            background: 'rgba(9, 24, 45, 0.88)',
+            zIndex: 80,
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            padding: 16
+          }}
+        >
+          <button
+            type="button"
+            className="btn btn-secondary btn-sm"
+            onClick={() => setZoomImageUrl(null)}
+            style={{ position: 'fixed', top: 18, right: 18 }}
+          >
+            <X size={16} /> Close
+          </button>
+          <img
+            src={zoomImageUrl}
+            alt="NotebookLM Infographic"
+            onClick={(e) => e.stopPropagation()}
+            style={{ maxWidth: '95vw', maxHeight: '90vh', borderRadius: 14, boxShadow: 'var(--shadow-lg)' }}
+          />
+        </div>
+      )}
+    </div>
+  );
+};
