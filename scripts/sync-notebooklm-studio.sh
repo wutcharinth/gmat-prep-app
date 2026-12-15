@@ -41,8 +41,9 @@ echo "Target App:        $APP_URL"
 # Fetch existing synced studio keys so re-running safely skips completed items
 EXISTING_KEYS="$(curl -sS -H "User-Agent: Mozilla/5.0" "$APP_URL/api/studio-media?list=1" | python3 -c 'import json,sys
 try:
-    d=json.load(sys.stdin)
-    print("\n".join(f"{x[\"type\"]}:{x[\"key\"]}" for x in d.get("items",[])))
+    d = json.load(sys.stdin)
+    for x in d.get("items", []):
+        print(str(x.get("type", "")) + ":" + str(x.get("key", "")))
 except Exception:
     pass')"
 
@@ -56,17 +57,26 @@ echo ""
 echo "=== 2. Mapping Sources Inside Notebook $NB_ID ==="
 SOURCES_JSON="$(nlm source list "$NB_ID" --json 2>/dev/null || echo '[]')"
 QUANT_SIDS="$(python3 -c 'import json,sys
-raw=json.loads(sys.stdin.read() or "[]")
-items=raw if isinstance(raw,list) else raw.get("sources",[])
-print(",".join(str(x.get("id","")) for x in items if any(p in str(x.get("title","")).lower() for p in ("01-","02-","03-","04-","05-","qr-"))))' <<< "$SOURCES_JSON")"
+try:
+    raw = json.loads(sys.stdin.read() or "[]")
+    items = raw if isinstance(raw, list) else raw.get("sources", [])
+    print(",".join(str(x.get("id", "")) for x in items if any(p in str(x.get("title", "")).lower() for p in ("01-", "02-", "03-", "04-", "05-", "qr-"))))
+except Exception:
+    print("")' <<< "$SOURCES_JSON")"
 VERBAL_SIDS="$(python3 -c 'import json,sys
-raw=json.loads(sys.stdin.read() or "[]")
-items=raw if isinstance(raw,list) else raw.get("sources",[])
-print(",".join(str(x.get("id","")) for x in items if any(p in str(x.get("title","")).lower() for p in ("06-","07-","08-","vr-"))))' <<< "$SOURCES_JSON")"
+try:
+    raw = json.loads(sys.stdin.read() or "[]")
+    items = raw if isinstance(raw, list) else raw.get("sources", [])
+    print(",".join(str(x.get("id", "")) for x in items if any(p in str(x.get("title", "")).lower() for p in ("06-", "07-", "08-", "vr-"))))
+except Exception:
+    print("")' <<< "$SOURCES_JSON")"
 DI_SIDS="$(python3 -c 'import json,sys
-raw=json.loads(sys.stdin.read() or "[]")
-items=raw if isinstance(raw,list) else raw.get("sources",[])
-print(",".join(str(x.get("id","")) for x in items if any(p in str(x.get("title","")).lower() for p in ("09-","10-","di-"))))' <<< "$SOURCES_JSON")"
+try:
+    raw = json.loads(sys.stdin.read() or "[]")
+    items = raw if isinstance(raw, list) else raw.get("sources", [])
+    print(",".join(str(x.get("id", "")) for x in items if any(p in str(x.get("title", "")).lower() for p in ("09-", "10-", "di-"))))
+except Exception:
+    print("")' <<< "$SOURCES_JSON")"
 
 echo "  Quant sources:  ${QUANT_SIDS:-all}"
 echo "  Verbal sources: ${VERBAL_SIDS:-all}"
