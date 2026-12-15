@@ -1550,3 +1550,183 @@ button.card:hover, .choice-item:hover {
     margin-left: 0;
   }
 }
+
+/* ==================== SPLITBILL-AI CLOUD STUDIO POLISH ==================== */
+:root {
+  --ease-spring: cubic-bezier(0.23, 1, 0.32, 1);
+  --shadow-plush: 0 2px 6px rgba(15, 23, 42, 0.04), 0 10px 26px rgba(15, 23, 42, 0.06);
+  --shadow-pop: 0 4px 14px rgba(13, 148, 136, 0.18), 0 1px 2px rgba(15, 23, 42, 0.06);
+  --shadow-pop-lg: 0 10px 26px rgba(13, 148, 136, 0.28), 0 2px 6px rgba(15, 23, 42, 0.08);
+}
+
+body {
+  background-image: radial-gradient(ellipse 80% 45% at 50% 0%, rgba(13, 148, 136, 0.07), transparent 70%);
+  background-attachment: fixed;
+}
+
+.eyebrow {
+  display: inline-block;
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--teal);
+}
+
+.highlighter {
+  box-shadow: inset 0 -0.36em rgba(251, 146, 60, 0.35);
+  border-radius: 3px;
+  padding: 0 2px;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+
+.shadow-plush {
+  box-shadow: var(--shadow-plush);
+}
+
+.pressable {
+  transition: transform 0.18s var(--ease-spring), box-shadow 0.2s var(--ease-spring), border-color 0.18s ease;
+}
+
+.pressable:active {
+  transform: scale(0.975);
+}
+
+.hover-lift {
+  transition: transform 0.22s var(--ease-spring), box-shadow 0.22s var(--ease-spring);
+}
+
+.hover-lift:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-pop-lg);
+}
+
+/* Signature SplitBill-AI Button Light-Sweep Sheen */
+.btn-sheen {
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--shadow-pop);
+}
+
+.btn-sheen::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 65%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.28), transparent);
+  transform: skewX(-20deg);
+  transition: left 0.65s var(--ease-spring);
+}
+
+.btn-sheen:hover::after {
+  left: 140%;
+}
+
+/* ==================== STUDY OWL MASCOT ==================== */
+@keyframes mascotBob {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-5px); }
+}
+
+@keyframes mascotBlink {
+  0%, 92%, 100% { transform: scaleY(1); }
+  96% { transform: scaleY(0.12); }
+}
+
+@keyframes bubblePop {
+  from { opacity: 0; transform: translate(-50%, 6px) scale(0.92); }
+  to { opacity: 1; transform: translate(-50%, 0) scale(1); }
+}
+
+.mascot-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  user-select: none;
+}
+
+.mascot-svg {
+  animation: mascotBob 3.2s ease-in-out infinite;
+  filter: drop-shadow(0 8px 14px rgba(11, 31, 58, 0.14));
+}
+
+.mascot-eyes {
+  transform-origin: 60px 54px;
+  animation: mascotBlink 4.6s ease-in-out infinite;
+}
+
+.mascot-bubble {
+  position: absolute;
+  bottom: calc(100% + 6px);
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  background: var(--navy);
+  color: #FFFFFF;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: 999px;
+  box-shadow: var(--shadow-md);
+  z-index: 20;
+  animation: bubblePop 0.22s var(--ease-spring);
+}
+
+/* ==================== INTERACTIVE STEP-BY-STEP LESSON PLAYER ==================== */
+.stepper-header {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px 16px;
+  border-radius: 16px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+}
+
+.stepper-segments {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 6px;
+}
+
+.stepper-seg {
+  height: 7px;
+  border-radius: 999px;
+  background: var(--border-strong);
+  transition: background 0.28s var(--ease-spring), transform 0.2s ease;
+  cursor: pointer;
+}
+
+.stepper-seg.done {
+  background: rgba(13, 148, 136, 0.45);
+}
+
+.stepper-seg.active {
+  background: var(--teal);
+  transform: scaleY(1.25);
+}
+
+.lesson-stage-card {
+  animation: stepSlideIn 0.3s var(--ease-spring);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.step-nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+  flex-wrap: wrap;
+}

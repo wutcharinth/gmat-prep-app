@@ -16,6 +16,7 @@ import {
 } from 'lucide-react';
 import type { NavTab, StudyTrack, UserState } from '../types/gmat';
 import type { SignedInUser } from '../components/GoogleSignInPanel';
+import { StudyOwlMascot } from '../components/StudyOwlMascot';
 import { computeFocusTotalScore, estimateSectionScore, getFocusPercentile } from '../utils/catEngine';
 import { CURRICULUM_LESSONS } from '../data/curriculum';
 
@@ -152,35 +153,38 @@ export const HomeView: React.FC<HomeViewProps> = ({
     <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
       {/* Personalized Greeting Header */}
       <div className="page-header">
-        <div>
-          <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 4, flexWrap: 'wrap' }}>
-            <span className="badge badge-teal">
-              <Trophy size={12} /> Lv.{level} • {rankTitle}
-            </span>
-            {user ? (
-              <span className="badge badge-success">
-                <UserCheck size={12} /> {user.email}
+        <div style={{ display: 'flex', alignItems: 'center', gap: 14 }}>
+          <StudyOwlMascot mood={total >= 675 ? 'celebrate' : 'hero'} size={66} isThai={isThai} />
+          <div>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 4, flexWrap: 'wrap' }}>
+              <span className="badge badge-teal">
+                <Trophy size={12} /> Lv.{level} • {rankTitle}
               </span>
-            ) : (
-              <button type="button" className="badge badge-amber" onClick={onOpenSignIn} style={{ cursor: 'pointer' }}>
-                ☁️ {isThai ? 'เข้าสู่ระบบเพื่อบันทึกอัตโนมัติ' : 'Sign in to Cloud Sync'}
-              </button>
-            )}
+              {user ? (
+                <span className="badge badge-success">
+                  <UserCheck size={12} /> {user.email}
+                </span>
+              ) : (
+                <button type="button" className="badge badge-amber" onClick={onOpenSignIn} style={{ cursor: 'pointer' }}>
+                  ☁️ {isThai ? 'เข้าสู่ระบบเพื่อบันทึกอัตโนมัติ' : 'Sign in to Cloud Sync'}
+                </button>
+              )}
+            </div>
+            <h1 className="page-title">
+              {user
+                ? isThai
+                  ? `สวัสดีคุณ ${user.name} — ลุยสู่ ${state.targetScore}+ กัน!`
+                  : `Welcome back, ${user.name} — Road to ${state.targetScore}+`
+                : isThai
+                  ? `แดชบอร์ดเตรียมสอบ GMAT Focus สู่ ${state.targetScore}+`
+                  : `GMAT Focus ${state.targetScore}+ Personal Dashboard`}
+            </h1>
+            <p className="page-sub">
+              {isThai
+                ? 'แตะที่นกฮูกเพื่อดูทิปส์ลับ! สะสมโมเมนตัมทุกวันด้วยบทเรียนแบบภาพ โจทย์ปรับระดับ และ CAT Mocks'
+                : 'Tap the Study Owl for a 705+ tip! Build daily momentum with visual lessons, drills & CAT mocks.'}
+            </p>
           </div>
-          <h1 className="page-title">
-            {user
-              ? isThai
-                ? `สวัสดีคุณ ${user.name} — ลุยสู่ ${state.targetScore}+ กัน!`
-                : `Welcome back, ${user.name} — Road to ${state.targetScore}+`
-              : isThai
-                ? `แดชบอร์ดเตรียมสอบ GMAT Focus สู่ ${state.targetScore}+`
-                : `GMAT Focus ${state.targetScore}+ Personal Dashboard`}
-          </h1>
-          <p className="page-sub">
-            {isThai
-              ? 'สะสมโมเมนตัมทุกวันด้วยบทเรียนแบบภาพ โจทย์ปรับระดับ และติวเตอร์ Gemini AI 24 ชม.'
-              : 'Build daily momentum with visual lessons, adaptive drills, and 24/7 Gemini AI coaching.'}
-          </p>
         </div>
 
         <div className="seg-tabs" role="group" aria-label="Study Track">

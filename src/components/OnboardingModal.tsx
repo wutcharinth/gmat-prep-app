@@ -1,19 +1,23 @@
 import React, { useEffect, useState } from 'react';
 import { Player } from '@remotion/player';
+import confetti from 'canvas-confetti';
 import {
   ArrowLeft,
   ArrowRight,
+  BarChart3,
+  BookOpen,
+  Calculator,
   Check,
-  Globe,
-  Headphones,
+  Clock,
   Sparkles,
-  Target,
-  Timer,
-  Zap
+  Target
 } from 'lucide-react';
 import type { LanguageMode, StudyTrack, UserState } from '../types/gmat';
 import { OnboardingIntro } from '../remotion/OnboardingIntro';
 import { GoogleSignInPanel, type SignedInUser } from './GoogleSignInPanel';
+import { StudyOwlMascot } from './StudyOwlMascot';
+
+type PainPoint = 'QUANT' | 'VERBAL' | 'DI' | 'PACING';
 
 interface OnboardingModalProps {
   open: boolean;
@@ -30,6 +34,26 @@ interface OnboardingModalProps {
   onSkip: () => void;
 }
 
+function useAnimatedNumber(target: number, active: boolean, durationMs = 680): number {
+  const [val, setVal] = useState(Math.max(545, target - 90));
+  useEffect(() => {
+    if (!active) return;
+    const start = Math.max(545, target - 90);
+    const startTs = performance.now();
+    let raf = 0;
+    const tick = (now: number) => {
+      const p = Math.min(1, (now - startTs) / durationMs);
+      const eased = 1 - Math.pow(1 - p, 3);
+      setVal(Math.round((start + (target - start) * eased) / 5) * 5);
+      if (p < 1) raf = requestAnimationFrame(tick);
+      else setVal(target);
+    };
+    raf = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(raf);
+  }, [target, active, durationMs]);
+  return val;
+}
+
 export const OnboardingModal: React.FC<OnboardingModalProps> = ({
   open,
   initialTargetScore,
@@ -40,6 +64,7 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({
 }) => {
   const [step, setStep] = useState(0);
   const [targetScore, setTargetScore] = useState(initialTargetScore);
+  const [pain, setPain] = useState<PainPoint>('DI');
   const [languageMode, setLanguageMode] = useState<LanguageMode>(initialLanguageMode);
   const [studyTrack, setStudyTrack] = useState<StudyTrack>(initialStudyTrack);
 
@@ -51,10 +76,56 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({
     setStudyTrack(initialStudyTrack);
   }, [open, initialTargetScore, initialLanguageMode, initialStudyTrack]);
 
+  // Celebratory confetti on the "Aha!" personalized blueprint step (Step 3)
+  useEffect(() => {
+    if (open && step === 3) {
+      confetti({
+        particleCount: 45,
+        spread: 65,
+        origin: { y: 0.58 },
+        colors: ['#0D9488', '#2DD4BF', '#FB923C', '#2563EB']
+      });
+    }
+  }, [open, step]);
+
+  const animatedTarget = useAnimatedNumber(targetScore, open && step === 3);
+
   if (!open) return null;
 
   const isThai = languageMode !== 'EN_EXAM';
   const totalSteps = 5;
+
+  const sectionSum = targetScore >= 705 ? 255 : targetScore >= 685 ? 252 : 246;
+  const qTarget = targetScore >= 705 ? 86 : 85;
+  const vTarget = targetScore >= 705 ? 85 : 84;
+  const dTarget = Math.max(81, sectionSum - qTarget - vTarget);
+
+  const painFeedback: Record<PainPoint, { titleTh: string; titleEn: string; fixTh: string; fixEn: string }> = {
+    QUANT: {
+      titleTh: 'ปลดล็อกกับดักเลข 705+ ด้วยแผนภาพ & ทางลัด 15 วิ',
+      titleEn: 'Crush 705+ Quant traps with visual models & 15-sec shortcuts',
+      fixTh: 'ทุกบทมีแผนภาพจำไว คลังสูตรลัด และเปรียบเทียบวิธีเต็ม vs ทางลัด (Smart Numbers / Backsolving)',
+      fixEn: 'Every lesson pairs animated diagrams with Formal vs. Fast Shortcut comparisons.'
+    },
+    VERBAL: {
+      titleTh: 'อ่านเร็วขึ้น 2 เท่าโดยไม่ต้องแปลไทยทีละคำ',
+      titleEn: 'Read twice as fast with Active Passage Mapping & Pre-Thinking',
+      fixTh: 'เริ่มจากโหมดอธิบายไทยช่วยจับโครงสร้าง CR/RC แล้วค่อยไต่สู่โหมดอังกฤษ 100%',
+      fixEn: 'Start with Thai-assisted CR/RC structure cues, then graduate cleanly to 100% English.'
+    },
+    DI: {
+      titleTh: 'พิชิต Data Insights ครบทั้ง 5 รูปแบบ (1/3 ของคะแนน!)',
+      titleEn: 'Master all 5 Data Insights formats (1/3 of your total score!)',
+      fixTh: 'ฝึกตารางกดเรียงได้ กราฟเลือกคำตอบ เอกสารหลายแท็บ และเครื่องคิดเลข DI เหมือนห้องสอบจริง',
+      fixEn: 'Train on sortable tables, interactive charts, MSR tabs, and the official DI calculator.'
+    },
+    PACING: {
+      titleTh: 'คุมเวลาอยู่หมัดด้วยกฎ 1 นาที & สิทธิ์แก้ 3 ข้อ/พาร์ท',
+      titleEn: 'Lock down pacing with the 1-Min Check & 3-Edit CAT Review',
+      fixTh: 'จับเวลาทุกข้อพร้อมแจ้งเตือนสีส้ม/แดง และฝึกตัดใจปักธงใน CAT Mock 6 ชุด',
+      fixEn: 'Live amber/red pacing alerts and authentic 3-edit section review across 6 CAT mocks.'
+    }
+  };
 
   const handleFinish = (signedInUser?: SignedInUser, savedState?: UserState | null) => {
     onComplete({ targetScore, languageMode, studyTrack, signedInUser, savedState });
@@ -63,7 +134,7 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({
   return (
     <div className="onboard-backdrop" role="dialog" aria-modal="true" aria-label="GMAT Focus 705+ Onboarding">
       <div className="onboard-card">
-        {/* Top Progress & Skip */}
+        {/* Top Progress Dots & Language/Skip */}
         <div className="onboard-top">
           <div className="onboard-dots" aria-label={`Step ${step + 1} of ${totalSteps}`}>
             {[0, 1, 2, 3, 4].map((idx) => (
@@ -73,22 +144,51 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({
               />
             ))}
           </div>
-          <button type="button" className="btn btn-ghost btn-sm" onClick={onSkip}>
-            {isThai ? 'ข้าม' : 'Skip'}
-          </button>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+            <button
+              type="button"
+              className="btn btn-ghost btn-sm"
+              onClick={() => setLanguageMode((m) => (m === 'EN_EXAM' ? 'TH_ASSIST' : 'EN_EXAM'))}
+            >
+              {isThai ? 'EN' : 'ไทย'}
+            </button>
+            <button type="button" className="btn btn-ghost btn-sm" onClick={onSkip}>
+              {isThai ? 'ข้าม' : 'Skip'}
+            </button>
+          </div>
         </div>
 
         {/* Animated Step Body */}
         <div key={step} className="onboard-step-anim">
+          {/* STEP 0: SPLITBILL-AI STYLE PROBLEM HOOK + REMOTION REEL */}
           {step === 0 && (
             <div className="onboard-center">
+              <div style={{ display: 'flex', alignItems: 'center', gap: 14, justifyContent: 'center' }}>
+                <StudyOwlMascot mood="hero" size={88} isThai={isThai} />
+              </div>
+
+              <span className="eyebrow">GMAT Focus 675–705+</span>
+              <h2 className="onboard-title" style={{ fontSize: 24 }}>
+                {isThai ? (
+                  <>
+                    เตรียมสอบ GMAT ไม่ควรรู้สึกเหมือน{' '}
+                    <span className="highlighter">เดาสุ่มในความมืด</span>
+                  </>
+                ) : (
+                  <>
+                    Prepping for GMAT 705+ shouldn&apos;t feel like{' '}
+                    <span className="highlighter">guessing in the dark</span>.
+                  </>
+                )}
+              </h2>
+
               <div
                 style={{
                   width: '100%',
                   borderRadius: 16,
                   overflow: 'hidden',
                   border: '1px solid var(--border-strong)',
-                  boxShadow: 'var(--shadow-md)',
+                  boxShadow: 'var(--shadow-plush)',
                   background: '#091B30'
                 }}
               >
@@ -97,221 +197,240 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({
                   inputProps={{ targetScore, isThai }}
                   durationInFrames={180}
                   compositionWidth={720}
-                  compositionHeight={405}
+                  compositionHeight={360}
                   fps={30}
                   autoPlay
                   loop
                   controls={false}
-                  style={{ width: '100%', display: 'block', aspectRatio: '16 / 9' }}
+                  style={{ width: '100%', display: 'block', aspectRatio: '2 / 1' }}
                 />
               </div>
 
-              <h2 className="onboard-title">
-                {isThai ? 'ยินดีต้อนรับสู่ GMAT Focus 705+' : 'Welcome to GMAT Focus 705+'}
-              </h2>
-              <p className="onboard-desc">
-                {isThai
-                  ? 'เลือกเป้าหมายคะแนน GMAT Focus ของคุณ เพื่อปรับระดับโจทย์และเส้นทาง 4 ขั้นตอนให้เหมาะที่สุด'
-                  : 'Pick your target GMAT Focus score so we can calibrate your adaptive drills and 4-phase roadmap.'}
-              </p>
-
-              <div className="onboard-pill-grid">
+              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 8, width: '100%' }}>
                 {[
-                  { score: 655, tag: '91st %ile' },
-                  { score: 675, tag: '95th %ile' },
-                  { score: 695, tag: '98th %ile' },
-                  { score: 705, tag: '99th %ile' },
-                  { score: 715, tag: '99th+ M7' }
-                ].map((opt) => (
-                  <button
-                    key={opt.score}
-                    type="button"
-                    className={`onboard-option-pill ${targetScore === opt.score ? 'selected' : ''}`}
-                    onClick={() => setTargetScore(opt.score)}
+                  { Icon: BookOpen, label: isThai ? 'เรียนเป็นขั้น' : 'Visual steps' },
+                  { Icon: Target, label: isThai ? 'ฝึกครบ 8 แบบ' : '8-format drills' },
+                  { Icon: Clock, label: isThai ? 'สอบ CAT จริง' : 'Real CAT pace' }
+                ].map(({ Icon, label }, i) => (
+                  <div
+                    key={label}
+                    className="shadow-plush"
+                    style={{
+                      borderRadius: 14,
+                      border: '1px solid var(--border)',
+                      background: 'var(--surface-2)',
+                      padding: '10px 8px',
+                      textAlign: 'center',
+                      animation: `itemStaggerIn 0.35s var(--ease-spring) ${i * 65}ms both`
+                    }}
                   >
-                    <strong className="mono">{opt.score}+</strong>
-                    <span>{opt.tag}</span>
-                  </button>
+                    <Icon size={17} color="var(--teal)" style={{ margin: '0 auto 4px' }} />
+                    <div style={{ fontSize: 11.5, fontWeight: 700, color: 'var(--ink-2)' }}>{label}</div>
+                  </div>
                 ))}
               </div>
+
+              <button
+                type="button"
+                className="btn btn-primary btn-sheen hover-lift"
+                style={{ width: '100%', height: 48, borderRadius: 16, fontSize: 15 }}
+                onClick={() => setStep(1)}
+              >
+                {isThai ? 'เริ่มวางแผน 60 วินาที' : 'Build My 705+ Plan'} <ArrowRight size={17} />
+              </button>
             </div>
           )}
 
+          {/* STEP 1: TARGET SCORE CHIP CHOICE (AUTO-ADVANCE LIKE SPLITBILL-AI) */}
           {step === 1 && (
             <div className="onboard-center">
-              <div className="onboard-icon-badge teal">
-                <Globe size={28} />
-              </div>
+              <StudyOwlMascot mood="peek" size={88} isThai={isThai} />
+              <span className="eyebrow">{isThai ? 'ขั้นที่ 1 / 3' : 'Step 1 of 3'}</span>
               <h2 className="onboard-title">
-                {isThai ? 'เลือกสไตล์ภาษาที่ถนัด' : 'Choose Your Bilingual Study Mode'}
+                {isThai ? 'เป้าหมายคะแนน GMAT Focus ของคุณคือเท่าไร?' : 'What is your target GMAT Focus score?'}
               </h2>
               <p className="onboard-desc">
                 {isThai
-                  ? 'สลับเปลี่ยนได้ตลอดเวลาที่แถบด้านบน — เริ่มจากคำอธิบายไทยแล้วค่อยไต่สู่ภาษาอังกฤษ 100%'
-                  : 'Switch anytime from the top bar—start with Thai conceptual clarity and transition to 100% English.'}
+                  ? 'แตะเลือกเป้าหมาย ระบบจะคำนวณเป้ารายพาร์ท QR / VR / DI ให้ทันที'
+                  : 'Tap your goal—we will calculate your exact QR / VR / DI benchmark.'}
               </p>
 
               <div className="onboard-choice-stack">
-                {([
-                  {
-                    id: 'TH_ASSIST' as LanguageMode,
-                    badge: 'TH + EN',
-                    title: 'อธิบายภาษาไทย + โจทย์อังกฤษแท้ (แนะนำสำหรับเริ่มต้น)',
-                    sub: 'ลดภาระการแปล เข้าใจสูตรลัดและกับดักที่คนไทยมักพลาดได้ไวที่สุด'
-                  },
-                  {
-                    id: 'EN_HINT' as LanguageMode,
-                    badge: 'EN + Hint',
-                    title: 'English First + On-Demand Thai Hint',
-                    sub: 'ฝึกอ่านโจทย์ภาษาอังกฤษก่อน พร้อมปุ่มกดดูคำใบ้ไทยเมื่อสะดุด'
-                  },
-                  {
-                    id: 'EN_EXAM' as LanguageMode,
-                    badge: '100% EN',
-                    title: '100% Academic English Exam Mode',
-                    sub: 'Full test-day immersion for 675–705+ Verbal & DI stamina'
-                  }
-                ]).map((m) => (
-                  <button
-                    key={m.id}
-                    type="button"
-                    className={`onboard-select-card ${languageMode === m.id ? 'selected' : ''}`}
-                    onClick={() => setLanguageMode(m.id)}
-                  >
-                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 4 }}>
-                      <span className="badge badge-teal">{m.badge}</span>
-                      {languageMode === m.id && <Check size={16} color="var(--teal)" />}
-                    </div>
-                    <strong>{m.title}</strong>
-                    <p>{m.sub}</p>
-                  </button>
-                ))}
-              </div>
-            </div>
-          )}
-
-          {step === 2 && (
-            <div className="onboard-center">
-              <div className="onboard-icon-badge coral">
-                <Zap size={28} />
-              </div>
-              <h2 className="onboard-title">
-                {isThai ? 'เลือกแผนการเตรียมสอบของคุณ' : 'Select Your Study Track'}
-              </h2>
-              <p className="onboard-desc">
-                {isThai
-                  ? 'ปรับเนื้อหาตามเวลาที่คุณมีก่อนวันสอบจริง'
-                  : 'Tailor your curriculum depth to match your test timeline.'}
-              </p>
-
-              <div className="onboard-choice-stack">
-                <button
-                  type="button"
-                  className={`onboard-select-card ${studyTrack === 'FAST_TRACK' ? 'selected' : ''}`}
-                  onClick={() => setStudyTrack('FAST_TRACK')}
-                >
-                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 4 }}>
-                    <span className="badge badge-amber">⚡ 1–2 Months • 20h Core</span>
-                    {studyTrack === 'FAST_TRACK' && <Check size={16} color="var(--teal)" />}
-                  </div>
-                  <strong>{isThai ? 'คอร์สเร่งรัดปูพื้นฐาน & ทางลัด' : 'Fast-Track Foundation (20 Hours)'}</strong>
-                  <p>
-                    {isThai
-                      ? 'เก็บเฉพาะหัวข้อออกสอบบ่อย สูตรลัด กลไกการอ่าน และเทคนิคทำไว'
-                      : 'High-yield core math, reading mechanics, formula vault & rapid shortcuts.'}
-                  </p>
-                </button>
-
-                <button
-                  type="button"
-                  className={`onboard-select-card ${studyTrack === 'DEEP_MASTERY' ? 'selected' : ''}`}
-                  onClick={() => setStudyTrack('DEEP_MASTERY')}
-                >
-                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 4 }}>
-                    <span className="badge badge-teal">🎯 3–6 Months • 15–25h/wk</span>
-                    {studyTrack === 'DEEP_MASTERY' && <Check size={16} color="var(--teal)" />}
-                  </div>
-                  <strong>{isThai ? 'แผนเจาะลึกสู่ 675–705+ (แนะนำ)' : 'Deep 675–705+ Mastery Track (Recommended)'}</strong>
-                  <p>
-                    {isThai
-                      ? 'ครบทุกบท ทุกกรณีพิเศษ พร้อมด่านผ่านบท 80/75/65% และ CAT Mocks 6 ชุด'
-                      : 'Full syllabus, mastery gates (80/75/65%), 6 adaptive CAT mocks & deep analytics.'}
-                  </p>
-                </button>
-              </div>
-            </div>
-          )}
-
-          {step === 3 && (
-            <div className="onboard-center">
-              <div className="onboard-icon-badge teal">
-                <Sparkles size={28} />
-              </div>
-              <h2 className="onboard-title">
-                {isThai ? `พร้อมลุยสู่เป้าหมาย ${targetScore}+ แล้ว!` : `Your ${targetScore}+ Toolkit is Ready!`}
-              </h2>
-              <p className="onboard-desc">
-                {isThai
-                  ? 'เครื่องมือระดับโลกทั้งหมดพร้อมใช้งานทันทีทั้งบนมือถือและคอมพิวเตอร์'
-                  : 'Everything you need for 95th–99th percentile mastery is unlocked and synced.'}
-              </p>
-
-              <div className="onboard-feature-grid">
                 {[
-                  {
-                    icon: Target,
-                    title: isThai ? 'โจทย์ครบ 8 รูปแบบ + เครื่องคิดเลข DI' : 'All 8 Formats + DI Calc',
-                    sub: isThai ? 'คลังโจทย์ปรับความยาก & สุ่มเลขไม่ซ้ำ' : 'Adaptive + dynamic Quant/DI bank'
-                  },
-                  {
-                    icon: Timer,
-                    title: isThai ? 'สอบจำลอง CAT 6 ชุด' : '6 Full CAT Mocks',
-                    sub: isThai ? 'เลือกลำดับพาร์ท + แก้ได้ 3 ข้อ/พาร์ท' : '6 section orders + 3-edit review'
-                  },
-                  {
-                    icon: Sparkles,
-                    title: isThai ? 'ติวเตอร์ Gemini AI 24 ชม.' : '24/7 Gemini Photo/PDF AI',
-                    sub: isThai ? 'ถ่ายรูปโจทย์หรือส่ง PDF เฉลยทันที' : 'Live OCR & 705+ step walkthroughs'
-                  },
-                  {
-                    icon: Headphones,
-                    title: isThai ? 'โหมดฟังสรุป & บัตรคำเสียง' : 'Commute Voice Briefings',
-                    sub: isThai ? 'ฟังสรุปไทย-อังกฤษได้ระหว่างเดินทาง' : 'Hands-free TH/EN audio study'
-                  }
-                ].map((f, idx) => {
-                  const Icon = f.icon;
+                  { score: 655, label: '655+ (91st Percentile)', sub: isThai ? 'แข็งแกร่งสำหรับ MBA ชั้นนำทั้งไทยและต่างประเทศ' : 'Strong for Top 25 MBA & International Programs' },
+                  { score: 675, label: '675+ (95th Percentile)', sub: isThai ? 'ระดับท็อป 5% — แข่งขันได้สูงใน Top 15 / INSEAD / LBS' : 'Top 5% globally — competitive for Top 15 / INSEAD / LBS' },
+                  { score: 695, label: '695+ (98th Percentile)', sub: isThai ? 'ระดับหัวกะทิ — เป้าหมายยอดนิยมสำหรับ M7 & ทุนการศึกษา' : 'Elite tier — strong M7 & merit scholarship range' },
+                  { score: 705, label: '705+ (99th Percentile)', sub: isThai ? 'ระดับท็อป 1% ของโลก (เทียบเท่า 750 ระบบเก่า)' : 'Top 1% worldwide (concordant to Classic 750+)' }
+                ].map((opt, i) => {
+                  const selected = targetScore === opt.score;
                   return (
-                    <div
-                      key={f.title}
-                      className="onboard-feature-item"
-                      style={{ animationDelay: `${idx * 75}ms` }}
+                    <button
+                      key={opt.score}
+                      type="button"
+                      className={`onboard-select-card pressable ${selected ? 'selected' : ''}`}
+                      style={{ animation: `itemStaggerIn 0.3s var(--ease-spring) ${i * 45}ms both` }}
+                      onClick={() => {
+                        setTargetScore(opt.score);
+                        window.setTimeout(() => setStep(2), 240);
+                      }}
                     >
-                      <div className="onboard-feat-ico">
-                        <Icon size={18} />
+                      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                        <strong className="mono">{opt.label}</strong>
+                        {selected && <Check size={16} color="var(--teal)" />}
                       </div>
-                      <div>
-                        <strong>{f.title}</strong>
-                        <span>{f.sub}</span>
-                      </div>
-                    </div>
+                      <p>{opt.sub}</p>
+                    </button>
                   );
                 })}
               </div>
             </div>
           )}
 
+          {/* STEP 2: BIGGEST BOTTLENECK CHIP CHOICE (AUTO-ADVANCE) */}
+          {step === 2 && (
+            <div className="onboard-center">
+              <StudyOwlMascot mood="thinking" size={88} isThai={isThai} />
+              <span className="eyebrow">{isThai ? 'ขั้นที่ 2 / 3' : 'Step 2 of 3'}</span>
+              <h2 className="onboard-title">
+                {isThai ? 'ส่วนไหนที่รู้สึกว่าท้าทายที่สุดตอนนี้?' : 'Which part slows you down the most?'}
+              </h2>
+              <p className="onboard-desc">
+                {isThai
+                  ? 'เลือก 1 ข้อที่อยากแก้ก่อน เราจะจัดลำดับบทเรียนและทางลัดให้ตรงจุด'
+                  : 'Pick the biggest bottleneck so we can tailor your opening roadmap.'}
+              </p>
+
+              <div className="onboard-choice-stack">
+                {([
+                  { id: 'QUANT' as PainPoint, Icon: Calculator, label: isThai ? 'โจทย์เลขยาก & กับดัก (Quant)' : 'Hard Quant Traps & Formulas', sub: isThai ? 'อยากได้แผนภาพจำไวและทางลัดทำเสร็จใน 60 วิ' : 'Want visual models & 60-sec shortcuts' },
+                  { id: 'VERBAL' as PainPoint, Icon: BookOpen, label: isThai ? 'อ่านบทความ & ตรรกะอังกฤษไม่ทัน (Verbal)' : 'Verbal CR Logic & Dense RC Reading', sub: isThai ? 'อยากได้คำอธิบายไทยช่วยปูโครงสร้างก่อนสอบอังกฤษล้วน' : 'Want bilingual structure cues & Negation Test mastery' },
+                  { id: 'DI' as PainPoint, Icon: BarChart3, label: isThai ? 'วิเคราะห์ข้อมูล 5 รูปแบบ (Data Insights)' : 'Data Insights (DS, MSR, Tables, Charts)', sub: isThai ? 'อยากฝึกตารางกดเรียง กราฟ และหนีกับดักข้อ C' : 'Want authentic interactive DI widgets & C-trap defense' },
+                  { id: 'PACING' as PainPoint, Icon: Clock, label: isThai ? 'บริหารเวลาไม่ทันในห้องสอบ (Pacing)' : 'Timing Pressure & Careless Mistakes', sub: isThai ? 'อยากฝึกกฎ 1 นาที สิทธิ์แก้ 3 ข้อ และ Streaks Method' : 'Want pacing alerts, 3-edit review & Streaks training' }
+                ]).map(({ id, Icon, label, sub }, i) => {
+                  const selected = pain === id;
+                  return (
+                    <button
+                      key={id}
+                      type="button"
+                      className={`onboard-select-card pressable ${selected ? 'selected' : ''}`}
+                      style={{ display: 'flex', alignItems: 'center', gap: 12, animation: `itemStaggerIn 0.3s var(--ease-spring) ${i * 45}ms both` }}
+                      onClick={() => {
+                        setPain(id);
+                        window.setTimeout(() => setStep(3), 240);
+                      }}
+                    >
+                      <div className="onboard-feat-ico">
+                        <Icon size={18} />
+                      </div>
+                      <div style={{ flex: 1 }}>
+                        <strong>{label}</strong>
+                        <p>{sub}</p>
+                      </div>
+                      {selected && <Check size={16} color="var(--teal)" />}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          )}
+
+          {/* STEP 3: "AHA!" SCORE MATH & PERSONALIZED BLUEPRINT REVEAL */}
+          {step === 3 && (
+            <div className="onboard-center">
+              <StudyOwlMascot mood="celebrate" size={92} isThai={isThai} />
+              <span className="eyebrow">{isThai ? 'แผนพิชิตคะแนนของคุณ' : 'Your Personalized Blueprint'}</span>
+              <h2 className="onboard-title">
+                {isThai ? 'สมการคะแนนที่จะพาคุณไปถึงเป้า:' : 'The exact math to hit your goal:'}
+              </h2>
+
+              <div
+                className="shadow-plush"
+                style={{
+                  width: '100%',
+                  borderRadius: 18,
+                  padding: '18px 16px',
+                  background: 'linear-gradient(145deg, var(--navy) 0%, var(--navy-2) 100%)',
+                  color: '#FFFFFF'
+                }}
+              >
+                <div className="mono tabular" style={{ fontSize: 52, fontWeight: 800, color: '#2DD4BF', lineHeight: 1 }}>
+                  {animatedTarget}+
+                </div>
+                <div style={{ fontSize: 12.5, color: '#CBD5E1', marginTop: 6, fontWeight: 600 }}>
+                  {isThai
+                    ? `ผลรวม 3 พาร์ท ≈ ${sectionSum}+ (QR ${qTarget} • VR ${vTarget} • DI ${dTarget})`
+                    : `Combined 3-Section Sum ≈ ${sectionSum}+ (QR ${qTarget} • VR ${vTarget} • DI ${dTarget})`}
+                </div>
+              </div>
+
+              <div className="shadow-plush" style={{ width: '100%', padding: '14px 16px', borderRadius: 14, background: 'var(--surface-2)', border: '1px solid var(--border)', textAlign: 'left' }}>
+                <strong style={{ display: 'block', fontSize: 14.2, color: 'var(--teal)', marginBottom: 4 }}>
+                  <Sparkles size={14} style={{ display: 'inline', verticalAlign: '-2px', marginRight: 4 }} />
+                  {isThai ? painFeedback[pain].titleTh : painFeedback[pain].titleEn}
+                </strong>
+                <p style={{ fontSize: 13.2, color: 'var(--ink-2)', lineHeight: 1.5 }}>
+                  {isThai ? painFeedback[pain].fixTh : painFeedback[pain].fixEn}
+                </p>
+              </div>
+
+              {/* Quick Language + Track Toggles */}
+              <div style={{ width: '100%', display: 'flex', justifyContent: 'space-between', gap: 8, flexWrap: 'wrap' }}>
+                <div className="seg-tabs" style={{ flex: 1 }}>
+                  {(['TH_ASSIST', 'EN_HINT', 'EN_EXAM'] as LanguageMode[]).map((m) => (
+                    <button
+                      key={m}
+                      type="button"
+                      className={`seg-tab ${languageMode === m ? 'active' : ''}`}
+                      style={{ flex: 1, padding: '6px 8px', fontSize: 12 }}
+                      onClick={() => setLanguageMode(m)}
+                    >
+                      {m === 'TH_ASSIST' ? 'TH+EN' : m === 'EN_HINT' ? 'EN+Hint' : '100% EN'}
+                    </button>
+                  ))}
+                </div>
+                <div className="seg-tabs" style={{ flex: 1 }}>
+                  <button
+                    type="button"
+                    className={`seg-tab ${studyTrack === 'FAST_TRACK' ? 'active' : ''}`}
+                    style={{ flex: 1, padding: '6px 8px', fontSize: 12 }}
+                    onClick={() => setStudyTrack('FAST_TRACK')}
+                  >
+                    ⚡ 20h Core
+                  </button>
+                  <button
+                    type="button"
+                    className={`seg-tab ${studyTrack === 'DEEP_MASTERY' ? 'active' : ''}`}
+                    style={{ flex: 1, padding: '6px 8px', fontSize: 12 }}
+                    onClick={() => setStudyTrack('DEEP_MASTERY')}
+                  >
+                    🎯 3–6 Mo
+                  </button>
+                </div>
+              </div>
+
+              <button
+                type="button"
+                className="btn btn-primary btn-sheen hover-lift"
+                style={{ width: '100%', height: 48, borderRadius: 16, fontSize: 15 }}
+                onClick={() => setStep(4)}
+              >
+                {isThai ? 'ยอดเยี่ยม! ไปบันทึกความคืบหน้า' : 'Sounds perfect — Save My Progress'} <ArrowRight size={17} />
+              </button>
+            </div>
+          )}
+
+          {/* STEP 4: GOOGLE / GMAIL CLOUD SIGN-IN */}
           {step === 4 && (
             <div className="onboard-center">
-              <div className="onboard-icon-badge teal">
-                <Check size={28} />
-              </div>
+              <StudyOwlMascot mood="hero" size={82} isThai={isThai} />
+              <span className="eyebrow">{isThai ? 'ขั้นตอนสุดท้าย' : 'Final Step'}</span>
               <h2 className="onboard-title">
                 {isThai ? 'เข้าสู่ระบบเพื่อบันทึกความคืบหน้าอัตโนมัติ' : 'Sign In to Save & Sync Your Progress'}
               </h2>
               <p className="onboard-desc">
                 {isThai
-                  ? 'ซิงค์คะแนน สมุดจดข้อผิด และผลสอบจำลองระหว่างมือถือกับคอมพิวเตอร์แบบอัตโนมัติ'
-                  : 'Keep your projected score, Error Log, and CAT Mocks synced seamlessly across phone & computer.'}
+                  ? 'ซิงค์คะแนน บทเรียน สมุดข้อผิด และผลสอบ CAT ระหว่างมือถือกับคอมพิวเตอร์ตลอดเวลา'
+                  : 'Keep your lessons, Error Log, XP, and CAT Mocks synced automatically across phone & computer.'}
               </p>
 
               <GoogleSignInPanel
@@ -323,29 +442,23 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({
           )}
         </div>
 
-        {/* Footer Nav Buttons */}
-        <div className="onboard-footer">
-          {step > 0 ? (
-            <button type="button" className="btn btn-secondary" onClick={() => setStep((s) => s - 1)}>
-              <ArrowLeft size={16} /> {isThai ? 'ย้อนกลับ' : 'Back'}
+        {/* Footer Back Button (steps 1-4) */}
+        {step > 0 && (
+          <div className="onboard-footer">
+            <button type="button" className="btn btn-secondary btn-sm" onClick={() => setStep((s) => s - 1)}>
+              <ArrowLeft size={15} /> {isThai ? 'ย้อนกลับ' : 'Back'}
             </button>
-          ) : (
-            <div />
-          )}
-
-          {step < totalSteps - 1 ? (
-            <button type="button" className="btn btn-primary" onClick={() => setStep((s) => s + 1)}>
-              {step === 3
-                ? isThai ? 'ถัดไป: บันทึกความคืบหน้า' : 'Next: Save Progress'
-                : isThai ? 'ถัดไป' : 'Next'}{' '}
-              <ArrowRight size={16} />
-            </button>
-          ) : (
-            <button type="button" className="btn btn-ghost btn-sm" onClick={() => handleFinish()}>
-              {isThai ? 'เริ่มใช้งานแบบไม่ล็อกอิน →' : 'Start as Guest →'}
-            </button>
-          )}
-        </div>
+            {step === 4 ? (
+              <button type="button" className="btn btn-ghost btn-sm" onClick={() => handleFinish()}>
+                {isThai ? 'เริ่มใช้งานแบบไม่ล็อกอิน →' : 'Start as Guest →'}
+              </button>
+            ) : (
+              <span style={{ fontSize: 12, color: 'var(--muted)', fontWeight: 600 }}>
+                {step + 1} / {totalSteps}
+              </span>
+            )}
+          </div>
+        )}
       </div>
     </div>
   );
