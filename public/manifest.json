@@ -1,0 +1,18 @@
+{
+  "name": "GMAT Focus 705+ Prep",
+  "short_name": "GMAT 705+",
+  "description": "Mobile-first hybrid GMAT Focus Edition prep targeting 675-705+ with Thai/English support, CAT mocks, AI Tutor, and ElevenLabs voice.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B1F3A",
+  "theme_color": "#0B1F3A",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
