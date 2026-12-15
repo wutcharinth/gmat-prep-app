@@ -31,6 +31,7 @@ import { ExamGuide } from '../components/ExamGuide';
 import { LessonVisual } from '../components/LessonVisual';
 import { DeepDiveVisual } from '../components/DeepDiveVisual';
 import { AudioOverviewStudio } from '../components/AudioOverviewStudio';
+import { AudioHubView } from '../components/AudioHubView';
 import { TrickAnimator } from '../components/TrickAnimator';
 import { TipsPlaybook } from '../components/TipsPlaybook';
 import { StudyOwlMascot } from '../components/StudyOwlMascot';
@@ -49,7 +50,7 @@ interface LearnViewProps {
   languageMode: LanguageMode;
   studyTrack: StudyTrack;
   completedLessons: string[];
-  initialTab?: 'LESSONS' | 'GUIDE' | 'TIPS';
+  initialTab?: 'LESSONS' | 'AUDIO' | 'GUIDE' | 'TIPS';
   onToggleLessonComplete: (lessonId: string) => void;
   onPracticeSubtopic: (section: SectionId, subtopicId: string) => void;
   onOpenMocks?: () => void;
@@ -64,7 +65,7 @@ export const LearnView: React.FC<LearnViewProps> = ({
   onPracticeSubtopic,
   onOpenMocks
 }) => {
-  const [learnTab, setLearnTab] = useState<'LESSONS' | 'TIPS' | 'GUIDE'>(initialTab);
+  const [learnTab, setLearnTab] = useState<'LESSONS' | 'AUDIO' | 'TIPS' | 'GUIDE'>(initialTab);
   const [sectionFilter, setSectionFilter] = useState<'ALL' | SectionId>('ALL');
   const [selectedId, setSelectedId] = useState<string>(CURRICULUM_LESSONS[0].id);
   const [commuteMode, setCommuteMode] = useState(false);
@@ -135,14 +136,16 @@ export const LearnView: React.FC<LearnViewProps> = ({
         <div>
           <span className="eyebrow">{isThai ? 'ขั้นที่ 1 • เรียนรู้ให้เข้าใจแก่น' : 'Stage 1 • Master Concepts Visually'}</span>
           <h1 className="page-title" style={{ marginTop: 2 }}>
-            {isThai ? 'บทเรียนแบบภาพทีละขั้น & เทคนิค 705+' : 'Step-by-Step Visual Lessons & 705+ Tricks'}
+            {isThai ? 'บทเรียนแบบภาพทีละขั้น & พอดแคสต์ 705+' : 'Visual Lessons & 705+ Audio Studio'}
           </h1>
           <p className="page-sub">
-            {learnTab === 'GUIDE'
-              ? isThai ? 'เข้าใจโครงสร้างข้อสอบ GMAT ล่าสุด (Focus Edition) ตั้งแต่ต้นจนจบในหน้าเดียว' : 'End-to-end overview of the latest GMAT Focus Edition format, timing, scoring & rules.'
-              : learnTab === 'TIPS'
-                ? isThai ? 'รวมสุดยอดกลยุทธ์บริหารเวลา กฎ 255+ และเทคนิคที่ผู้สอบได้ 705+ ใช้จริง' : 'Proven 705+ strategies: 255+ rule, Streaks Method, 1-min pacing & 3-edit tactics.'
-                : isThai ? 'เรียนทีละก้าวพร้อมแผนภาพเคลื่อนไหว ตัวอย่างเปรียบเทียบทางลัด และทดสอบความเข้าใจทันที' : 'Interactive step-by-step explanations with animated diagrams, worked shortcuts & instant checks.'}
+            {learnTab === 'AUDIO'
+              ? isThai ? 'ฟังพอดแคสต์ 2 พิธีกรครบทั้ง 10 บททันทีในแอป หรือนำเข้าไฟล์เสียง NotebookLM มาเก็บข้ามเครื่อง' : 'Stream all 10 2-host podcast episodes right inside the app, or import your NotebookLM audio files.'
+              : learnTab === 'GUIDE'
+                ? isThai ? 'เข้าใจโครงสร้างข้อสอบ GMAT ล่าสุด (Focus Edition) ตั้งแต่ต้นจนจบในหน้าเดียว' : 'End-to-end overview of the latest GMAT Focus Edition format, timing, scoring & rules.'
+                : learnTab === 'TIPS'
+                  ? isThai ? 'รวมสุดยอดกลยุทธ์บริหารเวลา กฎ 255+ และเทคนิคที่ผู้สอบได้ 705+ ใช้จริง' : 'Proven 705+ strategies: 255+ rule, Streaks Method, 1-min pacing & 3-edit tactics.'
+                  : isThai ? 'เรียนทีละก้าวพร้อมแผนภาพเคลื่อนไหว ตัวอย่างเปรียบเทียบทางลัด และพอดแคสต์เสียงในตัว' : 'Interactive step-by-step explanations with animated diagrams, worked shortcuts & built-in podcasts.'}
           </p>
         </div>
 
@@ -151,6 +154,10 @@ export const LearnView: React.FC<LearnViewProps> = ({
             <button type="button" className={`seg-tab ${learnTab === 'LESSONS' ? 'active' : ''}`} onClick={() => setLearnTab('LESSONS')}>
               <BookOpen size={14} style={{ marginRight: 5, verticalAlign: '-2px' }} />
               {isThai ? 'บทเรียนทีละขั้น' : 'Visual Lessons'}
+            </button>
+            <button type="button" className={`seg-tab ${learnTab === 'AUDIO' ? 'active' : ''}`} onClick={() => setLearnTab('AUDIO')}>
+              <Radio size={14} style={{ marginRight: 5, verticalAlign: '-2px' }} />
+              {isThai ? 'พอดแคสต์เสียง' : 'Audio Hub'}
             </button>
             <button type="button" className={`seg-tab ${learnTab === 'TIPS' ? 'active' : ''}`} onClick={() => setLearnTab('TIPS')}>
               <Zap size={14} style={{ marginRight: 5, verticalAlign: '-2px' }} />
@@ -175,7 +182,16 @@ export const LearnView: React.FC<LearnViewProps> = ({
         </div>
       </div>
 
-      {learnTab === 'GUIDE' ? (
+      {learnTab === 'AUDIO' ? (
+        <AudioHubView
+          languageMode={languageMode}
+          onSelectLesson={(lessonId) => {
+            setSelectedId(lessonId);
+            setLessonStep(0);
+            setLearnTab('LESSONS');
+          }}
+        />
+      ) : learnTab === 'GUIDE' ? (
         <ExamGuide
           languageMode={languageMode}
           onStartPractice={() => onPracticeSubtopic('QR', 'qr-number-properties')}

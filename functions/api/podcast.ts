@@ -263,10 +263,10 @@ Rules:
     generatedAt: Date.now()
   });
 
-  // Cache full episodes in Cloudflare KV for 7 days for instant replay
+  // Cache full episodes in Cloudflare KV for 90 days for instant replay across devices
   if (!followUp && audioBase64 && env.GMAT_SYNC) {
     try {
-      await env.GMAT_SYNC.put(cacheKey, responsePayload, { expirationTtl: 60 * 60 * 24 * 7 });
+      await env.GMAT_SYNC.put(cacheKey, responsePayload, { expirationTtl: 60 * 60 * 24 * 90 });
     } catch {
       // Non-fatal cache miss
     }
