@@ -145,8 +145,7 @@ PY
 
 get_artifact_status() {
   local target_id="$1"
-  nlm studio status "$NB_ID" --json 2>/dev/null | python3 - "$target_id" << 'PY'
-import json, sys
+  nlm studio status "$NB_ID" --json 2>/dev/null | python3 -c 'import json, sys
 tid = sys.argv[1]
 try:
     raw = json.loads(sys.stdin.read() or "[]")
@@ -157,9 +156,7 @@ try:
             print(str(a.get("status", "")).lower())
             sys.exit(0)
 except Exception:
-    pass
-print("")
-PY
+    pass' "$target_id"
 }
 
 file_sha256() {

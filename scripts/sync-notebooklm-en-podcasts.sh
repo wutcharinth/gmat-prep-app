@@ -69,29 +69,26 @@ already_uploaded() {
 
 echo ""
 echo "=== 2. Mapping All 10 Lesson Sources Inside Notebook $NB_ID ==="
-SOURCES_JSON="$(nlm source list "$NB_ID" --json 2>/dev/null || echo '[]')"
+SOURCES_FILE="$OUT_DIR/.sources.json"
+nlm source list "$NB_ID" --json 2>/dev/null > "$SOURCES_FILE" || echo '[]' > "$SOURCES_FILE"
 
 find_source_id() {
   local lesson_id="$1"
   local prefix="$2"
-  python3 - "$lesson_id" "$prefix" << 'PY' <<< "$SOURCES_JSON"
-import json, sys
-lid, prefix = sys.argv[1].lower(), sys.argv[2].lower()
+  python3 -c 'import json, sys
+lid, prefix, fpath = sys.argv[1].lower(), sys.argv[2].lower(), sys.argv[3]
 try:
-    raw = json.loads(sys.stdin.read() or "[]")
+    with open(fpath, "r", encoding="utf-8") as f:
+        raw = json.load(f)
     items = raw if isinstance(raw, list) else raw.get("sources", [])
     for s in items:
         title = str(s.get("title") or "").lower()
         sid = str(s.get("id") or s.get("source_id") or "")
-        if not sid:
-            continue
-        if lid in title or title.startswith(prefix):
+        if sid and (lid in title or title.startswith(prefix)):
             print(sid)
             sys.exit(0)
 except Exception:
-    pass
-print("")
-PY
+    pass' "$lesson_id" "$prefix" "$SOURCES_FILE"
 }
 
 list_studio_ids() {
@@ -153,8 +150,7 @@ PY
 
 get_artifact_status() {
   local target_id="$1"
-  nlm studio status "$NB_ID" --json 2>/dev/null | python3 - "$target_id" << 'PY'
-import json, sys
+  nlm studio status "$NB_ID" --json 2>/dev/null | python3 -c 'import json, sys
 tid = sys.argv[1]
 try:
     raw = json.loads(sys.stdin.read() or "[]")
@@ -165,9 +161,7 @@ try:
             print(str(a.get("status", "")).lower())
             sys.exit(0)
 except Exception:
-    pass
-print("")
-PY
+    pass' "$target_id"
 }
 
 file_sha256() {
