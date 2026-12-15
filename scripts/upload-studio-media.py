@@ -6,6 +6,7 @@ Uses only Python 3 standard library — works out-of-the-box on macOS & Linux.
 import json
 import math
 import os
+import subprocess
 import sys
 import urllib.parse
 import urllib.request
@@ -14,9 +15,39 @@ APP_URL = os.environ.get("GMAT_APP_URL", "https://gmat-prep-app-6af.pages.dev")
 CHUNK_SIZE = 8 * 1024 * 1024  # 8 MB chunks (well under Cloudflare KV 25 MiB limit)
 
 
+def post_bytes(url: str, data: bytes, content_type: str, timeout: int = 180) -> dict:
+    try:
+        req = urllib.request.Request(
+            url,
+            data=data,
+            headers={"Content-Type": content_type, "User-Agent": "Mozilla/5.0"},
+            method="POST"
+        )
+        raw = urllib.request.urlopen(req, timeout=timeout).read().decode("utf-8", errors="replace")
+        return json.loads(raw)
+    except Exception:
+        # Fallback to system curl (handles macOS Keychain TLS certs reliably + retries)
+        proc = subprocess.run(
+            [
+                "curl", "-fsS", "--retry", "3", "--retry-delay", "2",
+                "--max-time", str(timeout),
+                "-X", "POST",
+                "-H", "Content-Type: " + content_type,
+                "-H", "User-Agent: Mozilla/5.0",
+                "--data-binary", "@-",
+                url
+            ],
+            input=data,
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
+            check=True
+        )
+        return json.loads(proc.stdout.decode("utf-8", errors="replace"))
+
+
 def upload_file(artifact_type: str, key: str, title: str, file_path: str):
     if not os.path.isfile(file_path):
-        raise FileNotFoundError(f"File not found: {file_path}")
+        raise FileNotFoundError("File not found: " + file_path)
     size = os.path.getsize(file_path)
     filename = os.path.basename(file_path)
 
@@ -43,18 +74,12 @@ def upload_file(artifact_type: str, key: str, title: str, file_path: str):
         with open(file_path, "rb") as f:
             data = f.read()
         qs = urllib.parse.urlencode(q_base)
-        req = urllib.request.Request(
-            f"{APP_URL}/api/studio-media?{qs}",
-            data=data,
-            headers={"Content-Type": ct, "User-Agent": "Mozilla/5.0"},
-            method="POST"
-        )
-        res = json.loads(urllib.request.urlopen(req, timeout=120).read().decode())
-        print(f"  -> Uploaded {artifact_type}:{key} ({size / 1048576:.1f} MB) ok={res.get('ok')}", flush=True)
+        res = post_bytes(APP_URL + "/api/studio-media?" + qs, data, ct, timeout=120)
+        print("  -> Uploaded %s:%s (%.1f MB) ok=%s" % (artifact_type, key, size / 1048576.0, res.get("ok")), flush=True)
         return
 
     total_chunks = math.ceil(size / CHUNK_SIZE)
-    print(f"  -> Chunked upload {artifact_type}:{key} ({size / 1048576:.1f} MB in {total_chunks} chunks)...", flush=True)
+    print("  -> Chunked upload %s:%s (%.1f MB in %d chunks)..." % (artifact_type, key, size / 1048576.0, total_chunks), flush=True)
     with open(file_path, "rb") as f:
         for idx in range(total_chunks):
             chunk = f.read(CHUNK_SIZE)
@@ -66,14 +91,8 @@ def upload_file(artifact_type: str, key: str, title: str, file_path: str):
                 "chunkSize": str(CHUNK_SIZE)
             })
             qs = urllib.parse.urlencode(q)
-            req = urllib.request.Request(
-                f"{APP_URL}/api/studio-media?{qs}",
-                data=chunk,
-                headers={"Content-Type": ct, "User-Agent": "Mozilla/5.0"},
-                method="POST"
-            )
-            res = json.loads(urllib.request.urlopen(req, timeout=180).read().decode())
-            print(f"     chunk {idx + 1}/{total_chunks} ok={res.get('ok')} finalized={res.get('finalized')}", flush=True)
+            res = post_bytes(APP_URL + "/api/studio-media?" + qs, chunk, ct, timeout=180)
+            print("     chunk %d/%d ok=%s finalized=%s" % (idx + 1, total_chunks, res.get("ok"), res.get("finalized")), flush=True)
 
 
 if __name__ == "__main__":
