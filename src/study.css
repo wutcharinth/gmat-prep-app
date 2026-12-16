@@ -61,7 +61,17 @@ button svg {flex-shrink:0}
 .app-shell.sidebar-collapsed .brand {padding:0}
 .sidebar-collapsed :is(.brand span,.nav-btn span,.level-card) {display:none}
 .sidebar-collapsed .nav-caption {font-size:0;border-bottom:1px solid var(--border);margin:10px}
-.topbar {background:var(--surface);padding-inline:clamp(20px,3.2vw,50px)}
+/* The installed iOS app draws under the status bar. Keep the sticky header
+   background edge-to-edge, but reserve that inset before its controls. */
+.topbar {
+  --topbar-row-height:var(--header-h);
+  --topbar-safe-top:env(safe-area-inset-top, 0px);
+  background:var(--surface);
+  height:calc(var(--topbar-row-height) + var(--topbar-safe-top));
+  flex-shrink:0;
+  padding-top:var(--topbar-safe-top);
+  padding-inline:clamp(20px,3.2vw,50px);
+}
 .topbar-left {gap:18px}
 .topbar-left strong {font-size:18px;font-weight:750;letter-spacing:-.45px}
 .topbar-controls {gap:14px;flex-wrap:nowrap}
@@ -189,7 +199,7 @@ html[lang=th] :is(h1,h2,h3,.panel-title h2,.trail-detail strong,.practice-jump s
   .mobile-brand {display:flex;font-size:17px;gap:6px}
   .mobile-brand img {width:33px;height:33px}
   .mobile-brand span {display:block}
-  .topbar {padding:0 14px;height:61px;gap:4px}
+  .topbar {--topbar-row-height:61px;padding-inline:14px;gap:4px}
   .topbar-controls {gap:3px}
   .profile-control,.theme-control {padding:0;width:35px;border:0}
   .language-control {font-size:12px;gap:5px}

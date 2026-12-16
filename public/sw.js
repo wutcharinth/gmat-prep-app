@@ -1,4 +1,4 @@
-const CACHE_NAME = 'gmat-705-v2';
+const CACHE_NAME = 'gmat-705-v3';
 const ASSETS = ['/', '/index.html', '/manifest.json', '/focus-owl.svg', '/summit.svg', '/trail-owl.svg'];
 
 self.addEventListener('install', (event) => {
