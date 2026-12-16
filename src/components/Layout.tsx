@@ -51,7 +51,7 @@ export function Layout({
   const th = languageMode === 'TH_ASSIST';
   const label = (item: Item) => th ? item.th : item.en;
   const current = [...main, ...resources].find(item => item.id === destination) ?? main[0];
-  const logo = <><img width="39" height="39" src="/focus-owl.svg" alt="" /><span>GMAT <b>Focus</b></span></>;
+  const logo = <><img width="39" height="39" src="/focus-owl.svg" alt="" /><span>Elo<b>Focus</b></span></>;
   const mobileItems = [...main.slice(0, 3), resources[0], ...main.slice(3)];
   const mobileDestination = destination === 'audio' ? 'audio' : activeTab;
   const link = (item: Item, mobile = false) => {
@@ -69,7 +69,7 @@ export function Layout({
   return (
     <div className={`app-shell ${collapsed ? 'sidebar-collapsed' : ''} ${currentEpisode ? 'has-mini-player' : ''}`}>
       <aside className="sidebar">
-        <button className="brand" aria-label="GMAT Focus" onClick={() => onNavigate('home')}>{logo}</button>
+        <button className="brand" aria-label="EloFocus" onClick={() => onNavigate('home')}>{logo}</button>
         <nav className="nav-list" aria-label="Main">
           <div className="nav-caption">{th ? 'เมนูหลัก' : 'Study'}</div>
           {main.map(item => link(item))}
@@ -91,7 +91,7 @@ export function Layout({
       <div className="main-area">
         <header className="topbar">
           <div className="topbar-left">
-            <button className="mobile-brand" aria-label="GMAT Focus" onClick={() => onNavigate('home')}>{logo}</button>
+            <button className="mobile-brand" aria-label="EloFocus" onClick={() => onNavigate('home')}>{logo}</button>
             <button className="rail-toggle" id="btn-toggle-sidebar" aria-label={collapsed ? 'Expand sidebar' : 'Collapse sidebar'} onClick={() => setCollapsed(!collapsed)}><PanelLeft size={20}/></button>
             <strong>{label(current)}</strong>
           </div>

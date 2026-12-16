@@ -133,7 +133,7 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({
   };
 
   return (
-    <div className="onboard-backdrop" role="dialog" aria-modal="true" aria-label="GMAT Focus 705+ Onboarding">
+    <div className="onboard-backdrop" role="dialog" aria-modal="true" aria-label="EloFocus onboarding">
       <div className="onboard-card">
         {/* Top Progress Dots & Language/Skip */}
         <div className="onboard-top">
