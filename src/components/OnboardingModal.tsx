@@ -133,7 +133,7 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({
   };
 
   return (
-    <div className="onboard-backdrop" role="dialog" aria-modal="true" aria-label="GMAT Focus 705+ Onboarding">
+    <div className="onboard-backdrop" role="dialog" aria-modal="true" aria-label="EloFocus · GMAT 705+ Onboarding">
       <div className="onboard-card">
         {/* Top Progress Dots & Language/Skip */}
         <div className="onboard-top">
@@ -168,7 +168,7 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({
                 <StudyOwlMascot mood="hero" size={88} isThai={isThai} />
               </div>
 
-              <span className="eyebrow">GMAT Focus 705+</span>
+              <span className="eyebrow">EloFocus · GMAT 705+</span>
               <h2 className="onboard-title" style={{ fontSize: 24 }}>
                 {isThai ? (
                   <>

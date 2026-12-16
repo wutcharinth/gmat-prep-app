@@ -1,0 +1,62 @@
+.elo-intro,.elo-actions,.elo-actions button,.elo-shortcuts button,.thread-actions,.thread-actions button,.thread-meta,.board-filter,.board-filter label,.board-tabs {
+  display:flex;align-items:center;gap:8px;flex-wrap:wrap
+}
+.elo-intro {justify-content:space-between;gap:14px}
+.elo-intro h2,.board h1 {font-weight:800;font-size:clamp(26px,3vw,36px);letter-spacing:-.045em;line-height:1.2;overflow-wrap:anywhere}
+.elo-intro h2 span {color:var(--teal)}
+.elo-intro em {display:block;color:var(--teal-ink);font-size:17px;font-weight:650;margin:4px 0 2px}
+.elo-intro p,.board header p,.board small,.thread-meta {font-size:14px;color:var(--ink-2)}
+.elo-actions button,.thread-actions button,.board-tabs button,.thread-meta button {
+  background:var(--surface);color:var(--ink-2);border:1px solid var(--border);padding:9px 13px;
+  border-radius:12px;font-size:13px;font-weight:700;min-height:40px;justify-content:center
+}
+.elo-actions button:first-child,.thread-meta button {color:var(--teal-ink)}
+.elo-shortcuts {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.elo-shortcuts button {background:var(--surface);border-radius:17px;border:1px solid var(--border);padding:17px;gap:14px;text-align:left;flex-wrap:nowrap;color:var(--ink)}
+.elo-shortcuts button span+span {display:grid;gap:3px;flex:1}
+.elo-shortcuts strong {font-size:16px}
+.elo-shortcuts small,.review-preview {font-size:14px;color:var(--ink-2)}
+.elo-actions button:hover,.elo-shortcuts button:hover,.thread-actions button:hover,.board-tabs button:hover {border-color:var(--teal);color:var(--teal-ink)}
+.retention {font-size:15px;margin:18px 0 6px}
+.board {display:grid;gap:18px;max-width:840px;margin:auto;grid-template-columns:minmax(0,1fr)}
+.board header p {margin-top:7px}
+.board .study-panel,.board form {display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
+.board :is(select,textarea,input) {background:var(--surface);color:var(--ink);border-radius:12px;border:1px solid var(--border);padding:12px;font:inherit;font-size:16px;max-width:100%;min-width:0}
+.board textarea {min-height:90px;resize:vertical}
+.board :is(.btn,small) {justify-self:start}
+.board-filter,.board-filter label {flex-wrap:nowrap}
+.board-filter label {background:var(--surface);border:1px solid var(--border);border-radius:12px;flex:1;padding-left:12px;min-width:0}
+.board-filter input {flex:1;border:0}
+.board-filter select {max-width:42%}
+.board-tabs button {flex:1}
+.board [aria-pressed=true],.board [aria-expanded=true] {background:var(--teal-soft);color:var(--teal-ink);border-color:var(--teal)}
+.thread-entry {overflow-wrap:anywhere}
+.thread-entry+.thread-entry {padding:16px 0 0 18px;border-left:3px solid var(--teal-soft)}
+.thread-entry p {white-space:pre-wrap;line-height:1.65;font-size:16px;margin:12px 0}
+.thread-meta strong {color:var(--teal-ink)}
+.thread-meta button {text-align:left;min-height:32px}
+.thread-actions button {padding:7px 11px;gap:5px}
+.review-preview,.review-full {white-space:pre-line;overflow-wrap:anywhere;line-height:1.6}
+.review-preview {display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+@media (max-width:700px) {
+  .elo-shortcuts {grid-template-columns:minmax(0,1fr);gap:10px}
+  .elo-shortcuts button {padding:13px}
+  .elo-intro {gap:10px}
+  .elo-intro em {font-size:16px}
+  .elo-intro p {font-size:13px}
+  .elo-actions button {padding:8px 10px;font-size:12px;gap:5px}
+  .board-tabs button {padding:8px}
+  .thread-actions {gap:5px}
+  .review-switch button {flex:auto;min-height:44px}
+}
+@media (max-width:768px) {
+  .elo-intro .elo-guest {display:none}
+  .elo-intro em {font-size:clamp(17px,5vw,22px);margin-top:0}
+  .language-control {white-space:nowrap}
+  .review-switch {display:grid;grid-template-columns:1.32fr 1fr 1fr}
+  .review-switch button {height:100%;font-size:12px;line-height:1.35}
+}
+@media (max-width:360px) {
+  .review-switch button {flex-direction:column}
+  .language-control>svg:first-child {display:none}
+}

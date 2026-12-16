@@ -25,6 +25,7 @@ export function MissionHeader({ state, today, xp, onMission, onOpenPlan, onStart
   const week = weekProgress(state, today);
   const active = state.mission;
   const recall = active?.recall ?? !!due.length;
+  const weekly = active ? active.weeklyCheck : due[0]?.weeklyCheck;
   const done = !active && !recall && (!!completed || !next);
   const section = active?.section ?? due[0]?.section ?? (done ? state.missionHistory?.[0]?.section : next?.section) ?? 'QR';
   const skill = skills[section];
@@ -39,10 +40,10 @@ export function MissionHeader({ state, today, xp, onMission, onOpenPlan, onStart
     <section className="summit daily">
       <div className="mountains" aria-hidden="true"><img src="/trail-owl.svg" alt="" /></div>
       <div className="summit-copy">
-        <div className="mission-kicker"><Crosshair size={16}/>{done ? t('Mission complete','ภารกิจสำเร็จ') : recall ? t('Review due', 'ถึงเวลาทบทวน') : t('Daily mission','ภารกิจวันนี้')} · {section}</div>
+        <div className="mission-kicker"><Crosshair size={16}/>{done ? t('Mission complete','ภารกิจสำเร็จ') : weekly ? t('7-day check', 'ทบทวนครบ 7 วัน') : recall ? t('Review due', 'ถึงเวลาทบทวน') : t('Elo’s daily mission','ภารกิจวันนี้กับเอโล')} · {section}</div>
         <h1>{done ? t('Great work today!', 'วันนี้ทำได้ดีมาก!') : recall ? skill.name[lang] : skill.title[lang]}</h1>
         <p>{done ? t('Your progress is saved. Review your answers or continue with a lesson.', 'บันทึกผลแล้ว ทบทวนคำตอบหรือเรียนบทต่อไปได้เลย') :
-          recall ? t('One fresh problem. Solve it without a hint to earn a skill badge.', 'ทำโจทย์ใหม่หนึ่งข้อด้วยตัวเองเพื่อรับเหรียญทักษะ') : progress || why}</p>
+          weekly ? t('Can you still solve it a week later? Try a new problem without hints.', 'ผ่านไปหนึ่งสัปดาห์ ลองทำโจทย์ใหม่โดยไม่ใช้คำใบ้') : recall ? t('One fresh problem. Solve it without a hint to earn a skill badge.', 'ทำโจทย์ใหม่หนึ่งข้อด้วยตัวเองเพื่อรับเหรียญทักษะ') : progress || why}</p>
         {!done && !active && !recall && <div className="mission-times" role="group" aria-label={t('Time available', 'เวลาที่มี')}>
           {([5,10,20] as const).map(n => <button key={n} aria-pressed={minutes === n} onClick={() => setMinutes(n)}>{n} {t('min','นาที')}</button>)}
         </div>}
@@ -109,7 +110,7 @@ export function MissionView({ state, today, xp, onMission, onExit }: Props & { o
     return <div className="study-panel mission-card mission-result">
       <img src={won ? '/trail-medal.svg' : '/trail-owl.svg'} alt="" width="118"/>
       <div className="mission-kicker">{skills[result.section].name[lang]}</div>
-      <h1>{won ? t('Skill badge earned!', 'ได้รับเหรียญทักษะ!') : result.recall ? t('Keep practicing', 'ฝึกต่ออีกนิด') : t('Mission complete!', 'ภารกิจสำเร็จ!')}</h1>
+      <h1>{won && result.weeklyCheck ? t('Skill retained!', 'ยังจำวิธีทำได้!') : won ? t('Skill badge earned!', 'ได้รับเหรียญทักษะ!') : result.recall ? t('Keep practicing', 'ฝึกต่ออีกนิด') : t('Mission complete!', 'ภารกิจสำเร็จ!')}</h1>
       <p>{result.correct} / {result.count} {t('correct', 'ข้อถูก')} · +{result.xp} XP · {xp} XP {t('total', 'รวม')}</p>
       <div className="mission-note">
         <strong>{week.count >= week.goal ? t('Weekly goal reached!', 'ถึงเป้ารายสัปดาห์แล้ว!') : t(`${week.count} of ${week.goal} study days`, `เรียนแล้ว ${week.count} จาก ${week.goal} วัน`)}</strong>

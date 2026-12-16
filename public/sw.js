@@ -1,5 +1,5 @@
-const CACHE_NAME = 'gmat-705-v4';
-const ASSETS = ['/', '/index.html', '/manifest.json', '/focus-owl.svg', '/summit.svg', '/trail-owl.svg', '/trail-medal.svg'];
+const CACHE_NAME = 'elofocus-v6';
+const ASSETS = ['/', '/index.html', '/manifest.json', '/focus-owl.svg', '/elofocus-owl-180.png', '/elofocus-owl-192.png', '/elofocus-owl-512.png', '/summit.svg', '/trail-owl.svg', '/trail-medal.svg'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(

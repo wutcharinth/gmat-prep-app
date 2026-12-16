@@ -1,0 +1,112 @@
+{
+  "di-data-sufficiency": {
+    "uploadedAt": 1797334640026,
+    "durationSeconds": 1552,
+    "sizeBytes": 18916305
+  },
+  "di-data-sufficiency-en": {
+    "uploadedAt": 1797410723528,
+    "durationSeconds": 2082,
+    "sizeBytes": 19640365
+  },
+  "di-msr-ta-gi-tpa": {
+    "uploadedAt": 1797335119955,
+    "durationSeconds": 1394,
+    "sizeBytes": 17002695
+  },
+  "di-msr-ta-gi-tpa-en": {
+    "uploadedAt": 1797410584104,
+    "durationSeconds": 3254,
+    "sizeBytes": 21277053
+  },
+  "master-overview": {
+    "uploadedAt": 1797330114171,
+    "durationSeconds": 1443,
+    "sizeBytes": 17595513
+  },
+  "master-overview-en": {
+    "uploadedAt": 1797409791985,
+    "durationSeconds": 3929,
+    "sizeBytes": 21737248
+  },
+  "qr-algebra-inequalities": {
+    "uploadedAt": 1797332071500,
+    "durationSeconds": 1302,
+    "sizeBytes": 15873403
+  },
+  "qr-algebra-inequalities-en": {
+    "uploadedAt": 1797410628502,
+    "durationSeconds": 2421,
+    "sizeBytes": 17738245
+  },
+  "qr-combinatorics-prob": {
+    "uploadedAt": 1797332515341,
+    "durationSeconds": 1075,
+    "sizeBytes": 13117457
+  },
+  "qr-combinatorics-prob-en": {
+    "uploadedAt": 1797389250842,
+    "durationSeconds": 2428,
+    "sizeBytes": 20329361
+  },
+  "qr-number-properties": {
+    "uploadedAt": 1797330640239,
+    "durationSeconds": 1336,
+    "sizeBytes": 16286459
+  },
+  "qr-number-properties-en": {
+    "uploadedAt": 1797410635929,
+    "durationSeconds": 3228,
+    "sizeBytes": 21104951
+  },
+  "qr-rates-work": {
+    "uploadedAt": 1797331566397,
+    "durationSeconds": 1110,
+    "sizeBytes": 13535939
+  },
+  "qr-rates-work-en": {
+    "uploadedAt": 1797387900894,
+    "durationSeconds": 2829,
+    "sizeBytes": 23680363
+  },
+  "qr-ratios-percents": {
+    "uploadedAt": 1797331151567,
+    "durationSeconds": 1306,
+    "sizeBytes": 15931224
+  },
+  "qr-ratios-percents-en": {
+    "uploadedAt": 1797410579609,
+    "durationSeconds": 2896,
+    "sizeBytes": 21207277
+  },
+  "vr-cr-core": {
+    "uploadedAt": 1797333012651,
+    "durationSeconds": 1461,
+    "sizeBytes": 17815319
+  },
+  "vr-cr-core-en": {
+    "uploadedAt": 1797389836354,
+    "durationSeconds": 1942,
+    "sizeBytes": 16276472
+  },
+  "vr-cr-weaken-strengthen": {
+    "uploadedAt": 1797333458543,
+    "durationSeconds": 1165,
+    "sizeBytes": 14208886
+  },
+  "vr-cr-weaken-strengthen-en": {
+    "uploadedAt": 1797390524643,
+    "durationSeconds": 2717,
+    "sizeBytes": 22725831
+  },
+  "vr-rc-mechanics": {
+    "uploadedAt": 1797333940562,
+    "durationSeconds": 1381,
+    "sizeBytes": 16834949
+  },
+  "vr-rc-mechanics-en": {
+    "uploadedAt": 1797391202349,
+    "durationSeconds": 2656,
+    "sizeBytes": 22235099
+  }
+}

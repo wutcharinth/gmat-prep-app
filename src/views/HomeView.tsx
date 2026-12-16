@@ -1,7 +1,7 @@
 import { useState, type RefObject } from 'react';
 import {
   ArrowRight, BookOpen, Brain, ChartColumn, Check, Award, ChevronRight,
-  Clock3, Compass, Flag, Headphones, ListChecks, Pencil, Radical, Target, Timer, Trophy, X, Zap
+  MessagesSquare, Shuffle, Clock3, Compass, Flag, Headphones, ListChecks, Pencil, Radical, Target, Timer, Trophy, X, Zap
 } from 'lucide-react';
 import type { SectionId, StudyTrack, UserState } from '../types/gmat';
 import type { Destination } from '../components/Layout';
@@ -9,7 +9,8 @@ import type { SignedInUser } from '../components/GoogleSignInPanel';
 import { StudyOwlMascot } from '../components/StudyOwlMascot';
 import { MissionHeader, MissionView } from './MissionView';
 import { skills } from '../data/missions';
-import { recommend, type MissionAction } from '../utils/missions';
+import { MixedPractice } from './MixedPractice';
+import { mixedSet, recommend, type MissionAction } from '../utils/missions';
 import { CURRICULUM_LESSONS } from '../data/curriculum';
 
 export function StudySettings({ dialogRef, state, onSave }: {
@@ -57,7 +58,7 @@ export function StudySettings({ dialogRef, state, onSave }: {
 interface HomeViewProps {
   state: UserState;
   user: SignedInUser | null;
-  onNavigate: (destination: Destination, section?: SectionId) => void;
+  onNavigate: (destination: Destination, section?: SectionId, lesson?: string) => void;
   onOpenPlan: () => void;
   onTour: () => void;
   onOfficial: () => void;
@@ -76,12 +77,16 @@ export function HomeView({ state, user, onNavigate, onOpenPlan, onTour, onOffici
   const { attempts, targetScore, studyMinutesLogged: minutes } = state;
   const mocks = state.mockResults.length + state.officialMocks.length;
   const official = state.officialMocks.filter(m => m.reportedTotal).sort((a,b) => b.date.localeCompare(a.date))[0];
+  const [mixed, setMixed] = useState(false);
   const [open, setOpen] = useState(false);
   const props = { state, xp, today, onMission };
   const { rankings } = recommend(state, today);
   const medals = new Set(state.missionHistory?.filter(m => m.recall && m.xp === 20).map(m => m.section));
   const distinct = [...new Map([...attempts].reverse().map(a => [a.contentKey ?? a.questionId, a])).values()];
   const showMission = (value: boolean) => { setOpen(value); window.scrollTo(0, 0); };
+  const mixedProgress = mixedSet(state, today).answers.length;
+  const retained = state.missionHistory?.filter(m => m.weeklyCheck) ?? [];
+  if (mixed && !state.mission) return <MixedPractice {...props} key={today} onNavigate={onNavigate} onExit={() => setMixed(false)}/>;
   if (open && (state.mission || state.missionHistory?.length)) {
     return <MissionView {...props} onExit={() => showMission(false)}/>;
   }
@@ -111,15 +116,32 @@ export function HomeView({ state, user, onNavigate, onOpenPlan, onTour, onOffici
   ];
   return (
     <div className="dashboard">
-      <div className="mission-welcome">
-        <div><h2>{user ? t('Welcome back, ', 'สวัสดี ') + user.name.split(' ')[0] : t('Your road to', 'เส้นทางสู่') + ' ' + targetScore + '+'}</h2>
-          <button className="text-link" onClick={onOpenPlan}>{fast ? t('Fast track', 'เร่งรัด') : t('Deep mastery', 'เจาะลึก')} <Pencil size={13}/></button>
+      <section className="elo-intro">
+        <div>
+          <h2 className={user?'':'elo-guest'}>{user ? t('Welcome back, ', 'สวัสดี ') + user.name.split(' ')[0] : <>Elo<span>Focus</span></>}</h2>
+          <em>Smarter practice. Higher scores.</em>
+          <p>{t('GMAT preparation in Thai and English', 'เตรียมสอบ GMAT ทั้งภาษาไทยและอังกฤษ')} 🇹🇭</p>
         </div>
-        {user ? <button className="track-picker" onClick={onOpenPlan}><Target size={16}/>{targetScore}+</button> :
-          <button className="track-picker" onClick={() => onNavigate('mocks')}><Timer size={16}/>{t('Diagnostic','วัดระดับ')}</button>}
-      </div>
+        <div className="elo-actions">
+          <button onClick={onOpenPlan}><Target size={17}/>{targetScore}+ · {fast ? t('Fast track','เร่งรัด') : t('Deep mastery','เจาะลึก')} <Pencil size={13}/></button>
+          <button onClick={() => onNavigate('mocks')}><Timer size={17}/>{t('Diagnostic','วัดระดับ')}</button>
+        </div>
+      </section>
       <MissionHeader {...props} onOpenPlan={onOpenPlan} onStart={() => showMission(true)}
         onReview={() => onNavigate('review')} onLearn={() => onNavigate('learn')}/>
+      <div className="elo-shortcuts">
+        <button onClick={() => { if (state.mission) showMission(true); else { setMixed(true); window.scrollTo(0,0); } }}>
+          <span className="tile-icon violet"><Shuffle size={20}/></span>
+          <span><strong>{t('Daily mix','โจทย์ผสมประจำวัน')} · {mixedProgress}/3</strong>
+            <small>{state.mission ? t('Finish your mission first','ทำภารกิจที่เริ่มไว้ให้จบก่อน') : mixedProgress === 3 ? t('Review your answers','ดูคำตอบของคุณ') : t('Quant, Verbal & Data Insights','คณิต ภาษา และการวิเคราะห์ข้อมูล')}</small></span>
+          <ChevronRight size={18}/>
+        </button>
+        <button onClick={() => onNavigate('community')}>
+          <span className="tile-icon mint"><MessagesSquare size={21}/></span>
+          <span><strong>{t('Community','ชุมชน')}</strong><small>{t('Ask a question or suggest an idea','ถามโจทย์หรือเสนอไอเดีย')}</small></span>
+          <ChevronRight size={18}/>
+        </button>
+      </div>
       <div className="study-stats">
         <button onClick={onOfficial}>
           <span className="tile-icon mint"><Target /></span>
@@ -184,6 +206,9 @@ export function HomeView({ state, user, onNavigate, onOpenPlan, onTour, onOffici
             { name: t('Take or record a mock exam', 'สอบจำลองหรือบันทึกคะแนน'), done: !!mocks, go: 'mocks' }
           ].map(item => <button key={item.go} className="milestone" onClick={() => onNavigate(item.go as Destination)}>
             <span className={item.done ? 'complete' : ''}>{item.done && <Check size={15}/>}</span>{item.name}<ChevronRight size={16}/></button>)}
+          <h3 className="retention">{t('7-day checks','ผลทบทวนครบ 7 วัน')}</h3>
+          <small>{retained.length ? t(`${retained.filter(r => r.xp===20).length} of ${retained.length} solved independently`, `ทำเองถูก ${retained.filter(r => r.xp===20).length} จาก ${retained.length} ครั้ง`) :
+            t('Pass a review without hints to unlock a check a week later.', 'ทบทวนถูกโดยไม่ใช้คำใบ้เพื่อปลดล็อกโจทย์ในอีกหนึ่งสัปดาห์')}</small>
           <div className="skill-awards">{rankings.map(({ section, due }) =>
             <div key={section} className={medals.has(section) ? 'earned' : ''}>
               <Award size={21}/><span>{skills[section].name[th ? 1 : 0]}

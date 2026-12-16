@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import {
-  History,
+  Archive, ArchiveRestore, History,
   Layers,
   RefreshCw,
   SlidersHorizontal,
@@ -17,7 +17,8 @@ import type {
   SM2State
 } from '../types/gmat';
 import { CURATED_QUESTIONS } from '../data/questions';
-import { generateParametricQuestions } from '../data/parametricGenerator';
+import { CURRICULUM_LESSONS } from '../data/curriculum';
+import { generateParametricQuestions, legacyPrompt } from '../data/parametricGenerator';
 import { missionQuestion, skills } from '../data/missions';
 import { FLASHCARDS } from '../data/flashcards';
 import { QuestionRenderer } from '../components/QuestionRenderer';
@@ -34,6 +35,7 @@ interface PracticeViewProps {
   sm2States: Record<string, SM2State>;
   initialSection?: 'ALL' | SectionId;
   onRecordAttempt: (attempt: AttemptRecord) => void;
+  onArchive: (id: string, archived: boolean) => void;
   onUpdateErrorCause: (attemptId: string, cause: ErrorRootCause) => void;
   onToggleBookmark: (questionId: string) => void;
   onReviewFlashcard: (cardId: string, quality: 1 | 3 | 4 | 5) => void;
@@ -55,6 +57,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
   initialSection = 'ALL',
   subTab, setSubTab,
   onRecordAttempt,
+  onArchive,
   onUpdateErrorCause,
   onToggleBookmark,
   onReviewFlashcard
@@ -170,12 +173,15 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
     setQuizIndex(0);
   };
 
-  const errorAttempts = useMemo(() => {
+  const [archive, setArchive] = useState(false);
+  const reviews = useMemo(() => {
     return [...attempts]
       .filter((a) => !a.isCorrect || a.usedHint || a.timeSec > 150)
       .sort((a, b) => b.timestamp - a.timestamp);
   }, [attempts]);
 
+  const archivedCount = reviews.filter(a=>a.archived).length;
+  const errorAttempts = reviews.filter(a => !!a.archived === archive);
   const reviewing = subTab === 'ERRORS' || subTab === 'FLASHCARDS';
   const due = (id: string) => sm2States[id]?.nextReviewTs ?? Infinity;
   const [now, setNow] = useState(() => Date.now());
@@ -218,8 +224,11 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
 
       {reviewing && (
         <div className="review-switch">
-          <button aria-pressed={subTab === 'ERRORS'} onClick={() => setSubTab('ERRORS')}>
-            <History size={18}/>{isThai ? 'ทบทวนข้อผิด' : 'Review mistakes'} <span>{errorAttempts.length}</span>
+          <button aria-pressed={subTab === 'ERRORS' && !archive} onClick={() => {setArchive(false);setSubTab('ERRORS')}}>
+            <History size={18}/>{isThai ? 'ทบทวนข้อผิด' : 'Review mistakes'} <span>{reviews.length-archivedCount}</span>
+          </button>
+          <button aria-pressed={subTab==='ERRORS' && archive} onClick={()=>{setArchive(true);setSubTab('ERRORS')}}>
+            <Archive size={18}/>{isThai?'เก็บถาวร':'Archived'} <span>{archivedCount}</span>
           </button>
           <button aria-pressed={subTab === 'FLASHCARDS'} onClick={() => setSubTab('FLASHCARDS')}>
             <Layers size={18}/>{isThai ? 'ฝึกจำ' : 'Quick recall'} <span>{queue.length}</span>
@@ -360,18 +369,18 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>
             <div>
               <h2 style={{ fontSize: 18, fontWeight: 800 }}>
-                {isThai ? 'ข้อที่ควรทบทวน' : 'Worth another look'}
+                {archive ? (isThai?'รายการที่เก็บถาวร':'Archived questions') : isThai ? 'ข้อที่ควรทบทวน' : 'Worth another look'}
               </h2>
               <p style={{ fontSize: 13.5, color: 'var(--muted)' }}>
-                {isThai ? 'บันทึกข้อที่ตอบผิด ใช้คำใบ้ หรือใช้เวลาเกิน 2:30 นาที เพื่อระบุสาเหตุและกลับมาซ่อมจุดอ่อน' : 'Review missed questions, guided answers and attempts over 2½ minutes. Mark what slowed you down to spot patterns.'}
+                {archive ? (isThai?'กู้คืนได้ทุกเมื่อ สถิติและ XP ยังอยู่ครบ':'Restore any question here. Archiving keeps your statistics and XP intact.') : isThai ? 'บันทึกข้อที่ตอบผิด ใช้คำใบ้ หรือใช้เวลาเกิน 2:30 นาที เพื่อระบุสาเหตุและกลับมาซ่อมจุดอ่อน' : 'Review missed questions, guided answers and attempts over 2½ minutes. Mark what slowed you down to spot patterns.'}
               </p>
             </div>
           </div>
 
-          {attempts.some(a => a.questionId.startsWith('mission-')) &&
+          {!archive && attempts.some(a => !a.archived && a.questionId.startsWith('mission-')) &&
             <details className="mission-history">
               <summary>{isThai ? 'คำตอบภารกิจล่าสุด' : 'Recent mission answers'}</summary>
-              {attempts.filter(a => a.questionId.startsWith('mission-')).slice(0,6).map(a => {
+              {attempts.filter(a => !a.archived && a.questionId.startsWith('mission-')).slice(0,6).map(a => {
                 const q = missionQuestion(a.section, Number(a.questionId.split('-')[2]));
                 return <div key={a.id}>
                   <b>{q.prompt}</b>
@@ -383,7 +392,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
             </details>}
           {errorAttempts.length === 0 ? (
             <div style={{ padding: 28, textAlign: 'center', color: 'var(--muted)', background: 'var(--surface-2)', borderRadius: 12 }}>
-              <p>{isThai ? 'ยังไม่มีข้อที่ต้องทบทวน' : 'You have no questions to review yet.'}</p>
+              <p>{archive ? (isThai?'ยังไม่มีรายการ':'No archived questions yet.') : isThai ? 'ยังไม่มีข้อที่ต้องทบทวน' : 'You have no questions to review yet.'}</p>
               <button className="btn btn-primary" style={{marginTop: 16}} onClick={() => setSubTab('ADAPTIVE')}>
                 {isThai ? 'ฝึกโจทย์' : 'Practice questions'}
               </button>
@@ -394,6 +403,10 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                 const matchedQ = att.reviewQuestion ?? CURATED_QUESTIONS.find((q) => q.id === att.questionId)
                   ?? dynamicPool.find(q => q.id === att.questionId);
                 const mission = att.questionId.startsWith('mission-') ? missionQuestion(att.section, Number(att.questionId.split('-')[2])) : null;
+                const old = matchedQ ? undefined : legacyPrompt(att.questionId);
+                const prompt = mission?.prompt ?? matchedQ?.stem ?? old?.stem ?? att.contentKey;
+                const lesson = CURRICULUM_LESSONS.find(l=>l.id===att.subtopicId);
+                const selected = att.answerText && /^[A-E]$/.test(att.answerText) ? matchedQ?.choices?.[att.answerText.charCodeAt(0)-65] : null;
                 const isOpen = reviewErrorId === att.id;
                 return (
                   <div
@@ -427,25 +440,29 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                           <span className="badge badge-muted">{att.difficultyBand}</span>
                         </div>
                         <div style={{ fontSize: 13.8, fontWeight: 700 }}>
-                          {mission ? skills[att.section].name[isThai ? 1 : 0] : matchedQ?.subtopicName ?? att.subtopicId}
+                          {mission ? skills[att.section].name[isThai ? 1 : 0] : matchedQ?.subtopicName ?? old?.name ?? lesson?.title[langKey] ?? att.format}
                         </div>
                       </div>
 
                       <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
-                        {(matchedQ || mission) && (
+                        <button type="button" className="btn btn-sm btn-secondary" onClick={()=>{setReviewErrorId(null);onArchive(att.id,!archive)}}>
+                          {archive ? <ArchiveRestore size={16}/> : <Archive size={16}/>}
+                          {archive ? isThai?'กู้คืน':'Restore' : isThai?'เก็บถาวร':'Archive'}
+                        </button>
                           <button
                             type="button"
                             className={`btn btn-sm ${isOpen ? 'btn-primary' : 'btn-secondary'}`}
+                            aria-expanded={isOpen}
                             onClick={() => setReviewErrorId(isOpen ? null : att.id)}
                           >
                             {isOpen
                               ? isThai ? 'ซ่อนเฉลย' : 'Hide Solution'
                               : isThai ? 'ดูเฉลย' : 'View solution'}
                           </button>
-                        )}
                         <select
                           className="select"
-                          style={{ width: 'auto', padding: '6px 10px', fontSize: 13 }}
+                          aria-label={isThai?'สาเหตุที่พลาด':'Root cause'}
+                          style={{ width: 'auto', maxWidth:'100%', padding: '6px 10px', fontSize: 13 }}
                           value={att.rootCause ?? ''}
                           onChange={(e) => onUpdateErrorCause(att.id, e.target.value as ErrorRootCause)}
                         >
@@ -457,9 +474,14 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                       </div>
                     </div>
 
-                    {isOpen && att.answerText && <p>{isThai ? 'คำตอบของคุณ' : 'Your answer'} · {att.answerText}</p>}
+                    <small>{new Date(att.timestamp).toLocaleString(isThai?'th-TH':'en-US',{dateStyle:'medium',timeStyle:'short'})}</small>
+                    {(!isOpen || (!mission && !matchedQ)) && <p className={isOpen?'review-full':'review-preview'}>{prompt || (isThai?'ไม่ได้บันทึกโจทย์เดิมไว้':'The original question was not saved.')}</p>}
+                    {isOpen && old && <div className="mission-note"><b>{isThai?'คำตอบที่ถูก':'Correct answer'} · {old.correct}</b>
+                      <p>{old.explanation[langKey]}</p><small>{isThai?'กู้โจทย์จากรหัสเดิม ไม่ได้บันทึกลำดับตัวเลือก':'Recovered from the saved ID. Original choice order unavailable.'}</small></div>}
+                    {isOpen && att.answerText && <p>{isThai ? 'คำตอบของคุณ' : 'Your answer'} · {att.answerText}{selected && ' · '+selected}</p>}
                     {isOpen && mission && <div className="mission-note">
                       <strong style={{ whiteSpace: 'pre-line' }}>{mission.prompt}</strong>
+                      <ol type="A" style={{paddingLeft:24}}>{mission.choices.map(c=><li key={c}>{c}</li>)}</ol>
                       <b>{isThai ? 'คำตอบที่ถูก' : 'Correct answer'} · {mission.choices[mission.answer]}</b>
                       {mission.formula}<p>{mission.explanation[isThai ? 1 : 0]}</p>
                     </div>}
@@ -472,6 +494,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                           isBookmarked={bookmarkedIds.includes(matchedQ.id)}
                           onToggleBookmark={() => onToggleBookmark(matchedQ.id)}
                           onSubmitAnswer={() => {}}
+                          reviewSeconds={att.timeSec} reviewChoice={att.answerText}
                           initialSubmitted
                         />
                       </div>

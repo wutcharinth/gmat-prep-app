@@ -5,3 +5,8 @@ pages_build_output_dir = "dist"
 [[kv_namespaces]]
 binding = "GMAT_SYNC"
 id = "753224999605495296c0a22b7e3f4c17"
+
+[[d1_databases]]
+binding = "COMMUNITY"
+database_name = "elofocus-community"
+database_id = "d24a335b-e8da-4a6c-8222-fee10155539f"

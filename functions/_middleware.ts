@@ -1,7 +1,11 @@
 const PODCAST_META: Record<string, { title: string; desc: string }> = {
   'master-overview': {
-    title: 'EP 00: เจาะลึก GMAT Focus 705+ ฉบับเต็ม (NotebookLM 24 นาที)',
-    desc: 'พอดแคสต์ภาษาไทยจาก Google NotebookLM ยาว 24 นาที พร้อมภาพอินโฟกราฟิก 7 ฉากและบทถอดเสียงซิงค์เวลาจริง 22 ช่วง'
+    title: 'EP 00: เจาะลึก GMAT Focus 705+ ฉบับเต็ม',
+    desc: 'พอดแคสต์เจาะลึก GMAT ภาษาไทย พร้อมภาพอินโฟกราฟิก 7 ฉากและบทถอดเสียงซิงค์เวลาจริง 22 ช่วง'
+  },
+  'master-overview-en': {
+    title: 'EP 00: Complete GMAT Focus 705+ Deep Dive',
+    desc: 'An English overview of all three GMAT sections, scoring, pacing and study strategy.'
   },
   'qr-number-properties': {
     title: 'GMAT Podcast บทที่ 1: สมบัติของจำนวน การหารลงตัว และเศษเหลือ',
@@ -68,7 +72,7 @@ export const onRequest = async (context: {
   }
 
   const meta = PODCAST_META[podcastId];
-  const fullTitle = `${meta.title} | GMAT Focus 705+`;
+  const fullTitle = `${meta.title} | EloFocus`;
   const shareUrl = `${url.origin}/?podcast=${encodeURIComponent(podcastId)}`;
 
   // Use Cloudflare Pages runtime HTMLRewriter when available

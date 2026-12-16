@@ -222,3 +222,15 @@ export function getDifficultyBandFromRating(rating: number): DifficultyBand {
   if (rating < 655) return '605-655';
   return '655-705+';
 }
+
+// Older records have a seed but no saved option order. Remainder questions
+// also used unsaved random operands and cannot be reconstructed from the ID.
+export function legacyPrompt(id: string) {
+  const match = /^param-(qr-pct|qr-work|di-ds)-\d+-(\d{1,6})$/.exec(id);
+  if (!match) return;
+  const generate = match[1] === 'qr-pct' ? makeSuccessivePercentQ :
+    match[1] === 'qr-work' ? makeCombinedWorkQ : makeParametricDS;
+  const q = generate(Number(match[2]));
+  return { name: q.subtopicName, stem: [q.stem,...q.statements ?? []].join('\n'),
+    correct: q.choices?.[q.correctIndex!], explanation: q.explanationFormal };
+}

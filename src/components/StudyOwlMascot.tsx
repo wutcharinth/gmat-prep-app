@@ -84,7 +84,7 @@ export const StudyOwlMascot: React.FC<StudyOwlMascotProps> = ({
       onClick={handleBoop}
       role={interactive ? 'button' : undefined}
       tabIndex={interactive ? 0 : undefined}
-      aria-label="GMAT Study Owl Mascot"
+      aria-label="Elo, the EloFocus owl"
       style={{ width: size, height: size }}
     >
       {showBubble && (

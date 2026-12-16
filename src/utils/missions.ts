@@ -40,7 +40,7 @@ export function recommend(state: UserState, today: string) {
     const review = history.find(m => m.section === section && m.recall);
     const due = last && reviewDate(review ?? last);
     return {
-      section, due, recent, misses, last,
+      section, due, weeklyCheck: review?.xp === 20, recent, misses, last,
       priority: misses.filter(a => a.subtopicId === skills[section].id).length * 2 + misses.length,
     };
   });
@@ -69,6 +69,7 @@ export function recordAnswer(state: UserState, attempt: AttemptRecord, reward = 
 }
 
 export type MissionAction =
+  | { type: 'mixed'; day: string; section: typeof sections[number]; choice: number; seconds: number }
   | { type: 'start'; minutes: Mission['minutes'] }
   | { type: 'pick'; choice: number }
   | { type: 'hint' | 'next' | 'finish' }
@@ -80,7 +81,7 @@ export function missionCount(m: Mission) {
 
 function complete(state: UserState, m: Mission, today: string): UserState {
   const result: MissionResult = {
-    section: m.section, day: today, recall: m.recall, count: m.answers.length,
+    weeklyCheck: m.weeklyCheck, section: m.section, day: today, recall: m.recall, count: m.answers.length,
     correct: m.answers.filter(a => a.correct).length,
     xp: m.answers.reduce((sum, a) => sum + a.xp, m.recall ? 0 : 5),
   };
@@ -93,15 +94,26 @@ function complete(state: UserState, m: Mission, today: string): UserState {
 export function updateMission(state: UserState, action: MissionAction, now: number): UserState {
   const today = localDay(new Date(now));
   const m = state.mission;
+  if (action.type === 'mixed') {
+    const { section, question } = mixedSet(state, today);
+    if (m || action.day !== today || !question || action.section !== section || !Number.isInteger(action.choice) || !question.choices[action.choice]) return state;
+    return recordAnswer(state, {
+      id: 'mixed-' + today + '-' + section, questionId: question.id, contentKey: question.prompt,
+      section, subtopicId: skills[section].id, isCorrect: question.answer === action.choice,
+      answerText: question.choices[action.choice], timeSec: action.seconds, timestamp: now,
+      format: section === 'QR' ? 'PS' : section === 'VR' ? 'CR' : 'DS',
+      difficultyBand: '555-605', difficultyRating: 580,
+    });
+  }
   if (action.type === 'start') {
     if (m) return state;
     const { due, next, completed } = recommend(state, today);
     const recall = !!due.length;
     if (!recall && (!next || completed)) return state;
     const section = (due[0] ?? next).section;
-    const sequence = (state.missionHistory ?? []).filter(r => r.section === section && r.recall === recall)
+    const sequence = (recall ? 0 : mixedCount(state, section)) + (state.missionHistory ?? []).filter(r => r.section === section && r.recall === recall)
       .reduce((sum, r) => sum + r.count, 0);
-    return { ...state, mission: { section, minutes: action.minutes, recall, sequence, index: recall ? 0 : -1, answers: [] } };
+    return { ...state, mission: { section, weeklyCheck: !!due[0]?.weeklyCheck, minutes: action.minutes, recall, sequence, index: recall ? 0 : -1, answers: [] } };
   }
   if (!m) return state;
   const answered = m.answers[m.index];
@@ -129,4 +141,17 @@ export function updateMission(state: UserState, action: MissionAction, now: numb
     difficultyBand: '555-605', difficultyRating: 580,
   }, m.recall ? 20 : 10);
   return { ...updated, mission: { ...m, answers: [...m.answers, { choice: m.selected, correct, xp: updated.attempts[0].xp ?? 0 }] } };
+}
+
+function mixedCount(state: UserState, section: typeof sections[number]) {
+  return state.attempts.filter(a => a.id.startsWith('mixed-') && a.section === section).length;
+}
+
+// Mixed drills share the practice sequence, leaving recall questions unseen.
+export function mixedSet(state: UserState, today: string) {
+  const answers = state.attempts.filter(a => a.id.startsWith('mixed-' + today + '-')).reverse();
+  const section = sections[answers.length] ?? 'QR';
+  const sequence = mixedCount(state, section) + (state.missionHistory ?? [])
+    .filter(m => !m.recall && m.section === section).reduce((n,m) => n + m.count, 0);
+  return { answers, section, question: answers.length < 3 ? exercise(section, sequence, false) : null };
 }

@@ -1,7 +1,7 @@
 {
-  "name": "GMAT Focus 705+ Prep",
-  "short_name": "GMAT 705+",
-  "description": "Mobile-first hybrid GMAT Focus Edition prep targeting 675-705+ with Thai/English support, continuous NotebookLM podcasts, CAT mocks, and AI Tutor.",
+  "name": "EloFocus",
+  "short_name": "EloFocus",
+  "description": "Smarter practice. Higher scores. GMAT preparation in Thai and English 🇹🇭",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#f6f8f9",
@@ -9,13 +9,13 @@
   "orientation": "any",
   "icons": [
     {
-      "src": "/podcast-cover-192.png",
+      "src": "/elofocus-owl-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "/podcast-cover-512.png",
+      "src": "/elofocus-owl-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"

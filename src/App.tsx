@@ -5,6 +5,7 @@ import { OnboardingModal } from './components/OnboardingModal';
 import type { SignedInUser } from './components/GoogleSignInPanel';
 import { SignInModal } from './components/SignInModal';
 import { PodcastPlayerProvider } from './context/PodcastPlayerContext';
+import { CommunityView } from './views/CommunityView';
 import { HomeView, StudySettings } from './views/HomeView';
 import { LearnView, type LearnTab } from './views/LearnView';
 import { PracticeView, type PracticeTab } from './views/PracticeView';
@@ -39,6 +40,7 @@ function readInitialStudioParam(): StudioArtifactType | null {
 }
 
 export function App() {
+  const [topic, setTopic] = useState('');
   const [initialPodcastId] = useState<string | null>(() => readInitialPodcastParam());
   const [initialStudioSection] = useState<StudioArtifactType | null>(() => readInitialStudioParam());
   const hasDeepLink = Boolean(initialPodcastId || initialStudioSection);
@@ -77,7 +79,8 @@ export function App() {
       ? practiceTab === 'ERRORS' || practiceTab === 'FLASHCARDS' ? 'review' : 'practice'
       : activeTab;
 
-  const navigate = (to: Destination, section: SectionId | 'ALL' = 'ALL') => {
+  const navigate = (to: Destination, section: SectionId | 'ALL' = 'ALL', lesson = '') => {
+    setTopic(lesson);
     setShowOfficial(false);
     if (to === 'learn' || to === 'guide' || to === 'audio') {
       setLearnTab(to === 'guide' ? 'GUIDE' : to === 'audio' ? 'AUDIO' : 'LESSONS');
@@ -206,6 +209,9 @@ export function App() {
         user={user}
         onSyncNow={() => setSyncModalOpen(true)}
       >
+      {activeTab === 'community' && <CommunityView key={user?.email ?? 'guest'} th={isThai} signedIn={!!user}
+        onSignIn={() => setSyncModalOpen(true)} initialLesson={topic}
+        onLesson={id => navigate('learn', 'ALL', id)}/>}
       {activeTab === 'home' && (
         <HomeView
           state={state}
@@ -234,7 +240,7 @@ export function App() {
           completedLessons={state.completedLessons}
           learnTab={learnTab}
           setLearnTab={setLearnTab}
-          initialPodcastId={initialPodcastId}
+          initialLesson={topic} initialPodcastId={topic && learnTab === 'AUDIO' ? topic + (isThai ? '' : '-en') : initialPodcastId}
           initialStudioSection={initialStudioSection}
           onOpenMocks={() => navigate('mocks')}
           onToggleLessonComplete={(id) => {
@@ -263,6 +269,9 @@ export function App() {
           subTab={practiceTab}
           setSubTab={setPracticeTab}
           onRecordAttempt={attempt => setState(prev => recordAnswer(prev, attempt))}
+          onArchive={(id, archived) => setState(prev => ({
+            ...prev, attempts: prev.attempts.map(a => a.id === id ? { ...a, archived } : a)
+          }))}
           onUpdateErrorCause={(attemptId, cause) =>
             setState((prev) => ({
               ...prev,

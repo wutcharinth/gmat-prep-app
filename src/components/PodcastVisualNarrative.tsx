@@ -132,7 +132,7 @@ export const PodcastVisualNarrative: React.FC<PodcastVisualNarrativeProps> = ({
                 </strong>
                 <div className="story-mini-list">
                   <span>
-                    <CheckCircle2 size={13} color="#2DD4BF" /> เป้า 675–705+ ด้วยโมเดลความคิด
+                    <CheckCircle2 size={13} color="#2DD4BF" /> เป้า 705+ ด้วยโมเดลความคิด
                   </span>
                   <span>
                     <CheckCircle2 size={13} color="#2DD4BF" /> Roadmap 8–12 สัปดาห์ 3 พาร์ต (QR 21 • VR 23 • DI 20)

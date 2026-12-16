@@ -86,7 +86,7 @@ const SceneScoreCrest: React.FC<OnboardingIntroProps> = ({ targetScore, isThai }
 
       <div style={{ textAlign: 'center', transform: `translateY(${textY}px)`, opacity: pop }}>
         <div style={{ fontSize: 26, fontWeight: 800, color: '#FFFFFF', letterSpacing: -0.4 }}>
-          {isThai ? 'GMAT Focus Edition 100%' : 'GMAT Focus Edition 100%'}
+          {isThai ? 'EloFocus · GMAT 705+' : 'EloFocus · GMAT 705+'}
         </div>
         <div style={{ fontSize: 15, fontWeight: 600, color: '#2DD4BF', marginTop: 4 }}>
           {isThai ? '95th–99th Percentile • 2 ชม. 15 นาที • 64 ข้อ' : '95th–99th Percentile • 2h 15m • 64 Questions'}

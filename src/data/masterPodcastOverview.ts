@@ -148,12 +148,12 @@ export const MASTER_OVERVIEW_SCENES: MasterSceneMeta[] = [
 export const GMAT_MASTER_OVERVIEW_PODCAST_TH = {
   lessonId: 'master-overview',
   durationSec: 1445,
-  titleTh: 'EP 00: เจาะลึก GMAT Focus 705+ ฉบับเต็ม (NotebookLM Podcast • 24:05 นาที)',
+  titleTh: 'EP 00: เจาะลึก GMAT Focus 705+ ฉบับเต็ม',
   titleEn: 'EP 00: Complete GMAT Focus 705+ Deep Dive',
   subtitleTh:
-    'พอดแคสต์ฉบับเต็มจาก Google NotebookLM ความยาว 24 นาที พร้อมภาพอินโฟกราฟิกเล่าเรื่อง 7 ฉากและบทถอดเสียงซิงค์เวลาจริง 22 ช่วง — แตะที่ฉากหรือบรรทัดใดก็ได้เพื่อข้ามเสียงทันที',
+    'พอดแคสต์ภาษาไทยฉบับเต็ม พร้อมภาพอินโฟกราฟิกเล่าเรื่อง 7 ฉากและบทถอดเสียงซิงค์เวลาจริง 22 ช่วง — แตะที่ฉากหรือบรรทัดใดก็ได้เพื่อข้ามเสียงทันที',
   subtitleEn:
-    'Full 24-minute Google NotebookLM Thai Deep Dive with 7 live-synced visual narrative scenes and 22 clickable timestamped transcript segments.',
+    'Full Thai deep dive with 7 live-synced visual narrative scenes and 22 clickable timestamped transcript segments.',
   chapters: MASTER_OVERVIEW_SCENES.map((s) => s.shortTh),
   turns: [
     {

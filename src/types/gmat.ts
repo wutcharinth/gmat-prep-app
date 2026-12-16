@@ -16,7 +16,7 @@ export type LanguageMode = 'TH_ASSIST' | 'EN_HINT' | 'EN_EXAM';
 
 export type StudyTrack = 'FAST_TRACK' | 'DEEP_MASTERY';
 
-export type NavTab = 'home' | 'learn' | 'practice' | 'mocks' | 'tutor';
+export type NavTab = 'home' | 'learn' | 'practice' | 'mocks' | 'tutor' | 'community';
 
 export type ErrorRootCause =
   | 'CONCEPT_GAP'
@@ -151,6 +151,7 @@ export interface Lesson {
 }
 
 export interface AttemptRecord {
+  archived?: boolean;
   id: string;
   questionId: string;
   usedHint?: boolean;
@@ -228,6 +229,7 @@ export interface TutorMessage {
 }
 
 export interface MissionResult {
+  weeklyCheck?: boolean;
   section: SectionId;
   day: string;
   recall: boolean;
@@ -238,6 +240,7 @@ export interface MissionResult {
 }
 
 export interface Mission {
+  weeklyCheck?: boolean;
   section: SectionId;
   minutes: 5 | 10 | 20;
   recall: boolean;

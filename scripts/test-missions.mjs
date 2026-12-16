@@ -90,3 +90,27 @@ test('Every skill has distinct drill and recall prompts, five different options 
     }
   }
 });
+
+test('Daily mix resumes once per section and reserves new questions for the next drill and review', async () => {
+  const {mixedSet}=await import('../src/utils/missions.ts');
+  let state=getDefaultUserState();
+  for(const section of sections){
+    const {question}=mixedSet(state,day);
+    const action={type:'mixed',day,section,choice:question.answer,seconds:45};
+    state=run(state,day,action,action);
+  }
+  assert.equal(totalXP(state),30);
+  assert.equal(mixedSet(state,day).question,null);
+  state=run(state,day,start);
+  assert.equal(state.mission.sequence,1);
+  assert.equal(mixedSet(state,offsetDay(day,1)).answers.length,0);
+});
+
+test('Only a delayed, unaided follow-up earns a seven-day pass',()=>{
+  const date=offsetDay(day,7);
+  const prior={...getDefaultUserState(),missionHistory:[{day,section:'DI',recall:true,count:1,xp:20}]};
+  const state=run(prior,date,start,pick(exercise('DI',1,true).answer),submit,'next');
+  assert.equal(state.missionHistory[0].weeklyCheck,true);
+  assert.equal(state.missionHistory[0].xp,20);
+  assert.equal(recommend(state,date).rankings[2].due,offsetDay(date,7));
+});

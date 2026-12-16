@@ -5,6 +5,7 @@ import '@fontsource-variable/noto-sans-thai';
 import './index.css';
 import './study.css';
 import './missions.css';
+import './elo.css';
 import App from './App.tsx';
 
 if ('serviceWorker' in navigator) {

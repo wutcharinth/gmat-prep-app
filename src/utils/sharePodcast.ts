@@ -13,8 +13,8 @@ export async function shareOrCopyPodcastUrl(
 ): Promise<{ status: 'shared' | 'copied'; url: string }> {
   const url = buildPodcastShareUrl(podcastId);
   const shareText = isThai
-    ? `ฟังพอดแคสต์ GMAT Focus 705+ (NotebookLM + ภาพเล่าเรื่อง): ${title}`
-    : `Listen to GMAT Focus 705+ Podcast (NotebookLM + Visual Story): ${title}`;
+    ? `ฟังพอดแคสต์ EloFocus: ${title}`
+    : `Listen to the EloFocus podcast: ${title}`;
 
   // Use native share sheet on touch mobile devices when supported
   const isTouchMobile =

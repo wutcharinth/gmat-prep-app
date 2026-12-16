@@ -32,6 +32,8 @@ interface QuestionRendererProps {
   onNext?: () => void;
   nextLabel?: string;
   initialSubmitted?: boolean;
+  reviewSeconds?: number;
+  reviewChoice?: string;
 }
 
 export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
@@ -43,6 +45,7 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
   onSubmitAnswer,
   onNext,
   nextLabel = 'Next Question',
+  reviewSeconds = 0, reviewChoice,
   initialSubmitted = false
 }) => {
   const [selectedChoice, setSelectedChoice] = useState<number | null>(null);
@@ -62,21 +65,21 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
   const [solutionTab, setSolutionTab] = useState<'STEPS' | 'SHORTCUT' | 'FORMAL' | 'DIAGRAM'>('STEPS');
 
   useEffect(() => {
-    setSelectedChoice(null);
+    setSelectedChoice(reviewChoice && /^[A-E]$/.test(reviewChoice) ? reviewChoice.charCodeAt(0)-65 : null);
     setGiSelections({});
     setTpaCol1(null);
     setTpaCol2(null);
     setEliminated(new Set());
     setSubmitted(initialSubmitted);
     setIsCorrect(null);
-    setElapsedSec(0);
+    setElapsedSec(reviewSeconds);
     setShowHint(false);
     guided.current = false;
     setActiveMsrTab(0);
     setSortCol(null);
     setSortAsc(true);
     setSolutionTab('STEPS');
-  }, [question.id, initialSubmitted]);
+  }, [question.id, initialSubmitted, reviewChoice, reviewSeconds]);
 
   useEffect(() => {
     if (submitted) return;
@@ -650,7 +653,7 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
             <div className="trap-box">
               <strong>
                 <Lightbulb size={14} style={{ display: 'inline', verticalAlign: '-2px', marginRight: 5 }} />
-                {preferThai ? 'กับดักระดับ 675–705+' : '675–705+ Trap Warning'}
+                {preferThai ? 'กับดักระดับ 705+' : '705+ Trap Warning'}
               </strong>
               <div><MathText text={question.trapNote[langKey]} /></div>
             </div>

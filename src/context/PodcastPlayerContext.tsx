@@ -16,6 +16,7 @@ export interface UploadedAudioMeta {
   filename?: string;
   sizeBytes?: number;
   uploadedAt?: number;
+  durationSeconds?: number;
 }
 
 export interface PodcastTurn {
@@ -91,7 +92,7 @@ interface PodcastPlayerContextValue {
   activeTabInSheet: 'player' | 'queue' | 'transcript';
   setActiveTabInSheet: (tab: 'player' | 'queue' | 'transcript') => void;
   turns: PodcastTurn[];
-  sourceBadge: string;
+  sourceMode: 'recorded' | 'on-demand' | null;
   audioUrl: string | null;
   error: string | null;
   playEpisode: (episodeId: string, overrideLang?: 'th' | 'en', startSec?: number) => void;
@@ -123,7 +124,7 @@ export const PodcastPlayerProvider: React.FC<{ children: React.ReactNode }> = ({
   const [expanded, setExpanded] = useState(false);
   const [activeTabInSheet, setActiveTabInSheet] = useState<'player' | 'queue' | 'transcript'>('player');
   const [turns, setTurns] = useState<PodcastTurn[]>([]);
-  const [sourceBadge, setSourceBadge] = useState('NotebookLM');
+  const [sourceMode, setSourceMode] = useState<'recorded' | 'on-demand' | null>(null);
   const [audioUrl, setAudioUrl] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
 
@@ -227,7 +228,7 @@ export const PodcastPlayerProvider: React.FC<{ children: React.ReactNode }> = ({
       audioRef.current?.pause();
       setAudioUrl(null);
       setIsPlaying(false);
-      setSourceBadge(lang === 'en' ? 'English' : 'ไทย');
+      setSourceMode(null);
       setCurrentEpisodeId(episodeId);
       setTrackLangState(lang);
       setDuration(0);
@@ -268,7 +269,7 @@ export const PodcastPlayerProvider: React.FC<{ children: React.ReactNode }> = ({
       if (hit) {
         const nextUrl = `/api/lesson-audio?lessonId=${encodeURIComponent(audioKey)}&v=${hit.uploadedAt || 1}`;
         setAudioUrl(nextUrl);
-        setSourceBadge(lang === 'en' ? 'NotebookLM • English' : 'NotebookLM • ไทย');
+        setSourceMode('recorded');
 
         // Load synced timestamped transcript
         if (episodeId === 'master-overview' && lang === 'th') {
@@ -307,7 +308,6 @@ export const PodcastPlayerProvider: React.FC<{ children: React.ReactNode }> = ({
       if (episodeId === 'master-overview') {
         audioRef.current?.pause();
         setAudioUrl(null);
-        setSourceBadge(lang === 'en' ? 'English overview pending' : 'Thai overview pending');
         setIsPlaying(false);
         setIsLoading(false);
         setError('This overview has not been uploaded in the selected language yet.');
@@ -351,7 +351,7 @@ export const PodcastPlayerProvider: React.FC<{ children: React.ReactNode }> = ({
         blobUrlRef.current = url;
         setAudioUrl(url);
         setTurns(data.turns || []);
-        setSourceBadge(lang === 'en' ? '2-Host AI • English' : '2-Host AI • ไทย');
+        setSourceMode('on-demand');
 
         window.setTimeout(() => {
           if (token !== loadTokenRef.current || !audioRef.current) return;
@@ -540,7 +540,7 @@ export const PodcastPlayerProvider: React.FC<{ children: React.ReactNode }> = ({
     try {
       navigator.mediaSession.metadata = new MediaMetadata({
         title,
-        artist: `GMAT Focus 705+ • ${sourceBadge}`,
+        artist: `EloFocus • ${trackLang === 'en' ? 'English' : 'ไทย'}`,
         album: trackLang === 'en' ? 'GMAT Focus 705+ English Podcasts' : 'GMAT Focus 705+ พอดแคสต์ภาษาไทย',
         artwork: [
           { src: `${origin}/podcast-cover-192.png`, sizes: '192x192', type: 'image/png' },
@@ -584,7 +584,7 @@ export const PodcastPlayerProvider: React.FC<{ children: React.ReactNode }> = ({
         seekTo(details.seekTime);
       }
     });
-  }, [currentEpisode, isPlaying, playNext, playPrevious, seekTo, skipBy, sourceBadge, speed, trackLang]);
+  }, [currentEpisode, isPlaying, playNext, playPrevious, seekTo, skipBy, speed, trackLang]);
 
   const handleEnded = () => {
     setIsPlaying(false);
@@ -621,7 +621,7 @@ export const PodcastPlayerProvider: React.FC<{ children: React.ReactNode }> = ({
     activeTabInSheet,
     setActiveTabInSheet,
     turns,
-    sourceBadge,
+    sourceMode,
     audioUrl,
     error,
     playEpisode,
