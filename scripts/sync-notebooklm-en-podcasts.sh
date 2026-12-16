@@ -178,6 +178,17 @@ PY
 SEEN_HASHES_FILE="$OUT_DIR/.uploaded_hashes.txt"
 touch "$SEEN_HASHES_FILE"
 
+get_audio_duration_sec() {
+  local fpath="$1"
+  if command -v afinfo >/dev/null 2>&1; then
+    afinfo "$fpath" 2>/dev/null | awk '/estimated duration:/ { printf "%.0f\n", $3; exit }'
+  elif command -v ffprobe >/dev/null 2>&1; then
+    ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 "$fpath" 2>/dev/null | awk '{ printf "%.0f\n", $1; exit }'
+  else
+    echo "0"
+  fi
+}
+
 upload_en_episode() {
   local upload_key="$1"
   local file_path="$2"
@@ -186,13 +197,17 @@ upload_en_episode() {
 
   # Cloudflare KV limit is 25 MiB (our API allows up to 23 MB). Re-encode cleanly if ever > 22.5 MB.
   if [ "$size_bytes" -gt 23500000 ]; then
+    local compressed="${file_path%.m4a}-compact.m4a"
     if command -v ffmpeg >/dev/null 2>&1; then
-      local compressed="${file_path%.m4a}-compact.m4a"
-      echo "  -> File is $((size_bytes / 1048576)) MB (>22.5 MB). Compressing cleanly to 64k AAC..."
+      echo "  -> File is $((size_bytes / 1048576)) MB (>22.5 MB). Compressing cleanly to 64k AAC via ffmpeg..."
       ffmpeg -y -i "$file_path" -c:a aac -b:a 64k "$compressed" >/dev/null 2>&1
       file_path="$compressed"
+    elif command -v afconvert >/dev/null 2>&1; then
+      echo "  -> File is $((size_bytes / 1048576)) MB (>22.5 MB). Compressing cleanly to 64k AAC via macOS afconvert..."
+      afconvert -f m4af -d aac -b 64000 "$file_path" "$compressed" >/dev/null 2>&1
+      file_path="$compressed"
     else
-      echo "  !! Warning: $file_path is $((size_bytes / 1048576)) MB (>23 MB limit) and ffmpeg is not installed."
+      echo "  !! Warning: $file_path is $((size_bytes / 1048576)) MB (>23 MB limit) and neither ffmpeg nor afconvert is available."
       return 1
     fi
   fi
@@ -206,6 +221,7 @@ generate_and_upload_lesson() {
   local topic_title="$3"
   local upload_key="${lesson_id}-en"
   local out_file="$OUT_DIR/${lesson_id}-en-notebooklm.m4a"
+  local min_duration_sec=900 # 15 minutes minimum
 
   echo ""
   echo "------------------------------------------------------------------"
@@ -221,74 +237,89 @@ generate_and_upload_lesson() {
   sid="$(find_source_id "$lesson_id" "$prefix")"
   echo "  -> Source ID: ${sid:-ALL (fallback)}"
 
-  local focus_prompt="Conduct a thorough, engaging 10-to-20 minute English GMAT Focus Edition (675-705+ target) Deep Dive podcast exclusively on '${topic_title}'. Speak naturally in clear native English like two sharp MBA admissions and GMAT coaches: explain the visual intuition, walk through concrete worked examples step by step, highlight the fastest 705+ shortcuts, and warn listeners about the most common traps."
+  for try_num in 1 2; do
+    local focus_prompt
+    if [ "$try_num" -eq 1 ]; then
+      focus_prompt="Create an exhaustive, unhurried 18-to-25 minute (strictly OVER 15 minutes) native English GMAT Focus Edition (675-705+ target) masterclass podcast exclusively on '${topic_title}'. Take your time and unpack EVERY section in depth across 6 chapters: (1) Big-picture intuition and visual mental models; (2) Every golden rule and formula derived slowly from first principles; (3) Step-by-step walkthroughs of EVERY worked example in the source, comparing the slow textbook method vs. the 30-second 705+ shortcut; (4) Interactive audio mental drills where you pose a question, pause briefly, and unpack the answer; (5) Every high-level 655-705+ trap and distractor pattern; (6) Exam-day pacing checklist and final synthesis. Do NOT rush or summarize briefly—cover every example and nuance thoroughly."
+    else
+      focus_prompt="Previous episode was too short. Create a MUCH LONGER, deeply detailed 20-to-28 minute native English GMAT Focus 705+ seminar strictly on '${topic_title}'. Walk slowly through EVERY single rule, derivation, worked example, alternative shortcut, counterexample, edge case, and classic trap in the source material with lively back-and-forth debate and concrete numerical walkthroughs."
+    fi
 
-  local before_ids after_ids create_out art_id
-  before_ids="$(list_studio_ids)"
+    local before_ids after_ids create_out art_id
+    before_ids="$(list_studio_ids)"
 
-  if [ -n "$sid" ]; then
-    create_out="$(nlm audio create "$NB_ID" \
-      --format deep_dive \
-      --length long \
-      --language en \
-      --source-ids "$sid" \
-      --focus "$focus_prompt" \
-      --confirm \
-      --json 2>&1 || true)"
-  else
-    create_out="$(nlm audio create "$NB_ID" \
-      --format deep_dive \
-      --length long \
-      --language en \
-      --focus "$focus_prompt" \
-      --confirm \
-      --json 2>&1 || true)"
-  fi
+    if [ -n "$sid" ]; then
+      create_out="$(nlm audio create "$NB_ID" \
+        --format deep_dive \
+        --length long \
+        --language en \
+        --source-ids "$sid" \
+        --focus "$focus_prompt" \
+        --confirm \
+        --json 2>&1 || true)"
+    else
+      create_out="$(nlm audio create "$NB_ID" \
+        --format deep_dive \
+        --length long \
+        --language en \
+        --focus "$focus_prompt" \
+        --confirm \
+        --json 2>&1 || true)"
+    fi
 
-  echo "  -> Create response: $(printf '%s' "$create_out" | tr '\n' ' ' | cut -c1-160)"
-  sleep 3
-  after_ids="$(list_studio_ids)"
-  art_id="$(extract_new_art_id "$create_out" "$before_ids" "$after_ids")"
+    echo "  -> Create (try $try_num/2) response: $(printf '%s' "$create_out" | tr '\n' ' ' | cut -c1-160)"
+    sleep 3
+    after_ids="$(list_studio_ids)"
+    art_id="$(extract_new_art_id "$create_out" "$before_ids" "$after_ids")"
 
-  if [ -z "$art_id" ]; then
-    echo "  !! ERROR: Could not detect new artifact_id for $upload_key (may have hit NotebookLM rate limit). Re-run later to resume."
-    return 1
-  fi
-
-  echo "  -> Polling NotebookLM artifact $art_id (up to ~12 mins)..."
-  for attempt in $(seq 1 48); do
-    local st
-    st="$(get_artifact_status "$art_id")"
-    if [ "$st" = "failed" ] || [ "$st" = "error" ]; then
-      echo "  !! NotebookLM returned status=$st for $upload_key ($art_id)"
+    if [ -z "$art_id" ]; then
+      echo "  !! ERROR: Could not detect new artifact_id for $upload_key (may have hit NotebookLM rate limit). Re-run later to resume."
       return 1
     fi
 
-    if [ "$st" = "completed" ] || [ "$st" = "ready" ]; then
-      rm -f "$out_file"
-      if nlm download audio "$NB_ID" --id "$art_id" --output "$out_file" --no-progress >/dev/null 2>&1 && [ -s "$out_file" ]; then
-        local h_new
-        h_new="$(file_sha256 "$out_file")"
-        if grep -qx "$h_new" "$SEEN_HASHES_FILE"; then
-          echo "  !! Duplicate audio SHA-256 detected for $upload_key — skipping to prevent corrupting another lesson!"
-          return 1
-        fi
-        echo "$h_new" >> "$SEEN_HASHES_FILE"
-        echo "  -> Downloaded $(du -h "$out_file" | cut -f1): $out_file"
-        upload_en_episode "$upload_key" "$out_file"
-        EXISTING_KEYS="${EXISTING_KEYS}"$'\n'"${upload_key}"
-        return 0
+    echo "  -> Polling NotebookLM artifact $art_id (target 15-25+ mins, waiting up to ~12 mins)..."
+    for attempt in $(seq 1 48); do
+      local st
+      st="$(get_artifact_status "$art_id")"
+      if [ "$st" = "failed" ] || [ "$st" = "error" ]; then
+        echo "  !! NotebookLM returned status=$st for $upload_key ($art_id)"
+        break
       fi
-    fi
 
-    if [ $((attempt % 4)) -eq 0 ]; then
-      echo "     still generating $upload_key (status=${st:-in_progress}, check $attempt/48)..."
-    fi
-    sleep 15
+      if [ "$st" = "completed" ] || [ "$st" = "ready" ]; then
+        rm -f "$out_file"
+        if nlm download audio "$NB_ID" --id "$art_id" --output "$out_file" --no-progress >/dev/null 2>&1 && [ -s "$out_file" ]; then
+          local h_new dur_sec dur_min dur_rem
+          h_new="$(file_sha256 "$out_file")"
+          if grep -qx "$h_new" "$SEEN_HASHES_FILE"; then
+            echo "  !! Duplicate audio SHA-256 detected for $upload_key — skipping to prevent corrupting another lesson!"
+            return 1
+          fi
+          dur_sec="$(get_audio_duration_sec "$out_file")"
+          dur_min=$((dur_sec / 60))
+          dur_rem=$((dur_sec % 60))
+          echo "  -> Downloaded $(du -h "$out_file" | cut -f1) (${dur_min}m ${dur_rem}s): $out_file"
+
+          if [ "$dur_sec" -gt 0 ] && [ "$dur_sec" -lt "$min_duration_sec" ] && [ "$try_num" -eq 1 ]; then
+            echo "  !! Episode is ${dur_min}m ${dur_rem}s (<15m minimum). Retrying once for a deeper 18-25+ min version..."
+            break
+          fi
+
+          echo "$h_new" >> "$SEEN_HASHES_FILE"
+          upload_en_episode "$upload_key" "$out_file"
+          EXISTING_KEYS="${EXISTING_KEYS}"$'\n'"${upload_key}"
+          return 0
+        fi
+      fi
+
+      if [ $((attempt % 4)) -eq 0 ]; then
+        echo "     still generating $upload_key (status=${st:-in_progress}, check $attempt/48)..."
+      fi
+      sleep 15
+    done
   done
 
-  echo "  !! Timed out waiting for $upload_key ($art_id). Check 'nlm studio status $NB_ID' and upload with:"
-  echo "     nlm download audio $NB_ID --id $art_id --output $out_file && ./scripts/upload-notebooklm-audio.sh $upload_key $out_file"
+  echo "  !! Could not complete 15+ min episode for $upload_key. Check 'nlm studio status $NB_ID' or re-run script to resume."
   return 1
 }
 
