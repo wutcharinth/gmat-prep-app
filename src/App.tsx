@@ -18,6 +18,7 @@ import {
   pushCloudSync,
   saveUserState
 } from './utils/storage';
+import { localDay, recordAnswer, totalXP, updateMission, weekProgress } from './utils/missions';
 import { reviewCardSM2 } from './utils/sm2';
 
 import type { StudioArtifactType } from './components/NotebookStudioHub';
@@ -48,6 +49,7 @@ export function App() {
     initialStudioSection ? 'STUDIO' : initialPodcastId ? 'AUDIO' : 'LESSONS'
   );
   const [practiceTab, setPracticeTab] = useState<PracticeTab>('ADAPTIVE');
+  const [showOfficial, setShowOfficial] = useState(false);
   const settings = useRef<HTMLDialogElement>(null);
   const [practiceSection, setPracticeSection] = useState<'ALL' | SectionId>('ALL');
   const [syncStatus, setSyncStatus] = useState<'idle' | 'syncing' | 'synced'>('idle');
@@ -57,8 +59,17 @@ export function App() {
   const autoSyncTimer = useRef<number | null>(null);
 
   const isThai = state.languageMode === 'TH_ASSIST';
-  const xp = state.completedLessons.length * 40 + state.attempts.reduce((sum, a) => sum + (a.isCorrect ? 25 : 5), 0)
-    + Object.keys(state.sm2States).length * 15 + state.mockResults.length * 120;
+  const [today, setToday] = useState(() => localDay());
+  useEffect(() => {
+    const refreshDay = () => setToday(localDay());
+    const timer = window.setInterval(refreshDay, 30000);
+    window.addEventListener('focus', refreshDay);
+    return () => {
+      clearInterval(timer);
+      window.removeEventListener('focus', refreshDay);
+    };
+  }, []);
+  const xp = totalXP(state);
 
   const destination: Destination = activeTab === 'learn'
     ? learnTab === 'AUDIO' ? 'audio' : learnTab === 'GUIDE' ? 'guide' : 'learn'
@@ -67,6 +78,7 @@ export function App() {
       : activeTab;
 
   const navigate = (to: Destination, section: SectionId | 'ALL' = 'ALL') => {
+    setShowOfficial(false);
     if (to === 'learn' || to === 'guide' || to === 'audio') {
       setLearnTab(to === 'guide' ? 'GUIDE' : to === 'audio' ? 'AUDIO' : 'LESSONS');
       setActiveTab('learn');
@@ -95,11 +107,11 @@ export function App() {
         if (d.user) {
           setUser(d.user);
           if (d.savedState) {
-            setState((prev) => ({
-              ...prev,
+            setState({
+              ...getDefaultUserState(),
               ...d.savedState,
               hasCompletedOnboarding: true
-            }));
+            });
           }
           setSyncStatus('synced');
         }
@@ -163,7 +175,7 @@ export function App() {
   const handleSignedIn = (signedUser: SignedInUser, savedState: UserState | null) => {
     setUser(signedUser);
     if (savedState) {
-      setState((prev) => ({ ...prev, ...savedState, hasCompletedOnboarding: true }));
+      setState({ ...getDefaultUserState(), ...savedState, hasCompletedOnboarding: true });
     } else {
       pushCloudSync(state);
     }
@@ -185,7 +197,7 @@ export function App() {
         onOpenPlan={() => settings.current?.showModal()}
         onTour={() => setShowOnboarding(true)}
         xp={xp}
-        streak={state.streakDays}
+        weekly={weekProgress(state, today)}
         languageMode={state.languageMode}
         onLanguageChange={(mode) => setState((prev) => ({ ...prev, languageMode: mode }))}
         darkMode={state.darkMode}
@@ -198,6 +210,13 @@ export function App() {
         <HomeView
           state={state}
           user={user}
+          today={today}
+          onOfficial={() => { navigate('mocks'); setShowOfficial(true); }}
+          onMission={action => {
+            const now = Date.now();
+            setToday(localDay(new Date(now)));
+            setState(prev => updateMission(prev, action, now));
+          }}
           onNavigate={navigate}
           onOpenPlan={() => settings.current?.showModal()}
           onTour={() => setShowOnboarding(true)}
@@ -205,7 +224,7 @@ export function App() {
         />
       )}
       <StudySettings dialogRef={settings} state={state}
-        onSave={(targetScore, studyTrack) => setState(prev => ({ ...prev, targetScore, studyTrack, hasCompletedOnboarding: true }))}
+        onSave={(targetScore, studyTrack, weeklyDays) => setState(prev => ({ ...prev, targetScore, studyTrack, weeklyDays, hasCompletedOnboarding: true }))}
       />
 
       {activeTab === 'learn' && (
@@ -243,13 +262,7 @@ export function App() {
           initialSection={practiceSection}
           subTab={practiceTab}
           setSubTab={setPracticeTab}
-          onRecordAttempt={(attempt) => {
-            setState((prev) => ({
-              ...prev,
-              attempts: [attempt, ...prev.attempts],
-              studyMinutesLogged: prev.studyMinutesLogged + Math.max(1, Math.round(attempt.timeSec / 60))
-            }));
-          }}
+          onRecordAttempt={attempt => setState(prev => recordAnswer(prev, attempt))}
           onUpdateErrorCause={(attemptId, cause) =>
             setState((prev) => ({
               ...prev,
@@ -278,6 +291,7 @@ export function App() {
 
       {activeTab === 'mocks' && (
         <MocksView
+          showOfficial={showOfficial}
           languageMode={state.languageMode}
           attempts={state.attempts}
           mockResults={state.mockResults}
@@ -295,7 +309,7 @@ export function App() {
             setState((prev) => ({
               ...prev,
               mockResults: [res, ...prev.mockResults],
-              attempts: [...newAttempts, ...prev.attempts],
+              attempts: [...newAttempts.map(a => ({ ...a, xp: 0 })), ...prev.attempts],
               studyMinutesLogged: prev.studyMinutesLogged + Math.max(10, Math.round(res.totalTimeSec / 60))
             }));
           }}
@@ -367,7 +381,7 @@ export function App() {
           }
           setState((prev) => {
             const merged = savedState
-              ? { ...prev, ...savedState, targetScore, languageMode, studyTrack, hasCompletedOnboarding: true }
+              ? { ...getDefaultUserState(), ...savedState, targetScore, languageMode, studyTrack, hasCompletedOnboarding: true }
               : { ...prev, targetScore, languageMode, studyTrack, hasCompletedOnboarding: true };
             if (signedInUser && !savedState) {
               pushCloudSync(merged);

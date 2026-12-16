@@ -292,7 +292,7 @@ export const ExamGuide: React.FC<ExamGuideProps> = ({
             )}
             {onStartMock && (
               <button type="button" className="btn btn-secondary btn-sm" onClick={onStartMock}>
-                <BookOpenCheck size={14} /> {isThai ? 'ลองห้องสอบจำลอง CAT' : 'Try CAT Mock Simulator'}
+                <BookOpenCheck size={14} /> {isThai ? 'ลองสอบสั้น' : 'Try a mini mock'}
               </button>
             )}
           </div>

@@ -18,6 +18,7 @@ import type {
 } from '../types/gmat';
 import { CURATED_QUESTIONS } from '../data/questions';
 import { generateParametricQuestions } from '../data/parametricGenerator';
+import { missionQuestion, skills } from '../data/missions';
 import { FLASHCARDS } from '../data/flashcards';
 import { QuestionRenderer } from '../components/QuestionRenderer';
 import { VoiceButton } from '../components/VoiceButton';
@@ -94,12 +95,13 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
 
   const currentAdaptiveQuestion = lockedAdaptiveQ ?? adaptivePool[0] ?? CURATED_QUESTIONS[0];
 
-  const handleAdaptiveSubmit = (q: Question, isCorrect: boolean, timeSec: number) => {
+  const handleAdaptiveSubmit = (q: Question, isCorrect: boolean, timeSec: number, answerText: string, usedHint: boolean) => {
     setAbility((prev) => updateAbilityEstimate(prev, q.difficultyRating, isCorrect));
     onRecordAttempt({
       id: `att-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`,
-      questionId: q.id,
-      reviewQuestion: q.isParametric && (!isCorrect || timeSec > 150) ? q : undefined,
+      questionId: q.id, answerText, usedHint,
+      contentKey: q.isParametric ? [q.stem, ...q.statements ?? []].join(' ') : undefined,
+      reviewQuestion: q.isParametric && (!isCorrect || usedHint || timeSec > 150) ? q : undefined,
       section: q.section,
       format: q.format,
       subtopicId: q.subtopicId,
@@ -170,7 +172,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
 
   const errorAttempts = useMemo(() => {
     return [...attempts]
-      .filter((a) => !a.isCorrect || a.timeSec > 150)
+      .filter((a) => !a.isCorrect || a.usedHint || a.timeSec > 150)
       .sort((a, b) => b.timestamp - a.timestamp);
   }, [attempts]);
 
@@ -264,7 +266,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
               mode="TUTOR"
               isBookmarked={bookmarkedIds.includes(currentAdaptiveQuestion.id)}
               onToggleBookmark={() => onToggleBookmark(currentAdaptiveQuestion.id)}
-              onSubmitAnswer={(ok, sec) => handleAdaptiveSubmit(currentAdaptiveQuestion, ok, sec)}
+              onSubmitAnswer={(ok, sec, answer, hint) => handleAdaptiveSubmit(currentAdaptiveQuestion, ok, sec, answer, hint)}
               onNext={handleNextAdaptive}
               nextLabel={isThai ? 'ข้อถัดไป (ปรับระดับอัตโนมัติ)' : 'Next Adaptive Question'}
             />
@@ -340,7 +342,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                 mode="TUTOR"
                 isBookmarked={bookmarkedIds.includes(activeQuizQueue[quizIndex].id)}
                 onToggleBookmark={() => onToggleBookmark(activeQuizQueue[quizIndex].id)}
-                onSubmitAnswer={(ok, sec) => handleAdaptiveSubmit(activeQuizQueue[quizIndex], ok, sec)}
+                onSubmitAnswer={(ok, sec, answer, hint) => handleAdaptiveSubmit(activeQuizQueue[quizIndex], ok, sec, answer, hint)}
                 onNext={() => {
                   if (quizIndex + 1 < activeQuizQueue.length) setQuizIndex((i) => i + 1);
                   else setActiveQuizQueue(null);
@@ -358,14 +360,27 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>
             <div>
               <h2 style={{ fontSize: 18, fontWeight: 800 }}>
-                {isThai ? 'ข้อที่ตอบผิดหรือใช้เวลานาน' : 'Missed questions & timing'}
+                {isThai ? 'ข้อที่ควรทบทวน' : 'Worth another look'}
               </h2>
               <p style={{ fontSize: 13.5, color: 'var(--muted)' }}>
-                {isThai ? 'บันทึกอัตโนมัติทุกข้อที่ตอบผิดหรือใช้เวลาเกิน 2:30 นาที เพื่อระบุสาเหตุและกลับมาซ่อมจุดอ่อน' : 'Review questions you missed or spent over 2½ minutes on. Mark what slowed you down to spot patterns.'}
+                {isThai ? 'บันทึกข้อที่ตอบผิด ใช้คำใบ้ หรือใช้เวลาเกิน 2:30 นาที เพื่อระบุสาเหตุและกลับมาซ่อมจุดอ่อน' : 'Review missed questions, guided answers and attempts over 2½ minutes. Mark what slowed you down to spot patterns.'}
               </p>
             </div>
           </div>
 
+          {attempts.some(a => a.questionId.startsWith('mission-')) &&
+            <details className="mission-history">
+              <summary>{isThai ? 'คำตอบภารกิจล่าสุด' : 'Recent mission answers'}</summary>
+              {attempts.filter(a => a.questionId.startsWith('mission-')).slice(0,6).map(a => {
+                const q = missionQuestion(a.section, Number(a.questionId.split('-')[2]));
+                return <div key={a.id}>
+                  <b>{q.prompt}</b>
+                  <p>{isThai ? 'คำตอบของคุณ' : 'Your answer'} · {a.answerText} {a.isCorrect ? '✓' : '✗'}</p>
+                  <p>{isThai ? 'คำตอบที่ถูก' : 'Correct answer'} · {q.choices[q.answer]}</p>
+                  <p>{q.explanation[isThai ? 1 : 0]}</p>
+                </div>;
+              })}
+            </details>}
           {errorAttempts.length === 0 ? (
             <div style={{ padding: 28, textAlign: 'center', color: 'var(--muted)', background: 'var(--surface-2)', borderRadius: 12 }}>
               <p>{isThai ? 'ยังไม่มีข้อที่ต้องทบทวน' : 'You have no questions to review yet.'}</p>
@@ -378,6 +393,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
               {errorAttempts.map((att) => {
                 const matchedQ = att.reviewQuestion ?? CURATED_QUESTIONS.find((q) => q.id === att.questionId)
                   ?? dynamicPool.find(q => q.id === att.questionId);
+                const mission = att.questionId.startsWith('mission-') ? missionQuestion(att.section, Number(att.questionId.split('-')[2])) : null;
                 const isOpen = reviewErrorId === att.id;
                 return (
                   <div
@@ -406,17 +422,17 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                           <span className="badge badge-teal">{att.section}</span>
                           <span className="badge badge-blue">{att.format}</span>
                           <span className={`badge ${att.isCorrect ? 'badge-amber' : 'badge-danger'}`}>
-                            {att.isCorrect ? isThai ? 'ใช้เวลานาน' : 'Over time' : isThai ? 'ตอบผิด' : 'Missed'} · {att.timeSec}s
+                            {att.isCorrect ? att.usedHint ? (isThai ? 'ใช้คำใบ้' : 'Guided') : isThai ? 'ใช้เวลานาน' : 'Over time' : isThai ? 'ตอบผิด' : 'Missed'} · {att.timeSec}s
                           </span>
                           <span className="badge badge-muted">{att.difficultyBand}</span>
                         </div>
                         <div style={{ fontSize: 13.8, fontWeight: 700 }}>
-                          {matchedQ ? matchedQ.subtopicName : att.subtopicId}
+                          {mission ? skills[att.section].name[isThai ? 1 : 0] : matchedQ?.subtopicName ?? att.subtopicId}
                         </div>
                       </div>
 
                       <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
-                        {matchedQ && (
+                        {(matchedQ || mission) && (
                           <button
                             type="button"
                             className={`btn btn-sm ${isOpen ? 'btn-primary' : 'btn-secondary'}`}
@@ -441,6 +457,12 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                       </div>
                     </div>
 
+                    {isOpen && att.answerText && <p>{isThai ? 'คำตอบของคุณ' : 'Your answer'} · {att.answerText}</p>}
+                    {isOpen && mission && <div className="mission-note">
+                      <strong style={{ whiteSpace: 'pre-line' }}>{mission.prompt}</strong>
+                      <b>{isThai ? 'คำตอบที่ถูก' : 'Correct answer'} · {mission.choices[mission.answer]}</b>
+                      {mission.formula}<p>{mission.explanation[isThai ? 1 : 0]}</p>
+                    </div>}
                     {isOpen && matchedQ && (
                       <div style={{ borderTop: '1px solid var(--border)', paddingTop: 12 }}>
                         <QuestionRenderer

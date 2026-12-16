@@ -153,6 +153,10 @@ export interface Lesson {
 export interface AttemptRecord {
   id: string;
   questionId: string;
+  usedHint?: boolean;
+  answerText?: string;
+  contentKey?: string;
+  xp?: number;
   reviewQuestion?: Question; // Generated values cannot be reconstructed from the ID alone.
   section: SectionId;
   format: QuestionFormat;
@@ -185,6 +189,7 @@ export interface SM2State {
 }
 
 export interface MockExamResult {
+  xp?: number;
   id: string;
   mockNumber: number; // 1-6
   dateTs: number;
@@ -202,6 +207,7 @@ export interface MockExamResult {
 
 export interface OfficialMockEntry {
   id: string;
+  reportedTotal?: boolean;
   examNumber: number; // 1-6 on mba.com
   date: string;
   qrScore: number;
@@ -221,7 +227,31 @@ export interface TutorMessage {
   audioText?: string;
 }
 
+export interface MissionResult {
+  section: SectionId;
+  day: string;
+  recall: boolean;
+  correct: number;
+  count: number;
+  xp: number;
+  weeklyWin?: boolean;
+}
+
+export interface Mission {
+  section: SectionId;
+  minutes: 5 | 10 | 20;
+  recall: boolean;
+  sequence: number;
+  index: number; // -1 for the example, then question index, then reflection
+  hinted?: boolean;
+  selected?: number;
+  answers: { choice: number; correct: boolean; xp: number }[];
+}
+
 export interface UserState {
+  weeklyDays?: number;
+  mission?: Mission;
+  missionHistory?: MissionResult[];
   targetScore: number; // default 705
   studyTrack: StudyTrack;
   languageMode: LanguageMode;

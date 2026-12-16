@@ -6,6 +6,7 @@ import {
 } from 'lucide-react';
 import type { LanguageMode, NavTab } from '../types/gmat';
 import type { SignedInUser } from './GoogleSignInPanel';
+import { levelSize } from '../utils/missions';
 import { GlobalPodcastDock } from './GlobalPodcastDock';
 import { usePodcastPlayer } from '../context/PodcastPlayerContext';
 
@@ -18,7 +19,7 @@ interface LayoutProps {
   onLanguageChange: (mode: LanguageMode) => void;
   darkMode: boolean;
   onToggleDark: () => void;
-  streak: number;
+  weekly: { count: number; goal: number };
   xp: number;
   syncStatus: 'idle' | 'syncing' | 'synced';
   user: SignedInUser | null;
@@ -44,7 +45,7 @@ const resources: Item[] = [
 
 export function Layout({
   activeTab, destination, onNavigate, languageMode, onLanguageChange, darkMode,
-  onToggleDark, streak, xp, syncStatus, user, onSyncNow, onOpenPlan, onTour, children
+  onToggleDark, weekly, xp, syncStatus, user, onSyncNow, onOpenPlan, onTour, children
 }: LayoutProps) {
   const [collapsed, setCollapsed] = useState(false);
   const { currentEpisode } = usePodcastPlayer();
@@ -79,10 +80,10 @@ export function Layout({
         <div className="sidebar-footer">
           <div className="level-card">
             <div><span className="level-star"><Sparkles size={18} fill="#ffc942" /></span>
-              <strong>{th ? 'เลเวล' : 'Level'} {1 + Math.floor(xp / 150)}</strong>
-              <small>{xp % 150} / 150 XP</small>
+              <strong>{th ? 'เลเวล' : 'Level'} {1 + Math.floor(xp / levelSize)}</strong>
+              <small>{xp % levelSize} / {levelSize} XP</small>
             </div>
-            <progress max="150" value={xp % 150} aria-label="Level progress" />
+            <progress max={levelSize} value={xp % levelSize} aria-label="Level progress" />
           </div>
           <button className="nav-btn" title={th ? 'ตั้งค่าแผน' : 'Study settings'} onClick={onOpenPlan}><Settings2 size={20}/><span>{th ? 'ตั้งค่าแผน' : 'Study settings'}</span></button>
           <button className="nav-btn" title={th ? 'แนะนำแอป' : 'App tour'} onClick={onTour}><CircleHelp size={20}/><span>{th ? 'แนะนำแอป' : 'App tour'}</span></button>
@@ -96,7 +97,7 @@ export function Layout({
             <strong>{label(current)}</strong>
           </div>
           <div className="topbar-controls">
-            <span className="streak"><Flame size={19} fill="#ff9645" stroke="#f57927" />{streak} {th ? 'วันติด' : 'day streak'}</span>
+            <span className="streak"><Flame size={19} fill="#ff9645" stroke="#f57927" />{weekly.count}/{weekly.goal} {th ? 'วันในสัปดาห์นี้' : 'days this week'}</span>
             <label className="language-control">
               <Globe2 size={18} />{th ? 'ไทย + EN' : languageMode === 'EN_HINT' ? 'EN + hints' : 'English'}<ChevronDown size={14}/>
               <select aria-label="Language mode" value={languageMode} onChange={e => onLanguageChange(e.target.value as LanguageMode)}>

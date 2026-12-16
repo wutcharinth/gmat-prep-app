@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import {
   Bookmark,
   BookOpen,
@@ -28,7 +28,7 @@ interface QuestionRendererProps {
   mode: 'TUTOR' | 'EXAM';
   isBookmarked: boolean;
   onToggleBookmark: () => void;
-  onSubmitAnswer: (isCorrect: boolean, timeSec: number, selectedSummary: string) => void;
+  onSubmitAnswer: (isCorrect: boolean, timeSec: number, selectedSummary: string, usedHint: boolean) => void;
   onNext?: () => void;
   nextLabel?: string;
   initialSubmitted?: boolean;
@@ -53,6 +53,7 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
   const [submitted, setSubmitted] = useState(initialSubmitted);
   const [isCorrect, setIsCorrect] = useState<boolean | null>(null);
   const [elapsedSec, setElapsedSec] = useState(0);
+  const guided = useRef(false);
   const [showHint, setShowHint] = useState(false);
   const [calcOpen, setCalcOpen] = useState(false);
   const [activeMsrTab, setActiveMsrTab] = useState(0);
@@ -70,6 +71,7 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
     setIsCorrect(null);
     setElapsedSec(0);
     setShowHint(false);
+    guided.current = false;
     setActiveMsrTab(0);
     setSortCol(null);
     setSortAsc(true);
@@ -81,6 +83,10 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
     const t = window.setInterval(() => setElapsedSec((s) => s + 1), 1000);
     return () => window.clearInterval(t);
   }, [submitted, question.id]);
+
+  useEffect(() => {
+    if (question.stemThHint && languageMode === 'TH_ASSIST') guided.current = true;
+  }, [question, languageMode]);
 
   const sortedRows = useMemo(() => {
     if (!question.tableData) return [];
@@ -127,7 +133,7 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
 
     setSubmitted(true);
     setIsCorrect(correct);
-    onSubmitAnswer(correct, elapsedSec, summary);
+    onSubmitAnswer(correct, elapsedSec, summary, showHint || guided.current);
   };
 
   const toggleEliminate = (idx: number, e: React.MouseEvent) => {

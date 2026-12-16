@@ -122,9 +122,9 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({
     },
     PACING: {
       titleTh: 'คุมเวลาอยู่หมัดด้วยกฎ 1 นาที & สิทธิ์แก้ 3 ข้อ/พาร์ท',
-      titleEn: 'Lock down pacing with the 1-Min Check & 3-Edit CAT Review',
-      fixTh: 'จับเวลาทุกข้อพร้อมแจ้งเตือนสีส้ม/แดง และฝึกตัดใจปักธงใน CAT Mock 6 ชุด',
-      fixEn: 'Live amber/red pacing alerts and authentic 3-edit section review across 6 CAT mocks.'
+      titleEn: 'Lock down pacing with the 1-Min Check & 3-Edit Review',
+      fixTh: 'จับเวลาทุกข้อพร้อมแจ้งเตือนสีส้ม/แดง และฝึกตัดใจปักธงใน ชุดสอบสั้น',
+      fixEn: 'Live amber/red pacing alerts and authentic 3-edit section review across six mini mock slots.'
     }
   };
 
@@ -168,7 +168,7 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({
                 <StudyOwlMascot mood="hero" size={88} isThai={isThai} />
               </div>
 
-              <span className="eyebrow">GMAT Focus 675–705+</span>
+              <span className="eyebrow">GMAT Focus 705+</span>
               <h2 className="onboard-title" style={{ fontSize: 24 }}>
                 {isThai ? (
                   <>
@@ -211,7 +211,7 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({
                 {[
                   { Icon: BookOpen, label: isThai ? 'เรียนเป็นขั้น' : 'Visual steps' },
                   { Icon: Target, label: isThai ? 'ฝึกครบ 8 แบบ' : '8-format drills' },
-                  { Icon: Clock, label: isThai ? 'สอบ CAT จริง' : 'Real CAT pace' }
+                  { Icon: Clock, label: isThai ? 'ฝึกจับเวลา' : 'Timed practice' }
                 ].map(({ Icon, label }, i) => (
                   <div
                     key={label}
@@ -430,8 +430,8 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({
               </h2>
               <p className="onboard-desc">
                 {isThai
-                  ? 'ซิงค์คะแนน บทเรียน สมุดข้อผิด และผลสอบ CAT ระหว่างมือถือกับคอมพิวเตอร์ตลอดเวลา'
-                  : 'Keep your lessons, review history, XP, and CAT Mocks synced automatically across phone & computer.'}
+                  ? 'ซิงค์คะแนน บทเรียน สมุดข้อผิด และผลสอบสั้น ระหว่างมือถือกับคอมพิวเตอร์ตลอดเวลา'
+                  : 'Keep your lessons, review history, XP, and mini mocks synced automatically across phone & computer.'}
               </p>
 
               <GoogleSignInPanel

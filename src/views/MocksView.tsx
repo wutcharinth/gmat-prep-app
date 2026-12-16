@@ -27,7 +27,10 @@ import {
   getFocusPercentile
 } from '../utils/catEngine';
 
+import { localDay } from '../utils/missions';
+
 interface MocksViewProps {
+  showOfficial: boolean;
   languageMode: LanguageMode;
   attempts: AttemptRecord[];
   mockResults: MockExamResult[];
@@ -61,7 +64,7 @@ interface ActiveMockState {
 }
 
 export const MocksView: React.FC<MocksViewProps> = ({
-  languageMode,
+  languageMode, showOfficial,
   attempts,
   mockResults,
   officialMocks,
@@ -70,21 +73,24 @@ export const MocksView: React.FC<MocksViewProps> = ({
   onCompleteMock,
   onAddOfficialMock
 }) => {
-  const [subTab, setSubTab] = useState<'CAT' | 'OFFICIAL' | 'ANALYTICS'>('CAT');
+  const [subTab, setSubTab] = useState<'CAT' | 'OFFICIAL' | 'ANALYTICS'>(showOfficial ? 'OFFICIAL' : 'CAT');
   const [selectedOrderIdx, setSelectedOrderIdx] = useState(0);
   const [activeMock, setActiveMock] = useState<ActiveMockState | null>(null);
 
   // Official mba.com mock form
   const [offExamNum, setOffExamNum] = useState(1);
-  const [offQR, setOffQR] = useState(82);
-  const [offVR, setOffVR] = useState(81);
-  const [offDI, setOffDI] = useState(80);
+  const [reported, setReported] = useState('');
+  const [examDate, setExamDate] = useState(localDay());
+  const [offQR, setOffQR] = useState('');
+  const [offVR, setOffVR] = useState('');
+  const [offDI, setOffDI] = useState('');
   const [offNotes, setOffNotes] = useState('');
 
   const isThai = languageMode === 'TH_ASSIST';
 
+  const running = !!activeMock && activeMock.phase !== 'FINISHED';
   useEffect(() => {
-    if (!activeMock || activeMock.phase === 'FINISHED') return;
+    if (!running) return;
     const t = window.setInterval(() => {
       setActiveMock((prev) => {
         if (!prev || prev.phase === 'FINISHED') return prev;
@@ -92,9 +98,9 @@ export const MocksView: React.FC<MocksViewProps> = ({
       });
     }, 1000);
     return () => window.clearInterval(t);
-  }, [activeMock?.phase, activeMock?.sectionIdx]);
+  }, [running, activeMock?.sectionIdx]);
 
-  const startCatMock = (mockNumber: number) => {
+  const startMiniMock = (mockNumber: number) => {
     const qrQ = [
       ...CURATED_QUESTIONS.filter((q) => q.section === 'QR'),
       ...generateParametricQuestions(2, 'QR')
@@ -114,7 +120,7 @@ export const MocksView: React.FC<MocksViewProps> = ({
       answers: {},
       editsUsed: { QR: 0, VR: 0, DI: 0 },
       phase: 'TESTING',
-      sectionSecondsLeft: 45 * 60,
+      sectionSecondsLeft: 10 * 60,
       editingQuestionId: null
     });
   };
@@ -131,7 +137,8 @@ export const MocksView: React.FC<MocksViewProps> = ({
       if (!ans) continue;
       newAttempts.push({
         id: `mock-${mock.mockNumber}-${q.id}-${Date.now()}`,
-        questionId: q.id,
+        questionId: q.id, answerText: ans.summary,
+        contentKey: q.isParametric ? [q.stem, ...q.statements ?? []].join(' ') : undefined,
         reviewQuestion: q.isParametric && (!ans.isCorrect || ans.timeSec > 150) ? q : undefined,
         section: q.section,
         format: q.format,
@@ -149,6 +156,7 @@ export const MocksView: React.FC<MocksViewProps> = ({
     const diScore = estimateSectionScore(newAttempts, 'DI');
     const totalScore = computeFocusTotalScore(qrScore, vrScore, diScore);
     const result: MockExamResult = {
+      xp: mockResults.some(r => r.mockNumber === mock.mockNumber) ? 0 : 120,
       id: `mockres-${Date.now()}`,
       mockNumber: mock.mockNumber,
       dateTs: Date.now(),
@@ -175,7 +183,7 @@ export const MocksView: React.FC<MocksViewProps> = ({
     return `${m.toString().padStart(2, '0')}:${s.toString().padStart(2, '0')}`;
   };
 
-  // Active CAT Mock Runner
+  // Active mini mock
   if (activeMock) {
     const currentSection = activeMock.sectionOrder[activeMock.sectionIdx];
     const secQuestions = activeMock.questionsBySection[currentSection];
@@ -186,33 +194,18 @@ export const MocksView: React.FC<MocksViewProps> = ({
         <div className="card-elevated" style={{ maxWidth: 680, margin: '0 auto', textAlign: 'center', display: 'flex', flexDirection: 'column', gap: 16 }}>
           <Trophy size={42} color="var(--teal)" style={{ margin: '0 auto' }} />
           <h2 style={{ fontSize: 24, fontWeight: 800 }}>
-            CAT Mock #{activeMock.mockNumber} Complete!
+            Mini mock #{activeMock.mockNumber} Complete!
           </h2>
-          {latest && (
-            <>
-              <div className="mono" style={{ fontSize: 52, fontWeight: 800, color: 'var(--teal)', lineHeight: 1 }}>
-                {latest.totalScore}
-              </div>
-              <div style={{ color: 'var(--muted)', fontWeight: 600 }}>
-                {latest.percentile}
-                {latest.percentile % 100 >= 11 && latest.percentile % 100 <= 13
-                  ? 'th'
-                  : latest.percentile % 10 === 1
-                    ? 'st'
-                    : latest.percentile % 10 === 2
-                      ? 'nd'
-                      : latest.percentile % 10 === 3
-                        ? 'rd'
-                        : 'th'}{' '}
-                Percentile • {latest.correctCount}/{latest.questionCount} Correct
-              </div>
-              <div className="grid-3">
-                <div className="card"><strong>QR</strong><div className="mono" style={{ fontSize: 22, fontWeight: 800 }}>{latest.qrScore}</div></div>
-                <div className="card"><strong>VR</strong><div className="mono" style={{ fontSize: 22, fontWeight: 800 }}>{latest.vrScore}</div></div>
-                <div className="card"><strong>DI</strong><div className="mono" style={{ fontSize: 22, fontWeight: 800 }}>{latest.diScore}</div></div>
-              </div>
-            </>
-          )}
+          {latest && <>
+            <strong style={{ fontSize: 38, color: 'var(--teal)' }}>{latest.correctCount} / {latest.questionCount}</strong>
+            <p>{isThai ? 'จำนวนข้อถูกในการสอบสั้น คะแนนสอบฝึกทางการบันทึกแยกกัน' : 'Questions correct. Log your official practice score separately.'}</p>
+            <div className="grid-3">{activeMock.sectionOrder.map(key => {
+              const questions = activeMock.questionsBySection[key];
+              return <div key={key} className="card"><strong>{key}</strong>
+                <div>{questions.filter(q => activeMock.answers[q.id]?.isCorrect).length} / {questions.length}</div>
+              </div>;
+            })}</div>
+          </>}
           <button type="button" className="btn btn-primary" style={{ alignSelf: 'center' }} onClick={() => setActiveMock(null)}>
             Back to Mock Center
           </button>
@@ -238,7 +231,7 @@ export const MocksView: React.FC<MocksViewProps> = ({
               </p>
             </div>
             <div style={{ display: 'flex', gap: 10, alignItems: 'center' }}>
-              <span className="timer-pill"><Clock size={14} /> {formatClock(activeMock.sectionSecondsLeft)}</span>
+              <span className="timer-pill"><Clock size={14} /> {activeMock.sectionSecondsLeft ? formatClock(activeMock.sectionSecondsLeft) : (isThai ? 'เกินเวลาเป้าหมาย' : 'Over target')}</span>
               <button
                 type="button"
                 className="btn btn-primary"
@@ -249,7 +242,7 @@ export const MocksView: React.FC<MocksViewProps> = ({
                       sectionIdx: activeMock.sectionIdx + 1,
                       qIdx: 0,
                       phase: 'TESTING',
-                      sectionSecondsLeft: 45 * 60,
+                      sectionSecondsLeft: 10 * 60,
                       editingQuestionId: null
                     });
                   } else {
@@ -274,7 +267,7 @@ export const MocksView: React.FC<MocksViewProps> = ({
               </button>
               <QuestionRenderer
                 question={editingQ}
-                languageMode={languageMode}
+                languageMode="EN_EXAM"
                 mode="EXAM"
                 isBookmarked={bookmarkedIds.includes(editingQ.id)}
                 onToggleBookmark={() => onToggleBookmark(editingQ.id)}
@@ -330,19 +323,19 @@ export const MocksView: React.FC<MocksViewProps> = ({
       <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
         <div className="card" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 10, padding: '12px 16px' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
-            <span className="badge badge-teal">CAT Mock #{activeMock.mockNumber}</span>
+            <span className="badge badge-teal">Mini mock #{activeMock.mockNumber}</span>
             <strong>Section {activeMock.sectionIdx + 1}/3: {currentSection}</strong>
             <span className="badge badge-muted">Q {activeMock.qIdx + 1} / {secQuestions.length}</span>
           </div>
           <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-            <span className="timer-pill"><Clock size={14} /> {formatClock(activeMock.sectionSecondsLeft)}</span>
+            <span className="timer-pill"><Clock size={14} /> {activeMock.sectionSecondsLeft ? formatClock(activeMock.sectionSecondsLeft) : (isThai ? 'เกินเวลาเป้าหมาย' : 'Over target')}</span>
             <button type="button" className="btn btn-ghost btn-sm" onClick={() => setActiveMock(null)}>Exit</button>
           </div>
         </div>
 
         <QuestionRenderer
           question={currentQ}
-          languageMode={languageMode}
+          languageMode="EN_EXAM"
           mode="EXAM"
           isBookmarked={bookmarkedIds.includes(currentQ.id)}
           onToggleBookmark={() => onToggleBookmark(currentQ.id)}
@@ -371,7 +364,7 @@ export const MocksView: React.FC<MocksViewProps> = ({
 
         <div className="seg-tabs">
           <button type="button" className={`seg-tab ${subTab === 'CAT' ? 'active' : ''}`} onClick={() => setSubTab('CAT')}>
-            {isThai ? 'สอบจำลอง CAT (6 ชุด)' : '6 CAT Mocks'}
+            {isThai ? 'สอบสั้น' : 'Mini mocks'}
           </button>
           <button type="button" className={`seg-tab ${subTab === 'OFFICIAL' ? 'active' : ''}`} onClick={() => setSubTab('OFFICIAL')}>
             {isThai ? 'บันทึก mba.com 1–6' : 'mba.com 1–6 Log'}
@@ -383,7 +376,7 @@ export const MocksView: React.FC<MocksViewProps> = ({
         </div>
       </div>
 
-      {/* SUB-TAB 1: 6 CAT MOCKS */}
+      {/* SUB-TAB 1: MINI MOCKS */}
       {subTab === 'CAT' && (
         <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
           <div className="card">
@@ -404,6 +397,7 @@ export const MocksView: React.FC<MocksViewProps> = ({
             </div>
           </div>
 
+          <p className="page-sub">{isThai ? 'บันทึกได้หกชุด ชุดละ 13 ข้อจากคลังเดียวกัน อาจพบข้อซ้ำ' : 'Six practice slots with 13 questions each. Questions can repeat across slots.'}</p>
           <div className="grid-3">
             {[1, 2, 3, 4, 5, 6].map((num) => {
               const prev = mockResults.find((m) => m.mockNumber === num);
@@ -411,22 +405,18 @@ export const MocksView: React.FC<MocksViewProps> = ({
                 <div key={num} className="card" style={{ display: 'flex', flexDirection: 'column', justifyContent: 'space-between', gap: 12 }}>
                   <div>
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 6 }}>
-                      <span className="badge badge-teal">CAT Mock #{num}</span>
-                      {prev && <span className="badge badge-success"><CheckCircle2 size={12} /> {prev.totalScore}</span>}
+                      <span className="badge badge-teal">Mini mock #{num}</span>
+                      {prev && <span className="badge badge-success"><CheckCircle2 size={12} /> {prev.correctCount}/{prev.questionCount}</span>}
                     </div>
                     <strong style={{ fontSize: 16, display: 'block' }}>
-                      {num === 1
-                        ? isThai ? 'ชุดวัดระดับตั้งต้น (Baseline CAT)' : 'Baseline Diagnostic CAT'
-                        : num >= 5
-                          ? isThai ? `ชุดจำลองระดับ 705+ Elite #${num}` : `705+ Elite Calibration #${num}`
-                          : isThai ? `ชุดสอบจำลองปรับระดับ #${num}` : `Full Adaptive CAT #${num}`}
+                      {num === 1 ? (isThai ? 'วัดระดับเบื้องต้น' : 'Quick diagnostic') : (isThai ? 'ฝึกจับเวลา' : 'Timed practice')}
                     </strong>
                     <p style={{ fontSize: 13, color: 'var(--muted)', marginTop: 4 }}>
-                      {isThai ? '3 พาร์ท • จับเวลา 45 นาที/พาร์ท • แก้คำตอบได้ 3 ข้อ/พาร์ท' : '3 sections • 45m/section • DI calculator • 3-edit review'}
+                      {isThai ? '3 พาร์ท • เป้าหมาย 10 นาที/พาร์ท • แก้คำตอบได้ 3 ข้อ/พาร์ท' : '3 sections • 10 min target per section • 3-edit review'}
                     </p>
                   </div>
-                  <button type="button" className="btn btn-primary btn-sm" onClick={() => startCatMock(num)}>
-                    <Play size={14} /> {prev ? (isThai ? 'สอบใหม่อีกครั้ง' : 'Retake Mock') : (isThai ? 'เริ่มทำข้อสอบ' : 'Start CAT Mock')}
+                  <button type="button" className="btn btn-primary btn-sm" onClick={() => startMiniMock(num)}>
+                    <Play size={14} /> {prev ? (isThai ? 'สอบใหม่อีกครั้ง' : 'Retake Mock') : (isThai ? 'เริ่มทำข้อสอบ' : 'Start mini mock')}
                   </button>
                 </div>
               );
@@ -445,6 +435,14 @@ export const MocksView: React.FC<MocksViewProps> = ({
                 {isThai ? 'บันทึกผลสอบจริง Official mba.com Practice Exams 1–6' : 'Official mba.com Practice Exams 1–6 Tracker'}
               </h2>
             </div>
+            <div className="grid-2">
+              <label>{isThai ? 'คะแนนรวมตามรายงาน' : 'Reported total'} (205–805)
+                <input type="number" className="input mono" min={205} max={805} step={10} value={reported} onChange={e => setReported(e.target.value)}/>
+              </label>
+              <label>{isThai ? 'วันที่สอบ' : 'Exam date'}
+                <input type="date" className="input" max={localDay()} value={examDate} onChange={e => setExamDate(e.target.value)}/>
+              </label>
+            </div>
             <div className="grid-4">
               <div>
                 <label style={{ fontSize: 12.5, fontWeight: 700, display: 'block', marginBottom: 4 }}>mba.com Exam #</label>
@@ -456,15 +454,15 @@ export const MocksView: React.FC<MocksViewProps> = ({
               </div>
               <div>
                 <label style={{ fontSize: 12.5, fontWeight: 700, display: 'block', marginBottom: 4 }}>QR (60–90)</label>
-                <input type="number" min={60} max={90} className="input mono" value={offQR} onChange={(e) => setOffQR(Number(e.target.value))} />
+                <input type="number" min={60} max={90} className="input mono" aria-label="QR" value={offQR} onChange={(e) => setOffQR(e.target.value)} />
               </div>
               <div>
                 <label style={{ fontSize: 12.5, fontWeight: 700, display: 'block', marginBottom: 4 }}>VR (60–90)</label>
-                <input type="number" min={60} max={90} className="input mono" value={offVR} onChange={(e) => setOffVR(Number(e.target.value))} />
+                <input type="number" min={60} max={90} className="input mono" aria-label="VR" value={offVR} onChange={(e) => setOffVR(e.target.value)} />
               </div>
               <div>
                 <label style={{ fontSize: 12.5, fontWeight: 700, display: 'block', marginBottom: 4 }}>DI (60–90)</label>
-                <input type="number" min={60} max={90} className="input mono" value={offDI} onChange={(e) => setOffDI(Number(e.target.value))} />
+                <input type="number" min={60} max={90} className="input mono" aria-label="DI" value={offDI} onChange={(e) => setOffDI(e.target.value)} />
               </div>
             </div>
             <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', alignItems: 'center' }}>
@@ -479,22 +477,24 @@ export const MocksView: React.FC<MocksViewProps> = ({
               <button
                 type="button"
                 className="btn btn-primary"
+                disabled={!examDate || examDate > localDay() || Number(reported) < 205 || Number(reported) > 805 ||
+                  Number(reported) % 10 !== 5 || ![offQR, offVR, offDI].every(score => Number.isInteger(+score) && +score >= 60 && +score <= 90)}
                 onClick={() => {
-                  const total = computeFocusTotalScore(offQR, offVR, offDI);
                   onAddOfficialMock({
                     id: `off-${Date.now()}`,
                     examNumber: offExamNum,
-                    date: new Date().toISOString().slice(0, 10),
-                    qrScore: offQR,
-                    vrScore: offVR,
-                    diScore: offDI,
-                    totalScore: total,
+                    date: examDate, reportedTotal: true,
+                    qrScore: Number(offQR),
+                    vrScore: Number(offVR),
+                    diScore: Number(offDI),
+                    totalScore: Number(reported),
                     notes: offNotes
                   });
+                  setReported('');
                   setOffNotes('');
                 }}
               >
-                <Plus size={15} /> Log Official Score ({computeFocusTotalScore(offQR, offVR, offDI)})
+                <Plus size={15} /> {isThai ? 'บันทึกคะแนน' : 'Log official score'}
               </button>
             </div>
           </div>
@@ -519,7 +519,7 @@ export const MocksView: React.FC<MocksViewProps> = ({
                       <tr key={m.id}>
                         <td><strong>mba.com #{m.examNumber}</strong></td>
                         <td>{m.date}</td>
-                        <td className="mono" style={{ fontWeight: 800, color: 'var(--teal)' }}>{m.totalScore}</td>
+                        <td className="mono" style={{ fontWeight: 800, color: 'var(--teal)' }}>{m.totalScore} {!m.reportedTotal && (isThai ? '(ประมาณ)' : '(estimated)')}</td>
                         <td className="mono">{m.qrScore}</td>
                         <td className="mono">{m.vrScore}</td>
                         <td className="mono">{m.diScore}</td>
@@ -550,7 +550,7 @@ export const MocksView: React.FC<MocksViewProps> = ({
 
           {subtopicStats.length === 0 ? (
             <div style={{ padding: 28, textAlign: 'center', color: 'var(--muted)', background: 'var(--surface-2)', borderRadius: 12 }}>
-              {isThai ? 'เริ่มฝึกโจทย์หรือทำ CAT Mock อย่างน้อย 1 ชุด เพื่อดูกราฟวิเคราะห์จุดอ่อนรายบทครับ' : 'Complete a few practice questions or a CAT Mock to populate your sub-topic analytics.'}
+              {isThai ? 'เริ่มฝึกโจทย์หรือทำ ชุดสอบสั้นอย่างน้อย 1 ชุด เพื่อดูกราฟวิเคราะห์จุดอ่อนรายบทครับ' : 'Complete a few practice questions or a mini mock to populate your sub-topic analytics.'}
             </div>
           ) : (
             <div className="grid-2">

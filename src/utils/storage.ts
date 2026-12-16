@@ -23,7 +23,7 @@ export function getDefaultUserState(): UserState {
     darkMode: false,
     weeklyHoursGoal: 18,
     studyMinutesLogged: 0,
-    streakDays: 1,
+    streakDays: 0,
     lastActiveDate: todayISO(),
     completedLessons: [],
     bookmarkedQuestions: [],
@@ -35,7 +35,7 @@ export function getDefaultUserState(): UserState {
       {
         id: 'welcome-msg',
         role: 'assistant',
-        text: 'สวัสดีครับ! ผมคือติวเตอร์ GMAT Focus 675–705+ ส่วนตัวของคุณ\n\nคุณสามารถ:\n• พิมพ์โจทย์หรือคำถามได้ทั้งภาษาไทยและอังกฤษ\n• กดแนบรูปภาพ/แคปหน้าจอโจทย์ (เหมือนส่งใน LINE)\n• อัปโหลดไฟล์ PDF ชีทเรียนหรือ Official Guide เพื่อให้ช่วยสรุปและอธิบายเฉลยทีละขั้นครับ',
+        text: 'สวัสดีครับ! ผมคือติวเตอร์ GMAT Focus 705+ ส่วนตัวของคุณ\n\nคุณสามารถ:\n• พิมพ์โจทย์หรือคำถามได้ทั้งภาษาไทยและอังกฤษ\n• กดแนบรูปภาพ/แคปหน้าจอโจทย์ (เหมือนส่งใน LINE)\n• อัปโหลดไฟล์ PDF ชีทเรียนหรือ Official Guide เพื่อให้ช่วยสรุปและอธิบายเฉลยทีละขั้นครับ',
         timestamp: Date.now()
       }
     ],

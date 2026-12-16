@@ -1,0 +1,116 @@
+.mission-welcome,.week-heading,.week-heading button,.mission-kicker,.mission-level,.mission-example,.baseline-link,.skill-awards>div {
+  display:flex; align-items:center; gap:8px
+}
+.mission-welcome,.week-heading {justify-content:space-between}
+.mission-welcome h2 {font-size:clamp(23px,2.4vw,34px);font-weight:800;letter-spacing:-.04em;line-height:1.24;overflow-wrap:anywhere}
+.mission-welcome .track-picker {background:var(--surface);border-color:var(--border);color:var(--teal-ink);min-height:40px;white-space:nowrap}
+.mission-welcome .text-link {color:var(--muted);font-weight:600}
+.mission-grid {display:grid;grid-template-columns:minmax(0,1.85fr) minmax(306px,1fr);gap:20px}
+.mission-kicker {color:var(--teal-ink);font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:.1em}
+.daily .mission-kicker {color:#006750}
+.daily .summit-copy {width:68%;padding:30px}
+.daily h1 {font-size:clamp(30px,3vw,42px);line-height:1.12;text-wrap:balance;margin:14px 0 11px;letter-spacing:-.045em}
+.daily .mountains {top:0;width:85%;aspect-ratio:auto;mask-image:linear-gradient(to right,transparent 14%,#000 63%)}
+.daily .mountains img {left:52%;width:36%;height:58%;bottom:7%}
+.daily p {max-width:88%;font-size:14px}
+.mission-times {display:flex;background:#ffffffbb;border:1px solid #b9e4d5;padding:4px;border-radius:13px;width:min(100%,260px);margin-top:18px}
+.mission-times button {font-size:13px;flex:1;color:#356257;font-weight:700;padding:9px 0;border-radius:9px}
+.mission-times button[aria-pressed=true]{background:#133d38;color:white}
+.daily .summit-actions {margin-top:14px;gap:14px;flex-wrap:wrap}
+.daily .summit-actions span {color:#794700;padding:0;gap:4px;font-size:12px;font-weight:750}
+.daily .text-link {color:#056249}
+.goal-panel {display:flex;flex-direction:column;justify-content:center;padding:22px;position:relative}
+.mission-level {gap:14px}
+.mission-level>div {flex:1;display:grid;gap:4px}
+.mission-level strong {font-size:18px;letter-spacing:-.03em}
+.goal-panel small,.mission-card small,.skill-awards small {display:block;font-size:12.5px;color:var(--ink-2);line-height:1.55;font-weight:530}
+.goal-panel progress,.mission-session progress {display:block;width:100%;height:8px;border:none;background:var(--surface-2);border-radius:9px;overflow:hidden;accent-color:var(--teal)}
+:is(.mission-level,.mission-session) progress::-webkit-progress-bar {background:var(--surface-2)}
+:is(.mission-level,.mission-session) progress::-webkit-progress-value {background:var(--teal);border-radius:9px}
+.goal-panel summary,.mission-card summary {cursor:pointer;color:var(--teal-ink);font-weight:700;font-size:13px}
+.xp-rules {margin-top:8px;font-size:13px;color:var(--ink-2);line-height:1.6}
+.xp-rules p {margin-top:8px}
+.week-heading {margin-top:16px;padding-top:18px;border-top:1px solid var(--border);font-size:14px}
+.week-heading button {font-weight:750}
+.week-heading b,.baseline-link {color:var(--teal-ink)}
+.week-days {display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin:16px 0}
+.week-days>div {font-size:11px;font-weight:750;color:var(--muted);text-align:center}
+.week-days span {display:grid;place-items:center;margin:7px auto 0;background:var(--surface-2);color:var(--ink-2);border-radius:50%;aspect-ratio:1;max-width:34px}
+.week-days .hit span {background:var(--teal-soft);color:var(--teal-ink)}
+.week-days [aria-current] span {outline:2px solid #66c8a9;outline-offset:2px;background:#047b62;color:white}
+.baseline-link {font-size:14px;gap:0;line-height:1.6}
+.skill-awards {display:grid;gap:10px;margin-top:17px}
+.skill-awards>div {font-size:14px;font-weight:700;gap:12px;line-height:1.6}
+.skill-awards svg {color:var(--muted)}
+.skill-awards .earned svg {color:var(--teal-ink);fill:#ffd365}
+.mission-session,.mission-card {max-width:700px;margin:0 auto}
+.mission-session .panel-title {font-size:14px;text-align:right}
+.mission-session .panel-title button {flex-shrink:0}
+.mission-session progress {margin-bottom:19px;background:var(--border)}
+.mission-session>progress::-webkit-progress-bar {background:var(--border)}
+.mission-card {padding:clamp(20px,3.7vw,38px);display:grid;grid-template-columns:minmax(0,1fr);gap:20px;line-height:1.65;color:var(--ink);font-size:15px}
+.mission-card h1 {font-size:clamp(20px,2.5vw,27px);font-weight:780;line-height:1.4;white-space:pre-line;letter-spacing:-.025em}
+.mission-example {padding:26px 10px;justify-content:center;background:var(--teal-soft);color:var(--teal-ink);border-radius:18px;font-size:clamp(20px,4vw,32px);gap:clamp(6px,2vw,24px)}
+.mission-example small {font-weight:700;color:inherit}
+.mission-card summary svg {vertical-align:middle}
+.mission-card .btn {min-height:48px;width:100%;justify-content:center}
+.mission-card div>.btn {margin:14px 0 6px}
+.mission-options {display:grid;gap:9px}
+.mission-options button {display:flex;align-items:center;text-align:left;gap:14px;min-height:50px;line-height:1.4;font-size:15px;border:1px solid var(--border);padding:9px 14px;border-radius:13px;font-weight:600}
+.mission-options button b {display:grid;place-items:center;flex:none;font-size:13px;width:29px;height:29px;border-radius:8px;background:var(--surface-2)}
+.mission-options button svg {flex:none;margin-left:auto}
+.mission-options button:disabled {opacity:1;cursor:default}
+.mission-options button:is([aria-pressed=true],.correct) {border-color:var(--teal);color:var(--teal-ink);background:var(--teal-soft)}
+.mission-options button:is([aria-pressed=true],.correct) b {background:#047b62;color:white}
+.mission-note {background:var(--teal-soft);color:var(--teal-ink);border-radius:15px;padding:17px;display:grid;gap:6px}
+.mission-note.missed,.mission-options button.incorrect[aria-pressed=true] {color:#844513;background:#fff5e4;border-color:#e78c33}
+.mission-note.missed summary {color:inherit}
+.mission-card [role=status],.mission-card>div:last-child {scroll-margin-block:90px 105px}
+.has-mini-player .mission-card>div:last-child {scroll-margin-bottom:196px}
+.mission-result {text-align:center;max-width:540px}
+.mission-result img {margin:auto}
+.mission-result .mission-kicker {justify-content:center}
+.study-settings {max-height:90dvh;overflow-y:auto}
+@media(max-width:1140px){
+  .mission-grid{grid-template-columns:1fr;gap:15px}
+  .daily .mountains{width:70%}
+  .daily .mountains img{width:32%;height:70%;left:45%}
+  .daily .summit-copy{width:62%}
+  .goal-panel{display:grid;grid-template-columns:1fr 1.2fr;column-gap:30px}
+  .mission-level{grid-row:1/3}
+  .week-heading{grid-area:1/2;border:0;margin:0;padding:0}
+  .week-days{grid-area:2/2}
+  .xp-rules{grid-area:3/1;margin:0}
+}
+@media(max-width:600px){
+  .daily .summit-copy{width:100%;padding:20px 19px clamp(124px,34vw,205px)}
+  .daily .mountains{top:auto;width:110%;height:54%;mask-image:linear-gradient(transparent,#000 46%)}
+  .daily .mountains img{height:53%;width:29%;left:40%;bottom:6%}
+  .daily h1 {font-size:30px;margin:10px 0 8px}
+  .daily p{font-size:13px;max-width:100%}
+  .mission-times{width:100%;margin-top:12px}
+  .daily .summit-actions{align-items:center;flex-direction:row;margin-top:11px;gap:10px}
+  .daily .start-study{font-size:14px}
+  .mission-kicker{font-size:10.5px}
+  .goal-panel{display:flex;padding:19px}
+  .week-heading{padding-top:14px;margin-top:14px;border-top:1px solid var(--border)}
+  .xp-rules{margin-top:7px}
+  .mission-welcome h2{font-size:21px}
+  .mission-welcome .track-picker{font-size:12px;padding:5px 9px}
+  .mission-session .panel-title{font-size:12px}
+  .mission-card{font-size:14px;gap:15px}
+  .mission-options button{font-size:14px;gap:10px}
+  .mission-example{letter-spacing:-.03em}
+}
+@media(max-width:370px){
+  .daily .summit-copy {padding-inline:14px}
+  .daily .start-study{padding-inline:10px;font-size:13px}
+  .daily .summit-actions span{font-size:11px}
+  .mission-welcome h2{font-size:18px}
+  .baseline-link{font-size:12px}
+  .mission-example{padding-inline:4px}
+}
+.mission-history {border:1px solid var(--border);padding:14px;border-radius:15px;font-size:14px}
+.mission-history summary {color:var(--teal-ink);font-weight:700;cursor:pointer}
+.mission-history>div {padding-block:14px;line-height:1.65;border-top:1px solid var(--border);margin-top:12px}
+.mission-history b {white-space:pre-line}

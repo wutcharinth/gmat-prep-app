@@ -75,10 +75,10 @@ export const SignInModal: React.FC<SignInModalProps> = ({
     reason === 'milestone'
       ? isThai
         ? 'คุณเพิ่งเก็บความคืบหน้าจริง — ล็อกอิน Google 1 คลิกเพื่อให้คะแนนและสถิติอยู่กับคุณทุกเครื่องตลอดไป'
-        : 'You just logged real progress—sign in with Google in 1 tap so your streak, XP & review history never reset.'
+        : 'You just logged real progress—sign in with Google in 1 tap to sync mission progress, XP and review history.'
       : isThai
-        ? 'สลับเรียนระหว่างมือถือกับคอมได้ทันที ไม่มีสะดุด — บันทึกบทเรียน สมุดข้อผิด และผลสอบ CAT อัตโนมัติ'
-        : 'Switch seamlessly between phone and laptop—auto-saving lessons, review history, recall cards & CAT mocks.';
+        ? 'สลับเรียนระหว่างมือถือกับคอมได้ทันที ไม่มีสะดุด — บันทึกบทเรียน สมุดข้อผิด และผลสอบสั้น อัตโนมัติ'
+        : 'Switch seamlessly between phone and laptop—auto-saving lessons, review history, recall cards & mini mocks.';
 
   const handleAuthSuccess = (signedUser: SignedInUser, savedState: UserState | null) => {
     confetti({
@@ -221,15 +221,15 @@ export const SignInModal: React.FC<SignInModalProps> = ({
                   <Flame size={14} color="var(--coral)" />
                   <div>
                     <strong className="mono">{solvedCount} / {mocksDone}</strong>
-                    <span>{isThai ? 'โจทย์ / CAT' : 'Drills / CAT'}</span>
+                    <span>{isThai ? 'โจทย์ / สอบสั้น' : 'Drills / mocks'}</span>
                   </div>
                 </div>
               </div>
 
               <p style={{ fontSize: 13.5, color: 'var(--muted)', lineHeight: 1.55 }}>
                 {isThai
-                  ? 'ทุกบทเรียนที่เรียนจบ สมุดข้อผิด แฟลชการ์ด และคะแนน CAT Mocks ของคุณถูกบันทึกบน Cloudflare Cloud อัตโนมัติเรียบร้อยแล้ว'
-                  : 'Every completed lesson, review item, recall card, and CAT Mock score is automatically backed up to Cloudflare Cloud.'}
+                  ? 'ทุกบทเรียนที่เรียนจบ สมุดข้อผิด แฟลชการ์ด และคะแนน Mini mocks ของคุณถูกบันทึกบน Cloudflare Cloud อัตโนมัติเรียบร้อยแล้ว'
+                  : 'Every completed lesson, review item, recall card, and Mini mock score is automatically backed up to Cloudflare Cloud.'}
               </p>
 
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
@@ -268,8 +268,8 @@ export const SignInModal: React.FC<SignInModalProps> = ({
                 <div className="signin-stat-pill">
                   <Flame size={14} color="var(--coral)" />
                   <div>
-                    <strong className="mono">{state.streakDays}d • {solvedCount}</strong>
-                    <span>{isThai ? 'สถิติ & โจทย์' : 'Streak & Qs'}</span>
+                    <strong className="mono">{new Set(state.missionHistory?.map(m => m.day)).size}d • {solvedCount}</strong>
+                    <span>{isThai ? 'วันทำภารกิจและโจทย์' : 'Mission days & Qs'}</span>
                   </div>
                 </div>
               </div>

@@ -40,7 +40,7 @@ export const TipsPlaybook: React.FC<TipsPlaybookProps> = ({ languageMode }) => {
       desc: isThai
         ? 'คนส่วนใหญ่มักรีบจับเวลาเร็วเกินไปจนติดนิสัยเดา วิธีที่ผู้สอบ 705+ ใช้คือ เรียนทีละบท → ฝึกแบบ "ไม่จับเวลา" จนแม่น 85–90% → แล้วค่อยเร่งสปีดสู่เวลาสอบจริง (~2 นาที/ข้อ)'
         : 'Jumping straight into timed sets reinforces guessing. Top scorers master one topic at a time: learn concepts deeply → practice UNTIMED until 85–90%+ accurate → then compress to 2:00/Q.',
-      tip: isThai ? 'ใช้โหมด Tutor แบบไม่กดดันเวลาก่อน แล้วค่อยเปิด CAT Mock' : 'Use untimed Tutor drills first; use CAT Mocks to build speed & stamina.'
+      tip: isThai ? 'ใช้โหมด Tutor แบบไม่กดดันเวลาก่อน แล้วค่อยเปิด Mini mock' : 'Start with untimed drills. Use mini mocks to build speed.'
     },
     {
       num: '03',
@@ -167,8 +167,8 @@ export const TipsPlaybook: React.FC<TipsPlaybookProps> = ({ languageMode }) => {
             </strong>
             <span style={{ fontSize: 13.5, color: 'var(--muted)' }}>
               {isThai
-                ? '1. อ่านบทเรียนภาพ + ทำ Quick Check → 2. ฝึกปรับระดับจนได้ Streak 15 ข้อ → 3. สอบ CAT Mock + บันทึก mba.com'
-                : '1. Visual Lesson + Quick Check → 2. Untimed-to-Timed Streaks → 3. Full CAT Mocks + mba.com Official 1–6'}
+                ? '1. อ่านบทเรียนภาพ + ทำ Quick Check → 2. ฝึกปรับระดับจนได้ Streak 15 ข้อ → 3. สอบ Mini mock + บันทึก mba.com'
+                : '1. Visual Lesson + Quick Check → 2. Untimed-to-Timed Streaks → 3. Mini mocks + mba.com Official 1–6'}
             </span>
           </div>
         </div>

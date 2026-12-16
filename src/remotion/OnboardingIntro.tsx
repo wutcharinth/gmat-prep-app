@@ -156,7 +156,7 @@ const SceneHybridToolkit: React.FC<OnboardingIntroProps> = ({ isThai }) => {
 
   const cards = [
     { badge: 'TH + EN', title: isThai ? 'สลับภาษา 3 โหมด' : '3-Mode Bilingual UI', color: '#2DD4BF' },
-    { badge: 'CAT × 6', title: isThai ? 'สอบจำลอง + แก้ได้ 3 ข้อ' : '6 CAT Mocks + 3 Edits', color: '#60A5FA' },
+    { badge: 'Mini mocks', title: isThai ? 'สอบจำลอง + แก้ได้ 3 ข้อ' : 'Short drills + 3 edits', color: '#60A5FA' },
     { badge: 'GEMINI', title: isThai ? 'ถ่ายรูปโจทย์ / PDF OCR' : 'Photo & PDF OCR Tutor', color: '#FB923C' },
     { badge: 'VOICE', title: isThai ? 'ฟังสรุปเดินทางไทย-อังกฤษ' : 'Commute Voice Briefings', color: '#F472B6' }
   ];

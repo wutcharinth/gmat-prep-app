@@ -4,6 +4,7 @@ import '@fontsource-variable/plus-jakarta-sans';
 import '@fontsource-variable/noto-sans-thai';
 import './index.css';
 import './study.css';
+import './missions.css';
 import App from './App.tsx';
 
 if ('serviceWorker' in navigator) {
