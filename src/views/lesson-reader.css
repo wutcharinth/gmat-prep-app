@@ -1,0 +1,60 @@
+.lesson-reader {width:min(100%,1000px);margin-inline:auto}
+.lesson-reader .page-header {margin:0;gap:12px;flex-wrap:wrap}
+.library-trigger,.reader-footer button,.library-filters button {
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:42px;
+  padding:9px 14px;font-size:14px;font-weight:700;color:var(--teal-ink);border-radius:12px
+}
+.library-trigger {border:1px solid var(--border);background:var(--surface)}
+.lesson-library {margin:auto;width:min(620px,94vw);max-height:82dvh;border:0;border-radius:22px;color:var(--ink);background:var(--surface);padding:0;overscroll-behavior:contain}
+.lesson-library::backdrop {background:#071f2880}
+.lesson-library header {position:sticky;top:0;background:var(--surface);padding:20px 22px 12px;border-bottom:1px solid var(--border)}
+.library-filters {display:flex;flex-wrap:wrap;gap:4px;margin-top:12px}
+.library-filters button {color:var(--ink-2);font-size:13px}
+.library-list {padding:10px}
+.library-list button {display:grid;grid-template-columns:auto 1fr auto;text-align:left;align-items:center;width:100%;padding:17px 14px;gap:14px;font-size:15px;line-height:1.5;font-weight:650;border-radius:13px;color:var(--ink)}
+.library-list small {display:flex;gap:5px;align-items:center;color:var(--ink-2);font-weight:500;flex-wrap:wrap}
+.library-list button:hover,.reader-footer button:hover,.library-trigger:hover,.library-filters button:hover {background:var(--surface-2)}
+.library-filters [aria-pressed=true],.library-list [aria-current=true] {color:var(--teal-ink);background:var(--teal-soft)}
+.lesson-paper {display:flex;flex-direction:column;gap:26px;min-width:0;background:var(--surface);padding:clamp(20px,3.3vw,46px);border:1px solid var(--border);border-radius:24px}
+.reader-bar,.reader-audio,.reader-footer,.reader-steps button {display:flex;align-items:center;gap:8px;color:var(--ink-2);font-size:14px;font-weight:650}
+.reader-bar {flex-wrap:wrap;font-size:13px}
+.reader-bar span {color:var(--teal-ink);margin-right:10px}
+.reader-bar button {margin-left:auto}
+.lesson-paper h1 {font-size:clamp(25px,2.6vw,35px);line-height:1.25;letter-spacing:-.035em;margin-top:12px;text-wrap:balance}
+.lesson-paper header p {margin-top:6px;color:var(--ink-2)}
+.reader-audio {flex-wrap:wrap;gap:12px}
+.reader-audio>.btn:last-child {margin-left:auto;color:var(--teal-ink)}
+.reader-steps {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-bottom:1px solid var(--border);scroll-margin-top:calc(86px + env(safe-area-inset-top))}
+.reader-steps button {justify-content:center;border-bottom:3px solid transparent;min-height:54px;padding-bottom:10px}
+.reader-steps span {display:grid;place-items:center;width:25px;height:25px;border-radius:50%;background:var(--surface-2);font-size:12px}
+.reader-steps [aria-current],.reader-steps button:hover {color:var(--teal-ink);border-color:var(--teal)}
+.reader-steps [aria-current] span {background:var(--teal);color:var(--surface)}
+.lesson-paper .lesson-stage-card {gap:24px;overflow-wrap:anywhere;line-height:1.7}
+.lesson-paper .lesson-stage-card>p {max-width:75ch}
+.reader-footer {justify-content:space-between;border-top:1px solid var(--border);padding-top:12px}
+.reader-footer button:only-child:has(svg:last-child) {margin-left:auto}
+@media(max-width:1050px) {
+  .reader-steps button {flex-direction:column;gap:5px;font-size:12px}
+}
+@media(max-width:700px) {
+  .lesson-reader .page-header {align-items:stretch}
+  .library-trigger {width:100%;justify-content:flex-start}
+  .library-trigger svg:last-child {margin-left:auto}
+  .lesson-reader .lesson-tabs {display:flex;flex-wrap:wrap;width:100%}
+  .lesson-reader .lesson-tabs .seg-tab {flex:auto;font-size:12px;padding-inline:5px}
+  .lesson-reader .lesson-tabs svg {display:none}
+  .lesson-paper {margin-inline:-14px;padding:20px 14px;border-inline:none;border-radius:0;gap:20px}
+  .reader-bar {font-size:12px;gap:5px}
+  .reader-bar span {margin-right:3px}
+  .reader-bar .text-link {font-size:12px}
+  .reader-audio {gap:8px}
+  .reader-audio .narration-options {order:3;width:100%}
+  .reader-audio select:first-child {flex:1}
+  .reader-audio .btn {padding:10px 8px;font-size:12px}
+  .reader-steps button {font-size:clamp(10px,3vw,13px);letter-spacing:-.02em}
+  .reader-footer button {font-size:13px;padding-inline:4px}
+  .lesson-library header {padding:16px 12px 10px}
+  .library-filters button {padding:6px;font-size:12px}
+  .library-list button {padding:13px 8px;font-size:14px;gap:8px}
+  .library-list button>small {max-width:62px}
+}

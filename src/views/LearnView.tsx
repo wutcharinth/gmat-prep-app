@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
+import './lesson-reader.css';
 import confetti from 'canvas-confetti';
 import {
   AlertTriangle,
@@ -10,7 +11,7 @@ import {
   EyeOff,
   Lightbulb,
   BookOpen,
-  Mic,
+  X, ChevronDown,
   Radio,
   Sparkles,
   PlayCircle,
@@ -74,6 +75,15 @@ export const LearnView: React.FC<LearnViewProps> = ({
   onPracticeSubtopic,
   onOpenMocks
 }) => {
+  const library = React.useRef<HTMLDialogElement>(null);
+  const steps = React.useRef<HTMLElement>(null);
+  const goToStep = (index: number) => {
+    setLessonStep(index);
+    requestAnimationFrame(() => {
+      steps.current?.scrollIntoView({block:'start'});
+      steps.current?.querySelector<HTMLButtonElement>('[aria-current=step]')?.focus({preventScroll:true});
+    });
+  };
   const [sectionFilter, setSectionFilter] = useState<'ALL' | SectionId>('ALL');
   const [selectedId, setSelectedId] = useState<string>(() => initialLesson || (CURRICULUM_LESSONS.find(l =>
     !completedLessons.includes(l.id) && (studyTrack !== 'FAST_TRACK' || l.track !== 'DEEP_ONLY')
@@ -102,17 +112,24 @@ export const LearnView: React.FC<LearnViewProps> = ({
   const isThai = languageMode === 'TH_ASSIST';
   const langKey: 'th' | 'en' = languageMode === 'TH_ASSIST' ? 'th' : 'en';
 
-  const visibleLessons = useMemo(() => {
+  const course = useMemo(() => {
     return CURRICULUM_LESSONS.filter((l) => {
-      if (sectionFilter !== 'ALL' && l.section !== sectionFilter) return false;
       // A podcast can link directly to an optional lesson outside the fast track.
       if (studyTrack === 'FAST_TRACK' && l.track === 'DEEP_ONLY' && l.id !== selectedId) return false;
       return true;
     });
-  }, [sectionFilter, studyTrack, selectedId]);
+  }, [studyTrack, selectedId]);
 
-  const activeLesson: Lesson =
-    visibleLessons.find((l) => l.id === selectedId) ?? visibleLessons[0] ?? CURRICULUM_LESSONS[0];
+  const visibleLessons = course.filter(l => sectionFilter === 'ALL' || l.section === sectionFilter);
+  const activeLesson: Lesson = course.find(l => l.id === selectedId) ?? course[0] ?? CURRICULUM_LESSONS[0];
+  const position = course.indexOf(activeLesson);
+  const selectLesson = (lesson: Lesson) => {
+    library.current?.close();
+    if (lesson.id === activeLesson.id) return;
+    setSelectedId(lesson.id);
+    setLessonStep(0);
+    window.scrollTo(0,0);
+  };
 
   const enrichment = LESSON_ENRICHMENT[activeLesson.id];
   const narrationLang = getVoiceProfileLang(voiceProfile);
@@ -125,7 +142,7 @@ export const LearnView: React.FC<LearnViewProps> = ({
   const stepLabels = [
     isThai ? '1. แผนภาพ & แก่นคิด' : '1. Visual Intuition',
     isThai ? '2. กฎทอง & สูตรลัด' : '2. Rules & Vault',
-    isThai ? '3. เจาะลึก & ตารางจำ' : '3. Deep Dive & Table',
+    isThai ? '3. เจาะลึก & ตารางจำ' : '3. Reference & Table',
     isThai ? '4. ตัวอย่าง วิธีเต็ม vs ทางลัด' : '4. Worked Examples',
     isThai ? '5. เช็กความเข้าใจ (+XP)' : '5. Mastery Check'
   ];
@@ -147,9 +164,12 @@ export const LearnView: React.FC<LearnViewProps> = ({
   };
 
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', gap: 18 }}>
+    <div className={learnTab === 'LESSONS' ? 'lesson-reader' : ''} style={{ display: 'flex', flexDirection: 'column', gap: 18 }}>
       <div className="page-header">
-        <div>
+        {learnTab === 'LESSONS' ? <button className="library-trigger" aria-haspopup="dialog"
+          onClick={() => {setSectionFilter('ALL'); library.current?.showModal()}}>
+          <ListOrdered size={19}/>{isThai?'เลือกบทเรียน':'All lessons'} <ChevronDown size={16}/>
+        </button> : <div>
           <h1 className="page-title">{({
             LESSONS: isThai ? 'บทเรียน' : 'Lessons',
             AUDIO: isThai ? 'พอดแคสต์' : 'Podcasts',
@@ -157,7 +177,7 @@ export const LearnView: React.FC<LearnViewProps> = ({
             TIPS: isThai ? 'เทคนิคการสอบ' : 'Exam tips',
             STUDIO: isThai ? 'สตูดิโอการเรียน' : 'Study Studio'
           })[learnTab]}</h1>
-        </div>
+        </div>}
 
         {learnTab !== 'AUDIO' && (
           <div className="seg-tabs lesson-tabs">
@@ -208,115 +228,45 @@ export const LearnView: React.FC<LearnViewProps> = ({
         <TipsPlaybook languageMode={languageMode} />
       ) : (
         <>
-          {/* Section Filter */}
-          <div className="seg-tabs lesson-filters" role="group">
-            {(['ALL', 'QR', 'VR', 'DI'] as const).map((sec) => (
-              <button
-                key={sec}
-                type="button"
-                className={`seg-tab ${sectionFilter === sec ? 'active' : ''}`}
-                onClick={() => { setSectionFilter(sec); setLessonStep(0); }}
-              >
-                {sec === 'ALL'
-                  ? isThai ? 'ทั้งหมด' : 'All'
-                  : sec === 'QR'
-                    ? 'Quant'
-                    : sec === 'VR'
-                      ? 'Verbal'
-                      : 'Data Insights'}
-              </button>
-            ))}
-          </div>
-
-          {/* Master-Detail Curriculum Layout */}
-          <div className="learn-layout">
-            {/* Swipeable Lesson Rail (Mobile) / Sidebar List (Desktop) */}
-            <div className="lesson-rail">
-              {visibleLessons.map((lesson) => {
-                const done = completedLessons.includes(lesson.id);
-                const active = lesson.id === activeLesson.id;
-                const hasDeep = Boolean(LESSON_ENRICHMENT[lesson.id]);
-                return (
-                  <button
-                    key={lesson.id}
-                    type="button"
-                    className="card pressable"
-                    onClick={() => {
-                      setSelectedId(lesson.id);
-                      setLessonStep(0);
-                      if (window.scrollY > 180) {
-                        window.scrollTo({ top: 0, behavior: 'smooth' });
-                      }
-                    }}
-                    style={{
-                      textAlign: 'left',
-                      padding: '13px 15px',
-                      borderColor: active ? 'var(--teal)' : 'var(--border)',
-                      background: active ? 'var(--teal-soft)' : 'var(--surface)',
-                      display: 'flex',
-                      flexDirection: 'column',
-                      gap: 5
-                    }}
-                  >
-                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 6 }}>
-                      <div style={{ display: 'flex', gap: 5, alignItems: 'center' }}>
-                        <span className="badge badge-blue">{lesson.section}</span>
-                        {hasDeep && <span className="badge badge-teal" style={{ fontSize: 10.5 }}>Deep</span>}
-                      </div>
-                      <span style={{ fontSize: 12, color: done ? 'var(--success)' : 'var(--muted)', fontWeight: 700, display: 'flex', alignItems: 'center', gap: 4 }}>
-                        {done && <CheckCircle2 size={14} />}
-                        {lesson.estMinutes}m
-                      </span>
-                    </div>
-                    <strong style={{ fontSize: 14, lineHeight: 1.35, color: 'var(--ink)' }}>
-                      {lesson.title[langKey]}
-                    </strong>
-                    {languageMode === 'TH_ASSIST' && (
-                      <span style={{ fontSize: 11.5, color: 'var(--muted)' }}>{lesson.title.en}</span>
-                    )}
-                  </button>
-                );
-              })}
-            </div>
-
-            {/* Active Interactive Step-by-Step Visual Lesson */}
-            <article className="card-elevated shadow-plush" style={{ display: 'flex', flexDirection: 'column', gap: 18 }}>
-              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: 12 }}>
-                <div>
-                  <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap', marginBottom: 6 }}>
-                    <span className="badge badge-teal">{activeLesson.section}</span>
-                    <span className="badge badge-muted">Mastery Gate: 80% E / 75% M / 65% H</span>
-                  </div>
-                  <h2 style={{ fontSize: 22, fontWeight: 800, lineHeight: 1.3 }}>
-                    {activeLesson.title[langKey]}
-                  </h2>
-                  {languageMode === 'TH_ASSIST' && (
-                    <div style={{ fontSize: 13.5, color: 'var(--muted)', marginTop: 2 }}>{activeLesson.title.en}</div>
-                  )}
-                </div>
-
-                <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
-                  <button
-                    type="button"
-                    className="btn btn-secondary btn-sm"
-                    onClick={() => setViewMode((v) => (v === 'STEPPER' ? 'FULL' : 'STEPPER'))}
-                  >
-                    <ListOrdered size={14} />
-                    {viewMode === 'STEPPER'
-                      ? isThai ? 'อ่านรวดเดียว' : 'Full Scroll'
-                      : isThai ? 'โหมดทีละขั้น' : 'Step-by-Step'}
-                  </button>
-                </div>
+          <dialog ref={library} className="lesson-library" aria-labelledby="library-title">
+            <header>
+              <div className="panel-title">
+                <h2 id="library-title">{isThai?'เลือกบทเรียน':'All lessons'}</h2>
+                <button className="icon-btn" aria-label={isThai?'ปิด':'Close'} onClick={()=>library.current?.close()}><X size={20}/></button>
               </div>
-
-              <section className="narration">
-                <div className="narration-title">
-                  <Mic size={19}/>
-                  <div>
-                    <strong>{isThai ? 'เสียงบรรยายบทเรียน' : 'Lesson narration'}</strong>
-                    <small>{isThai ? `ประมาณ ${minutes} นาที` : `About ${minutes} min`}</small>
-                  </div>
-                </div>
+              <div className="library-filters">
+                {(['ALL','QR','VR','DI'] as const).map((sec,i)=>
+                  <button key={sec} aria-pressed={sectionFilter===sec} onClick={()=>setSectionFilter(sec)}>
+                    {[isThai?'ทั้งหมด':'All','Quant','Verbal','Data Insights'][i]}
+                  </button>)}
+              </div>
+            </header>
+            <div className="library-list">
+              {visibleLessons.map(lesson=>
+                <button key={lesson.id} aria-current={lesson===activeLesson?'true':undefined} onClick={()=>selectLesson(lesson)}>
+                  <span className="badge badge-teal">{lesson.section}</span>
+                  <span>{lesson.title[langKey]}{isThai && <small>{lesson.title.en}</small>}</span>
+                  <small>{completedLessons.includes(lesson.id) && <CheckCircle2 aria-label={isThai?'เรียนจบแล้ว':'Complete'} size={16}/>}
+                    {lesson.estMinutes} {isThai?'นาที':'min'}</small>
+                </button>)}
+            </div>
+          </dialog>
+          <article className="lesson-paper">
+            <header>
+              <div className="reader-bar">
+                <span>{activeLesson.section} · {isThai?'บทที่':'Lesson'} {position+1}/{course.length}</span>
+                <Clock size={14}/>{activeLesson.estMinutes} {isThai?'นาที':'min'}
+                {isDone && <CheckCircle2 size={17} aria-label={isThai?'เรียนจบแล้ว':'Complete'}/>}
+                <button className="text-link" onClick={()=>setViewMode(viewMode==='FULL'?'STEPPER':'FULL')}>
+                  <Layers size={16}/>{viewMode==='FULL' ? isThai?'ทีละขั้น':'Step by step' : isThai?'อ่านรวดเดียว':'Full lesson'}
+                </button>
+              </div>
+              <h1>{activeLesson.title[langKey]}</h1>
+              {isThai && <p>{activeLesson.title.en}</p>}
+            </header>
+            <section className="reader-audio" aria-label={isThai?'เสียงบรรยาย':'Lesson narration'}>
+                <VoiceButton text={script} lang={narrationLang} voiceProfile={voiceProfile}
+                  label={isThai ? `ฟังบทเรียน · ${minutes} นาที` : `Play lesson · ${minutes} min`} primary />
                 <div className="narration-options">
                   <select aria-label={isThai ? 'ภาษาและเสียง' : 'Narration language and voice'}
                     value={voiceProfile} onChange={e => setVoiceProfile(e.target.value as VoiceProfile)}>
@@ -327,8 +277,6 @@ export const LearnView: React.FC<LearnViewProps> = ({
                     {PLAYBACK_SPEEDS.map(rate => <option key={rate} value={rate}>{rate}×</option>)}
                   </select>
                 </div>
-                <VoiceButton text={script} lang={narrationLang} voiceProfile={voiceProfile}
-                  label={isThai ? 'ฟังบทเรียน' : 'Play lesson'} primary />
                 <button type="button" className="btn btn-ghost btn-sm" onClick={() => {
                   setPodcastId(activeLesson.id + (narrationLang === 'en' ? '-en' : ''));
                   setLearnTab('AUDIO');
@@ -337,29 +285,12 @@ export const LearnView: React.FC<LearnViewProps> = ({
                 </button>
               </section>
 
-              {/* Interactive Storyboard Progress Bar */}
               {viewMode === 'STEPPER' && (
-                <div className="stepper-header">
-                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
-                    <strong style={{ fontSize: 14, color: 'var(--teal)' }}>
-                      {stepLabels[lessonStep]}
-                    </strong>
-                    <span className="mono" style={{ fontSize: 12.5, fontWeight: 700, color: 'var(--muted)' }}>
-                      Step {lessonStep + 1} / 5
-                    </span>
-                  </div>
-                  <div className="stepper-segments" role="tablist" aria-label="Lesson steps">
-                    {[0, 1, 2, 3, 4].map((idx) => (
-                      <button
-                        key={idx}
-                        type="button"
-                        aria-label={stepLabels[idx]}
-                        className={`stepper-seg ${idx === lessonStep ? 'active' : idx < lessonStep ? 'done' : ''}`}
-                        onClick={() => setLessonStep(idx)}
-                      />
-                    ))}
-                  </div>
-                </div>
+                <nav className="reader-steps" ref={steps} aria-label={isThai?'ขั้นตอนบทเรียน':'Lesson steps'}>
+                  {(isThai ? ['แนวคิด','สูตร','เจาะลึก','ตัวอย่าง','ทดสอบ'] : ['Concept','Rules','Reference','Examples','Check']).map((label,i)=>
+                    <button key={i} aria-current={i===lessonStep?'step':undefined} aria-label={stepLabels[i]}
+                      onClick={()=>setLessonStep(i)}><span>{i+1}</span>{label}</button>)}
+                </nav>
               )}
 
               {/* STEP 1: VISUAL DIAGRAM & INTUITION */}
@@ -399,7 +330,7 @@ export const LearnView: React.FC<LearnViewProps> = ({
                       <button
                         type="button"
                         className="btn btn-secondary btn-sm pressable"
-                        onClick={() => setLessonStep(3)}
+                        onClick={() => goToStep(3)}
                         style={{ whiteSpace: 'nowrap' }}
                       >
                         <PlayCircle size={14} />
@@ -795,7 +726,7 @@ export const LearnView: React.FC<LearnViewProps> = ({
                         {isThai ? 'เช็กความเข้าใจก่อนลุยคลังโจทย์จริง' : 'Quick Mastery Check Before Drilling'}
                       </h3>
                       <p style={{ fontSize: 13.2, color: 'var(--muted)' }}>
-                        {isThai ? 'ตอบถูกแล้วรับ +40 XP เพื่อปลดล็อกโมเมนตัมวันนี้!' : 'Pass the quick check and claim +40 XP toward your daily streak!'}
+                        {isThai ? 'เป้าหมายการฝึก · ง่าย 80% · ปานกลาง 75% · ยาก 65%' : 'Practice targets · Easy 80% · Medium 75% · Hard 65%'}
                       </p>
                     </div>
                   </div>
@@ -874,7 +805,7 @@ export const LearnView: React.FC<LearnViewProps> = ({
                     type="button"
                     className="btn btn-secondary btn-sm"
                     disabled={lessonStep === 0}
-                    onClick={() => setLessonStep((s) => Math.max(0, s - 1))}
+                    onClick={() => goToStep(lessonStep - 1)}
                   >
                     <ArrowLeft size={15} /> {isThai ? 'ขั้นก่อนหน้า' : 'Previous Step'}
                   </button>
@@ -883,7 +814,7 @@ export const LearnView: React.FC<LearnViewProps> = ({
                     <button
                       type="button"
                       className="btn btn-primary btn-sheen btn-sm"
-                      onClick={() => setLessonStep((s) => Math.min(4, s + 1))}
+                      onClick={() => goToStep(lessonStep + 1)}
                     >
                       {isThai ? 'ขั้นถัดไป' : 'Next Step'}: {stepLabels[lessonStep + 1]} <ArrowRight size={15} />
                     </button>
@@ -898,8 +829,11 @@ export const LearnView: React.FC<LearnViewProps> = ({
                   )}
                 </div>
               )}
-            </article>
-          </div>
+            <footer className="reader-footer">
+              {position>0 && <button onClick={()=>selectLesson(course[position-1])}><ArrowLeft size={16}/>{isThai?'บทก่อนหน้า':'Previous lesson'}</button>}
+              {position+1<course.length && <button onClick={()=>selectLesson(course[position+1])}>{isThai?'บทถัดไป':'Next lesson'}<ArrowRight size={16}/></button>}
+            </footer>
+          </article>
         </>
       )}
     </div>
