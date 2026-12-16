@@ -22,6 +22,7 @@ import type { LanguageMode, Lesson } from '../types/gmat';
 import { AudioOverviewStudio } from './AudioOverviewStudio';
 import { PodcastVisualNarrative } from './PodcastVisualNarrative';
 import { buildPodcastShareUrl, shareOrCopyPodcastUrl } from '../utils/sharePodcast';
+import { podcastDownloadName, podcastDurationLabel, podcastFallbackLabel } from '../utils/podcastDisplay';
 import { usePodcastPlayer } from '../context/PodcastPlayerContext';
 import { PLAYBACK_SPEEDS, type PlaybackSpeed } from '../utils/voice';
 
@@ -66,7 +67,8 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
   const masterKey = englishOverview ? 'master-overview-en' : 'master-overview';
   const masterMeta = uploadedMap[masterKey];
   const masterAudioUrl = `/api/lesson-audio?lessonId=${masterKey}&v=${masterMeta?.uploadedAt || 1}`;
-  const masterFilename = masterMeta?.filename || `${masterKey}.m4a`;
+  const masterFilename = podcastDownloadName('ep00', podcastLang, masterMeta?.filename);
+  const masterRuntime = podcastDurationLabel(masterMeta?.durationSeconds, isThai);
   const masterTitle = englishOverview || !isThai
     ? GMAT_MASTER_OVERVIEW_PODCAST_TH.titleEn
     : GMAT_MASTER_OVERVIEW_PODCAST_TH.titleTh;
@@ -244,7 +246,7 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
         <img src="/podcast-cover-192.png" alt=""/>
         <div>
           <strong>{isThai ? 'พอดแคสต์สองพิธีกร' : 'Two-host series'}</strong>
-          <small>{isThai ? 'บทเรียนที่มีเสียง NotebookLM' : 'NotebookLM lessons'} · {englishOverview ? enUploadedCount : thUploadedCount}/{CURRICULUM_LESSONS.length}</small>
+          <small>{isThai ? 'ตอนที่พร้อมฟัง' : 'Recorded lessons'} · {englishOverview ? enUploadedCount : thUploadedCount}/{CURRICULUM_LESSONS.length}</small>
         </div>
         <div className="seg-tabs" role="group" aria-label="Podcast language">
           {(['en','th'] as const).map(lang =>
@@ -291,7 +293,7 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: 10 }}>
           <div style={{ minWidth: 0, flex: '1 1 260px' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap', marginBottom: 4 }}>
-              <span className="badge badge-teal">EP 00 · {masterMeta ? 'NotebookLM' : isThai ? 'ยังไม่มีเสียง' : 'Pending'}</span>
+              <span className="badge badge-teal">EP 00{masterMeta ? (masterRuntime ? ` · ${masterRuntime}` : '') : isThai ? ' · ยังไม่มีเสียง' : ' · Audio pending'}</span>
             </div>
             <h2 style={{ fontSize: 18.5, fontWeight: 800, lineHeight: 1.3 }}>
               {masterTitle.replace(/^EP 00\s*[:·-]\s*/i, '')}
@@ -475,6 +477,9 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
           const active = globalPlayer.currentEpisode?.id === lesson.id && globalPlayer.trackLang === podcastLang;
           const playing = active && globalPlayer.isPlaying;
           const key = lesson.id + (englishOverview ? '-en' : '');
+          const recording = uploadedMap[key];
+          const runtime = podcastDurationLabel(recording?.durationSeconds || (active && globalPlayer.sourceMode === 'recorded' ? globalPlayer.duration : undefined), isThai);
+          const detail = recording ? runtime : podcastFallbackLabel(isThai);
           const title = lesson.title[englishOverview ? 'en' : langKey];
           const showStudio = selected && studioOpen;
           const toggle = () => {
@@ -492,8 +497,7 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
               </button>
               <button className="episode-title" onClick={toggle} disabled={active && globalPlayer.isLoading}>
                 {title}
-                <small>EP {String(idx + 1).padStart(2, '0')} · {lesson.section} · {uploadedMap[key] ? 'NotebookLM' : isThai ? 'สร้างเสียงด้วย AI' : 'AI on demand'}
-                  {active && globalPlayer.duration > 0 && ` · ${fmtTime(globalPlayer.duration)}`}
+                <small>EP {String(idx + 1).padStart(2, '0')} · {lesson.section}{detail && ` · ${detail}`}
                 </small>
               </button>
               <div className="episode-actions">

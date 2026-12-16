@@ -153,7 +153,7 @@ export const LearnView: React.FC<LearnViewProps> = ({
             AUDIO: isThai ? 'พอดแคสต์' : 'Podcasts',
             GUIDE: isThai ? 'คู่มือสอบ' : 'Exam guide',
             TIPS: isThai ? 'เทคนิคการสอบ' : 'Exam tips',
-            STUDIO: 'NotebookLM Studio'
+            STUDIO: isThai ? 'สตูดิโอการเรียน' : 'Study Studio'
           })[learnTab]}</h1>
         </div>
 
@@ -165,7 +165,7 @@ export const LearnView: React.FC<LearnViewProps> = ({
             </button>
             <button type="button" className={`seg-tab ${learnTab === 'STUDIO' ? 'active' : ''}`} onClick={() => setLearnTab('STUDIO')}>
               <Sparkles size={14} style={{ marginRight: 5, verticalAlign: '-2px' }} />
-              {isThai ? 'สตูดิโอ NotebookLM' : 'Studio'}
+              {isThai ? 'สตูดิโอ' : 'Studio'}
             </button>
             <button type="button" className={`seg-tab ${learnTab === 'TIPS' ? 'active' : ''}`} onClick={() => setLearnTab('TIPS')}>
               <Zap size={14} style={{ marginRight: 5, verticalAlign: '-2px' }} />

@@ -1,3 +1,8 @@
+import archiveDurations from '../../shared/recorded-podcast-durations.json';
+import { recordedAudioDuration } from '../../shared/recordedAudioDuration';
+
+const archive: Record<string, { uploadedAt: number; sizeBytes: number; durationSeconds: number }> = archiveDurations;
+
 interface KVNamespace {
   get(key: string, opts?: { type?: 'text' | 'arrayBuffer' }): Promise<string | ArrayBuffer | null>;
   getWithMetadata<M = Record<string, unknown>>(
@@ -23,6 +28,7 @@ interface AudioMeta {
   sizeBytes: number;
   uploadedAt: number;
   sourceLabel: string;
+  durationSeconds?: number;
 }
 
 const PREFIX = 'nlm_audio:';
@@ -59,10 +65,19 @@ export const onRequestGet = async (context: { request: Request; env: Env }) => {
     const listed = await env.GMAT_SYNC.list({ prefix: PREFIX });
     const items = listed.keys.map((k) => {
       const meta = (k.metadata || {}) as Partial<AudioMeta>;
-      const filename = meta.filename || `${k.name.slice(PREFIX.length)}.m4a`;
+      const lessonId = k.name.slice(PREFIX.length);
+      const filename = meta.filename || `${lessonId}.m4a`;
+      const measured = archive[lessonId];
+      // The archive fills in older recordings only, never a replacement with different metadata.
+      const durationSeconds = meta.durationSeconds ?? (
+        measured && measured.uploadedAt === meta.uploadedAt && measured.sizeBytes === meta.sizeBytes
+          ? measured.durationSeconds : undefined
+      );
       return {
-        lessonId: k.name.slice(PREFIX.length),
+        lessonId,
         ...meta,
+        sourceLabel: 'Recorded episode',
+        durationSeconds,
         contentType: inferAudioMimeType(filename, meta.contentType)
       };
     });
@@ -98,7 +113,7 @@ export const onRequestGet = async (context: { request: Request; env: Env }) => {
     'Accept-Ranges': 'bytes',
     'Cache-Control': 'public, max-age=3600',
     'X-Audio-Filename': encodeURIComponent(filename),
-    'X-Audio-Source': res.metadata?.sourceLabel || 'NotebookLM'
+    'X-Audio-Source': 'Recorded episode'
   };
 
   // Handle HTTP Range requests cleanly (required for iOS Safari .m4a playback and instant timeline seeking)
@@ -153,7 +168,7 @@ export const onRequestPost = async (context: { request: Request; env: Env }) => 
 
   const url = new URL(request.url);
   let lessonId = cleanLessonId(url.searchParams.get('lessonId'));
-  let filename = url.searchParams.get('filename') || 'notebooklm-audio.m4a';
+  let filename = url.searchParams.get('filename') || 'elofocus-audio.m4a';
   let rawContentType = request.headers.get('Content-Type') || '';
   let buffer: ArrayBuffer;
 
@@ -194,7 +209,8 @@ export const onRequestPost = async (context: { request: Request; env: Env }) => 
     contentType,
     sizeBytes: buffer.byteLength,
     uploadedAt: Date.now(),
-    sourceLabel: 'NotebookLM Audio'
+    sourceLabel: 'Recorded episode',
+    durationSeconds: recordedAudioDuration(buffer)
   };
 
   await env.GMAT_SYNC.put(`${PREFIX}${lessonId}`, buffer, {

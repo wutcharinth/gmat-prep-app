@@ -98,7 +98,7 @@ const PACK_LABELS: Record<string, { th: string; en: string }> = {
 function labelForPack(key: string, fallbackTitle: string, isThai: boolean): string {
   const hit = PACK_LABELS[key];
   if (hit) return isThai ? hit.th : hit.en;
-  return fallbackTitle || key;
+  return fallbackTitle.replace(/\b(?:Google\s+)?NotebookLM\b/gi, '').replace(/^[\s·:–-]+|[\s·:–-]+$/g, '') || key;
 }
 
 function normalizeQuizPayload(raw: unknown): NormalizedQuizQuestion[] {
@@ -567,7 +567,7 @@ export const NotebookStudioHub: React.FC<NotebookStudioHubProps> = ({
   const tabs: { id: StudioArtifactType; labelTh: string; labelEn: string; icon: React.ReactNode; count: number }[] = [
     { id: 'video', labelTh: 'วิดีโอสรุป', labelEn: 'Video Overview', icon: <Film size={14} />, count: itemsByType.video.length },
     { id: 'flashcards', labelTh: 'แฟลชการ์ด', labelEn: 'Flashcards', icon: <Layers size={14} />, count: itemsByType.flashcards.length },
-    { id: 'quiz', labelTh: 'ควิซ NotebookLM', labelEn: 'Quiz', icon: <HelpCircle size={14} />, count: itemsByType.quiz.length },
+    { id: 'quiz', labelTh: 'ควิซ', labelEn: 'Quiz', icon: <HelpCircle size={14} />, count: itemsByType.quiz.length },
     { id: 'infographic', labelTh: 'อินโฟกราฟิก', labelEn: 'Infographics', icon: <ImageIcon size={14} />, count: itemsByType.infographic.length },
     { id: 'mindmap', labelTh: 'Mind Map', labelEn: 'Mind Map', icon: <Network size={14} />, count: itemsByType.mindmap.length }
   ];
@@ -630,7 +630,7 @@ export const NotebookStudioHub: React.FC<NotebookStudioHubProps> = ({
           <div>
             <span className="eyebrow" style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}>
               <Sparkles size={12} />
-              {isThai ? 'Google NotebookLM Studio • ซิงค์ตรงเข้าแอป' : 'Google NotebookLM Studio • Live In-App Sync'}
+              {isThai ? 'สตูดิโอการเรียน EloFocus' : 'EloFocus Study Studio'}
             </span>
             <h2 style={{ fontSize: 18.5, fontWeight: 800, marginTop: 2 }}>
               {isThai
@@ -639,8 +639,8 @@ export const NotebookStudioHub: React.FC<NotebookStudioHubProps> = ({
             </h2>
             <p style={{ fontSize: 13, color: 'var(--ink-soft)', marginTop: 3 }}>
               {isThai
-                ? 'ทุกชิ้นงานที่สร้างจาก NotebookLM จะอัปโหลดขึ้น Cloud และเปิดเรียนได้ทันทีทั้งมือถือและคอมพ์'
-                : 'Every artifact generated from NotebookLM syncs automatically to Cloudflare Cloud for mobile & desktop study.'}
+                ? 'สื่อการเรียนที่พร้อมใช้ทั้งบนมือถือและคอมพิวเตอร์'
+                : 'Study resources you can open on your phone or computer.'}
             </p>
           </div>
 
@@ -723,8 +723,8 @@ export const NotebookStudioHub: React.FC<NotebookStudioHubProps> = ({
           <Sparkles size={26} color="var(--teal)" />
           <strong style={{ fontSize: 15.5 }}>
             {isThai
-              ? `ยังไม่มีข้อมูล ${tabs.find((t) => t.id === section)?.labelTh} จาก NotebookLM ใน Cloud`
-              : `No NotebookLM ${tabs.find((t) => t.id === section)?.labelEn} synced yet`}
+              ? `ยังไม่มีข้อมูล ${tabs.find((t) => t.id === section)?.labelTh} ในตอนนี้`
+              : `No ${tabs.find((t) => t.id === section)?.labelEn?.toLowerCase() ?? 'resources'} available yet`}
           </strong>
           <p style={{ fontSize: 13, color: 'var(--muted)', maxWidth: 520, lineHeight: 1.55 }}>
             {isThai
@@ -740,7 +740,7 @@ export const NotebookStudioHub: React.FC<NotebookStudioHubProps> = ({
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>
             <div>
               <span className="badge badge-success">
-                <Film size={11} /> NotebookLM Video Overview
+                <Film size={11} /> {isThai ? 'วิดีโอสรุป' : 'Video overview'}
               </span>
               <h3 style={{ fontSize: 17, fontWeight: 800, marginTop: 4 }}>
                 {labelForPack(activeItem.key, activeItem.title, isThai)}
@@ -1563,7 +1563,7 @@ export const NotebookStudioHub: React.FC<NotebookStudioHubProps> = ({
           </button>
           <img
             src={zoomImageUrl}
-            alt="NotebookLM Infographic"
+            alt={isThai ? 'อินโฟกราฟิกสรุปบทเรียน' : 'Study infographic'}
             onClick={(e) => e.stopPropagation()}
             style={{ maxWidth: '95vw', maxHeight: '90vh', borderRadius: 14, boxShadow: 'var(--shadow-lg)' }}
           />
