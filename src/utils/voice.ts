@@ -1,5 +1,4 @@
-// Multi-Chapter Streaming Voice Client: ElevenLabs v4/v3 + Gemini 3.8 Studio TTS + Web Speech fallback
-// Supports seamless 5+ minute lesson briefings via background chunk prefetching & 0.75x - 1.75x speed control.
+// Prefetch neural speech one chunk ahead and use the browser for any missing audio.
 
 export type VoiceProfile = 'male-th' | 'male-en' | 'female-th' | 'female-en';
 
@@ -12,10 +11,10 @@ export interface VoiceProfileOption {
 }
 
 export const VOICE_PROFILES: readonly VoiceProfileOption[] = [
-  { id: 'male-th', label: 'Male Thai', labelTh: 'Male Thai', lang: 'th', gender: 'male' },
-  { id: 'male-en', label: 'Male Eng', labelTh: 'Male Eng', lang: 'en', gender: 'male' },
-  { id: 'female-th', label: 'Female Thai', labelTh: 'Female Thai', lang: 'th', gender: 'female' },
-  { id: 'female-en', label: 'Female Eng', labelTh: 'Female Eng', lang: 'en', gender: 'female' }
+  { id: 'male-th', label: 'Thai · Male', labelTh: 'ไทย · ชาย', lang: 'th', gender: 'male' },
+  { id: 'male-en', label: 'English · Male', labelTh: 'อังกฤษ · ชาย', lang: 'en', gender: 'male' },
+  { id: 'female-th', label: 'Thai · Female', labelTh: 'ไทย · หญิง', lang: 'th', gender: 'female' },
+  { id: 'female-en', label: 'English · Female', labelTh: 'อังกฤษ · หญิง', lang: 'en', gender: 'female' }
 ] as const;
 
 export const PLAYBACK_SPEEDS = [0.75, 1, 1.25, 1.5, 1.75] as const;
@@ -40,7 +39,7 @@ function loadSpeed(): PlaybackSpeed {
   return 1;
 }
 
-function loadVoiceProfile(): VoiceProfile {
+function loadVoiceProfile(): VoiceProfile | null {
   try {
     const raw = localStorage.getItem(VOICE_KEY);
     if (raw === 'male-th' || raw === 'male-en' || raw === 'female-th' || raw === 'female-en') {
@@ -51,11 +50,11 @@ function loadVoiceProfile(): VoiceProfile {
   } catch {
     // ignore
   }
-  return 'male-th';
+  return null;
 }
 
 let currentSpeed: PlaybackSpeed = typeof window !== 'undefined' ? loadSpeed() : 1;
-let currentVoiceProfile: VoiceProfile = typeof window !== 'undefined' ? loadVoiceProfile() : 'male-th';
+let currentVoiceProfile = typeof window !== 'undefined' ? loadVoiceProfile() : null;
 
 function emitChange(): void {
   listeners.forEach((fn) => fn());
@@ -83,8 +82,8 @@ export function setPlaybackSpeed(speed: PlaybackSpeed): void {
   emitChange();
 }
 
-export function getVoiceProfile(): VoiceProfile {
-  return currentVoiceProfile;
+export function getVoiceProfile(lang: 'en' | 'th' = 'en'): VoiceProfile {
+  return currentVoiceProfile ?? `male-${lang}`;
 }
 
 export function getVoiceProfileLang(profile: VoiceProfile): 'th' | 'en' {
@@ -125,10 +124,7 @@ export function stopVoicePlayback(): void {
   }
 }
 
-/**
- * Splits long 5+ minute scripts into smooth ~680-char chunks along paragraph and sentence boundaries
- * so playback starts in ~1.5s while subsequent chunks prefetch seamlessly in the background.
- */
+// Prefer sentence boundaries, then word breaks within long sentences.
 export function splitIntoSpeechChunks(text: string, maxChars = 480): string[] {
   const cleaned = text.trim();
   if (cleaned.length <= maxChars) return [cleaned];
@@ -162,9 +158,14 @@ export function splitIntoSpeechChunks(text: string, maxChars = 480): string[] {
     for (const piece of pieces) {
       if (piece.length > maxChars) {
         flush();
-        for (let i = 0; i < piece.length; i += maxChars) {
-          chunks.push(piece.slice(i, i + maxChars).trim());
+        let rest = piece;
+        while (rest.length > maxChars) {
+          const space = rest.lastIndexOf(' ', maxChars);
+          const end = space > maxChars / 2 ? space : maxChars;
+          chunks.push(rest.slice(0, end));
+          rest = rest.slice(end).trimStart();
         }
+        if (rest) chunks.push(rest);
       } else {
         if (buffer && buffer.length + piece.length + 1 > maxChars) {
           flush();
@@ -176,6 +177,35 @@ export function splitIntoSpeechChunks(text: string, maxChars = 480): string[] {
   }
   flush();
   return chunks.length > 0 ? chunks : [cleaned.slice(0, maxChars)];
+}
+
+// Gemini can return raw signed 16-bit mono samples. Give browsers a WAV
+// container for those responses, leaving encoded MP3, WAV and M4A intact.
+export function playableAudio(blob: Blob): Blob {
+  if (!/^audio\/(l16|pcm)(;|$)/i.test(blob.type)) return blob;
+  const rate = Number(blob.type.match(/rate=(\d+)/i)?.[1]) || 24000;
+  const header = new DataView(new ArrayBuffer(44));
+  header.setUint32(0, 0x52494646); // RIFF
+  header.setUint32(4, 36 + blob.size, true);
+  header.setUint32(8, 0x57415645); // WAVE
+  header.setUint32(12, 0x666d7420); // fmt
+  header.setUint32(16, 16, true);
+  header.setUint16(20, 1, true);
+  header.setUint16(22, 1, true);
+  header.setUint32(24, rate, true);
+  header.setUint32(28, rate * 2, true);
+  header.setUint16(32, 2, true);
+  header.setUint16(34, 16, true);
+  header.setUint32(36, 0x64617461); // data
+  header.setUint32(40, blob.size, true);
+  return new Blob([header, blob], { type: 'audio/wav' });
+}
+
+export function base64ToBlobUrl(b64: string, mimeType: string): string {
+  const bin = atob(b64);
+  const bytes = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+  return URL.createObjectURL(playableAudio(new Blob([bytes], { type: mimeType })));
 }
 
 async function fetchTtsChunk(
@@ -201,7 +231,7 @@ async function fetchTtsChunk(
     if (resp.ok && resp.headers.get('content-type')?.includes('audio')) {
       const blob = await resp.blob();
       const provider = resp.headers.get('X-TTS-Provider') || 'neural';
-      const entry = { url: URL.createObjectURL(blob), provider };
+      const entry = { url: URL.createObjectURL(playableAudio(blob)), provider };
       audioCache.set(cacheKey, entry);
       return entry;
     }
@@ -240,7 +270,8 @@ export async function speakText(
   lang: 'en' | 'th' = 'th',
   onEnd?: () => void,
   overrideProfile?: VoiceProfile,
-  onProgress?: (currentChunk: number, totalChunks: number) => void
+  onProgress?: (currentChunk: number, totalChunks: number) => void,
+  onError?: () => void
 ): Promise<VoicePlaybackResult> {
   stopVoicePlayback();
   const myToken = playbackToken;
@@ -253,7 +284,7 @@ export async function speakText(
     return { engine: 'webspeech' };
   }
 
-  const preferredGender: 'male' | 'female' = currentVoiceProfile.startsWith('female') ? 'female' : 'male';
+  const preferredGender: 'male' | 'female' = getVoiceProfile(lang).startsWith('female') ? 'female' : 'male';
   const profile: VoiceProfile =
     overrideProfile ?? (lang === 'en' ? `${preferredGender}-en` : `${preferredGender}-th`);
   const effectiveLang: 'en' | 'th' = getVoiceProfileLang(profile);
@@ -268,64 +299,54 @@ export async function speakText(
     return { engine: 'webspeech' };
   }
 
-  if (!firstEntry) {
-    fallbackWebSpeech(cleanText.slice(0, 1800), effectiveLang, currentSpeed, () => {
-      if (myToken === playbackToken) {
-        activeCancelCb = null;
-        onEnd?.();
-      }
-    });
-    return { engine: 'webspeech' };
-  }
-
-  const engine: VoicePlaybackResult['engine'] = firstEntry.provider.startsWith('elevenlabs')
-    ? 'elevenlabs'
-    : 'gemini-tts';
-
-  // Stream all chunks continuously in the background while prefetching the next chunk!
+  // Keep playback sequential even if a later request or decoder fails.
   void (async () => {
-    let currentPromise: Promise<{ url: string; provider: string } | null> = Promise.resolve(firstEntry);
-
+    let pending = Promise.resolve(firstEntry);
     for (let i = 0; i < chunks.length; i++) {
+      const entry = await pending;
       if (myToken !== playbackToken) return;
-      onProgress?.(i + 1, chunks.length);
+      if (i) onProgress?.(i + 1, chunks.length);
+      pending = firstEntry && i + 1 < chunks.length
+        ? fetchTtsChunk(chunks[i + 1], profile, effectiveLang)
+        : Promise.resolve(null);
 
-      const entry = await currentPromise;
-      if (myToken !== playbackToken) return;
-
-      // Immediately prefetch chunk i+1 while chunk i plays!
-      const nextPromise =
-        i + 1 < chunks.length
-          ? fetchTtsChunk(chunks[i + 1], profile, effectiveLang)
-          : Promise.resolve(null);
-
-      if (entry) {
-        const ok = await playSingleUrl(entry.url, myToken);
-        if (!ok && myToken === playbackToken) {
-          fallbackWebSpeech(chunks[i], effectiveLang, currentSpeed);
+      if (entry && await playSingleUrl(entry.url, myToken)) continue;
+      for (const part of splitIntoSpeechChunks(chunks[i], 170)) {
+        if (myToken !== playbackToken) return;
+        if (!await fallbackWebSpeech(part, effectiveLang)) {
+          if (myToken === playbackToken) {
+            activeCancelCb = null;
+            onEnd?.();
+            onError?.();
+          }
+          return;
         }
       }
-      currentPromise = nextPromise;
     }
-
     if (myToken === playbackToken) {
       activeCancelCb = null;
       onEnd?.();
     }
   })();
 
-  return { engine, providerLabel: firstEntry.provider };
+  if (!firstEntry) return { engine: 'webspeech' };
+  return {
+    engine: firstEntry.provider.startsWith('elevenlabs') ? 'elevenlabs' : 'gemini-tts',
+    providerLabel: firstEntry.provider
+  };
 }
 
-function fallbackWebSpeech(text: string, lang: 'en' | 'th', speed: number, onEnd?: () => void): void {
-  if (typeof window === 'undefined' || !('speechSynthesis' in window)) {
-    onEnd?.();
-    return;
-  }
-  const utter = new SpeechSynthesisUtterance(text);
-  utter.lang = lang === 'th' ? 'th-TH' : 'en-US';
-  utter.rate = Math.min(2, Math.max(0.6, speed));
-  utter.onend = () => onEnd?.();
-  utter.onerror = () => onEnd?.();
-  window.speechSynthesis.speak(utter);
+function fallbackWebSpeech(text: string, lang: 'en' | 'th'): Promise<boolean> {
+  return new Promise<boolean>(resolve => {
+    if (typeof window === 'undefined' || !window.speechSynthesis || !window.SpeechSynthesisUtterance) {
+      resolve(false);
+      return;
+    }
+    const utter = new window.SpeechSynthesisUtterance(text);
+    utter.lang = lang === 'th' ? 'th-TH' : 'en-US';
+    utter.rate = currentSpeed;
+    utter.onend = () => resolve(true);
+    utter.onerror = () => resolve(false);
+    window.speechSynthesis.speak(utter);
+  }).catch(() => false);
 }

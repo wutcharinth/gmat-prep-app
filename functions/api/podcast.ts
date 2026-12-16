@@ -48,7 +48,8 @@ export const onRequestPost = async (context: { request: Request; env: Env }) => 
     body.format === 'brief' || body.format === 'trap_quiz' ? body.format : 'deep_dive';
   const followUp = (body.followUpQuestion || '').trim().slice(0, 300);
 
-  const cacheKey = `podcast:v2:${lessonId}:${lang}:${format}`;
+  const deepDive = format === 'deep_dive' && !followUp;
+  const cacheKey = `podcast:${deepDive ? 'v3' : 'v2'}:${lessonId}:${lang}:${format}`;
 
   // Serve cached full episode immediately (skip cache for interactive follow-up Q&A)
   if (!followUp && env.GMAT_SYNC) {
@@ -74,7 +75,7 @@ export const onRequestPost = async (context: { request: Request; env: Env }) => 
       ? 'Keep it crisp and commute-friendly: exactly 5 turns total, max 2 short sentences per turn (~45 seconds spoken).'
       : format === 'trap_quiz'
         ? 'Format as a fun 6-turn GMAT Trap Challenge: FemaleHost guesses a common 600-level trap answer, MaleHost playfully catches the trap and reveals the 705+ shortcut with a tiny numerical example.'
-        : 'Format as a warm, engaging 6-turn Deep Dive: explain WHY the concept works intuitively using concrete everyday numbers, highlight the fastest 705+ shortcut, and warn about the #1 trap.';
+        : 'Write a 14-turn deep dive, about 450–550 English words or 2200–2800 Thai characters. Teach the main idea intuitively. Work through a complete GMAT-style example with both the standard method and a shortcut. Have the co-host try a plausible wrong answer and explain the trap. Give the listener a second question to try, walk through the solution, check the answer and end with a concrete takeaway.';
 
   const scriptPrompt = followUp
     ? lang === 'th'
@@ -105,7 +106,7 @@ Rules:
 กติกา:
 - ภาษาไทยธรรมชาติ สนุก กระชับ อธิบาย "ทำไม" ไม่ใช่แค่ท่องสูตร พร้อมตัวอย่างเลขง่าย ๆ ที่คิดตามในหัวได้ทันที
 - ห้ามใส่ชื่อเฉพาะส่วนตัวของพิธีกร และห้ามใช้สัญลักษณ์ Markdown เช่น *, #, backtick หรืออีโมจิ
-- แต่ละรอบไม่เกิน 2 ประโยคสั้น ๆ เพื่อให้เสียงพากย์คมชัดและโหลดไว
+- ${deepDive ? 'อธิบายทีละขั้นตอนให้ครบทั้งสองตัวอย่าง' : 'แต่ละรอบไม่เกิน 2 ประโยคสั้น ๆ'}
 - ส่งกลับเป็น JSON array เท่านั้น: [{"speaker":"MaleHost"|"FemaleHost","text":"...","style":"warm and energetic"}]`
       : `Write a lively 2-host Audio Overview podcast script between two hosts ("MaleHost", an encouraging 705+ GMAT strategist, and "FemaleHost", an insightful co-host asking clarifying questions).
 Lesson: ${body.title || lessonId}
@@ -117,7 +118,7 @@ Format: ${formatDirective}
 Rules:
 - Conversational, crystal-clear spoken English explaining WHY the trick works with quick mental-math numbers.
 - Do not invent personal names for the hosts. No markdown asterisks, hashes, or emojis.
-- Keep each turn to 1–2 punchy sentences so audio generates quickly.
+- ${deepDive ? 'Let both hosts explain the reasoning in detail.' : 'Keep each turn to 1–2 short sentences.'}
 - Return ONLY a JSON array: [{"speaker":"MaleHost"|"FemaleHost","text":"...","style":"warm and energetic"}]`;
 
   let turns: DialogueTurn[] = [];
@@ -154,7 +155,7 @@ Rules:
       if (Array.isArray(parsed)) {
         turns = parsed
           .filter((t) => t && typeof t.text === 'string' && t.text.trim().length > 0)
-          .slice(0, 8)
+          .slice(0, deepDive ? 18 : 8)
           .map((t, idx) => {
             const isFemale =
               t.speaker === 'FemaleHost' || (idx % 2 === 1 && t.speaker !== 'MaleHost');
@@ -168,6 +169,11 @@ Rules:
     }
   } catch {
     // Fallback script below
+  }
+
+  // Avoid storing a short generic fallback as the full lesson for 90 days.
+  if (deepDive && turns.length < 8) {
+    return Response.json({ error: 'Deep dive unavailable. Try lesson narration or retry later.' }, { status: 503 });
   }
 
   if (turns.length < 2) {

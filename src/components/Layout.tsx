@@ -1,258 +1,125 @@
-import React, { useState } from 'react';
+import { useState, type ReactNode } from 'react';
 import {
-  Home,
-  BookOpen,
-  Target,
-  Timer,
-  MessageSquare,
-  Moon,
-  Sun,
-  Cloud,
-  CheckCircle2,
-  PanelLeftClose,
-  PanelLeftOpen
+  BookOpen, BookOpenCheck, ChevronDown, CircleHelp, History, Flame, Globe2,
+  Headphones, LayoutDashboard, Moon, PanelLeft, Settings2, Sparkles,
+  Sun, Target, Timer, UserRound, type LucideIcon
 } from 'lucide-react';
 import type { LanguageMode, NavTab } from '../types/gmat';
 import type { SignedInUser } from './GoogleSignInPanel';
 import { GlobalPodcastDock } from './GlobalPodcastDock';
 import { usePodcastPlayer } from '../context/PodcastPlayerContext';
 
+export type Destination = NavTab | 'audio' | 'guide' | 'review';
 interface LayoutProps {
   activeTab: NavTab;
-  onTabChange: (tab: NavTab) => void;
+  destination: Destination;
+  onNavigate: (tab: Destination) => void;
   languageMode: LanguageMode;
   onLanguageChange: (mode: LanguageMode) => void;
   darkMode: boolean;
   onToggleDark: () => void;
-  projectedScore: number;
-  targetScore: number;
+  streak: number;
+  xp: number;
   syncStatus: 'idle' | 'syncing' | 'synced';
-  user?: SignedInUser | null;
+  user: SignedInUser | null;
   onSyncNow: () => void;
-  children: React.ReactNode;
+  onOpenPlan: () => void;
+  onTour: () => void;
+  children: ReactNode;
 }
 
-const NAV_ITEMS: { id: NavTab; labelEn: string; labelTh: string; icon: React.FC<{ size?: number }> }[] = [
-  { id: 'home', labelEn: 'Roadmap', labelTh: 'หน้าแรก', icon: Home },
-  { id: 'learn', labelEn: 'Learn', labelTh: 'บทเรียน', icon: BookOpen },
-  { id: 'practice', labelEn: 'Practice', labelTh: 'ฝึกโจทย์', icon: Target },
-  { id: 'mocks', labelEn: 'CAT Mocks', labelTh: 'สอบจำลอง', icon: Timer },
-  { id: 'tutor', labelEn: 'AI Tutor', labelTh: 'ติวเตอร์ AI', icon: MessageSquare }
+type Item = { id: Destination; en: string; th: string; icon: LucideIcon };
+const main: Item[] = [
+  { id: 'home', en: 'Dashboard', th: 'หน้าหลัก', icon: LayoutDashboard },
+  { id: 'learn', en: 'Lessons', th: 'บทเรียน', icon: BookOpen },
+  { id: 'practice', en: 'Practice', th: 'ฝึกโจทย์', icon: Target },
+  { id: 'mocks', en: 'Mock exams', th: 'สอบจำลอง', icon: Timer },
+  { id: 'tutor', en: 'AI Tutor', th: 'ติวเตอร์ AI', icon: Sparkles }
+];
+const resources: Item[] = [
+  { id: 'audio', en: 'Podcasts', th: 'พอดแคสต์', icon: Headphones },
+  { id: 'review', en: 'Review', th: 'ทบทวน', icon: History },
+  { id: 'guide', en: 'Exam guide', th: 'คู่มือสอบ', icon: BookOpenCheck }
 ];
 
-export const Layout: React.FC<LayoutProps> = ({
-  activeTab,
-  onTabChange,
-  languageMode,
-  onLanguageChange,
-  darkMode,
-  onToggleDark,
-  projectedScore,
-  targetScore,
-  syncStatus,
-  user,
-  onSyncNow,
-  children
-}) => {
-  const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
+export function Layout({
+  activeTab, destination, onNavigate, languageMode, onLanguageChange, darkMode,
+  onToggleDark, streak, xp, syncStatus, user, onSyncNow, onOpenPlan, onTour, children
+}: LayoutProps) {
+  const [collapsed, setCollapsed] = useState(false);
   const { currentEpisode } = usePodcastPlayer();
-  const isThaiUI = languageMode === 'TH_ASSIST';
-
+  const th = languageMode === 'TH_ASSIST';
+  const label = (item: Item) => th ? item.th : item.en;
+  const current = [...main, ...resources].find(item => item.id === destination) ?? main[0];
+  const logo = <><img width="39" height="39" src="/focus-owl.svg" alt="" /><span>GMAT <b>Focus</b></span></>;
+  const mobileItems = [...main.slice(0, 3), resources[0], ...main.slice(3)];
+  const mobileDestination = destination === 'audio' ? 'audio' : activeTab;
+  const link = (item: Item, mobile = false) => {
+    const active = item.id === (mobile ? mobileDestination : destination);
+    return (
+      <button key={item.id} id={`nav-${mobile ? 'mobile' : 'desktop'}-${item.id}`}
+        className={`${mobile ? 'bnav-btn' : 'nav-btn'}${active ? ' active' : ''}`}
+        aria-current={active ? 'page' : undefined} aria-label={label(item)}
+        title={collapsed && !mobile ? label(item) : undefined} onClick={() => onNavigate(item.id)}>
+        <item.icon size={20} strokeWidth={active ? 2.35 : 1.9} />
+        <span>{mobile && item.id === 'home' && !th ? 'Home' : mobile && item.id === 'mocks' ? (th ? 'จำลอง' : 'Mocks') : label(item)}</span>
+      </button>
+    );
+  };
   return (
-    <div className={`app-shell ${sidebarCollapsed ? 'sidebar-collapsed' : ''} ${currentEpisode ? 'has-mini-player' : ''}`}>
-      {/* Desktop Sidebar (Collapsible) */}
-      <aside className="sidebar" aria-label="Main navigation">
-        <div className="brand">
-          <div className="brand-mark">705+</div>
-          {!sidebarCollapsed && (
-            <div className="brand-text">
-              <strong>GMAT Focus</strong>
-              <span>Hybrid Adaptive Prep</span>
-            </div>
-          )}
-        </div>
-
-        <nav className="nav-list">
-          {NAV_ITEMS.map((item) => {
-            const Icon = item.icon;
-            const label = isThaiUI ? item.labelTh : item.labelEn;
-            return (
-              <button
-                key={item.id}
-                type="button"
-                id={`nav-desktop-${item.id}`}
-                className={`nav-btn ${activeTab === item.id ? 'active' : ''}`}
-                onClick={() => onTabChange(item.id)}
-                title={sidebarCollapsed ? label : undefined}
-              >
-                <Icon size={19} />
-                {!sidebarCollapsed && <span>{label}</span>}
-              </button>
-            );
-          })}
+    <div className={`app-shell ${collapsed ? 'sidebar-collapsed' : ''} ${currentEpisode ? 'has-mini-player' : ''}`}>
+      <aside className="sidebar">
+        <button className="brand" aria-label="GMAT Focus" onClick={() => onNavigate('home')}>{logo}</button>
+        <nav className="nav-list" aria-label="Main">
+          <div className="nav-caption">{th ? 'เมนูหลัก' : 'Study'}</div>
+          {main.map(item => link(item))}
+          <div className="nav-caption">{th ? 'คลังเรียนรู้' : 'Resources'}</div>
+          {resources.map(item => link(item))}
         </nav>
-
         <div className="sidebar-footer">
-          {!sidebarCollapsed && (
-            <div className="target-chip">
-              <span>{isThaiUI ? 'คาดการณ์คะแนนปัจจุบัน' : 'Projected Focus Score'}</span>
-              <strong>
-                {projectedScore} <span style={{ fontSize: 12, color: '#94A3B8', fontWeight: 600 }}>/ {targetScore}+</span>
-              </strong>
+          <div className="level-card">
+            <div><span className="level-star"><Sparkles size={18} fill="#ffc942" /></span>
+              <strong>{th ? 'เลเวล' : 'Level'} {1 + Math.floor(xp / 150)}</strong>
+              <small>{xp % 150} / 150 XP</small>
             </div>
-          )}
-          <button
-            type="button"
-            className="nav-btn"
-            style={{
-              fontSize: 13,
-              padding: '8px 12px',
-              background: !user ? 'rgba(45, 212, 191, 0.14)' : undefined,
-              color: !user ? '#5EEAD4' : undefined
-            }}
-            onClick={onSyncNow}
-            title={sidebarCollapsed ? (user ? user.email : 'Sign in to Cloud Sync') : undefined}
-          >
-            {user?.picture ? (
-              <img
-                src={user.picture}
-                alt={user.name}
-                style={{ width: 20, height: 20, borderRadius: '50%', objectFit: 'cover' }}
-              />
-            ) : syncStatus === 'synced' ? (
-              <CheckCircle2 size={16} color="#2DD4BF" />
-            ) : (
-              <Cloud size={16} />
-            )}
-            {!sidebarCollapsed && (
-              <span style={{ overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
-                {user
-                  ? syncStatus === 'syncing'
-                    ? isThaiUI ? 'กำลังซิงค์...' : 'Syncing...'
-                    : user.name
-                  : isThaiUI
-                    ? 'เข้าสู่ระบบ Google'
-                    : 'Sign in with Google'}
-              </span>
-            )}
-          </button>
-
-          <button
-            type="button"
-            id="btn-toggle-sidebar"
-            className="nav-btn"
-            style={{ fontSize: 13, padding: '8px 12px' }}
-            onClick={() => setSidebarCollapsed((c) => !c)}
-            title={sidebarCollapsed ? 'Expand sidebar' : 'Collapse sidebar'}
-            aria-label={sidebarCollapsed ? 'Expand sidebar' : 'Collapse sidebar'}
-          >
-            {sidebarCollapsed ? <PanelLeftOpen size={17} /> : <PanelLeftClose size={17} />}
-            {!sidebarCollapsed && <span>{isThaiUI ? 'ย่อแถบเมนู' : 'Collapse'}</span>}
-          </button>
+            <progress max="150" value={xp % 150} aria-label="Level progress" />
+          </div>
+          <button className="nav-btn" title={th ? 'ตั้งค่าแผน' : 'Study settings'} onClick={onOpenPlan}><Settings2 size={20}/><span>{th ? 'ตั้งค่าแผน' : 'Study settings'}</span></button>
+          <button className="nav-btn" title={th ? 'แนะนำแอป' : 'App tour'} onClick={onTour}><CircleHelp size={20}/><span>{th ? 'แนะนำแอป' : 'App tour'}</span></button>
         </div>
       </aside>
-
-      {/* Main Content */}
       <div className="main-area">
         <header className="topbar">
           <div className="topbar-left">
-            <div className="mobile-brand">
-              <div className="brand-mark" style={{ width: 30, height: 30, fontSize: 11 }}>705+</div>
-              <span>GMAT Focus</span>
-            </div>
-            <span className="badge badge-teal" style={{ display: 'inline-flex' }}>
-              {isThaiUI ? `เป้า ${targetScore}+` : `Target ${targetScore}+`}
-            </span>
+            <button className="mobile-brand" aria-label="GMAT Focus" onClick={() => onNavigate('home')}>{logo}</button>
+            <button className="rail-toggle" id="btn-toggle-sidebar" aria-label={collapsed ? 'Expand sidebar' : 'Collapse sidebar'} onClick={() => setCollapsed(!collapsed)}><PanelLeft size={20}/></button>
+            <strong>{label(current)}</strong>
           </div>
-
           <div className="topbar-controls">
-            <div className="lang-switch" role="group" aria-label="Language Mode">
-              <button
-                type="button"
-                className={`lang-opt ${languageMode === 'TH_ASSIST' ? 'active' : ''}`}
-                onClick={() => onLanguageChange('TH_ASSIST')}
-                title="Thai-Assisted Foundation Mode"
-              >
-                TH+EN
-              </button>
-              <button
-                type="button"
-                className={`lang-opt ${languageMode === 'EN_HINT' ? 'active' : ''}`}
-                onClick={() => onLanguageChange('EN_HINT')}
-                title="English First with On-Demand Thai Hints"
-              >
-                EN+Hint
-              </button>
-              <button
-                type="button"
-                className={`lang-opt ${languageMode === 'EN_EXAM' ? 'active' : ''}`}
-                onClick={() => onLanguageChange('EN_EXAM')}
-                title="100% Academic English Exam Mode"
-              >
-                100% EN
-              </button>
-            </div>
-
-            <button
-              type="button"
-              className={`icon-btn ${!user ? 'icon-btn-pulse' : ''}`}
-              onClick={onSyncNow}
-              title={user ? `Synced as ${user.email}` : 'Sign in with Google to Sync'}
-              aria-label={user ? 'Account & Cloud Sync' : 'Sign in with Google'}
-              style={{ position: 'relative' }}
-            >
-              {user?.picture ? (
-                <img
-                  src={user.picture}
-                  alt={user.name}
-                  style={{ width: 22, height: 22, borderRadius: '50%', objectFit: 'cover' }}
-                />
-              ) : syncStatus === 'synced' ? (
-                <CheckCircle2 size={17} color="var(--teal)" />
-              ) : (
-                <Cloud size={17} color="var(--teal)" />
-              )}
-              {!user && <span className="signin-dot" aria-hidden="true" />}
+            <span className="streak"><Flame size={19} fill="#ff9645" stroke="#f57927" />{streak} {th ? 'วันติด' : 'day streak'}</span>
+            <label className="language-control">
+              <Globe2 size={18} />{th ? 'ไทย + EN' : languageMode === 'EN_HINT' ? 'EN + hints' : 'English'}<ChevronDown size={14}/>
+              <select aria-label="Language mode" value={languageMode} onChange={e => onLanguageChange(e.target.value as LanguageMode)}>
+                <option value="TH_ASSIST">ไทย + English</option>
+                <option value="EN_HINT">English + Thai hints</option>
+                <option value="EN_EXAM">English only</option>
+              </select>
+            </label>
+            <button className="theme-control" onClick={onToggleDark} aria-label="Toggle theme" aria-pressed={darkMode}>
+              {darkMode ? <Sun size={20}/> : <Moon size={19}/>}
             </button>
-
-            <button
-              type="button"
-              className="icon-btn"
-              onClick={onToggleDark}
-              title={darkMode ? 'Switch to Light Mode' : 'Switch to Dark Mode'}
-              aria-label="Toggle theme"
-            >
-              {darkMode ? <Sun size={17} /> : <Moon size={17} />}
+            <button className="profile-control" aria-label={user ? 'Account and sync' : 'Sign in'} onClick={onSyncNow}>
+              {user?.picture ? <img src={user.picture} alt="" width="26" height="26"/> : <UserRound size={17}/>}
+              <span>{user ? syncStatus === 'syncing' ? (th ? 'กำลังซิงค์' : 'Syncing…') : user.name : th ? 'เข้าสู่ระบบ' : 'Sign in'}</span>
             </button>
           </div>
         </header>
-
         <main className="page-content">{children}</main>
       </div>
-
-      {/* Persistent Spotify / YouTube Music Mini-Player & Full-Screen Sheet */}
-      <GlobalPodcastDock isThai={isThaiUI} />
-
-      {/* Mobile Bottom Navigation */}
+      <GlobalPodcastDock isThai={th} />
       <nav className="bottom-nav" aria-label="Mobile navigation">
-        <div className="bottom-nav-inner">
-          {NAV_ITEMS.map((item) => {
-            const Icon = item.icon;
-            return (
-              <button
-                key={item.id}
-                type="button"
-                id={`nav-mobile-${item.id}`}
-                className={`bnav-btn ${activeTab === item.id ? 'active' : ''}`}
-                onClick={() => onTabChange(item.id)}
-              >
-                <Icon size={20} />
-                <span>{isThaiUI ? item.labelTh : item.labelEn}</span>
-              </button>
-            );
-          })}
-        </div>
+        <div className="bottom-nav-inner">{mobileItems.map(item => link(item, true))}</div>
       </nav>
     </div>
   );
-};
+}

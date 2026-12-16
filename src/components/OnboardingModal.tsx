@@ -431,7 +431,7 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({
               <p className="onboard-desc">
                 {isThai
                   ? 'ซิงค์คะแนน บทเรียน สมุดข้อผิด และผลสอบ CAT ระหว่างมือถือกับคอมพิวเตอร์ตลอดเวลา'
-                  : 'Keep your lessons, Error Log, XP, and CAT Mocks synced automatically across phone & computer.'}
+                  : 'Keep your lessons, review history, XP, and CAT Mocks synced automatically across phone & computer.'}
               </p>
 
               <GoogleSignInPanel

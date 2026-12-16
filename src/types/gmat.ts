@@ -153,6 +153,7 @@ export interface Lesson {
 export interface AttemptRecord {
   id: string;
   questionId: string;
+  reviewQuestion?: Question; // Generated values cannot be reconstructed from the ID alone.
   section: SectionId;
   format: QuestionFormat;
   subtopicId: string;
@@ -221,7 +222,7 @@ export interface TutorMessage {
 }
 
 export interface UserState {
-  targetScore: number; // default 695 (within 675-705+)
+  targetScore: number; // default 705
   studyTrack: StudyTrack;
   languageMode: LanguageMode;
   darkMode: boolean;

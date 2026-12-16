@@ -68,6 +68,7 @@ export const TutorView: React.FC<TutorViewProps> = ({
   const imgInputRef = useRef<HTMLInputElement>(null);
   const pdfInputRef = useRef<HTMLInputElement>(null);
 
+  const englishWelcome = 'What would you like to work on? Send me a GMAT question, a screenshot or a PDF. I can explain the reasoning, compare shortcuts or help you spot a trap.';
   const isThai = languageMode === 'TH_ASSIST';
   const langKey: 'th' | 'en' = languageMode === 'TH_ASSIST' ? 'th' : 'en';
 
@@ -179,12 +180,8 @@ export const TutorView: React.FC<TutorViewProps> = ({
     <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
       <div className="page-header" style={{ marginBottom: 4 }}>
         <div>
-          <h1 className="page-title">{isThai ? 'ติวเตอร์แชท AI 24 ชม. & ผู้ช่วยอ่านรูป/PDF' : '24/7 Gemini AI Tutor & Photo/PDF OCR'}</h1>
-          <p className="page-sub">
-            {isThai
-              ? 'ถ่ายรูปโจทย์หรืออัปโหลดไฟล์ PDF — อ่านโจทย์ด้วย Gemini 3.5 Flash-Lite และวิเคราะห์ลึกด้วย Gemini 3.8 Flash'
-              : 'Snap problem photos or upload GMAT PDFs—powered by Gemini 3.5 Flash-Lite (OCR) & Gemini 3.8 Flash (705+ reasoning).'}
-          </p>
+          <h1 className="page-title">{isThai ? 'ติวเตอร์ AI' : 'AI Tutor'}</h1>
+          <p className="page-sub">{isThai ? 'ถามคำถามหรือแนบรูปโจทย์และ PDF เพื่อดูวิธีทำทีละขั้น' : 'Ask a question or attach a photo or PDF for a step-by-step explanation.'}</p>
         </div>
 
         <div style={{ display: 'flex', gap: 8, alignItems: 'center', flexWrap: 'wrap' }}>
@@ -237,13 +234,13 @@ export const TutorView: React.FC<TutorViewProps> = ({
                   )}
                 </div>
               )}
-              <div>{msg.text}</div>
+              <div>{msg.id === 'welcome-msg' && !isThai ? englishWelcome : msg.text}</div>
               {msg.role === 'assistant' && (
                 <div style={{ marginTop: 10 }}>
                   <VoiceButton
-                    text={msg.audioText ?? msg.text}
+                    text={msg.id === 'welcome-msg' && !isThai ? englishWelcome : msg.text}
                     lang={langKey}
-                    label={isThai ? 'ฟังเสียงติวเตอร์' : 'Listen Reply'}
+                    label={isThai ? 'ฟังเสียงติวเตอร์' : 'Play full reply'}
                   />
                 </div>
               )}

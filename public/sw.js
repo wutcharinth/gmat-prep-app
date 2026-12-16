@@ -1,5 +1,5 @@
-const CACHE_NAME = 'gmat-705-v1';
-const ASSETS = ['/', '/index.html', '/manifest.json', '/icon.svg'];
+const CACHE_NAME = 'gmat-705-v2';
+const ASSETS = ['/', '/index.html', '/manifest.json', '/focus-owl.svg', '/summit.svg', '/trail-owl.svg'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(

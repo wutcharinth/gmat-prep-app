@@ -1,11 +1,10 @@
 import React, { useMemo, useState } from 'react';
 import {
-  AlertTriangle,
+  History,
   Layers,
   RefreshCw,
   SlidersHorizontal,
   Sparkles,
-  RotateCcw,
   Zap
 } from 'lucide-react';
 import type {
@@ -24,7 +23,10 @@ import { QuestionRenderer } from '../components/QuestionRenderer';
 import { VoiceButton } from '../components/VoiceButton';
 import { pickNextAdaptiveQuestion, updateAbilityEstimate } from '../utils/catEngine';
 
+export type PracticeTab = 'ADAPTIVE' | 'CUSTOM' | 'ERRORS' | 'FLASHCARDS';
 interface PracticeViewProps {
+  subTab: PracticeTab;
+  setSubTab: (tab: PracticeTab) => void;
   languageMode: LanguageMode;
   attempts: AttemptRecord[];
   bookmarkedIds: string[];
@@ -50,12 +52,12 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
   bookmarkedIds,
   sm2States,
   initialSection = 'ALL',
+  subTab, setSubTab,
   onRecordAttempt,
   onUpdateErrorCause,
   onToggleBookmark,
   onReviewFlashcard
 }) => {
-  const [subTab, setSubTab] = useState<'ADAPTIVE' | 'CUSTOM' | 'ERRORS' | 'FLASHCARDS'>('ADAPTIVE');
   const [sectionFilter, setSectionFilter] = useState<'ALL' | SectionId>(initialSection);
   const [diffFilter, setDiffFilter] = useState<'ALL' | DifficultyBand>('ALL');
   const [statusFilter, setStatusFilter] = useState<'ALL' | 'UNSEEN' | 'INCORRECT' | 'BOOKMARKED'>('ALL');
@@ -67,11 +69,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
   const [activeQuizQueue, setActiveQuizQueue] = useState<Question[] | null>(null);
   const [quizIndex, setQuizIndex] = useState(0);
 
-  // Flashcards state
-  const [fcIndex, setFcIndex] = useState(0);
-  const [fcFlipped, setFcFlipped] = useState(false);
-
-  // Error log inline visual solution viewer
+  const [revealedCard, setRevealedCard] = useState<string | null>(null);
   const [reviewErrorId, setReviewErrorId] = useState<string | null>(null);
 
   const isThai = languageMode === 'TH_ASSIST';
@@ -90,7 +88,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
   // Lock the currently displayed adaptive question so updating ability on Check Answer
   // NEVER replaces the question before the user sees the visual step-by-step explanation!
   const [lockedAdaptiveQ, setLockedAdaptiveQ] = useState<Question | null>(() => {
-    const initialPool = [...CURATED_QUESTIONS];
+    const initialPool = CURATED_QUESTIONS.filter(q => initialSection === 'ALL' || q.section === initialSection);
     return pickNextAdaptiveQuestion(initialPool, new Set(), 625) ?? initialPool[0] ?? null;
   });
 
@@ -101,6 +99,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
     onRecordAttempt({
       id: `att-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`,
       questionId: q.id,
+      reviewQuestion: q.isParametric && (!isCorrect || timeSec > 150) ? q : undefined,
       section: q.section,
       format: q.format,
       subtopicId: q.subtopicId,
@@ -175,19 +174,28 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
       .sort((a, b) => b.timestamp - a.timestamp);
   }, [attempts]);
 
-  const currentCard = FLASHCARDS[fcIndex % FLASHCARDS.length];
-  const cardState = sm2States[currentCard.id];
+  const reviewing = subTab === 'ERRORS' || subTab === 'FLASHCARDS';
+  const due = (id: string) => sm2States[id]?.nextReviewTs ?? Infinity;
+  const [now, setNow] = useState(() => Date.now());
+  React.useEffect(() => {
+    if (!reviewing) return;
+    const timer = window.setInterval(() => setNow(Date.now()), 60000);
+    return () => window.clearInterval(timer);
+  }, [reviewing]);
+  const queue = FLASHCARDS.filter(card => !sm2States[card.id] || due(card.id) <= now)
+    .sort((a, b) => due(a.id) - due(b.id));
+  const currentCard = queue[0];
+  const revealed = currentCard && revealedCard === currentCard.id;
+  const nextReview = new Date(Math.min(...FLASHCARDS.map(card => due(card.id))));
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 18 }}>
       <div className="page-header">
         <div>
-          <h1 className="page-title">{isThai ? 'ศูนย์ฝึกโจทย์ปรับระดับ & ทบทวน' : 'Adaptive Practice & Mastery Studio'}</h1>
-          <p className="page-sub">
-            {isThai
-              ? 'ฝึกโจทย์ครบ 8 รูปแบบ GMAT Focus พร้อมเฉลยแบบเห็นภาพทีละขั้น สร้างควิซเอง และสมุดทบทวนข้อผิด'
-              : 'IRT adaptive drills with visual step-by-step solutions, Custom Quiz Builder, Smart Error Log & SM-2 Flashcards.'}
-          </p>
+          <h1 className="page-title">{({
+            ADAPTIVE: isThai ? 'ฝึกโจทย์' : 'Practice', CUSTOM: isThai ? 'สร้างควิซ' : 'Custom quiz',
+            ERRORS: isThai ? 'ทบทวน' : 'Review', FLASHCARDS: isThai ? 'ทบทวน' : 'Review'
+          })[subTab]}</h1>
         </div>
 
         <div className="seg-tabs">
@@ -199,16 +207,23 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
             <SlidersHorizontal size={14} style={{ marginRight: 5, verticalAlign: '-2px' }} />
             {isThai ? 'สร้างควิซเอง' : 'Custom Quiz'}
           </button>
-          <button type="button" className={`seg-tab ${subTab === 'ERRORS' ? 'active' : ''}`} onClick={() => setSubTab('ERRORS')}>
-            <AlertTriangle size={14} style={{ marginRight: 5, verticalAlign: '-2px' }} />
-            {isThai ? `สมุดข้อผิด (${errorAttempts.length})` : `Error Log (${errorAttempts.length})`}
-          </button>
-          <button type="button" className={`seg-tab ${subTab === 'FLASHCARDS' ? 'active' : ''}`} onClick={() => setSubTab('FLASHCARDS')}>
-            <Layers size={14} style={{ marginRight: 5, verticalAlign: '-2px' }} />
-            {isThai ? 'บัตรคำ SM-2' : 'Flashcards'}
+          <button type="button" className={`seg-tab ${reviewing ? 'active' : ''}`} onClick={() => setSubTab('ERRORS')}>
+            <History size={14} style={{ marginRight: 5, verticalAlign: '-2px' }} />
+            {isThai ? 'ทบทวน' : 'Review'}
           </button>
         </div>
       </div>
+
+      {reviewing && (
+        <div className="review-switch">
+          <button aria-pressed={subTab === 'ERRORS'} onClick={() => setSubTab('ERRORS')}>
+            <History size={18}/>{isThai ? 'ทบทวนข้อผิด' : 'Review mistakes'} <span>{errorAttempts.length}</span>
+          </button>
+          <button aria-pressed={subTab === 'FLASHCARDS'} onClick={() => setSubTab('FLASHCARDS')}>
+            <Layers size={18}/>{isThai ? 'ฝึกจำ' : 'Quick recall'} <span>{queue.length}</span>
+          </button>
+        </div>
+      )}
 
       {/* TAB 1: ADAPTIVE DRILL */}
       {subTab === 'ADAPTIVE' && (
@@ -343,22 +358,26 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>
             <div>
               <h2 style={{ fontSize: 18, fontWeight: 800 }}>
-                {isThai ? 'สมุดจดข้อผิดอัจฉริยะ (Smart Error Log)' : 'Smart Error & Slow-Pacing Log'}
+                {isThai ? 'ข้อที่ตอบผิดหรือใช้เวลานาน' : 'Missed questions & timing'}
               </h2>
               <p style={{ fontSize: 13.5, color: 'var(--muted)' }}>
-                {isThai ? 'บันทึกอัตโนมัติทุกข้อที่ตอบผิดหรือใช้เวลาเกิน 2:30 นาที เพื่อระบุสาเหตุและกลับมาซ่อมจุดอ่อน' : 'Every incorrect or slow (>2:30) attempt is captured automatically. Tag root causes to eliminate recurring leaks.'}
+                {isThai ? 'บันทึกอัตโนมัติทุกข้อที่ตอบผิดหรือใช้เวลาเกิน 2:30 นาที เพื่อระบุสาเหตุและกลับมาซ่อมจุดอ่อน' : 'Review questions you missed or spent over 2½ minutes on. Mark what slowed you down to spot patterns.'}
               </p>
             </div>
           </div>
 
           {errorAttempts.length === 0 ? (
             <div style={{ padding: 28, textAlign: 'center', color: 'var(--muted)', background: 'var(--surface-2)', borderRadius: 12 }}>
-              {isThai ? 'ยังไม่มีข้อผิดในสมุดบันทึก — ลองฝึกโจทย์ในแท็บ "ฝึกปรับระดับ" ก่อนได้เลยครับ!' : 'No errors logged yet. Complete a few practice questions to build your diagnostic error log.'}
+              <p>{isThai ? 'ยังไม่มีข้อที่ต้องทบทวน' : 'You have no questions to review yet.'}</p>
+              <button className="btn btn-primary" style={{marginTop: 16}} onClick={() => setSubTab('ADAPTIVE')}>
+                {isThai ? 'ฝึกโจทย์' : 'Practice questions'}
+              </button>
             </div>
           ) : (
             <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
               {errorAttempts.map((att) => {
-                const matchedQ = fullPool.find((q) => q.id === att.questionId) || CURATED_QUESTIONS.find((q) => q.subtopicId === att.subtopicId);
+                const matchedQ = att.reviewQuestion ?? CURATED_QUESTIONS.find((q) => q.id === att.questionId)
+                  ?? dynamicPool.find(q => q.id === att.questionId);
                 const isOpen = reviewErrorId === att.id;
                 return (
                   <div
@@ -387,7 +406,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                           <span className="badge badge-teal">{att.section}</span>
                           <span className="badge badge-blue">{att.format}</span>
                           <span className={`badge ${att.isCorrect ? 'badge-amber' : 'badge-danger'}`}>
-                            {att.isCorrect ? `Slow (${att.timeSec}s)` : `Wrong (${att.timeSec}s)`}
+                            {att.isCorrect ? isThai ? 'ใช้เวลานาน' : 'Over time' : isThai ? 'ตอบผิด' : 'Missed'} · {att.timeSec}s
                           </span>
                           <span className="badge badge-muted">{att.difficultyBand}</span>
                         </div>
@@ -405,7 +424,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                           >
                             {isOpen
                               ? isThai ? 'ซ่อนเฉลย' : 'Hide Solution'
-                              : isThai ? 'ดูเฉลยและวิธีคิดแบบเห็นภาพ' : 'View Visual Solution'}
+                              : isThai ? 'ดูเฉลย' : 'View solution'}
                           </button>
                         )}
                         <select
@@ -443,89 +462,48 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
         </div>
       )}
 
-      {/* TAB 4: SM-2 VOICE FLASHCARDS */}
       {subTab === 'FLASHCARDS' && (
-        <div className="card-elevated" style={{ maxWidth: 720, width: '100%', margin: '0 auto', display: 'flex', flexDirection: 'column', gap: 16 }}>
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>
-            <div style={{ display: 'flex', gap: 8 }}>
-              <span className="badge badge-teal">{currentCard.section}</span>
-              <span className="badge badge-blue">{currentCard.tag}</span>
-              <span className="badge badge-muted">Card {(fcIndex % FLASHCARDS.length) + 1} / {FLASHCARDS.length}</span>
+        <section className="card-elevated recall" aria-live="polite">
+          {currentCard ? <>
+            <div className="panel-title">
+              <span className="badge badge-teal">{currentCard.section} · {currentCard.tag}</span>
+              <small>{isThai ? `เหลือ ${queue.length} ใบ` : `${queue.length} left today`}</small>
             </div>
-            <VoiceButton
-              text={
-                fcFlipped
-                  ? `${currentCard.back[langKey]}. ${currentCard.shortcut[langKey]}`
-                  : currentCard.front[langKey]
-              }
-              lang={langKey}
-              label={isThai ? 'ฟังบัตรคำ (ElevenLabs)' : 'Voice Flashcard'}
-            />
-          </div>
-
-          <div
-            onClick={() => setFcFlipped((f) => !f)}
-            style={{
-              minHeight: 210,
-              padding: 24,
-              borderRadius: 16,
-              background: fcFlipped ? 'var(--teal-soft)' : 'var(--surface-2)',
-              border: '1.5px solid var(--border-strong)',
-              display: 'flex',
-              flexDirection: 'column',
-              justifyContent: 'center',
-              gap: 12,
-              cursor: 'pointer'
-            }}
-          >
-            <span style={{ fontSize: 12, fontWeight: 800, textTransform: 'uppercase', color: 'var(--muted)' }}>
-              {fcFlipped ? (isThai ? 'คำตอบ & ทางลัด' : 'Answer & Shortcut') : (isThai ? 'คำถาม (แตะเพื่อพลิกดูเฉลย)' : 'Prompt (Tap to reveal)')}
-            </span>
-            <div style={{ fontSize: 18, fontWeight: 700, lineHeight: 1.5 }}>
-              {fcFlipped ? currentCard.back[langKey] : currentCard.front[langKey]}
+            <h2>{currentCard.front[langKey]}</h2>
+            {revealed && <div className="recall-answer">
+              <p>{currentCard.back[langKey]}</p>
+              <strong><Zap size={16}/> {currentCard.shortcut[langKey]}</strong>
+            </div>}
+            <div className="recall-actions">
+              {!revealed && <button className="btn btn-primary" onClick={() => setRevealedCard(currentCard.id)}>
+                {isThai ? 'ดูคำตอบ' : 'Reveal answer'}
+              </button>}
+              <VoiceButton lang={langKey}
+                text={revealed ? `${currentCard.back[langKey]}. ${currentCard.shortcut[langKey]}` : currentCard.front[langKey]}
+                label={revealed ? (isThai ? 'ฟังคำตอบ' : 'Play answer') : (isThai ? 'ฟังคำถาม' : 'Play question')}/>
             </div>
-            {fcFlipped && (
-              <div style={{ fontSize: 14, color: 'var(--teal-ink)', fontWeight: 600, display: 'flex', alignItems: 'flex-start', gap: 6 }}>
-                <Zap size={15} style={{ flexShrink: 0, marginTop: 3 }} />
-                <span>{currentCard.shortcut[langKey]}</span>
+            {revealed && <>
+              <p>{isThai ? 'คุณจำได้ดีแค่ไหน? เลือกเพื่อกำหนดวันทบทวน' : 'How well did you remember? Your rating schedules the next review.'}</p>
+              <div className="recall-actions">
+                {([1, 3, 4, 5] as const).map((quality, i) => (
+                  <button className="btn btn-secondary" key={quality} onClick={() => {
+                    onReviewFlashcard(currentCard.id, quality);
+                    setRevealedCard(null);
+                  }}>{(isThai ? ['ลืม', 'ยาก', 'จำได้', 'ง่าย'] : ['Forgot', 'Hard', 'Good', 'Easy'])[i]}</button>
+                ))}
               </div>
-            )}
-          </div>
-
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 10 }}>
-            <button type="button" className="btn btn-secondary btn-sm" onClick={() => setFcFlipped((f) => !f)}>
-              <RotateCcw size={14} /> {fcFlipped ? 'Show Front' : 'Flip Card'}
+            </>}
+          </> : <>
+            <Layers color="var(--teal)" size={32}/>
+            <h2>{isThai ? 'ทบทวนครบแล้ว' : 'All caught up'}</h2>
+            <p>{isThai ? 'ทบทวนครั้งถัดไป ' : 'Next review on '}
+              {nextReview.toLocaleString(isThai ? 'th-TH' : 'en-US', {dateStyle:'medium', timeStyle:'short'})}
+            </p>
+            <button className="btn btn-primary" onClick={() => setSubTab('ADAPTIVE')}>
+              {isThai ? 'ฝึกโจทย์' : 'Practice questions'}
             </button>
-
-            <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
-              {([
-                { q: 1 as const, label: 'Again (1d)', cls: 'btn-secondary' },
-                { q: 3 as const, label: 'Hard', cls: 'btn-secondary' },
-                { q: 4 as const, label: 'Good', cls: 'btn-primary' },
-                { q: 5 as const, label: 'Easy', cls: 'btn-navy' }
-              ]).map((btn) => (
-                <button
-                  key={btn.q}
-                  type="button"
-                  className={`btn btn-sm ${btn.cls}`}
-                  onClick={() => {
-                    onReviewFlashcard(currentCard.id, btn.q);
-                    setFcFlipped(false);
-                    setFcIndex((i) => i + 1);
-                  }}
-                >
-                  {btn.label}
-                </button>
-              ))}
-            </div>
-          </div>
-
-          {cardState && (
-            <div style={{ fontSize: 12.5, color: 'var(--muted)', textAlign: 'right' }}>
-              SM-2 Interval: {cardState.intervalDays} day(s) • Ease: {cardState.easeFactor}
-            </div>
-          )}
-        </div>
+          </>}
+        </section>
       )}
     </div>
   );

@@ -8,8 +8,6 @@ import {
   Clock,
   Eye,
   EyeOff,
-  Gauge,
-  Headphones,
   Lightbulb,
   BookOpen,
   Mic,
@@ -30,7 +28,6 @@ import { VoiceButton } from '../components/VoiceButton';
 import { ExamGuide } from '../components/ExamGuide';
 import { LessonVisual } from '../components/LessonVisual';
 import { DeepDiveVisual } from '../components/DeepDiveVisual';
-import { AudioOverviewStudio } from '../components/AudioOverviewStudio';
 import { AudioHubView } from '../components/AudioHubView';
 import { NotebookStudioHub, type StudioArtifactType } from '../components/NotebookStudioHub';
 import { TrickAnimator } from '../components/TrickAnimator';
@@ -50,11 +47,13 @@ import {
   type VoiceProfile
 } from '../utils/voice';
 
+export type LearnTab = 'LESSONS' | 'AUDIO' | 'STUDIO' | 'GUIDE' | 'TIPS';
 interface LearnViewProps {
   languageMode: LanguageMode;
   studyTrack: StudyTrack;
   completedLessons: string[];
-  initialTab?: 'LESSONS' | 'AUDIO' | 'STUDIO' | 'GUIDE' | 'TIPS';
+  learnTab: LearnTab;
+  setLearnTab: (tab: LearnTab) => void;
   initialPodcastId?: string | null;
   initialStudioSection?: StudioArtifactType | null;
   onToggleLessonComplete: (lessonId: string) => void;
@@ -66,29 +65,30 @@ export const LearnView: React.FC<LearnViewProps> = ({
   languageMode,
   studyTrack,
   completedLessons,
-  initialTab = 'LESSONS',
+  learnTab, setLearnTab,
   initialPodcastId = null,
   initialStudioSection = null,
   onToggleLessonComplete,
   onPracticeSubtopic,
   onOpenMocks
 }) => {
-  const [learnTab, setLearnTab] = useState<'LESSONS' | 'AUDIO' | 'STUDIO' | 'TIPS' | 'GUIDE'>(initialTab);
   const [sectionFilter, setSectionFilter] = useState<'ALL' | SectionId>('ALL');
-  const [selectedId, setSelectedId] = useState<string>(CURRICULUM_LESSONS[0].id);
-  const [commuteMode, setCommuteMode] = useState(false);
-  const [podcastOpen, setPodcastOpen] = useState(false);
-
-  // Global Voice Profile (Oui Wutcharin Thai / Oui Wutcharin EN) & Playback Speed
+  const [selectedId, setSelectedId] = useState<string>(() => CURRICULUM_LESSONS.find(l =>
+    !completedLessons.includes(l.id) && (studyTrack !== 'FAST_TRACK' || l.track !== 'DEEP_ONLY')
+  )?.id ?? CURRICULUM_LESSONS[0].id);
+  const [podcastId, setPodcastId] = useState(initialPodcastId);
   const [voiceSpeed, setVoiceSpeedState] = useState<PlaybackSpeed>(() => getPlaybackSpeed());
-  const [voiceProfile, setVoiceProfileState] = useState<VoiceProfile>(() => getVoiceProfile());
+  const interfaceLang = languageMode === 'TH_ASSIST' ? 'th' : 'en';
+  const [voiceProfile, setVoiceProfileState] = useState<VoiceProfile>(() => getVoiceProfile(interfaceLang));
 
   useEffect(() => {
-    return subscribeVoicePrefs(() => {
+    const update = () => {
       setVoiceSpeedState(getPlaybackSpeed());
-      setVoiceProfileState(getVoiceProfile());
-    });
-  }, []);
+      setVoiceProfileState(getVoiceProfile(interfaceLang));
+    };
+    update();
+    return subscribeVoicePrefs(update);
+  }, [interfaceLang]);
 
   // Interactive Step-by-Step Storyboard State (default) + Full Scroll option
   const [viewMode, setViewMode] = useState<'STEPPER' | 'FULL'>('STEPPER');
@@ -103,15 +103,21 @@ export const LearnView: React.FC<LearnViewProps> = ({
   const visibleLessons = useMemo(() => {
     return CURRICULUM_LESSONS.filter((l) => {
       if (sectionFilter !== 'ALL' && l.section !== sectionFilter) return false;
-      if (studyTrack === 'FAST_TRACK' && l.track === 'DEEP_ONLY') return false;
+      // A podcast can link directly to an optional lesson outside the fast track.
+      if (studyTrack === 'FAST_TRACK' && l.track === 'DEEP_ONLY' && l.id !== selectedId) return false;
       return true;
     });
-  }, [sectionFilter, studyTrack]);
+  }, [sectionFilter, studyTrack, selectedId]);
 
   const activeLesson: Lesson =
     visibleLessons.find((l) => l.id === selectedId) ?? visibleLessons[0] ?? CURRICULUM_LESSONS[0];
 
   const enrichment = LESSON_ENRICHMENT[activeLesson.id];
+  const narrationLang = getVoiceProfileLang(voiceProfile);
+  const script = useMemo(() => buildFiveMinuteBriefing(activeLesson, enrichment, narrationLang),
+    [activeLesson, enrichment, narrationLang]);
+  const minutes = Math.max(1, Math.round((narrationLang === 'en'
+    ? script.split(/\s+/).length / 145 : script.length / 700) / voiceSpeed));
   const isDone = completedLessons.includes(activeLesson.id);
 
   const stepLabels = [
@@ -142,34 +148,24 @@ export const LearnView: React.FC<LearnViewProps> = ({
     <div style={{ display: 'flex', flexDirection: 'column', gap: 18 }}>
       <div className="page-header">
         <div>
-          <span className="eyebrow">{isThai ? 'ขั้นที่ 1 • เรียนรู้ให้เข้าใจแก่น' : 'Stage 1 • Master Concepts Visually'}</span>
-          <h1 className="page-title" style={{ marginTop: 2 }}>
-            {isThai ? 'บทเรียนแบบภาพทีละขั้น & พอดแคสต์ 705+' : 'Visual Lessons & 705+ Audio Studio'}
-          </h1>
-          <p className="page-sub">
-            {learnTab === 'AUDIO'
-              ? isThai ? 'ฟังพอดแคสต์ 2 พิธีกรครบทั้ง 10 บททันทีในแอป หรือนำเข้าไฟล์เสียง NotebookLM มาเก็บข้ามเครื่อง' : 'Stream all 10 2-host podcast episodes right inside the app, or import your NotebookLM audio files.'
-              : learnTab === 'GUIDE'
-                ? isThai ? 'เข้าใจโครงสร้างข้อสอบ GMAT ล่าสุด (Focus Edition) ตั้งแต่ต้นจนจบในหน้าเดียว' : 'End-to-end overview of the latest GMAT Focus Edition format, timing, scoring & rules.'
-                : learnTab === 'TIPS'
-                  ? isThai ? 'รวมสุดยอดกลยุทธ์บริหารเวลา กฎ 255+ และเทคนิคที่ผู้สอบได้ 705+ ใช้จริง' : 'Proven 705+ strategies: 255+ rule, Streaks Method, 1-min pacing & 3-edit tactics.'
-                  : isThai ? 'เรียนทีละก้าวพร้อมแผนภาพเคลื่อนไหว ตัวอย่างเปรียบเทียบทางลัด และพอดแคสต์เสียงในตัว' : 'Interactive step-by-step explanations with animated diagrams, worked shortcuts & built-in podcasts.'}
-          </p>
+          <h1 className="page-title">{({
+            LESSONS: isThai ? 'บทเรียน' : 'Lessons',
+            AUDIO: isThai ? 'พอดแคสต์' : 'Podcasts',
+            GUIDE: isThai ? 'คู่มือสอบ' : 'Exam guide',
+            TIPS: isThai ? 'เทคนิคการสอบ' : 'Exam tips',
+            STUDIO: 'NotebookLM Studio'
+          })[learnTab]}</h1>
         </div>
 
-        <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', alignItems: 'center' }}>
-          <div className="seg-tabs">
+        {learnTab !== 'AUDIO' && (
+          <div className="seg-tabs lesson-tabs">
             <button type="button" className={`seg-tab ${learnTab === 'LESSONS' ? 'active' : ''}`} onClick={() => setLearnTab('LESSONS')}>
               <BookOpen size={14} style={{ marginRight: 5, verticalAlign: '-2px' }} />
-              {isThai ? 'บทเรียนทีละขั้น' : 'Visual Lessons'}
-            </button>
-            <button type="button" className={`seg-tab ${learnTab === 'AUDIO' ? 'active' : ''}`} onClick={() => setLearnTab('AUDIO')}>
-              <Radio size={14} style={{ marginRight: 5, verticalAlign: '-2px' }} />
-              {isThai ? 'พอดแคสต์เสียง' : 'Audio Hub'}
+              {isThai ? 'บทเรียนทีละขั้น' : 'Lessons'}
             </button>
             <button type="button" className={`seg-tab ${learnTab === 'STUDIO' ? 'active' : ''}`} onClick={() => setLearnTab('STUDIO')}>
               <Sparkles size={14} style={{ marginRight: 5, verticalAlign: '-2px' }} />
-              {isThai ? 'สตูดิโอ NotebookLM' : 'NotebookLM Studio'}
+              {isThai ? 'สตูดิโอ NotebookLM' : 'Studio'}
             </button>
             <button type="button" className={`seg-tab ${learnTab === 'TIPS' ? 'active' : ''}`} onClick={() => setLearnTab('TIPS')}>
               <Zap size={14} style={{ marginRight: 5, verticalAlign: '-2px' }} />
@@ -180,28 +176,19 @@ export const LearnView: React.FC<LearnViewProps> = ({
               {isThai ? 'คู่มือสอบ 2026' : '2026 Guide'}
             </button>
           </div>
-
-          {learnTab === 'LESSONS' && (
-            <button
-              type="button"
-              className={`btn btn-sm ${commuteMode ? 'btn-primary' : 'btn-secondary'}`}
-              onClick={() => setCommuteMode((v) => !v)}
-            >
-              <Headphones size={15} />
-              <span>{isThai ? 'ฟังสรุปเดินทาง' : 'Commute Audio'}</span>
-            </button>
-          )}
-        </div>
+        )}
       </div>
 
       {learnTab === 'AUDIO' ? (
         <AudioHubView
           languageMode={languageMode}
-          initialPodcastId={initialPodcastId}
+          initialPodcastId={podcastId}
           onSelectLesson={(lessonId) => {
+            setSectionFilter('ALL');
             setSelectedId(lessonId);
             setLessonStep(0);
             setLearnTab('LESSONS');
+            window.scrollTo(0, 0);
           }}
         />
       ) : learnTab === 'STUDIO' ? (
@@ -219,95 +206,22 @@ export const LearnView: React.FC<LearnViewProps> = ({
         <TipsPlaybook languageMode={languageMode} />
       ) : (
         <>
-          {/* Commute Audio Playlist Drawer */}
-          {commuteMode && (
-            <div
-              className="card-elevated"
-              style={{
-                background: 'linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 100%)',
-                color: '#FFFFFF',
-                border: 'none'
-              }}
-            >
-              <div style={{ marginBottom: 14 }}>
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 10 }}>
-                  <div>
-                    <strong style={{ fontSize: 17, display: 'flex', alignItems: 'center', gap: 8 }}>
-                      <PlayCircle size={19} color="#2DD4BF" />
-                      {isThai ? 'เพลย์ลิสต์เสียงสรุปเจาะลึก 5–7 นาที/บท (Male Thai & Male Eng พร้อมฟัง)' : 'Deep Audio Briefings — 5–7 Mins Each (Male Thai & Male Eng Ready)'}
-                    </strong>
-                    <p style={{ fontSize: 13, color: '#CBD5E1', marginTop: 3 }}>
-                      {isThai ? 'สรุปครบทุกกฎ ตัวอย่างจริง ทางลัด 705+ และกับดัก ยาว 5.5–7 นาที/บท เล่นต่อเนื่องอัตโนมัติ ปรับความเร็ว 0.75×–1.75× ได้ทันที' : 'Full 5.5–7 minute spoken walkthroughs covering rules, examples, mental drills & traps with seamless playback and 0.75×–1.75× speed control.'}
-                    </p>
-                  </div>
-                  <div className="podcast-speed-bar">
-                    <Gauge size={13} color="#5EEAD4" />
-                    {PLAYBACK_SPEEDS.map((s) => (
-                      <button
-                        key={s}
-                        type="button"
-                        className={`podcast-speed-pill mono ${voiceSpeed === s ? 'active' : ''}`}
-                        onClick={() => setPlaybackSpeed(s)}
-                      >
-                        {s}×
-                      </button>
-                    ))}
-                  </div>
-                </div>
-              </div>
-
-              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))', gap: 10 }}>
-                {CURRICULUM_LESSONS.map((l) => {
-                  const thScript = buildFiveMinuteBriefing(l, LESSON_ENRICHMENT[l.id], 'th');
-                  const enScript = buildFiveMinuteBriefing(l, LESSON_ENRICHMENT[l.id], 'en');
-                  return (
-                    <div
-                      key={l.id}
-                      style={{
-                        background: 'rgba(255,255,255,0.08)',
-                        borderRadius: 12,
-                        padding: '12px 14px',
-                        display: 'flex',
-                        flexDirection: 'column',
-                        gap: 8
-                      }}
-                    >
-                      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 6 }}>
-                        <span className="badge badge-teal">{l.section}</span>
-                        <span className="mono" style={{ fontSize: 11.5, color: '#5EEAD4', fontWeight: 700 }}>
-                          ~5.5–7 min • {voiceSpeed}×
-                        </span>
-                      </div>
-                      <strong style={{ fontSize: 14, lineHeight: 1.35 }}>{l.title[langKey]}</strong>
-                      <div style={{ display: 'flex', gap: 6, marginTop: 'auto', flexWrap: 'wrap' }}>
-                        <VoiceButton text={thScript} lang="th" voiceProfile="male-th" label="Male Thai" primary />
-                        <VoiceButton text={enScript} lang="en" voiceProfile="male-en" label="Male Eng" primary />
-                        <VoiceButton text={thScript} lang="th" voiceProfile="female-th" label="Female Thai" />
-                        <VoiceButton text={enScript} lang="en" voiceProfile="female-en" label="Female Eng" />
-                      </div>
-                    </div>
-                  );
-                })}
-              </div>
-            </div>
-          )}
-
           {/* Section Filter */}
-          <div className="seg-tabs" role="tablist">
+          <div className="seg-tabs lesson-filters" role="group">
             {(['ALL', 'QR', 'VR', 'DI'] as const).map((sec) => (
               <button
                 key={sec}
                 type="button"
                 className={`seg-tab ${sectionFilter === sec ? 'active' : ''}`}
-                onClick={() => setSectionFilter(sec)}
+                onClick={() => { setSectionFilter(sec); setLessonStep(0); }}
               >
                 {sec === 'ALL'
-                  ? isThai ? 'ทุกพาร์ท' : 'All Sections'
+                  ? isThai ? 'ทั้งหมด' : 'All'
                   : sec === 'QR'
-                    ? 'Quant (QR)'
+                    ? 'Quant'
                     : sec === 'VR'
-                      ? 'Verbal (VR)'
-                      : 'Data Insights (DI)'}
+                      ? 'Verbal'
+                      : 'Data Insights'}
               </button>
             ))}
           </div>
@@ -380,24 +294,6 @@ export const LearnView: React.FC<LearnViewProps> = ({
                 </div>
 
                 <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
-                  <VoiceButton
-                    text={buildFiveMinuteBriefing(
-                      activeLesson,
-                      LESSON_ENRICHMENT[activeLesson.id],
-                      getVoiceProfileLang(voiceProfile)
-                    )}
-                    lang={getVoiceProfileLang(voiceProfile)}
-                    voiceProfile={voiceProfile}
-                    label={isThai ? 'ฟังสรุปบทนี้ (5+ นาที)' : 'Audio Briefing (5m+)'}
-                  />
-                  <button
-                    type="button"
-                    className={`btn btn-sm ${podcastOpen ? 'btn-primary' : 'btn-navy'}`}
-                    onClick={() => setPodcastOpen((v) => !v)}
-                  >
-                    <Radio size={14} />
-                    <span>{isThai ? 'พอดแคสต์ 2 พิธีกร (20+ นาที)' : '2-Host Podcast (20m+)'}</span>
-                  </button>
                   <button
                     type="button"
                     className="btn btn-secondary btn-sm"
@@ -411,51 +307,33 @@ export const LearnView: React.FC<LearnViewProps> = ({
                 </div>
               </div>
 
-              {/* 4-Voice Selector (Male Thai, Male Eng, Female Thai, Female Eng) & Playback Speed */}
-              <div className="voice-control-bar">
-                <div className="voice-chip-group" role="group" aria-label="Voice selection">
-                  <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4, fontSize: 12, fontWeight: 700, color: 'var(--muted)', marginRight: 2 }}>
-                    <Mic size={13} color="var(--teal)" />
-                    {isThai ? 'เสียงพากย์:' : 'Voice:'}
-                  </span>
-                  {VOICE_PROFILES.map((vp) => (
-                    <button
-                      key={vp.id}
-                      type="button"
-                      className={`voice-mini-pill ${voiceProfile === vp.id ? 'active' : ''}`}
-                      onClick={() => setVoiceProfile(vp.id)}
-                    >
-                      {vp.label}
-                    </button>
-                  ))}
+              <section className="narration">
+                <div className="narration-title">
+                  <Mic size={19}/>
+                  <div>
+                    <strong>{isThai ? 'เสียงบรรยายบทเรียน' : 'Lesson narration'}</strong>
+                    <small>{isThai ? `ประมาณ ${minutes} นาที` : `About ${minutes} min`}</small>
+                  </div>
                 </div>
-
-                <div className="voice-chip-group" role="group" aria-label="Playback speed">
-                  <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4, fontSize: 12, fontWeight: 700, color: 'var(--muted)', marginRight: 2 }}>
-                    <Gauge size={13} color="var(--teal)" />
-                    {isThai ? 'ความเร็ว:' : 'Speed:'}
-                  </span>
-                  {PLAYBACK_SPEEDS.map((s) => (
-                    <button
-                      key={s}
-                      type="button"
-                      className={`voice-mini-pill mono ${voiceSpeed === s ? 'active' : ''}`}
-                      onClick={() => setPlaybackSpeed(s)}
-                    >
-                      {s}×
-                    </button>
-                  ))}
+                <div className="narration-options">
+                  <select aria-label={isThai ? 'ภาษาและเสียง' : 'Narration language and voice'}
+                    value={voiceProfile} onChange={e => setVoiceProfile(e.target.value as VoiceProfile)}>
+                    {VOICE_PROFILES.map(v => <option key={v.id} value={v.id}>{isThai ? v.labelTh : v.label}</option>)}
+                  </select>
+                  <select aria-label={isThai ? 'ความเร็ว' : 'Playback speed'} value={voiceSpeed}
+                    onChange={e => setPlaybackSpeed(Number(e.target.value) as PlaybackSpeed)}>
+                    {PLAYBACK_SPEEDS.map(rate => <option key={rate} value={rate}>{rate}×</option>)}
+                  </select>
                 </div>
-              </div>
-
-              {/* NotebookLM-Style Interactive 2-Host Audio Overview Studio */}
-              {podcastOpen && (
-                <AudioOverviewStudio
-                  lesson={activeLesson}
-                  enrichment={enrichment}
-                  isThai={isThai}
-                />
-              )}
+                <VoiceButton text={script} lang={narrationLang} voiceProfile={voiceProfile}
+                  label={isThai ? 'ฟังบทเรียน' : 'Play lesson'} primary />
+                <button type="button" className="btn btn-ghost btn-sm" onClick={() => {
+                  setPodcastId(activeLesson.id + (narrationLang === 'en' ? '-en' : ''));
+                  setLearnTab('AUDIO');
+                }}>
+                  <Radio size={15}/>{isThai ? 'เปิดพอดแคสต์' : 'Open podcast'}
+                </button>
+              </section>
 
               {/* Interactive Storyboard Progress Bar */}
               {viewMode === 'STEPPER' && (
@@ -630,10 +508,10 @@ export const LearnView: React.FC<LearnViewProps> = ({
                             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>
                               <strong style={{ fontSize: 16, color: 'var(--ink)' }}>{sec.heading[langKey]}</strong>
                               <VoiceButton
-                                text={`${sec.heading[langKey]}. ${sec.body[langKey]} ${sec.keyTakeaway[langKey]}`}
-                                lang={langKey}
+                                text={`${sec.heading[narrationLang]}. ${sec.body[narrationLang]} ${sec.keyTakeaway[narrationLang]}`}
+                                lang={narrationLang}
                                 voiceProfile={voiceProfile}
-                                label={isThai ? 'ฟังอธิบาย' : 'Listen'}
+                                label={isThai ? 'ฟังหัวข้อนี้' : 'Play this section'}
                               />
                             </div>
 

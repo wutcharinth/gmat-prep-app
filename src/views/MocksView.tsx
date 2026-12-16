@@ -132,6 +132,7 @@ export const MocksView: React.FC<MocksViewProps> = ({
       newAttempts.push({
         id: `mock-${mock.mockNumber}-${q.id}-${Date.now()}`,
         questionId: q.id,
+        reviewQuestion: q.isParametric && (!ans.isCorrect || ans.timeSec > 150) ? q : undefined,
         section: q.section,
         format: q.format,
         subtopicId: q.subtopicId,
@@ -364,12 +365,8 @@ export const MocksView: React.FC<MocksViewProps> = ({
     <div style={{ display: 'flex', flexDirection: 'column', gap: 18 }}>
       <div className="page-header">
         <div>
-          <h1 className="page-title">{isThai ? 'ห้องสอบจำลอง CAT 6 ชุด & วิเคราะห์คะแนน' : 'CAT Mock Center & Deep Analytics'}</h1>
-          <p className="page-sub">
-            {isThai
-              ? 'เลือกลำดับพาร์ทสอบได้ 6 แบบ แก้คำตอบได้ 3 ข้อ/พาร์ท พร้อมบันทึกผลสอบ mba.com 1–6'
-              : '6 adaptive GMAT Focus mocks, Official mba.com 1–6 tracker, and Scholaranium-level subtopic diagnostics.'}
-          </p>
+          <h1 className="page-title">{isThai ? 'สอบจำลอง' : 'Mock exams'}</h1>
+          <p className="page-sub">{isThai ? 'ฝึกจับเวลาและตรวจสอบผลสอบแต่ละพาร์ท' : 'Practice under timed conditions and review your results by section.'}</p>
         </div>
 
         <div className="seg-tabs">
@@ -391,7 +388,7 @@ export const MocksView: React.FC<MocksViewProps> = ({
         <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
           <div className="card">
             <strong style={{ display: 'block', fontSize: 15, marginBottom: 8 }}>
-              {isThai ? 'เลือกลำดับพาร์ทสอบ GMAT Focus (เลือกได้ 6 แบบเหมือนวันสอบจริง)' : 'Select Section Order (6 Official GMAT Focus Orders)'}
+              {isThai ? 'เลือกลำดับพาร์ทสอบ GMAT Focus (เลือกได้ 6 แบบเหมือนวันสอบจริง)' : 'Choose your section order'}
             </strong>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
               {SECTION_ORDERS.map((order, idx) => (

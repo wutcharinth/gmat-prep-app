@@ -1,17 +1,12 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import {
   Check,
-  CheckCircle2,
   Copy,
   Download,
   ExternalLink,
   FileAudio,
   FileText,
-  Gauge,
-  Globe,
   Headphones,
-  Link2,
-  ListMusic,
   Loader2,
   MessageSquare,
   Mic,
@@ -19,7 +14,6 @@ import {
   Play,
   Radio,
   Send,
-  Share2,
   Sparkles,
   Trash2,
   Upload,
@@ -28,12 +22,10 @@ import {
 import type { Lesson } from '../types/gmat';
 import type { LessonEnrichment } from '../data/lessonDeepContent';
 import { LessonVisual } from './LessonVisual';
-import { buildPodcastShareUrl, shareOrCopyPodcastUrl } from '../utils/sharePodcast';
 import { usePodcastPlayer } from '../context/PodcastPlayerContext';
 import {
+  base64ToBlobUrl,
   getPlaybackSpeed,
-  PLAYBACK_SPEEDS,
-  setPlaybackSpeed,
   subscribeVoicePrefs,
   type PlaybackSpeed
 } from '../utils/voice';
@@ -61,17 +53,8 @@ interface AudioOverviewStudioProps {
   lesson: Lesson;
   enrichment?: LessonEnrichment;
   isThai: boolean;
-  autoLoadCached?: boolean;
-  podcastLang?: 'th' | 'en';
-  onPodcastLangChange?: (lang: 'th' | 'en') => void;
+  podcastLang: 'th' | 'en';
   onAudioUploaded?: () => void;
-}
-
-function base64ToBlobUrl(b64: string, mimeType: string): string {
-  const bin = atob(b64);
-  const bytes = new Uint8Array(bin.length);
-  for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
-  return URL.createObjectURL(new Blob([bytes], { type: mimeType }));
 }
 
 function buildNotebookLmMarkdown(lesson: Lesson, enrichment: LessonEnrichment | undefined, isThai: boolean): string {
@@ -113,17 +96,9 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
   lesson,
   enrichment,
   isThai,
-  autoLoadCached = false,
-  podcastLang,
-  onPodcastLangChange,
+  podcastLang: trackLang,
   onAudioUploaded
 }) => {
-  const [internalLang, setInternalLang] = useState<'th' | 'en'>(isThai ? 'th' : 'en');
-  const trackLang: 'th' | 'en' = podcastLang ?? internalLang;
-  const setTrackLang = (next: 'th' | 'en') => {
-    setInternalLang(next);
-    onPodcastLangChange?.(next);
-  };
   const audioKey = trackLang === 'en' ? `${lesson.id}-en` : lesson.id;
 
   const [format, setFormat] = useState<PodcastFormat>('deep_dive');
@@ -145,7 +120,6 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
   const [asking, setAsking] = useState(false);
   const [copiedSource, setCopiedSource] = useState(false);
   const [copiedTranscript, setCopiedTranscript] = useState(false);
-  const [copiedShareUrl, setCopiedShareUrl] = useState(false);
   const [showVisualStory, setShowVisualStory] = useState(true);
 
   const audioRef = useRef<HTMLAudioElement | null>(null);
@@ -206,13 +180,6 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
   // Check uploaded NotebookLM audio for BOTH Thai (lesson.id) & English (lesson.id-en) + load active track & transcript
   useEffect(() => {
     let active = true;
-    if (audioRef.current) audioRef.current.pause();
-    setTurns([]);
-    setAudioUrl(null);
-    setPlaying(false);
-    setCurrentTime(0);
-    setDuration(0);
-    setError(null);
 
     fetch('/api/lesson-audio?list=1', { cache: 'no-store' })
       .then((r) => r.json())
@@ -238,9 +205,6 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
               }
             })
             .catch(() => {});
-        } else if (autoLoadCached) {
-          // Auto-fetch pre-warmed 2-host episode from KV cache in the active track language
-          void generateEpisode(undefined, false, trackLang);
         }
       })
       .catch(() => {});
@@ -248,8 +212,11 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
     return () => {
       active = false;
     };
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [lesson.id, trackLang]);
+  }, [lesson.id, trackLang, audioKey, lesson.title]);
+
+  useEffect(() => () => {
+    if (audioUrl?.startsWith('blob:')) URL.revokeObjectURL(audioUrl);
+  }, [audioUrl]);
 
   const generateEpisode = async (followUpText?: string, autoPlay = true, targetLang: 'th' | 'en' = trackLang) => {
     const isFollowUp = Boolean(followUpText?.trim());
@@ -288,7 +255,10 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
       setTurns(data.turns);
       if (isFollowUp) setQuestion('');
 
-      if (data.audioBase64) {
+      if (!data.audioBase64) {
+        setAudioUrl(null);
+        setError(isThai ? 'มีเฉพาะบทถอดเสียงในขณะนี้' : 'Only the transcript is available right now.');
+      } else {
         const nextUrl = base64ToBlobUrl(data.audioBase64, data.mimeType || 'audio/wav');
         setAudioUrl(nextUrl);
         setActiveTrackLabel(targetLang === 'th' ? 'Male & Female Voices (ไทย)' : 'Male & Female Voices (EN)');
@@ -301,8 +271,8 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
           }, 80);
         }
       }
-    } catch (err) {
-      setError(err instanceof Error ? err.message : 'Generation error');
+    } catch {
+      setError(isThai ? 'สร้างเสียงไม่ได้ในขณะนี้ ลองอีกครั้งภายหลัง' : 'Audio couldn’t be generated. Try again later.');
     } finally {
       setLoading(false);
       setAsking(false);
@@ -342,12 +312,7 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
       setAudioUrl(data.audioUrl);
       setActiveTrackLabel(`NotebookLM (${trackLang === 'en' ? 'EN' : 'TH'}): ${meta.filename}`);
       onAudioUploaded?.();
-      window.setTimeout(() => {
-        if (audioRef.current) {
-          audioRef.current.playbackRate = getPlaybackSpeed();
-          audioRef.current.play().then(() => setPlaying(true)).catch(() => {});
-        }
-      }, 100);
+
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Could not upload audio');
     } finally {
@@ -356,6 +321,7 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
   };
 
   const handleDeleteUploadedAudio = async () => {
+    if (!window.confirm(isThai ? 'ลบเสียงที่อัปโหลดสำหรับทุกคน?' : 'Remove this uploaded recording for all listeners?')) return;
     try {
       await fetch(`/api/lesson-audio?lessonId=${encodeURIComponent(audioKey)}`, { method: 'DELETE' });
       setUploadedByLang((prev) => ({ ...prev, [trackLang]: null }));
@@ -371,14 +337,6 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
   };
 
   const togglePlay = () => {
-    if (uploadedMeta && activeTrackLabel.startsWith('NotebookLM')) {
-      if (globalPlayer.currentEpisode?.id === lesson.id && globalPlayer.trackLang === trackLang) {
-        globalPlayer.togglePlay();
-      } else {
-        globalPlayer.playEpisode(lesson.id, trackLang, currentTime);
-      }
-      return;
-    }
     const el = audioRef.current;
     if (!el) return;
     if (playing) {
@@ -389,11 +347,6 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
       el.playbackRate = speed;
       el.play().then(() => setPlaying(true)).catch(() => {});
     }
-  };
-
-  const handleSpeedSelect = (s: PlaybackSpeed) => {
-    setPlaybackSpeed(s);
-    if (audioRef.current) audioRef.current.playbackRate = s;
   };
 
   const handleCopyNotebookSource = async () => {
@@ -433,138 +386,15 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
         onChange={handleUploadNotebookAudio}
       />
 
-      {/* Header */}
-      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: 10 }}>
-        <div>
-          <span className="podcast-eyebrow">
-            <Radio size={12} />
-            {trackLang === 'en'
-              ? 'In-App 2-Host Podcast • English Track'
-              : isThai
-                ? 'พอดแคสต์ 2 พิธีกรในแอป • ภาษาไทย'
-                : 'In-App 2-Host Podcast • Thai Track'}
-          </span>
-          <h3 style={{ fontSize: 17, fontWeight: 800, color: '#FFFFFF', marginTop: 3 }}>
-            {trackLang === 'en'
-              ? `2-Host Deep Dive (EN): ${lesson.title.en}`
-              : isThai
-                ? `ฟังคุยเจาะลึก (TH): ${lesson.title.th}`
-                : `2-Host Deep Dive (TH): ${lesson.title.en}`}
-          </h3>
-          <p style={{ fontSize: 12.8, color: '#CBD5E1', marginTop: 2 }}>
-            {isThai
-              ? 'สลับฟังได้ทั้งภาษาไทยและ English (NotebookLM) ปรับความเร็ว 0.75×–1.75× หรือพิมพ์ถามพิธีกรกลางรายการได้เลย'
-              : 'Switch between Thai and English NotebookLM episodes, adjust speed (0.75×–1.75×), or ask the hosts live.'}
-          </p>
-        </div>
-
-        {/* Language Track Switcher + Speed Selector Pills */}
-        <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-end', gap: 6 }}>
-          <div className="podcast-speed-bar" role="group" aria-label="Podcast audio language">
-            <Globe size={13} color="#5EEAD4" />
-            <button
-              type="button"
-              className={`podcast-speed-pill ${trackLang === 'th' ? 'active' : ''}`}
-              onClick={() => setTrackLang('th')}
-              style={{ display: 'inline-flex', alignItems: 'center', gap: 4, padding: '4px 10px' }}
-            >
-              <span>Thai (TH)</span>
-              {uploadedByLang.th && <CheckCircle2 size={11} color={trackLang === 'th' ? '#05262B' : '#2DD4BF'} />}
-            </button>
-            <button
-              type="button"
-              className={`podcast-speed-pill ${trackLang === 'en' ? 'active' : ''}`}
-              onClick={() => setTrackLang('en')}
-              style={{ display: 'inline-flex', alignItems: 'center', gap: 4, padding: '4px 10px' }}
-            >
-              <span>English (EN)</span>
-              {uploadedByLang.en && <CheckCircle2 size={11} color={trackLang === 'en' ? '#05262B' : '#2DD4BF'} />}
-            </button>
-          </div>
-
-          <div className="podcast-speed-bar" role="group" aria-label="Audio playback speed">
-            <Gauge size={13} color="#5EEAD4" />
-            {PLAYBACK_SPEEDS.map((s) => (
-              <button
-                key={s}
-                type="button"
-                className={`podcast-speed-pill mono ${speed === s ? 'active' : ''}`}
-                onClick={() => handleSpeedSelect(s)}
-              >
-                {s}×
-              </button>
-            ))}
-          </div>
-        </div>
+      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8 }}>
+        <strong style={{ color: 'white', display: 'flex', alignItems: 'center', gap: 6 }}>
+          <Radio size={16}/>{isThai ? 'คลิปเสริมและบทถอดเสียง' : 'Bonus clips & transcript'} · {trackLang.toUpperCase()}
+        </strong>
+        {uploadedMeta && <button type="button" className="podcast-export-btn" onClick={handleDeleteUploadedAudio}
+          title="Remove uploaded file" aria-label="Remove uploaded file">
+          <FileAudio size={14}/> <Trash2 size={12}/>
+        </button>}
       </div>
-
-      {/* Uploaded NotebookLM Audio Badge (if attached to this lesson + trackLang) */}
-      {uploadedMeta ? (
-        <div
-          style={{
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'space-between',
-            flexWrap: 'wrap',
-            gap: 8,
-            padding: '9px 12px',
-            borderRadius: 12,
-            background: 'rgba(45, 212, 191, 0.16)',
-            border: '1px solid rgba(45, 212, 191, 0.45)'
-          }}
-        >
-          <span style={{ display: 'inline-flex', alignItems: 'center', gap: 6, fontSize: 12.5, fontWeight: 700, color: '#CCFBF1' }}>
-            <FileAudio size={15} color="#2DD4BF" />
-            <span>NotebookLM ({trackLang === 'en' ? 'EN' : 'TH'}): {uploadedMeta.filename}</span>
-          </span>
-          <div style={{ display: 'flex', gap: 6 }}>
-            <button
-              type="button"
-              className="podcast-export-btn"
-              onClick={() => {
-                globalPlayer.playEpisode(lesson.id, trackLang, 0);
-              }}
-            >
-              <ListMusic size={12} color="#2DD4BF" /> {isThai ? 'เล่นต่อเนื่อง / ล็อกจอได้' : 'Play Continuous'}
-            </button>
-            <button type="button" className="podcast-export-btn" onClick={handleDeleteUploadedAudio} title="Remove uploaded file">
-              <Trash2 size={12} />
-            </button>
-          </div>
-        </div>
-      ) : (
-        trackLang === 'en' && (
-          <div
-            style={{
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'space-between',
-              flexWrap: 'wrap',
-              gap: 8,
-              padding: '8px 12px',
-              borderRadius: 12,
-              background: 'rgba(255, 255, 255, 0.06)',
-              border: '1px dashed rgba(94, 234, 212, 0.35)',
-              fontSize: 12.2,
-              color: '#CBD5E1'
-            }}
-          >
-            <span>
-              {isThai
-                ? 'ยังไม่ได้อัปโหลดไฟล์ NotebookLM ภาษาอังกฤษของบทนี้ — กดฟังพอดแคสต์ 2 พิธีกร AI (EN) ด้านล่าง หรืออัปโหลดไฟล์ .m4a (EN) ได้ทันที'
-                : 'English NotebookLM episode pending upload — stream the 2-Host AI English episode below or upload your .m4a file.'}
-            </span>
-            <button
-              type="button"
-              className="podcast-export-btn"
-              disabled={uploading}
-              onClick={() => uploadInputRef.current?.click()}
-            >
-              <Upload size={11} /> {isThai ? 'อัปโหลด EN .m4a' : 'Upload EN .m4a'}
-            </button>
-          </div>
-        )
-      )}
 
       {/* Format Tabs + Generate + Share CTA */}
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>
@@ -572,7 +402,7 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
           {(
             [
               { id: 'deep_dive', th: 'เจาะลึก 2 พิธีกร', en: 'Deep Dive' },
-              { id: 'brief', th: 'สรุปไว 60 วิ', en: '60s Brief' },
+              { id: 'brief', th: 'สรุปสั้น', en: 'Quick summary' },
               { id: 'trap_quiz', th: 'ทายกับดัก 705+', en: 'Trap Debate' }
             ] as const
           ).map((f) => (
@@ -598,74 +428,11 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
             <span>
               {loading
                 ? isThai ? 'กำลังโหลดเสียง...' : 'Loading Audio...'
-                : trackLang === 'en'
-                  ? 'Play 2-Host Podcast (EN)'
-                  : isThai ? 'เล่นพอดแคสต์ 2 พิธีกร (TH)' : 'Play 2-Host Podcast (TH)'}
+                : isThai ? 'สร้างและเล่นคลิป' : 'Generate & play'}
             </span>
           </button>
 
-          <button
-            type="button"
-            className="podcast-export-btn"
-            style={{ padding: '7px 11px', borderColor: copiedShareUrl ? '#2DD4BF' : undefined, color: copiedShareUrl ? '#5EEAD4' : undefined }}
-            onClick={async () => {
-              await shareOrCopyPodcastUrl(audioKey, `${lesson.title[trackLang]} (${trackLang.toUpperCase()})`, isThai);
-              setCopiedShareUrl(true);
-              window.setTimeout(() => setCopiedShareUrl(false), 2400);
-            }}
-            title={buildPodcastShareUrl(audioKey)}
-          >
-            {copiedShareUrl ? <Check size={13} color="#2DD4BF" /> : <Share2 size={13} />}
-            <span>{copiedShareUrl ? (isThai ? 'คัดลอกลิงก์แล้ว!' : 'Link Copied!') : (isThai ? 'แชร์ลิงก์ตอนนี้' : 'Share Link')}</span>
-          </button>
         </div>
-      </div>
-
-      {/* Copyable Share URL Pill for this Lesson Episode */}
-      <div
-        style={{
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'space-between',
-          gap: 8,
-          flexWrap: 'wrap',
-          padding: '6px 10px',
-          borderRadius: 10,
-          background: 'rgba(255, 255, 255, 0.06)',
-          border: '1px solid rgba(255, 255, 255, 0.14)',
-          fontSize: 11.5
-        }}
-      >
-        <span
-          className="mono"
-          style={{
-            display: 'inline-flex',
-            alignItems: 'center',
-            gap: 6,
-            color: '#CBD5E1',
-            minWidth: 0,
-            overflow: 'hidden',
-            textOverflow: 'ellipsis',
-            whiteSpace: 'nowrap',
-            flex: '1 1 200px'
-          }}
-        >
-          <Link2 size={12} color="#5EEAD4" style={{ flexShrink: 0 }} />
-          <span style={{ overflow: 'hidden', textOverflow: 'ellipsis' }}>{buildPodcastShareUrl(audioKey)}</span>
-        </span>
-        <button
-          type="button"
-          className="podcast-export-btn"
-          style={{ padding: '3px 8px', fontSize: 11 }}
-          onClick={async () => {
-            await shareOrCopyPodcastUrl(audioKey, `${lesson.title[trackLang]} (${trackLang.toUpperCase()})`, isThai);
-            setCopiedShareUrl(true);
-            window.setTimeout(() => setCopiedShareUrl(false), 2400);
-          }}
-        >
-          {copiedShareUrl ? <Check size={11} color="#2DD4BF" /> : <Copy size={11} />}
-          <span>{copiedShareUrl ? (isThai ? 'คัดลอกแล้ว' : 'Copied') : (isThai ? 'คัดลอก URL' : 'Copy URL')}</span>
-        </button>
       </div>
 
       {error && (
@@ -680,6 +447,8 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
           <audio
             ref={audioRef}
             src={audioUrl}
+            onPlay={() => { globalPlayer.pausePlayback(); setPlaying(true); }}
+            onPause={() => setPlaying(false)}
             onTimeUpdate={(e) => setCurrentTime(e.currentTarget.currentTime)}
             onLoadedMetadata={(e) => {
               setDuration(e.currentTarget.duration);
@@ -971,7 +740,7 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8, paddingTop: 8, borderTop: '1px solid rgba(255,255,255,0.12)' }}>
         <span style={{ fontSize: 11.8, color: '#94A3B8', display: 'inline-flex', alignItems: 'center', gap: 5 }}>
           <Sparkles size={12} color="#2DD4BF" />
-          {isThai ? 'ฟังได้ครบทุกบทในแอปทันที • ตัวเลือกเสริม:' : 'All episodes stream natively in-app • Optional tools:'}
+          {isThai ? 'เครื่องมือเสริม' : 'Extra tools'}
         </span>
         <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
           <button

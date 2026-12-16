@@ -1,596 +1,198 @@
-import React from 'react';
+import { useState, type RefObject } from 'react';
 import {
-  ArrowRight,
-  Award,
-  BookOpen,
-  Brain,
-  Cloud,
-  Flame,
-  Headphones,
-  Target,
-  Timer,
-  TrendingUp,
-  CheckCircle2,
-  Trophy,
-  Zap,
-  Sparkles,
-  UserCheck
+  ArrowRight, BookOpen, Brain, ChartColumn, Check, ChevronDown, ChevronRight,
+  Clock3, Compass, Flag, Headphones, ListChecks, Pencil, Radical, Target, Timer, Trophy, X, Zap
 } from 'lucide-react';
-import type { NavTab, StudyTrack, UserState } from '../types/gmat';
+import type { SectionId, StudyTrack, UserState } from '../types/gmat';
+import type { Destination } from '../components/Layout';
 import type { SignedInUser } from '../components/GoogleSignInPanel';
 import { StudyOwlMascot } from '../components/StudyOwlMascot';
 import { computeFocusTotalScore, estimateSectionScore, getFocusPercentile } from '../utils/catEngine';
 import { CURRICULUM_LESSONS } from '../data/curriculum';
 
+export function StudySettings({ dialogRef, state, onSave }: {
+  dialogRef: RefObject<HTMLDialogElement | null>;
+  state: UserState;
+  onSave: (score: number, track: StudyTrack) => void;
+}) {
+  const th = state.languageMode === 'TH_ASSIST';
+  return (
+    <dialog ref={dialogRef} className="study-settings" aria-labelledby="settings-title"
+      onClose={e => e.currentTarget.querySelector('form')?.reset()}>
+      <form method="dialog" key={state.targetScore + state.studyTrack} onSubmit={event => {
+        const form = new FormData(event.currentTarget);
+        onSave(Number(form.get('target')), form.get('track') as StudyTrack);
+      }}>
+        <div className="panel-title">
+          <h2 id="settings-title">{th ? 'ตั้งค่าแผนการเรียน' : 'Study settings'}</h2>
+          <button type="button" className="icon-btn" aria-label="Close" onClick={() => dialogRef.current?.close()}><X size={18}/></button>
+        </div>
+        <label>{th ? 'คะแนนเป้าหมาย' : 'Target score'}
+          <select name="target" defaultValue={state.targetScore}>
+            {Array.from({ length: 61 }, (_, i) => 205 + i * 10).map(n => <option key={n} value={n}>{n}+</option>)}
+          </select>
+        </label>
+        <fieldset>
+          <legend>{th ? 'แผนการเรียน' : 'Study track'}</legend>
+          <label><Compass size={21}/><span>Deep mastery<small>{th ? 'ครบ 10 บท • 3–6 เดือน' : 'All 10 lessons • 3–6 months'}</small></span>
+            <input type="radio" name="track" value="DEEP_MASTERY" defaultChecked={state.studyTrack === 'DEEP_MASTERY'} /></label>
+          <label><Zap size={21}/><span>Fast track<small>{th ? '8 บทหลัก • 20 ชั่วโมง' : '8 core lessons • 20 hours'}</small></span>
+            <input type="radio" name="track" value="FAST_TRACK" defaultChecked={state.studyTrack === 'FAST_TRACK'}/></label>
+        </fieldset>
+        <button className="btn btn-primary" type="submit">{th ? 'บันทึกแผน' : 'Save changes'}</button>
+      </form>
+    </dialog>
+  );
+}
+
 interface HomeViewProps {
   state: UserState;
   user: SignedInUser | null;
-  onNavigate: (tab: NavTab) => void;
-  onOpenExamGuide: () => void;
-  onOpenAudioHub?: () => void;
-  onOpenSignIn: () => void;
-  onReplayOnboarding?: () => void;
-  onSelectTrack: (track: StudyTrack) => void;
-  onUpdateTargetScore: (score: number) => void;
+  onNavigate: (destination: Destination, section?: SectionId) => void;
+  onOpenPlan: () => void;
+  onTour: () => void;
+  xp: number;
 }
 
-export const HomeView: React.FC<HomeViewProps> = ({
-  state,
-  user,
-  onNavigate,
-  onOpenExamGuide,
-  onOpenAudioHub,
-  onOpenSignIn,
-  onReplayOnboarding,
-  onSelectTrack,
-  onUpdateTargetScore
-}) => {
-  const isThai = state.languageMode === 'TH_ASSIST';
-  const qr = estimateSectionScore(state.attempts, 'QR');
-  const vr = estimateSectionScore(state.attempts, 'VR');
-  const di = estimateSectionScore(state.attempts, 'DI');
-  const total = computeFocusTotalScore(qr, vr, di);
-  const percentile = getFocusPercentile(total);
-  const gap = Math.max(0, state.targetScore - total);
-
-  const lessonPct = Math.round((state.completedLessons.length / CURRICULUM_LESSONS.length) * 100);
-  const wrongCount = state.attempts.filter((a) => !a.isCorrect).length;
-  const correctCount = state.attempts.filter((a) => a.isCorrect).length;
-  const weeklyHoursDone = Math.round((state.studyMinutesLogged / 60) * 10) / 10;
-
-  // Gamification XP, Level & Rank
-  const xp =
-    state.completedLessons.length * 40 +
-    correctCount * 20 +
-    state.attempts.length * 5 +
-    Object.keys(state.sm2States).length * 15 +
-    state.mockResults.length * 120;
-  const level = Math.floor(xp / 150) + 1;
-  const xpInLevel = xp % 150;
-  const xpPct = Math.round((xpInLevel / 150) * 100);
-
-  const rankTitle =
-    total >= 705
-      ? '705+ Elite'
-      : total >= 675
-        ? '675+ Contender'
-        : total >= 635
-          ? '655+ Tactician'
-          : 'Rising Strategist';
-
-  const dailyQuests = [
-    {
-      id: 'q-lesson',
-      title: isThai ? 'เรียนจบบทเรียนแบบภาพอย่างน้อย 1 บท' : 'Complete 1 Visual Concept Lesson',
-      xp: '+40 XP',
-      done: state.completedLessons.length >= 1,
-      action: () => onNavigate('learn')
-    },
-    {
-      id: 'q-drill',
-      title: isThai ? 'ฝึกโจทย์ปรับระดับอย่างน้อย 3 ข้อ' : 'Solve 3 Adaptive Practice Questions',
-      xp: '+60 XP',
-      done: state.attempts.length >= 3,
-      action: () => onNavigate('practice')
-    },
-    {
-      id: 'q-mock',
-      title: isThai ? 'ลองทำข้อสอบจำลอง CAT หรือบันทึก mba.com' : 'Run 1 CAT Mock or Log mba.com Score',
-      xp: '+120 XP',
-      done: state.mockResults.length >= 1 || state.officialMocks.length >= 1,
-      action: () => onNavigate('mocks')
-    }
-  ];
-  const questsDone = dailyQuests.filter((q) => q.done).length;
-
+export function HomeView({ state, user, onNavigate, onOpenPlan, onTour, xp }: HomeViewProps) {
+  const th = state.languageMode === 'TH_ASSIST';
+  const t = (en: string, thai: string) => th ? thai : en;
+  const fast = state.studyTrack === 'FAST_TRACK';
+  const lessons = CURRICULUM_LESSONS.filter(l => !fast || l.track !== 'DEEP_ONLY');
+  const completed = lessons.filter(l => state.completedLessons.includes(l.id)).length;
+  const next = lessons.find(l => !state.completedLessons.includes(l.id));
+  const { attempts, targetScore, studyMinutesLogged: minutes } = state;
+  const mocks = state.mockResults.length + state.officialMocks.length;
+  const [qr, vr, di] = (['QR', 'VR', 'DI'] as const).map(key => estimateSectionScore(attempts, key));
+  const score = computeFocusTotalScore(qr, vr, di);
+  const [showScores, setShowScores] = useState(false);
+  const sections = [
+    { key: 'QR', icon: Radical, color: 'violet', score: qr, name: t('Quantitative Reasoning', 'การให้เหตุผลเชิงปริมาณ'), meta: t('Problem solving', 'การแก้โจทย์ปัญหา') },
+    { key: 'VR', icon: BookOpen, color: 'blue', score: vr, name: t('Verbal Reasoning', 'การให้เหตุผลเชิงภาษา'), meta: t('Reading & critical reasoning', 'อ่านจับใจความและวิเคราะห์เหตุผล') },
+    { key: 'DI', icon: ChartColumn, color: 'orange', score: di, name: t('Data Insights', 'การวิเคราะห์ข้อมูล'), meta: t('Data analysis & sufficiency', 'วิเคราะห์ความเพียงพอของข้อมูล') }
+  ] as const;
+  const stages = [
+    { name: t('Build your foundation', 'ปูพื้นฐาน'), icon: BookOpen, dest: 'learn', done: !next,
+      detail: t(`${completed} of ${lessons.length} lessons completed`, `เรียนจบ ${completed} จาก ${lessons.length} บท`), time: t('Weeks 1–4', 'สัปดาห์ 1–4') },
+    { name: t('Take a diagnostic test', 'สอบวัดระดับ'), icon: Timer, dest: 'mocks', done: mocks > 0,
+      detail: t('Set your baseline score', 'วัดระดับคะแนนเริ่มต้น'), time: t('Week 4', 'สัปดาห์ 4') },
+    { name: t('Target weak areas', 'ฝึกเจาะจุดอ่อน'), icon: Target, dest: 'practice', done: attempts.length >= 30,
+      detail: t('Complete 30 practice questions', 'ฝึกทำโจทย์ 30 ข้อ'), time: t('Weeks 5–14', 'สัปดาห์ 5–14') },
+    { name: t('Get exam ready', 'เตรียมพร้อมวันสอบจริง'), icon: Flag, dest: 'mocks',
+      done: state.mockResults.some(m => m.totalScore >= targetScore) || state.officialMocks.some(m => m.totalScore >= targetScore),
+      detail: t(`Reach ${targetScore}+ in a mock exam`, `ทำคะแนนสอบจำลองให้ถึง ${targetScore}+`), time: t('Weeks 15–18', 'สัปดาห์ 15–18') }
+  ] as const;
+  const current = stages.findIndex(s => !s.done);
   const badges = [
-    { id: 'b1', icon: <Zap size={12} />, label: isThai ? 'เริ่มต้นไว' : 'First Step', unlocked: state.completedLessons.length >= 1 || state.attempts.length >= 1 },
-    { id: 'b2', icon: <Target size={12} />, label: isThai ? 'แม่นระดับ 700+' : '700+ Sniper', unlocked: state.attempts.some((a) => a.isCorrect && a.difficultyRating >= 675) },
-    { id: 'b3', icon: <Brain size={12} />, label: isThai ? 'นักปราบจุดอ่อน' : 'Error Hunter', unlocked: state.attempts.some((a) => Boolean(a.rootCause)) },
-    { id: 'b4', icon: <Trophy size={12} />, label: isThai ? 'ผู้พิชิต CAT' : 'CAT Finisher', unlocked: state.mockResults.length >= 1 }
+    { icon: Zap, label: t('First step', 'ก้าวแรก'), earned: completed > 0 || attempts.length > 0 },
+    { icon: Target, label: t('Sharp shooter', 'แม่นระดับ 700+'), earned: attempts.some(a => a.isCorrect && a.difficultyRating >= 675) },
+    { icon: Brain, label: t('Error hunter', 'นักปราบจุดอ่อน'), earned: attempts.some(a => a.rootCause) },
+    { icon: Trophy, label: t('Mock finisher', 'ผู้พิชิต CAT'), earned: state.mockResults.length > 0 }
   ];
-
-  const phases = [
-    {
-      num: '1',
-      weeks: isThai ? 'สัปดาห์ 1–4' : 'Weeks 1–4',
-      title: isThai ? 'ปูพื้นฐาน & ทางลัด' : 'Foundation & Shortcuts',
-      desc: isThai
-        ? 'เรียนคอร์สเร่งรัด 20 ชม. อธิบายไทย เก็บสูตรสำคัญและกับดักที่คนไทยมักพลาด'
-        : '20-hr Thai-assisted core logic, Quant formulas, CR frameworks, and DI shortcuts.',
-      done: lessonPct >= 50,
-      action: () => onNavigate('learn')
-    },
-    {
-      num: '2',
-      weeks: isThai ? 'สัปดาห์ 4' : 'Week 4',
-      title: isThai ? 'สอบวัดระดับตั้งต้น' : 'Baseline Diagnostic',
-      desc: isThai
-        ? 'ทำข้อสอบวัดระดับในแอป + บันทึกผลชุดฟรี mba.com เพื่อหาจุดอ่อนจริง'
-        : 'Run a calibrated diagnostic mock + log free mba.com Starter Kit Exam 1.',
-      done: state.mockResults.length > 0 || state.officialMocks.length > 0,
-      action: () => onNavigate('mocks')
-    },
-    {
-      num: '3',
-      weeks: isThai ? 'สัปดาห์ 5–14' : 'Weeks 5–14',
-      title: isThai ? 'เจาะจุดอ่อนระดับ 700+' : 'Targeted 700+ Mastery',
-      desc: isThai
-        ? 'ฝึกโจทย์ปรับความยาก สร้างควิซเอง ทบทวนสมุดข้อผิด และฟังเสียงสรุปทุกวัน'
-        : 'Adaptive 655–705+ drills, Custom Quiz Builder, Smart Error Log & SM-2 flashcards.',
-      done: state.attempts.length >= 30,
-      action: () => onNavigate('practice')
-    },
-    {
-      num: '4',
-      weeks: isThai ? 'สัปดาห์ 15–18' : 'Weeks 15–18',
-      title: isThai ? 'สอบจำลอง CAT & จับเวลาจริง' : 'CAT Mocks & Official',
-      desc: isThai
-        ? 'ทำข้อสอบจำลองปรับระดับ 6 ชุด ควบคู่กับ mba.com 1–6 จนคะแนนนิ่งที่ 675–705+'
-        : '6 full adaptive CAT mocks + side-by-side Official mba.com Exams 1–6 calibration.',
-      done: total >= 675,
-      action: () => onNavigate('mocks')
-    }
-  ];
-
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
-      {/* Personalized Greeting Header */}
-      <div className="page-header">
-        <div style={{ display: 'flex', alignItems: 'center', gap: 14 }}>
-          <StudyOwlMascot mood={total >= 675 ? 'celebrate' : 'hero'} size={66} isThai={isThai} />
-          <div>
-            <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 4, flexWrap: 'wrap' }}>
-              <span className="badge badge-teal">
-                <Trophy size={12} /> Lv.{level} • {rankTitle}
-              </span>
-              {user ? (
-                <span className="badge badge-success">
-                  <UserCheck size={12} /> {user.email}
-                </span>
-              ) : (
-                <button type="button" className="badge badge-amber" onClick={onOpenSignIn} style={{ cursor: 'pointer' }}>
-                  <Cloud size={12} /> {isThai ? 'เข้าสู่ระบบเพื่อบันทึกอัตโนมัติ' : 'Sign in to Cloud Sync'}
-                </button>
-              )}
-            </div>
-            <h1 className="page-title">
-              {user
-                ? isThai
-                  ? `สวัสดีคุณ ${user.name} — ลุยสู่ ${state.targetScore}+ กัน!`
-                  : `Welcome back, ${user.name} — Road to ${state.targetScore}+`
-                : isThai
-                  ? `แดชบอร์ดเตรียมสอบ GMAT Focus สู่ ${state.targetScore}+`
-                  : `GMAT Focus ${state.targetScore}+ Personal Dashboard`}
-            </h1>
-            <p className="page-sub">
-              {isThai
-                ? 'กดที่นกฮูกเพื่อดูเทคนิคสั้นๆ ได้เลย — เรียนจากภาพประกอบ ฝึกทำโจทย์ และจับเวลาสอบจริงได้ครบในที่เดียว'
-                : 'Tap the Study Owl for quick GMAT tips — visual lessons, adaptive practice, and timed CAT mocks in one place.'}
-            </p>
+    <div className="dashboard">
+      <section className="summit">
+        <div className="mountains" aria-hidden="true"><img src="/trail-owl.svg" alt="" /></div>
+        <div className="summit-copy">
+          <button className="track-picker" onClick={onOpenPlan}>
+            <Compass size={16}/>{fast ? t('Fast track', 'เร่งรัด') : t('Deep mastery', 'เจาะลึก')}<ChevronDown size={14}/>
+          </button>
+          <h1>{t('Your road to', 'เส้นทางสู่')} <button onClick={onOpenPlan} aria-label={t('Edit target score', 'ปรับคะแนนเป้าหมาย')}>{targetScore}+ <Pencil size={17}/></button></h1>
+          <p>{user && `${t('Welcome back', 'สวัสดี')}, ${user.name.split(' ')[0]}! `}
+            {next ? t('Up next', 'บทเรียนถัดไป') + ' · ' + next.title[th ? 'th' : 'en'] : t('All lessons complete. Ready for your next challenge?', 'เรียนครบทุกบทแล้ว พร้อมลุยต่อหรือยัง?')}</p>
+          <div className="summit-actions">
+            <button className="btn btn-primary start-study" onClick={() => onNavigate(stages[current]?.dest ?? 'practice')}>
+              {next ? completed ? t('Continue learning', 'เรียนต่อ') : t('Start learning', 'เริ่มเรียน')
+                : stages[current]?.name ?? t('Keep practicing', 'ฝึกต่อ')}
+              <ArrowRight size={18}/>
+            </button>
+            {next && <span><Clock3 size={16}/>{next.estMinutes} {t('min', 'นาที')}</span>}
           </div>
         </div>
-
-        <div className="seg-tabs" role="group" aria-label="Study Track">
-          <button
-            type="button"
-            className={`seg-tab ${state.studyTrack === 'FAST_TRACK' ? 'active' : ''}`}
-            onClick={() => onSelectTrack('FAST_TRACK')}
-            style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}
-          >
-            <Zap size={13} />
-            {isThai ? 'เร่งรัด 20 ชม.' : 'Fast-Track (20h)'}
-          </button>
-          <button
-            type="button"
-            className={`seg-tab ${state.studyTrack === 'DEEP_MASTERY' ? 'active' : ''}`}
-            onClick={() => onSelectTrack('DEEP_MASTERY')}
-            style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}
-          >
-            <Target size={13} />
-            {isThai ? 'เจาะลึก 3–6 เดือน' : 'Deep Mastery (3–6 Mo)'}
-          </button>
-        </div>
-      </div>
-
-      {/* Core 3-Step Flow: Learn -> Practice -> Mock Exam */}
-      <div className="core-loop-strip" aria-label="Core Study Flow">
-        <button
-          type="button"
-          className={`loop-step-btn ${state.completedLessons.length === 0 ? 'primary' : ''}`}
-          onClick={() => onNavigate('learn')}
-        >
-          <span className="loop-num">1</span>
-          <div>
-            <strong style={{ display: 'block', fontSize: 14 }}>{isThai ? 'เรียนรู้ (บทเรียนภาพ)' : '1. Learn Visually'}</strong>
-            <span style={{ fontSize: 12, color: 'var(--muted)' }}>
-              {isThai ? `${state.completedLessons.length}/${CURRICULUM_LESSONS.length} บท • สูตร & กับดัก` : `${state.completedLessons.length}/${CURRICULUM_LESSONS.length} lessons • Diagrams`}
-            </span>
-          </div>
+      </section>
+      <div className="study-stats">
+        <button onClick={() => setShowScores(!showScores)} aria-expanded={showScores}>
+          <span className="tile-icon mint"><Target /></span>
+          <span><small>{attempts.length ? t('Projected score', 'คะแนนคาดการณ์') : t('Starting estimate', 'คะแนนตั้งต้น')}</small>
+            <strong>{score} <em>/ 805</em></strong></span>
+          <ChevronDown size={15}/>
         </button>
-
-        <button
-          type="button"
-          className={`loop-step-btn ${state.completedLessons.length > 0 && state.attempts.length < 10 ? 'primary' : ''}`}
-          onClick={() => onNavigate('practice')}
-        >
-          <span className="loop-num">2</span>
-          <div>
-            <strong style={{ display: 'block', fontSize: 14 }}>{isThai ? 'ฝึกโจทย์ปรับระดับ' : '2. Practice Drills'}</strong>
-            <span style={{ fontSize: 12, color: 'var(--muted)' }}>
-              {isThai ? `${state.attempts.length} ข้อที่ฝึก • ครบ 8 แบบ` : `${state.attempts.length} solved • 8 formats`}
-            </span>
-          </div>
+        <button onClick={() => onNavigate('learn')}>
+          <span className="tile-icon blue"><BookOpen /></span>
+          <span><small>{t('Lessons done', 'บทเรียนที่จบ')}</small><strong>{completed} <em>/ {lessons.length}</em></strong></span>
         </button>
-
-        <button
-          type="button"
-          className={`loop-step-btn ${state.attempts.length >= 10 ? 'primary' : ''}`}
-          onClick={() => onNavigate('mocks')}
-        >
-          <span className="loop-num">3</span>
-          <div>
-            <strong style={{ display: 'block', fontSize: 14 }}>{isThai ? 'สอบจำลอง CAT' : '3. CAT Mock Exam'}</strong>
-            <span style={{ fontSize: 12, color: 'var(--muted)' }}>
-              {isThai ? `${state.mockResults.length}/6 ชุด • จับเวลาจริง` : `${state.mockResults.length}/6 mocks • 3-edit review`}
-            </span>
-          </div>
+        <button onClick={() => onNavigate('practice')}>
+          <span className="tile-icon violet"><ListChecks /></span>
+          <span><small>{t('Questions solved', 'ข้อที่ทำแล้ว')}</small><strong>{attempts.length}</strong></span>
+        </button>
+        <button onClick={onOpenPlan}>
+          <span className="tile-icon orange"><Clock3 /></span>
+          <span><small>{t('Study time', 'เวลาเรียน')}</small><strong>{Math.floor(minutes / 60)}<em>{t('h', 'ชม.')}</em> {minutes % 60}<em>{t('m', 'น.')}</em></strong></span>
         </button>
       </div>
-
-      {/* Encouraging Sign-In & Cross-Device Sync Banner (hidden once signed in) */}
-      {!user && (
-        <div className="signin-encourage-banner">
-          <div style={{ display: 'flex', alignItems: 'center', gap: 12, flex: 1, minWidth: 220 }}>
-            <div className="signin-encourage-icon">
-              <Cloud size={20} />
-            </div>
-            <div>
-              <strong style={{ display: 'block', fontSize: 14.5, color: 'var(--ink)' }}>
-                {isThai
-                  ? `บันทึกสถิติสู่ ${state.targetScore}+ ข้ามมือถือและคอมพ์อัตโนมัติ`
-                  : `Keep your ${state.targetScore}+ progress safe across phone & desktop`}
-              </strong>
-              <span style={{ fontSize: 12.8, color: 'var(--muted)' }}>
-                {isThai
-                  ? 'เข้าสู่ระบบ Google ใน 1 คลิก — เก็บ XP บทเรียน สมุดข้อผิด และผลสอบ CAT ฟรีตลอดชีพ'
-                  : '1-tap Google Sign-In auto-saves your streak, lessons, Error Log & CAT mocks for free.'}
-              </span>
-            </div>
-          </div>
-          <button
-            type="button"
-            className="btn btn-primary btn-sm btn-sheen hover-lift"
-            onClick={onOpenSignIn}
-            style={{ whiteSpace: 'nowrap' }}
-          >
-            <Cloud size={14} />
-            <span>{isThai ? 'เข้าสู่ระบบด้วย Google' : 'Sign in with Google'}</span>
-            <ArrowRight size={14} />
-          </button>
+      {showScores && <section className="study-panel scores">
+        <div className="panel-title"><h2>{t('Score breakdown', 'รายละเอียดคะแนน')}</h2>
+          <button className="icon-btn" onClick={() => setShowScores(false)} aria-label="Close"><X size={17}/></button>
         </div>
-      )}
-
-      {/* Hero Score & Daily Momentum Quests */}
-      <div className="grid-2">
-        <div
-          className="card-elevated"
-          style={{
-            background: 'linear-gradient(145deg, var(--navy) 0%, var(--navy-2) 100%)',
-            color: '#FFFFFF',
-            border: 'none',
-            display: 'flex',
-            flexDirection: 'column',
-            justifyContent: 'space-between',
-            gap: 16
-          }}
-        >
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: 12 }}>
-            <div>
-              <span style={{ fontSize: 12.5, fontWeight: 700, color: '#94A3B8', textTransform: 'uppercase', letterSpacing: 0.8 }}>
-                {isThai ? 'คาดการณ์คะแนน GMAT Focus' : 'Projected GMAT Focus Score'}
-              </span>
-              <div style={{ display: 'flex', alignItems: 'baseline', gap: 10, marginTop: 4 }}>
-                <span className="mono" style={{ fontSize: 48, fontWeight: 800, lineHeight: 1, color: '#2DD4BF' }}>
-                  {total}
+        <p>{attempts.length
+          ? t(`Estimated percentile: ${getFocusPercentile(score)}%. Unattempted sections use a baseline of 78.`, `เปอร์เซ็นไทล์โดยประมาณ ${getFocusPercentile(score)}% พาร์ทที่ยังไม่ได้ทำเริ่มต้นที่ 78`)
+          : t('This is a starting estimate using 78 per section. Practice to get a personal estimate.', 'คะแนนตั้งต้นคำนวณจาก 78 ต่อพาร์ท ฝึกโจทย์เพื่อปรับคะแนนตามผลของคุณ')}</p>
+        {sections.map(s => <button key={s.key} onClick={() => onNavigate('practice', s.key)}>{s.name} <b>{s.score}/90</b><ChevronRight size={15}/></button>)}
+      </section>}
+      <div className="dashboard-columns">
+        <section className="study-panel">
+          <div className="panel-title">
+            <h2>{t('Study roadmap', 'แผนการเรียน')}</h2>
+            <button className="text-link" onClick={onOpenPlan}><Pencil size={14}/>{t('Edit plan', 'แก้ไขแผน')}</button>
+          </div>
+          <div className="trail">
+            {stages.map((stage, i) =>
+              <button key={stage.name} className={stage.done ? 'done' : current === i ? 'current' : ''} onClick={() => onNavigate(stage.dest)}>
+                <span className="trail-marker">{stage.done ? <Check size={19}/> : i + 1}</span>
+                <span className="trail-detail"><strong>{stage.name}</strong>
+                  <small>{!fast && <>{stage.time} <span>·</span> </>}{stage.detail}</small>
                 </span>
-                <span style={{ fontSize: 14, color: '#CBD5E1', fontWeight: 600 }}>
-                  ({percentile}
-                  {percentile % 100 >= 11 && percentile % 100 <= 13
-                    ? 'th'
-                    : percentile % 10 === 1
-                      ? 'st'
-                      : percentile % 10 === 2
-                        ? 'nd'
-                        : percentile % 10 === 3
-                          ? 'rd'
-                          : 'th'}{' '}
-                  percentile)
-                </span>
-              </div>
-            </div>
-
-            <div style={{ textAlign: 'right' }}>
-              <label htmlFor="target-score-select" style={{ fontSize: 11.5, color: '#94A3B8', display: 'block', marginBottom: 4 }}>
-                {isThai ? 'เป้าหมายคะแนน' : 'Target Score'}
-              </label>
-              <select
-                id="target-score-select"
-                value={state.targetScore}
-                onChange={(e) => onUpdateTargetScore(Number(e.target.value))}
-                style={{
-                  background: 'rgba(255,255,255,0.12)',
-                  border: '1px solid rgba(255,255,255,0.2)',
-                  color: '#FFFFFF',
-                  borderRadius: 8,
-                  padding: '5px 10px',
-                  fontWeight: 700,
-                  fontSize: 14
-                }}
-              >
-                {[655, 675, 685, 695, 705, 715, 735].map((s) => (
-                  <option key={s} value={s} style={{ color: '#0F172A' }}>{s}+</option>
-                ))}
-              </select>
-            </div>
-          </div>
-
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 10 }}>
-            {[
-              { code: 'QR', name: 'Quant', score: qr, target: 85 },
-              { code: 'VR', name: 'Verbal', score: vr, target: 84 },
-              { code: 'DI', name: 'Data Insights', score: di, target: 83 }
-            ].map((sec) => (
-              <div
-                key={sec.code}
-                style={{
-                  background: 'rgba(255,255,255,0.08)',
-                  borderRadius: 12,
-                  padding: '10px 12px'
-                }}
-              >
-                <div style={{ fontSize: 11.5, color: '#94A3B8', fontWeight: 700 }}>{sec.name}</div>
-                <div className="mono" style={{ fontSize: 22, fontWeight: 800, color: '#FFFFFF', marginTop: 2 }}>
-                  {sec.score}
-                  <span style={{ fontSize: 11.5, color: '#2DD4BF', marginLeft: 4 }}>/{sec.target}</span>
-                </div>
-              </div>
-            ))}
-          </div>
-
-          <div style={{ fontSize: 13.5, color: '#CBD5E1', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>
-            <span style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}>
-              {gap === 0 ? (
-                <>
-                  <Trophy size={15} color="#2DD4BF" />
-                  <span>{isThai ? 'ถึงเป้าหมายแล้ว! รักษาความสม่ำเสมอด้วย CAT Mocks' : 'Target reached! Lock consistency with CAT Mocks.'}</span>
-                </>
-              ) : isThai ? (
-                `อีก ${gap} คะแนนจะถึงเป้า ${state.targetScore}+`
-              ) : (
-                `${gap} points to reach your ${state.targetScore}+ goal`
-              )}
-            </span>
-            <button type="button" className="btn btn-primary btn-sm" onClick={() => onNavigate('practice')}>
-              {isThai ? 'เริ่มฝึกเลย' : 'Start Drill'} <ArrowRight size={14} />
-            </button>
-          </div>
-        </div>
-
-        {/* Gamified Momentum & Daily Quests Card */}
-        <div className="card" style={{ display: 'flex', flexDirection: 'column', justifyContent: 'space-between', gap: 14 }}>
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10 }}>
-            <div style={{ background: 'var(--surface-2)', padding: '12px 14px', borderRadius: 12, border: '1px solid var(--border)' }}>
-              <div style={{ display: 'flex', alignItems: 'center', gap: 5, color: 'var(--coral)', fontWeight: 700, fontSize: 12 }}>
-                <Flame size={14} /> {isThai ? 'สถิติต่อเนื่อง' : 'Momentum Streak'}
-              </div>
-              <div className="mono" style={{ fontSize: 22, fontWeight: 800, marginTop: 2 }}>
-                {state.streakDays} {isThai ? 'วัน' : 'days'}
-              </div>
-            </div>
-
-            <div style={{ background: 'var(--surface-2)', padding: '12px 14px', borderRadius: 12, border: '1px solid var(--border)' }}>
-              <div style={{ display: 'flex', alignItems: 'center', gap: 5, color: 'var(--teal)', fontWeight: 700, fontSize: 12 }}>
-                <Zap size={14} /> {isThai ? `เลเวล ${level} (${xp} XP)` : `Level ${level} (${xp} XP)`}
-              </div>
-              <div className="progress-track" style={{ marginTop: 10 }}>
-                <div className="progress-fill" style={{ width: `${Math.max(8, xpPct)}%` }} />
-              </div>
-              <div style={{ fontSize: 11, color: 'var(--muted)', marginTop: 4 }}>
-                {150 - xpInLevel} XP {isThai ? 'สู่เลเวลถัดไป' : 'to next level'}
-              </div>
-            </div>
-          </div>
-
-          {/* Daily Momentum Quests */}
-          <div style={{ display: 'flex', flexDirection: 'column', gap: 7 }}>
-            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', fontSize: 13, fontWeight: 800 }}>
-              <span style={{ display: 'flex', alignItems: 'center', gap: 5 }}>
-                <Sparkles size={14} color="var(--teal)" />
-                {isThai ? 'ภารกิจสร้างโมเมนตัมวันนี้' : 'Today’s Momentum Quests'}
-              </span>
-              <span className="badge badge-teal">{questsDone}/3</span>
-            </div>
-            {dailyQuests.map((q) => (
-              <button
-                key={q.id}
-                type="button"
-                onClick={q.action}
-                style={{
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'space-between',
-                  gap: 8,
-                  padding: '9px 12px',
-                  borderRadius: 10,
-                  background: q.done ? 'var(--success-soft)' : 'var(--surface-2)',
-                  border: `1px solid ${q.done ? 'var(--success)' : 'var(--border)'}`,
-                  fontSize: 13,
-                  textAlign: 'left',
-                  width: '100%'
-                }}
-              >
-                <span style={{ display: 'flex', alignItems: 'center', gap: 8, fontWeight: 600 }}>
-                  <CheckCircle2 size={15} color={q.done ? 'var(--success)' : 'var(--muted)'} />
-                  <span style={{ textDecoration: q.done ? 'line-through' : 'none', opacity: q.done ? 0.8 : 1 }}>{q.title}</span>
-                </span>
-                <span className="mono" style={{ fontSize: 11.5, fontWeight: 800, color: 'var(--teal)' }}>{q.xp}</span>
-              </button>
-            ))}
-          </div>
-
-          <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
-            <button type="button" className="btn btn-primary btn-sm" onClick={onOpenExamGuide}>
-              <BookOpen size={14} /> {isThai ? 'คู่มือสอบ GMAT 2026' : '2026 GMAT Guide'}
-            </button>
-            <button type="button" className="btn btn-secondary btn-sm" onClick={() => (onOpenAudioHub ? onOpenAudioHub() : onNavigate('learn'))}>
-              <Headphones size={14} /> {isThai ? 'พอดแคสต์ & โหมดฟังเดินทาง' : 'Audio Hub & Commute'}
-            </button>
-            <button type="button" className="btn btn-secondary btn-sm" onClick={() => onNavigate('practice')}>
-              <Target size={14} /> {isThai ? `สมุดข้อผิด (${wrongCount})` : `Error Log (${wrongCount})`}
-            </button>
-            {onReplayOnboarding && (
-              <button type="button" className="btn btn-ghost btn-sm" onClick={onReplayOnboarding}>
-                <Sparkles size={14} /> {isThai ? 'ดูแนะนำแอป' : 'Replay Tour'}
+                {i === current && <span className="now">{t('Current', 'กำลังเรียน')}</span>}
+                <ChevronRight size={17}/>
               </button>
             )}
           </div>
-        </div>
+        </section>
+        <section className="study-panel quick-practice">
+          <div className="panel-title">
+            <h2>{t('Quick practice', 'ฝึกแยกพาร์ท')}</h2>
+            <button className="text-link" onClick={() => onNavigate('practice')}>{t('View all', 'ดูทั้งหมด')} <ArrowRight size={15}/></button>
+          </div>
+          {sections.map(({icon: Icon, ...s}) => {
+            const history = attempts.filter(a => a.section === s.key);
+            const accuracy = history.length ? Math.round(history.filter(a => a.isCorrect).length / history.length * 100) : null;
+            return <button className="practice-jump" onClick={() => onNavigate('practice', s.key)} key={s.key}>
+              <span className={`tile-icon ${s.color}`}><Icon size={23}/></span>
+              <span><strong>{s.name}</strong><small>{accuracy === null ? s.meta : t(`${accuracy}% accuracy · ${history.length} attempts`, `ถูก ${accuracy}% · ทำแล้ว ${history.length} ข้อ`)}</small></span>
+              <ChevronRight size={18}/>
+            </button>;
+          })}
+        </section>
       </div>
-
-      {/* Achievements & Weekly Study Bar */}
-      <div className="card" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 14 }}>
-        <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
-          <strong style={{ fontSize: 14, display: 'flex', alignItems: 'center', gap: 6 }}>
-            <Award size={16} color="var(--coral)" /> {isThai ? 'เหรียญความสำเร็จ:' : 'Achievements:'}
-          </strong>
-          {badges.map((b) => (
-            <span
-              key={b.id}
-              className={`badge ${b.unlocked ? 'badge-teal' : 'badge-muted'}`}
-              style={{ opacity: b.unlocked ? 1 : 0.55 }}
-            >
-              {b.icon} {b.label}
-            </span>
-          ))}
-        </div>
-        <div style={{ fontSize: 13, color: 'var(--muted)', display: 'flex', alignItems: 'center', gap: 6 }}>
-          <TrendingUp size={15} color="var(--teal)" />
-          <span>
-            {isThai ? `สัปดาห์นี้: ${weeklyHoursDone} / ${state.weeklyHoursGoal} ชม. • บทเรียน ${lessonPct}%` : `Weekly: ${weeklyHoursDone}/${state.weeklyHoursGoal}h • Lessons ${lessonPct}%`}
-          </span>
-        </div>
-      </div>
-
-      {/* 4-Phase Hybrid Roadmap */}
-      <section>
-        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 12 }}>
-          <h2 style={{ fontSize: 19, fontWeight: 800 }}>
-            {isThai ? 'เส้นทางเตรียมสอบ 4 ขั้นตอน (Hybrid Strategy)' : '4-Phase Hybrid Study Roadmap'}
-          </h2>
-          <span className="badge badge-teal">
-            <Award size={13} /> {isThai ? 'กลยุทธ์สู่ 675–705+' : '675–705+ Blueprint'}
-          </span>
-        </div>
-
-        <div className="grid-4">
-          {phases.map((p) => (
-            <div
-              key={p.num}
-              className="card"
-              style={{
-                display: 'flex',
-                flexDirection: 'column',
-                justifyContent: 'space-between',
-                gap: 12
-              }}
-            >
-              <div>
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 8 }}>
-                  <span className={`badge ${p.done ? 'badge-success' : 'badge-teal'}`}>
-                    {p.done && <CheckCircle2 size={12} />}
-                    {isThai ? `ขั้นที่ ${p.num}` : `Phase ${p.num}`}
-                  </span>
-                  <span style={{ fontSize: 12, fontWeight: 700, color: 'var(--muted)' }}>{p.weeks}</span>
-                </div>
-                <strong style={{ display: 'block', fontSize: 15.5, marginBottom: 5 }}>{p.title}</strong>
-                <p style={{ fontSize: 13.5, color: 'var(--muted)', lineHeight: 1.5 }}>{p.desc}</p>
-              </div>
-              <button type="button" className="btn btn-secondary btn-sm" onClick={p.action} style={{ alignSelf: 'flex-start' }}>
-                {isThai ? 'เข้าสู่ขั้นนี้' : 'Open Phase'} <ArrowRight size={13} />
-              </button>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      {/* Quick Action Cards */}
-      <div className="grid-3">
-        <div className="card" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: 8, fontWeight: 800, fontSize: 16 }}>
-            <BookOpen size={18} color="var(--teal)" />
-            <span>{isThai ? 'บทเรียนแบบภาพ & คลังสูตรลัด' : 'Visual Lessons & Formula Vault'}</span>
-          </div>
-          <p style={{ fontSize: 13.5, color: 'var(--muted)' }}>
-            {isThai
-              ? 'แผนภาพเคลื่อนไหวทุกบท เข้าใจง่ายจำแม่น พร้อมคำอธิบายไทยและเสียงสรุปตอนเดินทาง'
-              : 'Animated visual diagrams for every topic, Thai trap callouts, and audio briefings.'}
-          </p>
-          <button type="button" className="btn btn-secondary btn-sm" style={{ alignSelf: 'flex-start' }} onClick={() => onNavigate('learn')}>
-            {isThai ? 'เปิดบทเรียน' : 'Browse Lessons'}
-          </button>
-        </div>
-
-        <div className="card" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: 8, fontWeight: 800, fontSize: 16 }}>
-            <Target size={18} color="var(--coral)" />
-            <span>{isThai ? 'คลังโจทย์ปรับระดับ + ควิซเอง' : 'Adaptive Bank & Custom Quiz'}</span>
-          </div>
-          <p style={{ fontSize: 13.5, color: 'var(--muted)' }}>
-            {isThai
-              ? 'ฝึกโจทย์ครบทั้ง 8 รูปแบบ GMAT Focus พร้อมเครื่องคิดเลข DI และระบบสร้างโจทย์เลขไม่ซ้ำ'
-              : 'All 8 official GMAT Focus formats, DI calculator, parametric generator, and SM-2 flashcards.'}
-          </p>
-          <button type="button" className="btn btn-secondary btn-sm" style={{ alignSelf: 'flex-start' }} onClick={() => onNavigate('practice')}>
-            {isThai ? 'เริ่มฝึกโจทย์' : 'Launch Practice'}
-          </button>
-        </div>
-
-        <div className="card" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: 8, fontWeight: 800, fontSize: 16 }}>
-            <Timer size={18} color="var(--blue)" />
-            <span>{isThai ? 'สอบจำลอง CAT 6 ชุด + mba.com' : '6 CAT Mocks + mba.com Log'}</span>
-          </div>
-          <p style={{ fontSize: 13.5, color: 'var(--muted)' }}>
-            {isThai
-              ? 'จำลองห้องสอบจริง เลือกลำดับพาร์ทได้ แก้คำตอบได้ 3 ข้อ/พาร์ท พร้อมบันทึกผลสอบ mba.com 1–6'
-              : 'Authentic section order picker, 3-edit review screen, and Official mba.com 1–6 score tracker.'}
-          </p>
-          <button type="button" className="btn btn-secondary btn-sm" style={{ alignSelf: 'flex-start' }} onClick={() => onNavigate('mocks')}>
-            {isThai ? 'เข้าห้องสอบจำลอง' : 'Open Mock Center'}
-          </button>
-        </div>
+      <div className="dashboard-columns">
+        <section className="study-panel">
+          <div className="panel-title"><h2>{t('Milestones', 'เป้าหมายย่อย')}</h2><b className="text-link">{xp} XP</b></div>
+          {[
+            { name: t('Finish a lesson', 'เรียนจบหนึ่งบท'), done: !!completed, go: 'learn' },
+            { name: t('Solve 3 practice questions', 'ฝึกโจทย์สามข้อ'), done: attempts.length >= 3, go: 'practice' },
+            { name: t('Take or record a mock exam', 'สอบจำลองหรือบันทึกคะแนน'), done: !!mocks, go: 'mocks' }
+          ].map(item => <button key={item.go} className="milestone" onClick={() => onNavigate(item.go as Destination)}>
+            <span className={item.done ? 'complete' : ''}>{item.done && <Check size={15}/>}</span>{item.name}<ChevronRight size={16}/></button>)}
+          <div className="awards">{badges.map(b => <span key={b.label} className={b.earned ? 'earned' : ''}><b.icon size={14}/>{b.label}</span>)}</div>
+        </section>
+        <section className="study-panel resources">
+          <div className="panel-title"><h2>{t('Study tools', 'เครื่องมือช่วยเรียน')}</h2><StudyOwlMascot size={38} isThai={th} /></div>
+          <button onClick={() => onNavigate('audio')}><Headphones size={19}/>{t('Listen to podcasts', 'ฟังพอดแคสต์')}<ChevronRight size={16}/></button>
+          <button onClick={() => onNavigate('review')}><Brain size={19}/>{t('Review & recall', 'ทบทวนความรู้')}<ChevronRight size={16}/></button>
+          <button onClick={() => onNavigate('guide')}><BookOpen size={19}/>{t('Exam guide', 'คู่มือสอบ')}<ChevronRight size={16}/></button>
+          <button onClick={onTour}><Compass size={19}/>{t('App tour', 'แนะนำแอป')}<ChevronRight size={16}/></button>
+        </section>
       </div>
     </div>
   );
-};
+}

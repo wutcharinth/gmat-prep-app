@@ -1,13 +1,13 @@
 import { useEffect, useRef, useState } from 'react';
 import { CheckCircle2 } from 'lucide-react';
-import { Layout } from './components/Layout';
+import { Layout, type Destination } from './components/Layout';
 import { OnboardingModal } from './components/OnboardingModal';
 import type { SignedInUser } from './components/GoogleSignInPanel';
-import { SignInModal, type SignInModalReason } from './components/SignInModal';
+import { SignInModal } from './components/SignInModal';
 import { PodcastPlayerProvider } from './context/PodcastPlayerContext';
-import { HomeView } from './views/HomeView';
-import { LearnView } from './views/LearnView';
-import { PracticeView } from './views/PracticeView';
+import { HomeView, StudySettings } from './views/HomeView';
+import { LearnView, type LearnTab } from './views/LearnView';
+import { PracticeView, type PracticeTab } from './views/PracticeView';
 import { MocksView } from './views/MocksView';
 import { TutorView } from './views/TutorView';
 import type { NavTab, SectionId, UserState } from './types/gmat';
@@ -18,11 +18,7 @@ import {
   pushCloudSync,
   saveUserState
 } from './utils/storage';
-import { computeFocusTotalScore, estimateSectionScore } from './utils/catEngine';
 import { reviewCardSM2 } from './utils/sm2';
-
-const NUDGE_SEEN_KEY = 'gmat_signin_nudge_seen_v1';
-const MILESTONE_NUDGE_KEY = 'gmat_signin_milestone_seen_v1';
 
 import type { StudioArtifactType } from './components/NotebookStudioHub';
 
@@ -47,22 +43,42 @@ export function App() {
   const hasDeepLink = Boolean(initialPodcastId || initialStudioSection);
   const [state, setState] = useState<UserState>(() => loadUserState());
   const [user, setUser] = useState<SignedInUser | null>(null);
-  const [authChecked, setAuthChecked] = useState(false);
   const [activeTab, setActiveTab] = useState<NavTab>(() => (hasDeepLink ? 'learn' : 'home'));
-  const [learnInitialTab, setLearnInitialTab] = useState<'LESSONS' | 'AUDIO' | 'STUDIO' | 'GUIDE' | 'TIPS'>(() =>
+  const [learnTab, setLearnTab] = useState<LearnTab>(() =>
     initialStudioSection ? 'STUDIO' : initialPodcastId ? 'AUDIO' : 'LESSONS'
   );
+  const [practiceTab, setPracticeTab] = useState<PracticeTab>('ADAPTIVE');
+  const settings = useRef<HTMLDialogElement>(null);
   const [practiceSection, setPracticeSection] = useState<'ALL' | SectionId>('ALL');
   const [syncStatus, setSyncStatus] = useState<'idle' | 'syncing' | 'synced'>('idle');
   const [syncModalOpen, setSyncModalOpen] = useState(false);
-  const [signInReason, setSignInReason] = useState<SignInModalReason>('manual');
   const [welcomeToast, setWelcomeToast] = useState<string | null>(null);
-  const [showOnboarding, setShowOnboarding] = useState<boolean>(() =>
-    hasDeepLink ? false : !loadUserState().hasCompletedOnboarding
-  );
+  const [showOnboarding, setShowOnboarding] = useState(false);
   const autoSyncTimer = useRef<number | null>(null);
 
-  const isThai = state.languageMode !== 'EN_EXAM';
+  const isThai = state.languageMode === 'TH_ASSIST';
+  const xp = state.completedLessons.length * 40 + state.attempts.reduce((sum, a) => sum + (a.isCorrect ? 25 : 5), 0)
+    + Object.keys(state.sm2States).length * 15 + state.mockResults.length * 120;
+
+  const destination: Destination = activeTab === 'learn'
+    ? learnTab === 'AUDIO' ? 'audio' : learnTab === 'GUIDE' ? 'guide' : 'learn'
+    : activeTab === 'practice'
+      ? practiceTab === 'ERRORS' || practiceTab === 'FLASHCARDS' ? 'review' : 'practice'
+      : activeTab;
+
+  const navigate = (to: Destination, section: SectionId | 'ALL' = 'ALL') => {
+    if (to === 'learn' || to === 'guide' || to === 'audio') {
+      setLearnTab(to === 'guide' ? 'GUIDE' : to === 'audio' ? 'AUDIO' : 'LESSONS');
+      setActiveTab('learn');
+    } else if (to === 'practice' || to === 'review') {
+      setPracticeSection(section);
+      setPracticeTab(to === 'review' ? 'ERRORS' : 'ADAPTIVE');
+      setActiveTab('practice');
+    } else {
+      setActiveTab(to);
+    }
+    window.scrollTo(0, 0);
+  };
 
   const triggerToast = (msg: string) => {
     setWelcomeToast(msg);
@@ -88,36 +104,12 @@ export function App() {
           setSyncStatus('synced');
         }
       })
-      .catch(() => {})
-      .finally(() => {
-        setAuthChecked(true);
-      });
+      .catch(() => {});
   }, []);
-
-  // Encouraging auto-popup if user is still not signed in (skip when opening a shared podcast/studio link)
-  useEffect(() => {
-    if (!authChecked || user || showOnboarding || syncModalOpen || hasDeepLink) return;
-    try {
-      if (sessionStorage.getItem(NUDGE_SEEN_KEY) === '1') return;
-    } catch {
-      // ignore storage errors
-    }
-
-    const timer = window.setTimeout(() => {
-      try {
-        sessionStorage.setItem(NUDGE_SEEN_KEY, '1');
-      } catch {
-        // ignore
-      }
-      setSignInReason('nudge');
-      setSyncModalOpen(true);
-    }, 1800);
-
-    return () => window.clearTimeout(timer);
-  }, [authChecked, user, showOnboarding, syncModalOpen, hasDeepLink]);
 
   // Save locally + debounced automatic Cloudflare KV sync when signed in
   useEffect(() => {
+    document.documentElement.lang = isThai ? 'th' : 'en';
     saveUserState(state);
     document.documentElement.setAttribute('data-theme', state.darkMode ? 'dark' : 'light');
 
@@ -133,31 +125,7 @@ export function App() {
     return () => {
       if (autoSyncTimer.current) window.clearTimeout(autoSyncTimer.current);
     };
-  }, [state, user]);
-
-  const maybeNudgeAtMilestone = () => {
-    if (user || syncModalOpen) return;
-    try {
-      if (sessionStorage.getItem(MILESTONE_NUDGE_KEY) === '1') return;
-      sessionStorage.setItem(MILESTONE_NUDGE_KEY, '1');
-    } catch {
-      // ignore
-    }
-    window.setTimeout(() => {
-      setSignInReason('milestone');
-      setSyncModalOpen(true);
-    }, 900);
-  };
-
-  const qr = estimateSectionScore(state.attempts, 'QR');
-  const vr = estimateSectionScore(state.attempts, 'VR');
-  const di = estimateSectionScore(state.attempts, 'DI');
-  const projectedScore = computeFocusTotalScore(qr, vr, di);
-
-  const openSignInModal = (reason: SignInModalReason = 'manual') => {
-    setSignInReason(reason);
-    setSyncModalOpen(true);
-  };
+  }, [state, user, isThai]);
 
   const handleManualSync = async () => {
     setSyncStatus('syncing');
@@ -212,52 +180,45 @@ export function App() {
     <PodcastPlayerProvider>
       <Layout
         activeTab={activeTab}
-        onTabChange={(tab) => {
-          if (tab === 'learn') setLearnInitialTab('LESSONS');
-          setActiveTab(tab);
-        }}
-      languageMode={state.languageMode}
-      onLanguageChange={(mode) => setState((prev) => ({ ...prev, languageMode: mode }))}
-      darkMode={state.darkMode}
-      onToggleDark={() => setState((prev) => ({ ...prev, darkMode: !prev.darkMode }))}
-      projectedScore={projectedScore}
-      targetScore={state.targetScore}
-      syncStatus={syncStatus}
-      user={user}
-      onSyncNow={() => openSignInModal('manual')}
-    >
+        destination={destination}
+        onNavigate={navigate}
+        onOpenPlan={() => settings.current?.showModal()}
+        onTour={() => setShowOnboarding(true)}
+        xp={xp}
+        streak={state.streakDays}
+        languageMode={state.languageMode}
+        onLanguageChange={(mode) => setState((prev) => ({ ...prev, languageMode: mode }))}
+        darkMode={state.darkMode}
+        onToggleDark={() => setState((prev) => ({ ...prev, darkMode: !prev.darkMode }))}
+        syncStatus={syncStatus}
+        user={user}
+        onSyncNow={() => setSyncModalOpen(true)}
+      >
       {activeTab === 'home' && (
         <HomeView
           state={state}
           user={user}
-          onNavigate={setActiveTab}
-          onOpenExamGuide={() => {
-            setLearnInitialTab('GUIDE');
-            setActiveTab('learn');
-          }}
-          onOpenAudioHub={() => {
-            setLearnInitialTab('AUDIO');
-            setActiveTab('learn');
-          }}
-          onOpenSignIn={() => openSignInModal('manual')}
-          onReplayOnboarding={() => setShowOnboarding(true)}
-          onSelectTrack={(track) => setState((prev) => ({ ...prev, studyTrack: track }))}
-          onUpdateTargetScore={(score) => setState((prev) => ({ ...prev, targetScore: score }))}
+          onNavigate={navigate}
+          onOpenPlan={() => settings.current?.showModal()}
+          onTour={() => setShowOnboarding(true)}
+          xp={xp}
         />
       )}
+      <StudySettings dialogRef={settings} state={state}
+        onSave={(targetScore, studyTrack) => setState(prev => ({ ...prev, targetScore, studyTrack, hasCompletedOnboarding: true }))}
+      />
 
       {activeTab === 'learn' && (
         <LearnView
-          key={`${learnInitialTab}-${initialPodcastId || ''}-${initialStudioSection || ''}`}
           languageMode={state.languageMode}
           studyTrack={state.studyTrack}
           completedLessons={state.completedLessons}
-          initialTab={learnInitialTab}
+          learnTab={learnTab}
+          setLearnTab={setLearnTab}
           initialPodcastId={initialPodcastId}
           initialStudioSection={initialStudioSection}
-          onOpenMocks={() => setActiveTab('mocks')}
+          onOpenMocks={() => navigate('mocks')}
           onToggleLessonComplete={(id) => {
-            const wasDone = state.completedLessons.includes(id);
             setState((prev) => {
               const exists = prev.completedLessons.includes(id);
               return {
@@ -268,12 +229,8 @@ export function App() {
                 studyMinutesLogged: prev.studyMinutesLogged + (exists ? 0 : 25)
               };
             });
-            if (!wasDone) maybeNudgeAtMilestone();
           }}
-          onPracticeSubtopic={(sec) => {
-            setPracticeSection(sec);
-            setActiveTab('practice');
-          }}
+          onPracticeSubtopic={(sec) => navigate('practice', sec)}
         />
       )}
 
@@ -284,14 +241,14 @@ export function App() {
           bookmarkedIds={state.bookmarkedQuestions}
           sm2States={state.sm2States}
           initialSection={practiceSection}
+          subTab={practiceTab}
+          setSubTab={setPracticeTab}
           onRecordAttempt={(attempt) => {
-            const nextCount = state.attempts.length + 1;
             setState((prev) => ({
               ...prev,
               attempts: [attempt, ...prev.attempts],
               studyMinutesLogged: prev.studyMinutesLogged + Math.max(1, Math.round(attempt.timeSec / 60))
             }));
-            if (nextCount >= 2) maybeNudgeAtMilestone();
           }}
           onUpdateErrorCause={(attemptId, cause) =>
             setState((prev) => ({
@@ -341,7 +298,6 @@ export function App() {
               attempts: [...newAttempts, ...prev.attempts],
               studyMinutesLogged: prev.studyMinutesLogged + Math.max(10, Math.round(res.totalTimeSec / 60))
             }));
-            maybeNudgeAtMilestone();
           }}
           onAddOfficialMock={(entry) =>
             setState((prev) => ({
@@ -374,7 +330,7 @@ export function App() {
       {/* Visual Encouraging Sign-In & Cloud Sync Modal */}
       <SignInModal
         open={syncModalOpen}
-        reason={signInReason}
+        reason="manual"
         user={user}
         state={state}
         isThai={isThai}
@@ -408,12 +364,6 @@ export function App() {
                 ? `ยินดีต้อนรับคุณ ${signedInUser.name} — ซิงค์ Cloud อัตโนมัติแล้ว!`
                 : `Welcome, ${signedInUser.name} — Cloud Sync is now active!`
             );
-          } else {
-            try {
-              sessionStorage.setItem(NUDGE_SEEN_KEY, '1');
-            } catch {
-              // ignore
-            }
           }
           setState((prev) => {
             const merged = savedState

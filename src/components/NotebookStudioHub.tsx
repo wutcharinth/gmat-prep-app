@@ -728,8 +728,8 @@ export const NotebookStudioHub: React.FC<NotebookStudioHubProps> = ({
           </strong>
           <p style={{ fontSize: 13, color: 'var(--muted)', maxWidth: 520, lineHeight: 1.55 }}>
             {isThai
-              ? 'รันคำสั่งเดียวบน Terminal ของ Mac (`./scripts/sync-notebooklm-studio.sh th`) ระบบจะสร้าง Video Overview, แฟลชการ์ด, ควิซ, อินโฟกราฟิก และ Mind Map จาก NotebookLM แล้วอัปโหลดเข้ามาหน้านี้โดยอัตโนมัติ หรือกดปุ่ม "อัปโหลดเอง" ด้านบนได้เลย'
-              : 'Run `./scripts/sync-notebooklm-studio.sh th` in your Mac Terminal to auto-generate and sync Video Overviews, Flashcards, Quizzes, Infographics & Mind Maps straight into this screen.'}
+              ? 'ลองเลือกสื่อประเภทอื่น หรือกลับมาใหม่ภายหลัง'
+              : 'Choose another study format or check back later.'}
           </p>
         </div>
       )}

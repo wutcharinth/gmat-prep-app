@@ -1,4 +1,5 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
+import { usePodcastPlayer } from '../context/PodcastPlayerContext';
 import { Volume2, Square, Loader2, Gauge } from 'lucide-react';
 import {
   getPlaybackSpeed,
@@ -38,6 +39,15 @@ export const VoiceButton: React.FC<VoiceButtonProps> = ({
     return subscribeVoicePrefs(() => setSpeed(getPlaybackSpeed()));
   }, []);
 
+  const { pausePlayback } = usePodcastPlayer();
+  const active = useRef(false);
+  const [failedText, setFailedText] = useState<string | null>(null);
+  useEffect(() => {
+    return () => {
+      if (active.current) stopVoicePlayback();
+    };
+  }, [text, lang, voiceProfile]);
+
   const handleToggle = async () => {
     if (status === 'playing' || status === 'loading') {
       stopVoicePlayback();
@@ -45,21 +55,26 @@ export const VoiceButton: React.FC<VoiceButtonProps> = ({
       setProgress(null);
       return;
     }
+    pausePlayback();
+    active.current = true;
+    setFailedText(null);
     setStatus('loading');
     setProgress(null);
     await speakText(
       text,
       lang,
       () => {
+        active.current = false;
         setStatus('idle');
         setProgress(null);
       },
       voiceProfile,
       (cur, total) => {
         if (total > 1) setProgress({ cur, total });
-      }
+      },
+      () => setFailedText(text)
     );
-    setStatus('playing');
+    if (active.current) setStatus('playing');
   };
 
   const cycleSpeed = () => {
@@ -83,7 +98,7 @@ export const VoiceButton: React.FC<VoiceButtonProps> = ({
         type="button"
         onClick={handleToggle}
         className={`btn ${status === 'playing' || primary ? 'btn-primary' : 'btn-secondary'} ${size === 'sm' ? 'btn-sm' : ''}`}
-        title={lang === 'th' ? 'ฟังเสียงพากย์สรุปบทเรียน (5+ นาที)' : 'Listen to 5+ min lesson audio briefing'}
+        aria-pressed={status !== 'idle'}
       >
         {status === 'loading' ? (
           <Loader2 size={14} className="spin-icon" />
@@ -92,9 +107,10 @@ export const VoiceButton: React.FC<VoiceButtonProps> = ({
         ) : (
           <Volume2 size={14} />
         )}
-        <span>{status === 'playing' ? playingLabel : label ?? (lang === 'th' ? 'ฟังเสียง' : 'Listen')}</span>
+        <span>{status !== 'idle' ? playingLabel : label ?? (lang === 'th' ? 'ฟังเสียง' : 'Listen')}</span>
       </button>
 
+      {failedText === text && <small role="alert">{lang === 'th' ? 'เล่นเสียงไม่ได้ ลองอีกครั้ง' : 'Audio unavailable. Try again.'}</small>}
       {showSpeedToggle && (
         <button
           type="button"

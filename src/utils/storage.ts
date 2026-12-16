@@ -17,12 +17,12 @@ function generateSyncCode(): string {
 
 export function getDefaultUserState(): UserState {
   return {
-    targetScore: 695,
+    targetScore: 705,
     studyTrack: 'DEEP_MASTERY',
-    languageMode: 'TH_ASSIST',
+    languageMode: 'EN_HINT',
     darkMode: false,
     weeklyHoursGoal: 18,
-    studyMinutesLogged: 145,
+    studyMinutesLogged: 0,
     streakDays: 1,
     lastActiveDate: todayISO(),
     completedLessons: [],
@@ -52,6 +52,9 @@ export function loadUserState(): UserState {
     return {
       ...base,
       ...parsed,
+      // The legacy default was automatic until a learner completed setup.
+      targetScore: parsed.targetScore === 695 && !parsed.hasCompletedOnboarding
+        ? base.targetScore : parsed.targetScore ?? base.targetScore,
       syncCode: parsed.syncCode || base.syncCode
     };
   } catch {

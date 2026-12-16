@@ -450,10 +450,10 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
           </button>
         ) : (
           <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
-            {mode === 'TUTOR' && (
+            {mode === 'TUTOR' && isCorrect !== null && (
               <span className={`badge ${isCorrect ? 'badge-success' : 'badge-danger'}`} style={{ fontSize: 13.5, padding: '6px 12px' }}>
                 {isCorrect ? <CheckCircle2 size={15} /> : <XCircle size={15} />}
-                {isCorrect ? 'Correct! Great work' : 'Incorrect — Added to Error Log'}
+                {isCorrect ? 'Correct! Great work' : 'Incorrect · Saved to Review'}
               </span>
             )}
             {onNext && (

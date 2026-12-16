@@ -3,6 +3,7 @@ import { CURRICULUM_LESSONS } from '../data/curriculum';
 import { LESSON_ENRICHMENT } from '../data/lessonDeepContent';
 import { GMAT_MASTER_OVERVIEW_PODCAST_TH } from '../data/masterPodcastOverview';
 import {
+  base64ToBlobUrl,
   getPlaybackSpeed,
   setPlaybackSpeed as setGlobalPlaybackSpeed,
   stopVoicePlayback,
@@ -66,13 +67,6 @@ export const PODCAST_EPISODES: PodcastEpisode[] = [
     accentTo: '#0B1F3A'
   }))
 ];
-
-function base64ToBlobUrl(b64: string, mimeType: string): string {
-  const bin = atob(b64);
-  const bytes = new Uint8Array(bin.length);
-  for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
-  return URL.createObjectURL(new Blob([bytes], { type: mimeType }));
-}
 
 interface PodcastPlayerContextValue {
   episodes: PodcastEpisode[];
@@ -230,8 +224,13 @@ export const PodcastPlayerProvider: React.FC<{ children: React.ReactNode }> = ({
     async (episodeId: string, lang: 'th' | 'en', startSec = 0) => {
       const token = ++loadTokenRef.current;
       stopVoicePlayback();
+      audioRef.current?.pause();
+      setAudioUrl(null);
+      setIsPlaying(false);
+      setSourceBadge(lang === 'en' ? 'English' : 'ไทย');
       setCurrentEpisodeId(episodeId);
       setTrackLangState(lang);
+      setDuration(0);
       setIsLoading(true);
       setError(null);
       setTurns([]);
@@ -305,33 +304,14 @@ export const PodcastPlayerProvider: React.FC<{ children: React.ReactNode }> = ({
         return;
       }
 
-      // Fallback when English NotebookLM file isn't uploaded yet:
-      // Stream 2-Host AI English episode for lessons, or Thai EP 00 for master-overview
       if (episodeId === 'master-overview') {
-        const fallbackHit = map['master-overview'];
-        if (fallbackHit) {
-          const nextUrl = `/api/lesson-audio?lessonId=master-overview&v=${fallbackHit.uploadedAt || 1}`;
-          setAudioUrl(nextUrl);
-          setSourceBadge('NotebookLM • TH (EN Pending)');
-          setTurns(GMAT_MASTER_OVERVIEW_PODCAST_TH.turns);
-          window.setTimeout(() => {
-            if (token !== loadTokenRef.current || !audioRef.current) return;
-            audioRef.current.load();
-            audioRef.current.playbackRate = getPlaybackSpeed();
-            audioRef.current
-              .play()
-              .then(() => {
-                if (token === loadTokenRef.current) {
-                  setIsPlaying(true);
-                  setIsLoading(false);
-                }
-              })
-              .catch(() => {
-                if (token === loadTokenRef.current) setIsLoading(false);
-              });
-          }, 40);
-          return;
-        }
+        audioRef.current?.pause();
+        setAudioUrl(null);
+        setSourceBadge(lang === 'en' ? 'English overview pending' : 'Thai overview pending');
+        setIsPlaying(false);
+        setIsLoading(false);
+        setError('This overview has not been uploaded in the selected language yet.');
+        return;
       }
 
       const lesson = CURRICULUM_LESSONS.find((l) => l.id === episodeId);
@@ -389,9 +369,9 @@ export const PodcastPlayerProvider: React.FC<{ children: React.ReactNode }> = ({
               if (token === loadTokenRef.current) setIsLoading(false);
             });
         }, 50);
-      } catch (err) {
+      } catch {
         if (token === loadTokenRef.current) {
-          setError(err instanceof Error ? err.message : 'Playback error');
+          setError('Episode unavailable. Try again or listen to the lesson narration.');
           setIsLoading(false);
         }
       }
@@ -415,8 +395,9 @@ export const PodcastPlayerProvider: React.FC<{ children: React.ReactNode }> = ({
       try {
         const raw = localStorage.getItem(RESUME_KEY);
         if (raw) {
-          const saved = JSON.parse(raw) as { id?: string; sec?: number };
-          if (saved.id && PODCAST_EPISODES.some((e) => e.id === saved.id)) {
+          const saved = JSON.parse(raw) as { id?: string; sec?: number; lang?: string };
+          const missingOverview = saved.id === 'master-overview' && !uploadedMapRef.current[targetLang === 'en' ? 'master-overview-en' : 'master-overview'];
+          if (!missingOverview && (saved.lang ?? 'th') === targetLang && saved.id && PODCAST_EPISODES.some((e) => e.id === saved.id)) {
             void loadAndPlay(saved.id, targetLang, saved.sec && saved.sec > 5 ? saved.sec : 0);
             return;
           }
@@ -425,7 +406,7 @@ export const PodcastPlayerProvider: React.FC<{ children: React.ReactNode }> = ({
         // ignore
       }
       const firstId =
-        targetLang === 'en' && !uploadedMapRef.current['master-overview-en']
+        !uploadedMapRef.current[targetLang === 'en' ? 'master-overview-en' : 'master-overview']
           ? CURRICULUM_LESSONS[0].id
           : 'master-overview';
       void loadAndPlay(firstId, targetLang, 0);
@@ -445,7 +426,11 @@ export const PodcastPlayerProvider: React.FC<{ children: React.ReactNode }> = ({
 
   const togglePlay = useCallback(() => {
     const el = audioRef.current;
-    if (!el || !audioUrl) return;
+    if (!el || isLoading) return;
+    if ((!audioUrl || error) && currentEpisodeId) {
+      void loadAndPlay(currentEpisodeId, trackLang);
+      return;
+    }
     if (isPlaying) {
       el.pause();
       setIsPlaying(false);
@@ -456,9 +441,11 @@ export const PodcastPlayerProvider: React.FC<{ children: React.ReactNode }> = ({
         .then(() => setIsPlaying(true))
         .catch(() => {});
     }
-  }, [audioUrl, isPlaying, speed]);
+  }, [audioUrl, isPlaying, isLoading, speed, error, currentEpisodeId, loadAndPlay, trackLang]);
 
   const pausePlayback = useCallback(() => {
+    loadTokenRef.current++;
+    setIsLoading(false);
     if (audioRef.current) audioRef.current.pause();
     setIsPlaying(false);
   }, []);
@@ -534,13 +521,13 @@ export const PodcastPlayerProvider: React.FC<{ children: React.ReactNode }> = ({
     if (!currentEpisodeId || currentTime < 3) return;
     const timer = window.setTimeout(() => {
       try {
-        localStorage.setItem(RESUME_KEY, JSON.stringify({ id: currentEpisodeId, sec: Math.floor(currentTime) }));
+        localStorage.setItem(RESUME_KEY, JSON.stringify({ id: currentEpisodeId, lang: trackLang, sec: Math.floor(currentTime) }));
       } catch {
         // ignore
       }
     }, 1500);
     return () => window.clearTimeout(timer);
-  }, [currentEpisodeId, Math.floor(currentTime / 5)]);
+  }, [currentEpisodeId, trackLang, Math.floor(currentTime / 5)]);
 
   // Wire OS Lock-Screen / Control Center / Android Notification Media Widget (W3C Media Session API)
   useEffect(() => {
@@ -577,6 +564,7 @@ export const PodcastPlayerProvider: React.FC<{ children: React.ReactNode }> = ({
       const el = audioRef.current;
       if (!el) return;
       el.playbackRate = speed;
+      stopVoicePlayback();
       el.play().then(() => setIsPlaying(true)).catch(() => {});
     });
     bind('pause', () => {
@@ -674,7 +662,14 @@ export const PodcastPlayerProvider: React.FC<{ children: React.ReactNode }> = ({
           }
           syncPositionState(e.currentTarget.currentTime, dur, speed);
         }}
+        onError={() => {
+          if (!audioUrl) return;
+          setIsPlaying(false);
+          setIsLoading(false);
+          setError('Audio unavailable. Try playing this episode again.');
+        }}
         onPlay={() => {
+          stopVoicePlayback();
           setIsPlaying(true);
           setIsLoading(false);
         }}

@@ -75,10 +75,10 @@ export const SignInModal: React.FC<SignInModalProps> = ({
     reason === 'milestone'
       ? isThai
         ? 'คุณเพิ่งเก็บความคืบหน้าจริง — ล็อกอิน Google 1 คลิกเพื่อให้คะแนนและสถิติอยู่กับคุณทุกเครื่องตลอดไป'
-        : 'You just logged real progress—sign in with Google in 1 tap so your streak, XP & Error Log never reset.'
+        : 'You just logged real progress—sign in with Google in 1 tap so your streak, XP & review history never reset.'
       : isThai
         ? 'สลับเรียนระหว่างมือถือกับคอมได้ทันที ไม่มีสะดุด — บันทึกบทเรียน สมุดข้อผิด และผลสอบ CAT อัตโนมัติ'
-        : 'Switch seamlessly between phone and laptop—auto-saving lessons, Error Log, flashcards & CAT mocks.';
+        : 'Switch seamlessly between phone and laptop—auto-saving lessons, review history, recall cards & CAT mocks.';
 
   const handleAuthSuccess = (signedUser: SignedInUser, savedState: UserState | null) => {
     confetti({
@@ -229,7 +229,7 @@ export const SignInModal: React.FC<SignInModalProps> = ({
               <p style={{ fontSize: 13.5, color: 'var(--muted)', lineHeight: 1.55 }}>
                 {isThai
                   ? 'ทุกบทเรียนที่เรียนจบ สมุดข้อผิด แฟลชการ์ด และคะแนน CAT Mocks ของคุณถูกบันทึกบน Cloudflare Cloud อัตโนมัติเรียบร้อยแล้ว'
-                  : 'Every completed lesson, Error Log entry, SM-2 flashcard, and CAT Mock score is automatically backed up to Cloudflare Cloud.'}
+                  : 'Every completed lesson, review item, recall card, and CAT Mock score is automatically backed up to Cloudflare Cloud.'}
               </p>
 
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
@@ -282,7 +282,7 @@ export const SignInModal: React.FC<SignInModalProps> = ({
                 </div>
                 <div className="signin-perk-item">
                   <Sparkles size={14} color="var(--blue)" />
-                  <span>{isThai ? 'เก็บ XP & สมุดข้อผิด' : 'Keep XP & Error Log'}</span>
+                  <span>{isThai ? 'เก็บ XP & สมุดข้อผิด' : 'Keep XP & review history'}</span>
                 </div>
                 <div className="signin-perk-item">
                   <ShieldCheck size={14} color="var(--success)" />

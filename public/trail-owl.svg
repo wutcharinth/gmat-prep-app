@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 218">
+  <defs>
+    <linearGradient id="feathers" x2=".4" y2="1">
+      <stop stop-color="#24ae90"/><stop offset="1" stop-color="#007468"/>
+    </linearGradient>
+    <linearGradient id="wing" x2=".8" y2=".55"><stop stop-color="#147f72"/><stop offset="1" stop-color="#015850"/></linearGradient>
+    <linearGradient id="scarf" x2="1" y2=".12"><stop stop-color="#f0842d"/><stop offset="1" stop-color="#ffbc34"/></linearGradient>
+    <g id="eye">
+      <ellipse fill="#163a3a" rx="20" ry="23"/>
+      <circle fill="white" cx="7" cy="-9" r="6.5"/><circle fill="#adebe3" cx="-7" cy="8" r="3"/>
+    </g>
+  </defs>
+  <ellipse fill="#2a6358" opacity=".32" cx="104" cy="203" rx="78" ry="9"/>
+  <!-- Waxed canvas daypack and rolled sleeping mat -->
+  <g transform="rotate(-9 47 146)">
+    <rect x="12" y="97" width="69" height="82" rx="24" fill="#a34b25"/>
+    <rect x="7" y="100" width="53" height="75" rx="17" fill="#da7330"/>
+    <rect x="4" y="131" width="36" height="36" rx="10" fill="#b95023"/>
+    <rect x="4" y="129" width="36" height="16" rx="6" fill="#ffaa43"/>
+    <rect x="14" y="141" width="11" height="8" rx="2" fill="#f5d78d"/>
+    <rect x="15" y="82" width="46" height="32" rx="14" fill="#ffb936"/>
+    <circle cx="21" cy="98" r="16" fill="#ffd764"/>
+    <path d="M18 108c-14-7-5-25 6-19s5 17-2 15-4-10 0-7" fill="none" stroke="#d48b2b" stroke-width="3" stroke-linecap="round"/>
+    <rect x="36" y="81" width="8" height="34" rx="3" fill="#955027"/>
+  </g>
+  <path fill="#da7022" d="M77 183h17v15H77zm46 0h16v15h-16z"/>
+  <path fill="#ffac20" d="M69 204q-5-9 9-12 24-4 26 9 0 6-9 4-6 4-12 0-12 4-14-1m49-3q-3-9 11-11 24-2 25 10-1 5-10 3-7 5-13 1-11 4-13-3"/>
+  <path fill="#005653" d="M53 99C5 180 85 219 141 186Q180 165 164 104Z"/>
+  <ellipse fill="url(#feathers)" cx="106" cy="142" rx="65" ry="52"/>
+  <path fill="#fff2cf" d="M71 171Q71 133 109 128T161 153Q156 190 113 192 80 191 71 171"/>
+  <path d="M47 145Q40 161 44 180q29-5 39-43" fill="url(#wing)"/>
+  <path fill="#ec6f27" d="M79 115Q49 117 15 102l9 16-15 5q13 14 55 8l-22 17 23 1-2 10q18-10 20-38Z"/>
+  <path fill="#ffc644" d="M59 132q-32 7-50-9l15-5 38 8Z"/>
+  <path fill="url(#scarf)" d="M44 104q-3 23 18 30 49 19 104-11 10-7 1-20Z"/>
+  <path fill="#fcd459" d="M62 126q64 12 102-9-47 31-102 9"/>
+  <g transform="rotate(-5 106 70)">
+    <path fill="url(#feathers)" d="M47 51Q28 33 34 6q12 13 37 20Q106 11 146 25q23-5 38-21 5 27-8 44C223 144 28 157 33 80q1-16 14-29"/>
+    <path fill="#0c8773" d="M42 24q2 17 14 21l11-10Zm135-2q-2 17-14 21l-11-10Z"/>
+    <path fill="#75d2a4" d="M85 30q14-5 25 0l-10 10Zm22-3q14-4 24 1l-13 11Z"/>
+    <path fill="#fff9df" d="M115 64C88 17 31 57 51 97q12 25 62 25c39 0 69-12 68-45-1-34-41-54-66-13Z"/>
+    <ellipse fill="white" cx="84" cy="80" rx="31" ry="32"/>
+    <ellipse fill="white" cx="147" cy="77" rx="29" ry="31"/>
+    <use href="#eye" x="89" y="79"/><use href="#eye" x="151" y="76"/>
+    <ellipse cx="65" cy="102" rx="10" ry="5" fill="#ffb68a"/><ellipse cx="164" cy="100" rx="9" ry="4" fill="#ffb68a"/>
+    <path fill="#dc7420" d="M108 97q11 23 21-1Z"/>
+    <path fill="#ffb325" d="M107 96q10-14 22-1-8 10-22 1"/>
+  </g>
+  <!-- Folded trail map -->
+  <path fill="#fed880" d="m86 141 39 7 30-14 33 4-4 51-36-6-26 12-38-9Z"/>
+  <path fill="#fff5c9" d="m87 136 39 9-4 47-38-9Zm69-6 34 4-6 52-35-6Z"/>
+  <path fill="#ffe5a1" d="m126 145 30-15-7 50-27 12Z"/>
+  <path fill="#98ce83" d="m96 145 23 6-4 14-21-5Zm48 24 12-22 13 1 7 27Z"/>
+  <path d="M101 176c9-17 34 19 38-13 1-8-10-3-6-12q3-6 31-9" stroke="#d87941" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="4 5" fill="none"/>
+  <path d="m163 137 7 9m1-10-10 11" stroke="#f16d3a" stroke-width="3"/>
+  <path fill="url(#wing)" d="M46 131q2 56 53 46c16-6 6-32-22-37Z"/>
+  <path fill="#1a9882" d="M46 131q6 29 44 28-17-24-44-28"/>
+  <path d="M188 145q17 2 10 18c-4 16-26 19-24 1q1-12 14-19" fill="url(#wing)"/>
+</svg>

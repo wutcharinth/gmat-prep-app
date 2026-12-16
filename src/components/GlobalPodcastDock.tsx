@@ -204,9 +204,9 @@ export const GlobalPodcastDock: React.FC<GlobalPodcastDockProps> = ({ isThai }) 
                   {currentEpisode.epNumber} · {title}
                 </strong>
                 <span className="sp-mini-sub">
-                  <span>{sourceBadge}</span>
+                  <span>{error ? isThai ? 'ลองเล่นอีกครั้ง' : 'Tap play to retry' : sourceBadge}</span>
                   <span>•</span>
-                  <span className="mono">{fmtClock(currentTime)} / {fmtClock(duration)}</span>
+                  <span className="mono">{fmtClock(currentTime)} / {duration ? fmtClock(duration) : '–:––'}</span>
                   <span className="sp-hide-xs">• {speed}×</span>
                 </span>
               </div>
@@ -443,8 +443,8 @@ export const GlobalPodcastDock: React.FC<GlobalPodcastDockProps> = ({ isThai }) 
                     <Smartphone size={12} />
                     <span>
                       {isThai
-                        ? 'ล็อกหน้าจอฟังต่อได้ • มีแถบควบคุมบนหน้าจอล็อกอัตโนมัติ'
-                        : 'Lock-screen media widget active — plays with screen off'}
+                        ? 'ใช้ปุ่มควบคุมบนหน้าจอล็อกได้ในอุปกรณ์ที่รองรับ'
+                        : 'Lock-screen controls on supported devices'}
                     </span>
                   </div>
 
@@ -611,11 +611,13 @@ export const GlobalPodcastDock: React.FC<GlobalPodcastDockProps> = ({ isThai }) 
                     const active = ep.id === currentEpisode.id;
                     const hasTh = Boolean(uploadedMap[ep.id]);
                     const hasEn = Boolean(uploadedMap[`${ep.id}-en`]);
+                    const pending = ep.id === 'master-overview' && !(trackLang === 'en' ? hasEn : hasTh);
                     return (
                       <button
                         key={ep.id}
                         type="button"
                         className={`sp-queue-row ${active ? 'active' : ''}`}
+                        disabled={pending}
                         onClick={() => {
                           playEpisode(ep.id, trackLang, 0);
                           setActiveTabInSheet('player');
@@ -659,12 +661,12 @@ export const GlobalPodcastDock: React.FC<GlobalPodcastDockProps> = ({ isThai }) 
                                 <CheckCircle2 size={10} /> EN
                               </span>
                             ) : (
-                              <span style={{ opacity: 0.65 }}>EN · AI</span>
+                              <span>{ep.id === 'master-overview' ? 'EN · Pending' : 'EN · AI'}</span>
                             )}
                           </div>
                         </div>
 
-                        {active ? (
+                        {pending ? <span>{isThai ? 'รอเสียง' : 'Pending'}</span> : active ? (
                           <span className="mono" style={{ fontSize: 11, color: '#2DD4BF', fontWeight: 700 }}>
                             {isPlaying ? 'NOW' : 'PAUSED'}
                           </span>

@@ -163,7 +163,7 @@ export function buildFiveMinuteBriefing(
 
     if (enrichment?.extraWorkedExamples?.length) {
       parts.push('ลองมาฝึกคิดตามโจทย์ตัวอย่างจริง เทียบวิธีเต็มกับทางลัดระดับเจ็ดร้อยบวกกันครับ:');
-      enrichment.extraWorkedExamples.slice(0, 2).forEach((ex, idx) => {
+      enrichment.extraWorkedExamples.forEach((ex, idx) => {
         parts.push(
           `ตัวอย่างที่ ${idx + 1} ระดับ ${ex.level}: โจทย์คือ ${ex.problem} ถ้าทำแบบวิธีเต็มจะใช้เวลาประมาณ ${ex.formalTimeSec} วินาที โดย ${ex.formal.th} แต่ถ้าใช้ทางลัดระดับเจ็ดร้อยบวกจะเสร็จใน ${ex.shortcutTimeSec} วินาทีเท่านั้นครับ คือ ${ex.shortcut.th} และจุดที่ต้องระวังคือ ${ex.trapWarning.th}`
         );
@@ -203,7 +203,7 @@ export function buildFiveMinuteBriefing(
 
     if (enrichment?.extraWorkedExamples?.length) {
       parts.push('Let us walk through real worked examples comparing the formal approach with the 705-plus shortcut.');
-      enrichment.extraWorkedExamples.slice(0, 2).forEach((ex, idx) => {
+      enrichment.extraWorkedExamples.forEach((ex, idx) => {
         parts.push(
           `Example ${idx + 1}, ${ex.level} level. Problem: ${ex.problem}. The formal approach takes about ${ex.formalTimeSec} seconds: ${ex.formal.en}. Now compare the ${ex.shortcutTimeSec}-second shortcut: ${ex.shortcut.en}. Watch out for this trap: ${ex.trapWarning.en}`
         );
