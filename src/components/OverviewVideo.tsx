@@ -3,37 +3,22 @@ import { Share2, Video, X } from 'lucide-react';
 
 type Language = 'th' | 'en';
 
-type StudioListing = {
-  items?: { type?: string; key?: string; uploadedAt?: number; sizeBytes?: number }[];
-};
 
-export function OverviewVideo({ lang, isThai, audioPlaying, pauseAudio }: {
+export function OverviewVideo({ lang, isThai, audioPlaying, pauseAudio, mediaKey, version, episodeTitle }: {
   lang: Language;
   isThai: boolean;
   audioPlaying: boolean;
   pauseAudio: () => void;
+  mediaKey: string;
+  version: number | undefined;
+  episodeTitle?: string;
 }) {
-  const key = `podcast-overview-${lang}`;
-  const [version, setVersion] = useState<number | null>(null);
   const [open, setOpen] = useState(false);
   const [unavailable, setUnavailable] = useState(false);
   const [shareStatus, setShareStatus] = useState<'idle' | 'copied' | 'manual'>('idle');
   const dialogRef = useRef<HTMLDialogElement>(null);
   const videoRef = useRef<HTMLVideoElement>(null);
   const titleId = useId();
-
-  useEffect(() => {
-    const controller = new AbortController();
-    fetch('/api/studio-media?list=1', { signal: controller.signal })
-      .then(async (response) => {
-        if (!response.ok) return;
-        const { items }: StudioListing = await response.json();
-        const match = items?.find((item) => item.type === 'video' && item.key === key && (item.sizeBytes ?? 0) > 0);
-        if (match && !controller.signal.aborted) setVersion(match.uploadedAt ?? 0);
-      })
-      .catch(() => {});
-    return () => controller.abort();
-  }, [key]);
 
   useEffect(() => {
     const video = videoRef.current;
@@ -44,11 +29,11 @@ export function OverviewVideo({ lang, isThai, audioPlaying, pauseAudio }: {
     if (open && audioPlaying) pauseAudio();
   }, [open, audioPlaying, pauseAudio]);
 
-  if (version === null) return null;
+  if (version === undefined) return null;
   const languageName = lang === 'th' ? (isThai ? 'ไทย' : 'Thai') : (isThai ? 'อังกฤษ' : 'English');
-  const title = isThai ? `วิดีโอภาพรวมฉบับเต็ม · ${languageName}` : `Full overview video · ${languageName}`;
+  const title = episodeTitle ?? (isThai ? `วิดีโอภาพรวมฉบับเต็ม · ${languageName}` : `Full overview video · ${languageName}`);
 
-  const videoPath = `/api/studio-media?type=video&key=${key}&v=${version}`;
+  const videoPath = `/api/studio-media?type=video&key=${encodeURIComponent(mediaKey)}&v=${version}`;
   const shareUrl = () => new URL(videoPath, window.location.origin).href;
 
   const shareVideo = async () => {
@@ -71,7 +56,9 @@ export function OverviewVideo({ lang, isThai, audioPlaying, pauseAudio }: {
   };
 
   return <>
-    <button type="button" className="btn btn-secondary" onClick={() => {
+    <button type="button" className={episodeTitle ? 'btn btn-secondary btn-sm' : 'btn btn-secondary'}
+      aria-label={episodeTitle ? (isThai ? `ดูวิดีโอ: ${episodeTitle}` : `Watch video: ${episodeTitle}`) : undefined}
+      onClick={() => {
       const dialog = dialogRef.current;
       if (!dialog || dialog.open) return;
       pauseAudio();
@@ -81,7 +68,7 @@ export function OverviewVideo({ lang, isThai, audioPlaying, pauseAudio }: {
       dialog.showModal();
     }}>
       <Video size={16} aria-hidden="true" />
-      {isThai ? 'ดูวิดีโอฉบับเต็ม' : 'Watch full video'}
+      {episodeTitle ? (isThai ? 'ดูวิดีโอ' : 'Watch video') : (isThai ? 'ดูวิดีโอฉบับเต็ม' : 'Watch full video')}
     </button>
     <dialog className="overview-video-dialog" ref={dialogRef} aria-labelledby={titleId} onClose={() => {
       videoRef.current?.pause();
