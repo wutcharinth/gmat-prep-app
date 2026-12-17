@@ -377,6 +377,30 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
     return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
   };
 
+  const chapterGuide = timedTurns.some((turn) => turn.speaker === 'NarrationSummary');
+  const chapterGuideLabel = isThai ? 'สรุปรายบท' : 'Chapter guide';
+  const turnLabel = (speaker: string) => speaker === 'NarrationSummary'
+    ? chapterGuideLabel
+    : speaker === 'MaleHost' || speaker === 'CoachOui' ? 'Male Voice' : 'Female Voice';
+  const exportText = () => [
+    `${lesson.title[trackLang]} (${chapterGuide ? chapterGuideLabel : '2-Host Podcast Transcript'})`,
+    ...(chapterGuide ? [isThai
+      ? 'สรุปตามช่วงเวลา ไม่ใช่บทถอดเสียงคำต่อคำ'
+      : 'Timestamped chapter notes, not a verbatim transcript.'] : []),
+    '-----------------------------------------',
+    ...timedTurns.map((turn, i) => `[${fmtTime(turn.startSec)}] ${i + 1}. ${turnLabel(turn.speaker)}: ${turn.text}`)
+  ].join('\n\n');
+  const transcriptFilename = `gmat-${lesson.id}-${trackLang}-${chapterGuide ? 'chapter-guide' : 'transcript'}.txt`;
+  const downloadTranscript = (text = exportText()) => {
+    const blob = new Blob([text], { type: 'text/plain;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = transcriptFilename;
+    a.click();
+    URL.revokeObjectURL(url);
+  };
+
   return (
     <div className="podcast-studio-card shadow-plush">
       <input
@@ -389,7 +413,7 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
 
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8 }}>
         <strong style={{ color: 'white', display: 'flex', alignItems: 'center', gap: 6 }}>
-          <Radio size={16}/>{isThai ? 'คลิปเสริมและบทถอดเสียง' : 'Bonus clips & transcript'} · {trackLang.toUpperCase()}
+          <Radio size={16}/>{chapterGuide ? (isThai ? 'คลิปเสริมและสรุปรายบท' : 'Bonus clips & chapter guide') : (isThai ? 'คลิปเสริมและบทถอดเสียง' : 'Bonus clips & transcript')} · {trackLang.toUpperCase()}
         </strong>
         {uploadedMeta && <button type="button" className="podcast-export-btn" onClick={handleDeleteUploadedAudio}
           title="Remove uploaded file" aria-label="Remove uploaded file">
@@ -519,58 +543,30 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
               <div style={{ display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
                 <span style={{ fontSize: 11.5, color: '#94A3B8', display: 'inline-flex', alignItems: 'center', gap: 4 }}>
                   <FileText size={12} color="#5EEAD4" />
-                  {isThai ? 'แตะบรรทัดใดก็ได้เพื่อข้ามเสียงไปจุดนั้น' : 'Tap any turn to jump audio'}
+                  {chapterGuide ? (isThai ? 'แตะสรุปเพื่อข้ามไปยังช่วงนั้น' : 'Tap a chapter note to jump to that point') : (isThai ? 'แตะบรรทัดใดก็ได้เพื่อข้ามเสียงไปจุดนั้น' : 'Tap any turn to jump audio')}
                 </span>
                 <button
                   type="button"
                   className="podcast-export-btn"
                   onClick={async () => {
-                    const text = [
-                      `${lesson.title[trackLang]} (2-Host Podcast Transcript)`,
-                      '-----------------------------------------',
-                      ...timedTurns.map(
-                        (t, i) =>
-                          `[${fmtTime(t.startSec)}] ${i + 1}. ${t.speaker === 'MaleHost' || t.speaker === 'CoachOui' ? 'Male Voice' : 'Female Voice'}: ${t.text}`
-                      )
-                    ].join('\n\n');
+                    const text = exportText();
                     try {
                       await navigator.clipboard.writeText(text);
                       setCopiedTranscript(true);
                       window.setTimeout(() => setCopiedTranscript(false), 2200);
                     } catch {
-                      const blob = new Blob([text], { type: 'text/plain;charset=utf-8' });
-                      const url = URL.createObjectURL(blob);
-                      const a = document.createElement('a');
-                      a.href = url;
-                      a.download = `gmat-${lesson.id}-${trackLang}-transcript.txt`;
-                      a.click();
-                      URL.revokeObjectURL(url);
+                      downloadTranscript(text);
                     }
                   }}
                 >
                   {copiedTranscript ? <Check size={12} color="#2DD4BF" /> : <Copy size={12} />}
-                  <span>{copiedTranscript ? (isThai ? 'คัดลอกแล้ว' : 'Copied') : (isThai ? 'คัดลอกสคริปต์' : 'Copy Transcript')}</span>
+                  <span>{copiedTranscript ? (isThai ? 'คัดลอกแล้ว' : 'Copied') : (chapterGuide ? (isThai ? 'คัดลอกสรุปรายบท' : 'Copy chapter guide') : (isThai ? 'คัดลอกสคริปต์' : 'Copy Transcript'))}</span>
                 </button>
                 <button
                   type="button"
                   className="podcast-export-btn"
-                  onClick={() => {
-                    const text = [
-                      `${lesson.title[trackLang]} (2-Host Podcast Transcript)`,
-                      '-----------------------------------------',
-                      ...timedTurns.map(
-                        (t, i) =>
-                          `[${fmtTime(t.startSec)}] ${i + 1}. ${t.speaker === 'MaleHost' || t.speaker === 'CoachOui' ? 'Male Voice' : 'Female Voice'}: ${t.text}`
-                      )
-                    ].join('\n\n');
-                    const blob = new Blob([text], { type: 'text/plain;charset=utf-8' });
-                    const url = URL.createObjectURL(blob);
-                    const a = document.createElement('a');
-                    a.href = url;
-                    a.download = `gmat-${lesson.id}-${trackLang}-transcript.txt`;
-                    a.click();
-                    URL.revokeObjectURL(url);
-                  }}
+                  onClick={() => downloadTranscript()}
+                  aria-label={chapterGuide ? (isThai ? 'ดาวน์โหลดสรุปรายบท' : 'Download chapter guide') : (isThai ? 'ดาวน์โหลดบทถอดเสียง' : 'Download transcript')}
                 >
                   <Download size={12} />
                   <span>.txt</span>
@@ -642,14 +638,16 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
           {/* Click-to-Seek Timestamped Transcript */}
           {timedTurns.length > 0 && (
             <div className="podcast-transcript">
+              {chapterGuide && <p>{isThai ? 'สรุปตามช่วงเวลา ไม่ใช่บทถอดเสียงคำต่อคำ' : 'Timestamped chapter notes, not a verbatim transcript.'}</p>}
               {timedTurns.map((turn, idx) => {
+                const isChapterNote = turn.speaker === 'NarrationSummary';
                 const isMale = turn.speaker === 'MaleHost' || turn.speaker === 'CoachOui';
                 const isActive = idx === activeTurnIdx && (playing || currentTime > 0);
                 return (
                   <button
                     key={idx}
                     type="button"
-                    className={`podcast-turn podcast-turn-seek ${isMale ? 'host-oui' : 'host-pim'} ${isActive ? 'active-live' : ''}`}
+                    className={`podcast-turn podcast-turn-seek ${isChapterNote ? '' : isMale ? 'host-oui' : 'host-pim'} ${isActive ? 'active-live' : ''}`}
                     onClick={() => {
                       setCurrentTime(turn.startSec);
                       if (audioRef.current) {
@@ -661,7 +659,7 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
                   >
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', width: '100%', gap: 8 }}>
                       <span className="podcast-speaker-tag">
-                        <Mic size={11} /> {isMale ? 'Male Voice' : 'Female Voice'}
+                        {isChapterNote ? <FileText size={11} /> : <Mic size={11} />} {turnLabel(turn.speaker)}
                         {turn.chapter && (
                           <span style={{ opacity: 0.85, fontWeight: 600, textTransform: 'none' }}>• {turn.chapter}</span>
                         )}
