@@ -20,6 +20,7 @@ import { LESSON_ENRICHMENT } from '../data/lessonDeepContent';
 import { GMAT_MASTER_OVERVIEW_PODCAST_TH } from '../data/masterPodcastOverview';
 import type { LanguageMode, Lesson } from '../types/gmat';
 import { AudioOverviewStudio } from './AudioOverviewStudio';
+import { OverviewVideo } from './OverviewVideo';
 import { PodcastVisualNarrative } from './PodcastVisualNarrative';
 import { buildPodcastShareUrl, shareOrCopyPodcastUrl } from '../utils/sharePodcast';
 import { podcastDownloadName, podcastDurationLabel, podcastFallbackLabel } from '../utils/podcastDisplay';
@@ -337,8 +338,8 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
           </div>
         </div>
 
-        {masterMeta && (
-          <div className="overview-actions">
+        <div className="overview-actions">
+          {masterMeta && <>
             <button className="btn btn-primary" onClick={toggleMasterPlay} disabled={activeMaster && globalPlayer.isLoading}
               aria-label={effectiveMasterPlaying ? 'Pause master podcast' : 'Play master podcast'}>
               {effectiveMasterPlaying ? <Pause size={16}/> : <Play size={16}/>}
@@ -347,8 +348,10 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
             {activeMaster && globalPlayer.duration > 0 && <small>{fmtTime(globalPlayer.duration)}</small>}
             <a href={masterAudioUrl} download={masterFilename} className="btn btn-ghost btn-sm"
               aria-label={isThai ? 'ดาวน์โหลดไฟล์เสียง' : 'Download overview'}><Download size={16}/></a>
-          </div>
-        )}
+          </>}
+          <OverviewVideo key={podcastLang} lang={podcastLang} isThai={isThai}
+            audioPlaying={globalPlayer.isPlaying} pauseAudio={globalPlayer.pausePlayback} />
+        </div>
 
         {/* Split Synchronized Visual Storyboard + Interactive Timestamped Transcript */}
         {!englishOverview && <details className="podcast-story">
