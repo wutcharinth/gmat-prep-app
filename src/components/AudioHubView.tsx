@@ -27,6 +27,32 @@ import { podcastDownloadName, podcastDurationLabel, podcastFallbackLabel } from 
 import { usePodcastPlayer } from '../context/PodcastPlayerContext';
 import { PLAYBACK_SPEEDS, type PlaybackSpeed } from '../utils/voice';
 
+type StudioListing = {
+  items?: { type?: string; key?: string; uploadedAt?: number; sizeBytes?: number }[];
+};
+
+function usePodcastVideoVersions() {
+  const [versions, setVersions] = useState<Record<string, number>>({});
+  useEffect(() => {
+    const controller = new AbortController();
+    fetch('/api/studio-media?list=1', { signal: controller.signal })
+      .then(async (response) => {
+        if (!response.ok) return;
+        const { items }: StudioListing = await response.json();
+        const videos: Record<string, number> = Object.create(null);
+        for (const item of items ?? []) {
+          if (item.type === 'video' && item.key?.startsWith('podcast-') && (item.sizeBytes ?? 0) > 0) {
+            videos[item.key] = item.uploadedAt ?? 0;
+          }
+        }
+        if (!controller.signal.aborted) setVersions(videos);
+      })
+      .catch(() => {});
+    return () => controller.abort();
+  }, []);
+  return versions;
+}
+
 interface AudioHubViewProps {
   languageMode: LanguageMode;
   initialPodcastId?: string | null;
@@ -44,6 +70,7 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
   const normalizedInitialId = initialPodcastId ? initialPodcastId.replace(/-en$/, '') : null;
 
   const globalPlayer = usePodcastPlayer();
+  const videoVersions = usePodcastVideoVersions();
 
   const [podcastLang, setPodcastLang] = useState<'th' | 'en'>(() => {
     if (initialPodcastId) return initialIsEn ? 'en' : 'th';
@@ -65,6 +92,7 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
 
   const [masterUploading, setMasterUploading] = useState(false);
   const englishOverview = podcastLang === 'en';
+  const overviewVideoKey = `podcast-overview-${podcastLang}`;
   const masterKey = englishOverview ? 'master-overview-en' : 'master-overview';
   const masterMeta = uploadedMap[masterKey];
   const masterAudioUrl = `/api/lesson-audio?lessonId=${masterKey}&v=${masterMeta?.uploadedAt || 1}`;
@@ -349,7 +377,8 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
             <a href={masterAudioUrl} download={masterFilename} className="btn btn-ghost btn-sm"
               aria-label={isThai ? 'ดาวน์โหลดไฟล์เสียง' : 'Download overview'}><Download size={16}/></a>
           </>}
-          <OverviewVideo key={podcastLang} lang={podcastLang} isThai={isThai}
+          <OverviewVideo key={overviewVideoKey} lang={podcastLang} isThai={isThai}
+            mediaKey={overviewVideoKey} version={videoVersions[overviewVideoKey]}
             audioPlaying={globalPlayer.isPlaying} pauseAudio={globalPlayer.pausePlayback} />
         </div>
 
@@ -484,6 +513,7 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
           const runtime = podcastDurationLabel(recording?.durationSeconds || (active && globalPlayer.sourceMode === 'recorded' ? globalPlayer.duration : undefined), isThai);
           const detail = recording ? runtime : podcastFallbackLabel(isThai);
           const title = lesson.title[englishOverview ? 'en' : langKey];
+          const lessonVideoKey = `podcast-lesson-${lesson.id}-${podcastLang}`;
           const showStudio = selected && studioOpen;
           const toggle = () => {
             handleSelectActiveLesson(lesson);
@@ -504,6 +534,9 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
                 </small>
               </button>
               <div className="episode-actions">
+                <OverviewVideo key={lessonVideoKey} lang={podcastLang} isThai={isThai}
+                  mediaKey={lessonVideoKey} version={videoVersions[lessonVideoKey]}
+                  episodeTitle={title} audioPlaying={globalPlayer.isPlaying} pauseAudio={globalPlayer.pausePlayback} />
                 {onSelectLesson && <button className="btn btn-ghost btn-sm" onClick={() => onSelectLesson(lesson.id)}>
                   {isThai ? 'อ่านบทเรียน' : 'Read lesson'}
                 </button>}
