@@ -304,3 +304,28 @@ html[lang=th] :is(h1,h2,h3,.panel-title h2,.trail-detail strong,.practice-jump s
   .narration .btn {padding:10px 6px}
   .app-shell.has-mini-player .page-content {padding-bottom:calc(var(--bottom-nav-h) + 104px + env(safe-area-inset-bottom))}
 }
+
+/* Full EP 00 video: keep the native player usable on phones and desktops. */
+.overview-actions {flex-wrap:wrap}
+.overview-actions:empty {display:none}
+.overview-video-dialog {
+  width:min(860px,calc(100% - 24px));
+  max-height:calc(100dvh - 24px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));
+  margin:auto;
+  padding:clamp(12px,3vw,22px);
+  border:1px solid var(--border);
+  border-radius:16px;
+  background:var(--surface);
+  color:var(--ink);
+  box-shadow:var(--shadow-md);
+}
+.overview-video-dialog::backdrop {background:#071a21c9}
+.overview-video-heading {display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
+.overview-video-dialog video {
+  display:block;
+  width:100%;
+  max-height:calc(100dvh - 140px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));
+  aspect-ratio:16/9;
+  background:#071a21;
+  border-radius:10px;
+}
