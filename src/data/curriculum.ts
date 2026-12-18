@@ -460,8 +460,8 @@ export const CURRICULUM_LESSONS: Lesson[] = [
         th: 'กดเรียงคอลัมน์ Revenue จากน้อยไปมาก → ดูแถวที่ 4 (มัธยฐานของ 7 แถว) แล้วเทียบ Margin % กับค่าสูงสุดจากการเรียงคอลัมน์ Margin %'
       },
       shortcut: {
-        en: 'Median of N items = position (N+1)/2 after sorting. Never calculate an average when asked for median!',
-        th: 'ทางลัด: มัธยฐานของ N แถวคือตำแหน่ง (N+1)/2 หลังกด Sort ไม่ต้องเสียเวลาบวกหารหาค่าเฉลี่ย'
+        en: 'Sort the values. With an odd count, use the middle value, here row 4 of 7. With an even count, average the two middle values; the median need not be in the table.',
+        th: 'เรียงข้อมูลก่อน ถ้าจำนวนข้อมูลเป็นเลขคี่ ให้ใช้ค่าตรงกลาง กรณีนี้คือแถวที่ 4 จาก 7 แถว ถ้าเป็นเลขคู่ ให้เฉลี่ยสองค่าตรงกลาง มัธยฐานอาจไม่ตรงกับค่าในตาราง'
       }
     },
     audioScript: {

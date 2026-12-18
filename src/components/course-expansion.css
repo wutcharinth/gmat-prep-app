@@ -1,0 +1,31 @@
+.course-expansion { display: grid; min-width: 0; gap: 12px; padding: 16px; border: 1px solid var(--border); border-radius: 16px; background: var(--surface-2); }
+.course-expansion h3 { display: flex; align-items: center; gap: 8px; margin: 0; font-size: 1.05rem; }
+.course-expansion h3 svg { color: var(--teal); flex: none; }
+.course-skills, .course-exercise ol, .course-sources ul { padding-inline-start: 1.4rem; margin: 0; }
+.course-skills li + li, .course-exercise li + li, .course-sources li + li { margin-top: 7px; }
+.course-expansion summary { cursor: pointer; font-weight: 700; padding: 8px 0; }
+.course-expansion summary:focus-visible, .course-table-scroll:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
+.course-sources { border-top: 1px solid var(--border); }
+.course-sources p, .course-exercise p { margin: 0; }
+.course-sources ul { margin-top: 8px; }
+.course-sources a { text-decoration: underline; text-underline-offset: 3px; color: var(--teal-ink); }
+.course-exercises { display: grid; gap: 8px; }
+.course-exercises details { padding: 0 12px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); }
+.course-exercise { display: grid; gap: 12px; padding: 4px 0 12px; overflow-wrap: anywhere; }
+.course-exercise-prompt { white-space: pre-line; line-height: 1.65; }
+.course-exercise-answer { display: flex; align-items: baseline; flex-wrap: wrap; gap: 5px; }
+.course-exercise-answer svg { align-self: center; color: var(--teal); }
+.course-exercise-meta { color: var(--ink-2); font-size: .9rem; }
+.course-exercise .btn, .course-exercise .text-link { justify-self: start; }
+.course-table-scroll { overflow-x: auto; max-width: 100%; }
+.course-table-scroll table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+.course-table-scroll th, .course-table-scroll td { text-align: start; padding: 7px 8px; border: 1px solid var(--border); }
+@media (max-width: 540px) { .course-expansion { padding: 12px; } }
+
+.course-chart { margin: 0; padding: 10px; max-width: 380px; border: 1px solid var(--border); border-radius: 10px; }
+.course-chart figcaption { font-weight: 650; font-size: .9rem; }
+.course-chart svg { width: 100%; display: block; }
+.course-chart text { fill: var(--ink); font-size: 10px; }
+.course-chart-grid { stroke: var(--border); }
+.course-chart-line { fill: none; stroke: var(--teal); stroke-width: 2; }
+.course-chart-dot { fill: var(--teal-ink); }

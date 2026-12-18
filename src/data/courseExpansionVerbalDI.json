@@ -1,0 +1,804 @@
+{
+  "vr-cr-core": {
+    "en": {
+      "skills": [
+        "Find the claim the author is trying to establish; verify that other claims support it.",
+        "Separate observed evidence from predictions and recommendations.",
+        "Name the gap between the evidence and the conclusion in one sentence.",
+        "For a necessary assumption, negate it and test whether the argument still works.",
+        "For inference, preserve exact groups, time windows, and quantities; do not add a prediction."
+      ],
+      "worked": [
+        {
+          "prompt": "The canteen sold 200 meals on Monday. On Tuesday it showed a photo menu and sold 240. The manager says the photo menu increased sales. Identify the evidence, conclusion, and gap.",
+          "steps": [
+            "Evidence: Sales rose by 40 meals on the day the photo menu appeared.",
+            "Conclusion: The new menu caused the increase.",
+            "Gap: No comparison establishes what Tuesday would have looked like with the old menu. A campus event could explain the change."
+          ],
+          "answer": "The timing fits the claim, but does not by itself establish causation.",
+          "trap": "Do not silently promote the author's conclusion to a reported fact."
+        },
+        {
+          "prompt": "A grocery manager argues: ‘A delivery window ends at 6 p.m. All customers who place an order after 6 p.m. will see tomorrow’s delivery options, so adding a banner about today’s closing time will reduce orders placed too late.’ Separate the stated policy, the recommendation’s predicted outcome, and a necessary assumption.",
+          "steps": [
+            "Stated policy: late customers see tomorrow’s options.",
+            "Predicted outcome: the banner causes fewer orders intended for today to be placed after 6 p.m.",
+            "Negate the likely assumption: No customer who wanted same-day delivery notices or acts on the banner. The policy alone still holds, but the proposed reduction loses its support."
+          ],
+          "answer": "At least some shoppers who would otherwise place a late same-day order will notice the banner early enough and change their behavior.",
+          "trap": "The banner does not have to prevent every late order; the claim is a reduction, not elimination."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "A branch has enough unused meeting rooms to host all 20 trainees. A manager concludes there is no need to rent rooms elsewhere for this course. What scheduling assumption is necessary?",
+          "steps": [
+            "Identify the proposed use: host this course without renting rooms.",
+            "Negate availability at the course time: the rooms are all booked when trainees must meet.",
+            "Unused rooms at another time do not support the conclusion."
+          ],
+          "answer": "Enough suitable rooms are available during the required training time.",
+          "trap": "The rooms need not be unused every week.",
+          "hint": "Distinguish rooms that exist from rooms that are free when this course meets."
+        },
+        {
+          "prompt": "A review rejected 18 of 60 applications. Twelve of the rejected files lacked a signature. What proportion of all reviewed applications is guaranteed to have lacked a signature?",
+          "steps": [
+            "At least 12 files lacked signatures.",
+            "Use all 60 reviewed files as the denominator: 12/60 = 1/5.",
+            "Accepted files are not described, so do not state an exact overall share."
+          ],
+          "answer": "At least 20%.",
+          "trap": "12/18 describes rejected files only.",
+          "hint": "The question asks for a guaranteed share of all files, not just rejected files."
+        },
+        {
+          "prompt": "The ferry has fewer weekday passengers than last year. Since diesel costs have also risen, the operator should replace one midday crossing with a smaller vessel. Which statement is the main conclusion?",
+          "steps": [
+            "Find what the author wants the operator to do.",
+            "Passenger counts and fuel prices are offered as reasons.",
+            "The recommendation combines those reasons into a proposed action."
+          ],
+          "answer": "Replace one midday crossing with a smaller vessel.",
+          "trap": "Do not select the oldest fact, the strongest number, or an unstated plan to cancel service.",
+          "hint": "Which sentence gives the proposed action rather than a reason for it?"
+        }
+      ]
+    },
+    "th": {
+      "skills": [
+        "แยกข้อสรุปที่ผู้เขียนต้องการให้เชื่อ แล้วตรวจว่าข้อความอื่นสนับสนุนข้อสรุปนั้นอย่างไร",
+        "แยกข้อมูลที่สังเกตได้ออกจากคำคาดการณ์และข้อเสนอแนะ",
+        "ระบุช่องว่างระหว่างหลักฐานกับข้อสรุปให้ได้ในประโยคเดียว",
+        "หาเงื่อนไขที่จำเป็นโดยลองปฏิเสธตัวเลือก แล้วดูว่าเหตุผลเดิมยังรองรับข้อสรุปหรือไม่",
+        "เมื่ออนุมาน ให้รักษาขอบเขตกลุ่ม ช่วงเวลา และปริมาณตามโจทย์ อย่าเพิ่มคำคาดการณ์เอง"
+      ],
+      "worked": [
+        {
+          "prompt": "โรงอาหารขายอาหารได้ 200 จานวันจันทร์ วันอังคารเริ่มใช้เมนูรูปภาพและขายได้ 240 จาน ผู้จัดการบอกว่าเมนูรูปภาพทำให้ยอดขายเพิ่ม จงแยกหลักฐาน ข้อสรุป และช่องว่าง",
+          "steps": [
+            "หลักฐาน: วันที่เริ่มใช้เมนูรูปภาพ ขายได้เพิ่มขึ้น 40 จาน",
+            "ข้อสรุป: เมนูใหม่เป็นสาเหตุของยอดขายที่เพิ่มขึ้น",
+            "ช่องว่าง: ยังไม่รู้ว่าถ้าใช้เมนูเดิมในวันอังคารจะขายได้เท่าไร งานกิจกรรมในมหาวิทยาลัยอาจอธิบายยอดที่เพิ่มได้"
+          ],
+          "answer": "ลำดับเวลาสอดคล้องกับข้อสรุป แต่ยังไม่พอจะยืนยันเหตุและผล",
+          "trap": "อย่าถือว่าข้อสรุปของผู้เขียนเป็นข้อเท็จจริงที่โจทย์รายงาน"
+        },
+        {
+          "prompt": "ผู้จัดการร้านค้าบอกว่า ‘รอบส่งของวันนี้ปิดเวลา 18.00 น. ลูกค้าทุกคนที่สั่งหลัง 18.00 น. จะเห็นตัวเลือกรอบส่งของวันพรุ่งนี้ ดังนั้นป้ายแจ้งเวลาปิดรอบวันนี้จะลดจำนวนคำสั่งซื้อของผู้ที่สั่งช้าแต่ต้องการรับวันนี้’ จงแยกกติกาที่ให้มา ผลที่คาด และสมมติฐานที่จำเป็น",
+          "steps": [
+            "กติกาที่ให้มา: ผู้ที่สั่งช้าจะเห็นตัวเลือกรอบส่งของวันพรุ่งนี้",
+            "ผลที่คาด: ป้ายจะทำให้คำสั่งหลัง 18.00 น. ที่ตั้งใจให้ส่งวันนี้มีน้อยลง",
+            "ลองปฏิเสธเงื่อนไข: ไม่มีลูกค้าที่ต้องการรับวันนี้คนใดเห็นป้ายทันเวลาหรือปรับพฤติกรรม กติกาส่งของยังจริง แต่เหตุผลที่ว่าป้ายจะช่วยลดคำสั่งช้าใช้ไม่ได้"
+          ],
+          "answer": "ลูกค้าบางคนที่เดิมจะสั่งช้าแต่ต้องการรับวันนี้ต้องเห็นป้ายทันเวลาและเปลี่ยนพฤติกรรม",
+          "trap": "ไม่จำเป็นต้องป้องกันคำสั่งช้าได้ทั้งหมด เพราะข้อสรุปอ้างว่า ‘ลดลง’ ไม่ใช่ ‘ไม่เกิดอีกเลย’"
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "สาขาหนึ่งมีห้องประชุมว่างเพียงพอสำหรับผู้เข้าอบรม 20 คน ผู้จัดการสรุปว่าไม่ต้องเช่าห้องเพิ่มนอกสถานที่ เงื่อนไขด้านเวลาใดจำเป็นต่อข้อสรุปนี้",
+          "steps": [
+            "ระบุสิ่งที่เสนอ: จัดอบรมครั้งนี้โดยไม่เช่าห้อง",
+            "ลองปฏิเสธเงื่อนไข: ห้องทั้งหมดถูกจองในช่วงที่ต้องอบรม",
+            "ห้องว่างในช่วงเวลาอื่นไม่ได้รองรับข้อสรุป"
+          ],
+          "answer": "มีห้องที่เหมาะสมและว่างเพียงพอในช่วงเวลาที่ต้องจัดอบรม",
+          "trap": "ไม่จำเป็นต้องมีห้องว่างทุกสัปดาห์",
+          "hint": "แยกระหว่างห้องที่มีอยู่กับห้องที่ว่างในช่วงเรียนจริง"
+        },
+        {
+          "prompt": "จากใบสมัคร 60 ฉบับ มี 18 ฉบับถูกปฏิเสธ ในกลุ่มที่ถูกปฏิเสธมี 12 ฉบับที่ขาดลายเซ็น อย่างน้อยกี่เปอร์เซ็นต์ของใบสมัครทั้งหมดที่ขาดลายเซ็นแน่นอน",
+          "steps": [
+            "มีอย่างน้อย 12 ฉบับที่ขาดลายเซ็น",
+            "ใช้ใบสมัครที่ตรวจทั้งหมด 60 ฉบับเป็นตัวหาร: 12/60 = 1/5",
+            "โจทย์ไม่ได้บอกเรื่องลายเซ็นของใบสมัครที่ผ่าน จึงระบุสัดส่วนรวมแบบแน่นอนไม่ได้"
+          ],
+          "answer": "อย่างน้อย 20%",
+          "trap": "12/18 เป็นสัดส่วนในกลุ่มที่ถูกปฏิเสธเท่านั้น",
+          "hint": "โจทย์ถามสัดส่วนขั้นต่ำที่ยืนยันได้ของใบสมัครทั้งหมด ไม่ใช่เฉพาะใบสมัครที่ถูกปฏิเสธ"
+        },
+        {
+          "prompt": "เรือข้ามฟากมีผู้โดยสารวันธรรมดาน้อยกว่าปีก่อน และต้นทุนดีเซลสูงขึ้น ผู้ให้บริการจึงควรใช้เรือลำเล็กลงในเที่ยวช่วงเที่ยงหนึ่งเที่ยว ข้อใดคือข้อสรุปหลัก",
+          "steps": [
+            "หาว่าผู้เขียนต้องการให้ผู้ให้บริการทำอะไร",
+            "จำนวนผู้โดยสารและราคาน้ำมันเป็นเหตุผลประกอบ",
+            "ข้อเสนอแนะใช้เหตุผลทั้งสองเพื่อเสนอการดำเนินการ"
+          ],
+          "answer": "ใช้เรือลำเล็กลงในเที่ยวช่วงเที่ยงหนึ่งเที่ยว",
+          "trap": "อย่าเลือกเพียงข้อเท็จจริง ตัวเลขที่ดูเด่น หรือแผนยกเลิกเที่ยวเรือที่โจทย์ไม่ได้เสนอ",
+          "hint": "ข้อความไหนเป็นข้อเสนอให้ลงมือทำ ไม่ใช่เหตุผลสนับสนุน?"
+        }
+      ]
+    }
+  },
+  "vr-cr-weaken-strengthen": {
+    "en": {
+      "skills": [
+        "Reduce the argument to evidence → conclusion before looking for a strengthener or weakener.",
+        "Test cause claims against reverse causation, changes to the measurement, and plausible competing causes.",
+        "Compare outcomes while holding other relevant conditions constant.",
+        "For evaluation, pose a question and check that opposite answers would matter in opposite directions.",
+        "To resolve a paradox, keep both facts true and identify a mechanism that lets them coexist."
+      ],
+      "worked": [
+        {
+          "prompt": "A clinic added text reminders in April and its no-show rate fell from 18% in March to 11% in April. The director credits reminders. Evaluate the comparison and name one stronger test.",
+          "steps": [
+            "The rate fell 7 percentage points, not necessarily because of the intervention.",
+            "Check competing changes: more walk-ins, changed definition, or different appointment types.",
+            "Randomly assign comparable April appointments to reminder and no-reminder groups. Compare no-show rates using the same definition."
+          ],
+          "answer": "A same-period randomized comparison gives stronger evidence about the reminders’ effect.",
+          "trap": "A larger before/after sample does not remove seasonal confounding by itself."
+        },
+        {
+          "prompt": "A warehouse proposes opening a second packing station, reasoning that waiting at packing caused most missed dispatches. To evaluate the plan, which is more useful to ask: ‘Would a second station reduce packing waits during the final hour before dispatch?’ or ‘What color will the new station be?’",
+          "steps": [
+            "Target the predicted benefit: fewer missed dispatches.",
+            "If the second station reduces packing waits in the critical final hour, the mechanism is plausible. If it does not, the plan loses support.",
+            "Changing the station color does not bear on throughput in the given argument."
+          ],
+          "answer": "Ask whether a second station reduces packing waits during the final hour.",
+          "trap": "It is not enough to show that some waiting occurs; the plan must affect the relevant bottleneck when it matters."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "A school replaced paper worksheets with tablets. Its pupils then finished assignments faster. Which fact weakens the claim that tablets caused the gain: assignment length also fell by half, or every tablet had a protective cover?",
+          "steps": [
+            "The outcome is completion time.",
+            "Shorter assignments can independently reduce completion time."
+          ],
+          "answer": "Assignment length also fell by half.",
+          "trap": "A fact about tablets is not necessarily relevant to the causal link.",
+          "hint": "Which choice gives a separate reason for the same faster finish?"
+        },
+        {
+          "prompt": "A museum extended its hours but recorded fewer visits during the month. The average visit got longer. Give one explanation that makes all three facts possible.",
+          "steps": [
+            "Separate number of visits from duration per visit.",
+            "Suppose a temporary exhibition closed, so fewer people came; extended hours gave remaining visitors longer to explore."
+          ],
+          "answer": "A drop in demand and a rise in time per visitor can coexist.",
+          "trap": "Do not explain fewer visits by claiming hours were reduced; that contradicts a stated fact.",
+          "hint": "Number of visits and minutes per visit have different denominators. Think of an outside event that can affect visits."
+        },
+        {
+          "prompt": "A delivery firm proposes moving one depot closer to customers to cut mean delivery time. What paired comparison would most strengthen the proposal?",
+          "steps": [
+            "The target is total delivery time, not route length alone.",
+            "Compare equivalent orders handled from both locations at the same times with the same dispatch and staffing rules.",
+            "Faster deliveries from the new location in that trial would target the predicted benefit."
+          ],
+          "answer": "The same-period pilot shows equivalent orders are delivered faster from the proposed location.",
+          "trap": "A shorter map distance does not address traffic or loading.",
+          "hint": "Try to change depot location while holding the important delivery conditions fixed."
+        }
+      ]
+    },
+    "th": {
+      "skills": [
+        "ย่อเหตุผลเป็น หลักฐาน → ข้อสรุป ก่อนหาสิ่งที่เสริมหรือบั่นทอน",
+        "ทดสอบข้ออ้างเหตุและผลด้วยความเป็นไปได้ที่เหตุผลย้อนทิศ วิธีวัดเปลี่ยน หรือมีสาเหตุอื่น",
+        "เปรียบเทียบผลลัพธ์โดยควบคุมเงื่อนไขอื่นที่เกี่ยวข้องให้เหมือนกัน",
+        "สำหรับโจทย์ประเมินเหตุผล ให้ตั้งคำถามที่คำตอบสองด้านจะส่งผลต่อข้อสรุปในทิศทางตรงกันข้าม",
+        "เมื่อโจทย์ให้แก้ความขัดแย้ง ให้คงข้อเท็จจริงทั้งสองไว้และหากลไกที่ทำให้เกิดพร้อมกันได้"
+      ],
+      "worked": [
+        {
+          "prompt": "คลินิกเริ่มส่งข้อความเตือนในเดือนเมษายน อัตราไม่มาตามนัดลดจาก 18% ในเดือนมีนาคมเป็น 11% ในเดือนเมษายน ผู้อำนวยการยกผลให้ข้อความเตือน จงประเมินการเปรียบเทียบและเสนอวิธีทดสอบที่ดีกว่า",
+          "steps": [
+            "อัตราลดลง 7 จุดเปอร์เซ็นต์ แต่ยังไม่รู้ว่าเกิดจากข้อความเตือนหรือไม่",
+            "ตรวจสิ่งที่เปลี่ยนพร้อมกัน เช่น สัดส่วนนัดแต่ละประเภท หรือนิยามการไม่มาตามนัด",
+            "สุ่มแบ่งนัดเดือนเมษายนที่เปรียบเทียบกันได้เป็นกลุ่มส่งและไม่ส่งข้อความ แล้วเทียบอัตราด้วยนิยามเดียวกัน"
+          ],
+          "answer": "การเปรียบเทียบแบบสุ่มในช่วงเดียวกันให้หลักฐานเรื่องผลของข้อความเตือนที่ดีกว่า",
+          "trap": "เพิ่มจำนวนตัวอย่างก่อนและหลังอย่างเดียวไม่ตัดผลของฤดูกาล"
+        },
+        {
+          "prompt": "คลังสินค้าต้องการเพิ่มจุดแพ็กแห่งที่สอง เพราะเชื่อว่าการรอแพ็กทำให้พลาดรอบส่งเป็นส่วนใหญ่ คำถามใดช่วยประเมินแผนมากกว่า: ‘จุดแพ็กที่สองจะลดเวลารอแพ็กในชั่วโมงสุดท้ายก่อนส่งหรือไม่’ หรือ ‘จุดแพ็กใหม่จะเป็นสีอะไร’",
+          "steps": [
+            "ระบุผลที่คาด: พลาดรอบส่งน้อยลง",
+            "ถ้าจุดใหม่ลดเวลารอในชั่วโมงสุดท้ายก่อนส่ง แผนก็มีเหตุผลรองรับมากขึ้น ถ้าลดไม่ได้ เหตุผลของแผนก็อ่อนลง",
+            "ในเหตุผลที่โจทย์ให้มา สีของจุดแพ็กไม่เกี่ยวกับปริมาณงานที่รองรับได้"
+          ],
+          "answer": "ถามว่าจุดแพ็กที่สองลดเวลารอในชั่วโมงสุดท้ายได้หรือไม่",
+          "trap": "รู้ว่ามีการรอแพ็กยังไม่พอ ต้องดูว่าแผนแก้จุดคอขวดได้ในเวลาที่มีผลหรือไม่"
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "โรงเรียนเปลี่ยนจากใบงานกระดาษเป็นแท็บเล็ต นักเรียนทำงานเสร็จเร็วขึ้น ข้อมูลใดบั่นทอนข้ออ้างว่าแท็บเล็ตเป็นสาเหตุ: ความยาวใบงานลดลงครึ่งหนึ่ง หรือแท็บเล็ตทุกเครื่องมีเคสกันกระแทก",
+          "steps": [
+            "ผลที่วัดคือเวลาทำงาน",
+            "งานที่สั้นลงสามารถลดเวลาที่ใช้ได้โดยไม่เกี่ยวกับแท็บเล็ต"
+          ],
+          "answer": "ความยาวใบงานลดลงครึ่งหนึ่ง",
+          "trap": "ข้อมูลเกี่ยวกับแท็บเล็ตอาจไม่ได้เกี่ยวกับความสัมพันธ์เชิงเหตุและผล",
+          "hint": "ตัวเลือกไหนให้สาเหตุอีกอย่างที่ทำให้นักเรียนทำเสร็จเร็วขึ้นได้?"
+        },
+        {
+          "prompt": "พิพิธภัณฑ์ขยายเวลาเปิด แต่เดือนนั้นมีผู้เข้าชมน้อยลงและเวลาเฉลี่ยต่อการเข้าชมนานขึ้น เสนอคำอธิบายที่ทำให้ทั้งสามข้อเกิดขึ้นพร้อมกันได้",
+          "steps": [
+            "แยกจำนวนครั้งที่เข้าชมออกจากระยะเวลาต่อครั้ง",
+            "สมมติว่านิทรรศการชั่วคราวปิดจึงมีคนมาน้อยลง แต่เวลาเปิดที่ยาวขึ้นทำให้ผู้ที่ยังมาชมใช้เวลาได้มากขึ้น"
+          ],
+          "answer": "ความต้องการเข้าชมลดลงได้พร้อมกับเวลาชมต่อคนที่สูงขึ้น",
+          "trap": "อย่าอ้างว่าคนมาน้อยลงเพราะลดเวลาเปิด ซึ่งขัดกับข้อเท็จจริง",
+          "hint": "จำนวนครั้งที่เข้าชมกับเวลาต่อครั้งมีตัวหารต่างกัน ลองคิดเหตุการณ์ภายนอกที่ทำให้จำนวนครั้งเปลี่ยนได้"
+        },
+        {
+          "prompt": "บริษัทขนส่งเสนอให้ย้ายศูนย์กระจายสินค้าแห่งหนึ่งใกล้ลูกค้าเพื่อลดเวลาส่งเฉลี่ย การเปรียบเทียบคู่แบบใดช่วยสนับสนุนข้อเสนอนี้มากที่สุด",
+          "steps": [
+            "เป้าหมายคือเวลาส่งทั้งหมด ไม่ใช่ระยะทางอย่างเดียว",
+            "เปรียบเทียบคำสั่งซื้อที่คล้ายกันจากทั้งสองศูนย์ในเวลาเดียวกัน โดยใช้กติกาจัดส่งและกำลังคนเหมือนกัน",
+            "ผลทดสอบที่ส่งเร็วกว่าจากที่ตั้งใหม่จะสนับสนุนประโยชน์ที่คาดไว้โดยตรง"
+          ],
+          "answer": "ผลทดลองช่วงเดียวกันชี้ว่า คำสั่งซื้อที่เทียบกันได้ส่งถึงเร็วขึ้นเมื่อออกจากที่ตั้งใหม่",
+          "trap": "ระยะทางบนแผนที่สั้นลงยังไม่บอกเรื่องรถติดหรือเวลาโหลดสินค้า",
+          "hint": "ลองเปลี่ยนตำแหน่งคลังโดยคงเงื่อนไขการส่งที่สำคัญอื่น ๆ ให้เหมือนกัน"
+        }
+      ]
+    }
+  },
+  "vr-rc-mechanics": {
+    "en": {
+      "skills": [
+        "Map each paragraph by its job: background, competing view, evidence, qualification, or conclusion.",
+        "Build a main idea from the topic and the author's purpose, not from an isolated detail.",
+        "Return to the relevant sentence for a detail question, including nearby qualifiers.",
+        "For inference, choose the statement most strongly supported, not merely compatible.",
+        "Track whose view is being reported and whether the author endorses it."
+      ],
+      "worked": [
+        {
+          "prompt": "Passage: City planners once assumed that shaded bus stops attract more riders. A trial found that shade improved reported comfort, but ridership rose only on routes that also gained more frequent service. The researchers recommend treating shade as an accessibility improvement rather than assuming it will increase ridership on its own.\nWhat is the main purpose?",
+          "steps": [
+            "The first sentence introduces the assumption; the trial supplies a more nuanced result.",
+            "The final sentence preserves one benefit but limits what can be inferred about ridership.",
+            "A good answer includes both the comfort benefit and the caution about ridership."
+          ],
+          "answer": "To distinguish a documented comfort benefit from an unproven ridership effect of shade alone.",
+          "trap": "The passage does not argue that shade cannot possibly increase ridership."
+        },
+        {
+          "prompt": "Passage: Some observers attribute the decline of a lake’s fish population to rising water temperatures. A field team found instead that the decline began before the lake warmed, and that fish numbers fell most sharply near a newly altered shoreline. The team notes that a shoreline link remains provisional because historical fishing catches were not recorded there.\nWhy does the final sentence follow the team’s findings?",
+          "steps": [
+            "Map the arc: proposed temperature cause → observations that favor another possibility → limitation.",
+            "‘Remains provisional’ shows the team sees support but not proof.",
+            "The missing catches identify a competing factor the team cannot yet assess."
+          ],
+          "answer": "It qualifies the evidence for a shoreline explanation by pointing to a gap that keeps the inference provisional.",
+          "trap": "Do not say it disproves the shoreline explanation or proves the original temperature explanation."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Passage: A seed bank tests germination every five years. Seeds that fail a test are replaced with newly collected samples when possible. Some seeds of rare species are retained even after failure because no replacement source is known.\nWhat can be inferred about an item kept after a failed test?",
+          "steps": [
+            "The passage explicitly describes a reason some failures stay in the collection.",
+            "Retention can reflect lack of an alternative, not a successful test."
+          ],
+          "answer": "A stored sample need not have passed its latest germination test.",
+          "trap": "Do not infer all rare samples failed, or that failed seeds can never germinate.",
+          "hint": "Reread the explicit exception in the last sentence; do not assume every item is treated identically."
+        },
+        {
+          "prompt": "Passage: Community archives often provide digital catalogs so researchers can find materials remotely. One coastal archive lists only box titles online, since many letters have not been reviewed for personal information. Researchers can request a supervised visit to consult eligible items.\nWhy does the author mention letters not yet reviewed?",
+          "steps": [
+            "Locate the reason introduced by ‘since’.",
+            "It explains a restriction on what the online catalog provides.",
+            "It is not evidence about the quality of the collection."
+          ],
+          "answer": "To explain why the archive lists only box titles online.",
+          "trap": "The passage does not say the archive has prohibited all in-person access.",
+          "hint": "Track what is visible online separately from what an in-person visitor may see."
+        },
+        {
+          "prompt": "Passage: Some manufacturers market refillable bottles as a way to reduce material waste. In one study, reusable bottles used less material per drink only after at least six refills. The authors do not reject refill programs; they argue that collecting data on how often bottles actually return is necessary for assessing their environmental value.\nWhich best captures the authors’ attitude toward refill programs?",
+          "steps": [
+            "The authors do not reject refill programs.",
+            "They condition the claimed benefit on actual use frequency.",
+            "The tone is conditional and evidence-seeking, not promotional or dismissive."
+          ],
+          "answer": "Open to the potential benefit, but insist on evidence of actual reuse.",
+          "trap": "Do not attribute the manufacturers’ unqualified marketing claim to the authors.",
+          "hint": "Look for the qualifier and distinguish the study result from a blanket rejection of refill programs."
+        }
+      ]
+    },
+    "th": {
+      "skills": [
+        "ทำแผนที่หน้าที่ของแต่ละย่อหน้า: ปูพื้น เสนอมุมมองอื่น ให้หลักฐาน จำกัดข้อสรุป หรือสรุป",
+        "หาใจความหลักจากเรื่องที่กล่าวถึงและจุดประสงค์ของผู้เขียน ไม่ใช่จากรายละเอียดเพียงจุดเดียว",
+        "กลับไปอ่านประโยคที่เกี่ยวข้องกับคำถามรายละเอียด และดูคำจำกัดขอบเขตใกล้เคียงด้วย",
+        "สำหรับการอนุมาน เลือกข้อความที่หลักฐานรองรับมากที่สุด ไม่ใช่แค่ข้อความที่อาจเป็นไปได้",
+        "ตามให้ทันว่าเป็นความเห็นของใคร และผู้เขียนเห็นด้วยกับความเห็นนั้นหรือไม่"
+      ],
+      "worked": [
+        {
+          "prompt": "บทอ่าน: นักวางผังเมืองเคยเชื่อว่าป้ายรถเมล์ที่มีร่มเงาดึงดูดผู้โดยสารได้มากขึ้น การทดลองพบว่าร่มเงาทำให้ผู้ใช้รายงานว่าสบายขึ้น แต่จำนวนผู้โดยสารเพิ่มเฉพาะเส้นทางที่เพิ่มความถี่รถด้วย นักวิจัยแนะนำให้มองร่มเงาเป็นการปรับปรุงการเข้าถึง มากกว่าคิดว่าร่มเงาอย่างเดียวจะเพิ่มผู้โดยสาร\nจุดประสงค์หลักคืออะไร",
+          "steps": [
+            "ประโยคแรกเสนอความเชื่อเดิม ส่วนผลทดลองทำให้เห็นรายละเอียดที่ซับซ้อนกว่า",
+            "ประโยคสุดท้ายยอมรับประโยชน์ด้านหนึ่ง แต่จำกัดข้อสรุปเรื่องจำนวนผู้โดยสาร",
+            "คำตอบที่ดีต้องครอบคลุมทั้งประโยชน์ด้านความสบายและข้อควรระวังด้านจำนวนผู้โดยสาร"
+          ],
+          "answer": "แยกประโยชน์ด้านความสบายที่พบจากผลต่อจำนวนผู้โดยสารของร่มเงาอย่างเดียวที่ยังไม่ยืนยัน",
+          "trap": "บทอ่านไม่ได้สรุปว่าร่มเงาไม่มีทางเพิ่มจำนวนผู้โดยสาร"
+        },
+        {
+          "prompt": "บทอ่าน: ผู้สังเกตการณ์บางคนอธิบายว่าประชากรปลาในทะเลสาบลดลงเพราะอุณหภูมิน้ำสูงขึ้น แต่ทีมภาคสนามพบว่าปลาเริ่มลดก่อนน้ำอุ่นขึ้น และลดลงมากที่สุดใกล้แนวชายฝั่งที่เพิ่งถูกปรับเปลี่ยน ทีมระบุว่าความเชื่อมโยงกับแนวชายฝั่งยังเป็นข้อสรุปเบื้องต้น เพราะบริเวณนั้นไม่มีบันทึกปริมาณปลาที่จับในอดีต\nเหตุใดประโยคสุดท้ายจึงตามหลังผลสำรวจของทีม",
+          "steps": [
+            "ดูโครงบทอ่าน: สาเหตุที่เสนอเดิม → ข้อสังเกตที่สนับสนุนอีกความเป็นไปได้ → ข้อจำกัด",
+            "คำว่า ‘ข้อสรุปเบื้องต้น’ สะท้อนว่ามีหลักฐานสนับสนุนแต่ยังไม่พิสูจน์",
+            "การไม่มีบันทึกปลาที่จับทำให้ทีมยังประเมินปัจจัยอื่นนี้ไม่ได้"
+          ],
+          "answer": "จำกัดน้ำหนักของหลักฐานเรื่องแนวชายฝั่ง โดยชี้ว่าข้อมูลที่ขาดทำให้ยังสรุปได้เพียงเบื้องต้น",
+          "trap": "อย่าสรุปว่าประโยคนี้หักล้างสมมติฐานแนวชายฝั่งหรือพิสูจน์สมมติฐานอุณหภูมิ"
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "บทอ่าน: ธนาคารเมล็ดพันธุ์ทดสอบการงอกทุกห้าปี หากเมล็ดไม่ผ่านการทดสอบ จะเปลี่ยนเป็นตัวอย่างใหม่เมื่อทำได้ เมล็ดของชนิดพันธุ์หายากบางตัวอย่างยังถูกเก็บไว้แม้ทดสอบไม่ผ่าน เพราะไม่ทราบแหล่งทดแทน\nอนุมานอะไรได้เกี่ยวกับตัวอย่างที่ยังเก็บไว้หลังทดสอบไม่ผ่าน",
+          "steps": [
+            "บทอ่านระบุเหตุผลที่บางตัวอย่างซึ่งทดสอบไม่ผ่านยังคงถูกเก็บไว้",
+            "การยังเก็บไว้อาจสะท้อนว่าไม่มีตัวทดแทน ไม่ใช่ว่าผ่านการทดสอบ"
+          ],
+          "answer": "การที่ตัวอย่างยังถูกเก็บไว้ไม่จำเป็นต้องหมายความว่าผ่านการทดสอบการงอกครั้งล่าสุด",
+          "trap": "อย่าสรุปว่าเมล็ดหายากไม่ผ่านทั้งหมด หรือเมล็ดที่ไม่ผ่านไม่มีทางงอกได้อีก",
+          "hint": "อ่านข้อยกเว้นในประโยคสุดท้ายอีกครั้ง อย่าเหมาว่าเมล็ดทุกตัวอย่างได้รับการจัดการเหมือนกัน"
+        },
+        {
+          "prompt": "บทอ่าน: หอจดหมายเหตุชุมชนมักมีบัญชีรายการดิจิทัลเพื่อให้นักวิจัยค้นจากระยะไกล หอจดหมายเหตุริมชายฝั่งแห่งหนึ่งลงเฉพาะชื่อกล่องทางออนไลน์ เพราะจดหมายจำนวนมากยังไม่ได้ตรวจหาข้อมูลส่วนบุคคล นักวิจัยสามารถขอนัดเข้าไปดูเอกสารที่อนุญาตภายใต้การดูแลได้\nผู้เขียนกล่าวถึงจดหมายที่ยังไม่ผ่านการตรวจเพื่ออะไร",
+          "steps": [
+            "หาส่วนเหตุผลที่ตามหลังคำว่า ‘เพราะ’",
+            "ส่วนนั้นอธิบายว่าทำไมรายการออนไลน์จึงแสดงข้อมูลแบบจำกัด",
+            "ไม่ได้ใช้เป็นหลักฐานเรื่องคุณภาพของเอกสารสะสม"
+          ],
+          "answer": "เพื่ออธิบายว่าทำไมหอจดหมายเหตุจึงลงเฉพาะชื่อกล่องทางออนไลน์",
+          "trap": "บทอ่านไม่ได้บอกว่าห้ามเข้าดูเอกสารด้วยตนเองทั้งหมด",
+          "hint": "แยกสิ่งที่เห็นได้ทางออนไลน์ออกจากสิ่งที่ผู้เข้าชมตัวจริงอาจเข้าถึงได้"
+        },
+        {
+          "prompt": "บทอ่าน: ผู้ผลิตบางรายทำตลาดขวดเติมซ้ำว่าเป็นวิธีลดขยะวัสดุ งานศึกษาหนึ่งพบว่าขวดใช้ซ้ำใช้วัสดุต่อเครื่องดื่มน้อยลงก็ต่อเมื่อเติมซ้ำอย่างน้อยหกครั้ง ผู้วิจัยไม่ได้ปฏิเสธโครงการเติมซ้ำ แต่เสนอว่าต้องเก็บข้อมูลว่าขวดถูกส่งกลับมาใช้จริงบ่อยเพียงใด จึงจะประเมินประโยชน์ต่อสิ่งแวดล้อมได้\nข้อใดสะท้อนท่าทีของผู้วิจัยต่อโครงการเติมซ้ำดีที่สุด",
+          "steps": [
+            "ผู้วิจัยไม่ได้ปฏิเสธโครงการเติมซ้ำ",
+            "ผู้วิจัยผูกประโยชน์ที่อ้างกับความถี่ในการใช้จริง",
+            "ท่าทีมีเงื่อนไขและต้องการหลักฐาน ไม่ใช่เชียร์หรือปฏิเสธทั้งหมด"
+          ],
+          "answer": "ยอมรับว่ามีโอกาสเกิดประโยชน์ แต่ต้องการหลักฐานการใช้ซ้ำจริง",
+          "trap": "อย่ายกคำกล่าวทางการตลาดของผู้ผลิตมาเป็นมุมมองของผู้วิจัย",
+          "hint": "สังเกตเงื่อนไขประกอบ แล้วแยกผลการศึกษาออกจากการปฏิเสธโครงการแบบเหมารวม"
+        }
+      ]
+    }
+  },
+  "di-data-sufficiency": {
+    "en": {
+      "skills": [
+        "Write the exact target: a unique number, or a guaranteed yes/no.",
+        "Carry constraints from the stem (integer, positive, inclusive, distinct) into each test.",
+        "Test statement (1) without (2), then reset and test (2) without (1).",
+        "Prove insufficiency with two valid cases producing different answers; a definite ‘no’ is sufficient.",
+        "Combine the statements only if neither is sufficient alone. A: only (1); B: only (2); C: together only; D: each alone; E: not even together."
+      ],
+      "worked": [
+        {
+          "prompt": "Is positive integer n divisible by 6? (1) n is odd. (2) n leaves a remainder of 2 when divided by 3.",
+          "steps": [
+            "A multiple of 6 is divisible by both 2 and 3.",
+            "(1) alone rules out divisibility by 2: definite no.",
+            "(2) alone rules out divisibility by 3: definite no."
+          ],
+          "answer": "D. Each statement alone is sufficient; both independently force ‘no’.",
+          "trap": "You do not need to know n or obtain ‘yes’ to have enough information."
+        },
+        {
+          "prompt": "For positive integer p, is p a multiple of 12? (1) p is a multiple of 8. (2) p is a multiple of 9.",
+          "steps": [
+            "(1): Both 8 and 24 are allowed, but only 24 is a multiple of 12.",
+            "(2): Both 9 and 36 are allowed, but only 36 is a multiple of 12.",
+            "Together p is a multiple of lcm(8,9)=72. Every multiple of 72 is divisible by 12, so the combined answer is always yes."
+          ],
+          "answer": "C. The two statements together are sufficient; neither alone is sufficient.",
+          "trap": "The two statements do not fix p at 72. They fix the yes/no answer; p can be 72, 144, 216, and so on."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "For real numbers x and y, what is x? (1) x+y=12. (2) x−y=4.",
+          "steps": [
+            "(1) accepts both (x,y)=(7,5) and (9,3).",
+            "(2) accepts (5,1) and (9,5), so it is also insufficient alone.",
+            "Together add equations: 2x=16, so x=8 and y=4."
+          ],
+          "answer": "C. Together sufficient, neither alone.",
+          "trap": "Do not carry y from one statement's example into the other test.",
+          "hint": "Try two possible values of x under each statement alone before using both together."
+        },
+        {
+          "prompt": "For positive integers a and b, is a>b? (1) a/b>1. (2) a+b=9.",
+          "steps": [
+            "(1) Multiply by positive b to get a>b, so yes.",
+            "(2) both (5,4) and (4,5) work, yielding opposite answers."
+          ],
+          "answer": "A. Statement (1) alone is sufficient; statement (2) alone is not.",
+          "trap": "The direction of the inequality is preserved because b is explicitly positive.",
+          "hint": "The question asks for one consistent yes or no, not the exact values of a and b."
+        },
+        {
+          "prompt": "For integer n, what is n? (1) n is even. (2) 2<n<9.",
+          "steps": [
+            "Even integers alone do not give a unique value.",
+            "The interval alone allows the integers 3 through 8.",
+            "The overlap is {4,6,8}, still more than one value."
+          ],
+          "answer": "E. Even together, the statements are not sufficient.",
+          "trap": "A shorter candidate list is not the same as a unique answer.",
+          "hint": "List the possible integers allowed by both statements and check whether more than one remains."
+        },
+        {
+          "prompt": "If x is an integer, what is |x|? (1) x<0. (2) x²=25.",
+          "steps": [
+            "(1) x=−2 and x=−4 are both allowed, with different absolute values.",
+            "(2) x=5 or x=−5. Both give |x|=5."
+          ],
+          "answer": "B. Statement (2) alone determines |x|.",
+          "trap": "The target is |x|, not x. Two values of x can give one target value.",
+          "hint": "Focus on the requested absolute value, not on recovering the sign of x."
+        }
+      ]
+    },
+    "th": {
+      "skills": [
+        "เขียนสิ่งที่ต้องตัดสินให้ชัด: ค่าตัวเลขเดียว หรือคำตอบใช่/ไม่ใช่ที่แน่นอน",
+        "ใช้เงื่อนไขจากโจทย์หลักในทุกการทดสอบ เช่น จำนวนเต็ม เป็นบวก รวมปลายช่วง หรือค่าต่างกัน",
+        "ทดสอบข้อความ (1) โดยไม่ใช้ (2) จากนั้นเริ่มใหม่และทดสอบ (2) โดยไม่ใช้ (1)",
+        "พิสูจน์ว่าไม่พอด้วยสองกรณีที่ตรงเงื่อนไขแต่ให้คำตอบต่างกัน คำตอบ ‘ไม่ใช่’ ที่แน่นอนถือว่าพอ",
+        "รวมสองข้อความเมื่อแต่ละข้อเดี่ยว ๆ ไม่พอเท่านั้น A: พอเฉพาะ (1); B: พอเฉพาะ (2); C: พอเมื่อรวมกันเท่านั้น; D: พอทั้งสองข้อเมื่อพิจารณาแยกกัน; E: รวมกันแล้วยังไม่พอ"
+      ],
+      "worked": [
+        {
+          "prompt": "จำนวนเต็มบวก n หารด้วย 6 ลงตัวหรือไม่ (1) n เป็นจำนวนคี่ (2) n หารด้วย 3 เหลือเศษ 2",
+          "steps": [
+            "จำนวนที่หาร 6 ลงตัวต้องหาร 2 และ 3 ลงตัว",
+            "(1) เพียงข้อเดียวตัดการหาร 2 ลงตัวออก จึงยืนยันคำตอบว่า ‘ไม่’ ได้",
+            "(2) เพียงข้อเดียวตัดการหาร 3 ลงตัวออก จึงยืนยันคำตอบว่า ‘ไม่’ ได้"
+          ],
+          "answer": "D. แต่ละข้อความเพียงข้อเดียวก็พอ เพราะต่างยืนยันคำตอบว่า ‘ไม่’",
+          "trap": "ไม่จำเป็นต้องรู้ค่า n หรือได้คำตอบว่า ‘ใช่’ ข้อมูลจึงจะเพียงพอ"
+        },
+        {
+          "prompt": "สำหรับจำนวนเต็มบวก p จริงหรือไม่ที่ p เป็นพหุคูณของ 12 (1) p เป็นพหุคูณของ 8 (2) p เป็นพหุคูณของ 9",
+          "steps": [
+            "(1): ทั้ง 8 และ 24 เป็นไปได้ แต่มีเพียง 24 ที่เป็นพหุคูณของ 12",
+            "(2): ทั้ง 9 และ 36 เป็นไปได้ แต่มีเพียง 36 ที่เป็นพหุคูณของ 12",
+            "ใช้ทั้งสองข้อ p ต้องเป็นพหุคูณของ ค.ร.น.(8,9)=72 พหุคูณของ 72 ทุกค่าหาร 12 ลงตัว จึงตอบว่าใช่ได้แน่นอน"
+          ],
+          "answer": "C. ใช้ทั้งสองข้อแล้วเพียงพอ แต่แต่ละข้อเดี่ยว ๆ ไม่พอ",
+          "trap": "สองข้อไม่ได้ระบุว่า p ต้องเท่ากับ 72 แต่ช่วยตอบใช่/ไม่ใช่ได้แน่นอน โดย p เป็น 72, 144, 216 ฯลฯ ได้"
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "สำหรับจำนวนจริง x และ y จงหาค่า x (1) x+y=12 (2) x−y=4",
+          "steps": [
+            "(1) ใช้ได้ทั้ง (x,y)=(7,5) และ (9,3)",
+            "(2) ใช้ได้ทั้ง (5,1) และ (9,5) ข้อเดียวจึงยังไม่พอ",
+            "รวมสองสมการ: 2x=16 จึงได้ x=8 และ y=4"
+          ],
+          "answer": "C. เพียงพอเมื่อใช้ร่วมกัน แต่ละข้อเดี่ยว ๆ ไม่พอ",
+          "trap": "อย่านำค่า y ที่เลือกเป็นตัวอย่างในข้อหนึ่งไปใช้ทดสอบอีกข้อหนึ่ง",
+          "hint": "ลองหาค่า x ที่ต่างกันภายใต้แต่ละข้อความแยกกัน ก่อนนำมาพิจารณาร่วมกัน"
+        },
+        {
+          "prompt": "สำหรับจำนวนเต็มบวก a และ b จริงหรือไม่ที่ a>b (1) a/b>1 (2) a+b=9",
+          "steps": [
+            "(1) คูณด้วย b ซึ่งเป็นบวก ได้ a>b จึงตอบว่าใช่",
+            "(2) ทั้ง (5,4) และ (4,5) เป็นไปได้ แต่ให้คำตอบตรงกันข้าม"
+          ],
+          "answer": "A. ข้อ (1) เพียงข้อเดียวพอ แต่ข้อ (2) เพียงข้อเดียวไม่พอ",
+          "trap": "เครื่องหมายอสมการไม่กลับทิศเพราะโจทย์กำหนดว่า b เป็นบวก",
+          "hint": "โจทย์ต้องการคำตอบใช่หรือไม่ใช่ที่แน่นอน ไม่ได้ถามค่า a และ b"
+        },
+        {
+          "prompt": "สำหรับจำนวนเต็ม n จงหาค่า n (1) n เป็นจำนวนคู่ (2) 2<n<9",
+          "steps": [
+            "การเป็นจำนวนคู่อย่างเดียวไม่ได้ระบุค่าเดียว",
+            "ช่วงนี้อย่างเดียวอนุญาตจำนวนเต็มตั้งแต่ 3 ถึง 8",
+            "เมื่อนำมารวมกันเหลือ {4,6,8} ซึ่งยังมากกว่าหนึ่งค่า"
+          ],
+          "answer": "E. รวมสองข้อแล้วยังไม่เพียงพอ",
+          "trap": "การเหลือตัวเลือกน้อยลงไม่เท่ากับระบุคำตอบได้เพียงค่าเดียว",
+          "hint": "แจกแจงจำนวนเต็มที่ตรงทั้งสองเงื่อนไข แล้วดูว่าเหลือมากกว่าหนึ่งค่าหรือไม่"
+        },
+        {
+          "prompt": "ถ้า x เป็นจำนวนเต็ม จงหา |x| (1) x<0 (2) x²=25",
+          "steps": [
+            "(1) x=−2 และ x=−4 ต่างเป็นไปได้ แต่ค่าสัมบูรณ์ต่างกัน",
+            "(2) x=5 หรือ x=−5 ทั้งสองกรณีให้ |x|=5"
+          ],
+          "answer": "B. ข้อ (2) เพียงข้อเดียวระบุ |x| ได้",
+          "trap": "โจทย์ถาม |x| ไม่ใช่ x ค่า x สองค่าอาจให้ค่าที่โจทย์ถามเพียงค่าเดียว",
+          "hint": "มุ่งหาค่าสัมบูรณ์ตามที่โจทย์ถาม ไม่จำเป็นต้องหาเครื่องหมายของ x"
+        }
+      ]
+    }
+  },
+  "di-msr-ta-gi-tpa": {
+    "en": {
+      "skills": [
+        "Multi-Source Reasoning: Label what each tab supplies (definition, value, or rule). Join sources by a shared key and time window.",
+        "Table Analysis: Filter to eligible rows before ranking, then test each statement separately. Watch ‘at least’ and strict inequalities.",
+        "Graphics Interpretation: Read axis units and denominator first. Distinguish percentage points from relative percent change.",
+        "Two-Part Analysis: Name the two targets and verify both answers meet the same constraints; do not optimize each in isolation.",
+        "Write your result in the requested unit, use the calculator only after setup, and reserve rounding for the final step."
+      ],
+      "worked": [
+        {
+          "prompt": "Multi-Source Reasoning. Dispatch log: Park sent 80 parcels and Lake sent 60. Returns log: Park had 12 returns in total; 3 were customer cancellations. Lake had 8 returns; 2 were customer cancellations. Policy: the handling-error rate includes non-cancellation returns only, divided by parcels sent. Which depot had the higher rate?",
+          "steps": [
+            "Get denominators from dispatch. Get the included returns from the returns log and policy.",
+            "Park: (12−3)/80 = 9/80 = 11.25%. Lake: (8−2)/60 = 6/60 = 10%.",
+            "Compare like with like: 11.25% exceeds 10%."
+          ],
+          "answer": "Park, by 1.25 percentage points.",
+          "trap": "Total returns and error rates use different numerators; the policy tab matters."
+        },
+        {
+          "prompt": "Two-Part Analysis. An event sells 30 tickets in total. Standard tickets cost ฿120, and premium tickets ฿180. Combined sales are ฿4,800. Determine both ticket counts.",
+          "steps": [
+            "If all 30 were standard, sales would be 30×120 = ฿3,600.",
+            "Each premium ticket adds ฿60 relative to standard. The extra ฿1,200 requires 1,200/60=20 premium tickets.",
+            "Standard is 30−20=10. Check: 10×120+20×180=4,800."
+          ],
+          "answer": "Standard: 10; premium: 20.",
+          "trap": "Confirm both total count and total revenue instead of verifying only one column."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Table Analysis. A branch qualifies if it has at least 100 orders and refunds on less than 5% of orders. Determine independently whether each statement is true: (i) North qualifies. (ii) South qualifies. (iii) West qualifies.",
+          "steps": [
+            "North: 4/100=4%, and 100 meets the inclusive threshold.",
+            "South: 6/120=5%, which fails the strict refund threshold.",
+            "West: 2/90 is below 5%, but 90 fails the order threshold."
+          ],
+          "answer": "(i) True; (ii) False; (iii) False.",
+          "trap": "‘Less than 5%’ excludes exactly 5%; ‘at least 100’ includes exactly 100.",
+          "data": {
+            "headers": [
+              "Branch",
+              "Orders",
+              "Refunded orders"
+            ],
+            "rows": [
+              [
+                "North",
+                "100",
+                "4"
+              ],
+              [
+                "South",
+                "120",
+                "6"
+              ],
+              [
+                "West",
+                "90",
+                "2"
+              ]
+            ]
+          },
+          "hint": "Test both criteria for each branch and pay attention to the strict cutoff."
+        },
+        {
+          "prompt": "Graphics Interpretation. A line plot has weeks on the horizontal axis and the percentage of signups who finished onboarding on the vertical axis. The plotted points are Week 1: 40%; Week 2: 50%; Week 3: 48%. From Week 1 to Week 2, give the percentage-point change and relative percent increase.",
+          "steps": [
+            "Read the first two points: 40% and 50%.",
+            "Subtract values on the percentage axis: 50−40=10 percentage points.",
+            "For relative growth, divide the difference by the starting level: (50−40)/40=25%."
+          ],
+          "answer": "+10 percentage points; +25% relative.",
+          "trap": "The number of finishers cannot be inferred without signup counts.",
+          "hint": "One measure is subtraction; the other divides that difference by the Week 1 value.",
+          "plot": {
+            "title": "Weekly onboarding completion rate",
+            "labels": [
+              "Week 1",
+              "Week 2",
+              "Week 3"
+            ],
+            "values": [
+              40,
+              50,
+              48
+            ],
+            "unit": "%"
+          }
+        },
+        {
+          "prompt": "Two-Part Analysis. Fill exactly 42 seats using exactly 9 tables. Each small table seats 4; each large table seats 6. Select the number of small tables and the number of large tables.",
+          "steps": [
+            "Nine small tables give 36 seats.",
+            "Each switch to a large table adds 2 seats. To gain 6 seats, switch 3 tables.",
+            "Six small and three large give 9 tables and 24+18=42 seats."
+          ],
+          "answer": "Small: 6; large: 3.",
+          "trap": "Four small and four large give 40 seats and only eight tables, failing both conditions.",
+          "hint": "Use one constraint to count tables and a second to count seats."
+        },
+        {
+          "prompt": "Multi-Source Reasoning. Catalog tab: item M is rated for outdoor use; N is indoor-only. Stock tab: M has 14 available; N has 26. Purchasing tab: a project requires 16 outdoor units from one item code. Can either item meet the request without substitution?",
+          "steps": [
+            "Filter by outdoor eligibility using the catalog; only M remains.",
+            "Compare its stock with the project minimum: 14<16.",
+            "N's larger stock cannot repair its failed eligibility."
+          ],
+          "answer": "No. M is eligible but short by two units; N is ineligible.",
+          "trap": "Do not combine inventory across item codes when the rules require one code.",
+          "hint": "Look for one item that satisfies the catalog, stock and purchasing tabs at the same time."
+        },
+        {
+          "prompt": "Table Analysis. After filtering to six eligible routes, the sorted transit times (minutes) are 20, 24, 28, 40, 52, 60. Is the statement true: “One eligible route has the median transit time”? Give the median as well.",
+          "hint": "How many positions sit at the center of an even-sized list?",
+          "steps": [
+            "The filter leaves six values, so the middle positions are third and fourth.",
+            "The median is (28 + 40) ÷ 2 = 34 minutes.",
+            "Check the original route values: none is 34."
+          ],
+          "answer": "False; the median is 34 minutes.",
+          "trap": "Picking either the third or fourth route treats an even-sized list as if it had a single middle position."
+        }
+      ]
+    },
+    "th": {
+      "skills": [
+        "Multi-Source Reasoning: ระบุว่าแต่ละแท็บให้คำนิยาม ตัวเลข หรือกฎ แล้วเชื่อมข้อมูลด้วยคีย์และช่วงเวลาเดียวกัน",
+        "Table Analysis: กรองแถวตามเงื่อนไขก่อนจัดอันดับ แล้วตรวจทีละข้อความ ระวัง ‘อย่างน้อย’ กับเครื่องหมายมากกว่าหรือน้อยกว่าแบบไม่รวมค่าเท่ากัน",
+        "Graphics Interpretation: อ่านหน่วยบนแกนและฐานที่ใช้คิดก่อน แยกจุดเปอร์เซ็นต์ออกจากเปอร์เซ็นต์การเปลี่ยนแปลง",
+        "Two-Part Analysis: ระบุสิ่งที่ต้องตอบสองส่วน แล้วตรวจว่าทั้งคู่ตรงเงื่อนไขเดียวกัน อย่าหาค่าที่ดีที่สุดแยกกันโดยไม่ตรวจทั้งคู่",
+        "ตอบด้วยหน่วยที่โจทย์ต้องการ ใช้เครื่องคิดเลขหลังตั้งวิธีคำนวณ และปัดเศษในขั้นสุดท้าย"
+      ],
+      "worked": [
+        {
+          "prompt": "Multi-Source Reasoning: บันทึกจัดส่ง: สาขา Park ส่ง 80 พัสดุ และ Lake ส่ง 60 พัสดุ บันทึกส่งคืน: Park คืน 12 พัสดุ ในนี้ลูกค้ายกเลิก 3 พัสดุ; Lake คืน 8 พัสดุ ในนี้ลูกค้ายกเลิก 2 พัสดุ กติกา: อัตราข้อผิดพลาดใช้จำนวนส่งคืนที่ไม่ใช่การยกเลิกโดยลูกค้า หารด้วยจำนวนที่ส่ง สาขาใดมีอัตราสูงกว่า",
+          "steps": [
+            "ใช้บันทึกจัดส่งหาตัวหาร แล้วใช้บันทึกคืนและกติกาหาจำนวนที่นับได้",
+            "Park: (12−3)/80 = 9/80 = 11.25% ส่วน Lake: (8−2)/60 = 6/60 = 10%",
+            "เปรียบเทียบด้วยนิยามเดียวกัน: 11.25% สูงกว่า 10%"
+          ],
+          "answer": "Park สูงกว่า 1.25 จุดเปอร์เซ็นต์",
+          "trap": "จำนวนคืนทั้งหมดกับอัตราข้อผิดพลาดใช้ตัวตั้งต่างกัน จึงต้องอ่านกติกาด้วย"
+        },
+        {
+          "prompt": "Two-Part Analysis: งานหนึ่งขายตั๋วรวม 30 ใบ ตั๋วธรรมดาราคา ฿120 และตั๋วพรีเมียมราคา ฿180 ยอดขายรวม ฿4,800 จงหาจำนวนตั๋วทั้งสองประเภท",
+          "steps": [
+            "ถ้าทั้ง 30 ใบเป็นตั๋วธรรมดา ยอดขายจะเป็น 30×120 = ฿3,600",
+            "ตั๋วพรีเมียมเพิ่มรายได้ใบละ ฿60 จากตั๋วธรรมดา ส่วนต่าง ฿1,200 จึงต้องใช้ตั๋วพรีเมียม 1,200/60=20 ใบ",
+            "ตั๋วธรรมดา 30−20=10 ใบ ตรวจสอบ: 10×120+20×180=4,800"
+          ],
+          "answer": "ธรรมดา 10 ใบ; พรีเมียม 20 ใบ",
+          "trap": "ตรวจทั้งจำนวนตั๋วและยอดขาย ไม่ใช่ตรวจเพียงเงื่อนไขเดียว"
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Table Analysis: สาขาผ่านเกณฑ์เมื่อมีคำสั่งซื้ออย่างน้อย 100 รายการและมีอัตราคืนเงินต่ำกว่า 5% ตัดสินทีละข้อว่าเป็นจริงหรือไม่: (i) North ผ่าน (ii) South ผ่าน (iii) West ผ่าน",
+          "steps": [
+            "North: 4/100=4% และ 100 ถึงเกณฑ์ที่รวมค่าเท่ากัน",
+            "South: 6/120=5% ไม่ผ่านเกณฑ์คืนเงินแบบต่ำกว่าเท่านั้น",
+            "West: 2/90 ต่ำกว่า 5% แต่ 90 ไม่ถึงเกณฑ์จำนวนคำสั่งซื้อ"
+          ],
+          "answer": "(i) จริง; (ii) เท็จ; (iii) เท็จ",
+          "trap": "‘ต่ำกว่า 5%’ ไม่รวม 5% แต่ ‘อย่างน้อย 100’ รวม 100",
+          "data": {
+            "headers": [
+              "สาขา",
+              "คำสั่งซื้อ",
+              "คำสั่งซื้อที่คืนเงิน"
+            ],
+            "rows": [
+              [
+                "North",
+                "100",
+                "4"
+              ],
+              [
+                "South",
+                "120",
+                "6"
+              ],
+              [
+                "West",
+                "90",
+                "2"
+              ]
+            ]
+          },
+          "hint": "ตรวจทั้งสองเกณฑ์แยกทีละสาขา และระวังว่าอัตราคืนต้องต่ำกว่าเกณฑ์จริง ๆ"
+        },
+        {
+          "prompt": "Graphics Interpretation: กราฟเส้นมีแกนนอนเป็นสัปดาห์ และแกนตั้งเป็นเปอร์เซ็นต์ของผู้สมัครที่ทำขั้นตอนเริ่มใช้งานสำเร็จ จุดบนกราฟคือ สัปดาห์ 1: 40%; สัปดาห์ 2: 50%; สัปดาห์ 3: 48% จากสัปดาห์ 1 ไปสัปดาห์ 2 เปลี่ยนไปกี่จุดเปอร์เซ็นต์และเพิ่มขึ้นกี่เปอร์เซ็นต์เมื่อเทียบกับค่าเดิม",
+          "steps": [
+            "อ่านสองจุดแรก: 40% และ 50%",
+            "ลบค่าบนแกนเปอร์เซ็นต์: 50−40=10 จุดเปอร์เซ็นต์",
+            "ถ้าคิดเทียบค่าเดิม ให้หารส่วนต่างด้วยค่าเริ่มต้น: (50−40)/40=25%"
+          ],
+          "answer": "เพิ่ม 10 จุดเปอร์เซ็นต์; เพิ่ม 25% เมื่อเทียบกับค่าเดิม",
+          "trap": "หาจำนวนผู้ทำสำเร็จจริงไม่ได้หากไม่รู้จำนวนผู้สมัคร",
+          "hint": "มาตรวัดหนึ่งใช้การลบ อีกมาตรวัดนำผลต่างไปหารด้วยค่าของสัปดาห์แรก",
+          "plot": {
+            "title": "อัตราการจบขั้นตอนเริ่มใช้งานรายสัปดาห์",
+            "labels": [
+              "สัปดาห์ 1",
+              "สัปดาห์ 2",
+              "สัปดาห์ 3"
+            ],
+            "values": [
+              40,
+              50,
+              48
+            ],
+            "unit": "%"
+          }
+        },
+        {
+          "prompt": "Two-Part Analysis: จัดที่นั่งให้ได้ 42 ที่พอดีโดยใช้โต๊ะ 9 ตัวพอดี โต๊ะเล็กนั่งได้ 4 คน โต๊ะใหญ่นั่งได้ 6 คน จงเลือกจำนวนโต๊ะเล็กและโต๊ะใหญ่",
+          "steps": [
+            "โต๊ะเล็ก 9 ตัวให้ 36 ที่นั่ง",
+            "เปลี่ยนเป็นโต๊ะใหญ่หนึ่งตัวเพิ่ม 2 ที่นั่ง ต้องเพิ่ม 6 ที่จึงเปลี่ยน 3 ตัว",
+            "โต๊ะเล็ก 6 ตัวและโต๊ะใหญ่ 3 ตัว รวม 9 ตัว และให้ 24+18=42 ที่นั่ง"
+          ],
+          "answer": "โต๊ะเล็ก 6 ตัว; โต๊ะใหญ่ 3 ตัว",
+          "trap": "โต๊ะเล็ก 4 ตัวและใหญ่ 4 ตัวได้ 40 ที่นั่งและโต๊ะเพียง 8 ตัว ไม่ตรงทั้งสองเงื่อนไข",
+          "hint": "ใช้เงื่อนไขหนึ่งนับจำนวนโต๊ะ และอีกเงื่อนไขนับจำนวนที่นั่ง"
+        },
+        {
+          "prompt": "Multi-Source Reasoning: แท็บสินค้า: รุ่น M ใช้กลางแจ้งได้; N ใช้ในอาคารเท่านั้น แท็บสต็อก: M มี 14 ชิ้น; N มี 26 ชิ้น แท็บจัดซื้อ: โครงการต้องการสินค้าใช้กลางแจ้ง 16 ชิ้นจากรหัสสินค้าเดียว มีรุ่นใดตรงเงื่อนไขโดยไม่ใช้สินค้าทดแทนหรือไม่",
+          "steps": [
+            "ใช้ข้อมูลสินค้าเพื่อกรองรุ่นที่ใช้กลางแจ้งได้ เหลือเพียง M",
+            "เทียบจำนวนกับขั้นต่ำ: 14<16",
+            "สต็อกของ N ที่มากกว่าไม่ได้ทำให้ N ผ่านเงื่อนไขการใช้งาน"
+          ],
+          "answer": "ไม่มี รุ่น M ใช้ได้แต่ขาด 2 ชิ้น ส่วน N ไม่ผ่านเงื่อนไข",
+          "trap": "อย่ารวมสต็อกข้ามรหัสเมื่อกติกากำหนดให้ใช้รหัสเดียว",
+          "hint": "มองหารหัสสินค้าเดียวที่ตรงเงื่อนไขจากทั้งแค็ตตาล็อก สต็อก และฝ่ายจัดซื้อพร้อมกัน"
+        },
+        {
+          "prompt": "การวิเคราะห์ตาราง: หลังกรองเหลือเส้นทางที่เข้าเกณฑ์ 6 เส้นทาง เวลาเดินทางเรียงจากน้อยไปมากคือ 20, 24, 28, 40, 52, 60 นาที ข้อความ “มีเส้นทางที่เข้าเกณฑ์หนึ่งเส้นทางใช้เวลาเดินทางเท่ากับมัธยฐาน” จริงหรือไม่? ระบุค่ามัธยฐานด้วย",
+          "hint": "เมื่อมีข้อมูลเป็นจำนวนคู่ จะมีกี่ตำแหน่งที่อยู่ตรงกลาง?",
+          "steps": [
+            "หลังกรองเหลือ 6 ค่า ตำแหน่งกลางจึงเป็นอันดับที่ 3 และ 4",
+            "มัธยฐานคือ (28 + 40) ÷ 2 = 34 นาที",
+            "ตรวจเวลาเดินทางของแต่ละเส้นทางแล้วไม่มีค่า 34 นาที"
+          ],
+          "answer": "ไม่จริง มัธยฐานคือ 34 นาที",
+          "trap": "การเลือกแค่อันดับที่ 3 หรือ 4 เท่ากับปฏิบัติต่อข้อมูลจำนวนคู่เหมือนมีค่ากลางเพียงตำแหน่งเดียว"
+        }
+      ]
+    }
+  }
+}

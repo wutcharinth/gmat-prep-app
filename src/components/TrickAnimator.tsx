@@ -7,7 +7,8 @@ interface TrickFrame {
   captionEn: string;
   captionTh: string;
   badge: string;
-  formulaStrip: string;
+  formulaStripTh: string;
+  formulaStripEn: string;
 }
 
 interface TrickDemoSpec {
@@ -31,7 +32,8 @@ const TRICK_DEMOS: Record<string, TrickDemoSpec> = {
         captionEn: 'Watch 72 open into three 2s and two 3s. Notice the 3rd "2" has no partner (odd exponent)!',
         captionTh: 'สังเกตว่า 72 แตกเป็นเลข 2 สามตัว และเลข 3 สองตัว — เลข 2 ตัวที่สามยังไม่มีคู่ (กำลังคี่)!',
         badge: 'Factorize',
-        formulaStrip: '72 = 2³ × 3²  (เลข 2 มี 3 ตัว ยังไม่ครบคู่!)'
+        formulaStripTh: '72 = 2³ × 3²  (เลข 2 มี 3 ตัว ยังไม่ครบคู่!)',
+        formulaStripEn: '72 = 2³ × 3² (the third factor of 2 is unpaired)'
       },
       {
         stepTitleEn: 'Step 2: Snap In One Extra "2" So Every Prime Pairs Up',
@@ -39,7 +41,8 @@ const TRICK_DEMOS: Record<string, TrickDemoSpec> = {
         captionEn: 'Because n² is a perfect square, every prime must pair up. Adding one "2" turns 2³ into 2⁴!',
         captionTh: 'เพราะ n² คือจำนวนสองก้อนเหมือนกันคูณกัน ตัวประกอบทุกตัวต้องมีคู่ — เติมเลข 2 อีกตัวได้ 2⁴ × 3²!',
         badge: 'Pair Up',
-        formulaStrip: 'Min n² = 2⁴ × 3² = 144  (ทุกตัวมีคู่ครบแล้ว)'
+        formulaStripTh: 'Min n² = 2⁴ × 3² = 144  (ทุกตัวมีคู่ครบแล้ว)',
+        formulaStripEn: 'Min n² = 2⁴ × 3² = 144 (all factors pair up)'
       },
       {
         stepTitleEn: 'Step 3: Split the Paired Blocks Evenly Into n × n',
@@ -47,7 +50,8 @@ const TRICK_DEMOS: Record<string, TrickDemoSpec> = {
         captionEn: 'Each half receives two 2s and one 3 → 2² × 3 = 12! That is why halving exponents finds n instantly.',
         captionTh: 'แบ่งครึ่งซ้าย-ขวาได้ก้อนละ (2 × 2 × 3) = 12 เท่ากันเป๊ะ! นี่คือเหตุผลว่าทำไมหารเลขชี้กำลังด้วย 2 แล้วจบเลย',
         badge: '15s Win',
-        formulaStrip: 'n × n = (2² × 3) × (2² × 3) = 12 × 12  →  ตอบ 12!'
+        formulaStripTh: 'n × n = (2² × 3) × (2² × 3) = 12 × 12  →  ตอบ 12!',
+        formulaStripEn: 'n × n = (2² × 3) × (2² × 3) = 12 × 12 → n = 12'
       }
     ]
   },
@@ -63,7 +67,8 @@ const TRICK_DEMOS: Record<string, TrickDemoSpec> = {
         captionEn: 'Notice the fulcrum (30%) sits closer to 20% (distance 10) than to 50% (distance 20).',
         captionTh: 'จุดเป้าหมาย 30% อยู่ใกล้ฝั่ง 20% (ห่าง 10) มากกว่าฝั่ง 50% (ห่าง 20) ถึง 2 เท่า',
         badge: 'Balance Beam',
-        formulaStrip: 'ระยะซ้าย = 10   |   จุดหมุน = 30%   |   ระยะขวา = 20'
+        formulaStripTh: 'ระยะซ้าย = 10   |   จุดหมุน = 30%   |   ระยะขวา = 20',
+        formulaStripEn: 'Left distance = 10 | Target = 30% | Right distance = 20'
       },
       {
         stepTitleEn: 'Step 2: Distances Cross Over & Flip Into Volume Weights',
@@ -71,7 +76,8 @@ const TRICK_DEMOS: Record<string, TrickDemoSpec> = {
         captionEn: 'Watch the distance numbers swap across the fulcrum! The closer 20% tank grows 2× heavier to balance the beam.',
         captionTh: 'ดูตัวเลขระยะห่างสลับฝั่งข้ามจุดหมุน — ฝั่ง 20% ที่อยู่ใกล้กว่าต้องเติมปริมาณมากเป็น 2 เท่าคานถึงจะสมดุล!',
         badge: 'Flip Ratio',
-        formulaStrip: 'อัตราส่วน กรด 20% : กรด 50% = 20 : 10 = 2 : 1 (รวม 3 ส่วน)'
+        formulaStripTh: 'อัตราส่วน กรด 20% : กรด 50% = 20 : 10 = 2 : 1 (รวม 3 ส่วน)',
+        formulaStripEn: '20% solution : 50% solution = 20 : 10 = 2 : 1 (3 parts total)'
       },
       {
         stepTitleEn: 'Step 3: Scale the 2 : 1 Tanks to 30 Liters Total',
@@ -79,7 +85,8 @@ const TRICK_DEMOS: Record<string, TrickDemoSpec> = {
         captionEn: '3 parts = 30L → 1 part = 10L → The 2-part tank holds 20L of 20% acid, zero algebra required!',
         captionTh: '3 ส่วน = 30 ลิตร (ส่วนละ 10 ลิตร) → ถังซ้าย 2 ส่วน = 20 ลิตร ถังขวา 1 ส่วน = 10 ลิตร ตอบได้ทันที!',
         badge: '20s Win',
-        formulaStrip: 'กรด 20% = (2 / 3) × 30 ลิตร = 20 ลิตร'
+        formulaStripTh: 'กรด 20% = (2 / 3) × 30 ลิตร = 20 ลิตร',
+        formulaStripEn: '20% solution = (2 / 3) × 30 L = 20 L'
       }
     ]
   },
@@ -95,7 +102,8 @@ const TRICK_DEMOS: Record<string, TrickDemoSpec> = {
         captionEn: 'Because both trips cover the same distance, you spend MORE time moving slowly (60) → average shifts LEFT of 75!',
         captionTh: 'ระยะทางเท่ากันแต่ขาช้าอยู่บนถนนนานกว่า ค่าเฉลี่ยจริงจึงถูกดึงเอนมาทางซ้าย (< 75) เสมอ!',
         badge: 'Trap Filter',
-        formulaStrip: 'ความเร็วเฉลี่ยไป-กลับ < (60 + 90) / 2 = 75 เสมอ'
+        formulaStripTh: 'ความเร็วเฉลี่ยไป-กลับ < (60 + 90) / 2 = 75 เสมอ',
+        formulaStripEn: 'Round-trip average speed < (60 + 90) / 2 = 75 km/h'
       },
       {
         stepTitleEn: 'Step 2: Pick Smart Distance = LCM(60, 90) = 180 km Each Way',
@@ -103,7 +111,8 @@ const TRICK_DEMOS: Record<string, TrickDemoSpec> = {
         captionEn: 'Watch the two 180 km legs stretch into their real time durations: 3 hrs slow + 2 hrs fast = 5 hrs total.',
         captionTh: 'ขาไป 180 ÷ 60 = 3 ชม. | ขากลับ 180 ÷ 90 = 2 ชม. — เห็นชัดเลยว่าเวลาขาช้ายาวกว่าขาเร็ว!',
         badge: 'Smart LCM',
-        formulaStrip: 'ระยะทางรวม = 180 + 180 = 360 กม.  |  เวลารวม = 3 + 2 = 5 ชม.'
+        formulaStripTh: 'ระยะทางรวม = 180 + 180 = 360 กม.  |  เวลารวม = 3 + 2 = 5 ชม.',
+        formulaStripEn: 'Total distance = 180 + 180 = 360 km | Total time = 3 + 2 = 5 h'
       },
       {
         stepTitleEn: 'Step 3: Merge Total Distance ÷ Total Time = 72 km/h',
@@ -111,7 +120,8 @@ const TRICK_DEMOS: Record<string, TrickDemoSpec> = {
         captionEn: 'The two legs slide together cleanly: 360 km ÷ 5 hrs = 72 km/h (matches 2·60·90 / 150 = 72).',
         captionTh: 'รวมสองขาเข้าด้วยกัน: 360 ÷ 5 = 72 กม./ชม. ตรงกับสูตรลัด (2 × 60 × 90) ÷ 150 = 72 เป๊ะ!',
         badge: '18s Win',
-        formulaStrip: 'ความเร็วเฉลี่ย = 360 / 5 = 72 กม./ชม.'
+        formulaStripTh: 'ความเร็วเฉลี่ย = 360 / 5 = 72 กม./ชม.',
+        formulaStripEn: 'Average speed = 360 / 5 = 72 km/h'
       }
     ]
   },
@@ -127,7 +137,8 @@ const TRICK_DEMOS: Record<string, TrickDemoSpec> = {
         captionEn: '|2x − 6| < 10 shrinks cleanly to |x − 3| < 5, meaning "distance from 3 is less than 5".',
         captionTh: 'หาร 2 ได้ |x − 3| < 5 แปลตรงตัวว่า "ระยะห่างจากจุด 3 น้อยกว่า 5 หน่วย"',
         badge: 'Pin Center',
-        formulaStrip: '|x − Center| < Radius  ⇒  Center = 3, Radius = 5'
+        formulaStripTh: '|x − Center| < Radius  ⇒  Center = 3, Radius = 5',
+        formulaStripEn: '|x − center| < radius ⇒ center = 3, radius = 5'
       },
       {
         stepTitleEn: 'Step 2: Expand Left & Right Arms by Radius 5',
@@ -135,7 +146,8 @@ const TRICK_DEMOS: Record<string, TrickDemoSpec> = {
         captionEn: 'Watch the interval stretch smoothly from 3 out to open circles at −2 (left) and +8 (right).',
         captionTh: 'แขนกางออกซ้ายไปหยุดที่ −2 และขวาไปหยุดที่ 8 (วงโปร่งเพราะเป็น < ไม่รวมปลายทั้งสอง)',
         badge: 'Stretch ±5',
-        formulaStrip: '−2 < x < 8  ⇒  จำนวนเต็มที่อยู่ในช่วงคือ −1 ถึง 7'
+        formulaStripTh: '−2 < x < 8  ⇒  จำนวนเต็มที่อยู่ในช่วงคือ −1 ถึง 7',
+        formulaStripEn: '−2 < x < 8 ⇒ integers −1 through 7'
       },
       {
         stepTitleEn: 'Step 3: Pop Every Valid Integer & Count (High − Low + 1)',
@@ -143,7 +155,8 @@ const TRICK_DEMOS: Record<string, TrickDemoSpec> = {
         captionEn: 'All 9 integer dots from −1 to 7 light up: 7 − (−1) + 1 = 9 integers!',
         captionTh: 'นับจุดจำนวนเต็ม −1 ถึง 7 ได้ทั้งหมด 7 − (−1) + 1 = 9 ตัวพอดี (ไม่พลาดลืมบวก 1!)',
         badge: '20s Win',
-        formulaStrip: 'จำนวนเต็มทั้งหมด = 7 − (−1) + 1 = 9 ตัว'
+        formulaStripTh: 'จำนวนเต็มทั้งหมด = 7 − (−1) + 1 = 9 ตัว',
+        formulaStripEn: 'Number of integers = 7 − (−1) + 1 = 9'
       }
     ]
   },
@@ -159,7 +172,8 @@ const TRICK_DEMOS: Record<string, TrickDemoSpec> = {
         captionEn: 'The full probability bar (100%) splits into 3 Engineer cases vs. just ONE tiny "All 3 PMs" slice.',
         captionTh: 'แท่งความน่าจะเป็นเต็ม 100% แบ่งเป็นฝั่ง "มีวิศวกรอย่างน้อย 1" กับชิ้นเล็กนิดเดียวคือ "ได้ PM ล้วน"',
         badge: 'Flip Trigger',
-        formulaStrip: 'P(อย่างน้อย 1 วิศวกร) = 1 − P(ได้ PM ทั้ง 3 คน)'
+        formulaStripTh: 'P(อย่างน้อย 1 วิศวกร) = 1 − P(ได้ PM ทั้ง 3 คน)',
+        formulaStripEn: 'P(at least one engineer) = 1 − P(all three are project managers)'
       },
       {
         stepTitleEn: 'Step 2: Draw 3 PMs One-by-One & Watch the Slice Shrink',
@@ -167,7 +181,8 @@ const TRICK_DEMOS: Record<string, TrickDemoSpec> = {
         captionEn: 'Watch 3 PM dots slide out of the 9-person pool: (5/9) × (4/8) × (3/7) cancels straight to 5/42!',
         captionTh: 'ดึง PM ออกมาทีละคนจาก 9 คน: 5/9 × 4/8 × 3/7 ตัดทอนกันทันทีได้ชิ้นสีส้มแค่ 5/42',
         badge: 'Cancel Fast',
-        formulaStrip: '(5/9) × (4/8) × (3/7) = 5/42'
+        formulaStripTh: '(5/9) × (4/8) × (3/7) = 5/42',
+        formulaStripEn: '(5/9) × (4/8) × (3/7) = 5/42'
       },
       {
         stepTitleEn: 'Step 3: Keep the Large Remaining Teal Bar (1 − 5/42 = 37/42)',
@@ -175,7 +190,8 @@ const TRICK_DEMOS: Record<string, TrickDemoSpec> = {
         captionEn: 'Slide the 5/42 trap slice away — the remaining 37/42 bar is your exact answer!',
         captionTh: 'หักชิ้น 5/42 (ที่โจทย์ชอบเอามาหลอกในข้อ A) ทิ้งไป เหลือพื้นที่คำตอบจริงคือ 37/42!',
         badge: '20s Win',
-        formulaStrip: '1 − 5/42 = 37/42'
+        formulaStripTh: '1 − 5/42 = 37/42',
+        formulaStripEn: '1 − 5/42 = 37/42'
       }
     ]
   },
@@ -191,7 +207,8 @@ const TRICK_DEMOS: Record<string, TrickDemoSpec> = {
         captionEn: 'Premise only discourages PARKING, yet Conclusion claims fewer cars ENTER downtown — a bridge is missing!',
         captionTh: 'เหตุพูดถึง "การจอดรถ" แต่ข้อสรุปกระโดดไปที่ "จำนวนรถที่เข้าเมือง" — มีช่องว่างตรงกลางอยู่!',
         badge: 'Spot Gap',
-        formulaStrip: 'Premise (ค่าจอดแพง)  — [ ??? ] —▶  Conclusion (รถเข้าเมืองลด)'
+        formulaStripTh: 'Premise (ค่าจอดแพง)  — [ ??? ] —▶  Conclusion (รถเข้าเมืองลด)',
+        formulaStripEn: 'Higher parking fees → [missing link] → fewer cars enter downtown'
       },
       {
         stepTitleEn: 'Step 2: Lower Choice B & Flip It to Its Negative',
@@ -199,15 +216,17 @@ const TRICK_DEMOS: Record<string, TrickDemoSpec> = {
         captionEn: 'Choice B ("Won’t switch to ride-hailing") flips into RED: "Commuters WILL switch to ride-hailing / drop-offs!"',
         captionTh: 'ช้อยส์ B ("คนจะไม่เปลี่ยนไปเรียกรถรับส่ง") พอพลิกเป็นปฏิเสธ: "คนเปลี่ยนไปเรียกรถรับส่งแทน!"',
         badge: 'Flip Negation',
-        formulaStrip: 'Negate B: คนยังนั่งรถเข้าเมืองเหมือนเดิม (แค่ไม่จอด!)'
+        formulaStripTh: 'Negate B: คนยังนั่งรถเข้าเมืองเหมือนเดิม (แค่ไม่จอด!)',
+        formulaStripEn: 'Negate B: people enter downtown by car but do not park'
       },
       {
         stepTitleEn: 'Step 3: Watch the Conclusion Collapse → B Is 100% Necessary',
         stepTitleTh: 'ขั้นที่ 3: สะพานหัก ข้อสรุปพังทลาย → ยืนยันว่าข้อ B ถูก 100%',
-        captionEn: 'When negating B makes the Conclusion pillar collapse, B is mathematically proven to be the Necessary Assumption.',
+        captionEn: 'When negating B makes the Conclusion pillar collapse, that is evidence B is necessary to the argument as presented.',
         captionTh: 'เมื่อปฏิเสธแล้วข้อสรุปพังทันที แปลว่าช้อยส์ B คือคานรับน้ำหนักที่ขาดไม่ได้ ตอบ B ได้เลย!',
         badge: '100% Locked',
-        formulaStrip: 'ปฏิเสธแล้วข้อสรุปพัง ⇒ Necessary Assumption ถูกต้อง 100%'
+        formulaStripTh: 'ปฏิเสธแล้วข้อสรุปพัง ⇒ Necessary Assumption ถูกต้อง 100%',
+        formulaStripEn: 'Negating the assumption breaks the link from evidence to conclusion'
       }
     ]
   },
@@ -223,7 +242,8 @@ const TRICK_DEMOS: Record<string, TrickDemoSpec> = {
         captionEn: 'The study only sees X and Y happening together, yet the author draws a one-way causal arrow from Tea to Low Stress.',
         captionTh: 'ข้อมูลมีแค่ความสัมพันธ์ร่วมกัน แต่ผู้เขียนลากลูกศรฟันธงว่า "ดื่มชาเขียวทำให้เครียดน้อยลง"',
         badge: 'Claim X → Y',
-        formulaStrip: 'Author Claim: ชาเขียว (X) ───▶ เครียดน้อยลง (Y)'
+        formulaStripTh: 'Author Claim: ชาเขียว (X) ───▶ เครียดน้อยลง (Y)',
+        formulaStripEn: 'Claim: green tea (X) → lower stress (Y)'
       },
       {
         stepTitleEn: 'Step 2: Rotate the Same Arrow 180° (Y → X) to Weaken!',
@@ -231,7 +251,8 @@ const TRICK_DEMOS: Record<string, TrickDemoSpec> = {
         captionEn: 'Watch the arrow flip: People with low-stress jobs (Y) have more free breaks to brew 3 cups of tea (X)!',
         captionTh: 'ดูลูกศรหมุนกลับทิศ: คนที่งานเครียดน้อย (Y) ต่างหากที่มีเวลาว่างพักชงชาดื่มวันละ 3 แก้ว (X)!',
         badge: 'Flip Y → X',
-        formulaStrip: 'Weaken: งานไม่เครียด (Y) ───▶ มีเวลาชงชา (X)'
+        formulaStripTh: 'Weaken: งานไม่เครียด (Y) ───▶ มีเวลาชงชา (X)',
+        formulaStripEn: 'Alternative: low-stress work (Y) → more time to make tea (X)'
       }
     ]
   },
@@ -247,15 +268,17 @@ const TRICK_DEMOS: Record<string, TrickDemoSpec> = {
         captionEn: '"For decades, economists assumed..." signals P1 is just the setup — do not memorize its details.',
         captionTh: 'เห็นคำว่า "For decades, assumed..." แปลว่าย่อหน้า 1 แค่ปูเรื่องความเชื่อเดิม ไม่ต้องจำรายละเอียด',
         badge: 'Tag P1',
-        formulaStrip: 'P1 = Old Theory (ปูพื้นก่อนหักมุม)'
+        formulaStripTh: 'P1 = Old Theory (ปูพื้นก่อนหักมุม)',
+        formulaStripEn: 'Paragraph 1 = the old theory (background)'
       },
       {
         stepTitleEn: 'Step 2: Watch the "HOWEVER" Hinge Pivot P2 Into the Main Point',
         stepTitleTh: 'ขั้นที่ 2: จุดหมุน "HOWEVER" พลิกเข้าแก่นเรื่องในย่อหน้า 2',
-        captionEn: 'The coral pivot hinge swings open P2 ("20-year data contradicts P1") — 80% of questions test right here!',
-        captionTh: 'คำว่า "HOWEVER" คือจุดหักมุมเข้าข้อมูลใหม่ที่โต้แย้ง P1 — ข้อสอบกว่า 80% ถามจุดนี้!',
+        captionEn: 'The coral pivot hinge swings open P2 ("20-year data contradicts P1"). This contrast helps you locate the author’s main point.',
+        captionTh: 'คำว่า "HOWEVER" คือจุดหักมุมเข้าข้อมูลใหม่ที่โต้แย้ง P1 จุดเปลี่ยนนี้ช่วยบอกว่าใจความหลักอยู่ตรงไหน',
         badge: 'Pivot Hinge',
-        formulaStrip: 'P1 (ความเชื่อเดิม)  ⟶  HOWEVER  ⟶  P2 (ข้อมูลใหม่โต้แย้ง)'
+        formulaStripTh: 'P1 (ความเชื่อเดิม)  ⟶  HOWEVER  ⟶  P2 (ข้อมูลใหม่โต้แย้ง)',
+        formulaStripEn: 'Paragraph 1 (old view) → however → paragraph 2 (new evidence)'
       },
       {
         stepTitleEn: 'Step 3: Drop Extreme & Opposite Choices → Measured Answer Wins',
@@ -263,7 +286,8 @@ const TRICK_DEMOS: Record<string, TrickDemoSpec> = {
         captionEn: 'Extreme ("halt all rail") and Opposite ("defend old view") shrink away, leaving "Challenge with data"!',
         captionTh: 'ช้อยส์สุดโต่งและตรงข้ามถูกตัดออก เหลือช้อยส์โทนกลางๆ ("โต้แย้งด้วยข้อมูล") ชัดเจน!',
         badge: 'V85+ Lock',
-        formulaStrip: 'โทนผู้เขียน GMAT = วิชาการและพอดี (Challenge / Qualify)'
+        formulaStripTh: 'โทนผู้เขียน GMAT = วิชาการและพอดี (Challenge / Qualify)',
+        formulaStripEn: 'Look for a measured challenge or qualification, not a sweeping claim'
       }
     ]
   },
@@ -279,7 +303,8 @@ const TRICK_DEMOS: Record<string, TrickDemoSpec> = {
         captionEn: '(1) only gives y < 0; x can be +1 (NO) or −1 (YES). Watch A and D fall away, leaving only B, C, E!',
         captionTh: '(1) บอกแค่ y < 0 แต่ไม่รู้เครื่องหมาย x ตอบได้ทั้งใช่และไม่ใช่ → ตัด A, D ทิ้งทันที เหลือแค่ B, C, E',
         badge: 'AD Out',
-        formulaStrip: '(1) ไม่พอ ⇒ ตัด A, D เหลือเฉพาะ [ B • C • E ]'
+        formulaStripTh: '(1) ไม่พอ ⇒ ตัด A, D เหลือเฉพาะ [ B • C • E ]',
+        formulaStripEn: '(1) is insufficient ⇒ eliminate A and D; keep B, C, E'
       },
       {
         stepTitleEn: 'Step 2: Erase (1) & Test (2) Alone → Definite ALWAYS NO!',
@@ -287,7 +312,8 @@ const TRICK_DEMOS: Record<string, TrickDemoSpec> = {
         captionEn: 'From (2), y = −x ⇒ xy = −x² < 0 ALWAYS. A definite NO answers the Yes/No question with 100% certainty!',
         captionTh: 'จาก (2) ได้ y = −x ดังนั้น xy = −x² ซึ่งติดลบเสมอ ฟันธงคำตอบ "ไม่ใช่" ได้แน่นอน = เพียงพอแล้ว!',
         badge: 'Always NO',
-        formulaStrip: 'y = −x ⇒ xy = −x² < 0 เสมอ ⇒ ตอบ "ไม่" แน่นอน (เพียงพอ!)'
+        formulaStripTh: 'y = −x ⇒ xy = −x² < 0 เสมอ ⇒ ตอบ "ไม่" แน่นอน (เพียงพอ!)',
+        formulaStripEn: 'y = −x ⇒ xy = −x² < 0 ⇒ a definite NO is sufficient'
       },
       {
         stepTitleEn: 'Step 3: C & E Drop Away → B Glides to Center & Locks!',
@@ -295,7 +321,8 @@ const TRICK_DEMOS: Record<string, TrickDemoSpec> = {
         captionEn: 'Because (2) alone is sufficient, never combine with (1) — Choice B locks in cleanly!',
         captionTh: 'เงื่อนไข (2) ตัวเดียวเพียงพอแล้ว ไม่ต้องเอาไปรวมกับ (1) ตอบข้อ B ได้อย่างมั่นใจ!',
         badge: 'DI85+ Win',
-        formulaStrip: 'Always YES = เพียงพอ  |  Always NO = เพียงพอ  ⇒  ตอบ B!'
+        formulaStripTh: 'Always YES = เพียงพอ  |  Always NO = เพียงพอ  ⇒  ตอบ B!',
+        formulaStripEn: 'Always YES or always NO is sufficient ⇒ choice B'
       }
     ]
   },
@@ -311,7 +338,8 @@ const TRICK_DEMOS: Record<string, TrickDemoSpec> = {
         captionEn: 'Watch the 5 unsorted rows glide into ascending order — Row (5+1)/2 = Row 3 (17.5) glows as the exact median!',
         captionTh: 'ดูแถวข้อมูลเลื่อนเรียงอัตโนมัติ แถวที่ 3 (17.5) คือมัธยฐานทันทีโดยไม่ต้องบวกเลขสักตัว!',
         badge: 'Auto Sort',
-        formulaStrip: 'แถวมัธยฐาน = (N + 1) / 2 = แถวที่ 3 (17.5)'
+        formulaStripTh: 'แถวมัธยฐาน = (N + 1) / 2 = แถวที่ 3 (17.5)',
+        formulaStripEn: 'Median position = (5 + 1) / 2 = row 3 (17.5)'
       },
       {
         stepTitleEn: 'Step 2: MSR Budget Bar Hits the Hidden $300k Cap Ceiling',
@@ -319,7 +347,8 @@ const TRICK_DEMOS: Record<string, TrickDemoSpec> = {
         captionEn: '40% × $800k reaches $320k, but the coral Cap bar from Tab 1 clamps it down to $300,000!',
         captionTh: 'คำนวณดิบได้ $320k แต่เงื่อนไขท้ายหน้าของ Tab 1 จำกัดเพดานไว้ที่ $300k → ต้องตอบ $300,000!',
         badge: 'Cap Clamp',
-        formulaStrip: '40% × $800k = $320k  →  ติดเพดาน Cap ⇒ ตอบ $300,000'
+        formulaStripTh: '40% × $800k = $320k  →  ติดเพดาน Cap ⇒ ตอบ $300,000',
+        formulaStripEn: '40% × $800,000 = $320,000; the $300,000 cap applies'
       }
     ]
   }
@@ -1223,7 +1252,7 @@ export const TrickAnimator: React.FC<TrickAnimatorProps> = ({ lessonId, isThai }
         </p>
 
         <div className="mono" style={{ padding: '9px 13px', borderRadius: 10, background: 'var(--navy)', color: '#efaf77', fontSize: 13, fontWeight: 700 }}>
-          {frame.formulaStrip}
+          {isThai ? frame.formulaStripTh : frame.formulaStripEn}
         </div>
       </div>
 

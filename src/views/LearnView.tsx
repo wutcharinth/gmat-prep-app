@@ -32,6 +32,7 @@ import { DeepDiveVisual } from '../components/DeepDiveVisual';
 import { AudioHubView } from '../components/AudioHubView';
 import { NotebookStudioHub, type StudioArtifactType } from '../components/NotebookStudioHub';
 import { TrickAnimator } from '../components/TrickAnimator';
+import { CourseExpansion } from '../components/CourseExpansion';
 import { RatiosWalkthrough } from '../components/RatiosWalkthrough';
 import { TipsPlaybook } from '../components/TipsPlaybook';
 import { StudyOwlMascot } from '../components/StudyOwlMascot';
@@ -319,6 +320,7 @@ export const LearnView: React.FC<LearnViewProps> = ({
               {/* STEP 1: VISUAL DIAGRAM & INTUITION */}
               {showStep(0) && (
                 <div key={`st0-${activeLesson.id}`} className="lesson-stage-card">
+                  <CourseExpansion key={`concept-${activeLesson.id}-${langKey}`} lessonId={activeLesson.id} lang={langKey} mode="concept" />
                   <p style={{ fontSize: 15.2, lineHeight: 1.68, color: 'var(--ink-2)' }}>
                     {activeLesson.summary[langKey]}
                   </p>
@@ -526,6 +528,7 @@ export const LearnView: React.FC<LearnViewProps> = ({
               {/* STEP 4: ANIMATED TRICK WALKTHROUGH & INTERACTIVE STEP-BY-STEP EXAMPLES */}
               {showStep(3) && (
                 <div key={`st3-${activeLesson.id}`} className="lesson-stage-card">
+                  <CourseExpansion key={`worked-${activeLesson.id}-${langKey}`} lessonId={activeLesson.id} lang={langKey} mode="worked" />
                   {showRatiosWalkthrough && (
                     <div id="thai-ratios-walkthrough-entry" tabIndex={-1} style={{ scrollMarginTop: '7rem' }}>
                       <RatiosWalkthrough lang={interfaceLang} podcastHref={`/?podcast=${podcastIdForLesson}`} />
@@ -747,6 +750,7 @@ export const LearnView: React.FC<LearnViewProps> = ({
               {/* STEP 5: INLINE QUICK MASTERY CHECK + CONFETTI COMPLETION */}
               {showStep(4) && (
                 <div key={`st4-${activeLesson.id}`} className="lesson-stage-card">
+                  <CourseExpansion key={`practice-${activeLesson.id}-${langKey}`} lessonId={activeLesson.id} lang={langKey} mode="practice" />
                   <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
                     <StudyOwlMascot mood={isDone ? 'celebrate' : 'peek'} size={62} isThai={isThai} />
                     <div>

@@ -82,7 +82,7 @@ const QUANT_ENRICHMENT: Record<string, LessonEnrichment> = {
         ],
         formal: { en: 'Compute modular residues mod 10 separately: 3⁴ ≡ 1 (mod 10) ⇒ 3⁴³ ≡ 3³ ≡ 7; 7⁴ ≡ 1 ⇒ 7²⁸ ≡ 1. Product ≡ 7.', th: 'ใช้คอนกรูเอนซ์ mod 10: 3⁴³ ≡ 3³ ≡ 7 และ 7²⁸ ≡ 1 คูณกันได้หลักหน่วย 7' },
         shortcut: { en: '43 mod 4 = 3 → 3³ ends in 7; 28 mod 4 = 0 → 7⁴ ends in 1 → 7 × 1 = 7!', th: 'ทางลัด: 43 mod 4 = 3 (ลงท้าย 7) | 28 mod 4 = 0 (ลงท้าย 1) → 7 × 1 = 7!' },
-        trapWarning: { en: 'Remainder 0 ALWAYS means the 4th item in the cycle—never raise to power 0 carelessly!', th: 'เศษ 0 แปลว่าตัวที่ 4 ในรอบเสมอ อย่าเผลอผิดตำแหน่ง!' }
+        trapWarning: { en: 'Divide the positive exponent by the actual cycle length. A remainder of 0 selects the last item, which is the 4th item in these two cycles.', th: 'หารเลขชี้กำลังที่เป็นบวกด้วยความยาวรอบจริง ถ้าเหลือเศษ 0 ให้เลือกตัวสุดท้าย ซึ่งในสองรอบนี้คือตัวที่ 4' }
       },
       {
         level: '655 Hard',

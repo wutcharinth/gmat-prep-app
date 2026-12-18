@@ -351,8 +351,8 @@ export const VERBAL_DI_ENRICHMENT: Record<string, LessonEnrichment> = {
       {
         heading: { en: '1. Table Analysis (TA) & Graphics Interpretation (GI)', th: '1. เทคนิคไว Table Analysis & Graphics Interpretation' },
         body: {
-          en: 'On TA, ALWAYS click sort on the exact column mentioned in each Yes/No statement; Median of N rows is row (N+1)/2. On GI, read the title, both axes, units (thousands vs. millions), and whether the graph plots % CHANGE vs. ABSOLUTE VALUE before looking at dropdowns.',
-          th: 'ใน TA กด Sort คอลัมน์ที่โจทย์ถามทันที (มัธยฐาน = แถว (N+1)/2) ส่วนใน GI ให้อ่านชื่อกราฟ แกน หน่วย (พัน vs ล้าน) และเช็กว่าเป็น "% เปลี่ยนแปลง" หรือ "ค่าจริง" ก่อนเลือก dropdown!'
+          en: 'For a median in TA, filter to the requested rows, then sort the relevant values. If the count is odd, take the middle value. If it is even, average the two middle values. On GI, read the title, both axes, units (thousands vs. millions), and whether the graph plots % CHANGE vs. ABSOLUTE VALUE before looking at dropdowns.',
+          th: 'ใน TA ให้เลือกเฉพาะแถวที่โจทย์กำหนดแล้วเรียงค่าคอลัมน์ที่เกี่ยวข้อง ถ้าจำนวนค่าเป็นเลขคี่ ให้ใช้ค่าตรงกลาง ถ้าเป็นเลขคู่ ให้เฉลี่ยสองค่าตรงกลาง ส่วนใน GI ให้อ่านชื่อกราฟ แกน หน่วย (พัน vs ล้าน) และเช็กว่าเป็น "% เปลี่ยนแปลง" หรือ "ค่าจริง" ก่อนเลือก dropdown!'
         },
         keyTakeaway: { en: 'No partial credit on DI! Every sub-part (both GI dropdowns / both TPA columns) must be right.', th: 'พาร์ท DI ไม่มีคะแนนครึ่งข้อ ต้องถูกครบทุกช่องในข้อนั้นจึงได้คะแนน!' }
       },

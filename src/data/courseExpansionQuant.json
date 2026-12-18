@@ -1,0 +1,864 @@
+{
+  "qr-number-properties": {
+    "en": {
+      "skills": [
+        "Translate “divides” into an integer quotient.",
+        "Build GCD/LCM from minimum/maximum prime exponents.",
+        "Model n=dq+r with 0≤r<d.",
+        "Track even/odd and sign separately."
+      ],
+      "worked": [
+        {
+          "prompt": "Two inspection timers repeat every 18 and 24 minutes and coincide at 9:06. When do they next coincide?",
+          "steps": [
+            "Elapsed time is a multiple of 18 and 24.",
+            "Factor: 18=2×3², 24=2³×3.",
+            "Use the largest exponent for each prime: 2³×3²=72 minutes.",
+            "Add 72 minutes to 9:06."
+          ],
+          "answer": "10:18",
+          "trap": "6 is the greatest common divisor, not a repeat interval."
+        },
+        {
+          "prompt": "How many positive divisors does 180 have?",
+          "steps": [
+            "Factor 180=2²×3²×5.",
+            "A divisor can use exponent 0, 1 or 2 for both 2 and 3, and 0 or 1 for 5.",
+            "Independent choices give 3×3×2=18."
+          ],
+          "answer": "18",
+          "trap": "An exponent of zero is a choice: it includes divisors that omit a prime."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Use all 42 pencils and 70 stickers to make identical kits. What is the greatest number of kits?",
+          "steps": [
+            "The kit count must divide both quantities.",
+            "42=2×3×7 and 70=2×5×7, so their GCD is 14.",
+            "Each kit gets 3 pencils and 5 stickers."
+          ],
+          "answer": "14",
+          "trap": "7 works but is not maximal.",
+          "hint": "What must divide both item totals if all kits are identical?"
+        },
+        {
+          "prompt": "Positive integer n leaves remainder 3 when divided by 5. What remainder does 2n+4 leave when divided by 5?",
+          "steps": [
+            "Set n=5q+3.",
+            "Then 2n+4=10q+10=5(2q+2).",
+            "It is divisible by 5."
+          ],
+          "answer": "0",
+          "trap": "10 is not a valid remainder when the divisor is 5.",
+          "hint": "Write n as a multiple of 5 plus its remainder before substituting."
+        },
+        {
+          "prompt": "If integers a and b are odd and even respectively, is a²+ab+b² odd or even?",
+          "steps": [
+            "a² is odd.",
+            "ab and b² are even.",
+            "Odd + even + even is odd."
+          ],
+          "answer": "Odd",
+          "trap": "An even term does not make a sum even.",
+          "hint": "Classify the three terms separately before adding them."
+        },
+        {
+          "prompt": "Which is greater: 7/16 or 0.44?",
+          "hint": "Compare the two values in the same form, without rounding.",
+          "steps": [
+            "Write 0.44 as 11/25.",
+            "Cross products are 7×25=175 and 11×16=176; the second fraction is larger."
+          ],
+          "answer": "0.44",
+          "trap": "Rounding both to two decimals can erase the distinction."
+        },
+        {
+          "prompt": "Without a calculator, compute 3/8 + 15% as a percentage.",
+          "hint": "Convert both terms to the same representation before adding.",
+          "steps": [
+            "3/8 = 0.375 because 1/8 = 0.125.",
+            "0.375 = 37.5%; 15% is already in the same unit.",
+            "37.5% + 15% = 52.5%."
+          ],
+          "answer": "52.5%",
+          "trap": "Do not add 3/8 directly to the number 15; the percent sign means per hundred."
+        }
+      ]
+    },
+    "th": {
+      "skills": [
+        "แปล “หารลงตัว” เป็นผลหารที่เป็นจำนวนเต็ม",
+        "สร้าง ห.ร.ม. และ ค.ร.น. จากเลขชี้กำลังของตัวประกอบเฉพาะที่ต่ำสุดและสูงสุด",
+        "เขียน n=dq+r โดย 0≤r<d",
+        "แยกตรวจคู่คี่กับเครื่องหมาย"
+      ],
+      "worked": [
+        {
+          "prompt": "เครื่องตรวจสองเครื่องทำงานทุก 18 และ 24 นาที ตรงกันเวลา 9:06 จะตรงกันอีกครั้งเมื่อใด?",
+          "steps": [
+            "เวลาที่ผ่านไปต้องเป็นพหุคูณของทั้ง 18 และ 24",
+            "แยกตัวประกอบได้ 18=2×3² และ 24=2³×3",
+            "ใช้เลขชี้กำลังที่มากที่สุดของแต่ละจำนวนเฉพาะ ได้ 2³×3²=72 นาที",
+            "บวก 72 นาทีเข้ากับ 9:06"
+          ],
+          "answer": "10:18",
+          "trap": "6 เป็น ห.ร.ม. ไม่ใช่รอบที่ตรงกัน"
+        },
+        {
+          "prompt": "180 มีตัวหารบวกกี่จำนวน?",
+          "steps": [
+            "แยกตัวประกอบ 180=2²×3²×5",
+            "ตัวหารเลือกเลขชี้กำลัง 0, 1 หรือ 2 สำหรับ 2 และ 3 และเลือก 0 หรือ 1 สำหรับ 5",
+            "เลือกได้อิสระจึงคูณ 3×3×2=18"
+          ],
+          "answer": "18",
+          "trap": "ต้องนับเลขชี้กำลังศูนย์ด้วย เช่น ตัวหารที่ไม่มีจำนวนเฉพาะตัวนั้น"
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "ใช้ดินสอ 42 แท่งและสติกเกอร์ 70 แผ่นให้หมด จัดได้มากสุดกี่ชุดถ้าทุกชุดมีของเหมือนกัน?",
+          "steps": [
+            "จำนวนชุดต้องหารทั้งสองจำนวนลงตัว",
+            "42=2×3×7 และ 70=2×5×7 จึงมี ห.ร.ม. เท่ากับ 14",
+            "แต่ละชุดได้ดินสอ 3 แท่งและสติกเกอร์ 5 แผ่น"
+          ],
+          "answer": "14",
+          "trap": "7 ทำได้แต่ไม่มากที่สุด",
+          "hint": "ถ้าทุกชุดเหมือนกัน จำนวนชุดต้องหารยอดสิ่งของทั้งสองลงตัวหรือไม่?"
+        },
+        {
+          "prompt": "จำนวนเต็มบวก n หารด้วย 5 เหลือเศษ 3 แล้ว 2n+4 หารด้วย 5 เหลือเศษเท่าไร?",
+          "steps": [
+            "ให้ n=5q+3",
+            "จะได้ 2n+4=10q+10=5(2q+2)",
+            "จึงหารด้วย 5 ลงตัว"
+          ],
+          "answer": "0",
+          "trap": "10 ไม่ใช่เศษที่ถูกต้องเมื่อหารด้วย 5",
+          "hint": "เขียน n เป็นพหุคูณของ 5 บวกเศษก่อนแทนค่า"
+        },
+        {
+          "prompt": "ถ้าจำนวนเต็ม a คี่และ b คู่ แล้ว a²+ab+b² เป็นคู่หรือคี่?",
+          "steps": [
+            "a² เป็นคี่",
+            "ab และ b² เป็นคู่",
+            "คี่ + คู่ + คู่ ได้คี่"
+          ],
+          "answer": "คี่",
+          "trap": "มีพจน์คู่ไม่ได้แปลว่าผลรวมเป็นคู่",
+          "hint": "แยกพิจารณาว่าแต่ละพจน์เป็นคู่หรือคี่ก่อนนำมาบวก"
+        },
+        {
+          "prompt": "จำนวนใดมากกว่า: 7/16 หรือ 0.44?",
+          "hint": "แปลงให้อยู่ในรูปเดียวกันโดยไม่ปัดเศษ",
+          "steps": [
+            "เขียน 0.44 เป็น 11/25",
+            "คูณไขว้ได้ 7×25=175 กับ 11×16=176 เศษส่วนที่สองจึงมากกว่า"
+          ],
+          "answer": "0.44",
+          "trap": "การปัดเศษอาจทำให้ความต่างหายไป"
+        },
+        {
+          "prompt": "จงหา 3/8 + 15% เป็นร้อยละ โดยไม่ใช้เครื่องคิดเลข",
+          "hint": "เปลี่ยนทั้งสองจำนวนให้อยู่ในรูปเดียวกันก่อนบวก",
+          "steps": [
+            "1/8 = 0.125 จึงได้ 3/8 = 0.375",
+            "0.375 = 37.5% ตอนนี้ทั้งสองจำนวนเป็นร้อยละเหมือนกัน",
+            "นำมาบวก: 37.5% + 15% = 52.5%"
+          ],
+          "answer": "52.5%",
+          "trap": "อย่าบวก 3/8 กับเลข 15 ตรง ๆ เพราะเครื่องหมาย % หมายถึงต่อหนึ่งร้อย"
+        }
+      ]
+    }
+  },
+  "qr-ratios-percents": {
+    "en": {
+      "skills": [
+        "Convert ratio parts to a total.",
+        "Name the base before applying a percent.",
+        "Chain and reverse percent multipliers.",
+        "Weight subgroup rates by the denominator of each group."
+      ],
+      "worked": [
+        {
+          "prompt": "40 orders have a 15% return rate and 60 orders have a 5% return rate. What is the overall rate?",
+          "steps": [
+            "Rebuild counts: 40×.15=6, and 60×.05=3.",
+            "Add returns and orders separately: 9 returns out of 100.",
+            "Divide 9 by 100."
+          ],
+          "answer": "9%",
+          "trap": "A simple average gives 10% only if groups are equally sized."
+        },
+        {
+          "prompt": "A delivery app’s late rate fell from 12% to 9%. By how many percentage points did it fall, and what was its percent decrease?",
+          "steps": [
+            "Subtract rates: 12%−9%=3 percentage points.",
+            "Use the original 12% as the base: 3÷12=.25."
+          ],
+          "answer": "3 percentage points; 25%",
+          "trap": "The points difference and a relative percent decrease answer different questions."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Passes of two types sell in a 3:5 ratio. Out of 104 total, how many are in the smaller group?",
+          "steps": [
+            "The total is 3+5=8 parts.",
+            "One part is 104÷8=13.",
+            "The smaller group is 3×13=39."
+          ],
+          "answer": "39",
+          "trap": "3/5 compares the smaller group to the larger group, not to the total.",
+          "hint": "How many ratio parts make up the entire total?"
+        },
+        {
+          "prompt": "A cable costs ฿720 after a 20% markup then a 25% discount. What was its original price?",
+          "steps": [
+            "Multiply the factors: 1.20×.75=.90.",
+            "This ending price is 90% of the original.",
+            "Reverse by dividing: 720÷.90=800."
+          ],
+          "answer": "฿800",
+          "trap": "Subtracting 25% from 20% ignores the change of base.",
+          "hint": "Represent both changes as separate multipliers on the original price."
+        },
+        {
+          "prompt": "Mix 20% and 50% solutions to make 12 L at 30%. How many liters of the 50% solution are needed?",
+          "steps": [
+            "Let x be liters of the stronger solution, so the weaker one contributes 12−x.",
+            "Balance solute: .50x+.20(12−x)=.30×12.",
+            "Simplify .30x=1.20 and divide."
+          ],
+          "answer": "4 L",
+          "trap": "8 L is the amount of weaker solution.",
+          "hint": "Choose a variable for the stronger solution and use liters of pure substance as the conserved quantity."
+        },
+        {
+          "prompt": "The sorted wait times (minutes) are 3, 5, 8, 11, and 13. If the shortest remains the same but the longest becomes 23, how do the mean, median, and range change?",
+          "hint": "Recompute each statistic independently; replacing the largest number may not change the middle position.",
+          "steps": [
+            "The total rises by 10 across the same five observations, so the mean rises by 10/5=2 minutes.",
+            "The third value is still 8, so the median is unchanged. The maximum rises by 10 and the minimum stays 3, so the range rises by 10."
+          ],
+          "answer": "Mean +2 min, median unchanged, range +10 min.",
+          "trap": "The range is max − min, not a measure of the middle value."
+        },
+        {
+          "prompt": "Each of four travel times, 12, 16, 20 and 24 minutes, increases by six minutes. How do the mean, range and standard deviation change?",
+          "hint": "Imagine sliding all four points the same distance along a number line.",
+          "steps": [
+            "The mean moves six minutes, from 18 to 24.",
+            "Both the maximum and minimum move six, so their difference remains 12.",
+            "Each value stays the same distance from the new mean, so standard deviation is unchanged."
+          ],
+          "answer": "Mean rises by 6 minutes; range and standard deviation are unchanged.",
+          "trap": "Adding a constant moves the center without stretching the data."
+        }
+      ]
+    },
+    "th": {
+      "skills": [
+        "แปลงส่วนของอัตราส่วนเป็นจำนวนรวม",
+        "ระบุฐานก่อนคิดร้อยละ",
+        "คูณตัวคูณร้อยละต่อเนื่องและย้อนกลับด้วยการหาร",
+        "ถ่วงอัตราของแต่ละกลุ่มด้วยตัวหารของกลุ่มนั้น"
+      ],
+      "worked": [
+        {
+          "prompt": "คำสั่งซื้อ 40 รายการมีอัตราคืน 15% อีก 60 รายการมีอัตราคืน 5% อัตราคืนรวมเท่าไร?",
+          "steps": [
+            "หาจำนวนที่คืน: 40×.15=6 และ 60×.05=3",
+            "รวมจำนวนคืนและยอดสั่งซื้อแยกกัน: คืน 9 จาก 100 รายการ",
+            "หาร 9 ด้วย 100"
+          ],
+          "answer": "9%",
+          "trap": "เฉลี่ยตรง ๆ ได้ 10% ซึ่งถูกต้องเมื่อสองกลุ่มมีขนาดเท่ากันเท่านั้น"
+        },
+        {
+          "prompt": "อัตราส่งช้าลดจาก 12% เหลือ 9% ลดลงกี่จุดเปอร์เซ็นต์และลดลงกี่เปอร์เซ็นต์เมื่อเทียบกับเดิม?",
+          "steps": [
+            "ลบอัตรา: 12%−9%=3 จุดเปอร์เซ็นต์",
+            "ใช้ 12% เดิมเป็นฐาน: 3÷12=.25"
+          ],
+          "answer": "3 จุดเปอร์เซ็นต์; 25%",
+          "trap": "ผลต่างเป็นจุดเปอร์เซ็นต์กับร้อยละที่ลดเมื่อเทียบฐานตอบคนละคำถาม"
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "บัตรสองประเภทขายได้ในอัตราส่วน 3:5 รวม 104 ใบ กลุ่มเล็กมีกี่ใบ?",
+          "steps": [
+            "ทั้งหมดมี 3+5=8 ส่วน",
+            "หนึ่งส่วนคือ 104÷8=13",
+            "กลุ่มเล็กมี 3×13=39"
+          ],
+          "answer": "39",
+          "trap": "3/5 เป็นอัตราเทียบกลุ่มใหญ่ ไม่ใช่ส่วนของยอดรวม",
+          "hint": "ยอดรวมประกอบด้วยส่วนตามอัตราส่วนทั้งหมดกี่ส่วน?"
+        },
+        {
+          "prompt": "สายเคเบิลราคา ฿720 หลังขึ้นราคา 20% แล้วลด 25% ราคาเดิมเท่าไร?",
+          "steps": [
+            "คูณตัวคูณ: 1.20×.75=.90",
+            "ราคาสุดท้ายคือ 90% ของราคาเดิม",
+            "หารกลับ: 720÷.90=800"
+          ],
+          "answer": "฿800",
+          "trap": "บวกลบเปอร์เซ็นต์ตรง ๆ ไม่ได้เพราะฐานเปลี่ยน",
+          "hint": "เขียนการเปลี่ยนแปลงทั้งสองครั้งเป็นตัวคูณคนละตัว"
+        },
+        {
+          "prompt": "ผสมสารละลาย 20% กับ 50% ให้ได้ 12 ลิตรที่ 30% ต้องใช้สาร 50% กี่ลิตร?",
+          "steps": [
+            "ให้ x เป็นลิตรของสารเข้มกว่า สารอ่อนกว่าจึงมี 12−x ลิตร",
+            "เทียบปริมาณตัวถูกละลาย: .50x+.20(12−x)=.30×12",
+            "จัดรูปได้ .30x=1.20 แล้วหาร"
+          ],
+          "answer": "4 ลิตร",
+          "trap": "8 ลิตรคือปริมาณสารละลายที่เข้มข้นน้อยกว่า",
+          "hint": "กำหนดตัวแปรแทนปริมาตรของสารละลายเข้มข้นกว่า แล้วเทียบปริมาตรสารบริสุทธิ์ก่อนและหลังผสม"
+        },
+        {
+          "prompt": "เวลารอเรียงจากน้อยไปมากคือ 3, 5, 8, 11 และ 13 นาที ถ้าค่ามากที่สุดเปลี่ยนเป็น 23 โดยค่าอื่นคงเดิม ค่าเฉลี่ย มัธยฐาน และพิสัยเปลี่ยนอย่างไร?",
+          "hint": "แยกคำนวณทีละตัว การเปลี่ยนค่าสูงสุดอาจไม่เปลี่ยนค่าตรงกลาง",
+          "steps": [
+            "ผลรวมเพิ่ม 10 นาที แต่ยังมี 5 ค่า ค่าเฉลี่ยจึงเพิ่ม 10/5=2 นาที",
+            "ค่าที่ 3 ยังเป็น 8 มัธยฐานจึงไม่เปลี่ยน ค่าสูงสุดเพิ่ม 10 ขณะที่ค่าต่ำสุดคงที่ พิสัยจึงเพิ่ม 10"
+          ],
+          "answer": "ค่าเฉลี่ยเพิ่ม 2 นาที มัธยฐานเท่าเดิม พิสัยเพิ่ม 10 นาที",
+          "trap": "พิสัยคือค่าสูงสุดลบค่าต่ำสุด ไม่ใช่ค่าตรงกลาง"
+        },
+        {
+          "prompt": "เวลาเดินทาง 12, 16, 20 และ 24 นาที เพิ่มขึ้นค่าละ 6 นาที ค่าเฉลี่ย พิสัย และส่วนเบี่ยงเบนมาตรฐานจะเปลี่ยนอย่างไร?",
+          "hint": "นึกภาพเลื่อนข้อมูลทั้งสี่จุดไปบนเส้นจำนวนทีละระยะเท่ากัน",
+          "steps": [
+            "ค่าเฉลี่ยเพิ่มขึ้น 6 นาที จาก 18 เป็น 24",
+            "ค่าสูงสุดและต่ำสุดเพิ่มเท่ากัน ผลต่างจึงยังเท่ากับ 12",
+            "แต่ละค่าห่างจากค่าเฉลี่ยใหม่เท่าเดิม ส่วนเบี่ยงเบนมาตรฐานจึงไม่เปลี่ยน"
+          ],
+          "answer": "ค่าเฉลี่ยเพิ่ม 6 นาที ส่วนพิสัยและส่วนเบี่ยงเบนมาตรฐานไม่เปลี่ยน",
+          "trap": "การบวกค่าคงที่เลื่อนข้อมูลทั้งชุด แต่ไม่ได้ทำให้ข้อมูลกระจายกว้างขึ้น"
+        }
+      ]
+    }
+  },
+  "qr-rates-work": {
+    "en": {
+      "skills": [
+        "Track what each rate measures and align its units.",
+        "Convert completion time into work per unit time.",
+        "Add cooperating rates and subtract opposing rates.",
+        "Use total distance divided by total time for average speed.",
+        "Translate motion into a closing or separation rate."
+      ],
+      "worked": [
+        {
+          "prompt": "Two copiers can complete a batch in 6 and 9 minutes respectively. How long will one batch take if they work together at those constant rates?",
+          "steps": [
+            "Choose 18 equal units for one batch.",
+            "Rates: 18÷6=3 and 18÷9=2 units/min.",
+            "Together the rate is 5 units/min, so 18÷5=3.6 min.",
+            "0.6 minute equals 36 seconds."
+          ],
+          "answer": "3 min 36 sec",
+          "trap": "Averaging times gives 7.5 min, slower than the faster copier alone."
+        },
+        {
+          "prompt": "A printer can finish a job in 12 minutes. After it runs alone for 4 minutes, a second printer that can do the whole job in 24 minutes joins. How much longer does the job take?",
+          "steps": [
+            "After 4 minutes the first printer has done 4/12=1/3 of the job.",
+            "Remaining work is 2/3.",
+            "Combined rate is 1/12+1/24=1/8 job/min.",
+            "Time remaining is (2/3)÷(1/8)=16/3 minutes."
+          ],
+          "answer": "5 min 20 sec more",
+          "trap": "9 min 20 sec is the full elapsed time, not the time remaining."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "You ride 18 km outward at 12 km/h and return along the same route at 18 km/h. What is your average speed?",
+          "steps": [
+            "Outward time: 18÷12=1.5 h.",
+            "Return time: 18÷18=1 h.",
+            "Average speed is 36÷2.5."
+          ],
+          "answer": "14.4 km/h",
+          "trap": "15 km/h merely averages the two speeds without weighting by time.",
+          "hint": "Calculate the duration of each leg before averaging anything."
+        },
+        {
+          "prompt": "A tap fills a tank in 10 h; a drain empties a full tank in 15 h. If both operate at constant rates starting from empty, how long until full?",
+          "steps": [
+            "The drain opposes the tap: net rate 1/10−1/15=1/30 tank/h.",
+            "One tank takes 1÷(1/30)=30 hours."
+          ],
+          "answer": "30 h",
+          "trap": "Adding treats the drain as a second tap.",
+          "hint": "Write each rate in tanks per hour and give the drain the opposite sign."
+        },
+        {
+          "prompt": "Two trains 96 km apart travel toward each other at 44 and 52 km/h. How far has the slower train traveled when they meet?",
+          "steps": [
+            "The distance shrinks at 44+52=96 km/h.",
+            "Meeting time is 96÷96=1 h.",
+            "The slower train travels 44×1=44 km."
+          ],
+          "answer": "44 km",
+          "trap": "48 km assumes equal distances despite different speeds.",
+          "hint": "How quickly is the gap itself shrinking?"
+        },
+        {
+          "prompt": "A filling machine processes 90 bottles per hour for 40 minutes, then 120 per hour for 25 minutes. How many bottles does it process altogether?",
+          "hint": "Convert each interval from minutes to hours before multiplying by its rate.",
+          "steps": [
+            "The first run makes 90×40/60=60 bottles.",
+            "The second makes 120×25/60=50 bottles; add the two counts."
+          ],
+          "answer": "110 bottles",
+          "trap": "Do not average the two rates and treat the two intervals as equal."
+        },
+        {
+          "prompt": "A ticket gate scans 45 tickets every 90 seconds at a constant rate. How many tickets does it scan in 8 minutes?",
+          "hint": "Write the rate with units and match seconds with seconds or minutes with minutes.",
+          "steps": [
+            "90 seconds = 1.5 minutes.",
+            "45 ÷ 1.5 = 30 tickets per minute.",
+            "Multiply by 8 minutes to get 240 tickets."
+          ],
+          "answer": "240 tickets",
+          "trap": "Do not multiply tickets per second by minutes without converting."
+        }
+      ]
+    },
+    "th": {
+      "skills": [
+        "ระบุว่าอัตราแต่ละตัววัดอะไรแล้วปรับหน่วยให้ตรงกัน",
+        "แปลงเวลาที่ใช้ทำงานหนึ่งชิ้นเป็นปริมาณงานต่อหน่วยเวลา",
+        "บวกอัตราเมื่อช่วยกันและลบเมื่อทำตรงข้ามกัน",
+        "หาอัตราเร็วเฉลี่ยด้วยระยะทางรวมหารด้วยเวลารวม",
+        "แปลการเคลื่อนที่เป็นอัตราที่ระยะห่างลดลงหรือเพิ่มขึ้น"
+      ],
+      "worked": [
+        {
+          "prompt": "เครื่องถ่ายเอกสารสองเครื่องพิมพ์งานหนึ่งชุดได้ใน 6 และ 9 นาทีตามลำดับ ถ้าแบ่งงานกันและทำด้วยอัตราคงที่ จะใช้เวลาเท่าไร?",
+          "steps": [
+            "กำหนดงานหนึ่งชุดเป็น 18 หน่วย",
+            "อัตราทั้งสองคือ 18÷6=3 และ 18÷9=2 หน่วยต่อนาที",
+            "ทำพร้อมกันได้ 5 หน่วยต่อนาที จึงใช้ 18÷5=3.6 นาที",
+            "แปลง 0.6 นาทีเป็น 36 วินาที"
+          ],
+          "answer": "3 นาที 36 วินาที",
+          "trap": "เฉลี่ยเวลาได้ 7.5 นาที ซึ่งช้ากว่าเครื่องที่เร็วที่สุดทำงานลำพัง"
+        },
+        {
+          "prompt": "เครื่องพิมพ์แรกทำงานหนึ่งชิ้นเสร็จใน 12 นาที หลังทำคนเดียว 4 นาที เครื่องที่สองซึ่งทำงานทั้งชิ้นได้ใน 24 นาทีเข้ามาช่วย ต้องใช้เวลาอีกเท่าไร?",
+          "steps": [
+            "หลัง 4 นาที เครื่องแรกทำไป 4/12=1/3 ของงาน",
+            "งานเหลือ 2/3",
+            "อัตรารวมคือ 1/12+1/24=1/8 งานต่อนาที",
+            "เวลาที่เหลือคือ (2/3)÷(1/8)=16/3 นาที"
+          ],
+          "answer": "อีก 5 นาที 20 วินาที",
+          "trap": "9 นาที 20 วินาทีคือเวลารวม ไม่ใช่เวลาที่เหลือ"
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "ปั่นไป 18 กม. ที่ 12 กม./ชม. และกลับเส้นทางเดิมที่ 18 กม./ชม. อัตราเร็วเฉลี่ยเท่าไร?",
+          "steps": [
+            "เวลาขาไป 18÷12=1.5 ชม.",
+            "เวลาขากลับ 18÷18=1 ชม.",
+            "เฉลี่ยได้ 36÷2.5"
+          ],
+          "answer": "14.4 กม./ชม.",
+          "trap": "15 กม./ชม. เฉลี่ยอัตราเร็วโดยไม่ถ่วงเวลาด้วย",
+          "hint": "หาเวลาที่ใช้ในแต่ละช่วงก่อนคิดค่าเฉลี่ย"
+        },
+        {
+          "prompt": "ก๊อกเติมถังได้ใน 10 ชม. และท่อระบายถังเต็มได้ใน 15 ชม. ถ้าเปิดทั้งคู่ด้วยอัตราคงที่ตั้งแต่ถังเปล่า จะเต็มเมื่อไร?",
+          "steps": [
+            "ท่อระบายสวนกับก๊อก: อัตราสุทธิ 1/10−1/15=1/30 ถังต่อชั่วโมง",
+            "หนึ่งถังใช้เวลา 1÷(1/30)=30 ชั่วโมง"
+          ],
+          "answer": "30 ชั่วโมง",
+          "trap": "บวกอัตราเท่ากับคิดว่าท่อระบายกำลังเติมน้ำ",
+          "hint": "เขียนอัตราเป็นหน่วยถังต่อชั่วโมง และให้เครื่องหมายของท่อระบายตรงข้ามกับก๊อกเติม"
+        },
+        {
+          "prompt": "รถไฟสองขบวนอยู่ห่างกัน 96 กม. วิ่งเข้าหากันที่ 44 และ 52 กม./ชม. เมื่อมาถึงจุดเดียวกัน ขบวนช้าเดินทางกี่กิโลเมตร?",
+          "steps": [
+            "ระยะห่างลดด้วยอัตรา 44+52=96 กม./ชม.",
+            "พบกันเมื่อผ่าน 96÷96=1 ชม.",
+            "ขบวนช้าเดินทาง 44×1=44 กม."
+          ],
+          "answer": "44 กม.",
+          "trap": "48 กม. สมมติว่าทั้งสองเดินทางเท่ากันทั้งที่เร็วไม่เท่ากัน",
+          "hint": "ระยะห่างระหว่างรถไฟลดลงเร็วเท่าไร?"
+        },
+        {
+          "prompt": "เครื่องบรรจุทำงานที่ 90 ขวดต่อชั่วโมงเป็นเวลา 40 นาที แล้วเปลี่ยนเป็น 120 ขวดต่อชั่วโมงอีก 25 นาที ผลิตรวมกี่ขวด?",
+          "hint": "แปลงเวลาของแต่ละช่วงจากนาทีเป็นชั่วโมงก่อนคูณอัตรา",
+          "steps": [
+            "ช่วงแรกผลิตได้ 90×40/60=60 ขวด",
+            "ช่วงที่สองผลิตได้ 120×25/60=50 ขวด แล้วบวกจำนวนขวดทั้งสองช่วง"
+          ],
+          "answer": "110 ขวด",
+          "trap": "อย่าเฉลี่ยสองอัตราตรง ๆ เพราะเวลาของสองช่วงไม่เท่ากัน"
+        },
+        {
+          "prompt": "ประตูตรวจบัตรสแกนได้ 45 ใบทุก 90 วินาทีด้วยอัตราคงที่ ใน 8 นาทีจะสแกนได้กี่ใบ?",
+          "hint": "เขียนหน่วยของอัตรา แล้วเปลี่ยนเวลาให้เป็นหน่วยเดียวกัน",
+          "steps": [
+            "90 วินาทีเท่ากับ 1.5 นาที",
+            "45 ÷ 1.5 = 30 ใบต่อนาที",
+            "คูณด้วย 8 นาที ได้ 240 ใบ"
+          ],
+          "answer": "240 ใบ",
+          "trap": "อย่าคูณอัตราใบต่อวินาทีด้วยจำนวนนาทีโดยไม่แปลงหน่วย"
+        }
+      ]
+    }
+  },
+  "qr-algebra-inequalities": {
+    "en": {
+      "skills": [
+        "Name the unknown and its domain before translating.",
+        "Use substitution or elimination and check both conditions.",
+        "Reverse an inequality when multiplying or dividing by a negative.",
+        "Interpret absolute value as distance.",
+        "Check endpoints and forbidden denominators."
+      ],
+      "worked": [
+        {
+          "prompt": "A delivery service charges ฿72 plus ฿9 per km. Another charges ฿126 plus ฿6 per km. At what distances is the first strictly cheaper?",
+          "steps": [
+            "Let d≥0 be the distance. Write 72+9d<126+6d.",
+            "Subtract 6d and 72 to get 3d<54.",
+            "Divide by positive 3: d<18.",
+            "At exactly 18 km both cost ฿234."
+          ],
+          "answer": "0≤d<18 km",
+          "trap": "Do not include 18 unless an equal price is allowed."
+        },
+        {
+          "prompt": "The temperatures x that trigger a sensor satisfy |x−18|≥4. Describe the full range.",
+          "steps": [
+            "",
+            "x−18",
+            " is distance from 18.",
+            "Move 4 units left and right: boundaries are 14 and 22.",
+            "Values at least 4 units away are outside the interval, including the boundaries."
+          ],
+          "answer": "x≤14 or x≥22",
+          "trap": "14≤x≤22 is the inside region, not the outside."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "14 passes cost ฿1,020 in total. A standard pass costs ฿90 and a student pass ฿60. How many standard passes were sold?",
+          "steps": [
+            "If all were student passes the cost would be 14×60=840.",
+            "The excess is ฿180, and each standard pass adds ฿30.",
+            "180÷30=6. Check: 6×90+8×60=1,020."
+          ],
+          "answer": "6",
+          "trap": "8 is the number of student passes.",
+          "hint": "Start from the hypothetical cost if every pass were a student pass."
+        },
+        {
+          "prompt": "Solve 7−3x≤16.",
+          "steps": [
+            "Subtract 7: −3x≤9.",
+            "Divide by −3 and reverse the inequality.",
+            "Verify that x=0 satisfies the original."
+          ],
+          "answer": "x≥−3",
+          "trap": "x≤−3 would wrongly accept x=−4.",
+          "hint": "Be careful about what happens when dividing both sides by a negative number."
+        },
+        {
+          "prompt": "How many integers satisfy |x−3|<4?",
+          "steps": [
+            "Distance from 3 is strictly under 4.",
+            "This means −1<x<7.",
+            "The integers are 0,1,2,3,4,5,6."
+          ],
+          "answer": "7",
+          "trap": "9 incorrectly counts the two excluded endpoints.",
+          "hint": "Read absolute value as distance from a point. Does a strict bound include the endpoints?"
+        },
+        {
+          "prompt": "In an arithmetic sequence, the fourth term is 19 and the ninth term is 39. What is the fifteenth term?",
+          "hint": "Count the equal-sized jumps between the known term positions.",
+          "steps": [
+            "From term 4 to term 9 are five jumps, so each adds (39−19)/5=4.",
+            "From term 9 to term 15 are six more jumps: 39+6×4=63."
+          ],
+          "answer": "63",
+          "trap": "Do not divide the difference by six by counting both endpoint terms as jumps."
+        },
+        {
+          "prompt": "If t>0 and 2^(2t) − 5×2^t + 4 = 0, what is t?",
+          "hint": "Replace 2^t with a single letter. What does 2^(2t) become?",
+          "steps": [
+            "Let y=2^t. Then 2^(2t)=y².",
+            "Factor y²−5y+4=(y−1)(y−4), giving y=1 or y=4.",
+            "2^0=1 is excluded by t>0. 2²=4, so t=2."
+          ],
+          "answer": "2",
+          "trap": "The values 1 and 4 are values of y, not t. Convert back and reapply the domain."
+        }
+      ]
+    },
+    "th": {
+      "skills": [
+        "กำหนดตัวแปรและชนิดของค่าก่อนแปลโจทย์",
+        "ใช้การแทนค่าหรือกำจัดตัวแปรแล้วตรวจทั้งสองเงื่อนไข",
+        "กลับเครื่องหมายอสมการเมื่อคูณหรือหารด้วยจำนวนลบ",
+        "มองค่าสัมบูรณ์เป็นระยะห่าง",
+        "ตรวจค่าที่ขอบและค่าที่ทำให้ตัวหารเป็นศูนย์"
+      ],
+      "worked": [
+        {
+          "prompt": "บริการแรกคิด ฿72 บวก ฿9 ต่อกิโลเมตร อีกบริการคิด ฿126 บวก ฿6 ต่อกิโลเมตร บริการแรกถูกกว่าที่ระยะเท่าไร?",
+          "steps": [
+            "ให้ d≥0 เป็นระยะทาง เขียน 72+9d<126+6d",
+            "ลบ 6d และ 72 ได้ 3d<54",
+            "หารด้วย 3 ซึ่งเป็นบวก ได้ d<18",
+            "ที่ 18 กม. ทั้งสองคิด ฿234 เท่ากัน"
+          ],
+          "answer": "0≤d<18 กม.",
+          "trap": "ไม่รวม 18 เพราะโจทย์ถามว่าถูกกว่า ไม่ใช่ถูกกว่าหรือเท่ากัน"
+        },
+        {
+          "prompt": "อุณหภูมิ x ที่ทำให้เซนเซอร์ทำงานต้องเป็นไปตาม |x−18|≥4 จงหาช่วงคำตอบทั้งหมด",
+          "steps": [
+            "",
+            "x−18",
+            " คือระยะจาก 18",
+            "ถอยและเดินหน้า 4 หน่วย ได้ขอบที่ 14 และ 22",
+            "ค่าที่ห่างอย่างน้อย 4 หน่วยอยู่ด้านนอกและรวมขอบ"
+          ],
+          "answer": "x≤14 หรือ x≥22",
+          "trap": "14≤x≤22 คือช่วงด้านใน ไม่ใช่ด้านนอก"
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "บัตร 14 ใบราคารวม ฿1,020 บัตรทั่วไป ฿90 นักเรียน ฿60 มีกี่ใบที่เป็นบัตรทั่วไป?",
+          "steps": [
+            "ถ้าทุกใบเป็นบัตรนักเรียนจะจ่าย 14×60=฿840",
+            "ส่วนเกินคือ ฿180 บัตรทั่วไปแพงกว่าใบละ ฿30",
+            "180÷30=6 ตรวจได้จาก 6×90+8×60=1,020"
+          ],
+          "answer": "6",
+          "trap": "8 คือจำนวนบัตรนักเรียน",
+          "hint": "เริ่มจากสมมติให้บัตรทุกใบเป็นบัตรนักเรียน"
+        },
+        {
+          "prompt": "แก้อสมการ 7−3x≤16",
+          "steps": [
+            "ลบ 7 ได้ −3x≤9",
+            "หารด้วย −3 และกลับเครื่องหมายอสมการ",
+            "ตรวจว่า x=0 ทำให้ประโยคเดิมเป็นจริง"
+          ],
+          "answer": "x≥−3",
+          "trap": "x≤−3 จะรับ x=−4 ทั้งที่ไม่ผ่าน",
+          "hint": "ระวังทิศทางเครื่องหมายเมื่อหารทั้งสองข้างด้วยจำนวนลบ"
+        },
+        {
+          "prompt": "จำนวนเต็มที่ทำให้ |x−3|<4 มีกี่จำนวน?",
+          "steps": [
+            "ระยะจาก 3 ต้องน้อยกว่า 4",
+            "ได้ −1<x<7",
+            "จำนวนเต็มคือ 0,1,2,3,4,5,6"
+          ],
+          "answer": "7",
+          "trap": "9 นับปลายช่วงสองค่าที่โจทย์ไม่รวม",
+          "hint": "มองค่าสัมบูรณ์เป็นระยะห่างจากจุดหนึ่ง แล้วตรวจว่าอสมการแบบเข้มรวมปลายช่วงหรือไม่"
+        },
+        {
+          "prompt": "ลำดับเลขคณิตหนึ่งมีพจน์ที่ 4 เท่ากับ 19 และพจน์ที่ 9 เท่ากับ 39 พจน์ที่ 15 เท่ากับเท่าไร?",
+          "hint": "นับจำนวนช่วงก้าวระหว่างตำแหน่งพจน์ที่รู้ค่า",
+          "steps": [
+            "จากพจน์ที่ 4 ถึงพจน์ที่ 9 มี 5 ช่วง ผลต่างร่วมคือ (39−19)/5=4",
+            "จากพจน์ที่ 9 ถึงพจน์ที่ 15 มีอีก 6 ช่วง จึงได้ 39+6×4=63"
+          ],
+          "answer": "63",
+          "trap": "อย่านับรวมสองตำแหน่งปลายเป็นจำนวนช่วงแล้วหารด้วย 6"
+        },
+        {
+          "prompt": "ถ้า t>0 และ 2^(2t) − 5×2^t + 4 = 0 แล้ว t เท่ากับเท่าไร?",
+          "hint": "แทน 2^t ด้วยตัวแปรเดียว แล้ว 2^(2t) จะอยู่ในรูปใด?",
+          "steps": [
+            "กำหนด y=2^t จึงเขียน 2^(2t) เป็น y² ได้",
+            "แยกตัวประกอบ y²−5y+4=(y−1)(y−4) ได้ y=1 หรือ y=4",
+            "2^0=1 แต่ t ต้องมากกว่า 0 จึงเหลือ 2²=4 และ t=2"
+          ],
+          "answer": "2",
+          "trap": "1 และ 4 เป็นค่าของ y ไม่ใช่ t ต้องแทนกลับและตรวจเงื่อนไข"
+        }
+      ]
+    }
+  },
+  "qr-combinatorics-prob": {
+    "en": {
+      "skills": [
+        "Decide whether order matters and whether reuse is allowed.",
+        "Multiply available choices for sequential slots.",
+        "Add disjoint cases, and correct overlap when needed.",
+        "Count an opposite event to handle “at least one.”",
+        "Update the denominator for draws without replacement."
+      ],
+      "worked": [
+        {
+          "prompt": "A bag holds 5 white and 3 black tiles. Draw two without replacement. What is the probability of at least one black tile?",
+          "steps": [
+            "Opposite event: both tiles are white.",
+            "Probability of that event is 5/8×4/7=5/14.",
+            "Subtract from 1."
+          ],
+          "answer": "9/14",
+          "trap": "5/8×5/8 assumes replacement."
+        },
+        {
+          "prompt": "Of 40 club members, 19 joined a design workshop, 16 joined a coding workshop, and 7 joined both. How many joined neither?",
+          "steps": [
+            "Adding 19+16 counts the 7 members in both groups twice.",
+            "Joined at least one: 19+16−7=28.",
+            "Joined neither: 40−28=12."
+          ],
+          "answer": "12",
+          "trap": "40−(19+16)=5 forgets to account for the overlap."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Form a two-digit code from {1,2,3,4,5} without repeats. How many codes end in an even digit?",
+          "steps": [
+            "Fill the most restricted slot first: the last digit is 2 or 4.",
+            "Four digits then remain for the first slot.",
+            "Multiply 2×4=8."
+          ],
+          "answer": "8",
+          "trap": "10 counts 22 and 44, which are disallowed.",
+          "hint": "Fill the more restricted slot first."
+        },
+        {
+          "prompt": "Choose two people from 4 analysts and 3 designers, with at least one designer. How many teams are possible?",
+          "steps": [
+            "Total unordered pairs: 7×6÷2=21.",
+            "Pairs with no designer: 4×3÷2=6.",
+            "Subtract: 21−6=15."
+          ],
+          "answer": "15",
+          "trap": "12 counts only one designer with one analyst, missing two-designer teams.",
+          "hint": "Find an easy-to-count complement among all unordered pairs."
+        },
+        {
+          "prompt": "A fair six-sided die is rolled twice. Given that the first result is 4, what is the probability of a sum of at least 9?",
+          "steps": [
+            "The first roll is fixed by the condition.",
+            "The second roll must be 5 or 6.",
+            "Two of six equally likely results work: 2/6=1/3."
+          ],
+          "answer": "1/3",
+          "trap": "10/36 ignores the condition that the first result is 4.",
+          "hint": "Keep the first roll fixed and count only outcomes of the second roll."
+        },
+        {
+          "prompt": "Of 80 applicants, 46 know SQL, 36 know Python, and 18 know both. How many know neither?",
+          "hint": "A person in both groups is counted twice when you add the group sizes.",
+          "steps": [
+            "The number who know at least one is 46+36−18=64.",
+            "Subtract that union from all 80 applicants: 80−64=16."
+          ],
+          "answer": "16 applicants",
+          "trap": "Adding both groups without subtracting their overlap yields the impossible total of 82."
+        }
+      ]
+    },
+    "th": {
+      "skills": [
+        "ตรวจว่าลำดับมีผลหรือไม่และใช้ซ้ำได้ไหม",
+        "คูณจำนวนทางเลือกในแต่ละตำแหน่งที่เลือกต่อกัน",
+        "บวกกรณีที่ไม่ทับกันและหักส่วนซ้ำเมื่อจำเป็น",
+        "ใช้เหตุการณ์ตรงข้ามเมื่อเจอ “อย่างน้อยหนึ่ง”",
+        "ปรับตัวหารทุกครั้งที่หยิบแล้วไม่ใส่คืน"
+      ],
+      "worked": [
+        {
+          "prompt": "ถุงมีแผ่นสีขาว 5 แผ่นและสีดำ 3 แผ่น หยิบสองแผ่นโดยไม่ใส่คืน โอกาสได้สีดำอย่างน้อยหนึ่งแผ่นเท่าไร?",
+          "steps": [
+            "เหตุการณ์ตรงข้ามคือได้สีขาวทั้งสองแผ่น",
+            "ความน่าจะเป็นคือ 5/8×4/7=5/14",
+            "นำไปลบจาก 1"
+          ],
+          "answer": "9/14",
+          "trap": "5/8×5/8 คือกรณีใส่คืน"
+        },
+        {
+          "prompt": "สมาชิกชมรม 40 คน เข้ากิจกรรมออกแบบ 19 คน เข้ากิจกรรมเขียนโค้ด 16 คน และเข้าทั้งสองกิจกรรม 7 คน มีกี่คนที่ไม่เข้าทั้งสองกิจกรรมเลย?",
+          "steps": [
+            "เมื่อบวก 19+16 จะนับสมาชิกที่เข้าทั้งสองกิจกรรม 7 คนซ้ำ",
+            "เข้ากิจกรรมอย่างน้อยหนึ่งอย่าง 19+16−7=28 คน",
+            "ไม่เข้ากิจกรรมเลย 40−28=12 คน"
+          ],
+          "answer": "12",
+          "trap": "40−(19+16)=5 ลืมหักจำนวนที่นับซ้ำ"
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "สร้างรหัสสองหลักจาก {1,2,3,4,5} โดยไม่ใช้ซ้ำ มีกี่รหัสที่ลงท้ายด้วยเลขคู่?",
+          "steps": [
+            "เริ่มจากตำแหน่งที่มีข้อจำกัดมากสุด: หลักท้ายเป็น 2 หรือ 4",
+            "เหลือ 4 ทางเลือกให้หลักแรก",
+            "คูณ 2×4=8"
+          ],
+          "answer": "8",
+          "trap": "10 นับ 22 และ 44 ที่โจทย์ห้าม",
+          "hint": "เริ่มเลือกหลักที่มีเงื่อนไขจำกัดมากกว่า"
+        },
+        {
+          "prompt": "เลือกทีม 2 คนจากนักวิเคราะห์ 4 คนและนักออกแบบ 3 คน ต้องมีนักออกแบบอย่างน้อย 1 คน มีกี่ทีม?",
+          "steps": [
+            "คู่ทั้งหมดแบบไม่เรียงลำดับ 7×6÷2=21",
+            "คู่ที่ไม่มีนักออกแบบ 4×3÷2=6",
+            "ลบออก 21−6=15"
+          ],
+          "answer": "15",
+          "trap": "12 นับเฉพาะทีมที่มีอย่างละคนและตกหล่นทีมนักออกแบบสองคน",
+          "hint": "จากคู่ทั้งหมดที่ไม่สนลำดับ ลองนับกรณีตรงข้ามที่นับง่ายกว่า"
+        },
+        {
+          "prompt": "ทอยลูกเต๋าเที่ยงตรงหกหน้าสองครั้ง เมื่อรู้ว่าครั้งแรกได้ 4 โอกาสที่ผลรวมอย่างน้อย 9 เท่าไร?",
+          "steps": [
+            "ครั้งแรกถูกกำหนดไว้แล้ว",
+            "ครั้งที่สองต้องได้ 5 หรือ 6",
+            "มี 2 ใน 6 ผลลัพธ์ที่เป็นไปได้เท่ากัน ได้ 2/6=1/3"
+          ],
+          "answer": "1/3",
+          "trap": "10/36 ไม่คิดเงื่อนไขว่าครั้งแรกได้ 4",
+          "hint": "กำหนดผลครั้งแรกไว้ตามโจทย์ แล้วนับเฉพาะผลที่เป็นไปได้ของครั้งที่สอง"
+        },
+        {
+          "prompt": "ผู้สมัคร 80 คน มี 46 คนที่ใช้ SQL ได้ 36 คนที่ใช้ Python ได้ และ 18 คนใช้ได้ทั้งสองภาษา มีกี่คนที่ใช้ไม่ได้ทั้งสองภาษา?",
+          "hint": "ผู้ที่อยู่ในสองกลุ่มจะถูกนับสองครั้งเมื่อบวกขนาดกลุ่ม",
+          "steps": [
+            "ผู้ที่ใช้ได้อย่างน้อยหนึ่งภาษามี 46+36−18=64 คน",
+            "นำจำนวนนี้ไปลบจากผู้สมัครทั้งหมด 80−64=16"
+          ],
+          "answer": "16 คน",
+          "trap": "ถ้าบวกสองกลุ่มโดยไม่หักส่วนซ้อน จะได้ 82 คน ซึ่งมากกว่ายอดรวม"
+        }
+      ]
+    }
+  }
+}
