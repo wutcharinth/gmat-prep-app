@@ -43,7 +43,12 @@ export function App() {
   const [topic, setTopic] = useState('');
   const [initialPodcastId] = useState<string | null>(() => readInitialPodcastParam());
   const [initialStudioSection] = useState<StudioArtifactType | null>(() => readInitialStudioParam());
-  const hasDeepLink = Boolean(initialPodcastId || initialStudioSection);
+  // Only the shipped pilot has a public lesson deep link.
+  const [initialLessonId] = useState<string | null>(() =>
+    new URLSearchParams(window.location.search).get('lesson') === 'qr-ratios-percents'
+      ? 'qr-ratios-percents' : null
+  );
+  const hasDeepLink = Boolean(initialPodcastId || initialStudioSection || initialLessonId);
   const [state, setState] = useState<UserState>(() => loadUserState());
   const [user, setUser] = useState<SignedInUser | null>(null);
   const [activeTab, setActiveTab] = useState<NavTab>(() => (hasDeepLink ? 'learn' : 'home'));
@@ -240,7 +245,9 @@ export function App() {
           completedLessons={state.completedLessons}
           learnTab={learnTab}
           setLearnTab={setLearnTab}
-          initialLesson={topic} initialPodcastId={topic && learnTab === 'AUDIO' ? topic + (isThai ? '' : '-en') : initialPodcastId}
+          initialLesson={topic || initialLessonId || ''}
+          startWalkthrough={!topic && Boolean(initialLessonId)}
+          initialPodcastId={topic && learnTab === 'AUDIO' ? topic + (isThai ? '' : '-en') : initialPodcastId}
           initialStudioSection={initialStudioSection}
           onOpenMocks={() => navigate('mocks')}
           onToggleLessonComplete={(id) => {
