@@ -32,7 +32,7 @@ import { DeepDiveVisual } from '../components/DeepDiveVisual';
 import { AudioHubView } from '../components/AudioHubView';
 import { NotebookStudioHub, type StudioArtifactType } from '../components/NotebookStudioHub';
 import { TrickAnimator } from '../components/TrickAnimator';
-import { ThaiRatiosWalkthrough } from '../components/ThaiRatiosWalkthrough';
+import { RatiosWalkthrough } from '../components/RatiosWalkthrough';
 import { TipsPlaybook } from '../components/TipsPlaybook';
 import { StudyOwlMascot } from '../components/StudyOwlMascot';
 import { buildFiveMinuteBriefing } from '../utils/longBriefing';
@@ -134,7 +134,7 @@ export const LearnView: React.FC<LearnViewProps> = ({
     window.scrollTo(0,0);
   };
 
-  const showRatiosWalkthrough = activeLesson.id === 'qr-ratios-percents' && (isThai || startWalkthrough);
+  const showRatiosWalkthrough = activeLesson.id === 'qr-ratios-percents';
   const openRatiosWalkthrough = () => {
     setLessonStep(3);
     requestAnimationFrame(() => {
@@ -145,6 +145,8 @@ export const LearnView: React.FC<LearnViewProps> = ({
   };
   const enrichment = LESSON_ENRICHMENT[activeLesson.id];
   const narrationLang = getVoiceProfileLang(voiceProfile);
+  const podcastLang = showRatiosWalkthrough ? interfaceLang : narrationLang;
+  const podcastIdForLesson = activeLesson.id + (podcastLang === 'en' ? '-en' : '');
   const script = useMemo(() => buildFiveMinuteBriefing(activeLesson, enrichment, narrationLang),
     [activeLesson, enrichment, narrationLang]);
   const minutes = Math.max(1, Math.round((narrationLang === 'en'
@@ -290,7 +292,7 @@ export const LearnView: React.FC<LearnViewProps> = ({
                   </select>
                 </div>
                 <button type="button" className="btn btn-ghost btn-sm" onClick={() => {
-                  setPodcastId(activeLesson.id + (narrationLang === 'en' ? '-en' : ''));
+                  setPodcastId(podcastIdForLesson);
                   setLearnTab('AUDIO');
                 }}>
                   <Radio size={15}/>{isThai ? 'เปิดพอดแคสต์' : 'Open podcast'}
@@ -301,7 +303,7 @@ export const LearnView: React.FC<LearnViewProps> = ({
                 <div>
                   <button type="button" className="btn btn-secondary btn-sm" onClick={openRatiosWalkthrough}>
                     <PlayCircle size={16} aria-hidden="true" />
-                    {isThai ? 'ลองทำตามทีละขั้น' : 'Try the Thai walkthrough'}
+                    {isThai ? 'ลองทำตามทีละขั้น' : 'Try the walkthrough'}
                   </button>
                 </div>
               )}
@@ -526,7 +528,7 @@ export const LearnView: React.FC<LearnViewProps> = ({
                 <div key={`st3-${activeLesson.id}`} className="lesson-stage-card">
                   {showRatiosWalkthrough && (
                     <div id="thai-ratios-walkthrough-entry" tabIndex={-1} style={{ scrollMarginTop: '7rem' }}>
-                      <ThaiRatiosWalkthrough podcastHref="/?podcast=qr-ratios-percents" />
+                      <RatiosWalkthrough lang={interfaceLang} podcastHref={`/?podcast=${podcastIdForLesson}`} />
                     </div>
                   )}
 
