@@ -31,6 +31,7 @@ import { DeepDiveVisual } from '../components/DeepDiveVisual';
 import { AudioHubView } from '../components/AudioHubView';
 import { NotebookStudioHub, type StudioArtifactType } from '../components/NotebookStudioHub';
 import { TrickAnimator } from '../components/TrickAnimator';
+import { ThaiRatiosWalkthrough } from '../components/ThaiRatiosWalkthrough';
 import { TipsPlaybook } from '../components/TipsPlaybook';
 import { StudyOwlMascot } from '../components/StudyOwlMascot';
 import { buildFiveMinuteBriefing } from '../utils/longBriefing';
@@ -55,6 +56,7 @@ interface LearnViewProps {
   learnTab: LearnTab;
   setLearnTab: (tab: LearnTab) => void;
   initialPodcastId?: string | null;
+  initialLessonId?: string | null;
   initialStudioSection?: StudioArtifactType | null;
   onToggleLessonComplete: (lessonId: string) => void;
   onPracticeSubtopic: (section: SectionId, subtopicId: string) => void;
@@ -67,13 +69,14 @@ export const LearnView: React.FC<LearnViewProps> = ({
   completedLessons,
   learnTab, setLearnTab,
   initialPodcastId = null,
+  initialLessonId = null,
   initialStudioSection = null,
   onToggleLessonComplete,
   onPracticeSubtopic,
   onOpenMocks
 }) => {
   const [sectionFilter, setSectionFilter] = useState<'ALL' | SectionId>('ALL');
-  const [selectedId, setSelectedId] = useState<string>(() => CURRICULUM_LESSONS.find(l =>
+  const [selectedId, setSelectedId] = useState<string>(() => initialLessonId ?? CURRICULUM_LESSONS.find(l =>
     !completedLessons.includes(l.id) && (studyTrack !== 'FAST_TRACK' || l.track !== 'DEEP_ONLY')
   )?.id ?? CURRICULUM_LESSONS[0].id);
   const [podcastId, setPodcastId] = useState(initialPodcastId);
@@ -92,7 +95,7 @@ export const LearnView: React.FC<LearnViewProps> = ({
 
   // Interactive Step-by-Step Storyboard State (default) + Full Scroll option
   const [viewMode, setViewMode] = useState<'STEPPER' | 'FULL'>('STEPPER');
-  const [lessonStep, setLessonStep] = useState<number>(0); // 0..4
+  const [lessonStep, setLessonStep] = useState<number>(initialLessonId ? 3 : 0); // 0..4
   const [revealedShortcuts, setRevealedShortcuts] = useState<Record<string, boolean>>({});
   const [exampleStepsShown, setExampleStepsShown] = useState<Record<string, number>>({});
   const [quickAnswers, setQuickAnswers] = useState<Record<string, number>>({});
@@ -112,6 +115,15 @@ export const LearnView: React.FC<LearnViewProps> = ({
   const activeLesson: Lesson =
     visibleLessons.find((l) => l.id === selectedId) ?? visibleLessons[0] ?? CURRICULUM_LESSONS[0];
 
+  const showRatiosWalkthrough = activeLesson.id === 'qr-ratios-percents' && (isThai || initialLessonId === activeLesson.id);
+  const openRatiosWalkthrough = () => {
+    setLessonStep(3);
+    requestAnimationFrame(() => {
+      const walkthrough = document.getElementById('thai-ratios-walkthrough-entry');
+      walkthrough?.scrollIntoView({ block: 'start' });
+      walkthrough?.focus({ preventScroll: true });
+    });
+  };
   const enrichment = LESSON_ENRICHMENT[activeLesson.id];
   const narrationLang = getVoiceProfileLang(voiceProfile);
   const script = useMemo(() => buildFiveMinuteBriefing(activeLesson, enrichment, narrationLang),
@@ -334,6 +346,15 @@ export const LearnView: React.FC<LearnViewProps> = ({
                   <Radio size={15}/>{isThai ? 'เปิดพอดแคสต์' : 'Open podcast'}
                 </button>
               </section>
+
+              {showRatiosWalkthrough && (
+                <div>
+                  <button type="button" className="btn btn-secondary btn-sm" onClick={openRatiosWalkthrough}>
+                    <PlayCircle size={16} aria-hidden="true" />
+                    {isThai ? 'ลองทำตามทีละขั้น' : 'Try the Thai walkthrough'}
+                  </button>
+                </div>
+              )}
 
               {/* Interactive Storyboard Progress Bar */}
               {viewMode === 'STEPPER' && (
@@ -570,6 +591,12 @@ export const LearnView: React.FC<LearnViewProps> = ({
               {/* STEP 4: ANIMATED TRICK WALKTHROUGH & INTERACTIVE STEP-BY-STEP EXAMPLES */}
               {showStep(3) && (
                 <div key={`st3-${activeLesson.id}`} className="lesson-stage-card">
+                  {showRatiosWalkthrough && (
+                    <div id="thai-ratios-walkthrough-entry" tabIndex={-1} style={{ scrollMarginTop: '7rem' }}>
+                      <ThaiRatiosWalkthrough podcastHref="/?podcast=qr-ratios-percents" />
+                    </div>
+                  )}
+
                   {/* Live Animated Trick Walkthrough */}
                   <TrickAnimator lessonId={activeLesson.id} isThai={isThai} />
 
