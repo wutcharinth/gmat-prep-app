@@ -53,8 +53,8 @@ export const PODCAST_EPISODES: PodcastEpisode[] = [
     titleEn: GMAT_MASTER_OVERVIEW_PODCAST_TH.titleEn,
     subtitleTh: 'ภาพรวม GMAT Focus 2026 ครบ 3 พาร์ท • เป้า 675–705+',
     subtitleEn: 'Complete GMAT Focus 2026 Overview • 675–705+ Roadmap',
-    accentFrom: '#0D9488',
-    accentTo: '#0B1F3A'
+    accentFrom: '#9c4b36',
+    accentTo: '#36201c'
   },
   ...CURRICULUM_LESSONS.map((l, idx) => ({
     id: l.id,
@@ -64,8 +64,8 @@ export const PODCAST_EPISODES: PodcastEpisode[] = [
     titleEn: l.title.en,
     subtitleTh: l.summary.th,
     subtitleEn: l.summary.en,
-    accentFrom: l.section === 'QR' ? '#0D9488' : l.section === 'VR' ? '#2563EB' : '#EA580C',
-    accentTo: '#0B1F3A'
+    accentFrom: l.section === 'QR' ? '#9c4b36' : l.section === 'VR' ? '#2563EB' : '#EA580C',
+    accentTo: '#36201c'
   }))
 ];
 

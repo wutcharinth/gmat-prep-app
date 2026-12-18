@@ -1,38 +1,15 @@
 /* Study workspace */
 :root {
   --font-sans: 'Plus Jakarta Sans Variable', 'Noto Sans Thai Variable', system-ui, sans-serif;
-  --bg:#f6f8f9;
-  --ink:#172b31;
-  --ink-2:#3e515c;
-  --muted:#64747d;
-  --border:#e1e8e9;
-  --teal:#047b62;
-  --teal-dark:#046850;
-  --teal-soft:#e1f5ed;
-  --teal-ink:#07654f;
   --sidebar-w:236px;
   --header-h:72px;
   --ink-soft:var(--muted);
-  --shadow-sm:0 2px 4px #182e3504;
-  --shadow-md:0 6px 16px #182e350a;
+  --shadow-sm:0 2px 4px #46201a04;
+  --shadow-md:0 6px 16px #46201a0a;
   --shadow-plush:var(--shadow-sm);
 }
-[data-theme=dark] {
-  color-scheme:dark;
-  --ink:#edf6f9;
-  --ink-2:#cbdde3;
-  --bg:#0d181e;
-  --surface:#14252d;
-  --surface-2:#1a3039;
-  --surface-hover:#203942;
-  --border:#2a404a;
-  --muted:#abc0c6;
-  --teal:#52d5b3;
-  --teal-dark:#75ecc6;
-  --teal-ink:#8ff6d1;
-  --teal-soft:#16443e;
-}
-:focus-visible {outline:3px solid #3ca895;outline-offset:3px}
+[data-theme=dark] {color-scheme:dark}
+:focus-visible {outline:3px solid #be7157;outline-offset:3px}
 button, a, input, select {touch-action:manipulation}
 button {transition:background-color .16s,color .16s,border-color .16s}
 button svg {flex-shrink:0}
@@ -40,7 +17,7 @@ button svg {flex-shrink:0}
 .sidebar {background:var(--surface);color:var(--ink);border-right:1px solid var(--border);padding:0 16px 16px;overflow:auto}
 .brand,.mobile-brand {color:var(--ink);font-size:20px;letter-spacing:-.8px;font-weight:800;gap:10px}
 .brand {margin:0;min-height:var(--header-h);padding:0 10px;border:0}
-.brand b,.mobile-brand b {color:var(--teal);font-weight:800}
+.brand b,.mobile-brand b {color:inherit;font-weight:800}
 .nav-list {gap:5px;padding-bottom:32px}
 .nav-caption {font-size:10.5px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);margin:25px 14px 7px}
 .nav-btn {padding:13px 15px;gap:14px;color:var(--ink-2);font-weight:600;border-radius:11px;font-size:14px;line-height:1.4}
@@ -51,7 +28,7 @@ button svg {flex-shrink:0}
 .sidebar-footer {gap:1px;padding:0;border:none}
 .level-card {padding:15px;margin:0 1px 12px;border:1px solid var(--border);border-radius:14px;background:var(--surface-2)}
 .level-card div,.level-star {display:flex;align-items:center;gap:7px}
-.level-star {color:#dc880a}
+.level-star {color:#a45e26}
 .level-card strong {font-size:13px}
 .level-card small {margin-left:auto;font-size:11px;color:var(--muted);font-weight:600}
 .level-card progress {display:block;appearance:none;width:100%;height:6px;margin-top:12px;border:none;border-radius:6px;overflow:hidden;background:var(--border)}
@@ -94,24 +71,24 @@ button svg {flex-shrink:0}
 .seg-tab {font-weight:650;white-space:nowrap;padding:9px 14px;border-radius:9px}
 .seg-tab.active {background:var(--teal-soft);color:var(--teal-dark);box-shadow:none}
 .btn {font-weight:650}
-.btn.btn-primary {color:white;background:#047b62;border-color:#047b62}
-.btn.btn-primary:hover {background:#036851}
+.btn.btn-primary {color:white;background:var(--action);border-color:var(--action)}
+.btn.btn-primary:hover {background:var(--action-hover);border-color:var(--action-hover)}
 .card,.card-elevated {box-shadow:var(--shadow-sm)}
 /* Overview */
 .dashboard {display:grid;gap:22px;grid-template-columns:minmax(0,1fr)}
-.summit {background:#e4f7ef;position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;min-height:clamp(248px,20vw,302px);border-radius:22px;color:#103d37}
+.summit {background:var(--teal-soft);position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;min-height:clamp(248px,20vw,302px);border-radius:22px;color:var(--ink)}
 .mountains {position:absolute;inset:0 0 0 auto;width:74%;background:url(/summit.svg) right bottom / 100% 100% no-repeat;z-index:-1;aspect-ratio:760/300;mask-image:linear-gradient(to right,transparent,#000 12%)}
-.mountains img {position:absolute;width:28%;height:72%;object-fit:contain;left:31.4%;bottom:10%}
+
 .summit-copy {padding:32px clamp(24px,3vw,46px);width:54%;max-width:600px}
-.track-picker {display:inline-flex;align-items:center;gap:7px;color:#08644e;background:#ffffffa6;border:1px solid #137b611c;padding:6px 11px;border-radius:30px;font-size:12.5px;font-weight:700}
+.track-picker {display:inline-flex;align-items:center;gap:7px;color:#763528;background:#ffffffa6;border:1px solid #853e301c;padding:6px 11px;border-radius:30px;font-size:12.5px;font-weight:700}
 .track-picker:hover {background:white}
 .summit h1 {font-size:clamp(32px,3.12vw,47px);font-weight:800;letter-spacing:-1.4px;line-height:1.22;margin:14px 0 9px}
-.summit h1 button {color:#057b5d;font:inherit;letter-spacing:inherit;white-space:nowrap}
+.summit h1 button {color:#853e30;font:inherit;letter-spacing:inherit;white-space:nowrap}
 .summit h1 svg {vertical-align:middle;opacity:.7}
-.summit p {font-weight:550;font-size:14.5px;color:#415f59;line-height:1.55;max-width:96%;text-wrap:pretty}
+.summit p {font-weight:550;font-size:14.5px;color:var(--ink-2);line-height:1.55;max-width:96%;text-wrap:pretty}
 .summit-actions {display:flex;align-items:center;gap:19px;margin-top:24px}
-.start-study.btn {border-radius:11px;gap:18px;font-size:14px;min-height:45px;padding:12px 21px;box-shadow:0 4px 8px #116e5521}
-.summit-actions span {display:flex;gap:6px;align-items:center;font-size:13px;font-weight:650;color:#47675f}
+.start-study.btn {border-radius:11px;gap:18px;font-size:14px;min-height:45px;padding:12px 21px;box-shadow:0 4px 8px #853e3021}
+.summit-actions span {display:flex;gap:6px;align-items:center;font-size:13px;font-weight:650;color:#694a3f}
 .study-stats,.study-panel {background:var(--surface);border-radius:18px;border:1px solid var(--border);box-shadow:var(--shadow-sm)}
 .study-stats {display:grid;grid-template-columns:repeat(4,1fr);padding:20px 0}
 .study-stats button {display:flex;align-items:center;gap:clamp(10px,1.05vw,18px);padding:3px clamp(14px,1.85vw,32px);text-align:left}
@@ -122,11 +99,11 @@ button svg {flex-shrink:0}
 .study-stats em {font-style:normal;font-size:15px;font-weight:550;letter-spacing:0;color:var(--muted)}
 .tile-icon {width:46px;height:46px;border-radius:14px;display:grid;place-items:center;flex-shrink:0}
 .mint {background:var(--teal-soft);color:var(--teal)}
-.blue {background:#eaf2ff;color:#3778d1}
-.violet {background:#f1edff;color:#7955d5}
-.orange {background:#fff1de;color:#d77918}
-[data-theme=dark] .blue {background:#253c59;color:#89baff}
-[data-theme=dark] .violet {background:#372e59;color:#c6abff}
+.blue {background:#f3e5db;color:#945337}
+.violet {background:#f1e6e4;color:#8a4942}
+.orange {background:#faebd9;color:#995521}
+[data-theme=dark] .blue {background:#54392c;color:#f7c297}
+[data-theme=dark] .violet {background:#503332;color:#f5bcb3}
 [data-theme=dark] .orange {background:#483424;color:#ffb761}
 .dashboard-columns {display:grid;grid-template-columns:1.32fr 1fr;gap:22px}
 .study-panel {padding:23px 26px;min-width:0}
@@ -139,7 +116,7 @@ button.text-link:hover {text-decoration:underline}
 .trail button:hover,.practice-jump:hover,.study-stats button:hover,.resources>button:hover,.milestone:hover,.scores>button:hover {color:var(--teal)}
 .trail-marker {border-radius:50%;width:34px;height:34px;border:1.5px solid var(--border);background:var(--surface-2);color:var(--muted);flex-shrink:0;display:grid;place-items:center;font-size:14px;font-weight:750}
 .trail button:not(:last-child):before {content:'';height:calc(100% - 34px);border-left:2px dashed var(--border-strong);position:absolute;left:16px;top:calc(50% + 17px)}
-.trail .current .trail-marker,.trail .done .trail-marker,.milestone .complete {background:#078269;color:white;border-color:transparent}
+.trail .current .trail-marker,.trail .done .trail-marker,.milestone .complete {background:var(--action);color:white;border-color:transparent}
 .trail .current .trail-marker {box-shadow:0 0 0 5px var(--teal-soft)}
 .trail .done:before {border-color:var(--teal)!important}
 .trail .current>svg {margin-left:0}
@@ -158,7 +135,7 @@ button.text-link:hover {text-decoration:underline}
 .awards>span {background:var(--surface-2);border-radius:8px;display:flex;align-items:center;gap:5px;padding:6px 9px;font-size:11px;font-weight:650;color:var(--muted)}
 .awards .earned {color:var(--amber-ink);background:var(--amber-soft)}
 .study-settings {background:var(--surface);color:var(--ink);margin:auto;border:none;box-shadow:var(--shadow-lg);padding:26px;border-radius:20px;width:min(420px,94vw)}
-.study-settings::backdrop {background:#061e26a1;backdrop-filter:blur(3px)}
+.study-settings::backdrop {background:#281611a1;backdrop-filter:blur(3px)}
 .study-settings form,.study-settings fieldset {display:grid;gap:14px;border:none;font-size:14px;font-weight:650}
 .study-settings legend {margin-bottom:10px}
 .study-settings select,.study-settings fieldset label {padding:12px;border-radius:10px;background:var(--surface-2);border:1px solid var(--border);display:flex;width:100%;align-items:center;gap:12px;cursor:pointer}
@@ -224,14 +201,14 @@ html[lang=th] :is(h1,h2,h3,.panel-title h2,.trail-detail strong,.practice-jump s
   .page-header .seg-tabs {max-width:100%}
 }
 @media(max-width:600px) {
-  .summit {align-items:flex-start;background:linear-gradient(#e4f7ef 50%,#c1eee6)}
+  .summit {align-items:flex-start;background:var(--teal-soft)}
   .summit-copy {padding:20px 20px clamp(106px,30vw,172px);width:100%}
   .summit h1 {margin:11px 0 6px;font-size:clamp(26px,7.8vw,34px)}
   .summit p {font-size:13px;max-width:92%}
   .summit-actions {margin-top:14px;flex-direction:column;align-items:flex-start}
   .summit-actions span {padding-left:6px}
   .mountains {width:117%;mask-image:linear-gradient(transparent,#000 29%)}
-  .mountains img {width:30%;left:33%;bottom:8%}
+
   .study-stats button {gap:8px;padding-inline:12px}
   .study-stats .tile-icon {width:36px;height:36px}
   .study-stats em {font-size:13px}
@@ -319,13 +296,13 @@ html[lang=th] :is(h1,h2,h3,.panel-title h2,.trail-detail strong,.practice-jump s
   color:var(--ink);
   box-shadow:var(--shadow-md);
 }
-.overview-video-dialog::backdrop {background:#071a21c9}
+.overview-video-dialog::backdrop {background:#261815c9}
 .overview-video-heading {display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
 .overview-video-dialog video {
   display:block;
   width:100%;
   max-height:calc(100dvh - 140px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));
   aspect-ratio:16/9;
-  background:#071a21;
+  background:#261815;
   border-radius:10px;
 }

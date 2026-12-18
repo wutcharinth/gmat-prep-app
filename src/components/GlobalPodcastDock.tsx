@@ -279,8 +279,8 @@ export const GlobalPodcastDock: React.FC<GlobalPodcastDockProps> = ({ isThai }) 
         <div
           className="sp-sheet-overlay"
           style={{
-            backgroundColor: '#061121',
-            backgroundImage: `radial-gradient(circle at 50% 0%, ${currentEpisode.accentFrom}55 0%, rgba(9, 23, 42, 0.96) 46%, #050D1A 100%)`
+            backgroundColor: '#221713',
+            backgroundImage: `radial-gradient(circle at 50% 0%, ${currentEpisode.accentFrom}55 0%, rgba(39, 25, 21, 0.96) 46%, #1e1310 100%)`
           }}
           role="dialog"
           aria-modal="true"
@@ -299,7 +299,7 @@ export const GlobalPodcastDock: React.FC<GlobalPodcastDockProps> = ({ isThai }) 
               </button>
 
               <div style={{ textAlign: 'center', minWidth: 0 }}>
-                <div style={{ fontSize: 10.5, fontWeight: 800, letterSpacing: 1.1, color: '#5EEAD4', textTransform: 'uppercase' }}>
+                <div style={{ fontSize: 10.5, fontWeight: 800, letterSpacing: 1.1, color: '#ffcd97', textTransform: 'uppercase' }}>
                   {isThai ? 'เล่นต่อเนื่องจากเพลย์ลิสต์' : 'PLAYING FROM QUEUE'}
                 </div>
                 <div style={{ fontSize: 12.5, fontWeight: 700, color: '#E2E8F0', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
@@ -314,7 +314,7 @@ export const GlobalPodcastDock: React.FC<GlobalPodcastDockProps> = ({ isThai }) 
                 title={buildPodcastShareUrl(shareKey)}
                 aria-label="Share episode link"
               >
-                {copiedShare ? <Check size={18} color="#2DD4BF" /> : <Share2 size={18} />}
+                {copiedShare ? <Check size={18} color="#efaf77" /> : <Share2 size={18} />}
               </button>
             </div>
 
@@ -358,7 +358,7 @@ export const GlobalPodcastDock: React.FC<GlobalPodcastDockProps> = ({ isThai }) 
 
                     {/* Inline TH / EN Language Track Toggle */}
                     <div className="podcast-speed-bar" style={{ padding: '2px 5px' }}>
-                      <Globe size={12} color="#5EEAD4" />
+                      <Globe size={12} color="#ffcd97" />
                       <button
                         type="button"
                         className={`podcast-speed-pill ${trackLang === 'th' ? 'active' : ''}`}
@@ -389,15 +389,15 @@ export const GlobalPodcastDock: React.FC<GlobalPodcastDockProps> = ({ isThai }) 
                         gap: 10,
                         padding: '22px 14px',
                         borderRadius: 16,
-                        background: 'linear-gradient(145deg, #07162B 0%, #0B1F3A 52%, #0D9488 100%)',
-                        border: '1px solid rgba(94, 234, 212, 0.35)',
+                        background: 'linear-gradient(145deg, #271a17 0%, #36201c 52%, #9c4b36 100%)',
+                        border: '1px solid rgba(255, 205, 151, 0.35)',
                         textAlign: 'center'
                       }}
                     >
                       <div style={{ fontSize: 48, fontWeight: 900, letterSpacing: -2, color: '#FFFFFF', lineHeight: 1 }}>
-                        705<span style={{ color: '#2DD4BF' }}>+</span>
+                        705<span style={{ color: '#efaf77' }}>+</span>
                       </div>
-                      <div style={{ fontSize: 13, fontWeight: 800, letterSpacing: 2, color: '#CCFBF1', textTransform: 'uppercase' }}>
+                      <div style={{ fontSize: 13, fontWeight: 800, letterSpacing: 2, color: '#f5e5dd', textTransform: 'uppercase' }}>
                         GMAT FOCUS 2026 MASTER SERIES
                       </div>
                       {timedTurns[activeTurnIdx]?.chapter && (
@@ -432,9 +432,9 @@ export const GlobalPodcastDock: React.FC<GlobalPodcastDockProps> = ({ isThai }) 
                       alignItems: 'center',
                       gap: 6,
                       fontSize: 11.5,
-                      color: '#5EEAD4',
-                      background: 'rgba(45, 212, 191, 0.12)',
-                      border: '1px solid rgba(45, 212, 191, 0.28)',
+                      color: '#ffcd97',
+                      background: 'rgba(239, 175, 119, 0.12)',
+                      border: '1px solid rgba(239, 175, 119, 0.28)',
                       padding: '5px 10px',
                       borderRadius: 999,
                       alignSelf: 'flex-start',
@@ -547,7 +547,7 @@ export const GlobalPodcastDock: React.FC<GlobalPodcastDockProps> = ({ isThai }) 
                     onClick={cycleSpeed}
                     title={isThai ? 'ปรับความเร็วเสียง' : 'Playback speed'}
                   >
-                    <Gauge size={14} color="#5EEAD4" />
+                    <Gauge size={14} color="#ffcd97" />
                     <span className="mono">{speed}×</span>
                   </button>
 
@@ -596,7 +596,7 @@ export const GlobalPodcastDock: React.FC<GlobalPodcastDockProps> = ({ isThai }) 
                     </div>
                   </div>
                   <div className="podcast-speed-bar">
-                    <Globe size={12} color="#5EEAD4" />
+                    <Globe size={12} color="#ffcd97" />
                     <button
                       type="button"
                       className={`podcast-speed-pill ${trackLang === 'th' ? 'active' : ''}`}
@@ -638,9 +638,9 @@ export const GlobalPodcastDock: React.FC<GlobalPodcastDockProps> = ({ isThai }) 
                           className="sp-queue-badge"
                           style={{
                             background: active
-                              ? '#2DD4BF'
+                              ? '#efaf77'
                               : `linear-gradient(135deg, ${ep.accentFrom}, ${ep.accentTo})`,
-                            color: active ? '#05262B' : '#FFFFFF'
+                            color: active ? '#331c15' : '#FFFFFF'
                           }}
                         >
                           {active && isPlaying ? (
@@ -657,7 +657,7 @@ export const GlobalPodcastDock: React.FC<GlobalPodcastDockProps> = ({ isThai }) 
                         </div>
 
                         <div style={{ flex: 1, minWidth: 0, textAlign: 'left' }}>
-                          <div style={{ fontSize: 13.8, fontWeight: 700, color: active ? '#5EEAD4' : '#F8FAFC', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
+                          <div style={{ fontSize: 13.8, fontWeight: 700, color: active ? '#ffcd97' : '#F8FAFC', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
                             {trackLang === 'en' ? ep.titleEn : isThai ? ep.titleTh : ep.titleEn}
                           </div>
                           <div style={{ display: 'flex', gap: 6, alignItems: 'center', marginTop: 3, fontSize: 11, color: '#94A3B8' }}>
@@ -667,7 +667,7 @@ export const GlobalPodcastDock: React.FC<GlobalPodcastDockProps> = ({ isThai }) 
                         </div>
 
                         {pending ? <span>{isThai ? 'รอเสียง' : 'Pending'}</span> : active ? (
-                          <span className="mono" style={{ fontSize: 11, color: '#2DD4BF', fontWeight: 700 }}>
+                          <span className="mono" style={{ fontSize: 11, color: '#efaf77', fontWeight: 700 }}>
                             {isPlaying ? 'NOW' : 'PAUSED'}
                           </span>
                         ) : (
@@ -705,12 +705,12 @@ export const GlobalPodcastDock: React.FC<GlobalPodcastDockProps> = ({ isThai }) 
                           onClick={() => seekTo(turn.startSec)}
                         >
                           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', width: '100%', gap: 8, marginBottom: 4 }}>
-                            <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4, fontSize: 11, fontWeight: 800, color: isMale ? '#5EEAD4' : '#FDBA74', textTransform: 'uppercase' }}>
+                            <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4, fontSize: 11, fontWeight: 800, color: isMale ? '#ffcd97' : '#FDBA74', textTransform: 'uppercase' }}>
                               <Mic size={11} />
                               {isMale ? 'Male Voice' : 'Female Voice'}
                               {turn.chapter && <span style={{ opacity: 0.8, textTransform: 'none' }}>• {turn.chapter}</span>}
                             </span>
-                            <span className="mono" style={{ fontSize: 11, color: active ? '#2DD4BF' : '#94A3B8', fontWeight: 700 }}>
+                            <span className="mono" style={{ fontSize: 11, color: active ? '#efaf77' : '#94A3B8', fontWeight: 700 }}>
                               {fmtClock(turn.startSec)}
                             </span>
                           </div>

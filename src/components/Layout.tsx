@@ -1,6 +1,6 @@
 import { useState, type ReactNode } from 'react';
 import {
-  BookOpen, BookOpenCheck, ChevronDown, CircleHelp, History, Flame, Globe2,
+  BookOpen, BookOpenCheck, ChevronDown, CircleHelp, History, CalendarCheck, Globe2,
   Headphones, MessagesSquare, LayoutDashboard, Moon, PanelLeft, Settings2, Sparkles,
   Sun, Target, Timer, UserRound, type LucideIcon
 } from 'lucide-react';
@@ -80,7 +80,7 @@ export function Layout({
         </nav>
         <div className="sidebar-footer">
           <div className="level-card">
-            <div><span className="level-star"><Sparkles size={18} fill="#ffc942" /></span>
+            <div><span className="level-star"><Sparkles size={18} fill="#eab677" /></span>
               <strong>{th ? 'เลเวล' : 'Level'} {1 + Math.floor(xp / levelSize)}</strong>
               <small>{xp % levelSize} / {levelSize} XP</small>
             </div>
@@ -98,7 +98,7 @@ export function Layout({
             <strong>{label(current)}</strong>
           </div>
           <div className="topbar-controls">
-            <span className="streak"><Flame size={19} fill="#ff9645" stroke="#f57927" />{weekly.count}/{weekly.goal} {th ? 'วันในสัปดาห์นี้' : 'days this week'}</span>
+            <span className="streak"><CalendarCheck size={16} />{weekly.count}/{weekly.goal} {th ? 'วันในสัปดาห์นี้' : 'days this week'}</span>
             <label className="language-control">
               <Globe2 size={18} />{th ? 'ไทย + EN' : languageMode === 'EN_HINT' ? 'EN + hints' : 'English'}<ChevronDown size={14}/>
               <select aria-label="Language mode" value={languageMode} onChange={e => onLanguageChange(e.target.value as LanguageMode)}>

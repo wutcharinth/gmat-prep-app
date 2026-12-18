@@ -122,20 +122,20 @@ export const PodcastVisualNarrative: React.FC<PodcastVisualNarrativeProps> = ({
               </div>
 
               <div className="story-arrow-center" aria-hidden="true">
-                <ArrowRight size={20} color="#2DD4BF" />
+                <ArrowRight size={20} color="#efaf77" />
               </div>
 
               <div className="story-mini-card highlight">
-                <span className="story-mini-eyebrow" style={{ color: '#5EEAD4' }}>GMAT Focus 2026 (205–805)</span>
+                <span className="story-mini-eyebrow" style={{ color: '#ffcd97' }}>GMAT Focus 2026 (205–805)</span>
                 <strong style={{ fontSize: 17, color: '#FFFFFF' }}>
                   Executive Decision Making
                 </strong>
                 <div className="story-mini-list">
                   <span>
-                    <CheckCircle2 size={13} color="#2DD4BF" /> เป้า 705+ ด้วยโมเดลความคิด
+                    <CheckCircle2 size={13} color="#efaf77" /> เป้า 705+ ด้วยโมเดลความคิด
                   </span>
                   <span>
-                    <CheckCircle2 size={13} color="#2DD4BF" /> Roadmap 8–12 สัปดาห์ 3 พาร์ต (QR 21 • VR 23 • DI 20)
+                    <CheckCircle2 size={13} color="#efaf77" /> Roadmap 8–12 สัปดาห์ 3 พาร์ต (QR 21 • VR 23 • DI 20)
                   </span>
                 </div>
               </div>
@@ -146,13 +146,13 @@ export const PodcastVisualNarrative: React.FC<PodcastVisualNarrativeProps> = ({
             <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
               <div className="story-grid-2-even">
                 <div className="story-mini-card highlight" style={{ padding: 11 }}>
-                  <span className="story-mini-eyebrow" style={{ color: '#5EEAD4', display: 'inline-flex', alignItems: 'center', gap: 5 }}>
+                  <span className="story-mini-eyebrow" style={{ color: '#ffcd97', display: 'inline-flex', alignItems: 'center', gap: 5 }}>
                     <Eye size={13} /> แว่นเอกซเรย์ DNA ตัวเลข
                   </span>
                   <strong className="mono" style={{ fontSize: 16.5, color: '#FFFFFF', marginTop: 2 }}>
                     180 = 2² × 3² × 5¹
                   </strong>
-                  <span className="mono" style={{ fontSize: 12, color: '#5EEAD4', marginTop: 2 }}>
+                  <span className="mono" style={{ fontSize: 12, color: '#ffcd97', marginTop: 2 }}>
                     (2+1) × (2+1) × (1+1) = 18 ตัวประกอบ!
                   </span>
                   <span style={{ fontSize: 11, color: '#CBD5E1', marginTop: 2 }}>
@@ -174,9 +174,9 @@ export const PodcastVisualNarrative: React.FC<PodcastVisualNarrativeProps> = ({
                           borderRadius: 8,
                           fontSize: 11.5,
                           fontWeight: 800,
-                          background: i === 1 ? 'rgba(45,212,191,0.22)' : 'rgba(255,255,255,0.08)',
-                          border: `1px solid ${i === 1 ? '#2DD4BF' : 'rgba(255,255,255,0.14)'}`,
-                          color: i === 1 ? '#5EEAD4' : '#E2E8F0'
+                          background: i === 1 ? 'rgba(239, 175, 119,0.22)' : 'rgba(255,255,255,0.08)',
+                          border: `1px solid ${i === 1 ? '#efaf77' : 'rgba(255,255,255,0.14)'}`,
+                          color: i === 1 ? '#ffcd97' : '#E2E8F0'
                         }}
                       >
                         {step}
@@ -193,8 +193,8 @@ export const PodcastVisualNarrative: React.FC<PodcastVisualNarrativeProps> = ({
 
           {activeSceneId === 'scoring' && (
             <div className="story-grid-3">
-              <div className="story-pillar" style={{ borderColor: '#2DD4BF55' }}>
-                <span className="mono" style={{ fontSize: 11, color: '#5EEAD4', fontWeight: 800 }}>TRAP #1 • หลักหน่วย</span>
+              <div className="story-pillar" style={{ borderColor: '#efaf7755' }}>
+                <span className="mono" style={{ fontSize: 11, color: '#ffcd97', fontWeight: 800 }}>TRAP #1 • หลักหน่วย</span>
                 <strong className="mono" style={{ fontSize: 16, color: '#FFFFFF', marginTop: 3 }}>7²⁰²⁶ → 9</strong>
                 <span style={{ fontSize: 11.2, color: '#CBD5E1', marginTop: 3 }}>
                   2026 ÷ 4 เหลือเศษ 2 → ตกตัวที่ 2 ของลูป [7, 9, 3, 1]
@@ -223,11 +223,11 @@ export const PodcastVisualNarrative: React.FC<PodcastVisualNarrativeProps> = ({
             <div className="story-grid-2-even">
               {/* Teeter-Totter Alligation Lever Visual */}
               <div className="story-mini-card highlight" style={{ padding: 12 }}>
-                <span className="story-mini-eyebrow" style={{ color: '#5EEAD4', display: 'inline-flex', alignItems: 'center', gap: 5 }}>
+                <span className="story-mini-eyebrow" style={{ color: '#ffcd97', display: 'inline-flex', alignItems: 'center', gap: 5 }}>
                   <Scale size={13} /> โมเดลคานงัด Teeter-Totter (ไร้สมการ)
                 </span>
                 <svg viewBox="0 0 260 92" width="100%" style={{ marginTop: 4, display: 'block' }} aria-label="Teeter totter mixture lever">
-                  <line x1="28" y1="48" x2="232" y2="48" stroke="#2DD4BF" strokeWidth="3.5" strokeLinecap="round" />
+                  <line x1="28" y1="48" x2="232" y2="48" stroke="#efaf77" strokeWidth="3.5" strokeLinecap="round" />
                   <polygon points="104,50 94,68 114,68" fill="#FBBF24" />
                   <circle cx="28" cy="48" r="6" fill="#60A5FA" />
                   <circle cx="232" cy="48" r="6" fill="#FB923C" />
@@ -236,7 +236,7 @@ export const PodcastVisualNarrative: React.FC<PodcastVisualNarrativeProps> = ({
                   <text x="210" y="34" fill="#FDBA74" fontSize="11" fontWeight="800">100%</text>
                   <text x="54" y="64" fill="#CBD5E1" fontSize="10" fontWeight="700">ห่าง 20</text>
                   <text x="154" y="64" fill="#CBD5E1" fontSize="10" fontWeight="700">ห่าง 50</text>
-                  <text x="48" y="84" fill="#5EEAD4" fontSize="10.5" fontWeight="800">สลับฝั่ง → สัดส่วน 50 : 20 = 5 : 2</text>
+                  <text x="48" y="84" fill="#ffcd97" fontSize="10.5" fontWeight="800">สลับฝั่ง → สัดส่วน 50 : 20 = 5 : 2</text>
                 </svg>
               </div>
 
@@ -247,7 +247,7 @@ export const PodcastVisualNarrative: React.FC<PodcastVisualNarrativeProps> = ({
                 </span>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: 7, marginTop: 6 }}>
                   <div className="story-rule-row">
-                    <TrendingUp size={14} color="#2DD4BF" style={{ flexShrink: 0 }} />
+                    <TrendingUp size={14} color="#efaf77" style={{ flexShrink: 0 }} />
                     <span><strong>Review &amp; Edit (3 ข้อ):</strong> ตอบรอบแรกให้แม่นก่อน เพราะ CAT ประเมินทันที</span>
                   </div>
                   <div className="story-rule-row">
@@ -265,8 +265,8 @@ export const PodcastVisualNarrative: React.FC<PodcastVisualNarrativeProps> = ({
 
           {activeSceneId === 'verbal_tricks' && (
             <div className="story-grid-3">
-              <div className="story-pillar" style={{ borderColor: '#2DD4BF55' }}>
-                <span className="mono" style={{ fontSize: 11, color: '#5EEAD4', fontWeight: 800, display: 'inline-flex', alignItems: 'center', gap: 4 }}>
+              <div className="story-pillar" style={{ borderColor: '#efaf7755' }}>
+                <span className="mono" style={{ fontSize: 11, color: '#ffcd97', fontWeight: 800, display: 'inline-flex', alignItems: 'center', gap: 4 }}>
                   <GitBranch size={12} /> NEGATION TEST
                 </span>
                 <strong style={{ fontSize: 14, color: '#FFFFFF', marginTop: 3 }}>เติมคำว่า &ldquo;ไม่&rdquo; ทดสอบ Assumption</strong>
@@ -301,13 +301,13 @@ export const PodcastVisualNarrative: React.FC<PodcastVisualNarrativeProps> = ({
             <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
               <div className="story-grid-2-even">
                 <div className="story-mini-card highlight" style={{ padding: 11 }}>
-                  <span className="story-mini-eyebrow" style={{ color: '#5EEAD4', display: 'inline-flex', alignItems: 'center', gap: 5 }}>
+                  <span className="story-mini-eyebrow" style={{ color: '#ffcd97', display: 'inline-flex', alignItems: 'center', gap: 5 }}>
                     <CheckCircle2 size={13} /> กฎเหล็ก Data Sufficiency
                   </span>
                   <strong style={{ fontSize: 14.5, color: '#FFFFFF', marginTop: 2 }}>
                     Definite NO = เพียงพอ (Sufficient)
                   </strong>
-                  <span style={{ fontSize: 11.5, color: '#CCFBF1', marginTop: 2 }}>
+                  <span style={{ fontSize: 11.5, color: '#f5e5dd', marginTop: 2 }}>
                     ล้างข้อมูลเงื่อนไข (1) ทิ้งก่อนเช็ก (2) เพื่อป้องกัน C-Trap • ประมาณค่าแทนกด Calc
                   </span>
                 </div>
@@ -326,7 +326,7 @@ export const PodcastVisualNarrative: React.FC<PodcastVisualNarrativeProps> = ({
                 </div>
               </div>
               <div className="story-footer-strip">
-                <span><Calculator size={13} color="#2DD4BF" /> DI 20 ข้อมี On-Screen Calc แต่ Top 1% เน้นประมาณค่าไว</span>
+                <span><Calculator size={13} color="#efaf77" /> DI 20 ข้อมี On-Screen Calc แต่ Top 1% เน้นประมาณค่าไว</span>
               </div>
             </div>
           )}
@@ -338,7 +338,7 @@ export const PodcastVisualNarrative: React.FC<PodcastVisualNarrativeProps> = ({
                   step: 'MSR 45 วิ',
                   title: 'สแกนสารบัญทุกแท็บ',
                   desc: 'ทำดัชนี 3 แท็บก่อนอ่านโจทย์ ลดแพนิก + กด Sort ตารางหามัธยฐานทันที',
-                  color: '#2DD4BF'
+                  color: '#efaf77'
                 },
                 {
                   step: 'ถอย 1 ก้าว',
@@ -369,8 +369,8 @@ export const PodcastVisualNarrative: React.FC<PodcastVisualNarrativeProps> = ({
         {/* Live Synchronized Subtitle / Story Beat Caption */}
         <div className="story-caption-bar">
           <div style={{ display: 'flex', alignItems: 'center', gap: 6, flexShrink: 0 }}>
-            <Sparkles size={13} color="#2DD4BF" />
-            <span className="mono" style={{ fontSize: 11, fontWeight: 800, color: '#5EEAD4' }}>
+            <Sparkles size={13} color="#efaf77" />
+            <span className="mono" style={{ fontSize: 11, fontWeight: 800, color: '#ffcd97' }}>
               {activeTurnIndex + 1}/{totalTurns}
             </span>
           </div>

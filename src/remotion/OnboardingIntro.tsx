@@ -49,7 +49,7 @@ const SceneScoreCrest: React.FC<OnboardingIntroProps> = ({ targetScore, isThai }
             width: 168,
             height: 168,
             borderRadius: '50%',
-            border: '2px solid #2DD4BF',
+            border: '2px solid #efaf77',
             transform: `scale(${ringScale1})`,
             opacity: ringOp1
           }}
@@ -61,7 +61,7 @@ const SceneScoreCrest: React.FC<OnboardingIntroProps> = ({ targetScore, isThai }
             cy="80"
             r={radius}
             fill="none"
-            stroke="#2DD4BF"
+            stroke="#efaf77"
             strokeWidth="10"
             strokeLinecap="round"
             strokeDasharray={circumference}
@@ -88,7 +88,7 @@ const SceneScoreCrest: React.FC<OnboardingIntroProps> = ({ targetScore, isThai }
         <div style={{ fontSize: 26, fontWeight: 800, color: '#FFFFFF', letterSpacing: -0.4 }}>
           {isThai ? 'EloFocus · GMAT 705+' : 'EloFocus · GMAT 705+'}
         </div>
-        <div style={{ fontSize: 15, fontWeight: 600, color: '#2DD4BF', marginTop: 4 }}>
+        <div style={{ fontSize: 15, fontWeight: 600, color: '#efaf77', marginTop: 4 }}>
           {isThai ? '95th–99th Percentile • 2 ชม. 15 นาที • 64 ข้อ' : '95th–99th Percentile • 2h 15m • 64 Questions'}
         </div>
       </div>
@@ -102,7 +102,7 @@ const SceneSectionBars: React.FC<OnboardingIntroProps> = ({ isThai }) => {
 
   const exitOp = interpolate(frame, [50, 60], [1, 0], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
   const bars = [
-    { code: 'QR', label: isThai ? 'Quantitative (เลข)' : 'Quantitative Reasoning', target: 85, pct: 0.9, color: '#2DD4BF', meta: '21 Qs • 45m' },
+    { code: 'QR', label: isThai ? 'Quantitative (เลข)' : 'Quantitative Reasoning', target: 85, pct: 0.9, color: '#efaf77', meta: '21 Qs • 45m' },
     { code: 'VR', label: isThai ? 'Verbal (อ่าน & ตรรกะ)' : 'Verbal Reasoning', target: 84, pct: 0.87, color: '#60A5FA', meta: '23 Qs • 45m' },
     { code: 'DI', label: isThai ? 'Data Insights (ข้อมูล + Calc)' : 'Data Insights (+ Calc)', target: 83, pct: 0.85, color: '#FB923C', meta: '20 Qs • 45m' }
   ];
@@ -117,7 +117,7 @@ const SceneSectionBars: React.FC<OnboardingIntroProps> = ({ isThai }) => {
       }}
     >
       <div style={{ textAlign: 'center', marginBottom: 4 }}>
-        <span style={{ fontSize: 13, fontWeight: 700, color: '#2DD4BF', letterSpacing: 1.2, textTransform: 'uppercase' }}>
+        <span style={{ fontSize: 13, fontWeight: 700, color: '#efaf77', letterSpacing: 1.2, textTransform: 'uppercase' }}>
           {isThai ? '3 พาร์ทน้ำหนักคะแนนเท่ากัน 1/3' : '3 Equally Weighted Sections'}
         </span>
         <div style={{ fontSize: 24, fontWeight: 800, color: '#FFFFFF', marginTop: 2 }}>
@@ -155,7 +155,7 @@ const SceneHybridToolkit: React.FC<OnboardingIntroProps> = ({ isThai }) => {
   const { fps } = useVideoConfig();
 
   const cards = [
-    { badge: 'TH + EN', title: isThai ? 'สลับภาษา 3 โหมด' : '3-Mode Bilingual UI', color: '#2DD4BF' },
+    { badge: 'TH + EN', title: isThai ? 'สลับภาษา 3 โหมด' : '3-Mode Bilingual UI', color: '#efaf77' },
     { badge: 'Mini mocks', title: isThai ? 'สอบจำลอง + แก้ได้ 3 ข้อ' : 'Short drills + 3 edits', color: '#60A5FA' },
     { badge: 'GEMINI', title: isThai ? 'ถ่ายรูปโจทย์ / PDF OCR' : 'Photo & PDF OCR Tutor', color: '#FB923C' },
     { badge: 'VOICE', title: isThai ? 'ฟังสรุปเดินทางไทย-อังกฤษ' : 'Commute Voice Briefings', color: '#F472B6' }
@@ -164,7 +164,7 @@ const SceneHybridToolkit: React.FC<OnboardingIntroProps> = ({ isThai }) => {
   return (
     <AbsoluteFill style={{ justifyContent: 'center', padding: '0 44px', gap: 16 }}>
       <div style={{ textAlign: 'center' }}>
-        <span style={{ fontSize: 13, fontWeight: 700, color: '#2DD4BF', letterSpacing: 1.2, textTransform: 'uppercase' }}>
+        <span style={{ fontSize: 13, fontWeight: 700, color: '#efaf77', letterSpacing: 1.2, textTransform: 'uppercase' }}>
           {isThai ? 'ครบทั้งมือถือและคอมพิวเตอร์' : 'Mobile PWA + Desktop Split-Pane'}
         </span>
         <div style={{ fontSize: 24, fontWeight: 800, color: '#FFFFFF', marginTop: 2 }}>

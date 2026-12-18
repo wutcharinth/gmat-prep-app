@@ -377,8 +377,8 @@ const MorphVisualStage: React.FC<{ lessonId: string; step: number; isThai: boole
       <svg viewBox="0 0 640 210" className="morph-svg" role="img" aria-label="Prime factor morphing animation">
         {/* Top origin badge 72 -> 144 -> 12 × 12 */}
         <g style={{ ...MORPH_STYLE, transform: `translate(320px, ${step === 2 ? '26px' : '34px'})` }}>
-          <rect x="-112" y="-18" width="224" height="36" rx="18" fill="#0B1F3A" stroke="#2DD4BF" strokeWidth="1.5" />
-          <text x="0" y="5" textAnchor="middle" fill="#2DD4BF" fontSize="13.5" fontWeight="800" fontFamily="monospace">
+          <rect x="-112" y="-18" width="224" height="36" rx="18" fill="#36201c" stroke="#efaf77" strokeWidth="1.5" />
+          <text x="0" y="5" textAnchor="middle" fill="#efaf77" fontSize="13.5" fontWeight="800" fontFamily="monospace">
             {step === 0 ? '72  =  2³ × 3²' : step === 1 ? 'Min n² = 2⁴ × 3² = 144' : '√(144)  =  12 × 12'}
           </text>
         </g>
@@ -391,17 +391,17 @@ const MorphVisualStage: React.FC<{ lessonId: string; step: number; isThai: boole
             transform: `translate(0px, ${step === 2 ? '0px' : '16px'})`
           }}
         >
-          <rect x="64" y="72" width="222" height="112" rx="18" fill="rgba(13,148,136,0.10)" stroke="#0D9488" strokeWidth="2" />
-          <text x="175" y="168" textAnchor="middle" fill="#0F766E" fontSize="13.5" fontWeight="800">
+          <rect x="64" y="72" width="222" height="112" rx="18" fill="rgba(133, 62, 48,0.10)" stroke="#9c4b36" strokeWidth="2" />
+          <text x="175" y="168" textAnchor="middle" fill="#853e30" fontSize="13.5" fontWeight="800">
             n = 2² × 3 = 12
           </text>
 
-          <text x="320" y="126" textAnchor="middle" fill="#0B1F3A" fontSize="22" fontWeight="900">
+          <text x="320" y="126" textAnchor="middle" fill="#36201c" fontSize="22" fontWeight="900">
             ×
           </text>
 
-          <rect x="354" y="72" width="222" height="112" rx="18" fill="rgba(13,148,136,0.10)" stroke="#0D9488" strokeWidth="2" />
-          <text x="465" y="168" textAnchor="middle" fill="#0F766E" fontSize="13.5" fontWeight="800">
+          <rect x="354" y="72" width="222" height="112" rx="18" fill="rgba(133, 62, 48,0.10)" stroke="#9c4b36" strokeWidth="2" />
+          <text x="465" y="168" textAnchor="middle" fill="#853e30" fontSize="13.5" fontWeight="800">
             n = 2² × 3 = 12
           </text>
         </g>
@@ -415,12 +415,12 @@ const MorphVisualStage: React.FC<{ lessonId: string; step: number; isThai: boole
             height="78"
             rx="16"
             fill="rgba(37,99,235,0.06)"
-            stroke={step === 0 ? '#EA580C' : '#0D9488'}
+            stroke={step === 0 ? '#EA580C' : '#9c4b36'}
             strokeWidth="1.6"
             strokeDasharray={step === 0 ? '6 4' : 'none'}
             style={MORPH_STYLE}
           />
-          <text x={step === 0 ? 235 : 240} y="176" textAnchor="middle" fill={step === 0 ? '#C2410C' : '#0F766E'} fontSize="12.5" fontWeight="800">
+          <text x={step === 0 ? 235 : 240} y="176" textAnchor="middle" fill={step === 0 ? '#C2410C' : '#853e30'} fontSize="12.5" fontWeight="800">
             {step === 0 ? (isThai ? '2³ (คี่ — ขาดคู่ 1 ตัว!)' : '2³ (ODD — missing partner!)') : '2⁴ (Even ✓)'}
           </text>
 
@@ -430,12 +430,12 @@ const MorphVisualStage: React.FC<{ lessonId: string; step: number; isThai: boole
             width="144"
             height="78"
             rx="16"
-            fill="rgba(13,148,136,0.08)"
-            stroke="#0D9488"
+            fill="rgba(133, 62, 48,0.08)"
+            stroke="#9c4b36"
             strokeWidth="1.6"
             style={MORPH_STYLE}
           />
-          <text x={step === 0 ? 450 : 480} y="176" textAnchor="middle" fill="#0F766E" fontSize="12.5" fontWeight="800">
+          <text x={step === 0 ? 450 : 480} y="176" textAnchor="middle" fill="#853e30" fontSize="12.5" fontWeight="800">
             3² (Even ✓)
           </text>
         </g>
@@ -450,7 +450,7 @@ const MorphVisualStage: React.FC<{ lessonId: string; step: number; isThai: boole
             : isOddTwo
               ? '#EA580C'
               : isThree
-                ? '#0D9488'
+                ? '#9c4b36'
                 : '#1D4ED8';
           return (
             <g
@@ -484,30 +484,30 @@ const MorphVisualStage: React.FC<{ lessonId: string; step: number; isThai: boole
     return (
       <svg viewBox="0 0 640 210" className="morph-svg" role="img" aria-label="Alligation teeter-totter morph">
         {/* Fulcrum Triangle at Target 30% (x = 240) */}
-        <polygon points="240,148 220,186 260,186" fill="#0B1F3A" />
-        <text x="240" y="203" textAnchor="middle" fill="#0B1F3A" fontSize="12.5" fontWeight="800">
+        <polygon points="240,148 220,186 260,186" fill="#36201c" />
+        <text x="240" y="203" textAnchor="middle" fill="#36201c" fontSize="12.5" fontWeight="800">
           {isThai ? 'เป้าหมาย 30%' : 'Target 30%'}
         </text>
 
         {/* Balance Beam */}
-        <rect x="92" y="138" width="456" height="10" rx="5" fill="#0F766E" />
+        <rect x="92" y="138" width="456" height="10" rx="5" fill="#853e30" />
 
         {/* Left Tank (20% Acid — grows 2x taller on step 1 & 2!) */}
         <g style={MORPH_STYLE}>
-          <rect x="78" y="42" width="104" height="94" rx="12" fill="#F8FAFC" stroke="#0D9488" strokeWidth="2" />
+          <rect x="78" y="42" width="104" height="94" rx="12" fill="#F8FAFC" stroke="#9c4b36" strokeWidth="2" />
           <rect
             x="82"
             y={134 - leftHeight}
             width="96"
             height={leftHeight}
             rx="9"
-            fill="rgba(13,148,136,0.28)"
+            fill="rgba(133, 62, 48,0.28)"
             style={MORPH_STYLE}
           />
-          <text x="130" y="64" textAnchor="middle" fill="#0F766E" fontSize="15" fontWeight="900">
+          <text x="130" y="64" textAnchor="middle" fill="#853e30" fontSize="15" fontWeight="900">
             20%
           </text>
-          <text x="130" y="122" textAnchor="middle" fill="#0B1F3A" fontSize="13.5" fontWeight="800">
+          <text x="130" y="122" textAnchor="middle" fill="#36201c" fontSize="13.5" fontWeight="800">
             {step === 0 ? '?' : step === 1 ? '2 parts' : '20 L ✓'}
           </text>
         </g>
@@ -527,7 +527,7 @@ const MorphVisualStage: React.FC<{ lessonId: string; step: number; isThai: boole
           <text x="510" y="64" textAnchor="middle" fill="#C2410C" fontSize="15" fontWeight="900">
             50%
           </text>
-          <text x="510" y="122" textAnchor="middle" fill="#0B1F3A" fontSize="13.5" fontWeight="800">
+          <text x="510" y="122" textAnchor="middle" fill="#36201c" fontSize="13.5" fontWeight="800">
             {step === 0 ? '?' : step === 1 ? '1 part' : '10 L'}
           </text>
         </g>
@@ -553,7 +553,7 @@ const MorphVisualStage: React.FC<{ lessonId: string; step: number; isThai: boole
             transform: step === 0 ? 'translate(365px, 162px)' : 'translate(130px, 24px)'
           }}
         >
-          <rect x="-38" y="-14" width="76" height="28" rx="14" fill="#0D9488" />
+          <rect x="-38" y="-14" width="76" height="28" rx="14" fill="#9c4b36" />
           <text y="4" textAnchor="middle" fill="#FFFFFF" fontSize="12" fontWeight="800" fontFamily="monospace">
             {step === 0 ? 'dist 20' : '20 → 2pts'}
           </text>
@@ -567,8 +567,8 @@ const MorphVisualStage: React.FC<{ lessonId: string; step: number; isThai: boole
             transform: `translate(320px, ${step === 2 ? '84px' : '64px'})`
           }}
         >
-          <rect x="-78" y="-20" width="156" height="40" rx="12" fill="#0B1F3A" stroke="#2DD4BF" strokeWidth="1.5" />
-          <text y="5" textAnchor="middle" fill="#2DD4BF" fontSize="13.5" fontWeight="800">
+          <rect x="-78" y="-20" width="156" height="40" rx="12" fill="#36201c" stroke="#efaf77" strokeWidth="1.5" />
+          <text y="5" textAnchor="middle" fill="#efaf77" fontSize="13.5" fontWeight="800">
             20L + 10L = 30L
           </text>
         </g>
@@ -583,15 +583,15 @@ const MorphVisualStage: React.FC<{ lessonId: string; step: number; isThai: boole
         {/* Step 0: Number line showing 75 trap crossed out & shift left */}
         <g style={{ ...MORPH_STYLE, opacity: step === 0 ? 1 : 0.16, transform: `translate(0px, ${step === 0 ? '0px' : '-56px'})` }}>
           <line x1="90" y1="108" x2="550" y2="108" stroke="#CBD5E1" strokeWidth="6" strokeLinecap="round" />
-          <line x1="90" y1="108" x2="310" y2="108" stroke="#0D9488" strokeWidth="8" strokeLinecap="round" />
+          <line x1="90" y1="108" x2="310" y2="108" stroke="#9c4b36" strokeWidth="8" strokeLinecap="round" />
           <circle cx="90" cy="108" r="9" fill="#EA580C" />
           <text x="90" y="138" textAnchor="middle" fill="#C2410C" fontSize="13" fontWeight="800">60 km/h</text>
-          <circle cx="550" cy="108" r="9" fill="#0D9488" />
-          <text x="550" y="138" textAnchor="middle" fill="#0F766E" fontSize="13" fontWeight="800">90 km/h</text>
+          <circle cx="550" cy="108" r="9" fill="#9c4b36" />
+          <text x="550" y="138" textAnchor="middle" fill="#853e30" fontSize="13" fontWeight="800">90 km/h</text>
           <circle cx="320" cy="108" r="14" fill="#FEE2E2" stroke="#DC2626" strokeWidth="2.5" />
           <text x="320" y="113" textAnchor="middle" fill="#DC2626" fontSize="13" fontWeight="900">✕</text>
           <text x="320" y="84" textAnchor="middle" fill="#DC2626" fontSize="12.5" fontWeight="800">Trap: 75</text>
-          <text x="220" y="84" textAnchor="middle" fill="#0F766E" fontSize="12.5" fontWeight="800">
+          <text x="220" y="84" textAnchor="middle" fill="#853e30" fontSize="12.5" fontWeight="800">
             {isThai ? 'ค่าเฉลี่ยจริง < 75' : 'True Avg < 75'}
           </text>
         </g>
@@ -623,11 +623,11 @@ const MorphVisualStage: React.FC<{ lessonId: string; step: number; isThai: boole
 
           {/* Back leg: width 190 (2h) slides flush against Out leg on step 2 */}
           <g style={{ ...MORPH_STYLE, transform: `translate(${step === 2 ? '-76px' : '0px'}, 0px)` }}>
-            <rect x="372" y="78" width="190" height="58" rx="14" fill="#0D9488" />
+            <rect x="372" y="78" width="190" height="58" rx="14" fill="#9c4b36" />
             <text x="467" y="103" textAnchor="middle" fill="#FFFFFF" fontSize="13.5" fontWeight="800">
               180 km @ 90
             </text>
-            <text x="467" y="123" textAnchor="middle" fill="#CCFBF1" fontSize="12" fontWeight="700">
+            <text x="467" y="123" textAnchor="middle" fill="#f5e5dd" fontSize="12" fontWeight="700">
               2 hrs (40% time)
             </text>
           </g>
@@ -641,8 +641,8 @@ const MorphVisualStage: React.FC<{ lessonId: string; step: number; isThai: boole
             transform: `translate(320px, ${step === 2 ? '166px' : '195px'})`
           }}
         >
-          <rect x="-150" y="-20" width="300" height="40" rx="14" fill="#0B1F3A" stroke="#2DD4BF" strokeWidth="2" />
-          <text y="5" textAnchor="middle" fill="#2DD4BF" fontSize="15" fontWeight="900" fontFamily="monospace">
+          <rect x="-150" y="-20" width="300" height="40" rx="14" fill="#36201c" stroke="#efaf77" strokeWidth="2" />
+          <text y="5" textAnchor="middle" fill="#efaf77" fontSize="15" fontWeight="900" fontFamily="monospace">
             360 km ÷ 5 hrs  =  72 km/h ✓
           </text>
         </g>
@@ -662,8 +662,8 @@ const MorphVisualStage: React.FC<{ lessonId: string; step: number; isThai: boole
       <svg viewBox="0 0 640 205" className="morph-svg" role="img" aria-label="Absolute value number line morph">
         {/* Top expression morph */}
         <g style={{ ...MORPH_STYLE, transform: 'translate(320px, 32px)' }}>
-          <rect x="-132" y="-18" width="264" height="36" rx="18" fill="#0B1F3A" stroke="#2DD4BF" strokeWidth="1.5" />
-          <text y="5" textAnchor="middle" fill="#2DD4BF" fontSize="14" fontWeight="800" fontFamily="monospace">
+          <rect x="-132" y="-18" width="264" height="36" rx="18" fill="#36201c" stroke="#efaf77" strokeWidth="1.5" />
+          <text y="5" textAnchor="middle" fill="#efaf77" fontSize="14" fontWeight="800" fontFamily="monospace">
             {step === 0 ? '|2x − 6| < 10  →  |x − 3| < 5' : step === 1 ? '3 − 5 = −2  <  x  <  3 + 5 = 8' : '7 − (−1) + 1  =  9 Integers ✓'}
           </text>
         </g>
@@ -677,7 +677,7 @@ const MorphVisualStage: React.FC<{ lessonId: string; step: number; isThai: boole
           y1="122"
           x2={rightX}
           y2="122"
-          stroke="#0D9488"
+          stroke="#9c4b36"
           strokeWidth="9"
           strokeLinecap="round"
           style={MORPH_STYLE}
@@ -685,10 +685,10 @@ const MorphVisualStage: React.FC<{ lessonId: string; step: number; isThai: boole
 
         {/* Radius labels (-5 / +5) */}
         <g style={{ ...MORPH_STYLE, opacity: step >= 1 ? 1 : 0 }}>
-          <text x={(leftX + centerX) / 2} y="92" textAnchor="middle" fill="#0F766E" fontSize="12.5" fontWeight="800">
+          <text x={(leftX + centerX) / 2} y="92" textAnchor="middle" fill="#853e30" fontSize="12.5" fontWeight="800">
             ← −5
           </text>
-          <text x={(rightX + centerX) / 2} y="92" textAnchor="middle" fill="#0F766E" fontSize="12.5" fontWeight="800">
+          <text x={(rightX + centerX) / 2} y="92" textAnchor="middle" fill="#853e30" fontSize="12.5" fontWeight="800">
             +5 →
           </text>
         </g>
@@ -697,7 +697,7 @@ const MorphVisualStage: React.FC<{ lessonId: string; step: number; isThai: boole
         {[-3, -2, -1, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => (
           <g key={n} transform={`translate(${xFor(n)}, 122)`}>
             <line y1="-5" y2="5" stroke="#94A3B8" strokeWidth="1.5" />
-            <text y="24" textAnchor="middle" fill={n === 3 ? '#0B1F3A' : '#64748B'} fontSize="11.5" fontWeight={n === 3 ? '900' : '600'} fontFamily="monospace">
+            <text y="24" textAnchor="middle" fill={n === 3 ? '#36201c' : '#64748B'} fontSize="11.5" fontWeight={n === 3 ? '900' : '600'} fontFamily="monospace">
               {n}
             </text>
           </g>
@@ -724,8 +724,8 @@ const MorphVisualStage: React.FC<{ lessonId: string; step: number; isThai: boole
         />
 
         {/* Center pin at 3 */}
-        <circle cx={centerX} cy="122" r="10" fill="#0B1F3A" stroke="#2DD4BF" strokeWidth="2.5" />
-        <text x={centerX} y="168" textAnchor="middle" fill="#0B1F3A" fontSize="12" fontWeight="800">
+        <circle cx={centerX} cy="122" r="10" fill="#36201c" stroke="#efaf77" strokeWidth="2.5" />
+        <text x={centerX} y="168" textAnchor="middle" fill="#36201c" fontSize="12" fontWeight="800">
           Center = 3
         </text>
 
@@ -740,7 +740,7 @@ const MorphVisualStage: React.FC<{ lessonId: string; step: number; isThai: boole
               transform: `translate(${xFor(n)}px, ${step === 2 ? '122px' : '102px'}) scale(${step === 2 ? 1 : 0.2})`
             }}
           >
-            <circle r="7.5" fill="#0D9488" stroke="#FFFFFF" strokeWidth="2" />
+            <circle r="7.5" fill="#9c4b36" stroke="#FFFFFF" strokeWidth="2" />
           </g>
         ))}
       </svg>
@@ -756,7 +756,7 @@ const MorphVisualStage: React.FC<{ lessonId: string; step: number; isThai: boole
         {/* Top Pool: 4 Teal Engineers + 5 Coral PMs (3 PMs glide down on step 1!) */}
         {[0, 1, 2, 3].map((i) => (
           <g key={`e-${i}`} transform={`translate(${95 + i * 50}, 44)`}>
-            <circle r="17" fill="#0D9488" />
+            <circle r="17" fill="#9c4b36" />
             <text y="5" textAnchor="middle" fill="#FFFFFF" fontSize="11.5" fontWeight="800">E</text>
           </g>
         ))}
@@ -772,7 +772,7 @@ const MorphVisualStage: React.FC<{ lessonId: string; step: number; isThai: boole
                 transform: `translate(${x}px, ${y}px)`
               }}
             >
-              <circle r="17" fill="#EA580C" stroke={picked ? '#0B1F3A' : 'none'} strokeWidth="2.5" />
+              <circle r="17" fill="#EA580C" stroke={picked ? '#36201c' : 'none'} strokeWidth="2.5" />
               <text y="5" textAnchor="middle" fill="#FFFFFF" fontSize="11" fontWeight="800">PM</text>
               {picked && (
                 <text y="-23" textAnchor="middle" fill="#C2410C" fontSize="11.5" fontWeight="800" fontFamily="monospace">
@@ -792,8 +792,8 @@ const MorphVisualStage: React.FC<{ lessonId: string; step: number; isThai: boole
             width={engSliceWidth}
             height="48"
             rx="12"
-            fill={step === 2 ? '#0D9488' : 'rgba(13,148,136,0.22)'}
-            stroke="#0D9488"
+            fill={step === 2 ? '#9c4b36' : 'rgba(133, 62, 48,0.22)'}
+            stroke="#9c4b36"
             strokeWidth="2"
             style={MORPH_STYLE}
           />
@@ -801,7 +801,7 @@ const MorphVisualStage: React.FC<{ lessonId: string; step: number; isThai: boole
             x={engSliceWidth / 2}
             y="29"
             textAnchor="middle"
-            fill={step === 2 ? '#FFFFFF' : '#0F766E'}
+            fill={step === 2 ? '#FFFFFF' : '#853e30'}
             fontSize="14"
             fontWeight="800"
             style={MORPH_STYLE}
@@ -843,10 +843,10 @@ const MorphVisualStage: React.FC<{ lessonId: string; step: number; isThai: boole
       <svg viewBox="0 0 640 205" className="morph-svg" role="img" aria-label="Negation test bridge collapse morph">
         {/* Left Premise Pillar (Solid Navy) */}
         <g transform="translate(44, 64)">
-          <rect width="166" height="96" rx="14" fill="#0B1F3A" />
+          <rect width="166" height="96" rx="14" fill="#36201c" />
           <text x="83" y="34" textAnchor="middle" fill="#94A3B8" fontSize="11" fontWeight="700">PREMISE</text>
           <text x="83" y="60" textAnchor="middle" fill="#FFFFFF" fontSize="13.5" fontWeight="800">2× Parking Fee</text>
-          <text x="83" y="80" textAnchor="middle" fill="#2DD4BF" fontSize="11.5" fontWeight="600">Fewer parked cars</text>
+          <text x="83" y="80" textAnchor="middle" fill="#efaf77" fontSize="11.5" fontWeight="600">Fewer parked cars</text>
         </g>
 
         {/* Center Assumption Bridge Beam: floats -> locks & flips RED -> drops/breaks! */}
@@ -875,7 +875,7 @@ const MorphVisualStage: React.FC<{ lessonId: string; step: number; isThai: boole
           <text x="94" y="25" textAnchor="middle" fill={step === 0 ? '#B45309' : '#B91C1C'} fontSize="11" fontWeight="800">
             {step === 0 ? 'HIDDEN GAP' : step === 1 ? 'NEGATED CHOICE B' : 'BRIDGE BROKEN!'}
           </text>
-          <text x="94" y="46" textAnchor="middle" fill="#0B1F3A" fontSize="12.5" fontWeight="800">
+          <text x="94" y="46" textAnchor="middle" fill="#36201c" fontSize="12.5" fontWeight="800">
             {step === 0 ? 'Parking ≠ Entering' : 'WILL use Uber / Drop-off'}
           </text>
         </g>
@@ -892,12 +892,12 @@ const MorphVisualStage: React.FC<{ lessonId: string; step: number; isThai: boole
             width="166"
             height="96"
             rx="14"
-            fill={step === 2 ? '#FEE2E2' : '#0D9488'}
+            fill={step === 2 ? '#FEE2E2' : '#9c4b36'}
             stroke={step === 2 ? '#DC2626' : 'none'}
             strokeWidth="2"
             style={MORPH_STYLE}
           />
-          <text x="83" y="34" textAnchor="middle" fill={step === 2 ? '#B91C1C' : '#CCFBF1'} fontSize="11" fontWeight="700">
+          <text x="83" y="34" textAnchor="middle" fill={step === 2 ? '#B91C1C' : '#f5e5dd'} fontSize="11" fontWeight="700">
             CONCLUSION
           </text>
           <text x="83" y="60" textAnchor="middle" fill={step === 2 ? '#991B1B' : '#FFFFFF'} fontSize="13.5" fontWeight="800">
@@ -917,7 +917,7 @@ const MorphVisualStage: React.FC<{ lessonId: string; step: number; isThai: boole
       <svg viewBox="0 0 640 195" className="morph-svg" role="img" aria-label="Reverse causation arrow flip morph">
         {/* Left Card X */}
         <g transform="translate(46, 52)">
-          <rect width="176" height="92" rx="16" fill="#0B1F3A" />
+          <rect width="176" height="92" rx="16" fill="#36201c" />
           <text x="88" y="34" textAnchor="middle" fill="#94A3B8" fontSize="11.5" fontWeight="700">FACTOR X</text>
           <text x="88" y="62" textAnchor="middle" fill="#FFFFFF" fontSize="15" fontWeight="800">3 Cups Green Tea</text>
         </g>
@@ -929,10 +929,10 @@ const MorphVisualStage: React.FC<{ lessonId: string; step: number; isThai: boole
             transform: `translate(320px, 98px) rotate(${step === 1 ? '180deg' : '0deg'})`
           }}
         >
-          <line x1="-68" y1="0" x2="54" y2="0" stroke={step === 1 ? '#0D9488' : '#EA580C'} strokeWidth="8" strokeLinecap="round" style={MORPH_STYLE} />
-          <polygon points="72,0 44,-17 44,17" fill={step === 1 ? '#0D9488' : '#EA580C'} style={MORPH_STYLE} />
+          <line x1="-68" y1="0" x2="54" y2="0" stroke={step === 1 ? '#9c4b36' : '#EA580C'} strokeWidth="8" strokeLinecap="round" style={MORPH_STYLE} />
+          <polygon points="72,0 44,-17 44,17" fill={step === 1 ? '#9c4b36' : '#EA580C'} style={MORPH_STYLE} />
         </g>
-        <text x="320" y="54" textAnchor="middle" fill={step === 1 ? '#0F766E' : '#C2410C'} fontSize="13" fontWeight="800">
+        <text x="320" y="54" textAnchor="middle" fill={step === 1 ? '#853e30' : '#C2410C'} fontSize="13" fontWeight="800">
           {step === 0 ? 'Author Claim: X causes Y' : 'Reverse Attack: Y enables X!'}
         </text>
         <text x="320" y="156" textAnchor="middle" fill="#64748B" fontSize="12" fontWeight="700">
@@ -941,8 +941,8 @@ const MorphVisualStage: React.FC<{ lessonId: string; step: number; isThai: boole
 
         {/* Right Card Y */}
         <g transform="translate(418, 52)">
-          <rect width="176" height="92" rx="16" fill="#0D9488" />
-          <text x="88" y="34" textAnchor="middle" fill="#CCFBF1" fontSize="11.5" fontWeight="700">FACTOR Y</text>
+          <rect width="176" height="92" rx="16" fill="#9c4b36" />
+          <text x="88" y="34" textAnchor="middle" fill="#f5e5dd" fontSize="11.5" fontWeight="700">FACTOR Y</text>
           <text x="88" y="62" textAnchor="middle" fill="#FFFFFF" fontSize="15" fontWeight="800">35% Lower Stress</text>
         </g>
       </svg>
@@ -955,7 +955,7 @@ const MorphVisualStage: React.FC<{ lessonId: string; step: number; isThai: boole
       <svg viewBox="0 0 640 205" className="morph-svg" role="img" aria-label="Reading comprehension passage map morph">
         {/* P1 Card */}
         <g style={{ ...MORPH_STYLE, transform: `translate(46px, ${step === 0 ? '42px' : '24px'}) scale(${step === 0 ? 1.04 : 0.94})` }}>
-          <rect width="166" height="82" rx="14" fill="#0B1F3A" stroke={step === 0 ? '#2DD4BF' : 'none'} strokeWidth="2.5" />
+          <rect width="166" height="82" rx="14" fill="#36201c" stroke={step === 0 ? '#efaf77' : 'none'} strokeWidth="2.5" />
           <text x="83" y="32" textAnchor="middle" fill="#94A3B8" fontSize="11" fontWeight="800">PARAGRAPH 1</text>
           <text x="83" y="58" textAnchor="middle" fill="#FFFFFF" fontSize="14" fontWeight="800">Old Theory</text>
         </g>
@@ -968,8 +968,8 @@ const MorphVisualStage: React.FC<{ lessonId: string; step: number; isThai: boole
 
         {/* P2 Card (Main Point!) */}
         <g style={{ ...MORPH_STYLE, transform: `translate(338px, ${step === 1 ? '32px' : '24px'}) scale(${step === 1 ? 1.05 : 0.96})`, opacity: step >= 1 ? 1 : 0.4 }}>
-          <rect width="250" height="82" rx="14" fill="#0D9488" stroke={step === 1 ? '#0B1F3A' : 'none'} strokeWidth="2.5" />
-          <text x="125" y="32" textAnchor="middle" fill="#CCFBF1" fontSize="11" fontWeight="800">PARAGRAPH 2 (MAIN POINT)</text>
+          <rect width="250" height="82" rx="14" fill="#9c4b36" stroke={step === 1 ? '#36201c' : 'none'} strokeWidth="2.5" />
+          <text x="125" y="32" textAnchor="middle" fill="#f5e5dd" fontSize="11" fontWeight="800">PARAGRAPH 2 (MAIN POINT)</text>
           <text x="125" y="58" textAnchor="middle" fill="#FFFFFF" fontSize="14" fontWeight="800">20-Yr Data Challenges P1</text>
         </g>
 
@@ -984,8 +984,8 @@ const MorphVisualStage: React.FC<{ lessonId: string; step: number; isThai: boole
             <text x="83" y="27" textAnchor="middle" fill="#B91C1C" fontSize="12" fontWeight="800" textDecoration="line-through">Defend old (Opposite)</text>
           </g>
           <g transform="translate(406, 128)">
-            <rect width="186" height="52" rx="12" fill="#0B1F3A" stroke="#2DD4BF" strokeWidth="2.2" />
-            <text x="93" y="31" textAnchor="middle" fill="#2DD4BF" fontSize="13" fontWeight="900">Challenge w/ data ✓</text>
+            <rect width="186" height="52" rx="12" fill="#36201c" stroke="#efaf77" strokeWidth="2.2" />
+            <text x="93" y="31" textAnchor="middle" fill="#efaf77" fontSize="13" fontWeight="900">Challenge w/ data ✓</text>
           </g>
         </g>
       </svg>
@@ -999,8 +999,8 @@ const MorphVisualStage: React.FC<{ lessonId: string; step: number; isThai: boole
       <svg viewBox="0 0 640 205" className="morph-svg" role="img" aria-label="AD BCE elimination grid morph">
         {/* Top Statement Status Pill */}
         <g transform="translate(320, 34)">
-          <rect x="-175" y="-19" width="350" height="38" rx="19" fill={step === 0 ? '#FEF3C7' : '#0B1F3A'} stroke={step === 0 ? '#D97706' : '#2DD4BF'} strokeWidth="1.8" style={MORPH_STYLE} />
-          <text y="5" textAnchor="middle" fill={step === 0 ? '#92400E' : '#2DD4BF'} fontSize="13.5" fontWeight="800">
+          <rect x="-175" y="-19" width="350" height="38" rx="19" fill={step === 0 ? '#FEF3C7' : '#36201c'} stroke={step === 0 ? '#D97706' : '#efaf77'} strokeWidth="1.8" style={MORPH_STYLE} />
+          <text y="5" textAnchor="middle" fill={step === 0 ? '#92400E' : '#efaf77'} fontSize="13.5" fontWeight="800">
             {step === 0
               ? '(1) x²y < 0  →  Sometimes Yes / No (Insuff)'
               : step === 1
@@ -1034,8 +1034,8 @@ const MorphVisualStage: React.FC<{ lessonId: string; step: number; isThai: boole
                 width="68"
                 height="68"
                 rx="16"
-                fill={isWinner ? '#0D9488' : eliminated ? '#F1F5F9' : '#0B1F3A'}
-                stroke={isWinner ? '#2DD4BF' : eliminated ? '#CBD5E1' : '#2DD4BF'}
+                fill={isWinner ? '#9c4b36' : eliminated ? '#F1F5F9' : '#36201c'}
+                stroke={isWinner ? '#efaf77' : eliminated ? '#CBD5E1' : '#efaf77'}
                 strokeWidth={isWinner ? 3 : 1.8}
                 style={MORPH_STYLE}
               />
@@ -1081,14 +1081,14 @@ const MorphVisualStage: React.FC<{ lessonId: string; step: number; isThai: boole
                 width="512"
                 height="29"
                 rx="8"
-                fill={isMedian ? '#0D9488' : '#F8FAFC'}
-                stroke={isMedian ? '#0B1F3A' : '#E2E8F0'}
+                fill={isMedian ? '#9c4b36' : '#F8FAFC'}
+                stroke={isMedian ? '#36201c' : '#E2E8F0'}
                 strokeWidth={isMedian ? 2 : 1}
               />
               <text x="16" y="19" fill={isMedian ? '#FFFFFF' : '#334155'} fontSize="12.5" fontWeight="800">
                 Row {r.sortPos + 1}: {r.name}
               </text>
-              <text x="496" y="19" textAnchor="end" fill={isMedian ? '#CCFBF1' : '#0B1F3A'} fontSize="12.5" fontWeight="800" fontFamily="monospace">
+              <text x="496" y="19" textAnchor="end" fill={isMedian ? '#f5e5dd' : '#36201c'} fontSize="12.5" fontWeight="800" fontFamily="monospace">
                 {r.val.toFixed(1)} {isMedian ? '← MEDIAN ✓' : ''}
               </text>
             </g>
@@ -1105,7 +1105,7 @@ const MorphVisualStage: React.FC<{ lessonId: string; step: number; isThai: boole
         </text>
 
         {/* Clamped Actual Bar $300k */}
-        <rect x="240" y="64" width="160" height="114" rx="12" fill="#0D9488" />
+        <rect x="240" y="64" width="160" height="114" rx="12" fill="#9c4b36" />
         <text x="320" y="128" textAnchor="middle" fill="#FFFFFF" fontSize="17" fontWeight="900" fontFamily="monospace">
           $300,000 ✓
         </text>
@@ -1222,7 +1222,7 @@ export const TrickAnimator: React.FC<TrickAnimatorProps> = ({ lessonId, isThai }
           {isThai ? frame.captionTh : frame.captionEn}
         </p>
 
-        <div className="mono" style={{ padding: '9px 13px', borderRadius: 10, background: 'var(--navy)', color: '#2DD4BF', fontSize: 13, fontWeight: 700 }}>
+        <div className="mono" style={{ padding: '9px 13px', borderRadius: 10, background: 'var(--navy)', color: '#efaf77', fontSize: 13, fontWeight: 700 }}>
           {frame.formulaStrip}
         </div>
       </div>

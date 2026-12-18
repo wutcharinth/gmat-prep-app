@@ -85,7 +85,7 @@ export const SignInModal: React.FC<SignInModalProps> = ({
       particleCount: 65,
       spread: 75,
       origin: { y: 0.62 },
-      colors: ['#0D9488', '#2DD4BF', '#FB923C', '#2563EB']
+      colors: ['#9c4b36', '#efaf77', '#FB923C', '#2563EB']
     });
     onSuccess(signedUser, savedState);
   };
@@ -114,7 +114,7 @@ export const SignInModal: React.FC<SignInModalProps> = ({
                     width: 52,
                     height: 52,
                     borderRadius: '50%',
-                    border: '2px solid rgba(45, 212, 191, 0.7)',
+                    border: '2px solid rgba(239, 175, 119, 0.7)',
                     objectFit: 'cover'
                   }}
                 />
@@ -124,20 +124,20 @@ export const SignInModal: React.FC<SignInModalProps> = ({
                     width: 52,
                     height: 52,
                     borderRadius: '50%',
-                    background: 'rgba(45, 212, 191, 0.2)',
-                    border: '2px solid rgba(45, 212, 191, 0.6)',
+                    background: 'rgba(239, 175, 119, 0.2)',
+                    border: '2px solid rgba(239, 175, 119, 0.6)',
                     display: 'grid',
                     placeItems: 'center',
                     fontSize: 20,
                     fontWeight: 800,
-                    color: '#2DD4BF'
+                    color: '#efaf77'
                   }}
                 >
                   {(user.name || user.email).charAt(0).toUpperCase()}
                 </div>
               )}
               <div style={{ minWidth: 0 }}>
-                <div style={{ display: 'inline-flex', alignItems: 'center', gap: 5, fontSize: 11.5, fontWeight: 700, color: '#2DD4BF', textTransform: 'uppercase', letterSpacing: 0.5 }}>
+                <div style={{ display: 'inline-flex', alignItems: 'center', gap: 5, fontSize: 11.5, fontWeight: 700, color: '#efaf77', textTransform: 'uppercase', letterSpacing: 0.5 }}>
                   <CheckCircle2 size={13} />
                   {isThai ? 'ซิงค์ Cloud ทำงานอยู่' : 'Cloud Sync Active'}
                 </div>

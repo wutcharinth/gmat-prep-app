@@ -84,7 +84,7 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({
         particleCount: 45,
         spread: 65,
         origin: { y: 0.58 },
-        colors: ['#0D9488', '#2DD4BF', '#FB923C', '#2563EB']
+        colors: ['#9c4b36', '#efaf77', '#FB923C', '#2563EB']
       });
     }
   }, [open, step]);
@@ -354,7 +354,7 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({
                   color: '#FFFFFF'
                 }}
               >
-                <div className="mono tabular" style={{ fontSize: 52, fontWeight: 800, color: '#2DD4BF', lineHeight: 1 }}>
+                <div className="mono tabular" style={{ fontSize: 52, fontWeight: 800, color: '#efaf77', lineHeight: 1 }}>
                   {animatedTarget}+
                 </div>
                 <div style={{ fontSize: 12.5, color: '#CBD5E1', marginTop: 6, fontWeight: 600 }}>

@@ -315,7 +315,7 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
           display: 'flex',
           flexDirection: 'column',
           gap: 14,
-          background: 'linear-gradient(135deg, rgba(13, 148, 136, 0.08) 0%, var(--surface) 58%)',
+          background: 'linear-gradient(135deg, rgba(133, 62, 48, 0.08) 0%, var(--surface) 58%)',
           border: '1.5px solid var(--teal)'
         }}
       >

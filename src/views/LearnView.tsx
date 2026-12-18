@@ -154,7 +154,7 @@ export const LearnView: React.FC<LearnViewProps> = ({
       particleCount: 55,
       spread: 70,
       origin: { y: 0.65 },
-      colors: ['#0D9488', '#2DD4BF', '#FB923C', '#2563EB']
+      colors: ['#9c4b36', '#efaf77', '#FB923C', '#2563EB']
     });
   };
 
@@ -389,7 +389,7 @@ export const LearnView: React.FC<LearnViewProps> = ({
                             className="mono"
                             style={{
                               background: 'var(--navy)',
-                              color: '#2DD4BF',
+                              color: '#efaf77',
                               padding: '9px 14px',
                               borderRadius: 11,
                               fontSize: 13.5,
@@ -459,7 +459,7 @@ export const LearnView: React.FC<LearnViewProps> = ({
                               <span>{sec.keyTakeaway[langKey]}</span>
                             </div>
                             {sec.miniExample && (
-                              <div className="mono" style={{ fontSize: 12.8, padding: '9px 12px', borderRadius: 9, background: 'var(--navy)', color: '#2DD4BF', fontWeight: 700, overflowX: 'auto' }}>
+                              <div className="mono" style={{ fontSize: 12.8, padding: '9px 12px', borderRadius: 9, background: 'var(--navy)', color: '#efaf77', fontWeight: 700, overflowX: 'auto' }}>
                                 {sec.miniExample}
                               </div>
                             )}

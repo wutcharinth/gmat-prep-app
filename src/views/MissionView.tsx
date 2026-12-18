@@ -38,9 +38,9 @@ export function MissionHeader({ state, today, xp, onMission, onOpenPlan, onStart
   const count = sessionSize[minutes];
   return <div className="mission-grid">
     <section className="summit daily">
-      <div className="mountains" aria-hidden="true"><img src="/trail-owl.svg" alt="" /></div>
+      <div className="mountains" aria-hidden="true" />
       <div className="summit-copy">
-        <div className="mission-kicker"><Crosshair size={16}/>{done ? t('Mission complete','ภารกิจสำเร็จ') : weekly ? t('7-day check', 'ทบทวนครบ 7 วัน') : recall ? t('Review due', 'ถึงเวลาทบทวน') : t('Elo’s daily mission','ภารกิจวันนี้กับเอโล')} · {section}</div>
+        <div className="mission-kicker"><Crosshair size={16}/>{done ? t('Mission complete','ภารกิจสำเร็จ') : weekly ? t('7-day check', 'ทบทวนครบ 7 วัน') : recall ? t('Review due', 'ถึงเวลาทบทวน') : t('Daily practice','ฝึกประจำวัน')} · {section}</div>
         <h1>{done ? t('Great work today!', 'วันนี้ทำได้ดีมาก!') : recall ? skill.name[lang] : skill.title[lang]}</h1>
         <p>{done ? t('Your progress is saved. Review your answers or continue with a lesson.', 'บันทึกผลแล้ว ทบทวนคำตอบหรือเรียนบทต่อไปได้เลย') :
           weekly ? t('Can you still solve it a week later? Try a new problem without hints.', 'ผ่านไปหนึ่งสัปดาห์ ลองทำโจทย์ใหม่โดยไม่ใช้คำใบ้') : recall ? t('One fresh problem. Solve it without a hint to earn a skill badge.', 'ทำโจทย์ใหม่หนึ่งข้อด้วยตัวเองเพื่อรับเหรียญทักษะ') : progress || why}</p>

@@ -77,7 +77,7 @@ export const ExamGuide: React.FC<ExamGuideProps> = ({
             { val: '5 Years', lbl: isThai ? 'อายุผลคะแนน' : 'Official Score Validity' }
           ].map((item) => (
             <div key={item.val} style={{ background: 'rgba(255,255,255,0.08)', borderRadius: 12, padding: '12px 14px' }}>
-              <div className="mono" style={{ fontSize: 22, fontWeight: 800, color: '#2DD4BF' }}>{item.val}</div>
+              <div className="mono" style={{ fontSize: 22, fontWeight: 800, color: '#efaf77' }}>{item.val}</div>
               <div style={{ fontSize: 12.5, color: '#CBD5E1', marginTop: 2 }}>{item.lbl}</div>
             </div>
           ))}

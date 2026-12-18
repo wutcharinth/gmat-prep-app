@@ -481,13 +481,13 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
             ? `${String.fromCharCode(65 + question.correctIndex)}. ${question.choices[question.correctIndex]}`
             : null;
         return (
-          <div className="card-elevated" style={{ display: 'flex', flexDirection: 'column', gap: 14, border: '1.5px solid rgba(13, 148, 136, 0.35)' }}>
+          <div className="card-elevated" style={{ display: 'flex', flexDirection: 'column', gap: 14, border: '1.5px solid rgba(133, 62, 48, 0.35)' }}>
             {/* Correct Answer & Timing Hero Strip */}
             <div
               style={{
                 padding: '12px 14px',
                 borderRadius: 12,
-                background: isCorrect ? 'var(--success-soft)' : 'linear-gradient(135deg, rgba(13,148,136,0.09) 0%, var(--surface-2) 100%)',
+                background: isCorrect ? 'var(--success-soft)' : 'linear-gradient(135deg, rgba(133, 62, 48,0.09) 0%, var(--surface-2) 100%)',
                 border: `1.5px solid ${isCorrect ? 'var(--success)' : 'var(--teal)'}`,
                 display: 'flex',
                 justifyContent: 'space-between',
@@ -556,7 +556,7 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
                             height: 28,
                             borderRadius: 99,
                             background: i === question.steps.length - 1 ? 'var(--navy)' : 'var(--teal)',
-                            color: i === question.steps.length - 1 ? '#2DD4BF' : '#FFFFFF',
+                            color: i === question.steps.length - 1 ? '#efaf77' : '#FFFFFF',
                             fontWeight: 800,
                             fontSize: 12.5,
                             display: 'inline-flex',
@@ -569,7 +569,7 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
                           {i + 1}
                         </span>
                         {i < question.steps.length - 1 && (
-                          <div style={{ width: 2, flex: 1, minHeight: 16, background: 'rgba(13, 148, 136, 0.35)', margin: '3px 0' }} />
+                          <div style={{ width: 2, flex: 1, minHeight: 16, background: 'rgba(133, 62, 48, 0.35)', margin: '3px 0' }} />
                         )}
                       </div>
                       <div
@@ -605,7 +605,7 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
                     lineHeight: 1.6
                   }}
                 >
-                  <strong style={{ display: 'inline-flex', alignItems: 'center', gap: 5, color: '#2DD4BF', marginBottom: 3 }}>
+                  <strong style={{ display: 'inline-flex', alignItems: 'center', gap: 5, color: '#efaf77', marginBottom: 3 }}>
                     <Zap size={13} /> {preferThai ? 'สรุปทางลัดคิดไวระดับ 705+' : '705+ Fast Shortcut'}
                   </strong>
                   <div><MathText text={question.explanationShortcut[langKey]} /></div>

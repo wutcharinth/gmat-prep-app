@@ -252,7 +252,7 @@ const MindMapBranch: React.FC<{ node: MindMapNode; depth?: number; expandAll: bo
   }, [expandAll, depth]);
 
   const hasChildren = Boolean(node.children && node.children.length > 0);
-  const colors = ['#0D9488', '#2563EB', '#EA580C', '#7C3AED'];
+  const colors = ['#9c4b36', '#2563EB', '#EA580C', '#7C3AED'];
   const accent = colors[depth % colors.length];
 
   return (
@@ -279,7 +279,7 @@ const MindMapBranch: React.FC<{ node: MindMapNode; depth?: number; expandAll: bo
         }}
       >
         {hasChildren && (
-          open ? <ChevronDown size={14} color={depth === 0 ? '#5EEAD4' : accent} /> : <ChevronRight size={14} color={depth === 0 ? '#5EEAD4' : accent} />
+          open ? <ChevronDown size={14} color={depth === 0 ? '#ffcd97' : accent} /> : <ChevronRight size={14} color={depth === 0 ? '#ffcd97' : accent} />
         )}
         <span style={{ width: 7, height: 7, borderRadius: '50%', background: accent, flexShrink: 0 }} />
         <MathText text={node.name} />
@@ -622,7 +622,7 @@ export const NotebookStudioHub: React.FC<NotebookStudioHubProps> = ({
           display: 'flex',
           flexDirection: 'column',
           gap: 12,
-          background: 'linear-gradient(135deg, rgba(13, 148, 136, 0.08) 0%, var(--surface) 60%)',
+          background: 'linear-gradient(135deg, rgba(133, 62, 48, 0.08) 0%, var(--surface) 60%)',
           border: '1.5px solid var(--teal)'
         }}
       >
@@ -784,7 +784,7 @@ export const NotebookStudioHub: React.FC<NotebookStudioHubProps> = ({
               width: '100%',
               maxHeight: 520,
               borderRadius: 14,
-              background: '#09182D',
+              background: '#291c19',
               border: '1px solid var(--border)'
             }}
           />
@@ -840,7 +840,7 @@ export const NotebookStudioHub: React.FC<NotebookStudioHubProps> = ({
                   justifyContent: 'center',
                   gap: 12,
                   background: flipped
-                    ? 'linear-gradient(145deg, #09182D 0%, #0F2948 100%)'
+                    ? 'linear-gradient(145deg, #291c19 0%, #532b22 100%)'
                     : 'var(--surface-2)',
                   color: flipped ? '#FFFFFF' : 'var(--ink)',
                   border: `2px solid ${flipped ? 'var(--teal)' : 'var(--border-strong)'}`,
@@ -1045,7 +1045,7 @@ export const NotebookStudioHub: React.FC<NotebookStudioHubProps> = ({
                                   padding: '10px 12px',
                                   borderRadius: 12,
                                   border: `1.5px solid ${showRight ? 'var(--success)' : showWrong ? 'var(--danger)' : isPicked ? 'var(--teal)' : 'var(--border)'}`,
-                                  background: showRight ? 'var(--success-soft)' : showWrong ? 'var(--danger-soft)' : isPicked ? 'rgba(13,148,136,0.06)' : 'var(--surface-2)',
+                                  background: showRight ? 'var(--success-soft)' : showWrong ? 'var(--danger-soft)' : isPicked ? 'rgba(133, 62, 48,0.06)' : 'var(--surface-2)',
                                   display: 'flex',
                                   flexDirection: 'column',
                                   gap: 4
@@ -1256,8 +1256,8 @@ export const NotebookStudioHub: React.FC<NotebookStudioHubProps> = ({
                             marginTop: 4,
                             padding: '14px 15px',
                             borderRadius: 14,
-                            background: 'linear-gradient(180deg, rgba(13, 148, 136, 0.06) 0%, var(--surface) 100%)',
-                            border: '1.5px solid rgba(13, 148, 136, 0.38)',
+                            background: 'linear-gradient(180deg, rgba(133, 62, 48, 0.06) 0%, var(--surface) 100%)',
+                            border: '1.5px solid rgba(133, 62, 48, 0.38)',
                             display: 'flex',
                             flexDirection: 'column',
                             gap: 10
@@ -1359,7 +1359,7 @@ export const NotebookStudioHub: React.FC<NotebookStudioHubProps> = ({
                                     padding: '10px 13px',
                                     borderRadius: 10,
                                     background: 'var(--navy)',
-                                    color: '#2DD4BF',
+                                    color: '#efaf77',
                                     fontSize: 12.6,
                                     lineHeight: 1.6,
                                     whiteSpace: 'pre-wrap',

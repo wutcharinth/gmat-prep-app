@@ -487,7 +487,7 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
 
           <div style={{ flex: 1, minWidth: 0 }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', fontSize: 11.5, color: '#CBD5E1', marginBottom: 4, gap: 6 }}>
-              <span style={{ display: 'inline-flex', alignItems: 'center', gap: 5, fontWeight: 700, color: '#5EEAD4', minWidth: 0, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+              <span style={{ display: 'inline-flex', alignItems: 'center', gap: 5, fontWeight: 700, color: '#ffcd97', minWidth: 0, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
                 <Volume2 size={13} style={{ flexShrink: 0 }} /> {activeTrackLabel}
               </span>
               <span className="mono" style={{ flexShrink: 0, fontSize: 11 }}>
@@ -505,7 +505,7 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
                 setCurrentTime(t);
                 if (audioRef.current) audioRef.current.currentTime = t;
               }}
-              style={{ width: '100%', accentColor: '#2DD4BF', cursor: 'pointer' }}
+              style={{ width: '100%', accentColor: '#efaf77', cursor: 'pointer' }}
             />
           </div>
 
@@ -531,7 +531,7 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
               className="podcast-export-btn"
               onClick={() => setShowVisualStory((v) => !v)}
             >
-              <Sparkles size={12} color="#2DD4BF" />
+              <Sparkles size={12} color="#efaf77" />
               <span>
                 {showVisualStory
                   ? isThai ? 'ซ่อนภาพประกอบเล่าเรื่อง' : 'Hide Visual Story'
@@ -542,7 +542,7 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
             {timedTurns.length > 0 && (
               <div style={{ display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
                 <span style={{ fontSize: 11.5, color: '#94A3B8', display: 'inline-flex', alignItems: 'center', gap: 4 }}>
-                  <FileText size={12} color="#5EEAD4" />
+                  <FileText size={12} color="#ffcd97" />
                   {chapterGuide ? (isThai ? 'แตะสรุปเพื่อข้ามไปยังช่วงนั้น' : 'Tap a chapter note to jump to that point') : (isThai ? 'แตะบรรทัดใดก็ได้เพื่อข้ามเสียงไปจุดนั้น' : 'Tap any turn to jump audio')}
                 </span>
                 <button
@@ -559,7 +559,7 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
                     }
                   }}
                 >
-                  {copiedTranscript ? <Check size={12} color="#2DD4BF" /> : <Copy size={12} />}
+                  {copiedTranscript ? <Check size={12} color="#efaf77" /> : <Copy size={12} />}
                   <span>{copiedTranscript ? (isThai ? 'คัดลอกแล้ว' : 'Copied') : (chapterGuide ? (isThai ? 'คัดลอกสรุปรายบท' : 'Copy chapter guide') : (isThai ? 'คัดลอกสคริปต์' : 'Copy Transcript'))}</span>
                 </button>
                 <button
@@ -678,8 +678,8 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
                           fontWeight: 700,
                           padding: '1px 6px',
                           borderRadius: 6,
-                          background: isActive ? '#2DD4BF' : 'rgba(255,255,255,0.1)',
-                          color: isActive ? '#05262B' : '#CBD5E1'
+                          background: isActive ? '#efaf77' : 'rgba(255,255,255,0.1)',
+                          color: isActive ? '#331c15' : '#CBD5E1'
                         }}
                       >
                         {fmtTime(turn.startSec)}
@@ -698,7 +698,7 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
 
       {/* Interactive NotebookLM "Join / Ask the Hosts" Bar */}
       <div className="podcast-join-bar">
-        <div style={{ display: 'flex', alignItems: 'center', gap: 6, fontSize: 12, fontWeight: 700, color: '#5EEAD4' }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 6, fontSize: 12, fontWeight: 700, color: '#ffcd97' }}>
           <MessageSquare size={13} />
           <span>{isThai ? 'โหมดยกมือถามกลางรายการ (Interactive Join):' : 'Interactive Join — Ask the Hosts:'}</span>
         </div>
@@ -738,7 +738,7 @@ export const AudioOverviewStudio: React.FC<AudioOverviewStudioProps> = ({
       {/* Optional Tools Footer */}
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8, paddingTop: 8, borderTop: '1px solid rgba(255,255,255,0.12)' }}>
         <span style={{ fontSize: 11.8, color: '#94A3B8', display: 'inline-flex', alignItems: 'center', gap: 5 }}>
-          <Sparkles size={12} color="#2DD4BF" />
+          <Sparkles size={12} color="#efaf77" />
           {isThai ? 'เครื่องมือเสริม' : 'Extra tools'}
         </span>
         <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
