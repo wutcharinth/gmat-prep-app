@@ -1,0 +1,137 @@
+{
+  "origin": "https://6aff06b2.gmat-prep-app-6af.pages.dev",
+  "videos": {
+    "podcast-lesson-di-data-sufficiency-en": {
+      "sha": "66dc0e2ca021df5cd78ce785f3e40ad9c8d3123aec514313416d35b225b34f7b",
+      "bytes": 67192479,
+      "chunks": 9,
+      "duration": 2082.156
+    },
+    "podcast-lesson-di-data-sufficiency-th": {
+      "sha": "4e1844b8f5b0f6f04316000e719e8ffa8ceff8c58249c0fc9976ca985ba4a353",
+      "bytes": 48716523,
+      "chunks": 6,
+      "duration": 1551.558
+    },
+    "podcast-lesson-di-msr-ta-gi-tpa-en": {
+      "sha": "355f371efd385c80c25cb7c29ae8fb894c13582b3ee8b000e8af5cc59d848481",
+      "bytes": 88857160,
+      "chunks": 11,
+      "duration": 3254.091
+    },
+    "podcast-lesson-di-msr-ta-gi-tpa-th": {
+      "sha": "0fedefe5fc7940b3110272ae63c3ac50e84527c3860cdb06381df2c5d130c7f6",
+      "bytes": 41949003,
+      "chunks": 6,
+      "duration": 1394.452
+    },
+    "podcast-overview-en": {
+      "sha": "37a65be3893a47d31a2631d207eab1c35268c9dc45ddbc7e22aab1f06deb5dcb",
+      "bytes": 216674572,
+      "chunks": 26,
+      "duration": 3929.095
+    },
+    "podcast-overview-th": {
+      "sha": "af975ba70033ffa57825adc15aa30490063ab56a32d6efe83805d09217e1203b",
+      "bytes": 72915480,
+      "chunks": 9,
+      "duration": 1443.121
+    },
+    "podcast-lesson-qr-algebra-inequalities-en": {
+      "sha": "4d0918f2eb445aee67f2e244c6554e726dfc3aca5a8e333f2e7b5bf89aa8a1ab",
+      "bytes": 66276437,
+      "chunks": 8,
+      "duration": 2421.005
+    },
+    "podcast-lesson-qr-algebra-inequalities-th": {
+      "sha": "b0cb554ea738ab3661058cababedaa8b7b36d570a29f7e4ef6230a61c19321ad",
+      "bytes": 35612280,
+      "chunks": 5,
+      "duration": 1301.734
+    },
+    "podcast-lesson-qr-combinatorics-prob-en": {
+      "sha": "f6856f6128022b8206dfc3f6af50c4fb88b7272aba8703ec85bc062ac9dee25f",
+      "bytes": 67687249,
+      "chunks": 9,
+      "duration": 2427.6
+    },
+    "podcast-lesson-qr-combinatorics-prob-th": {
+      "sha": "d008de1ec8cfacc0a124168a0993d8517a806a9aa0912b386a730e52a8de358a",
+      "bytes": 31870238,
+      "chunks": 4,
+      "duration": 1075.479
+    },
+    "podcast-lesson-qr-number-properties-en": {
+      "sha": "8d331420402a00527942afe9e0de2075862a34713ba4945695fd392ae6babf7f",
+      "bytes": 71913419,
+      "chunks": 9,
+      "duration": 3228.316
+    },
+    "podcast-lesson-qr-number-properties-th": {
+      "sha": "49d2415f2186c23041c8e6f666495fa04eaedb70820faf1de8aeda771256f3c4",
+      "bytes": 32658308,
+      "chunks": 4,
+      "duration": 1335.659
+    },
+    "podcast-lesson-qr-rates-work-en": {
+      "sha": "18892ac73873017a6ddc6b290bc6cfb5a1599b7688058e0df1617a4b39595196",
+      "bytes": 70475908,
+      "chunks": 9,
+      "duration": 2829.374
+    },
+    "podcast-lesson-qr-rates-work-th": {
+      "sha": "79bbfb8b4a444b01773b9a60ebddf034297b3ded24c96134d4e49a2be06da142",
+      "bytes": 29909165,
+      "chunks": 4,
+      "duration": 1109.845
+    },
+    "podcast-lesson-qr-ratios-percents-en": {
+      "sha": "76805d5b5b0812ea4c7208a4bd1c5a15087668909ec454c0ca32830479f2c14e",
+      "bytes": 70515290,
+      "chunks": 9,
+      "duration": 2896.132
+    },
+    "podcast-lesson-qr-ratios-percents-th": {
+      "sha": "a67cb7e2496808ef85b863d9f5092edd72a297bd289f9e6fb01f5a71bfab45b7",
+      "bytes": 33160923,
+      "chunks": 4,
+      "duration": 1306.494
+    },
+    "podcast-lesson-vr-cr-core-en": {
+      "sha": "cd8466e253a74b34937353907893bd8c1eb35e22eaaf325e3d4530d526c786a3",
+      "bytes": 57153582,
+      "chunks": 7,
+      "duration": 1941.606
+    },
+    "podcast-lesson-vr-cr-core-th": {
+      "sha": "6e070be91691cf23a3c44629e019edb90cbfb4864721f94c24ffd7b7b64a2db2",
+      "bytes": 39250412,
+      "chunks": 5,
+      "duration": 1461.163
+    },
+    "podcast-lesson-vr-cr-weaken-strengthen-en": {
+      "sha": "29ca011baf1b1f1bf88cd013feaf268b82ad05e78362bdc18fc2cb8eabdaa76b",
+      "bytes": 72350236,
+      "chunks": 9,
+      "duration": 2716.734
+    },
+    "podcast-lesson-vr-cr-weaken-strengthen-th": {
+      "sha": "377d2c22b43779501709931bf5e4a45ae12bedfbce0d64e84027059dce2d6458",
+      "bytes": 32506217,
+      "chunks": 4,
+      "duration": 1165.085
+    },
+    "podcast-lesson-vr-rc-mechanics-en": {
+      "sha": "711accaa84da152855ea20afdec10f742248a79c56cfb3b128abe78236b12019",
+      "bytes": 70497542,
+      "chunks": 9,
+      "duration": 2655.968
+    },
+    "podcast-lesson-vr-rc-mechanics-th": {
+      "sha": "b594ff12367e39593ad088dad65f0b8062a7204d6aa87aa83ce1a47f0d896457",
+      "bytes": 38324442,
+      "chunks": 5,
+      "duration": 1380.682
+    }
+  }
+}

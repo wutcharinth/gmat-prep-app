@@ -1,6 +1,10 @@
 import { useEffect, useId, useRef, useState } from 'react';
 import { Share2, Video, X } from 'lucide-react';
 
+import release from '../../shared/video-release.json';
+
+const videos: Record<string, { sha: string }> = release.videos;
+
 type Language = 'th' | 'en';
 
 
@@ -29,11 +33,14 @@ export function OverviewVideo({ lang, isThai, audioPlaying, pauseAudio, mediaKey
     if (open && audioPlaying) pauseAudio();
   }, [open, audioPlaying, pauseAudio]);
 
-  if (version === undefined) return null;
+  const video = videos[mediaKey];
+  if (!video && version === undefined) return null;
   const languageName = lang === 'th' ? (isThai ? 'ไทย' : 'Thai') : (isThai ? 'อังกฤษ' : 'English');
   const title = episodeTitle ?? (isThai ? `วิดีโอภาพรวมฉบับเต็ม · ${languageName}` : `Full overview video · ${languageName}`);
 
-  const videoPath = `/api/studio-media?type=video&key=${encodeURIComponent(mediaKey)}&v=${version}`;
+  const videoPath = video
+    ? `/api/lesson-video?key=${encodeURIComponent(mediaKey)}&v=${video.sha}`
+    : `/api/studio-media?type=video&key=${encodeURIComponent(mediaKey)}&v=${version}`;
   const shareUrl = () => new URL(videoPath, window.location.origin).href;
 
   const shareVideo = async () => {
