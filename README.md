@@ -70,6 +70,7 @@ Verify the homepage, sign-in, podcast playback and community after deployment. U
 
 ## Project layout
 
+- `docs` holds product intent, architecture, editorial source maps, IELTS research, and multi-exam roadmaps ([start here](docs/README.md)).
 - `src/views` contains study screens and the community board.
 - `src/data` and `src/utils` contain lesson content, questions and scheduling logic.
 - `functions/api` serves authentication, community, media and study data.
