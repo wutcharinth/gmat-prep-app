@@ -9,6 +9,8 @@ lerna-debug.log*
 
 node_modules
 notebooklm-audio-out-en/
+ielts-notebooklm-audio-out/
+__pycache__/
 dist
 dist-ssr
 *.local

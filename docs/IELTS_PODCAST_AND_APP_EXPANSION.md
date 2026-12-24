@@ -41,18 +41,18 @@ Every episode follows the EloFocus **6-Chapter 18–25 Minute Deep Dive Structur
 - `notebooklm-mcp-cli` (`nlm`) authenticates via the user's Google account in Chrome (`nlm login`).
 - A remote cloud VM cannot complete interactive Google Chrome sign-in for NotebookLM; therefore, **the agent authors all 11 rich IELTS Markdown source files + the turnkey `nlm` CLI script in the repo**, and **the user runs one command on their local Mac** where `nlm login` is already authenticated.
 
-**Planned Files to Add in Phase 2:**
-1. `ielts-notebooklm-sources/00-ielts-master-overview.md` through `10-ielts-speaking-p3-pronunciation.md` (11 comprehensive, original 2,000–3,000-word source guides with Band 6 vs. Band 8 examples, drills, and Thai traps).
-2. `scripts/setup-ielts-notebooklm.sh` — Turnkey script (macOS Bash 3.2+ & Linux compatible) that:
-   - Creates a dedicated NotebookLM notebook `"EloFocus IELTS 2026 Master Podcasts"` (or reuses an existing notebook ID).
-   - Uploads all 11 IELTS `.md` source files cleanly.
-   - Generates **both Thai (`th`) and English (`en`)** `--format deep_dive --length long` episodes (22 total) with:
+**Delivered Files in Phase 2A:**
+1. `ielts-notebooklm-sources/00-ielts-master-overview.md` through `10-ielts-speaking-p3-pronunciation.md` (11 comprehensive, original bilingual EN+TH source guides with Band 6 vs. Band 8.5 worked makeovers, interactive audio drills, and Thai L1 error breakdowns).
+2. `scripts/sync-ielts-notebooklm.sh` — Turnkey script (macOS Bash 3.2+ & Linux compatible) with offline regression suite `scripts/test_sync_ielts_podcasts.py` that:
+   - Auto-creates and persists the `"EloFocus IELTS 2026 Master Podcasts"` notebook ID (or reuses an existing notebook ID).
+   - Idempotently uploads all 11 IELTS `.md` source guides without duplicating existing sources.
+   - Generates **both Thai (`th`) and English (`en`)** `--format deep_dive --length long` episodes (22 total; interleaved per episode in `both` mode, or `th` / `en` individually) with:
      - Explicit 6-chapter 18–25 min focus prompts (strictly >15 min target).
-     - Pre/post `nlm studio status --json` artifact ID diffing + SHA-256 deduplication.
+     - Confirmed `artifact_id` tracking, resume checkpoints, SHA-256 deduplication, and exponential rate-limit backoff (exit code `75` when exhausted).
      - Duration verification (`afinfo` / `ffprobe`) with automatic 1-time retry if `<15m`.
-     - Automatic `afconvert` / `ffmpeg` 64k AAC compression if >22.5 MB.
-     - Direct upload to `https://elofocus.com/api/lesson-audio?lessonId=ielts-<slug>` (TH) and `ielts-<slug>-en` (EN), **never touching any GMAT episode**.
-   - Resume-safe: skips any `ielts-*` key already live in Cloudflare KV.
+     - Automatic `ffmpeg` / `afconvert` 64k AAC compression if >22.5 MB.
+     - Direct verified upload to `https://elofocus.com/api/lesson-audio?lessonId=ielts-<slug>` (TH) and `ielts-<slug>-en` (EN), **never touching any GMAT episode**.
+   - Supports read-only `bash scripts/sync-ielts-notebooklm.sh --status` and is 100% resume-safe (skips any `ielts-*` key already live in Cloudflare KV).
 3. Optional: Batch transcription via Gemini 3.8 Flash into `/api/lesson-transcript?lessonId=ielts-*` (verbatim spoken timestamps, clearly labeled separate from chapter summaries).
 
 ### Option B (Immediate In-VM Synthesis Fallback — Gemini 3.8 Flash TTS / ElevenLabs)
@@ -62,10 +62,10 @@ Every episode follows the EloFocus **6-Chapter 18–25 Minute Deep Dive Structur
 
 ## 3. Phased App Expansion Roadmap (Adding IELTS to EloFocus)
 
-### Phase 2A — IELTS Podcast Source Pack & Generation (First)
-- Author all 11 original IELTS source guides (`ielts-notebooklm-sources/*.md`) following [`course-source-map.md`](./course-source-map.md) originality standards.
-- Create & unit-test `scripts/setup-ielts-notebooklm.sh` (`bash -n` + Python parser tests like `scripts/test_sync_en_podcasts.py`).
-- User runs the 1-line `nlm` script on their Mac to generate & upload all 22 TH + EN episodes (15–25+ min each).
+### Phase 2A — IELTS Podcast Source Pack & Generation (Completed — Ready to Run)
+- All 11 original IELTS source guides (`ielts-notebooklm-sources/00`–`10`) authored following [`course-source-map.md`](./course-source-map.md) originality standards.
+- `scripts/sync-ielts-notebooklm.sh` + `scripts/test_sync_ielts_podcasts.py` verified (`bash -n` + 6/6 offline regression tests + live `--status`).
+- User runs `bash scripts/sync-ielts-notebooklm.sh both` on their Mac to generate & upload all 22 TH + EN episodes (15–25+ min each).
 - Optional: Generate seekable MP4 lesson videos aligned to narration and publish via `shared/video-release.json` (preserving all existing GMAT `previous` links).
 
 ### Phase 2B — Multi-Exam Shell & IELTS Podcast Hub in EloFocus
