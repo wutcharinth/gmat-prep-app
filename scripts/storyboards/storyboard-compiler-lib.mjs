@@ -55,7 +55,16 @@ export function alignSlide(raw, transcript) {
   };
 
   let lastInputOff = 0.3;
-  if (s.kind === 'diagram') lastInputOff = Math.max(...alignArr('revealOffsetsSec', 'revealCuePatterns', s.nodes?.length), 0.3);
+  if (s.kind === 'diagram') {
+    if (Array.isArray(s.nodes)) {
+      s.nodes = s.nodes.map((n, idx) => ({
+        step: n.step ?? String(idx + 1),
+        title: n.title ?? '',
+        detail: n.detail ?? n.subtitle ?? n.note ?? ''
+      }));
+    }
+    lastInputOff = Math.max(...alignArr('revealOffsetsSec', 'revealCuePatterns', s.nodes?.length), 0.3);
+  }
   if (s.kind === 'comparison') lastInputOff = Math.max(...alignArr('revealOffsetsSec', 'revealCuePatterns', s.rows?.length), 0.3);
   if (s.kind === 'hero') lastInputOff = Math.max(...alignArr('revealOffsetsSec', 'revealCuePatterns', s.metrics?.length), 0.3);
   if (s.kind === 'chart') lastInputOff = Math.max(...alignArr('revealOffsetsSec', 'revealCuePatterns', s.series?.length), 0.3);

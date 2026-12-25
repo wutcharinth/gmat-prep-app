@@ -859,7 +859,7 @@ const RAW_SLIDES = [
     headline: 'Past Simple + Present Perfect Proves the Fix Is Already Underway',
     prompt: 'Audit Nat’s exact verbs answering "what you have done to fix it".',
     statement: '"I TOOK it straight to the service center... They’VE ALREADY ORDERED... which I’VE PAID for in full."',
-    highlightWords: ['TOOK', 'VE ALREADY ORDERED', 'VE PAID'],
+    highlightWords: ['TOOK', 'ALREADY ORDERED', 'PAID'],
     highlightCuePattern: 'past simple',
     steps: [
       'Past Simple ("took") anchors the completed Monday drop-off.',

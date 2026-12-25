@@ -581,22 +581,24 @@ function DiagramSlide({ slide }: { slide: VideoSlideDiagram }) {
         })}
       </div>
 
-      <div
-        style={{
-          padding: '22px 30px',
-          borderRadius: 20,
-          background: BRAND.terracottaSoft,
-          border: `2px solid ${BRAND.terracotta}`,
-          fontSize: 25,
-          fontWeight: 800,
-          color: BRAND.ink,
-          lineHeight: 1.4,
-          opacity: calloutSp,
-          transform: `scale(${0.97 + 0.03 * calloutSp})`
-        }}
-      >
-        {slide.callout}
-      </div>
+      {slide.callout && (
+        <div
+          style={{
+            padding: '22px 30px',
+            borderRadius: 20,
+            background: BRAND.terracottaSoft,
+            border: `2px solid ${BRAND.terracotta}`,
+            fontSize: 25,
+            fontWeight: 800,
+            color: BRAND.ink,
+            lineHeight: 1.4,
+            opacity: calloutSp,
+            transform: `scale(${0.97 + 0.03 * calloutSp})`
+          }}
+        >
+          {slide.callout}
+        </div>
+      )}
     </div>
   );
 }

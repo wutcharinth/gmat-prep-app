@@ -106,19 +106,19 @@
       "headline": "Demystifying GT Task 1 for AU, CA, NZ & UK Pathways",
       "nodes": [
         {
+          "step": "1",
           "title": "4 Destinations",
-          "subtitle": "Australia · Canada · New Zealand · UK",
-          "tone": "gold"
+          "detail": "Australia · Canada · New Zealand · UK"
         },
         {
+          "step": "2",
           "title": "Hidden Gravity",
-          "subtitle": "Feels like unseen rules suddenly changed",
-          "tone": "terracotta"
+          "detail": "Feels like unseen rules suddenly changed"
         },
         {
+          "step": "3",
           "title": "Core Focus",
-          "subtitle": "Complete 2026 GT Task 1 letter system",
-          "tone": "sage"
+          "detail": "Complete 2026 GT Task 1 letter system"
         }
       ],
       "revealCuePatterns": [
@@ -320,19 +320,19 @@
       "headline": "Reading Scales Differ — Yet Writing Criteria Stay Rigorously Fixed",
       "nodes": [
         {
+          "step": "1",
           "title": "Reading Scales",
-          "subtitle": "Academic & GT use distinct band scales",
-          "tone": "cream"
+          "detail": "Academic & GT use distinct band scales"
         },
         {
+          "step": "2",
           "title": "Writing Rubric",
-          "subtitle": "4 criteria remain rigorously constant",
-          "tone": "gold"
+          "detail": "4 criteria remain rigorously constant"
         },
         {
+          "step": "3",
           "title": "Universal Rules",
-          "subtitle": "Same bar on every test version worldwide",
-          "tone": "sage"
+          "detail": "Same bar on every test version worldwide"
         }
       ],
       "revealCuePatterns": [
@@ -450,19 +450,19 @@
       "headline": "Faster Writing Under 20 Min Triggers Tense & Drift Errors",
       "nodes": [
         {
+          "step": "1",
           "title": "Rambling Mess",
-          "subtitle": "Unfocused filler steals editing time",
-          "tone": "terracotta"
+          "detail": "Unfocused filler steals editing time"
         },
         {
+          "step": "2",
           "title": "Grammar Drops",
-          "subtitle": "Tense slips & vocab repetition spike",
-          "tone": "gold"
+          "detail": "Tense slips & vocab repetition spike"
         },
         {
+          "step": "3",
           "title": "Bullet Drift",
-          "subtitle": "Strays away from exact prompt goals",
-          "tone": "cream"
+          "detail": "Strays away from exact prompt goals"
         }
       ],
       "revealCuePatterns": [
@@ -510,19 +510,19 @@
       "headline": "Tone Mismatch = An Actor Breaking Character Live on Stage",
       "nodes": [
         {
+          "step": "1",
           "title": "Social Role",
-          "subtitle": "Examiner grades your social performance",
-          "tone": "gold"
+          "detail": "Examiner grades your social performance"
         },
         {
+          "step": "2",
           "title": "Prompt Casts You",
-          "subtitle": "e.g., \"Write to your best friend\" = peer",
-          "tone": "sage"
+          "detail": "e.g., \"Write to your best friend\" = peer"
         },
         {
+          "step": "3",
           "title": "Broken Illusion",
-          "subtitle": "Wrong register shatters credibility fast",
-          "tone": "terracotta"
+          "detail": "Wrong register shatters credibility fast"
         }
       ],
       "revealOffsetsSec": [
@@ -683,19 +683,19 @@
       "headline": "The Three-Register Tone Matrix Governs Every GT Letter",
       "nodes": [
         {
+          "step": "1",
           "title": "100% Tone Lock",
-          "subtitle": "Drift for 1 sentence → whole letter collapses",
-          "tone": "gold"
+          "detail": "Drift for 1 sentence → whole letter collapses"
         },
         {
+          "step": "2",
           "title": "Tone Matrix",
-          "subtitle": "Foundational architecture of GT Task 1",
-          "tone": "sage"
+          "detail": "Foundational architecture of GT Task 1"
         },
         {
+          "step": "3",
           "title": "3 Registers",
-          "subtitle": "Formal · Semi-Formal · Informal boundaries",
-          "tone": "terracotta"
+          "detail": "Formal · Semi-Formal · Informal boundaries"
         }
       ],
       "revealOffsetsSec": [
@@ -769,19 +769,19 @@
       "headline": "You Know Their Name — Yet They Are NOT Your Casual Peer",
       "nodes": [
         {
+          "step": "1",
           "title": "Known Name",
-          "subtitle": "Defined real-world social connection",
-          "tone": "gold"
+          "detail": "Defined real-world social connection"
         },
         {
+          "step": "2",
           "title": "Who Fits?",
-          "subtitle": "Boss · Landlord · Professor · Neighbor",
-          "tone": "cream"
+          "detail": "Boss · Landlord · Professor · Neighbor"
         },
         {
+          "step": "3",
           "title": "Barbecue Test",
-          "subtitle": "Know their name, wouldn’t invite to BBQ",
-          "tone": "terracotta"
+          "detail": "Know their name, wouldn’t invite to BBQ"
         }
       ],
       "revealCuePatterns": [
@@ -944,19 +944,19 @@
       "headline": "Contractions Signal Speed & Intimacy in Spoken English",
       "nodes": [
         {
+          "step": "1",
           "title": "Collapse Words",
-          "subtitle": "\"I am\" → \"I’m\" accelerates spoken rhythm",
-          "tone": "gold"
+          "detail": "\"I am\" → \"I’m\" accelerates spoken rhythm"
         },
         {
+          "step": "2",
           "title": "Social Signal",
-          "subtitle": "Proves comfort & closeness between peers",
-          "tone": "sage"
+          "detail": "Proves comfort & closeness between peers"
         },
         {
+          "step": "3",
           "title": "Strict Rubric",
-          "subtitle": "IELTS enforces hard lines across registers",
-          "tone": "terracotta"
+          "detail": "IELTS enforces hard lines across registers"
         }
       ],
       "revealOffsetsSec": [
@@ -1056,19 +1056,19 @@
       "headline": "Track One Idea (\"Fix a Problem\") Across All Three Registers",
       "nodes": [
         {
+          "step": "1",
           "title": "Apostrophe Test",
-          "subtitle": "Tiny marks prove social intelligence",
-          "tone": "cream"
+          "detail": "Tiny marks prove social intelligence"
         },
         {
+          "step": "2",
           "title": "Latin Admin Tone",
-          "subtitle": "Formal relies on Latin administrative phrasing",
-          "tone": "terracotta"
+          "detail": "Formal relies on Latin administrative phrasing"
         },
         {
+          "step": "3",
           "title": "Formal Phrasing",
-          "subtitle": "\"Rectify the inconvenience / enclosed docs\"",
-          "tone": "gold"
+          "detail": "\"Rectify the inconvenience / enclosed docs\""
         }
       ],
       "revealCuePatterns": [
@@ -1288,19 +1288,19 @@
       "headline": "Get the Handshake Right — Prove You Did the Cultural Homework",
       "nodes": [
         {
+          "step": "1",
           "title": "Beyond Vocab",
-          "subtitle": "Shows you learned unwritten social rituals",
-          "tone": "gold"
+          "detail": "Shows you learned unwritten social rituals"
         },
         {
+          "step": "2",
           "title": "Host Respect",
-          "subtitle": "Signals readiness for host-country norms",
-          "tone": "sage"
+          "detail": "Signals readiness for host-country norms"
         },
         {
+          "step": "3",
           "title": "Compliance Check",
-          "subtitle": "Execute cleanly even if archaic",
-          "tone": "cream"
+          "detail": "Execute cleanly even if archaic"
         }
       ],
       "revealOffsetsSec": [
@@ -1457,19 +1457,19 @@
       "headline": "Four Catastrophic Tone Clashes Inside One Short Letter",
       "nodes": [
         {
+          "step": "1",
           "title": "\"Dear Sir friend\"",
-          "subtitle": "Hedging bets proves zero register confidence",
-          "tone": "terracotta"
+          "detail": "Hedging bets proves zero register confidence"
         },
         {
+          "step": "2",
           "title": "\"Inform regarding\"",
-          "subtitle": "Administrative jargon to a close buddy",
-          "tone": "gold"
+          "detail": "Administrative jargon to a close buddy"
         },
         {
+          "step": "3",
           "title": "\"Yours faithfully\"",
-          "subtitle": "Shatters required informal dynamic",
-          "tone": "terracotta"
+          "detail": "Shatters required informal dynamic"
         }
       ],
       "revealCuePatterns": [
@@ -1649,19 +1649,19 @@
       "headline": "Authentic Micro-Narrative Is the Secret Engine of Band 8.0+",
       "nodes": [
         {
+          "step": "1",
           "title": "Real Sympathy",
-          "subtitle": "Muddy step + water bottle feels genuinely human",
-          "tone": "gold"
+          "detail": "Muddy step + water bottle feels genuinely human"
         },
         {
+          "step": "2",
           "title": "Secret Engine",
-          "subtitle": "Concrete narrative detail unlocks Band 8+",
-          "tone": "sage"
+          "detail": "Concrete narrative detail unlocks Band 8+"
         },
         {
+          "step": "3",
           "title": "Bullet 1 Proof",
-          "subtitle": "Compare bare minimum vs. vivid sequencing",
-          "tone": "cream"
+          "detail": "Compare bare minimum vs. vivid sequencing"
         }
       ],
       "revealCuePatterns": [
@@ -1749,8 +1749,8 @@
       "statement": "\"I TOOK it straight to the service center... They’VE ALREADY ORDERED... which I’VE PAID for in full.\"",
       "highlightWords": [
         "TOOK",
-        "VE ALREADY ORDERED",
-        "VE PAID"
+        "ALREADY ORDERED",
+        "PAID"
       ],
       "steps": [
         "Past Simple (\"took\") anchors the completed Monday drop-off.",
@@ -1908,19 +1908,19 @@
       "headline": "IELTS Tests English as a Vehicle for Real-World Functionality",
       "nodes": [
         {
+          "step": "1",
           "title": "Not a Vacuum",
-          "subtitle": "Does not test decorative English in isolation",
-          "tone": "cream"
+          "detail": "Does not test decorative English in isolation"
         },
         {
+          "step": "2",
           "title": "Real Stakes",
-          "subtitle": "Replicates high-stakes academic & work life",
-          "tone": "gold"
+          "detail": "Replicates high-stakes academic & work life"
         },
         {
+          "step": "3",
           "title": "Precision Fit",
-          "subtitle": "Reading instructions accurately is part of fluency",
-          "tone": "sage"
+          "detail": "Reading instructions accurately is part of fluency"
         }
       ],
       "revealCuePatterns": [
@@ -2080,19 +2080,19 @@
       "headline": "Under High Stress, the Brain Reverts to Native L1 Architecture",
       "nodes": [
         {
+          "step": "1",
           "title": "Base Verb + Marker",
-          "subtitle": "Thai uses \"already / yesterday / tomorrow\"",
-          "tone": "cream"
+          "detail": "Thai uses \"already / yesterday / tomorrow\""
         },
         {
+          "step": "2",
           "title": "Stress Reversion",
-          "subtitle": "Exam clock triggers native mental template",
-          "tone": "gold"
+          "detail": "Exam clock triggers native mental template"
         },
         {
+          "step": "3",
           "title": "Direct Translation",
-          "subtitle": "Translates thought literally word-for-word",
-          "tone": "terracotta"
+          "detail": "Translates thought literally word-for-word"
         }
       ],
       "revealCuePatterns": [
@@ -2264,19 +2264,19 @@
       "headline": "Drill A Debrief — Register Verdict & Why Formal Fails",
       "nodes": [
         {
+          "step": "1",
           "title": "Answer: Semi-Formal",
-          "subtitle": "Known person + clear business boundary",
-          "tone": "sage"
+          "detail": "Known person + clear business boundary"
         },
         {
+          "step": "2",
           "title": "Why Not Formal?",
-          "subtitle": "Formal is strictly for faceless unknown entities",
-          "tone": "terracotta"
+          "detail": "Formal is strictly for faceless unknown entities"
         },
         {
+          "step": "3",
           "title": "You Know Them",
-          "subtitle": "Signed a lease, have their number & name",
-          "tone": "gold"
+          "detail": "Signed a lease, have their number & name"
         }
       ],
       "revealOffsetsSec": [
@@ -2700,19 +2700,19 @@
       "headline": "Invent 1–2 Concrete Realistic Details Per Bullet Before Word One",
       "nodes": [
         {
+          "step": "1",
           "title": "Pre-Invent",
-          "subtitle": "Pick concrete specifics before writing",
-          "tone": "gold"
+          "detail": "Pick concrete specifics before writing"
         },
         {
+          "step": "2",
           "title": "Examples",
-          "subtitle": "Muddy step on hike · 7 PM yoga class",
-          "tone": "cream"
+          "detail": "Muddy step on hike · 7 PM yoga class"
         },
         {
+          "step": "3",
           "title": "Scaffolding",
-          "subtitle": "Build frame now → pour concrete next",
-          "tone": "sage"
+          "detail": "Build frame now → pour concrete next"
         }
       ],
       "revealCuePatterns": [
@@ -2905,19 +2905,19 @@
       "headline": "Compliance Matrix, 165–200 Sweet Spot & Three-Register Architecture",
       "nodes": [
         {
+          "step": "1",
           "title": "Rubric Clarity",
-          "subtitle": "Dismantled subjective myth → exact metrics",
-          "tone": "gold"
+          "detail": "Dismantled subjective myth → exact metrics"
         },
         {
+          "step": "2",
           "title": "Core Guardrails",
-          "subtitle": "165–200 words · zero tone clash / missed bullets",
-          "tone": "sage"
+          "detail": "165–200 words · zero tone clash / missed bullets"
         },
         {
+          "step": "3",
           "title": "3 Registers",
-          "subtitle": "Formal · Semi-Formal · Informal + sign-offs",
-          "tone": "cream"
+          "detail": "Formal · Semi-Formal · Informal + sign-offs"
         }
       ],
       "revealCuePatterns": [
@@ -2972,19 +2972,19 @@
       "headline": "Internalize the System → Turn the Exam Into a Predictable Matrix",
       "nodes": [
         {
+          "step": "1",
           "title": "Trapdoors Closed",
-          "subtitle": "Plural \"S\" & L1 tense traps neutralized",
-          "tone": "terracotta"
+          "detail": "Plural \"S\" & L1 tense traps neutralized"
         },
         {
+          "step": "2",
           "title": "Sharp Reflexes",
-          "subtitle": "Audio drills + 3-14-3 survival blueprint",
-          "tone": "gold"
+          "detail": "Audio drills + 3-14-3 survival blueprint"
         },
         {
+          "step": "3",
           "title": "Predictable Win",
-          "subtitle": "No longer guessing — filling out a matrix",
-          "tone": "sage"
+          "detail": "No longer guessing — filling out a matrix"
         }
       ],
       "revealCuePatterns": [
@@ -3087,19 +3087,19 @@
       "headline": "Respect Boundaries, Navigate Conflict & Integrate Without Friction",
       "nodes": [
         {
+          "step": "1",
           "title": "Boundaries",
-          "subtitle": "Proves respect for host-country social norms",
-          "tone": "gold"
+          "detail": "Proves respect for host-country social norms"
         },
         {
+          "step": "2",
           "title": "Hierarchies",
-          "subtitle": "Handles conflict & requests with poise",
-          "tone": "cream"
+          "detail": "Handles conflict & requests with poise"
         },
         {
+          "step": "3",
           "title": "Integration",
-          "subtitle": "Operates smoothly without friction or offense",
-          "tone": "sage"
+          "detail": "Operates smoothly without friction or offense"
         }
       ],
       "revealCuePatterns": [
