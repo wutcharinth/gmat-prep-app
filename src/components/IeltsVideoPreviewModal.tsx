@@ -113,8 +113,8 @@ export const IeltsVideoPreviewButton: React.FC<{
         )}
         <p style={{ marginTop: 10, fontSize: 13, color: 'var(--ink-soft)' }}>
           {isThai
-            ? 'พรีวิวภาพการสอน 16:9 แบบไม่มีเสียง (รอเสียง NotebookLM จริงเพื่อซิงค์เวลาพูดจริง — ไม่ใช้เสียงสังเคราะห์)'
-            : 'Silent 16:9 visual teaching pilot (awaiting real NotebookLM narration for verbatim timestamp alignment — zero synthetic audio).'}
+            ? 'พรีวิวภาพการสอน 16:9 แบบไม่มีเสียง อยู่ระหว่างซิงค์ภาพกับเสียงบรรยายจริง'
+            : 'Silent 16:9 visual teaching pilot. Synchronization with the recorded narration is in progress.'}
         </p>
       </dialog>
     </>
