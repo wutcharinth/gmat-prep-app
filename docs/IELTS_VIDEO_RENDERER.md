@@ -1,12 +1,13 @@
 # EloFocus Synchronized 16:9 IELTS Video Renderer
 
-Reusable offline video pipeline for rendering narration-synced `1600x900 @ 24fps` (16:9 H.264 `yuv420p` + original AAC) EloFocus teaching videos from **real published NotebookLM recordings** and **real local ASR transcripts**.
+Reusable offline video pipeline for rendering narration-synced `1600x900 @ 24fps` (16:9 H.264 `yuv420p` + lossless original AAC) EloFocus teaching videos from **real published NotebookLM recordings** and **real local ASR transcripts**.
 
 ## Strict Safety & Quality Rules
-- **Original Audio Only:** Uses only real published/recorded NotebookLM audio (zero synthetic TTS, zero added music).
-- **Zero Production Writes:** Reads audio read-only (`GET`) or from local files; never uploads to Cloudflare KV/Pages and never touches GMAT `shared/video-release.json`.
-- **Mac Local ASR Adapter (`scripts/lib/asr-adapter.mjs`):** Imports Mac ASR JSONs directly (`~/elofocus-ielts/review-delivery/*.transcript.json`, Whisper `segments+words`, OpenAI `verbose_json`, or EloFocus `/api/lesson-transcript` turns) with **zero re-transcription**.
-- **Enforced Spoiler-Guard (`scripts/lib/storyboard-schema.mjs`):** Automatically verifies both explicit `*CuePatterns` and high-signal entity/number first mentions (`6 Oct 2026`, `IDP Silom`, `Writing on Paper`, `THB 8,860`, `Band 6.5`, `Band 8.0`, `10 years`, `mid-2026`, `IELTS on Computer`, `1–2 days`, `13–14 days`, `.25/.75`) at word-level precision across EN punctuation subtokens and Thai BPE tokens before rendering.
+- **Original Audio Only:** Uses only real published/recorded NotebookLM audio (zero synthetic TTS, zero added music). Full-length renders stream-copy (`-c:a copy`) the original AAC track bit-for-bit.
+- **Zero Production Writes:** Reads audio read-only (`GET`) or from local files; never uploads to Cloudflare KV/Pages and never touches GMAT `shared/video-release.json`, `functions/`, or `wrangler.toml`.
+- **Mac Local ASR Adapter ([`scripts/lib/asr-adapter.mjs`](file:///home/antigravity/wutcharinth/gmat-prep-app/scripts/lib/asr-adapter.mjs)):** Imports Mac ASR JSONs directly (`~/elofocus-ielts/review-delivery/*.transcript.json`, Whisper `segments+words`, OpenAI `verbose_json`, or EloFocus `/api/lesson-transcript` turns) with **zero re-transcription**.
+- **Enforced Spoiler-Guard & Monotonic Sync ([`scripts/lib/storyboard-schema.mjs`](file:///home/antigravity/wutcharinth/gmat-prep-app/scripts/lib/storyboard-schema.mjs)):** Automatically verifies non-finite/null offset rejection, monotonic sequential reveals, conclusion-after-inputs (`calloutOffsetSec`, `answerOffsetSec`, `resultOffsetSec`), `highlightOffsetSec <= stepOffsetsSec[0]`, and word-level first-mention spoiler checks across EN punctuation subtokens and Thai BPE tokens before rendering.
+- **Resumable Parallel Capture & Chunked Encoding ([`scripts/render-ielts-video.mjs`](file:///home/antigravity/wutcharinth/gmat-prep-app/scripts/render-ielts-video.mjs)):** Parallel multi-process Chromium frame capture (`--workers N`, atomic PNG caching with `--resume`) plus frame-exact chunked FFmpeg encoding (`400s` parts with `timeOffsetSec` seamless 24fps terracotta progress bar and lossless `-c:v copy -c:a copy` final mux) so long 30–60 minute renders never lose progress.
 
 ---
 
@@ -26,66 +27,76 @@ Reusable offline video pipeline for rendering narration-synced `1600x900 @ 24fps
 
 ## Reproducible Local Commands (macOS Using Existing Mac ASR JSONs)
 
-### 1. Check Queue Status Against Live Audio + Mac Local ASR Directory (Read-Only)
+### 1. Check Scalable Batch Status Across All 22 IELTS Tracks (Read-Only)
+Inspects live published audio at `https://elofocus.com/api/lesson-audio?list=1`, local Mac ASR JSONs in `~/elofocus-ielts/review-delivery`, and curated storyboards in `shared/storyboards/`:
 ```bash
-node scripts/render-lesson-videos.mjs \
-  --exam ielts \
+node scripts/batch-render-ielts.mjs \
   --mode status \
   --app-url https://elofocus.com \
   --transcript-dir ~/elofocus-ielts/review-delivery
 ```
 
-### 2. Render Verified Overview Pilots on Mac (Zero Re-Transcription)
-**Thai Overview Pilot (`0–240s`, 4m 00s):**
+### 2. Render Full-Length QA-Verified Overview Videos on Mac (Zero Re-Transcription)
+**Full Thai Overview (`1698.52s` / 28m 18s · 61 curated slides):**
 ```bash
 node scripts/render-ielts-video.mjs \
   --episode ielts-master-overview \
   --lang th \
   --audio-url "https://elofocus.com/api/lesson-audio?lessonId=ielts-master-overview" \
   --transcript ~/elofocus-ielts/review-delivery/ielts-master-overview-th.transcript.json \
-  --storyboard shared/storyboards/ielts-master-overview-th.pilot.json \
-  --start-sec 0 --duration-sec 240 \
+  --storyboard shared/storyboards/ielts-master-overview-th.full.json \
   --width 1600 --height 900 --fps 24 \
-  --out qa-reports/renders/ielts-master-overview-th.pilot.mp4
+  --workers 4 --resume \
+  --out qa-reports/renders/ielts-master-overview-th.full.mp4
 ```
 
-**English Overview Pilot (`0–420s`, 7m 00s):**
+**Full English Overview (`3088.42s` / 51m 28s · 107 curated slides):**
 ```bash
 node scripts/render-ielts-video.mjs \
   --episode ielts-master-overview \
   --lang en \
   --audio-url "https://elofocus.com/api/lesson-audio?lessonId=ielts-master-overview-en" \
   --transcript ~/elofocus-ielts/review-delivery/ielts-master-overview-en.transcript.json \
-  --storyboard shared/storyboards/ielts-master-overview-en.pilot.json \
-  --start-sec 0 --duration-sec 420 \
+  --storyboard shared/storyboards/ielts-master-overview-en.full.json \
   --width 1600 --height 900 --fps 24 \
-  --out qa-reports/renders/ielts-master-overview-en.pilot.mp4
+  --workers 4 --resume \
+  --out qa-reports/renders/ielts-master-overview-en.full.mp4
 ```
 
 *(If you already have local `.m4a` files in `~/elofocus-ielts/review-delivery/`, pass `--audio ~/elofocus-ielts/review-delivery/ielts-master-overview-th.m4a` instead of `--audio-url`.)*
 
-### 3. Render Full-Length Preview Videos (or Scale Across the Remaining 20 Episodes)
-Once a curated full-episode storyboard JSON is authored (or using `--auto-storyboard` for an initial ASR-synced draft preview before editorial polish), omit `--duration-sec` (or set `--duration-sec 0`) to render the full recording with lossless original AAC (`-c:a copy`):
-
+### 3. Scalable Batch Render Workflow (Remaining Published Episodes)
+`scripts/batch-render-ielts.mjs` strictly enforces curated storyboards (`shared/storyboards/<episodeId>-<lang>.full.json`) and maintains resumable checkpoints in `qa-reports/video-checkpoints/ielts-batch-checkpoint.json`:
 ```bash
-# Example: Full Thai overview or any of the remaining 20 episodes (e.g., ielts-listening-mechanics)
-node scripts/render-ielts-video.mjs \
-  --episode ielts-listening-mechanics \
-  --lang en \
-  --audio-url "https://elofocus.com/api/lesson-audio?lessonId=ielts-listening-mechanics-en" \
-  --transcript ~/elofocus-ielts/review-delivery/ielts-listening-mechanics-en.transcript.json \
-  --auto-storyboard \
-  --width 1600 --height 900 --fps 24 \
-  --out qa-reports/renders/ielts-listening-mechanics-en.preview.mp4
+# Render all episodes that have live audio + Mac ASR JSON + curated storyboard:
+node scripts/batch-render-ielts.mjs \
+  --mode render \
+  --app-url https://elofocus.com \
+  --transcript-dir ~/elofocus-ielts/review-delivery \
+  --workers 4 --resume
+
+# Or target a single episode pair (e.g. ielts-listening-mechanics TH + EN):
+node scripts/batch-render-ielts.mjs \
+  --mode render \
+  --only ielts-listening-mechanics \
+  --langs th,en \
+  --transcript-dir ~/elofocus-ielts/review-delivery \
+  --workers 4 --resume
 ```
 
-### 4. Local VM Fallback Transcription (Free `faster-whisper`, Zero Paid API)
+### 4. Recompile Curated Overview Storyboards from Real ASR Transcripts
+```bash
+node scripts/storyboards/compile-th-overview-full.mjs
+node scripts/storyboards/compile-en-overview-full.mjs
+```
+
+### 5. Local VM Fallback Transcription (Free `faster-whisper`, Zero Paid API)
 ```bash
 python3 scripts/transcribe-local-asr.py \
   --audio qa-reports/audio/ielts-master-overview-en.m4a \
   --lang en \
   --model base.en \
-  --out qa-reports/transcripts/ielts-master-overview-en.transcript.json
+  --out qa-reports/transcripts/ielts-master-overview-en.full.transcript.json
 ```
 
 ---
@@ -93,6 +104,8 @@ python3 scripts/transcribe-local-asr.py \
 ## Automated Tests
 ```bash
 node --test scripts/test-video-renderer.mjs scripts/test-ielts-core.mjs
+python3 -m unittest scripts/test_sync_ielts_podcasts.py
+python3 scripts/test_sync_en_podcasts.py
 npm run lint
 npm run build
 ```

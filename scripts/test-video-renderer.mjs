@@ -19,12 +19,14 @@ import {
 } from './lib/storyboard-schema.mjs';
 import {
   buildFfmpegConcatFile,
-  buildProgressBarFilter
+  buildProgressBarFilter,
+  partitionTimelineChunks
 } from './render-ielts-video.mjs';
 import {
   discoverLocalTranscripts,
   hasLiveAudio
 } from './render-lesson-videos.mjs';
+import { buildBatchPlan } from './batch-render-ielts.mjs';
 
 test('Mac ASR JSON import adapter parses segments + word timestamps, OpenAI verbose_json, and EloFocus turns', () => {
   const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'elofocus-asr-'));
@@ -252,9 +254,19 @@ test('Render planner computes exact animated windows + steady holds and valid FF
   assert.ok(Math.abs(totalDur - 40) < 0.05, `Expected 40s total duration, got ${totalDur}`);
 
   const filter = buildProgressBarFilter({ width: 1600, height: 900, fps: 24, durationSec: 40 });
-  assert.match(filter, /^\[0:v\]fps=24,drawbox=/);
+  assert.match(filter, /^\[0:v\]format=yuv420p,fps=24,drawbox=/);
   assert.match(filter, /overlay=x='/);
   assert.match(filter, /\[vout\]$/);
+
+  const offsetFilter = buildProgressBarFilter({ width: 1600, height: 900, fps: 24, durationSec: 3000, timeOffsetSec: 600 });
+  assert.match(offsetFilter, /\(t\+600\.000000\)\/3000\.000/);
+
+  const longSegs = Array.from({ length: 180 }, (_, idx) => ({ frame: idx * 240, durationSec: 10 }));
+  const chunks = partitionTimelineChunks(longSegs, 24, 600);
+  assert.equal(chunks.length, 3);
+  assert.equal(chunks.reduce((sum, c) => sum + c.frameCount, 0), 180 * 240);
+  assert.equal(chunks[1].startSec, 600);
+  assert.equal(chunks[2].startSec, 1200);
 
   // Subword word-level lookup works for EN punctuation tokens and Thai BPE tokens
   const subwordTr = parseAsrTranscript({
@@ -309,4 +321,71 @@ test('Render planner computes exact animated windows + steady holds and valid FF
   const autoSb = buildAutoStoryboardFromTranscript(sampleAsr, { epNumber: 'EP 01', lang: 'en', title: 'Listening' });
   const check = validateStoryboard(autoSb, sampleAsr, { clipStartSec: 0, clipEndSec: 38 });
   assert.equal(check.ok, true, `Auto-storyboard errors: ${check.errors.join('; ')}`);
+});
+
+test('Batch render planner enforces curated storyboards, Mac local ASR discovery, and resumable checkpoints', () => {
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'elofocus-batch-'));
+  try {
+    const trDir = path.join(tmpDir, 'review-delivery');
+    const sbDir = path.join(tmpDir, 'storyboards');
+    const outDir = path.join(tmpDir, 'renders');
+    fs.mkdirSync(trDir, { recursive: true });
+    fs.mkdirSync(sbDir, { recursive: true });
+    fs.mkdirSync(outDir, { recursive: true });
+
+    fs.writeFileSync(
+      path.join(trDir, 'ielts-master-overview-th.transcript.json'),
+      JSON.stringify({ language: 'th', segments: [{ start: 0, end: 20, text: 'test' }] })
+    );
+    fs.writeFileSync(
+      path.join(trDir, 'ielts-listening-mechanics-en.transcript.json'),
+      JSON.stringify({ language: 'en', segments: [{ start: 0, end: 20, text: 'test' }] })
+    );
+    fs.writeFileSync(
+      path.join(sbDir, 'ielts-master-overview-th.full.json'),
+      JSON.stringify({ slides: [] })
+    );
+
+    const manifest = {
+      tracks: [
+        { videoKey: 'v1', episodeId: 'ielts-master-overview', epNumber: 'EP 00', lang: 'th', audioKey: 'ielts-master-overview' },
+        { videoKey: 'v2', episodeId: 'ielts-listening-mechanics', epNumber: 'EP 01', lang: 'en', audioKey: 'ielts-listening-mechanics-en' },
+        { videoKey: 'v3', episodeId: 'ielts-reading-tfng-ynng', epNumber: 'EP 03', lang: 'th', audioKey: 'ielts-reading-tfng-ynng' },
+        { videoKey: 'v4', episodeId: 'ielts-speaking-p1-p2', epNumber: 'EP 09', lang: 'en', audioKey: 'ielts-speaking-p1-p2-en' }
+      ]
+    };
+    const liveAudioMap = {
+      'ielts-master-overview': { uploadedAt: 100, bytes: null },
+      'ielts-listening-mechanics-en': { uploadedAt: 200, bytes: null },
+      'ielts-reading-tfng-ynng': { uploadedAt: 300, bytes: null }
+    };
+
+    const plan = buildBatchPlan({
+      manifest,
+      liveAudioMap,
+      transcriptDirs: [trDir],
+      storyboardDir: sbDir,
+      outDir,
+      checkpoint: { tracks: {} }
+    });
+    const byKey = Object.fromEntries(plan.map((p) => [p.videoKey, p.state]));
+    assert.equal(byKey.v1, 'ready_to_render');
+    assert.equal(byKey.v2, 'needs_curated_storyboard');
+    assert.equal(byKey.v3, 'pending_transcript');
+    assert.equal(byKey.v4, 'pending_real_audio');
+
+    // Once rendered & MP4 exists, checkpoint skips duplicate work
+    fs.writeFileSync(path.join(outDir, 'ielts-master-overview-th.full.mp4'), 'mp4');
+    const plan2 = buildBatchPlan({
+      manifest,
+      liveAudioMap,
+      transcriptDirs: [trDir],
+      storyboardDir: sbDir,
+      outDir,
+      checkpoint: { tracks: { v1: { status: 'rendered_full', audioUploadedAt: 100 } } }
+    });
+    assert.equal(plan2[0].state, 'already_rendered');
+  } finally {
+    fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
 });

@@ -154,18 +154,58 @@ export function buildFfmpegConcatFile(timelineSegments, framesDir, concatPath) {
   return concatPath;
 }
 
-export function buildProgressBarFilter({ width, height, fps, durationSec }) {
+export function buildProgressBarFilter({ width, height, fps, durationSec, timeOffsetSec = 0 }) {
   const marginX = Math.round(((86 / 1920) * width) / 2) * 2;
   const barW = width - marginX * 2;
   const barH = Math.max(8, Math.round(((14 / 1080) * height) / 2) * 2);
   const barY = Math.round((height - Math.round((36 / 1080) * height) - barH) / 2) * 2;
   const dur = Math.max(0.1, durationSec).toFixed(3);
+  const tExpr = timeOffsetSec > 0 ? `(t+${timeOffsetSec.toFixed(6)})` : 't';
   return [
-    `[0:v]fps=${fps},drawbox=x=${marginX}:y=${barY}:w=${barW}:h=${barH}:color=0xf3e1d8@1:t=fill[bg]`,
-    `color=c=0x9c4b36:s=${barW}x${barH}:r=${fps}[bar]`,
-    `[bg][bar]overlay=x='${marginX}-${barW}+round(${barW}*min(1,t/${dur}))':y=${barY}:shortest=1[ov]`,
+    `[0:v]format=yuv420p,fps=${fps},drawbox=x=${marginX}:y=${barY}:w=${barW}:h=${barH}:color=0xf3e1d8@1:t=fill[bg]`,
+    `color=c=0x9c4b36:s=${barW}x${barH}:r=${fps},format=yuv420p[bar]`,
+    `[bg][bar]overlay=x='${marginX}-${barW}+round(${barW}*min(1,${tExpr}/${dur}))':y=${barY}:shortest=1[ov]`,
     `[ov]drawbox=x=0:y=${barY - 2}:w=${marginX}:h=${barH + 4}:color=0xfbf6f2@1:t=fill[vout]`
   ].join(';');
+}
+
+export function partitionTimelineChunks(timelineSegments, fps, maxChunkSec = 600) {
+  const chunks = [];
+  let curSegs = [];
+  let curFrames = 0;
+  let chunkStartFrames = 0;
+  const maxFrames = Math.max(fps * 60, Math.round(maxChunkSec * fps));
+
+  for (const seg of timelineSegments) {
+    const segFrames = Math.max(1, Math.round(seg.durationSec * fps));
+    if (curSegs.length > 0 && curFrames + segFrames > maxFrames) {
+      chunks.push({
+        index: chunks.length,
+        startFrames: chunkStartFrames,
+        frameCount: curFrames,
+        startSec: chunkStartFrames / fps,
+        durationSec: curFrames / fps,
+        segments: curSegs
+      });
+      chunkStartFrames += curFrames;
+      curSegs = [];
+      curFrames = 0;
+    }
+    curSegs.push(seg);
+    curFrames += segFrames;
+  }
+
+  if (curSegs.length > 0) {
+    chunks.push({
+      index: chunks.length,
+      startFrames: chunkStartFrames,
+      frameCount: curFrames,
+      startSec: chunkStartFrames / fps,
+      durationSec: curFrames / fps,
+      segments: curSegs
+    });
+  }
+  return chunks;
 }
 
 function parseCliArgs(argv) {
@@ -182,7 +222,10 @@ function parseCliArgs(argv) {
     width: 1600,
     height: 900,
     fps: 24,
-    animWindowSec: 0.65,
+    animWindowSec: 0.5,
+    workers: 2,
+    resume: false,
+    timeBudgetSec: 0,
     autoTranscribe: false,
     autoStoryboard: false,
     fullFrames: false,
@@ -206,6 +249,9 @@ function parseCliArgs(argv) {
     else if (a === '--height') opts.height = Number(next());
     else if (a === '--fps') opts.fps = Number(next());
     else if (a === '--anim-window-sec') opts.animWindowSec = Number(next());
+    else if (a === '--workers') opts.workers = Math.max(1, Number(next()) || 1);
+    else if (a === '--resume') opts.resume = true;
+    else if (a === '--time-budget-sec') opts.timeBudgetSec = Math.max(0, Number(next()) || 0);
     else if (a === '--auto-transcribe') opts.autoTranscribe = true;
     else if (a === '--auto-storyboard') opts.autoStoryboard = true;
     else if (a === '--full-frames') opts.fullFrames = true;
@@ -226,6 +272,8 @@ function parseCliArgs(argv) {
   --width <px>             Output width (default: 1600, matching live GMAT 16:9)
   --height <px>            Output height (default: 900)
   --fps <n>                Frames per second (default: 24)
+  --workers <n>            Parallel Chromium capture workers (default: 2)
+  --resume                 Reuse existing captured frames in workdir if present
   --out <path.mp4>         Output MP4 file path (required)
   --skip-build             Reuse existing dist/ build
   --full-frames            Capture every single frame instead of animation-window + hold mode`);
@@ -350,7 +398,9 @@ async function main() {
   );
 
   const framesDir = path.join(workDir, 'frames');
-  fs.rmSync(framesDir, { recursive: true, force: true });
+  if (!opts.resume) {
+    fs.rmSync(framesDir, { recursive: true, force: true });
+  }
   fs.mkdirSync(framesDir, { recursive: true });
 
   const { server, port } = await startStaticDistServer(distDir);
@@ -381,6 +431,8 @@ async function main() {
           url: `http://127.0.0.1:${port}/?videoRender=1`,
           width: opts.width,
           height: opts.height,
+          workers: opts.workers,
+          resume: opts.resume,
           trackProps,
           frames: plan.uniqueFramesToCapture,
           outDir: framesDir
@@ -397,39 +449,138 @@ async function main() {
   }
 
   // 6. Encode 16:9 H.264 MP4 with continuous 24fps progress bar + ONLY original audio
-  const concatPath = buildFfmpegConcatFile(plan.timelineSegments, framesDir, path.join(workDir, 'frames.ffconcat'));
-  const filterComplex = buildProgressBarFilter({
-    width: opts.width,
-    height: opts.height,
-    fps: opts.fps,
-    durationSec: clipDurationSec
-  });
+  const encodeStartMs = Date.now();
+  if (clipDurationSec > 900) {
+    const partsDir = path.join(workDir, 'parts');
+    fs.mkdirSync(partsDir, { recursive: true });
+    const chunks = partitionTimelineChunks(plan.timelineSegments, opts.fps, 400);
+    const partFiles = [];
 
-  const ffArgs = [
-    '-y',
-    '-loglevel', 'warning',
-    '-f', 'concat',
-    '-safe', '0',
-    '-i', concatPath,
-    ...(isTrimmed ? ['-ss', clipStartSec.toFixed(3), '-t', clipDurationSec.toFixed(3)] : []),
-    '-i', audioPath,
-    '-filter_complex', filterComplex,
-    '-map', '[vout]',
-    '-map', '1:a:0',
-    '-c:v', 'libx264',
-    '-preset', 'fast',
-    '-crf', '22',
-    '-pix_fmt', 'yuv420p',
-    '-r', String(opts.fps),
-    '-fps_mode', 'cfr',
-    ...(isTrimmed ? ['-c:a', 'aac', '-b:a', '96k'] : ['-c:a', 'copy']),
-    '-movflags', '+faststart',
-    '-shortest',
-    outMp4
-  ];
+    console.log(
+      `[FFMPEG] Chunked resumable encode: ${chunks.length} parts (${opts.width}x${opts.height} @ ${opts.fps}fps) -> ${outMp4}`
+    );
+    let encodedThisRun = 0;
+    for (const chunk of chunks) {
+      const partMp4 = path.join(partsDir, `part_${String(chunk.index).padStart(3, '0')}.mp4`);
+      const partTmp = `${partMp4}.tmp.mp4`;
+      partFiles.push(partMp4);
 
-  console.log(`[FFMPEG] Encoding synchronized ${opts.width}x${opts.height} @ ${opts.fps}fps MP4 -> ${outMp4}`);
-  execFileSync('ffmpeg', ffArgs, { stdio: 'inherit' });
+      if (opts.resume && fs.existsSync(partMp4) && fs.statSync(partMp4).size > 50_000) {
+        console.log(
+          `[FFMPEG] Part ${chunk.index + 1}/${chunks.length} resumed (${chunk.startSec.toFixed(1)}s..${(chunk.startSec + chunk.durationSec).toFixed(1)}s)`
+        );
+        continue;
+      }
+
+      const elapsedSec = (Date.now() - encodeStartMs) / 1000;
+      if (opts.timeBudgetSec > 0 && encodedThisRun > 0 && elapsedSec >= opts.timeBudgetSec) {
+        console.log(
+          `[FFMPEG] Time budget (${opts.timeBudgetSec}s) reached cleanly after ${chunk.index}/${chunks.length} parts. Re-run with --resume to continue.`
+        );
+        process.exit(2);
+      }
+
+      const chunkConcat = buildFfmpegConcatFile(
+        chunk.segments,
+        framesDir,
+        path.join(partsDir, `part_${String(chunk.index).padStart(3, '0')}.ffconcat`)
+      );
+      const chunkFilter = buildProgressBarFilter({
+        width: opts.width,
+        height: opts.height,
+        fps: opts.fps,
+        durationSec: clipDurationSec,
+        timeOffsetSec: chunk.startSec
+      });
+      const t0 = Date.now();
+      const partArgs = [
+        '-y',
+        '-loglevel', 'warning',
+        '-f', 'concat',
+        '-safe', '0',
+        '-i', chunkConcat,
+        '-filter_complex', chunkFilter,
+        '-map', '[vout]',
+        '-an',
+        '-c:v', 'libx264',
+        '-preset', 'ultrafast',
+        '-crf', '22',
+        '-pix_fmt', 'yuv420p',
+        '-r', String(opts.fps),
+        '-fps_mode', 'cfr',
+        '-video_track_timescale', String(opts.fps * 1000),
+        '-g', String(opts.fps * 10),
+        '-t', chunk.durationSec.toFixed(6),
+        partTmp
+      ];
+      execFileSync('ffmpeg', partArgs, { stdio: 'inherit' });
+      fs.renameSync(partTmp, partMp4);
+      encodedThisRun += 1;
+      console.log(
+        `[FFMPEG] Part ${chunk.index + 1}/${chunks.length} done (${chunk.startSec.toFixed(1)}s..${(chunk.startSec + chunk.durationSec).toFixed(1)}s) in ${((Date.now() - t0) / 1000).toFixed(1)}s`
+      );
+    }
+
+    const partsConcat = path.join(partsDir, 'parts.ffconcat');
+    fs.writeFileSync(
+      partsConcat,
+      ['ffconcat version 1.0', ...partFiles.map((f) => `file '${f.replace(/'/g, "'\\''")}'`)].join('\n') + '\n',
+      'utf8'
+    );
+    const muxArgs = [
+      '-y',
+      '-loglevel', 'warning',
+      '-f', 'concat',
+      '-safe', '0',
+      '-i', partsConcat,
+      ...(isTrimmed ? ['-ss', clipStartSec.toFixed(3), '-t', clipDurationSec.toFixed(3)] : []),
+      '-i', audioPath,
+      '-map', '0:v:0',
+      '-map', '1:a:0',
+      '-c:v', 'copy',
+      ...(isTrimmed ? ['-c:a', 'aac', '-b:a', '96k'] : ['-c:a', 'copy']),
+      '-movflags', '+faststart',
+      '-shortest',
+      outMp4
+    ];
+    console.log(`[FFMPEG] Lossless mux (${chunks.length} video parts + original AAC) -> ${outMp4}`);
+    execFileSync('ffmpeg', muxArgs, { stdio: 'inherit' });
+  } else {
+    const concatPath = buildFfmpegConcatFile(plan.timelineSegments, framesDir, path.join(workDir, 'frames.ffconcat'));
+    const filterComplex = buildProgressBarFilter({
+      width: opts.width,
+      height: opts.height,
+      fps: opts.fps,
+      durationSec: clipDurationSec
+    });
+
+    const ffArgs = [
+      '-y',
+      '-loglevel', 'warning',
+      '-f', 'concat',
+      '-safe', '0',
+      '-i', concatPath,
+      ...(isTrimmed ? ['-ss', clipStartSec.toFixed(3), '-t', clipDurationSec.toFixed(3)] : []),
+      '-i', audioPath,
+      '-filter_complex', filterComplex,
+      '-map', '[vout]',
+      '-map', '1:a:0',
+      '-c:v', 'libx264',
+      '-preset', 'superfast',
+      '-tune', 'stillimage',
+      '-crf', '21',
+      '-pix_fmt', 'yuv420p',
+      '-r', String(opts.fps),
+      '-fps_mode', 'cfr',
+      ...(isTrimmed ? ['-c:a', 'aac', '-b:a', '96k'] : ['-c:a', 'copy']),
+      '-movflags', '+faststart',
+      '-shortest',
+      outMp4
+    ];
+
+    console.log(`[FFMPEG] Encoding synchronized ${opts.width}x${opts.height} @ ${opts.fps}fps MP4 -> ${outMp4}`);
+    execFileSync('ffmpeg', ffArgs, { stdio: 'inherit' });
+  }
 
   const outInfo = probeMedia(outMp4);
   const qaManifestPath = outMp4.replace(/\.mp4$/i, '.qa-manifest.json');

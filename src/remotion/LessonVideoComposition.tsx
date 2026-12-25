@@ -173,8 +173,14 @@ function beatSpring(frame: number, revealFrame: number, fps: number): number {
 
 function renderInlineHighlighted(text: string, words: string[], intensity: number): React.ReactNode {
   if (!words.length || intensity <= 0.01) return text;
-  const escaped = words.map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
-  const re = new RegExp(`(${escaped.join('|')})`, 'g');
+  const sorted = [...words].sort((a, b) => b.length - a.length);
+  const patterns = sorted.map((w) => {
+    const esc = w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const startsLatin = /^[A-Za-z0-9]/.test(w);
+    const endsLatin = /[A-Za-z0-9]$/.test(w);
+    return `${startsLatin ? '\\b' : ''}${esc}${endsLatin ? '\\b' : ''}`;
+  });
+  const re = new RegExp(`(${patterns.join('|')})`, 'g');
   const parts = text.split(re);
   return parts.map((part, idx) => {
     const isHit = words.includes(part);
@@ -185,8 +191,8 @@ function renderInlineHighlighted(text: string, words: string[], intensity: numbe
         style={{
           background: `rgba(252, 233, 184, ${0.22 * intensity})`,
           color: BRAND.creamTile,
-          padding: '2px 10px',
-          borderRadius: 8,
+          padding: '1px 5px',
+          borderRadius: 6,
           borderBottom: `3px solid ${BRAND.gold}`,
           fontWeight: 800
         }}
@@ -523,6 +529,11 @@ function DiagramSlide({ slide }: { slide: VideoSlideDiagram }) {
         {slide.nodes.map((node, idx) => {
           const rf = offsetToFrame(slide.revealOffsetsSec?.[idx], 12 + idx * 50, fps);
           const sp = beatSpring(frame, rf, fps);
+          const nextRf =
+            idx < slide.nodes.length - 1
+              ? offsetToFrame(slide.revealOffsetsSec?.[idx + 1], 12 + (idx + 1) * 50, fps)
+              : rf;
+          const arrowSp = Math.min(sp, beatSpring(frame, nextRf, fps));
           return (
             <React.Fragment key={node.step}>
               <div
@@ -561,7 +572,7 @@ function DiagramSlide({ slide }: { slide: VideoSlideDiagram }) {
                 <div style={{ fontSize: 22, color: BRAND.ivoryMuted, lineHeight: 1.46 }}>{node.detail}</div>
               </div>
               {idx < slide.nodes.length - 1 && (
-                <svg viewBox="0 0 44 44" width="44" height="44" style={{ opacity: sp }}>
+                <svg viewBox="0 0 44 44" width="44" height="44" style={{ opacity: arrowSp }}>
                   <path d="M 6 22 L 34 22 M 25 12 L 36 22 L 25 32" fill="none" stroke={BRAND.terracotta} strokeWidth="4.5" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>
               )}
@@ -784,6 +795,11 @@ function MathBoardSlide({ slide, lang }: { slide: VideoSlideMathBoard; lang: 'th
           {slide.items.map((item, idx) => {
             const rf = offsetToFrame(slide.itemOffsetsSec?.[idx], 16 + idx * 40, fps);
             const sp = beatSpring(frame, rf, fps);
+            const nextRf =
+              idx < slide.items.length - 1
+                ? offsetToFrame(slide.itemOffsetsSec?.[idx + 1], 16 + (idx + 1) * 40, fps)
+                : rf;
+            const opSp = Math.min(sp, beatSpring(frame, nextRf, fps));
             const bg =
               item.tone === 'terracotta'
                 ? BRAND.terracotta
@@ -827,7 +843,7 @@ function MathBoardSlide({ slide, lang }: { slide: VideoSlideMathBoard; lang: 'th
                   </div>
                 </div>
                 {slide.operator && idx < slide.items.length - 1 && (
-                  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 38, fontWeight: 900, color: BRAND.gold, opacity: sp }}>
+                  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 38, fontWeight: 900, color: BRAND.gold, opacity: opSp }}>
                     {slide.operator}
                   </div>
                 )}

@@ -168,11 +168,66 @@ export function validateStoryboard(
       errors.push(`${label}: contains placeholder copy`);
     }
 
+    // Reject null / NaN / non-finite reveal offsets (catches compiler bugs early)
+    for (const [k, v] of Object.entries(s)) {
+      if (k.endsWith('OffsetSec') && !(typeof v === 'number' && Number.isFinite(v) && v >= 0)) {
+        errors.push(`${label}: invalid non-finite offset ${k}=${JSON.stringify(v)}`);
+      }
+      if (k.endsWith('OffsetsSec') && Array.isArray(v)) {
+        v.forEach((item, idx) => {
+          if (!(typeof item === 'number' && Number.isFinite(item) && item >= 0)) {
+            errors.push(`${label}: invalid non-finite offset ${k}[${idx}]=${JSON.stringify(item)}`);
+          }
+        });
+      }
+    }
+
     // Verify all reveal offsets stay within slide duration
     const offsets = collectSlideRevealOffsets(s);
     for (const off of offsets) {
       if (off > dur - 0.1) {
         errors.push(`${label}: reveal offset ${off}s exceeds slide duration ${dur}s`);
+      }
+    }
+
+    // Enforce monotonic non-decreasing order for sequential visual reveals
+    for (const arrKey of ['revealOffsetsSec', 'itemOffsetsSec', 'stepOffsetsSec', 'lineOffsetsSec', 'tileOffsetsSec']) {
+      const arr = s[arrKey];
+      if (Array.isArray(arr)) {
+        for (let j = 1; j < arr.length; j++) {
+          if (arr[j] < arr[j - 1] - 0.01) {
+            errors.push(`${label}: ${arrKey} is out of order (${arr[j]}s < ${arr[j - 1]}s)`);
+          }
+        }
+      }
+    }
+
+    // Enforce conclusions/callouts/answers/math results never fire before their input beats
+    if (s.kind === 'diagram' && typeof s.calloutOffsetSec === 'number' && Array.isArray(s.revealOffsetsSec) && s.revealOffsetsSec.length > 0) {
+      const maxNode = Math.max(...s.revealOffsetsSec);
+      if (s.calloutOffsetSec < maxNode - 0.01) {
+        errors.push(`${label}: calloutOffsetSec (${s.calloutOffsetSec}s) fires before final diagram node (${maxNode}s)`);
+      }
+    }
+    if (s.kind === 'worked_example' && Array.isArray(s.stepOffsetsSec) && s.stepOffsetsSec.length > 0) {
+      if (typeof s.highlightOffsetSec === 'number' && s.highlightOffsetSec > s.stepOffsetsSec[0] + 0.01) {
+        errors.push(`${label}: highlightOffsetSec (${s.highlightOffsetSec}s) fires after first worked step (${s.stepOffsetsSec[0]}s)`);
+      }
+      const maxStep = Math.max(...s.stepOffsetsSec);
+      if (typeof s.answerOffsetSec === 'number' && s.answerOffsetSec < maxStep - 0.01) {
+        errors.push(`${label}: answerOffsetSec (${s.answerOffsetSec}s) fires before final worked step (${maxStep}s)`);
+      }
+    }
+    if (
+      s.kind === 'math_board' &&
+      !s.allowEarlyResult &&
+      typeof s.resultOffsetSec === 'number' &&
+      Array.isArray(s.itemOffsetsSec) &&
+      s.itemOffsetsSec.length > 0
+    ) {
+      const maxItem = Math.max(...s.itemOffsetsSec);
+      if (s.resultOffsetSec < maxItem - 0.01) {
+        errors.push(`${label}: resultOffsetSec (${s.resultOffsetSec}s) fires before final math_board input (${maxItem}s)`);
       }
     }
 
