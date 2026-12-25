@@ -1,5 +1,6 @@
 import React, { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import { CURRICULUM_LESSONS } from '../data/curriculum';
+import { IELTS_PODCAST_EPISODES, isIeltsEpisodeId, type IeltsSkillTag } from '../data/ieltsPodcasts';
 import { LESSON_ENRICHMENT } from '../data/lessonDeepContent';
 import { GMAT_MASTER_OVERVIEW_PODCAST_TH } from '../data/masterPodcastOverview';
 import {
@@ -28,10 +29,13 @@ export interface PodcastTurn {
   keyTakeaway?: string;
 }
 
+export type PodcastExam = 'gmat' | 'ielts';
+
 export interface PodcastEpisode {
-  id: string; // 'master-overview' | lesson.id
+  id: string; // 'master-overview' | lesson.id | 'ielts-*'
   epNumber: string; // 'EP 00' .. 'EP 10'
-  section: 'OVERVIEW' | 'QR' | 'VR' | 'DI';
+  exam?: PodcastExam;
+  section: 'OVERVIEW' | 'QR' | 'VR' | 'DI' | IeltsSkillTag;
   titleTh: string;
   titleEn: string;
   subtitleTh: string;
@@ -48,6 +52,7 @@ export const PODCAST_EPISODES: PodcastEpisode[] = [
   {
     id: 'master-overview',
     epNumber: 'EP 00',
+    exam: 'gmat',
     section: 'OVERVIEW',
     titleTh: GMAT_MASTER_OVERVIEW_PODCAST_TH.titleTh,
     titleEn: GMAT_MASTER_OVERVIEW_PODCAST_TH.titleEn,
@@ -59,6 +64,7 @@ export const PODCAST_EPISODES: PodcastEpisode[] = [
   ...CURRICULUM_LESSONS.map((l, idx) => ({
     id: l.id,
     epNumber: `EP ${String(idx + 1).padStart(2, '0')}`,
+    exam: 'gmat' as const,
     section: l.section,
     titleTh: l.title.th,
     titleEn: l.title.en,
@@ -67,6 +73,11 @@ export const PODCAST_EPISODES: PodcastEpisode[] = [
     accentFrom: l.section === 'QR' ? '#9c4b36' : l.section === 'VR' ? '#2563EB' : '#EA580C',
     accentTo: '#36201c'
   }))
+];
+
+export const ALL_PODCAST_EPISODES: PodcastEpisode[] = [
+  ...PODCAST_EPISODES,
+  ...IELTS_PODCAST_EPISODES
 ];
 
 interface PodcastPlayerContextValue {
@@ -96,7 +107,7 @@ interface PodcastPlayerContextValue {
   audioUrl: string | null;
   error: string | null;
   playEpisode: (episodeId: string, overrideLang?: 'th' | 'en', startSec?: number) => void;
-  playContinuousQueue: (overrideLang?: 'th' | 'en') => void;
+  playContinuousQueue: (overrideLang?: 'th' | 'en', exam?: PodcastExam) => void;
   togglePlay: () => void;
   pausePlayback: () => void;
   seekTo: (sec: number) => void;
@@ -135,8 +146,13 @@ export const PodcastPlayerProvider: React.FC<{ children: React.ReactNode }> = ({
   const pendingSeekRef = useRef<number | null>(null);
 
   const currentEpisode = useMemo(
-    () => (currentEpisodeId ? PODCAST_EPISODES.find((e) => e.id === currentEpisodeId) ?? null : null),
+    () => (currentEpisodeId ? ALL_PODCAST_EPISODES.find((e) => e.id === currentEpisodeId) ?? null : null),
     [currentEpisodeId]
+  );
+
+  const activeQueue = useMemo(
+    () => (currentEpisode?.exam === 'ielts' ? IELTS_PODCAST_EPISODES : PODCAST_EPISODES),
+    [currentEpisode]
   );
 
   const refreshUploadedMap = useCallback(() => {
@@ -305,12 +321,16 @@ export const PodcastPlayerProvider: React.FC<{ children: React.ReactNode }> = ({
         return;
       }
 
-      if (episodeId === 'master-overview') {
+      if (episodeId === 'master-overview' || isIeltsEpisodeId(episodeId)) {
         audioRef.current?.pause();
         setAudioUrl(null);
         setIsPlaying(false);
         setIsLoading(false);
-        setError('This overview has not been uploaded in the selected language yet.');
+        setError(
+          isIeltsEpisodeId(episodeId)
+            ? 'This IELTS podcast episode has not been uploaded in the selected language yet.'
+            : 'This overview has not been uploaded in the selected language yet.'
+        );
         return;
       }
 
@@ -388,22 +408,38 @@ export const PodcastPlayerProvider: React.FC<{ children: React.ReactNode }> = ({
   );
 
   const playContinuousQueue = useCallback(
-    (overrideLang?: 'th' | 'en') => {
+    (overrideLang?: 'th' | 'en', exam: PodcastExam = 'gmat') => {
       const targetLang = overrideLang ?? trackLang;
       setAutoPlayNext(true);
-      // Resume saved episode if available, else start from EP 00 (or EP 01 in EN mode if master-overview-en not uploaded)
+      const queue = exam === 'ielts' ? IELTS_PODCAST_EPISODES : PODCAST_EPISODES;
+      // Resume saved episode if it belongs to this exam and is available
       try {
         const raw = localStorage.getItem(RESUME_KEY);
         if (raw) {
           const saved = JSON.parse(raw) as { id?: string; sec?: number; lang?: string };
-          const missingOverview = saved.id === 'master-overview' && !uploadedMapRef.current[targetLang === 'en' ? 'master-overview-en' : 'master-overview'];
-          if (!missingOverview && (saved.lang ?? 'th') === targetLang && saved.id && PODCAST_EPISODES.some((e) => e.id === saved.id)) {
+          const savedKey = saved.id ? (targetLang === 'en' ? `${saved.id}-en` : saved.id) : '';
+          const missingSaved =
+            (saved.id === 'master-overview' || isIeltsEpisodeId(saved.id)) &&
+            !uploadedMapRef.current[savedKey];
+          if (
+            !missingSaved &&
+            (saved.lang ?? 'th') === targetLang &&
+            saved.id &&
+            queue.some((e) => e.id === saved.id)
+          ) {
             void loadAndPlay(saved.id, targetLang, saved.sec && saved.sec > 5 ? saved.sec : 0);
             return;
           }
         }
       } catch {
         // ignore
+      }
+      if (exam === 'ielts') {
+        const firstUploaded = queue.find(
+          (e) => uploadedMapRef.current[targetLang === 'en' ? `${e.id}-en` : e.id]
+        );
+        void loadAndPlay(firstUploaded ? firstUploaded.id : queue[0].id, targetLang, 0);
+        return;
       }
       const firstId =
         !uploadedMapRef.current[targetLang === 'en' ? 'master-overview-en' : 'master-overview']
@@ -479,10 +515,10 @@ export const PodcastPlayerProvider: React.FC<{ children: React.ReactNode }> = ({
       playContinuousQueue();
       return;
     }
-    const idx = PODCAST_EPISODES.findIndex((e) => e.id === currentEpisodeId);
-    const nextIdx = (idx + 1) % PODCAST_EPISODES.length;
-    void loadAndPlay(PODCAST_EPISODES[nextIdx].id, trackLang, 0);
-  }, [currentEpisodeId, loadAndPlay, playContinuousQueue, trackLang]);
+    const idx = activeQueue.findIndex((e) => e.id === currentEpisodeId);
+    const nextIdx = idx >= 0 ? (idx + 1) % activeQueue.length : 0;
+    void loadAndPlay(activeQueue[nextIdx].id, trackLang, 0);
+  }, [activeQueue, currentEpisodeId, loadAndPlay, playContinuousQueue, trackLang]);
 
   const playPrevious = useCallback(() => {
     const el = audioRef.current;
@@ -492,10 +528,10 @@ export const PodcastPlayerProvider: React.FC<{ children: React.ReactNode }> = ({
       return;
     }
     if (!currentEpisodeId) return;
-    const idx = PODCAST_EPISODES.findIndex((e) => e.id === currentEpisodeId);
-    const prevIdx = (idx - 1 + PODCAST_EPISODES.length) % PODCAST_EPISODES.length;
-    void loadAndPlay(PODCAST_EPISODES[prevIdx].id, trackLang, 0);
-  }, [currentEpisodeId, loadAndPlay, seekTo, trackLang]);
+    const idx = activeQueue.findIndex((e) => e.id === currentEpisodeId);
+    const prevIdx = idx >= 0 ? (idx - 1 + activeQueue.length) % activeQueue.length : 0;
+    void loadAndPlay(activeQueue[prevIdx].id, trackLang, 0);
+  }, [activeQueue, currentEpisodeId, loadAndPlay, seekTo, trackLang]);
 
   const dismissPlayer = useCallback(() => {
     loadTokenRef.current += 1;
@@ -533,15 +569,23 @@ export const PodcastPlayerProvider: React.FC<{ children: React.ReactNode }> = ({
   useEffect(() => {
     if (typeof navigator === 'undefined' || !('mediaSession' in navigator) || !currentEpisode) return;
 
-    const origin = typeof window !== 'undefined' ? window.location.origin : 'https://gmat-prep-app-6af.pages.dev';
+    const origin = typeof window !== 'undefined' ? window.location.origin : 'https://elofocus.com';
     const rawTitle = trackLang === 'en' ? currentEpisode.titleEn : currentEpisode.titleTh;
     const title = `${currentEpisode.epNumber} · ${rawTitle.replace(/^EP\s*\d+\s*[:·-]\s*/i, '')}`;
+    const album =
+      currentEpisode.exam === 'ielts'
+        ? trackLang === 'en'
+          ? 'IELTS 2026 Band 8+ English Podcasts'
+          : 'IELTS 2026 พอดแคสต์ภาษาไทย'
+        : trackLang === 'en'
+          ? 'GMAT Focus 705+ English Podcasts'
+          : 'GMAT Focus 705+ พอดแคสต์ภาษาไทย';
 
     try {
       navigator.mediaSession.metadata = new MediaMetadata({
         title,
         artist: `EloFocus • ${trackLang === 'en' ? 'English' : 'ไทย'}`,
-        album: trackLang === 'en' ? 'GMAT Focus 705+ English Podcasts' : 'GMAT Focus 705+ พอดแคสต์ภาษาไทย',
+        album,
         artwork: [
           { src: `${origin}/podcast-cover-192.png`, sizes: '192x192', type: 'image/png' },
           { src: `${origin}/podcast-cover-512.png`, sizes: '512x512', type: 'image/png' }
@@ -599,7 +643,7 @@ export const PodcastPlayerProvider: React.FC<{ children: React.ReactNode }> = ({
   };
 
   const value: PodcastPlayerContextValue = {
-    episodes: PODCAST_EPISODES,
+    episodes: activeQueue,
     uploadedMap,
     refreshUploadedMap,
     currentEpisode,

@@ -2,8 +2,9 @@ export function buildPodcastShareUrl(podcastId: string): string {
   const origin =
     typeof window !== 'undefined' && window.location?.origin
       ? window.location.origin
-      : 'https://gmat-prep-app-6af.pages.dev';
-  return `${origin}/?podcast=${encodeURIComponent(podcastId)}`;
+      : 'https://elofocus.com';
+  const prefix = podcastId.startsWith('ielts-') ? 'exam=ielts&' : '';
+  return `${origin}/?${prefix}podcast=${encodeURIComponent(podcastId)}`;
 }
 
 export async function shareOrCopyPodcastUrl(

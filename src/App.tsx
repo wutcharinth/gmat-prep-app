@@ -30,6 +30,12 @@ function readInitialPodcastParam(): string | null {
   return raw ? raw.replace(/[^a-zA-Z0-9_-]/g, '').slice(0, 64) : null;
 }
 
+function readInitialExamParam(initialPodcastId: string | null): 'gmat' | 'ielts' {
+  if (initialPodcastId?.startsWith('ielts-')) return 'ielts';
+  if (typeof window === 'undefined') return 'gmat';
+  return new URLSearchParams(window.location.search).get('exam')?.toLowerCase() === 'ielts' ? 'ielts' : 'gmat';
+}
+
 function readInitialStudioParam(): StudioArtifactType | null {
   if (typeof window === 'undefined') return null;
   const raw = new URLSearchParams(window.location.search).get('studio');
@@ -42,18 +48,19 @@ function readInitialStudioParam(): StudioArtifactType | null {
 export function App() {
   const [topic, setTopic] = useState('');
   const [initialPodcastId] = useState<string | null>(() => readInitialPodcastParam());
+  const [initialExam] = useState<'gmat' | 'ielts'>(() => readInitialExamParam(initialPodcastId));
   const [initialStudioSection] = useState<StudioArtifactType | null>(() => readInitialStudioParam());
   // Only the shipped pilot has a public lesson deep link.
   const [initialLessonId] = useState<string | null>(() =>
     new URLSearchParams(window.location.search).get('lesson') === 'qr-ratios-percents'
       ? 'qr-ratios-percents' : null
   );
-  const hasDeepLink = Boolean(initialPodcastId || initialStudioSection || initialLessonId);
+  const hasDeepLink = Boolean(initialPodcastId || initialStudioSection || initialLessonId || initialExam === 'ielts');
   const [state, setState] = useState<UserState>(() => loadUserState());
   const [user, setUser] = useState<SignedInUser | null>(null);
   const [activeTab, setActiveTab] = useState<NavTab>(() => (hasDeepLink ? 'learn' : 'home'));
   const [learnTab, setLearnTab] = useState<LearnTab>(() =>
-    initialStudioSection ? 'STUDIO' : initialPodcastId ? 'AUDIO' : 'LESSONS'
+    initialStudioSection ? 'STUDIO' : (initialPodcastId || initialExam === 'ielts') ? 'AUDIO' : 'LESSONS'
   );
   const [practiceTab, setPracticeTab] = useState<PracticeTab>('ADAPTIVE');
   const [showOfficial, setShowOfficial] = useState(false);
@@ -248,6 +255,7 @@ export function App() {
           initialLesson={topic || initialLessonId || ''}
           startWalkthrough={!topic && Boolean(initialLessonId)}
           initialPodcastId={topic && learnTab === 'AUDIO' ? topic + (isThai ? '' : '-en') : initialPodcastId}
+          initialExam={topic && learnTab === 'AUDIO' ? 'gmat' : initialExam}
           initialStudioSection={initialStudioSection}
           onOpenMocks={() => navigate('mocks')}
           onToggleLessonComplete={(id) => {

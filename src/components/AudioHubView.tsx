@@ -20,11 +20,13 @@ import { LESSON_ENRICHMENT } from '../data/lessonDeepContent';
 import { GMAT_MASTER_OVERVIEW_PODCAST_TH } from '../data/masterPodcastOverview';
 import type { LanguageMode, Lesson } from '../types/gmat';
 import { AudioOverviewStudio } from './AudioOverviewStudio';
+import { IeltsAudioHub } from './IeltsAudioHub';
 import { OverviewVideo } from './OverviewVideo';
 import { PodcastVisualNarrative } from './PodcastVisualNarrative';
+import { isIeltsEpisodeId } from '../data/ieltsPodcasts';
 import { buildPodcastShareUrl, shareOrCopyPodcastUrl } from '../utils/sharePodcast';
 import { podcastDownloadName, podcastDurationLabel, podcastFallbackLabel } from '../utils/podcastDisplay';
-import { usePodcastPlayer } from '../context/PodcastPlayerContext';
+import { usePodcastPlayer, type PodcastExam } from '../context/PodcastPlayerContext';
 import { PLAYBACK_SPEEDS, type PlaybackSpeed } from '../utils/voice';
 
 type StudioListing = {
@@ -56,12 +58,14 @@ function usePodcastVideoVersions() {
 interface AudioHubViewProps {
   languageMode: LanguageMode;
   initialPodcastId?: string | null;
+  initialExam?: PodcastExam;
   onSelectLesson?: (lessonId: string) => void;
 }
 
 export const AudioHubView: React.FC<AudioHubViewProps> = ({
   languageMode,
   initialPodcastId = null,
+  initialExam = 'gmat',
   onSelectLesson
 }) => {
   const isThai = languageMode === 'TH_ASSIST';
@@ -71,6 +75,12 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
 
   const globalPlayer = usePodcastPlayer();
   const videoVersions = usePodcastVideoVersions();
+
+  const [activeExam, setActiveExam] = useState<PodcastExam>(() => {
+    if (isIeltsEpisodeId(normalizedInitialId) || initialExam === 'ielts') return 'ielts';
+    if (globalPlayer.currentEpisode?.exam === 'ielts') return 'ielts';
+    return 'gmat';
+  });
 
   const [podcastLang, setPodcastLang] = useState<'th' | 'en'>(() => {
     if (initialPodcastId) return initialIsEn ? 'en' : 'th';
@@ -263,6 +273,69 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
+      <div
+        style={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
+          flexWrap: 'wrap',
+          gap: 10
+        }}
+      >
+        <div className="seg-tabs" role="tablist" aria-label={isThai ? 'เลือกสนามสอบ' : 'Select exam'}>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={activeExam === 'gmat'}
+            className={`seg-tab ${activeExam === 'gmat' ? 'active' : ''}`}
+            onClick={() => {
+              setActiveExam('gmat');
+              try {
+                window.history.replaceState(null, '', '/');
+              } catch {
+                // ignore
+              }
+            }}
+          >
+            GMAT Focus
+          </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={activeExam === 'ielts'}
+            className={`seg-tab ${activeExam === 'ielts' ? 'active' : ''}`}
+            onClick={() => {
+              setActiveExam('ielts');
+              try {
+                window.history.replaceState(null, '', '/?exam=ielts');
+              } catch {
+                // ignore
+              }
+            }}
+          >
+            IELTS 2026
+          </button>
+        </div>
+        <small style={{ color: 'var(--ink-soft)', fontSize: 12.5 }}>
+          {activeExam === 'ielts'
+            ? isThai
+              ? '11 ตอนหลัก (ไทย + อังกฤษ · 15–25 นาที)'
+              : '11 core episodes (Thai + English · 15–25 min)'
+            : isThai
+              ? 'EP 00 ภาพรวม + 10 บทหลัก (ไทย + อังกฤษ)'
+              : 'EP 00 Overview + 10 core lessons (Thai + English)'}
+        </small>
+      </div>
+
+      {activeExam === 'ielts' ? (
+        <IeltsAudioHub
+          isThai={isThai}
+          podcastLang={podcastLang}
+          setPodcastLang={setPodcastLang}
+          initialEpisodeId={isIeltsEpisodeId(normalizedInitialId) ? normalizedInitialId : null}
+        />
+      ) : (
+        <>
       <input
         ref={masterInputRef}
         type="file"
@@ -294,12 +367,12 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
           {PLAYBACK_SPEEDS.map(rate => <option key={rate} value={rate}>{rate}×</option>)}
         </select>
         <button className="btn btn-primary" onClick={() => {
-          if (globalPlayer.currentEpisode && globalPlayer.trackLang === podcastLang && (globalPlayer.audioUrl || globalPlayer.isLoading) && !globalPlayer.error) {
+          if (globalPlayer.currentEpisode && globalPlayer.currentEpisode.exam !== 'ielts' && globalPlayer.trackLang === podcastLang && (globalPlayer.audioUrl || globalPlayer.isLoading) && !globalPlayer.error) {
             globalPlayer.setExpanded(true);
-          } else globalPlayer.playContinuousQueue(podcastLang);
+          } else globalPlayer.playContinuousQueue(podcastLang, 'gmat');
         }}>
           <Headphones size={16}/>
-          {globalPlayer.currentEpisode && globalPlayer.trackLang === podcastLang && !globalPlayer.error
+          {globalPlayer.currentEpisode && globalPlayer.currentEpisode.exam !== 'ielts' && globalPlayer.trackLang === podcastLang && !globalPlayer.error
             ? isThai ? 'เปิดเครื่องเล่น' : 'Open player'
             : isThai ? 'เล่นต่อเนื่อง' : 'Play series'}
         </button>
@@ -556,6 +629,8 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
           </React.Fragment>;
         })}
       </section>
+        </>
+      )}
     </div>
   );
 };

@@ -303,7 +303,7 @@ export const GlobalPodcastDock: React.FC<GlobalPodcastDockProps> = ({ isThai }) 
                   {isThai ? 'เล่นต่อเนื่องจากเพลย์ลิสต์' : 'PLAYING FROM QUEUE'}
                 </div>
                 <div style={{ fontSize: 12.5, fontWeight: 700, color: '#E2E8F0', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
-                  GMAT Focus 705+ Audio Series
+                  {currentEpisode.exam === 'ielts' ? 'IELTS 2026 Band 8+ Audio Series' : 'GMAT Focus 705+ Audio Series'}
                 </div>
               </div>
 
@@ -378,7 +378,7 @@ export const GlobalPodcastDock: React.FC<GlobalPodcastDockProps> = ({ isThai }) 
                     </div>
                   </div>
 
-                  {currentEpisode.id === 'master-overview' ? (
+                  {currentEpisode.id === 'master-overview' || currentEpisode.exam === 'ielts' ? (
                     <div
                       style={{
                         flex: 1,
@@ -389,16 +389,22 @@ export const GlobalPodcastDock: React.FC<GlobalPodcastDockProps> = ({ isThai }) 
                         gap: 10,
                         padding: '22px 14px',
                         borderRadius: 16,
-                        background: 'linear-gradient(145deg, #271a17 0%, #36201c 52%, #9c4b36 100%)',
+                        background: `linear-gradient(145deg, #271a17 0%, #36201c 52%, ${currentEpisode.accentFrom} 100%)`,
                         border: '1px solid rgba(255, 205, 151, 0.35)',
                         textAlign: 'center'
                       }}
                     >
-                      <div style={{ fontSize: 48, fontWeight: 900, letterSpacing: -2, color: '#FFFFFF', lineHeight: 1 }}>
-                        705<span style={{ color: '#efaf77' }}>+</span>
+                      <div style={{ fontSize: 44, fontWeight: 900, letterSpacing: -1.5, color: '#FFFFFF', lineHeight: 1 }}>
+                        {currentEpisode.exam === 'ielts' ? (
+                          <>Band 8<span style={{ color: '#efaf77' }}>+</span></>
+                        ) : (
+                          <>705<span style={{ color: '#efaf77' }}>+</span></>
+                        )}
                       </div>
                       <div style={{ fontSize: 13, fontWeight: 800, letterSpacing: 2, color: '#f5e5dd', textTransform: 'uppercase' }}>
-                        GMAT FOCUS 2026 MASTER SERIES
+                        {currentEpisode.exam === 'ielts'
+                          ? `IELTS 2026 · ${currentEpisode.section}`
+                          : 'GMAT FOCUS 2026 MASTER SERIES'}
                       </div>
                       {timedTurns[activeTurnIdx]?.chapter && (
                         <span className="badge badge-teal" style={{ marginTop: 4, fontSize: 11.5 }}>

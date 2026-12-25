@@ -59,6 +59,7 @@ interface LearnViewProps {
   setLearnTab: (tab: LearnTab) => void;
   initialLesson?: string;
   initialPodcastId?: string | null;
+  initialExam?: 'gmat' | 'ielts';
   startWalkthrough?: boolean;
   initialStudioSection?: StudioArtifactType | null;
   onToggleLessonComplete: (lessonId: string) => void;
@@ -73,6 +74,7 @@ export const LearnView: React.FC<LearnViewProps> = ({
   learnTab, setLearnTab,
   initialLesson,
   initialPodcastId = null,
+  initialExam = 'gmat',
   startWalkthrough = false,
   initialStudioSection = null,
   onToggleLessonComplete,
@@ -220,6 +222,7 @@ export const LearnView: React.FC<LearnViewProps> = ({
         <AudioHubView
           languageMode={languageMode}
           initialPodcastId={podcastId}
+          initialExam={initialExam}
           onSelectLesson={(lessonId) => {
             setSectionFilter('ALL');
             setSelectedId(lessonId);
