@@ -732,18 +732,19 @@ const RAW_SLIDES = [
     id: 'ep02-en-s48-sam-protects-a',
     startSec: 1340,
     kind: 'worked_example',
-    eyebrow: 'MAKEOVER 1 · TURN 3 (SAM PROTECTS A, FLOATS B)',
-    headline: 'Budget Protected → History Proposed → Consensus Locks B',
-    prompt: 'Sam defends budget table → floats 19th-century gardens → Priya: "Good call!"',
-    statement: 'Trace the final turn where mutual agreement and paraphrase align.',
-    highlightWords: ['Good call', 'background section'],
-    highlightCuePattern: 'good call',
+    eyebrow: 'MAKEOVER 1 · TURN 3 (FINAL NEGOTIATION)',
+    headline: 'Sam Responds on Option A — Wait for Mutual Agreement',
+    prompt: 'Target: What do Sam & Priya mutually agree to remove?',
+    statement: 'Listen as Sam defends the budget table and floats a third candidate section.',
+    highlightWords: ['defends the budget table'],
+    highlightOffsetSec: 4.5,
     steps: [
-      'Step 1: Sam defends budget table → Option A eliminated.',
-      'Step 2: Priya agrees ("Good call! Drop background section").'
+      'Step 1: Sam defends Option A ("nobody will believe they are viable without it") → A eliminated.',
+      'Step 2: Sam floats 19th-century gardens → Priya says "Good call! Drop the background section".'
     ],
-    stepCuePatterns: ['viable', 'background section'],
-    answerReveal: 'Consensus Locked: Drop the Background Section',
+    stepOffsetsSec: [5.5, 22.0],
+    answerReveal: 'Consensus Locked: Option B (Drop Background = Historical Timeline)',
+    answerOffsetSec: 23.5,
     answerCuePattern: 'background section'
   },
   {
@@ -798,7 +799,7 @@ const RAW_SLIDES = [
     startSec: 1456,
     kind: 'comparison',
     eyebrow: 'MAKEOVER 2 · PARAPHRASE MATRIX',
-    headline: 'Every Cue Around Blank 36 Was Disguised — Except the Word',
+    headline: 'Every Cue Around Blank 36 Was Disguised — Except the Target Word',
     leftTitle: 'Printed Note Phrase',
     rightTitle: 'Spoken Lecture Terrain',
     rows: [
@@ -904,7 +905,7 @@ const RAW_SLIDES = [
     startSec: 1660,
     kind: 'worked_example',
     eyebrow: 'MAKEOVER 3 · BAND 8.5 CONCEPTUAL LINK',
-    headline: 'Map "14 Factories · Hardly Generalize" → Option B',
+    headline: 'Link "14 Factories · Hardly Generalize" to the Evaluation Category',
     prompt: 'Audio: "...only surveyed 14 factories, hardly enough to generalize nationwide."',
     statement: 'Band 8.5 maps real-world clues directly onto academic evaluation categories.',
     highlightWords: ['14 factories', 'hardly enough'],
@@ -1078,12 +1079,12 @@ const RAW_SLIDES = [
     id: 'ep02-en-s67b-single-letter-zero',
     startSec: 1994,
     kind: 'statement',
-    eyebrow: 'ZERO PARTIAL CREDIT FOR SPELLING',
-    headline: 'Missing One Swallowed Letter (A) Costs the Full 1.0 Mark',
+    eyebrow: 'ZERO PARTIAL CREDIT FOR SPELLING TYPOS',
+    headline: 'One Dropped Silent Letter Still Costs the Full 1.0 Mark',
     lines: [
-      'Typing A-R-C-H-E-O-L-O-G-Y omits the swallowed A before E',
-      'Missing one single letter costs the entire 1.0 mark automatically',
-      'Next: audit 5 lethal Part 4 academic words letter by letter'
+      'UK spelling uses A-R-C-H-A-E-O-L-O-G-Y (note: IELTS accepts US "archeology")',
+      'Any genuine dropped silent letter (e.g., "archaelogy", "enviroment") earns 0',
+      'Next: audit 5 high-risk Part 4 academic words letter by letter'
     ],
     lineCuePatterns: ['a-r-c-h-e-o-l-o-g-y', 'entire 1\\.0 mark', 'five incredibly lethal']
   },
@@ -1120,26 +1121,38 @@ const RAW_SLIDES = [
   {
     id: 'ep02-en-s70-lethal-words-45',
     startSec: 2080,
-    kind: 'diagram',
-    eyebrow: '5 LETHAL PART 4 SPELLING WORDS · #4 & #5',
-    headline: 'Audit Your Exact Letters: Sustainability & Architecture',
-    nodes: [
-      { step: '04', title: 'sustainability', detail: 'Never drop the A in sustain: S-U-S-T-A-I-N-A-B-I-L-I-T-Y' },
-      { step: '05', title: 'architecture', detail: 'CH = /k/, keep I before T & E before C: A-R-C-H-I-T-E-C-T-U-R-E' }
+    kind: 'worked_example',
+    eyebrow: '5 LETHAL PART 4 SPELLING WORDS · #4',
+    headline: 'Word #4: Sustainability — Keep the Hidden "A" in Sustain',
+    prompt: 'Spoken rapidly: suffix "-ability" is clear, yet "-tain-" compresses',
+    statement: 'Under exam pressure, candidates routinely drop the A inside "sustain".',
+    highlightWords: ['A inside'],
+    highlightCuePattern: 'sustain',
+    steps: [
+      'Step 1: Verify the root first: S-U-S-T-A-I-N (keep A-I intact).',
+      'Step 2: Attach the suffix cleanly: S-U-S-T-A-I-N-A-B-I-L-I-T-Y.'
     ],
-    revealCuePatterns: ['sustainability', 'architecture']
+    stepCuePatterns: ['sustain', 's-u-s-t'],
+    answerReveal: 'Exact Spelling: S-U-S-T-A-I-N-A-B-I-L-I-T-Y',
+    answerCuePattern: 's-u-s-t'
   },
   {
     id: 'ep02-en-s70b-architecture-trap',
     startSec: 2106,
-    kind: 'diagram',
-    eyebrow: '5 LETHAL PART 4 WORDS · #5',
+    kind: 'worked_example',
+    eyebrow: '5 LETHAL PART 4 SPELLING WORDS · #5',
     headline: 'Word #5: Architecture — Watch CH (/k/) & Interior Vowels',
-    nodes: [
-      { step: '04', title: 'sustainability', detail: 'Keep the A in sustain: S-U-S-T-A-I-N-A-B-I-L-I-T-Y' },
-      { step: '05', title: 'architecture', detail: 'CH = /k/, keep I before T & E before C: A-R-C-H-I-T-E-C-T-U-R-E' }
+    prompt: 'Tricky cluster: CH sounds like /k/, followed by I before T and E before C',
+    statement: 'Dropping even one unstressed interior vowel costs the entire mark.',
+    highlightWords: ['CH', 'interior vowel'],
+    highlightCuePattern: 'architecture',
+    steps: [
+      'Step 1: Remember CH makes the hard /k/ sound (A-R-C-H-I-).',
+      'Step 2: Verify exact ending: T-E-C-T-U-R-E.'
     ],
-    revealCuePatterns: ['t-a-i-n-a-b-i-l-i-t-y', 'architecture']
+    stepCuePatterns: ['architecture', 'a-r-c-h-i'],
+    answerReveal: 'Exact Spelling: A-R-C-H-I-T-E-C-T-U-R-E',
+    answerCuePattern: 'a-r-c-h-i'
   },
   {
     id: 'ep02-en-s71-admin-precision',
@@ -1300,7 +1313,7 @@ const RAW_SLIDES = [
     headline: 'Golden Rule of Recovery: Never Dwell on a Missed Question',
     lines: [
       'Strategic pacing is just as vital as vocabulary or grammar',
-      'Manage mental stamina and emotional regulation across all 4 parts',
+      'Manage mental stamina and emotional regulation steadily',
       'When you inevitably miss an item — never, ever dwell on it'
     ],
     lineCuePatterns: ['question 35', 'pacing checklist', 'emotional regulation']
@@ -1347,7 +1360,7 @@ const RAW_SLIDES = [
     id: 'ep02-en-s84-sprint-to-checkpoint',
     startSec: 2512,
     kind: 'statement',
-    eyebrow: 'NEXT CHECKPOINT -> SYNTAX FLIP',
+    eyebrow: 'NEXT CHECKPOINT → SYNTAX FLIP',
     headline: 'Sprint to the Next Bold Heading — Then Watch for Syntax Flips',
     lines: [
       'Accept the single penalty and sprint straight to the next heading',
@@ -1392,7 +1405,7 @@ const RAW_SLIDES = [
     id: 'ep02-en-s86b-flip-equation-live',
     startSec: 2602,
     kind: 'statement',
-    eyebrow: 'LIVE MENTAL ALGEBRA -> AUDIO ENDS',
+    eyebrow: 'LIVE MENTAL ALGEBRA → AUDIO ENDS',
     headline: 'Flip Passive Sentences Mentally — Then Prepare for the Final 2 Mins',
     lines: [
       'Anticipate that the spoken answer may precede the verbal trigger',
