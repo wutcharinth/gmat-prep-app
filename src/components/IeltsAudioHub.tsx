@@ -375,11 +375,13 @@ export const IeltsAudioHub: React.FC<IeltsAudioHubProps> = ({
           ) : (
             <small style={{ color: 'var(--ink-soft)' }}>
               {isThai
-                ? 'พร้อมเล่นทันทีที่อัปโหลดไฟล์เสียง (15–25 นาที) เข้าระบบผ่านสคริปต์ NotebookLM'
-                : 'Ready to play as soon as the 15–25 min NotebookLM episode uploads.'}
+                ? 'กำลังเตรียมพอดแคสต์ตอนนี้ เมื่อพร้อมแล้วจะเปิดให้ฟังทันที'
+                : 'This episode is being prepared and will be available to play when ready.'}
             </small>
           )}
-          <IeltsVideoPreviewButton episodeId={overview.id} lang={podcastLang} isThai={isThai} />
+          {['elofocus.com', 'www.elofocus.com'].includes(window.location.hostname) ? (
+            <small style={{ color: 'var(--ink-soft)' }}>{isThai ? 'วิดีโอประกอบกำลังจัดทำ' : 'Companion video coming soon'}</small>
+          ) : <IeltsVideoPreviewButton episodeId={overview.id} lang={podcastLang} isThai={isThai} />}
         </div>
       </div>
 
