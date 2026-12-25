@@ -816,31 +816,36 @@ const RAW_SLIDES = [
     startSec: 1450,
     kind: 'worked_example',
     eyebrow: 'MAKEOVER 1 · BAND 8.5 OPPOSITE TEST',
-    headline: 'Single Adverb "Exclusively" vs. "Not Only ... But Also"',
-    prompt: 'Controlling Claim: "EXCLUSIVELY raw materials" vs. Passage: "...but also fragile pottery"',
-    statement: 'Deploy the Opposite Test strictly against the absolute boundary word.',
-    highlightWords: ['EXCLUSIVELY', 'not only'],
+    headline: 'Isolate "Exclusively" & Deploy the Opposite Test',
+    prompt: 'Controlling Claim: "EXCLUSIVELY raw materials" — test the absolute boundary.',
+    statement: 'Does the passage allow only raw materials, or does it mention another cargo?',
+    highlightWords: ['EXCLUSIVELY'],
     highlightCuePattern: 'exclusively',
     steps: [
-      'Step 1: "Exclusively" claims raw materials were the ONLY cargo.',
-      'Step 2: "Not only... but also fragile pottery" (manufactured good) breaks it!'
+      'Step 1: "Exclusively" sets an absolute boundary: raw materials were the ONLY cargo.',
+      'Step 2: Deploy the Opposite Test against the passage wording.'
     ],
-    stepCuePatterns: ['absolute boundary', 'manufactured good'],
-    answerReveal: 'Direct Contradiction → Verdict: FALSE',
-    answerCuePattern: 'mathematically false'
+    stepCuePatterns: ['absolute boundary', 'opposite test'],
+    answerReveal: 'Passage Deploys Correlative "Not Only ... But Also"',
+    answerOffsetSec: 26.5
   },
   {
     id: 'ep03-en-s49b-makeover1-antagonist',
     startSec: 1480,
-    kind: 'statement',
-    eyebrow: 'MAKEOVER 1 TAKEAWAY → MAKEOVER 2',
-    headline: '"Not Only ... But Also" Is the Antagonist of "Exclusively"',
-    lines: [
-      'Pottery is a manufactured good — directly breaking "exclusively"',
-      'High-band readers spot "not only / but also" as a boundary killer',
-      'Next up: Makeover 2 — the #1 trap confusing FALSE vs. NOT GIVEN'
+    kind: 'worked_example',
+    eyebrow: 'MAKEOVER 1 · STRUCTURAL ANTAGONIST & VERDICT',
+    headline: '"Not Only ... But Also" Breaks the Absolute "Exclusively" Boundary',
+    prompt: 'Passage explicitly lists "fragile pottery" alongside raw materials.',
+    statement: 'Compare manufactured pottery against the claim of "exclusively raw materials".',
+    highlightWords: ['fragile pottery'],
+    highlightOffsetSec: 0.6,
+    steps: [
+      'Step 1: Fragile pottery is a manufactured good, NOT a raw material.',
+      'Step 2: Presence of pottery directly contradicts "exclusively" → boundary broken.'
     ],
-    lineCuePatterns: ['exclusively', 'escalate', 'unstated comparison']
+    stepOffsetsSec: [1.8, 7.2],
+    answerReveal: 'Direct Contradiction → Makeover 1 Verdict: FALSE',
+    answerOffsetSec: 10.2
   },
   {
     id: 'ep03-en-s50-makeover2-setup',
@@ -951,7 +956,7 @@ const RAW_SLIDES = [
     id: 'ep03-en-s57-makeover3-map-2-verdict',
     startSec: 1708,
     kind: 'comparison',
-    eyebrow: 'MAKEOVER 3 · SEMANTIC MAP (PAIRS 3 & 4) + VERDICT',
+    eyebrow: 'MAKEOVER 3 · SEMANTIC MAP (PAIRS 3 & 4)',
     headline: 'Reassigned → Shifted · Slash Headcount → Mass Layoffs',
     leftTitle: 'Passage Academic Phrase',
     rightTitle: 'Statement Paraphrase',
@@ -968,7 +973,7 @@ const RAW_SLIDES = [
     startSec: 1736,
     kind: 'statement',
     eyebrow: 'MAKEOVER 3 VERDICT → MAKEOVER 4 INTRO',
-    headline: 'Airtight Semantic Map = TRUE · Next: Author vs. Cited Critics',
+    headline: 'Airtight Semantic Map · Next: Author vs. Cited Critics',
     lines: [
       '"Slashing headcount" is the precise idiom for "mass layoffs"',
       'Every concept aligns 100% semantically → unequivocally TRUE',
@@ -1011,7 +1016,7 @@ const RAW_SLIDES = [
     id: 'ep03-en-s60-makeover4-verdict',
     startSec: 1822,
     kind: 'worked_example',
-    eyebrow: 'MAKEOVER 4 · CONTRAST CONJUNCTION "YET" + VERDICT',
+    eyebrow: 'MAKEOVER 4 · CONTRAST CONJUNCTION "YET"',
     headline: 'Author Uses Empirical Data to Dismantle the Critics’ Claim',
     prompt: 'Passage: "...YET evidence proves commuters save both time and money."',
     statement: 'Contrastive conjunction "yet" exposes the author’s real opinion directly.',
@@ -1032,7 +1037,7 @@ const RAW_SLIDES = [
     eyebrow: 'MAKEOVER 4 · FINAL YNNG RULING',
     headline: 'Author Sees Commuter Benefit — Mathematical Opposite of Harm',
     prompt: 'Author’s proven stance: charges CAN BENEFIT vs. Statement: "inevitably harm"',
-    statement: 'Directly contradicting the writer’s demonstrable opinion yields a decisive NO.',
+    statement: 'Test whether the statement agrees with or directly contradicts the writer’s opinion.',
     highlightWords: ['mathematical opposite'],
     highlightCuePattern: 'mathematical opposite',
     steps: [

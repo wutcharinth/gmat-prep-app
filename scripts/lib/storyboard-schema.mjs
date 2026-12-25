@@ -18,7 +18,7 @@ const PLACEHOLDER_RE = /\b(TBD|TODO|placeholder|lorem ipsum|coming soon|dummy)\b
 
 /** High-signal specific facts that must NEVER appear before the speaker first mentions them */
 const AUTO_SPOILER_ENTITIES = [
-  { id: 'oct6_date', visualRe: /(6\s*oct(ober)?\s*2026|oct(ober)?\s*6,?\s*2026|6\s*ต\.?ค\.?\s*2026|6\s*ตุลาคม)/i, speechRe: /(october\s*6|6\s*oct|ตุลาคม\s*2026|6\s*ตุลา|6\s*ตูลา)/i },
+  { id: 'oct6_date', visualRe: /(6\s*oct(ober)?\s*2026|oct(ober)?\s*6,?\s*2026|6\s*ต\.?ค\.?\s*2026|6\s*ตุลาคม)/i, speechRe: /(october\s*6|6(th)?(\s+of)?\s*oct|ตุลาคม\s*2026|6\s*ตุลา|6\s*ตูลา)/i },
   { id: 'idp_silom', visualRe: /(idp\s*(ielts\s*)?silom|idp\s*สาขาสีลม|idp\s*สีลม)/i, speechRe: /(idp|silom|silent\s*test\s*center|สีลม)/i },
   { id: 'writing_on_paper', visualRe: /writing\s+on\s+paper/i, speechRe: /(writing\s+on\s+paper|write\s+on\s+paper|เขียน.*กระดาษ)/i },
   { id: 'fee_8860', visualRe: /8,860/i, speechRe: /(8,860|8860|[คข]้าสอบ.*เท่าเดิม|คาสอบ.*เท่าเดิม|เท่าเดิม|fee is identical)/i },
