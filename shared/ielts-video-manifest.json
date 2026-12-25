@@ -1,0 +1,228 @@
+{
+  "schemaVersion": 1,
+  "exam": "ielts",
+  "theme": "elofocus-terracotta-brown",
+  "resolution": { "width": 1920, "height": 1080, "fps": 30 },
+  "minSlideDurationSec": 15,
+  "audioPolicy": "real_notebooklm_only_no_synthetic_narration_no_music",
+  "tracks": [
+    {
+      "videoKey": "ielts-video-master-overview-th",
+      "episodeId": "ielts-master-overview",
+      "epNumber": "EP 00",
+      "lang": "th",
+      "audioKey": "ielts-master-overview",
+      "audioStatus": "pending_real_audio",
+      "transcriptAlignment": "pending_real_audio",
+      "renderMode": "silent_preview",
+      "title": "เจาะลึก IELTS 2026 ฉบับเต็ม: คอมพิวเตอร์ Academic vs GT และแผนปั้น Band 8.0+",
+      "subtitle": "พรีวิวภาพการสอน (รอเสียง NotebookLM จริง)",
+      "targetBadge": "Band 8.0+",
+      "slides": [
+        {
+          "id": "s1-hero",
+          "kind": "hero",
+          "durationSec": 16,
+          "eyebrow": "EP 00 · ภาพรวม IELTS 2026",
+          "headline": "เจาะลึก IELTS 2026 สู่ Band 8.0+",
+          "subline": "สอบคอมพิวเตอร์เป็นมาตรฐาน · Academic & General Training · 4 ทักษะครบจบในแผนเดียว",
+          "metrics": [
+            { "label": "Listening", "value": "30m + 2m", "note": "40 ข้อ · ฟังรอบเดียว" },
+            { "label": "Reading", "value": "60m", "note": "40 ข้อ · ไม่มีเวลาทดเพิ่ม" },
+            { "label": "Writing", "value": "60m", "note": "Task 1 (33%) + Task 2 (67%)" },
+            { "label": "Speaking", "value": "11–14m", "note": "สัมภาษณ์สด 3 พาร์ท" }
+          ]
+        },
+        {
+          "id": "s2-2026-format",
+          "kind": "diagram",
+          "durationSec": 16,
+          "eyebrow": "อัปเดตสำคัญปี 2026 & เกณฑ์การปัดเศษ",
+          "headline": "สอบคอมพิวเตอร์ + ตัวเลือก Writing on Paper และสูตรปัด Band ทางการ",
+          "nodes": [
+            { "step": "01", "title": "Computer + Writing on Paper", "detail": "L/R สอบคอมพ์ · Writing เลือกพิมพ์หรือเขียนกระดาษ (IDP สีลม 6 ต.ค. 2026) · Speaking สอบสด" },
+            { "step": "02", "title": "One Skill Retake (OSR)", "detail": "สอบซ่อมเฉพาะ 1 ทักษะภายใน 60 วัน (ค่าสอบไทย ~5,150 บาท)" },
+            { "step": "03", "title": "สูตรปัดเศษ Overall Band", "detail": "ลงท้าย .25 ปัดขึ้น .5 · ลงท้าย .75 ปัดขึ้นเต็มขั้น" }
+          ],
+          "callout": "ตัวอย่างจริง: L 8.5 + R 8.0 + W 7.0 + S 7.5 = เฉลี่ย 7.75 → ปัดขึ้น Band 8.0 ทางการ"
+        },
+        {
+          "id": "s3-acad-vs-gt",
+          "kind": "comparison",
+          "durationSec": 16,
+          "eyebrow": "เปรียบเทียบชัดเจนทุกจุดต่าง",
+          "headline": "IELTS Academic vs. General Training ต่างกันตรงไหน?",
+          "leftTitle": "IELTS Academic (เรียนต่อ)",
+          "rightTitle": "General Training (ทำงาน/ย้ายถิ่น)",
+          "rows": [
+            { "label": "Listening & Speaking", "left": "ข้อสอบและเกณฑ์เดียวกัน 100%", "right": "ข้อสอบและเกณฑ์เดียวกัน 100%" },
+            { "label": "Reading (Band 8.0 โดยประมาณ)", "left": "3 บทความวิชาการ · ~35/40 ข้อ", "right": "เอกสารงาน + บทความยาว · ~37/40 ข้อ" },
+            { "label": "Writing Task 1 (33%)", "left": "รายงานกราฟ ตาราง แผนที่ กระบวนการ", "right": "จดหมาย 3 โทน (Formal / Semi / Informal)" },
+            { "label": "Writing Task 2 (67%)", "left": "เรียงความ 5 แนว · 250+ คำ", "right": "เกณฑ์เดียวกัน · หัวข้อชีวิตประจำวันมากขึ้น" }
+          ]
+        },
+        {
+          "id": "s4-band-curve",
+          "kind": "chart",
+          "durationSec": 16,
+          "eyebrow": "เกณฑ์คะแนนดิบเทียบ Band โดยประมาณ (ต่างกันเล็กน้อยตามชุดข้อสอบ)",
+          "headline": "ทำไม General Training Reading ต้องแม่นกว่าที่ช่วง Band 8.0?",
+          "series": [
+            { "label": "30 / 40 ข้อ", "acad": 7.0, "gt": 6.0, "listen": 7.0 },
+            { "label": "35 / 40 ข้อ", "acad": 8.0, "gt": 7.0, "listen": 8.0 },
+            { "label": "37 / 40 ข้อ", "acad": 8.5, "gt": 8.0, "listen": 8.5 },
+            { "label": "39 / 40 ข้อ", "acad": 9.0, "gt": 8.5, "listen": 9.0 }
+          ],
+          "footnote": "ค่าเฉลี่ยโดยประมาณ (เกณฑ์จริงอาจต่างกันเล็กน้อยตามชุดข้อสอบ · ielts.org): GT มักต้องได้ราว ~37/40 สำหรับ Band 8.0 เทียบกับ ~35/40 ใน Academic และ Listening"
+        },
+        {
+          "id": "s5-worked-trap",
+          "kind": "worked_example",
+          "durationSec": 16,
+          "eyebrow": "ตัวอย่างการสอนจริง · แยก FALSE กับ NOT GIVEN",
+          "headline": "จับคำกับดักใน Reading เพื่อไม่เสียคะแนนฟรี",
+          "prompt": "บทความ: \"พื้นที่ชุ่มน้ำชายฝั่งส่วนใหญ่หดตัวลงระหว่างปี 1980–2010 แม้สองปากแม่น้ำอนุรักษ์จะขยายตัว\"",
+          "statement": "ข้อความโจทย์: \"พื้นที่ชุ่มน้ำชายฝั่งทุกแห่ง (Every) หดตัวลง\"",
+          "highlightWords": ["ส่วนใหญ่", "สองปากแม่น้ำอนุรักษ์จะขยายตัว", "ทุกแห่ง (Every)"],
+          "steps": [
+            "ขั้น 1: จับคำสุดโต่งในโจทย์ — คำว่า Every แปลว่า 100% ไม่มีข้อยกเว้น",
+            "ขั้น 2: ตรวจหลักฐานในบทความ — ระบุชัดว่ามี 2 แห่งที่ขยายตัว (ขัดแย้งโดยตรง)"
+          ],
+          "answerReveal": "คำตอบ: FALSE (ขัดแย้งตรง ๆ ไม่ใช่ NOT GIVEN)"
+        },
+        {
+          "id": "s6-roadmap",
+          "kind": "roadmap",
+          "durationSec": 16,
+          "eyebrow": "แผนติว 8 สัปดาห์บน EloFocus",
+          "headline": "เส้นทางปั้น Band 8.0+ ครบทั้ง 4 ทักษะ",
+          "milestones": [
+            { "phase": "สัปดาห์ 1–2", "title": "Listening & Reading Core", "detail": "หนีกับดักเปลี่ยนคำตอบ, TFNG/YNNG และคุมเวลา 15/20/25 นาที" },
+            { "phase": "สัปดาห์ 3–4", "title": "Writing Task 1 & 2 Blueprint", "detail": "Overview 2 ประโยค (Acad) / จดหมาย 3 โทน (GT) + โครง PEEL" },
+            { "phase": "สัปดาห์ 5–6", "title": "Collocations & Thai L1 Fixes", "detail": "อุด 6 รอยรั่วไวยากรณ์คนไทยและฝึก Speaking Cue Card 4 ช่อง" },
+            { "phase": "สัปดาห์ 7–8", "title": "Timed Mocks & Pronunciation", "detail": "จับเวลาจริง 4 ทักษะ + ฝึกเสียงท้ายคำและ Word Stress" }
+          ]
+        }
+      ]
+    },
+    {
+      "videoKey": "ielts-video-master-overview-en",
+      "episodeId": "ielts-master-overview",
+      "epNumber": "EP 00",
+      "lang": "en",
+      "audioKey": "ielts-master-overview-en",
+      "audioStatus": "pending_real_audio",
+      "transcriptAlignment": "pending_real_audio",
+      "renderMode": "silent_preview",
+      "title": "IELTS 2026 Complete Master Guide: Computer Format, Academic vs. GT & Band 8+ Roadmap",
+      "subtitle": "Silent Visual Preview (Awaiting NotebookLM Audio)",
+      "targetBadge": "Band 8.0+",
+      "slides": [
+        {
+          "id": "s1-hero",
+          "kind": "hero",
+          "durationSec": 16,
+          "eyebrow": "EP 00 · IELTS 2026 MASTER OVERVIEW",
+          "headline": "Master IELTS 2026 for Band 8.0+",
+          "subline": "IELTS on Computer & Writing on Paper option · Academic & General Training · All 4 skills",
+          "metrics": [
+            { "label": "Listening", "value": "30m + 2m", "note": "40 Qs · Played once only" },
+            { "label": "Reading", "value": "60m", "note": "40 Qs · Zero transfer time" },
+            { "label": "Writing", "value": "60m", "note": "Task 1 (33%) + Task 2 (67%)" },
+            { "label": "Speaking", "value": "11–14m", "note": "Live 3-part interview" }
+          ]
+        },
+        {
+          "id": "s2-2026-format",
+          "kind": "diagram",
+          "durationSec": 16,
+          "eyebrow": "2026 DELIVERY OPTIONS & OFFICIAL ROUNDING",
+          "headline": "Computer Delivery, Writing on Paper (6 Oct 2026) & Rounding Math",
+          "nodes": [
+            { "step": "01", "title": "Computer + Writing on Paper", "detail": "L/R on computer · IDP Thailand Writing on Paper from 6 Oct 2026 (prompts on screen, handwritten) · Live Speaking" },
+            { "step": "02", "title": "One Skill Retake (OSR)", "detail": "Retake 1 of 4 skills within 60 days (Thailand fee reference: THB 5,150)" },
+            { "step": "03", "title": "Official Rounding Rule", "detail": ".25 rounds UP to .5 · .75 rounds UP to the next whole band" }
+          ],
+          "callout": "Worked math: L 8.5 + R 8.0 + W 7.0 + S 7.5 = 7.75 average → Official Overall Band 8.0"
+        },
+        {
+          "id": "s3-acad-vs-gt",
+          "kind": "comparison",
+          "durationSec": 16,
+          "eyebrow": "EXPLICIT PATHWAY DIFFERENCES",
+          "headline": "IELTS Academic vs. General Training Side by Side",
+          "leftTitle": "IELTS Academic (University)",
+          "rightTitle": "General Training (Work / Migration)",
+          "rows": [
+            { "label": "Listening & Speaking", "left": "100% identical exam & rubric", "right": "100% identical exam & rubric" },
+            { "label": "Reading (Approx. Band 8.0)", "left": "3 long academic texts · ~35/40", "right": "Workplace notices + 1 long text · ~37/40" },
+            { "label": "Writing Task 1 (33%)", "left": "Objective report: charts, maps, processes", "right": "3-tone letter: Formal, Semi-Formal, Informal" },
+            { "label": "Writing Task 2 (67%)", "left": "5 essay types · 250+ words", "right": "Same rubric · slightly more everyday topics" }
+          ]
+        },
+        {
+          "id": "s4-band-curve",
+          "kind": "chart",
+          "durationSec": 16,
+          "eyebrow": "APPROXIMATE RAW-TO-BAND GUIDE (VARIES BY TEST VERSION)",
+          "headline": "Why GT Reading Requires Higher Raw Accuracy for Band 8.0",
+          "series": [
+            { "label": "30 / 40", "acad": 7.0, "gt": 6.0, "listen": 7.0 },
+            { "label": "35 / 40", "acad": 8.0, "gt": 7.0, "listen": 8.0 },
+            { "label": "37 / 40", "acad": 8.5, "gt": 8.0, "listen": 8.5 },
+            { "label": "39 / 40", "acad": 9.0, "gt": 8.5, "listen": 9.0 }
+          ],
+          "footnote": "Approximate averages (cutoffs vary slightly across test versions · ielts.org): GT needs ~37/40 for Band 8.0 vs. ~35/40 in Academic & Listening."
+        },
+        {
+          "id": "s5-worked-trap",
+          "kind": "worked_example",
+          "durationSec": 16,
+          "eyebrow": "WORKED TEACHING EXAMPLE · TFNG QUALIFIER TRAP",
+          "headline": "Separating FALSE from NOT GIVEN Without Guessing",
+          "prompt": "Passage: \"Most coastal salt marshes lost area from 1980 to 2010, although two protected estuaries actually expanded.\"",
+          "statement": "Statement: \"Every coastal salt marsh in the region shrank between 1980 and 2010.\"",
+          "highlightWords": ["Most", "two protected estuaries actually expanded", "Every"],
+          "steps": [
+            "Step 1: Flag the absolute qualifier 'Every' (100% with zero exceptions).",
+            "Step 2: Verify evidence — 'Most' + two expanding estuaries directly contradict 'Every'."
+          ],
+          "answerReveal": "Answer: FALSE (direct contradiction — not NOT GIVEN)"
+        },
+        {
+          "id": "s6-roadmap",
+          "kind": "roadmap",
+          "durationSec": 16,
+          "eyebrow": "8-WEEK ELOFOCUS STUDY ROADMAP",
+          "headline": "Structured Progression Across All Four IELTS Modules",
+          "milestones": [
+            { "phase": "Weeks 1–2", "title": "Listening & Reading Precision", "detail": "Distractor immunity, TFNG contradiction test & 15/20/25 pacing" },
+            { "phase": "Weeks 3–4", "title": "Writing Task 1 & 2 Blueprint", "detail": "Academic Overview / GT 3-tone letters + deep PEEL paragraphs" },
+            { "phase": "Weeks 5–6", "title": "Lexis, Grammar & Cue Cards", "detail": "Fix top 6 Thai L1 grammar leaks + 4-box 2-minute Speaking arc" },
+            { "phase": "Weeks 7–8", "title": "Timed Mocks & Pronunciation", "detail": "Full timed drills + final consonants, word stress & chunking" }
+          ]
+        }
+      ]
+    },
+    { "videoKey": "ielts-video-listening-mechanics-th", "episodeId": "ielts-listening-mechanics", "epNumber": "EP 01", "lang": "th", "audioKey": "ielts-listening-mechanics", "audioStatus": "pending_real_audio", "transcriptAlignment": "pending_real_audio", "renderMode": "queued_for_audio" },
+    { "videoKey": "ielts-video-listening-mechanics-en", "episodeId": "ielts-listening-mechanics", "epNumber": "EP 01", "lang": "en", "audioKey": "ielts-listening-mechanics-en", "audioStatus": "pending_real_audio", "transcriptAlignment": "pending_real_audio", "renderMode": "queued_for_audio" },
+    { "videoKey": "ielts-video-listening-academic-th", "episodeId": "ielts-listening-academic", "epNumber": "EP 02", "lang": "th", "audioKey": "ielts-listening-academic", "audioStatus": "pending_real_audio", "transcriptAlignment": "pending_real_audio", "renderMode": "queued_for_audio" },
+    { "videoKey": "ielts-video-listening-academic-en", "episodeId": "ielts-listening-academic", "epNumber": "EP 02", "lang": "en", "audioKey": "ielts-listening-academic-en", "audioStatus": "pending_real_audio", "transcriptAlignment": "pending_real_audio", "renderMode": "queued_for_audio" },
+    { "videoKey": "ielts-video-reading-tfng-ynng-th", "episodeId": "ielts-reading-tfng-ynng", "epNumber": "EP 03", "lang": "th", "audioKey": "ielts-reading-tfng-ynng", "audioStatus": "pending_real_audio", "transcriptAlignment": "pending_real_audio", "renderMode": "queued_for_audio" },
+    { "videoKey": "ielts-video-reading-tfng-ynng-en", "episodeId": "ielts-reading-tfng-ynng", "epNumber": "EP 03", "lang": "en", "audioKey": "ielts-reading-tfng-ynng-en", "audioStatus": "pending_real_audio", "transcriptAlignment": "pending_real_audio", "renderMode": "queued_for_audio" },
+    { "videoKey": "ielts-video-reading-matching-speed-th", "episodeId": "ielts-reading-matching-speed", "epNumber": "EP 04", "lang": "th", "audioKey": "ielts-reading-matching-speed", "audioStatus": "pending_real_audio", "transcriptAlignment": "pending_real_audio", "renderMode": "queued_for_audio" },
+    { "videoKey": "ielts-video-reading-matching-speed-en", "episodeId": "ielts-reading-matching-speed", "epNumber": "EP 04", "lang": "en", "audioKey": "ielts-reading-matching-speed-en", "audioStatus": "pending_real_audio", "transcriptAlignment": "pending_real_audio", "renderMode": "queued_for_audio" },
+    { "videoKey": "ielts-video-writing-t1-academic-th", "episodeId": "ielts-writing-t1-academic", "epNumber": "EP 05", "lang": "th", "audioKey": "ielts-writing-t1-academic", "audioStatus": "pending_real_audio", "transcriptAlignment": "pending_real_audio", "renderMode": "queued_for_audio" },
+    { "videoKey": "ielts-video-writing-t1-academic-en", "episodeId": "ielts-writing-t1-academic", "epNumber": "EP 05", "lang": "en", "audioKey": "ielts-writing-t1-academic-en", "audioStatus": "pending_real_audio", "transcriptAlignment": "pending_real_audio", "renderMode": "queued_for_audio" },
+    { "videoKey": "ielts-video-writing-t1-gt-th", "episodeId": "ielts-writing-t1-gt", "epNumber": "EP 06", "lang": "th", "audioKey": "ielts-writing-t1-gt", "audioStatus": "pending_real_audio", "transcriptAlignment": "pending_real_audio", "renderMode": "queued_for_audio" },
+    { "videoKey": "ielts-video-writing-t1-gt-en", "episodeId": "ielts-writing-t1-gt", "epNumber": "EP 06", "lang": "en", "audioKey": "ielts-writing-t1-gt-en", "audioStatus": "pending_real_audio", "transcriptAlignment": "pending_real_audio", "renderMode": "queued_for_audio" },
+    { "videoKey": "ielts-video-writing-t2-blueprint-th", "episodeId": "ielts-writing-t2-blueprint", "epNumber": "EP 07", "lang": "th", "audioKey": "ielts-writing-t2-blueprint", "audioStatus": "pending_real_audio", "transcriptAlignment": "pending_real_audio", "renderMode": "queued_for_audio" },
+    { "videoKey": "ielts-video-writing-t2-blueprint-en", "episodeId": "ielts-writing-t2-blueprint", "epNumber": "EP 07", "lang": "en", "audioKey": "ielts-writing-t2-blueprint-en", "audioStatus": "pending_real_audio", "transcriptAlignment": "pending_real_audio", "renderMode": "queued_for_audio" },
+    { "videoKey": "ielts-video-writing-lexis-grammar-th", "episodeId": "ielts-writing-lexis-grammar", "epNumber": "EP 08", "lang": "th", "audioKey": "ielts-writing-lexis-grammar", "audioStatus": "pending_real_audio", "transcriptAlignment": "pending_real_audio", "renderMode": "queued_for_audio" },
+    { "videoKey": "ielts-video-writing-lexis-grammar-en", "episodeId": "ielts-writing-lexis-grammar", "epNumber": "EP 08", "lang": "en", "audioKey": "ielts-writing-lexis-grammar-en", "audioStatus": "pending_real_audio", "transcriptAlignment": "pending_real_audio", "renderMode": "queued_for_audio" },
+    { "videoKey": "ielts-video-speaking-p1-p2-th", "episodeId": "ielts-speaking-p1-p2", "epNumber": "EP 09", "lang": "th", "audioKey": "ielts-speaking-p1-p2", "audioStatus": "pending_real_audio", "transcriptAlignment": "pending_real_audio", "renderMode": "queued_for_audio" },
+    { "videoKey": "ielts-video-speaking-p1-p2-en", "episodeId": "ielts-speaking-p1-p2", "epNumber": "EP 09", "lang": "en", "audioKey": "ielts-speaking-p1-p2-en", "audioStatus": "pending_real_audio", "transcriptAlignment": "pending_real_audio", "renderMode": "queued_for_audio" },
+    { "videoKey": "ielts-video-speaking-p3-pronunciation-th", "episodeId": "ielts-speaking-p3-pronunciation", "epNumber": "EP 10", "lang": "th", "audioKey": "ielts-speaking-p3-pronunciation", "audioStatus": "pending_real_audio", "transcriptAlignment": "pending_real_audio", "renderMode": "queued_for_audio" },
+    { "videoKey": "ielts-video-speaking-p3-pronunciation-en", "episodeId": "ielts-speaking-p3-pronunciation", "epNumber": "EP 10", "lang": "en", "audioKey": "ielts-speaking-p3-pronunciation-en", "audioStatus": "pending_real_audio", "transcriptAlignment": "pending_real_audio", "renderMode": "queued_for_audio" }
+  ]
+}

@@ -2,7 +2,7 @@
 **Thai Title:** Listening พาร์ท 1–2: เทคนิคเดาคำก่อนฟัง แผนที่ และหนีกับดักเปลี่ยนคำตอบ  |  **Skill:** Listening (Parts 1 & 2, Q1–Q20)  |  **Target Podcast Runtime:** 18–24 minutes
 
 ## 1. Core Overview & Band 8.0+ Mental Model
-Parts 1 and 2 make up **50% of the entire IELTS Listening test (20 out of 40 questions)** and are the easiest half of the exam. To reach Band 8.0 (35–36/40), your non-negotiable goal is **18 to 20 out of 20** on Parts 1 and 2 so you have breathing room for the harder academic Parts 3 and 4.
+Parts 1 and 2 make up **50% of the entire IELTS Listening test (20 out of 40 questions)** and are the easiest half of the exam. To reach Band 8.0 (approximately **35–36/40**; exact cutoffs vary slightly across test versions per `ielts.org`), your non-negotiable goal is **18 to 20 out of 20** on Parts 1 and 2 so you have breathing room for the harder academic Parts 3 and 4.
 
 **แก่นวิธีคิดระดับ Band 8+ (TH):** Listening พาร์ท 1–2 ไม่ได้วัดว่าฟังสำเนียงหรูออกไหม แต่วัดความนิ่งและความรอบคอบ พาร์ทนี้คือ "คลังเก็บแต้มฟรี 19–20 เต็ม 20" ถ้ารู้ทัน 4 กับดักหลัก (เปลี่ยนใจกลางคัน, สะกดชื่อ/ตัวเลข, พหูพจน์ -s, และทิศทางแผนที่) คะแนนรวม Listening จะพุ่งเกิน 7.5–8.0 ทันที
 

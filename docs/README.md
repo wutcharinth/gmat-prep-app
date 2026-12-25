@@ -13,7 +13,7 @@ This `docs/` folder is the single source of truth for **product intent, user pre
 1. **[`PRODUCT_INTENT_AND_ROADMAP.md`](./PRODUCT_INTENT_AND_ROADMAP.md)** — Product vision, Terracotta Elo brand identity, non-negotiable UX/editorial rules, user preferences, and the GMAT → IELTS multi-exam roadmap.
 2. **[`ARCHITECTURE.md`](./ARCHITECTURE.md)** — Current codebase map, Cloudflare Pages Functions, KV/D1/video chunking architecture, deployment workflow, and how to extend cleanly to multiple exams (`gmat` + `ielts`).
 3. **[`course-source-map.md`](./course-source-map.md)** — GMAT curriculum authority crosswalk, copyright/originality guardrails, and lesson QA rules.
-4. **[`IELTS_2026_DEEP_RESEARCH.md`](./IELTS_2026_DEEP_RESEARCH.md)** — Verified 2026 IELTS exam format, computer-only transition, One Skill Retake, Thailand fees/logistics, Academic vs. General Training scoring tables, official Band 6–9 rubrics, and Thai learner pitfalls.
+4. **[`IELTS_2026_DEEP_RESEARCH.md`](./IELTS_2026_DEEP_RESEARCH.md)** — Verified 2026 IELTS exam format (IELTS on Computer & IDP Thailand's Writing on Paper option from 6 Oct 2026), One Skill Retake, Thailand fees/logistics, approximate Academic vs. General Training scoring guides, official Band 6–9 rubrics, and Thai learner pitfalls.
 5. **[`IELTS_PODCAST_AND_APP_EXPANSION.md`](./IELTS_PODCAST_AND_APP_EXPANSION.md)** — 11-episode bilingual Thai & English IELTS Podcast Series plan, NotebookLM CLI (`nlm`) / MCP creation workflow, media key conventions, and phased IELTS app expansion blueprint.
 
 ## Active Priorities (as of Dec 2026)

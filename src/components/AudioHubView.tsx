@@ -76,11 +76,8 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
   const globalPlayer = usePodcastPlayer();
   const videoVersions = usePodcastVideoVersions();
 
-  const [activeExam, setActiveExam] = useState<PodcastExam>(() => {
-    if (isIeltsEpisodeId(normalizedInitialId) || initialExam === 'ielts') return 'ielts';
-    if (globalPlayer.currentEpisode?.exam === 'ielts') return 'ielts';
-    return 'gmat';
-  });
+  const activeExam: PodcastExam =
+    initialExam ?? (isIeltsEpisodeId(normalizedInitialId) ? 'ielts' : 'gmat');
 
   const [podcastLang, setPodcastLang] = useState<'th' | 'en'>(() => {
     if (initialPodcastId) return initialIsEn ? 'en' : 'th';
@@ -273,60 +270,6 @@ export const AudioHubView: React.FC<AudioHubViewProps> = ({
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
-      <div
-        style={{
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'space-between',
-          flexWrap: 'wrap',
-          gap: 10
-        }}
-      >
-        <div className="seg-tabs" role="tablist" aria-label={isThai ? 'เลือกสนามสอบ' : 'Select exam'}>
-          <button
-            type="button"
-            role="tab"
-            aria-selected={activeExam === 'gmat'}
-            className={`seg-tab ${activeExam === 'gmat' ? 'active' : ''}`}
-            onClick={() => {
-              setActiveExam('gmat');
-              try {
-                window.history.replaceState(null, '', '/');
-              } catch {
-                // ignore
-              }
-            }}
-          >
-            GMAT Focus
-          </button>
-          <button
-            type="button"
-            role="tab"
-            aria-selected={activeExam === 'ielts'}
-            className={`seg-tab ${activeExam === 'ielts' ? 'active' : ''}`}
-            onClick={() => {
-              setActiveExam('ielts');
-              try {
-                window.history.replaceState(null, '', '/?exam=ielts');
-              } catch {
-                // ignore
-              }
-            }}
-          >
-            IELTS 2026
-          </button>
-        </div>
-        <small style={{ color: 'var(--ink-soft)', fontSize: 12.5 }}>
-          {activeExam === 'ielts'
-            ? isThai
-              ? '11 ตอนหลัก (ไทย + อังกฤษ · 15–25 นาที)'
-              : '11 core episodes (Thai + English · 15–25 min)'
-            : isThai
-              ? 'EP 00 ภาพรวม + 10 บทหลัก (ไทย + อังกฤษ)'
-              : 'EP 00 Overview + 10 core lessons (Thai + English)'}
-        </small>
-      </div>
-
       {activeExam === 'ielts' ? (
         <IeltsAudioHub
           isThai={isThai}

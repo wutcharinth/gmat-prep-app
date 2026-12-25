@@ -2,23 +2,35 @@
 set -euo pipefail
 
 # Bash 3.2+ compatible (macOS default /bin/bash and Linux Bash 4/5+).
-# Turnkey Google NotebookLM Long-Form (15-25+ min) IELTS 2026 Podcast Generator & Auto-Uploader.
-# Publishes strictly under `ielts-*` (TH) and `ielts-*-en` (EN) keys on https://elofocus.com
-# with zero collision with GMAT audio keys.
+# Turnkey Google NotebookLM Long-Form (15-25+ min) IELTS 2026 Podcast Generator & Safe Sync.
+#
+# SAFE BY DEFAULT (Local Review Mode):
+#   By default, this script generates and downloads NotebookLM .m4a tracks ONLY to a local
+#   review directory (`ielts-notebooklm-audio-out/<notebook-id>/`) and records a local
+#   `review-manifest.json` checkpoint. It does NOT POST to production elofocus.com unless
+#   you explicitly pass `--upload-approved` (and `ELOFOCUS_APPROVE_PROD_UPLOAD=1` for prod).
+#   Uploads NEVER overwrite or delete existing remote audio and only ever write `ielts-*` keys.
 #
 # Usage:
-#   bash scripts/sync-ielts-notebooklm.sh --status                # Read live TH & EN status only
-#   bash scripts/sync-ielts-notebooklm.sh both [notebook-id]      # Generate & upload all 22 (11 TH + 11 EN)
-#   bash scripts/sync-ielts-notebooklm.sh th [notebook-id]        # Generate & upload all 11 Thai episodes
-#   bash scripts/sync-ielts-notebooklm.sh en [notebook-id]        # Generate & upload all 11 English episodes
+#   bash scripts/sync-ielts-notebooklm.sh --status
+#       Read-only live status + local review checkpoint status (no NotebookLM or write calls).
+#   bash scripts/sync-ielts-notebooklm.sh [both | th | en] [notebook-id]
+#       Generate & download locally for review ONLY (default --local-only; zero remote POSTs).
+#   bash scripts/sync-ielts-notebooklm.sh --local-only [both | th | en] [notebook-id]
+#       Explicit local-download-only review mode (identical to default).
+#   bash scripts/sync-ielts-notebooklm.sh --upload-approved [both | th | en] [notebook-id]
+#       Upload reviewed local .m4a files (or generate missing ones) to ELOFOCUS_APP_URL.
+#       Refuses production hosts (elofocus.com / gmat-prep-app-6af.pages.dev) unless
+#       ELOFOCUS_APPROVE_PROD_UPLOAD=1 is explicitly set. Never overwrites existing remote keys.
 #
 # Optional env vars:
 #   ELOFOCUS_APP_URL                 (default: https://elofocus.com)
+#   ELOFOCUS_APPROVE_PROD_UPLOAD     (must be "1" to allow --upload-approved to production hosts)
 #   NLM_RATE_LIMIT_WAIT_SECONDS      (default: 900)
 #   NLM_RATE_LIMIT_MAX_RETRIES       (default: 4; set 0 to stop on first quota error)
 #   NLM_RATE_LIMIT_MAX_WAIT_SECONDS  (default: 3600)
 
-trap 'echo "IELTS podcast sync interrupted. Run the same command again to resume." >&2; exit 130' INT
+trap 'echo "IELTS podcast sync interrupted. Run the same command again to resume from local checkpoints." >&2; exit 130' INT
 
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 if [ ! -d "$REPO_ROOT/ielts-notebooklm-sources" ]; then
@@ -34,7 +46,7 @@ RATE_LIMIT_MAX_RETRIES="${NLM_RATE_LIMIT_MAX_RETRIES:-4}"
 RATE_LIMIT_MAX_WAIT_SECONDS="${NLM_RATE_LIMIT_MAX_WAIT_SECONDS:-3600}"
 RATE_LIMIT_BLOCKED=0
 
-EPISODES='00-|ielts-master-overview|00-ielts-master-overview.md|IELTS 2026 Master Guide: Computer-Only Format, Academic vs General Training, Band Scoring, One Skill Retake & 8-Week Study Plan
+EPISODES='00-|ielts-master-overview|00-ielts-master-overview.md|IELTS 2026 Master Guide: Computer Delivery & Writing on Paper Option (6 Oct 2026), Academic vs General Training, Band Scoring, One Skill Retake & 8-Week Study Plan
 01-|ielts-listening-mechanics|01-ielts-listening-mechanics.md|IELTS Listening Parts 1 and 2: Distractor Traps, Spelling, Numbers, Maps & Computer-Test Workflow
 02-|ielts-listening-academic|02-ielts-listening-academic.md|IELTS Listening Parts 3 and 4: Academic Discussions, MCQs, Signposting & Lecture Note Completion
 03-|ielts-reading-tfng-ynng|03-ielts-reading-tfng-ynng.md|IELTS Reading True/False/Not Given & Yes/No/Not Given: Eliminating Over-Inference & Paraphrase Recognition
@@ -47,24 +59,67 @@ EPISODES='00-|ielts-master-overview|00-ielts-master-overview.md|IELTS 2026 Maste
 10-|ielts-speaking-p3-pronunciation|10-ielts-speaking-p3-pronunciation.md|IELTS Speaking Part 3 and Pronunciation: Abstract Arguments, Word/Sentence Stress, Intonation & Thai L1 Fixes'
 
 usage() {
-  echo "Usage: $0 [--status | both [notebook-id] | th [notebook-id] | en [notebook-id]]" >&2
+  echo "Usage: $0 [--status | [--local-only | --upload-approved] [--overview-only] [--target-url URL] [both|th|en] [notebook-id]]" >&2
   exit 2
 }
 
-MODE="${1:-both}"
-CLI_NB_ID="${2:-}"
+DELIVERY_MODE="local"
+OVERVIEW_ONLY=0
+MODE=""
+CLI_NB_ID=""
+
+while [ $# -gt 0 ]; do
+  case "$1" in
+    --status)
+      if [ -n "$MODE" ] || [ -n "$CLI_NB_ID" ]; then usage; fi
+      MODE="--status"
+      shift
+      ;;
+    --local-only)
+      DELIVERY_MODE="local"
+      shift
+      ;;
+    --upload-approved)
+      DELIVERY_MODE="upload"
+      shift
+      ;;
+    --overview-only)
+      OVERVIEW_ONLY=1
+      shift
+      ;;
+    --target-url)
+      [ $# -ge 2 ] || usage
+      APP_URL="$2"
+      shift 2
+      ;;
+    both|th|en)
+      if [ -n "$MODE" ]; then usage; fi
+      MODE="$1"
+      shift
+      ;;
+    -*)
+      usage
+      ;;
+    *)
+      if [ -z "$MODE" ] || [ "$MODE" = "--status" ] || [ -n "$CLI_NB_ID" ]; then usage; fi
+      CLI_NB_ID="$1"
+      shift
+      ;;
+  esac
+done
+
+if [ -z "$MODE" ]; then
+  MODE="both"
+fi
 
 if [ "$MODE" = "--status" ]; then
-  [ $# -le 1 ] || usage
-elif [ "$MODE" = "both" ] || [ "$MODE" = "th" ] || [ "$MODE" = "en" ]; then
-  [ $# -le 2 ] || usage
+  [ -z "$CLI_NB_ID" ] || usage
+else
   if [ -n "$CLI_NB_ID" ]; then
     if [[ ! "$CLI_NB_ID" =~ ^[a-zA-Z0-9_-]+$ || "$CLI_NB_ID" == -* ]]; then
       usage
     fi
   fi
-else
-  usage
 fi
 
 for value in "$RATE_LIMIT_WAIT_SECONDS" "$RATE_LIMIT_MAX_RETRIES" "$RATE_LIMIT_MAX_WAIT_SECONDS"; do
@@ -73,6 +128,27 @@ for value in "$RATE_LIMIT_WAIT_SECONDS" "$RATE_LIMIT_MAX_RETRIES" "$RATE_LIMIT_M
     exit 2
   fi
 done
+
+is_production_url() {
+  local raw="$1"
+  local host
+  host="$(printf '%s' "$raw" | sed -E 's#^[a-zA-Z]+://##; s#/.*$##; s#:[0-9]+$##' | tr '[:upper:]' '[:lower:]')"
+  case "$host" in
+    elofocus.com|*.elofocus.com|gmat-prep-app-6af.pages.dev|*.gmat-prep-app-6af.pages.dev)
+      return 0 ;;
+    *)
+      return 1 ;;
+  esac
+}
+
+if [ "$MODE" != "--status" ] && [ "$DELIVERY_MODE" = "upload" ]; then
+  if is_production_url "$APP_URL" && [ "${ELOFOCUS_APPROVE_PROD_UPLOAD:-0}" != "1" ]; then
+    echo "BLOCKED: Refusing to upload review audio to production ($APP_URL) without explicit approval." >&2
+    echo "Run in default --local-only review mode first, or point --target-url to an isolated staging origin." >&2
+    echo "Once reviewed and approved, export ELOFOCUS_APPROVE_PROD_UPLOAD=1 and re-run with --upload-approved." >&2
+    exit 2
+  fi
+fi
 
 # A failed list request must never be interpreted as an empty account.
 list_uploads() {
@@ -118,13 +194,49 @@ else:
                 print("  - {}: {:.1f} MB".format(k, mb))' "$EPISODES" "$action" "$lang_filter"
 }
 
-echo "EloFocus IELTS 2026 Podcast Sync • mode=$MODE • $APP_URL"
+report_local_review() {
+  local nb_file="$OUT_ROOT/.notebook_id"
+  if [ ! -s "$nb_file" ]; then
+    echo "Local review cache: none yet ($OUT_ROOT)"
+    return 0
+  fi
+  local nb_id manifest
+  nb_id="$(tr -d ' \t\r\n' < "$nb_file")"
+  manifest="$OUT_ROOT/$nb_id/review-manifest.json"
+  if [ ! -s "$manifest" ]; then
+    echo "Local review cache ($nb_id): 0 completed tracks"
+    return 0
+  fi
+  python3 - "$manifest" << 'PY'
+import json, os, sys
+p = sys.argv[1]
+data = json.load(open(p, encoding="utf-8"))
+tracks = data.get("tracks") or {}
+ready = [k for k, v in tracks.items() if os.path.isfile(v.get("filePath") or "")]
+print(f"Local review cache ({data.get('notebookId', '?')}): {len(ready)}/22 tracks downloaded for review in {os.path.dirname(p)}")
+for k in sorted(ready):
+    t = tracks[k]
+    mb = (t.get("sizeBytes") or 0) / 1048576
+    dur = t.get("durationSec") or 0
+    print(f"  - [local] {k}: {mb:.1f} MB ({dur}s)")
+PY
+}
+
+echo "EloFocus IELTS 2026 Podcast Sync • mode=$MODE • delivery=$DELIVERY_MODE • $APP_URL"
 if [ "$MODE" = "--status" ]; then
   list_uploads report both
+  report_local_review
   exit 0
 fi
 
-EXISTING_KEYS="$(list_uploads keys "$MODE")"
+EXISTING_KEYS=""
+if [ "$DELIVERY_MODE" = "upload" ]; then
+  EXISTING_KEYS="$(list_uploads keys "$MODE")"
+else
+  # Read-only check when reachable; never fails local review mode if offline
+  EXISTING_KEYS="$(list_uploads keys "$MODE" 2>/dev/null || true)"
+fi
+
 EPISODE_COUNT="$(wc -l <<< "$EPISODES" | tr -d ' ')"
 if [ "$MODE" = "both" ]; then
   TARGET_COUNT=$((EPISODE_COUNT * 2))
@@ -132,8 +244,8 @@ else
   TARGET_COUNT="$EPISODE_COUNT"
 fi
 LIVE_COUNT="$(grep -c . <<< "$EXISTING_KEYS" || true)"
-if [ "$LIVE_COUNT" -eq "$TARGET_COUNT" ]; then
-  echo "All $TARGET_COUNT IELTS episodes for mode=$MODE are already live."
+if [ "$DELIVERY_MODE" = "upload" ] && [ "$LIVE_COUNT" -eq "$TARGET_COUNT" ]; then
+  echo "All $TARGET_COUNT IELTS episodes for mode=$MODE are already live on $APP_URL (no overwrites performed)."
   list_uploads report "$MODE"
   exit 0
 fi
@@ -194,6 +306,53 @@ fi
 OUT_DIR="$OUT_ROOT/$NB_ID"
 mkdir -p "$OUT_DIR"
 SOURCES_FILE="$OUT_DIR/.sources.json"
+REVIEW_MANIFEST="$OUT_DIR/review-manifest.json"
+if [ ! -s "$REVIEW_MANIFEST" ]; then
+  printf '{"schemaVersion":1,"notebookId":"%s","tracks":{}}\n' "$NB_ID" > "$REVIEW_MANIFEST"
+fi
+
+get_local_review_file() {
+  local key="$1"
+  python3 - "$REVIEW_MANIFEST" "$key" << 'PY'
+import json, os, sys
+manifest_path, key = sys.argv[1], sys.argv[2]
+try:
+    data = json.load(open(manifest_path, encoding="utf-8"))
+    rec = (data.get("tracks") or {}).get(key)
+    fp = rec.get("filePath") if isinstance(rec, dict) else ""
+    if fp and os.path.isfile(fp) and os.path.getsize(fp) > 0:
+        print(fp)
+except Exception:
+    pass
+PY
+}
+
+record_local_review_track() {
+  local key="$1" lang="$2" art_id="$3" file_path="$4" sha="$5" dur_sec="$6" size_bytes="$7"
+  python3 - "$REVIEW_MANIFEST" "$NB_ID" "$key" "$lang" "$art_id" "$file_path" "$sha" "$dur_sec" "$size_bytes" << 'PY'
+import json, sys, time
+manifest_path, nb_id, key, lang, art_id, file_path, sha, dur_sec, size_bytes = sys.argv[1:10]
+try:
+    data = json.load(open(manifest_path, encoding="utf-8"))
+except Exception:
+    data = {"schemaVersion": 1, "notebookId": nb_id, "tracks": {}}
+data.setdefault("tracks", {})[key] = {
+    "lessonId": key,
+    "lang": lang,
+    "artifactId": art_id,
+    "filePath": file_path,
+    "sha256": sha,
+    "durationSec": int(dur_sec or 0),
+    "sizeBytes": int(size_bytes or 0),
+    "savedAt": int(time.time()),
+}
+tmp = manifest_path + ".tmp"
+with open(tmp, "w", encoding="utf-8") as f:
+    json.dump(data, f, indent=2)
+import os
+os.replace(tmp, manifest_path)
+PY
+}
 
 echo "=== 3. Syncing 11 IELTS Source Guides into Notebook $NB_ID ==="
 nlm source list "$NB_ID" --json > "$SOURCES_FILE"
@@ -332,6 +491,21 @@ get_audio_duration_sec() {
 upload_episode() {
   local upload_key="$1"
   local file_path="$2"
+
+  # Strict namespace guard: never write outside ielts-* keys
+  case "$upload_key" in
+    ielts-*) ;;
+    *)
+      echo "BLOCKED: Refusing to upload non-IELTS key '$upload_key'." >&2
+      return 1 ;;
+  esac
+
+  # No-overwrite guard: double-check existing remote keys
+  if grep -Fxq "$upload_key" <<< "$EXISTING_KEYS"; then
+    echo "  [SKIP] Remote key $upload_key already exists — refusing to overwrite."
+    return 0
+  fi
+
   local size_bytes
   size_bytes="$(wc -c < "$file_path" | tr -d ' ')"
 
@@ -370,31 +544,48 @@ build_focus_prompt() {
   local lang="$1" try_num="$2" topic_title="$3"
   if [ "$lang" = "th" ]; then
     if [ "$try_num" -eq 1 ]; then
-      printf "สร้างพอดแคสต์ภาษาไทยแบบเจาะลึก 2 พิธีกร ความยาว 18 ถึง 25 นาที (ต้องยาวเกิน 15 นาทีอย่างแน่นอน) สำหรับผู้เรียนไทยที่เตรียมสอบ IELTS 2026 เป้าหมาย Band 7.5-8.5+ โดยโฟกัสเฉพาะหัวข้อ '%s' เท่านั้น เล่าอย่างเป็นธรรมชาติ สนุก ชัดเจน ไม่เร่งรีบ ครอบคลุมครบ 6 ช่วง: (1) ภาพรวมและกรอบวิธีคิดระดับ Band 8+ พร้อมอัปเดตสอบคอมพิวเตอร์ปี 2026; (2) เจาะลึกหลักเกณฑ์การให้คะแนนและโครงสร้างทีละขั้น; (3) เปรียบเทียบตัวอย่าง Band 6.0 กับ Band 8.5 แบบลงรายละเอียดทุกประโยคและคำศัพท์สำคัญ; (4) เจาะกับดักและจุดอ่อนเฉพาะของคนไทย (Thai L1 pitfalls) พร้อมวิธีแก้ที่ใช้ได้จริงทันที; (5) ช่วงฝึกคิดตามแบบ Interactive Audio Drill ตั้งโจทย์ เว้นจังหวะสั้น ๆ แล้วเฉลยเหตุผลชัด ๆ; (6) เช็กลิสต์วันสอบและแผนฝึก 7-14 วัน ห้ามสรุปสั้นหรือข้ามตัวอย่างในเอกสารเด็ดขาด" "$topic_title"
+      printf "สร้างพอดแคสต์ภาษาไทยแบบเจาะลึก 2 พิธีกร ความยาว 18 ถึง 25 นาที (ต้องยาวเกิน 15 นาทีอย่างแน่นอน) สำหรับผู้เรียนไทยที่เตรียมสอบ IELTS 2026 เป้าหมาย Band 7.5-8.5+ โดยโฟกัสเฉพาะหัวข้อ '%s' เท่านั้น ยึดข้อมูลทางการในเอกสาร (รวมถึงตัวเลือก IELTS on computer (Writing on Paper) ของ IDP ไทยตั้งแต่ 6 ต.ค. 2026 และย้ำว่าเกณฑ์แปลงคะแนนดิบเป็น Band เป็นค่าเฉลี่ยโดยประมาณที่อาจต่างกันเล็กน้อยตามชุดข้อสอบ) เล่าอย่างเป็นธรรมชาติ สนุก ชัดเจน ไม่เร่งรีบ ครอบคลุมครบ 6 ช่วง: (1) ภาพรวมและกรอบวิธีคิดระดับ Band 8+ พร้อมอัปเดตรูปแบบสอบปี 2026; (2) เจาะลึกหลักเกณฑ์การให้คะแนนและโครงสร้างทีละขั้น; (3) เปรียบเทียบตัวอย่าง Band 6.0 กับ Band 8.5 แบบลงรายละเอียดทุกประโยคและคำศัพท์สำคัญ; (4) เจาะกับดักและจุดอ่อนเฉพาะของคนไทย (Thai L1 pitfalls) พร้อมวิธีแก้ที่ใช้ได้จริงทันที; (5) ช่วงฝึกคิดตามแบบ Interactive Audio Drill ตั้งโจทย์ เว้นจังหวะสั้น ๆ แล้วเฉลยเหตุผลชัด ๆ; (6) เช็กลิสต์วันสอบและแผนฝึก 7-14 วัน ห้ามสรุปสั้นหรือข้ามตัวอย่างในเอกสารเด็ดขาด" "$topic_title"
     else
       printf "ตอนก่อนหน้าสั้นเกินไป กรุณาสร้างพอดแคสต์ภาษาไทย 2 พิธีกรที่ยาวและละเอียดกว่าเดิมมาก ความยาว 20 ถึง 28 นาที โฟกัสเฉพาะ '%s' อธิบายช้า ๆ ชัด ๆ ไล่ครบทุกกฎ ทุกตัวอย่างเปรียบเทียบ Band 6 กับ Band 8.5 ทุกจุดอ่อนของคนไทย ทุกโจทย์ Interactive Drill และกลยุทธ์บริหารเวลาในห้องสอบแบบไม่ข้ามรายละเอียดแม้แต่ข้อเดียว" "$topic_title"
     fi
   else
     if [ "$try_num" -eq 1 ]; then
-      printf "Create an exhaustive, unhurried 18-to-25 minute (strictly OVER 15 minutes) native English IELTS 2026 Band 8.0+ masterclass podcast exclusively on '%s'. Take your time and unpack EVERY section in depth across 6 chapters: (1) Big-picture Band 8+ mental model and 2026 computer-delivered test workflow; (2) Official scoring criteria, rubrics, and step-by-step mechanics; (3) Detailed Band 6.0 vs. Band 8.5 worked makeovers comparing exact wording, collocations, and structure; (4) High-frequency Thai-speaker L1 pitfalls and precise permanent fixes; (5) Interactive audio drills where you pose a realistic prompt, pause briefly, and unpack the Band 8+ solution; (6) Exam-day pacing checklist and actionable daily practice routine. Do NOT rush or summarize briefly—cover every example and nuance thoroughly." "$topic_title"
+      printf "Create an exhaustive, unhurried 18-to-25 minute (strictly OVER 15 minutes) native English IELTS 2026 Band 8.0+ masterclass podcast exclusively on '%s'. Stay strictly accurate to the source material (including IDP Thailand's IELTS on computer Writing on Paper option from 6 Oct 2026, and clearly noting that raw-to-band conversions are approximate averages that vary slightly across test versions while Academic and General Training Reading differ). Take your time and unpack EVERY section in depth across 6 chapters: (1) Big-picture Band 8+ mental model and 2026 delivery options; (2) Official scoring criteria, rubrics, and step-by-step mechanics; (3) Detailed Band 6.0 vs. Band 8.5 worked makeovers comparing exact wording, collocations, and structure; (4) High-frequency Thai-speaker L1 pitfalls and precise permanent fixes; (5) Interactive audio drills where you pose a realistic prompt, pause briefly, and unpack the Band 8+ solution; (6) Exam-day pacing checklist and actionable daily practice routine. Do NOT rush or summarize briefly—cover every example and nuance thoroughly." "$topic_title"
     else
       printf "Previous episode was too short. Create a MUCH LONGER, deeply detailed 20-to-28 minute native English IELTS 2026 Band 8.0+ seminar strictly on '%s'. Walk slowly through EVERY single rule, rubric distinction, Band 6 vs Band 8.5 worked example, Thai-speaker L1 error fix, interactive audio drill, and exam-day trap in the source material with lively two-host dialogue and concrete spoken examples." "$topic_title"
     fi
   fi
 }
 
-generate_and_upload_episode() {
+generate_and_sync_episode() {
   local lang="$1" prefix="$2" lesson_id="$3" filename="$4" topic_title="$5"
   local upload_key="$lesson_id"
   if [ "$lang" = "en" ]; then
     upload_key="${lesson_id}-en"
   fi
   local checkpoint="$OUT_DIR/$upload_key.pending"
-  local sid try_num focus_prompt art_id attempt st out_file h_new dur_sec
+  local sid try_num focus_prompt art_id attempt st out_file h_new dur_sec size_bytes cached_local
 
   echo "[$prefix][$lang] $topic_title -> $upload_key"
   if grep -Fxq "$upload_key" <<< "$EXISTING_KEYS"; then
-    echo "  [SKIP] Already live."
+    echo "  [SKIP] Already live on $APP_URL (never overwritten)."
+    return 0
+  fi
+
+  # Check local review manifest first so checkpoints are always preserved and reused!
+  cached_local="$(get_local_review_file "$upload_key")"
+  if [ -n "$cached_local" ]; then
+    if [ "$DELIVERY_MODE" = "local" ]; then
+      echo "  [SKIP] Already downloaded for local review: $cached_local"
+      return 0
+    fi
+    echo "  -> Reusing locally reviewed audio: $cached_local"
+    upload_episode "$upload_key" "$cached_local" || return 1
+    h_new="$(file_sha256 "$cached_local")" || return 1
+    if ! grep -Fxq "$h_new" "$SEEN_HASHES_FILE"; then
+      echo "$h_new" >> "$SEEN_HASHES_FILE" || return 1
+    fi
+    echo "  -> Upload confirmed for $upload_key"
     return 0
   fi
 
@@ -460,7 +651,17 @@ generate_and_upload_episode() {
       continue
     fi
 
+    size_bytes="$(wc -c < "$out_file" | tr -d ' ')"
+
+    if [ "$DELIVERY_MODE" = "local" ]; then
+      record_local_review_track "$upload_key" "$lang" "$art_id" "$out_file" "$h_new" "$dur_sec" "$size_bytes" || return 1
+      rm -f "$checkpoint" || return 1
+      echo "  -> Saved locally for review (no remote upload): $out_file"
+      return 0
+    fi
+
     upload_episode "$upload_key" "$out_file" || return 1
+    record_local_review_track "$upload_key" "$lang" "$art_id" "$out_file" "$h_new" "$dur_sec" "$size_bytes" || return 1
     echo "$h_new" >> "$SEEN_HASHES_FILE" || return 1
     rm -f "$checkpoint" || return 1
     echo "  -> Upload confirmed for $upload_key"
@@ -468,11 +669,14 @@ generate_and_upload_episode() {
   done
 }
 
-echo "=== 4. Generating & Uploading IELTS Episodes (mode=$MODE) ==="
+echo "=== 4. Running IELTS Episodes (mode=$MODE, delivery=$DELIVERY_MODE, overview_only=$OVERVIEW_ONLY) ==="
 result=0
 while IFS='|' read -r prefix lesson_id filename title; do
+  if [ "$OVERVIEW_ONLY" -eq 1 ] && [ "$prefix" != "00-" ]; then
+    continue
+  fi
   if [ "$MODE" = "both" ] || [ "$MODE" = "th" ]; then
-    if ! generate_and_upload_episode "th" "$prefix" "$lesson_id" "$filename" "$title" </dev/null; then
+    if ! generate_and_sync_episode "th" "$prefix" "$lesson_id" "$filename" "$title" </dev/null; then
       result=1
       if [ "$RATE_LIMIT_BLOCKED" -eq 1 ]; then
         result=75
@@ -482,7 +686,7 @@ while IFS='|' read -r prefix lesson_id filename title; do
     fi
   fi
   if [ "$MODE" = "both" ] || [ "$MODE" = "en" ]; then
-    if ! generate_and_upload_episode "en" "$prefix" "$lesson_id" "$filename" "$title" </dev/null; then
+    if ! generate_and_sync_episode "en" "$prefix" "$lesson_id" "$filename" "$title" </dev/null; then
       result=1
       if [ "$RATE_LIMIT_BLOCKED" -eq 1 ]; then
         result=75
@@ -493,6 +697,11 @@ while IFS='|' read -r prefix lesson_id filename title; do
   fi
 done <<< "$EPISODES"
 
-echo "=== Checking live IELTS episodes on $APP_URL ==="
-list_uploads report "$MODE"
+if [ "$DELIVERY_MODE" = "local" ]; then
+  echo "=== Local review summary (zero production writes) ==="
+  report_local_review
+else
+  echo "=== Checking remote IELTS episodes on $APP_URL ==="
+  list_uploads report "$MODE"
+fi
 exit "$result"

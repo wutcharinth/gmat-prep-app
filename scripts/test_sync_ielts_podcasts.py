@@ -47,8 +47,12 @@ class IeltsPodcastSyncTest(unittest.TestCase):
 url="${!#}"
 case "$url" in
   *list=1) echo "$LISTING" ;;
-  *lessonId=ielts-master-overview) echo "$UPLOAD_TH" ;;
-  *lessonId=ielts-master-overview-en) echo "$UPLOAD_EN" ;;
+  *lessonId=ielts-master-overview)
+    echo "$url" >> upload_posts
+    echo "$UPLOAD_TH" ;;
+  *lessonId=ielts-master-overview-en)
+    echo "$url" >> upload_posts
+    echo "$UPLOAD_EN" ;;
   *) exit 1 ;;
 esac
 """)
@@ -135,7 +139,7 @@ fi
         env = dict(
             os.environ,
             PATH=str(self.root) + os.pathsep + os.environ["PATH"],
-            ELOFOCUS_APP_URL="https://example.invalid",
+            ELOFOCUS_APP_URL="https://staging.example.invalid",
             LISTING=json.dumps({"items": self.items}),
             UPLOAD_TH='{"ok":true,"lessonId":"ielts-master-overview"}',
             UPLOAD_EN='{"ok":true,"lessonId":"ielts-master-overview-en"}',
@@ -164,35 +168,65 @@ fi
         self.assertIn("ielts-listening-mechanics: 2.0 MB", result.stdout)
         self.assertIn("ielts-listening-mechanics-en: 1.5 MB", result.stdout)
         self.assertFalse((self.root / "calls").exists())
+        self.assertFalse((self.root / "upload_posts").exists())
 
-    def test_bad_listing_aborts_before_nlm(self):
-        result = self.sync("both", LISTING='{"error":"offline"}')
-        self.assertNotEqual(result.returncode, 0)
-        self.assertFalse((self.root / "calls").exists())
-
-    def test_both_mode_creates_notebook_uploads_sources_and_syncs_th_and_en(self):
+    def test_default_mode_is_local_review_only_with_zero_remote_posts(self):
         result = self.sync("both")
         self.assertEqual(result.returncode, 0, result.stderr)
-        self.assertIn("Created Notebook ID: ielts-nb-12345", result.stdout)
-        self.assertIn("Upload confirmed for ielts-master-overview", result.stdout)
-        self.assertIn("Upload confirmed for ielts-master-overview-en", result.stdout)
+        self.assertIn("delivery=local", result.stdout)
+        self.assertIn("Saved locally for review (no remote upload)", result.stdout)
+        self.assertFalse((self.root / "upload_posts").exists(), "Local review mode must never POST audio remotely")
 
-        saved_nb = (self.root / "ielts-notebooklm-audio-out" / ".notebook_id").read_text().strip()
-        self.assertEqual(saved_nb, "ielts-nb-12345")
+        manifest_path = self.root / "ielts-notebooklm-audio-out" / "ielts-nb-12345" / "review-manifest.json"
+        self.assertTrue(manifest_path.is_file())
+        manifest = json.loads(manifest_path.read_text(encoding="utf8"))
+        self.assertIn("ielts-master-overview", manifest["tracks"])
+        self.assertIn("ielts-master-overview-en", manifest["tracks"])
 
-        added = (self.root / "added_sources.txt").read_text().splitlines()
-        self.assertEqual(len(added), 11)
+        # Re-running local-only preserves checkpoints and skips already downloaded tracks without regenerating
+        second = self.sync("both")
+        self.assertEqual(second.returncode, 0, second.stderr)
+        self.assertIn("Already downloaded for local review", second.stdout)
+        self.assertEqual((self.root / "calls").read_text().count("audio create"), 2)
 
-        calls = (self.root / "calls").read_text()
-        self.assertIn("--language th", calls)
-        self.assertIn("--language en", calls)
-        self.assertEqual(calls.count("audio create"), 2)
+    def test_upload_approved_blocks_production_and_preview_hosts_without_explicit_approval_env(self):
+        for blocked_url in (
+            "https://elofocus.com",
+            "https://ELOFOCUS.COM:443",
+            "https://gmat-prep-app-6af.pages.dev",
+            "https://abc123.gmat-prep-app-6af.pages.dev",
+        ):
+            result = self.sync("--upload-approved", "both", ELOFOCUS_APP_URL=blocked_url)
+            self.assertEqual(result.returncode, 2, f"Expected block for {blocked_url}")
+            self.assertIn("BLOCKED: Refusing to upload review audio to production", result.stderr)
+        self.assertFalse((self.root / "calls").exists())
+        self.assertFalse((self.root / "upload_posts").exists())
+
+    def test_upload_approved_reuses_locally_reviewed_audio_and_never_overwrites_existing(self):
+        local_run = self.sync("both")
+        self.assertEqual(local_run.returncode, 0, local_run.stderr)
+        self.assertFalse((self.root / "upload_posts").exists())
+
+        upload_run = self.sync("--upload-approved", "both")
+        self.assertEqual(upload_run.returncode, 0, upload_run.stderr)
+        self.assertIn("Reusing locally reviewed audio", upload_run.stdout)
+        self.assertIn("Upload confirmed for ielts-master-overview", upload_run.stdout)
+        self.assertIn("Upload confirmed for ielts-master-overview-en", upload_run.stdout)
+        posts = (self.root / "upload_posts").read_text().splitlines()
+        self.assertEqual(len(posts), 2, "Only missing EP 00 TH + EN should upload; existing 20 live lessons untouched")
+        # Must NOT have regenerated audio a second time
+        self.assertEqual((self.root / "calls").read_text().count("audio create"), 2)
+
+    def test_bad_listing_aborts_before_nlm_in_upload_mode(self):
+        result = self.sync("--upload-approved", "both", LISTING='{"error":"offline"}')
+        self.assertNotEqual(result.returncode, 0)
+        self.assertFalse((self.root / "calls").exists())
 
     def test_short_episode_triggers_single_longer_retry(self):
         result = self.sync("en", SHORT_FIRST="yes")
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertIn("(<15 min). Requesting a deeper 20+ min cut once.", result.stdout)
-        self.assertIn("Upload confirmed for ielts-master-overview-en", result.stdout)
+        self.assertIn("Saved locally for review (no remote upload)", result.stdout)
         calls = (self.root / "calls").read_text()
         self.assertEqual(calls.count("audio create"), 2)
         self.assertNotIn("--language th", calls)
@@ -205,11 +239,11 @@ fi
         self.assertEqual((self.root / "calls").read_text().count("audio create"), 5)
 
     def test_resume_after_failed_upload_reuses_notebook_and_artifact(self):
-        first = self.sync("th", UPLOAD_TH='{"ok":false}')
+        first = self.sync("--upload-approved", "th", UPLOAD_TH='{"ok":false}')
         self.assertNotEqual(first.returncode, 0)
         self.assertNotIn("Upload confirmed", first.stdout)
 
-        second = self.sync("th")
+        second = self.sync("--upload-approved", "th")
         self.assertEqual(second.returncode, 0, second.stderr)
         self.assertIn("Reusing saved IELTS Notebook ID: ielts-nb-12345", second.stdout)
         self.assertIn("Upload confirmed for ielts-master-overview", second.stdout)
@@ -217,6 +251,14 @@ fi
         self.assertEqual(calls.count("notebook create"), 1)
         self.assertEqual(calls.count("audio create"), 1)
         self.assertEqual(calls.count("download audio"), 1)
+
+    def test_overview_only_then_full_queue_reuses_overview_without_duplicates(self):
+        first = self.sync("--overview-only", "both", LISTING='{"items":[]}')
+        self.assertEqual(first.returncode, 0, first.stderr)
+        self.assertIn("ielts-master-overview", first.stdout)
+        self.assertNotIn("[01-]", first.stdout)
+        self.assertEqual((self.root / "calls").read_text().count("audio create"), 2)
+        self.assertFalse((self.root / "upload_posts").exists())
 
 
 if __name__ == "__main__":

@@ -22,6 +22,7 @@ import { usePodcastPlayer } from '../context/PodcastPlayerContext';
 import { buildPodcastShareUrl, shareOrCopyPodcastUrl } from '../utils/sharePodcast';
 import { podcastDownloadName, podcastDurationLabel } from '../utils/podcastDisplay';
 import { PLAYBACK_SPEEDS, type PlaybackSpeed } from '../utils/voice';
+import { IeltsVideoPreviewButton } from './IeltsVideoPreviewModal';
 
 interface IeltsAudioHubProps {
   isThai: boolean;
@@ -164,7 +165,7 @@ export const IeltsAudioHub: React.FC<IeltsAudioHubProps> = ({
       />
 
       <section className="podcast-controls">
-        <img src="/podcast-cover-192.png" alt="" />
+        <img src="/elofocus-owl-192.png" alt="EloFocus IELTS" />
         <div>
           <strong>{isThai ? 'IELTS 2026 พอดแคสต์สองพิธีกร' : 'IELTS 2026 two-host series'}</strong>
           <small>
@@ -374,10 +375,13 @@ export const IeltsAudioHub: React.FC<IeltsAudioHubProps> = ({
           ) : (
             <small style={{ color: 'var(--ink-soft)' }}>
               {isThai
-                ? 'พร้อมเล่นทันทีที่อัปโหลดไฟล์เสียง (15–25 นาที) เข้าระบบผ่านสคริปต์ NotebookLM'
-                : 'Ready to play as soon as the 15–25 min NotebookLM episode uploads.'}
+                ? 'กำลังเตรียมพอดแคสต์ตอนนี้ เมื่อพร้อมแล้วจะเปิดให้ฟังทันที'
+                : 'This episode is being prepared and will be available to play when ready.'}
             </small>
           )}
+          {['elofocus.com', 'www.elofocus.com'].includes(window.location.hostname) ? (
+            <small style={{ color: 'var(--ink-soft)' }}>{isThai ? 'วิดีโอประกอบกำลังจัดทำ' : 'Companion video coming soon'}</small>
+          ) : <IeltsVideoPreviewButton episodeId={overview.id} lang={podcastLang} isThai={isThai} />}
         </div>
       </div>
 
