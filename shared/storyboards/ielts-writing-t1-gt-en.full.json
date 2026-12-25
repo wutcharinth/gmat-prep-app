@@ -142,19 +142,19 @@
       "headline": "Total Control Over Tone, Register & Bullet Execution",
       "milestones": [
         {
-          "step": "1",
+          "phase": "1",
           "title": "Tone & Register",
-          "note": "Master Formal, Semi-Formal & Informal"
+          "detail": "Master Formal, Semi-Formal & Informal"
         },
         {
-          "step": "2",
+          "phase": "2",
           "title": "Bullet Precision",
-          "note": "Eliminate plural & tense trapdoors"
+          "detail": "Eliminate plural & tense trapdoors"
         },
         {
-          "step": "3",
+          "phase": "3",
           "title": "End Anxiety",
-          "note": "Dismantle fear of a \"subjective grader\""
+          "detail": "Dismantle fear of a \"subjective grader\""
         }
       ],
       "revealCuePatterns": [
@@ -647,19 +647,19 @@
       "headline": "Sentence 1 Purpose · Mapped Paragraphs · 100% Consistent Tone",
       "milestones": [
         {
-          "step": "L1",
+          "phase": "L1",
           "title": "Sentence 1 Purpose",
-          "note": "Crystal-clear reason for writing immediately"
+          "detail": "Crystal-clear reason for writing immediately"
         },
         {
-          "step": "L2",
+          "phase": "L2",
           "title": "1 ¶ per Bullet",
-          "note": "Visual letter maps directly onto 3 bullets"
+          "detail": "Visual letter maps directly onto 3 bullets"
         },
         {
-          "step": "L3",
+          "phase": "L3",
           "title": "100% Tone Lock",
-          "note": "Zero character drift greeting → sign-off"
+          "detail": "Zero character drift greeting → sign-off"
         }
       ],
       "revealCuePatterns": [
@@ -1147,19 +1147,19 @@
       "headline": "Rule 1: \"Dear Sir or Madam,\" Always Pairs With \"Yours faithfully,\"",
       "milestones": [
         {
-          "step": "Open",
+          "phase": "Open",
           "title": "Dear Sir or Madam,",
-          "note": "Unknown name — faceless entity"
+          "detail": "Unknown name — faceless entity"
         },
         {
-          "step": "Close",
+          "phase": "Close",
           "title": "Yours faithfully,",
-          "note": "Strict British formal pairing"
+          "detail": "Strict British formal pairing"
         },
         {
-          "step": "Sign",
+          "phase": "Sign",
           "title": "Full Name",
-          "note": "First + Last name underneath"
+          "detail": "First + Last name underneath"
         }
       ],
       "revealCuePatterns": [
@@ -1343,19 +1343,19 @@
       "headline": "Prompt: You Accidentally Damaged a Friend’s Borrowed Camera Lens",
       "milestones": [
         {
-          "step": "B1",
+          "phase": "B1",
           "title": "Explain Damage",
-          "note": "Explain how the lens damage happened"
+          "detail": "Explain how the lens damage happened"
         },
         {
-          "step": "B2",
+          "phase": "B2",
           "title": "Apologize & Fix",
-          "note": "Apologize + say what you HAVE DONE"
+          "detail": "Apologize + say what you HAVE DONE"
         },
         {
-          "step": "B3",
+          "phase": "B3",
           "title": "Suggest Meeting",
-          "note": "Suggest when you can meet to return it"
+          "detail": "Suggest when you can meet to return it"
         }
       ],
       "revealOffsetsSec": [
@@ -1999,19 +1999,19 @@
       "headline": "Before Drafting, Circle Every Plural Noun in the 3 Bullets",
       "milestones": [
         {
-          "step": "1",
+          "phase": "1",
           "title": "Scan Prompt",
-          "note": "Hunt reasons · ways · suggestions · problems"
+          "detail": "Hunt reasons · ways · suggestions · problems"
         },
         {
-          "step": "2",
+          "phase": "2",
           "title": "Circle Every \"S\"",
-          "note": "Mark plurals aggressively in planning"
+          "detail": "Mark plurals aggressively in planning"
         },
         {
-          "step": "3",
+          "phase": "3",
           "title": "Invent 2+ Items",
-          "note": "Lock in >= 2 distinct ideas before writing"
+          "detail": "Lock in >= 2 distinct ideas before writing"
         }
       ],
       "revealOffsetsSec": [
@@ -2559,19 +2559,19 @@
       "headline": "Minutes 0–3 (The Setup): Pen Down, Hands Off Keyboard",
       "milestones": [
         {
-          "step": "Sys",
+          "phase": "Sys",
           "title": "Pacing Checklist",
-          "note": "Minute-by-minute exam-day lifesaver"
+          "detail": "Minute-by-minute exam-day lifesaver"
         },
         {
-          "step": "0–3m",
+          "phase": "0–3m",
           "title": "The Setup",
-          "note": "Physically write almost nothing upfront"
+          "detail": "Physically write almost nothing upfront"
         },
         {
-          "step": "Rule",
+          "phase": "Rule",
           "title": "Hands Off",
-          "note": "Pen down / hands off keyboard while planning"
+          "detail": "Pen down / hands off keyboard while planning"
         }
       ],
       "revealCuePatterns": [
@@ -2669,19 +2669,19 @@
       "headline": "Steps 1–3: Lock Register, Circle Every Plural \"S\" & Map Verb Tenses",
       "milestones": [
         {
-          "step": "1",
+          "phase": "1",
           "title": "Lock Register",
-          "note": "Formal · Semi-Formal · or Informal"
+          "detail": "Formal · Semi-Formal · or Informal"
         },
         {
-          "step": "2",
+          "phase": "2",
           "title": "Circle Every \"S\"",
-          "note": "Hunt plural nouns in all 3 bullets"
+          "detail": "Hunt plural nouns in all 3 bullets"
         },
         {
-          "step": "3",
+          "phase": "3",
           "title": "Prompt Verbs",
-          "note": "Lock exact required verb tenses"
+          "detail": "Lock exact required verb tenses"
         }
       ],
       "revealOffsetsSec": [
@@ -2736,19 +2736,19 @@
       "headline": "14 Minutes of Smooth Uninterrupted Writing — Zero Stopping to Think",
       "milestones": [
         {
-          "step": "Open",
+          "phase": "Open",
           "title": "Greeting + S1",
-          "note": "Exact greeting + crystal-clear purpose"
+          "detail": "Exact greeting + crystal-clear purpose"
         },
         {
-          "step": "Body",
+          "phase": "Body",
           "title": "3 Distinct ¶s",
-          "note": "Deploy your pre-invented details smoothly"
+          "detail": "Deploy your pre-invented details smoothly"
         },
         {
-          "step": "Close",
+          "phase": "Close",
           "title": "Rigid Sign-Off",
-          "note": "Matching closing line + paired sign-off"
+          "detail": "Matching closing line + paired sign-off"
         }
       ],
       "revealOffsetsSec": [
@@ -2838,19 +2838,19 @@
       "headline": "Verify Plural Counts, Articles, Agreement & Tenses → 3 · 14 · 3",
       "milestones": [
         {
-          "step": "1",
+          "phase": "1",
           "title": "Plural Audit",
-          "note": "Confirm 2+ distinct items on every \"S\""
+          "detail": "Confirm 2+ distinct items on every \"S\""
         },
         {
-          "step": "2",
+          "phase": "2",
           "title": "Mechanics Scan",
-          "note": "Check a/an/the, S-V agreement & tenses"
+          "detail": "Check a/an/the, S-V agreement & tenses"
         },
         {
-          "step": "3",
+          "phase": "3",
           "title": "3 · 14 · 3 Lock",
-          "note": "Setup 3m · Execute 14m · Audit 3m"
+          "detail": "Setup 3m · Execute 14m · Audit 3m"
         }
       ],
       "revealCuePatterns": [

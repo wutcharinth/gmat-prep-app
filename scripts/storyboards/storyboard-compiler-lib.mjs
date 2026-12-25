@@ -59,7 +59,16 @@ export function alignSlide(raw, transcript) {
   if (s.kind === 'comparison') lastInputOff = Math.max(...alignArr('revealOffsetsSec', 'revealCuePatterns', s.rows?.length), 0.3);
   if (s.kind === 'hero') lastInputOff = Math.max(...alignArr('revealOffsetsSec', 'revealCuePatterns', s.metrics?.length), 0.3);
   if (s.kind === 'chart') lastInputOff = Math.max(...alignArr('revealOffsetsSec', 'revealCuePatterns', s.series?.length), 0.3);
-  if (s.kind === 'roadmap') lastInputOff = Math.max(...alignArr('revealOffsetsSec', 'revealCuePatterns', s.milestones?.length), 0.3);
+  if (s.kind === 'roadmap') {
+    if (Array.isArray(s.milestones)) {
+      s.milestones = s.milestones.map((m) => ({
+        phase: m.phase ?? m.step ?? '',
+        title: m.title ?? '',
+        detail: m.detail ?? m.note ?? ''
+      }));
+    }
+    lastInputOff = Math.max(...alignArr('revealOffsetsSec', 'revealCuePatterns', s.milestones?.length), 0.3);
+  }
   if (s.kind === 'math_board') lastInputOff = Math.max(...alignArr('itemOffsetsSec', 'itemCuePatterns', s.items?.length), 0.3);
   if (s.kind === 'statement') {
     const lOffs = alignArr('lineOffsetsSec', 'lineCuePatterns', s.lines?.length);

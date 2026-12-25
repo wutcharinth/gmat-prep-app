@@ -601,19 +601,19 @@
       "headline": "One Repeatable Blueprint Works on Charts, Maps & Processes",
       "milestones": [
         {
-          "step": "¶1",
+          "phase": "¶1",
           "title": "Paraphrased Intro",
-          "note": "1–2 clean sentences rewriting prompt"
+          "detail": "1–2 clean sentences rewriting prompt"
         },
         {
-          "step": "¶2",
+          "phase": "¶2",
           "title": "High-Level Overview",
-          "note": "2–3 big trends — zero specific numbers"
+          "detail": "2–3 big trends — zero specific numbers"
         },
         {
-          "step": "¶3–4",
+          "phase": "¶3–4",
           "title": "Body 1 & Body 2",
-          "note": "Same engine for pies, maps & processes"
+          "detail": "Same engine for pies, maps & processes"
         }
       ],
       "revealCuePatterns": [
@@ -1708,19 +1708,19 @@
       "headline": "Ratio Phrasing Completes Static Mastery — Next: Before/After Maps",
       "milestones": [
         {
-          "step": "1",
+          "phase": "1",
           "title": "Ratio Phrasing",
-          "note": "\"Nearly half of all funds were directed toward...\""
+          "detail": "\"Nearly half of all funds were directed toward...\""
         },
         {
-          "step": "2",
+          "phase": "2",
           "title": "Zero Trends",
-          "note": "Proves grammatical control without rise/fall verbs"
+          "detail": "Proves grammatical control without rise/fall verbs"
         },
         {
-          "step": "3",
+          "phase": "3",
           "title": "Family C · Maps",
-          "note": "1990 vs. 2026 campus spatial intelligence"
+          "detail": "1990 vs. 2026 campus spatial intelligence"
         }
       ],
       "revealCuePatterns": [
@@ -1944,19 +1944,19 @@
       "headline": "State Stage Count, Start/End & Linear vs. Cyclical Flow",
       "milestones": [
         {
-          "step": "1",
+          "phase": "1",
           "title": "Total Stages",
-          "note": "Explicitly state how many stages occur"
+          "detail": "Explicitly state how many stages occur"
         },
         {
-          "step": "2",
+          "phase": "2",
           "title": "Start → Output",
-          "note": "Name raw material & finished product"
+          "detail": "Name raw material & finished product"
         },
         {
-          "step": "3",
+          "phase": "3",
           "title": "Flow Shape",
-          "note": "Linear (bricks) vs. Cyclical (water)"
+          "detail": "Linear (bricks) vs. Cyclical (water)"
         }
       ],
       "revealCuePatterns": [
@@ -2054,17 +2054,17 @@
         "9.9 kg",
         "1.2 kg"
       ],
-      "highlightOffsetSec": 15.5,
+      "highlightOffsetSec": 27.4,
       "steps": [
-        "Static 2023 chart covers coffee intake across 5 countries.",
-        "Pause & audit the candidate’s overview sentence closely."
+        "Numbers belong ONLY in Body 1 & Body 2 — never Paragraph 2.",
+        "Paragraph 2 must stay zoomed out with zero specific figures."
       ],
       "stepOffsetsSec": [
-        16.5,
-        22
+        27.5,
+        27.9
       ],
       "answerReveal": "Fatal Error: Specific Numbers Placed Inside the Overview",
-      "answerOffsetSec": 27.6,
+      "answerOffsetSec": 28.3,
       "endSec": 1884,
       "durationSec": 30
     },
@@ -2169,7 +2169,7 @@
       "rows": [
         {
           "label": "$50M → $80M",
-          "left": "\"Revenue rose BY $80M\" (margin was 30!)",
+          "left": "\"Revenue rose BY $80M\" (margin was $30M!)",
           "right": "\"Rose BY $30M\" / \"Rose TO $80M\""
         },
         {
@@ -2229,7 +2229,7 @@
       "id": "ep05-en-s56-drill3-unit-precision",
       "startSec": 2030,
       "kind": "worked_example",
-      "eyebrow": "DRILL 3 · UNIT PRECISION TRAP",
+      "eyebrow": "DRILL 3 · PAUSE & SPOT THE ERROR",
       "headline": "Museum Bar Hits 45 — Audit: \"In 2020 There Were 45 Visitors\"",
       "prompt": "Y-axis reads 10, 20, 30, 40, 50; Museum bar aligns cleanly at 45.",
       "statement": "Candidate writes: \"In 2020, there were 45 visitors to the museum.\" — Spot the error!",
@@ -2328,26 +2328,26 @@
       "id": "ep05-en-s59-drill5-no-because",
       "startSec": 2140,
       "kind": "worked_example",
-      "eyebrow": "DRILL 5 · RESPECTING THE DATA TRAP",
+      "eyebrow": "DRILL 5 · PAUSE & SPOT THE ERROR",
       "headline": "Fast Food Up, Sit-Down Down — Spot the Sneaky Violation",
       "prompt": "Candidate writes: \"More people chose fast food because it is cheaper.\"",
       "statement": "Audit the candidate sentence strictly against the Security Camera Rule.",
       "highlightWords": [
         "because it is cheaper"
       ],
+      "highlightOffsetSec": 16.5,
       "steps": [
         "Graph shows diner attendance ONLY — zero pricing menus shown.",
         "Rewrite: \"Fast food diners rose while sit-down attendance fell.\""
       ],
+      "stepOffsetsSec": [
+        17.5,
+        21.8
+      ],
       "answerReveal": "End the Sentence Cleanly — NEVER Add \"Because\"",
       "answerOffsetSec": 26.5,
       "endSec": 2170,
-      "durationSec": 30,
-      "highlightOffsetSec": 12.05,
-      "stepOffsetsSec": [
-        18.65,
-        25.67
-      ]
+      "durationSec": 30
     },
     {
       "id": "ep05-en-s60a-final-boss-clock",
@@ -2428,19 +2428,19 @@
       "headline": "Execute the 3-14-3 Method Every Single Time (20 Min Total)",
       "milestones": [
         {
-          "step": "3m",
+          "phase": "3m",
           "title": "Analyze & Group",
-          "note": "Hands off pencil — pick 2 trends + Body 1/2"
+          "detail": "Hands off pencil — pick 2 trends + Body 1/2"
         },
         {
-          "step": "14m",
+          "phase": "14m",
           "title": "Draft 4 Paragraphs",
-          "note": "Deploy the blueprint cleanly without stalling"
+          "detail": "Deploy the blueprint cleanly without stalling"
         },
         {
-          "step": "3m",
+          "phase": "3m",
           "title": "Targeted Proofread",
-          "note": "Reserve final 3 min for error hunting"
+          "detail": "Reserve final 3 min for error hunting"
         }
       ],
       "revealCuePatterns": [

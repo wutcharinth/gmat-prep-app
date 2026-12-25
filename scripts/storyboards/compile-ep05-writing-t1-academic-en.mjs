@@ -991,14 +991,14 @@ const RAW_SLIDES = [
     prompt: 'Candidate Overview: "Overall, Finland drank 12 kg per person, Norway drank 9.9 kg, and Thailand drank 1.2 kg."',
     statement: 'Pause: What fatal Task Achievement rule did this overview break?',
     highlightWords: ['12 kg', '9.9 kg', '1.2 kg'],
-    highlightOffsetSec: 15.5,
+    highlightOffsetSec: 27.4,
     steps: [
-      'Static 2023 chart covers coffee intake across 5 countries.',
-      'Pause & audit the candidate’s overview sentence closely.'
+      'Numbers belong ONLY in Body 1 & Body 2 — never Paragraph 2.',
+      'Paragraph 2 must stay zoomed out with zero specific figures.'
     ],
-    stepOffsetsSec: [16.5, 22.0],
+    stepOffsetsSec: [27.5, 27.9],
     answerReveal: 'Fatal Error: Specific Numbers Placed Inside the Overview',
-    answerOffsetSec: 27.6
+    answerOffsetSec: 28.3
   },
   {
     id: 'ep05-en-s52-drill1-fix',
@@ -1060,7 +1060,7 @@ const RAW_SLIDES = [
     leftTitle: 'Fatal Factual Error',
     rightTitle: 'Accurate Reporting',
     rows: [
-      { label: '$50M → $80M', left: '"Revenue rose BY $80M" (margin was 30!)', right: '"Rose BY $30M" / "Rose TO $80M"' },
+      { label: '$50M → $80M', left: '"Revenue rose BY $80M" (margin was $30M!)', right: '"Rose BY $30M" / "Rose TO $80M"' },
       { label: 'Point Value', left: 'Heavy penalty for inaccurate data', right: '"Stood at $50M" (single frozen point)' }
     ],
     revealCuePatterns: ['rose by 80', 'stood at']
@@ -1082,7 +1082,7 @@ const RAW_SLIDES = [
     id: 'ep05-en-s56-drill3-unit-precision',
     startSec: 2030,
     kind: 'worked_example',
-    eyebrow: 'DRILL 3 · UNIT PRECISION TRAP',
+    eyebrow: 'DRILL 3 · PAUSE & SPOT THE ERROR',
     headline: 'Museum Bar Hits 45 — Audit: "In 2020 There Were 45 Visitors"',
     prompt: 'Y-axis reads 10, 20, 30, 40, 50; Museum bar aligns cleanly at 45.',
     statement: 'Candidate writes: "In 2020, there were 45 visitors to the museum." — Spot the error!',
@@ -1144,17 +1144,17 @@ const RAW_SLIDES = [
     id: 'ep05-en-s59-drill5-no-because',
     startSec: 2140,
     kind: 'worked_example',
-    eyebrow: 'DRILL 5 · RESPECTING THE DATA TRAP',
+    eyebrow: 'DRILL 5 · PAUSE & SPOT THE ERROR',
     headline: 'Fast Food Up, Sit-Down Down — Spot the Sneaky Violation',
     prompt: 'Candidate writes: "More people chose fast food because it is cheaper."',
     statement: 'Audit the candidate sentence strictly against the Security Camera Rule.',
     highlightWords: ['because it is cheaper'],
-    highlightCuePattern: 'cheaper',
+    highlightOffsetSec: 16.5,
     steps: [
       'Graph shows diner attendance ONLY — zero pricing menus shown.',
       'Rewrite: "Fast food diners rose while sit-down attendance fell."'
     ],
-    stepCuePatterns: ['pricing menus', 'attendants'],
+    stepOffsetsSec: [17.5, 21.8],
     answerReveal: 'End the Sentence Cleanly — NEVER Add "Because"',
     answerOffsetSec: 26.5
   },
