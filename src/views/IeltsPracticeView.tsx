@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import {
   AlertTriangle,
   BookOpen,
@@ -67,6 +67,8 @@ export const IeltsPracticeView: React.FC<IeltsPracticeViewProps> = ({
   const [listenChecked, setListenChecked] = useState(false);
   const [showListenScript, setShowListenScript] = useState(false);
   const [isSpeakingCue, setIsSpeakingCue] = useState(false);
+  const [listenAudioError, setListenAudioError] = useState(false);
+  const listeningAudioRef = useRef<HTMLAudioElement | null>(null);
   const [listenTimer, setListenTimer] = useState(IELTS_LISTENING_DRILLS[0].timeLimitSec);
   const [listenRunning, setListenRunning] = useState(false);
 
@@ -112,7 +114,23 @@ export const IeltsPracticeView: React.FC<IeltsPracticeViewProps> = ({
   const [showSpeakModel, setShowSpeakModel] = useState(false);
   const [speakSavedMsg, setSpeakSavedMsg] = useState(false);
 
+  const stopListeningAudio = () => {
+    const audio = listeningAudioRef.current;
+    listeningAudioRef.current = null;
+    if (audio) {
+      audio.onended = null;
+      audio.onerror = null;
+      audio.pause();
+      audio.removeAttribute('src');
+      audio.load();
+    }
+    setIsSpeakingCue(false);
+  };
+
   const handleTrackSwitch = (nextTrack: IeltsTrack) => {
+    stopListeningAudio();
+    setListenRunning(false);
+    setListenAudioError(false);
     onTrackChange(nextTrack);
     const nextRead = IELTS_READING_DRILLS.find((d) => d.track === nextTrack) ?? IELTS_READING_DRILLS[0];
     const nextWrite =
@@ -130,13 +148,17 @@ export const IeltsPracticeView: React.FC<IeltsPracticeViewProps> = ({
     setShowWriteModels(false);
   };
 
-  // Stop any Web Speech playback on unmount
-  useEffect(() => {
-    return () => {
-      if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-        window.speechSynthesis.cancel();
-      }
-    };
+  // Release the recording when navigating away or unmounting.
+  useEffect(() => () => {
+    const audio = listeningAudioRef.current;
+    listeningAudioRef.current = null;
+    if (audio) {
+      audio.onended = null;
+      audio.onerror = null;
+      audio.pause();
+      audio.removeAttribute('src');
+      audio.load();
+    }
   }, []);
 
   // Countdown tick
@@ -166,33 +188,40 @@ export const IeltsPracticeView: React.FC<IeltsPracticeViewProps> = ({
     ? (activeListen.acceptedAnswers ?? []).some((a) => a.toLowerCase() === listenInput.trim().toLowerCase())
     : listenChoice === activeListen.correctIndex;
 
-  const playListeningAudioCue = () => {
-    if (typeof window === 'undefined' || !('speechSynthesis' in window)) {
-      setShowListenScript(true);
+  const playListeningAudioCue = async () => {
+    if (listeningAudioRef.current) {
+      stopListeningAudio();
       return;
     }
-    if (isSpeakingCue) {
-      window.speechSynthesis.cancel();
-      setIsSpeakingCue(false);
-      return;
-    }
-    window.speechSynthesis.cancel();
-    const spoken = activeListen.transcriptCues.map((c) => c.line).join(' ');
-    const utt = new SpeechSynthesisUtterance(spoken);
-    utt.lang = 'en-GB';
-    utt.rate = 0.96;
-    utt.onend = () => setIsSpeakingCue(false);
-    utt.onerror = () => setIsSpeakingCue(false);
+    setListenAudioError(false);
+    // Prepared recordings keep speakers, accents, and pacing identical across devices.
+    const audio = new Audio(`/ielts-listening/${activeListen.id}-v1.mp3`);
+    audio.preload = 'auto';
+    listeningAudioRef.current = audio;
     setIsSpeakingCue(true);
-    setListenRunning(true);
-    window.speechSynthesis.speak(utt);
+    const finish = () => {
+      if (listeningAudioRef.current !== audio) return;
+      listeningAudioRef.current = null;
+      setIsSpeakingCue(false);
+    };
+    const fail = () => {
+      if (listeningAudioRef.current !== audio) return;
+      finish();
+      setListenAudioError(true);
+      setListenRunning(false);
+    };
+    audio.onended = finish;
+    audio.onerror = fail;
+    try {
+      await audio.play();
+      if (listeningAudioRef.current === audio) setListenRunning(true);
+    } catch {
+      fail();
+    }
   };
 
   const handleCheckListening = () => {
-    if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-      window.speechSynthesis.cancel();
-      setIsSpeakingCue(false);
-    }
+    stopListeningAudio();
     setListenChecked(true);
     setShowListenScript(true);
     setListenRunning(false);
@@ -272,7 +301,7 @@ export const IeltsPracticeView: React.FC<IeltsPracticeViewProps> = ({
             role="tab"
             aria-selected={skill === tab.id}
             className={`seg-tab ${skill === tab.id ? 'active' : ''}`}
-            onClick={() => setSkill(tab.id)}
+            onClick={() => { if (tab.id !== skill) { stopListeningAudio(); setListenRunning(false); setListenAudioError(false); } setSkill(tab.id); }}
           >
             <tab.icon size={15} style={{ marginRight: 6, verticalAlign: '-2px' }} />
             {tab.label}
@@ -291,10 +320,8 @@ export const IeltsPracticeView: React.FC<IeltsPracticeViewProps> = ({
                   type="button"
                   className={`seg-tab ${listenIdx === idx ? 'active' : ''}`}
                   onClick={() => {
-                    if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-                      window.speechSynthesis.cancel();
-                      setIsSpeakingCue(false);
-                    }
+                    stopListeningAudio();
+                    setListenAudioError(false);
                     setListenIdx(idx);
                     setListenInput('');
                     setListenChoice(null);
@@ -314,7 +341,7 @@ export const IeltsPracticeView: React.FC<IeltsPracticeViewProps> = ({
                 {listenRunning ? <Pause size={14} /> : <Play size={14} />}
                 <span>{listenRunning ? (isThai ? 'หยุดเวลา' : 'Pause') : isThai ? 'เริ่มจับเวลา' : 'Start timer'}</span>
               </button>
-              <button type="button" className="btn btn-ghost btn-sm" aria-label="Reset timer" onClick={() => { setListenRunning(false); setListenTimer(activeListen.timeLimitSec); }}>
+              <button type="button" className="btn btn-ghost btn-sm" aria-label="Reset timer" onClick={() => { stopListeningAudio(); setListenAudioError(false); setListenRunning(false); setListenTimer(activeListen.timeLimitSec); }}>
                 <RotateCcw size={14} />
               </button>
             </div>
@@ -322,7 +349,7 @@ export const IeltsPracticeView: React.FC<IeltsPracticeViewProps> = ({
 
           <div>
             <span className="badge badge-slate">{activeListen.wordLimitNote[langKey]}</span>
-            <h2 style={{ fontSize: 18, fontWeight: 800, marginTop: 6 }}>{activeListen.title[langKey]}</h2>
+            <h2 style={{ fontSize: 18, fontWeight: 800, marginTop: 6 }}>{activeListen.title[langKey]} <small style={{ fontSize: 11, fontWeight: 500, color: 'var(--text-secondary)' }}>· {isThai ? 'เสียงจาก' : 'Audio by'} elevenlabs.io</small></h2>
             {showThHint && (
               <small style={{ display: 'block', marginTop: 4, color: 'var(--teal-ink)', fontWeight: 600 }}>
                 TH hint: {activeListen.title.th}
@@ -364,8 +391,8 @@ export const IeltsPracticeView: React.FC<IeltsPracticeViewProps> = ({
               <Volume2 size={15} />
               <span>
                 {isSpeakingCue
-                  ? isThai ? 'หยุดเสียงโจทย์' : 'Stop audio cue'
-                  : isThai ? 'ฟังเสียงโจทย์ (เล่น 1 รอบเหมือนห้องสอบ)' : 'Play spoken audio cue'}
+                  ? isThai ? 'หยุดเสียงโจทย์' : 'Stop recording'
+                  : isThai ? 'ฟังเสียงโจทย์ (เล่น 1 รอบเหมือนห้องสอบ)' : 'Play listening recording'}
               </span>
             </button>
             <button type="button" className="btn btn-secondary btn-sm" onClick={() => setShowListenScript((v) => !v)}>
@@ -377,6 +404,12 @@ export const IeltsPracticeView: React.FC<IeltsPracticeViewProps> = ({
               </span>
             </button>
           </div>
+
+          {listenAudioError && (
+            <p role="alert" style={{ margin: 0, color: 'var(--text-secondary)' }}>
+              {isThai ? 'ไม่สามารถเล่นเสียงได้ ลองกดฟังอีกครั้งหรือตรวจสอบอินเทอร์เน็ต' : 'The recording could not play. Please check your connection and try again.'}
+            </p>
+          )}
 
           {showListenScript && (
             <div style={{ padding: 14, borderRadius: 12, background: 'var(--surface-2, var(--surface))', border: '1px solid var(--border)', display: 'grid', gap: 8 }}>
