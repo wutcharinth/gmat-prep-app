@@ -43,6 +43,17 @@ export function saveCheckpoint(checkpointPath, data) {
   );
 }
 
+import { expandUserPath, loadAsrTranscriptFile } from './lib/asr-adapter.mjs';
+
+export function hasLiveAudio(audioMeta) {
+  if (!audioMeta || typeof audioMeta !== 'object') return false;
+  return Boolean(
+    audioMeta.sizeBytes > 0 ||
+      audioMeta.bytes > 0 ||
+      (typeof audioMeta.uploadedAt === 'number' && audioMeta.uploadedAt > 0)
+  );
+}
+
 /**
  * Pure planner: classifies every manifest track into:
  * - skip_already_rendered
@@ -71,7 +82,7 @@ export function planVideoQueue(manifest, liveAudioMap, liveTranscriptSet, checkp
       continue;
     }
 
-    if (!audioMeta || !(audioMeta.sizeBytes > 0)) {
+    if (!hasLiveAudio(audioMeta)) {
       plan.push({
         videoKey: track.videoKey,
         episodeId: track.episodeId,
@@ -91,7 +102,7 @@ export function planVideoQueue(manifest, liveAudioMap, liveTranscriptSet, checkp
         lang: track.lang,
         audioKey: track.audioKey,
         action: 'pending_transcript',
-        reason: 'Real audio live; transcribe verbatim timestamps first (never use estimated timestamps)'
+        reason: 'Real audio live; import local Mac ASR JSON or run local ASR first (never use estimated timestamps)'
       });
       continue;
     }
@@ -102,10 +113,38 @@ export function planVideoQueue(manifest, liveAudioMap, liveTranscriptSet, checkp
       lang: track.lang,
       audioKey: track.audioKey,
       action: 'ready_for_audio_sync',
-      reason: 'Real NotebookLM audio + verbatim transcript verified'
+      reason: 'Real NotebookLM audio + verbatim ASR transcript verified'
     });
   }
   return plan;
+}
+
+export function discoverLocalTranscripts(manifest, transcriptDir) {
+  const verified = new Set();
+  if (!transcriptDir) return verified;
+  const resolvedDir = path.resolve(expandUserPath(transcriptDir));
+  if (!fs.existsSync(resolvedDir)) return verified;
+
+  for (const track of manifest.tracks) {
+    const candidates = [
+      path.join(resolvedDir, `${track.episodeId}-${track.lang}.transcript.json`),
+      path.join(resolvedDir, `${track.audioKey}.transcript.json`),
+      path.join(resolvedDir, `${track.episodeId}-${track.lang}.json`)
+    ];
+    for (const candidate of candidates) {
+      if (!fs.existsSync(candidate)) continue;
+      try {
+        const parsed = loadAsrTranscriptFile(candidate);
+        if (parsed.segmentCount > 0) {
+          verified.add(track.audioKey);
+          break;
+        }
+      } catch {
+        // invalid or partial JSON; keep pending_transcript
+      }
+    }
+  }
+  return verified;
 }
 
 export function validateSlideTimingContract(manifest) {
@@ -114,7 +153,7 @@ export function validateSlideTimingContract(manifest) {
   for (const track of manifest.tracks) {
     if (!Array.isArray(track.slides)) continue;
     for (const slide of track.slides) {
-      if (typeof slide.durationSec !== 'number' || slide.durationSec < minSec) {
+      if (typeof slide.durationSec !== 'number' || (slide.durationSec < minSec && !slide.speechWarranted)) {
         errors.push(`${track.videoKey}/${slide.id}: durationSec=${slide.durationSec} < ${minSec}s`);
       }
     }
@@ -163,6 +202,7 @@ async function main() {
   const exam = getArg('--exam', 'ielts');
   const mode = getArg('--mode', 'status');
   const appUrl = getArg('--app-url', process.env.ELOFOCUS_APP_URL || 'https://elofocus.com');
+  const transcriptDir = getArg('--transcript-dir', process.env.ELOFOCUS_TRANSCRIPT_DIR || '');
   const checkpointPath = path.join(REPO_ROOT, 'qa-reports', 'video-checkpoints', `${exam}-checkpoint.json`);
 
   const manifest = loadManifest(exam);
@@ -174,15 +214,16 @@ async function main() {
 
   const checkpoint = loadCheckpoint(checkpointPath);
   let liveAudioMap = Object.create(null);
-  let liveTranscriptSet = new Set();
+  let liveTranscriptSet = discoverLocalTranscripts(manifest, transcriptDir);
   if (mode === 'status' || mode === 'sync-audio') {
     try {
       liveAudioMap = await fetchLiveAudioMap(appUrl);
       const presentKeys = manifest.tracks
         .map((t) => t.audioKey)
-        .filter((k) => Boolean(liveAudioMap[k]?.sizeBytes > 0));
+        .filter((k) => hasLiveAudio(liveAudioMap[k]) && !liveTranscriptSet.has(k));
       if (presentKeys.length > 0) {
-        liveTranscriptSet = await fetchLiveTranscriptSet(appUrl, presentKeys);
+        const remoteTranscripts = await fetchLiveTranscriptSet(appUrl, presentKeys);
+        for (const k of remoteTranscripts) liveTranscriptSet.add(k);
       }
     } catch (err) {
       console.error(`Warning: Could not reach ${appUrl} (${err.message}); treating audio map as offline.`);

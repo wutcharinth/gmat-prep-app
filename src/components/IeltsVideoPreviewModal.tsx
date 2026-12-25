@@ -45,6 +45,89 @@ export const FullscreenVideoPreviewStage: React.FC<{
   );
 };
 
+declare global {
+  interface Window {
+    __ELOFOCUS_RENDER_TRACK__?: import('../remotion/LessonVideoComposition').LessonVideoTrackProps & {
+      fps?: number;
+      totalFrames?: number;
+    };
+    __ELOFOCUS_SEEK_FRAME__?: (frame: number) => Promise<number>;
+    __ELOFOCUS_RENDER_READY__?: boolean;
+  }
+}
+
+/** Deterministic headless render stage used by scripts/render-ielts-video.mjs (?videoRender=1) */
+export const DeterministicVideoRenderStage: React.FC = () => {
+  const playerRef = useRef<PlayerRef>(null);
+  const track = typeof window !== 'undefined' ? window.__ELOFOCUS_RENDER_TRACK__ : undefined;
+
+  React.useEffect(() => {
+    if (typeof window === 'undefined' || !track) return;
+    window.__ELOFOCUS_SEEK_FRAME__ = async (frame: number) => {
+      const clamped = Math.max(0, Math.min(Math.round(frame), Math.max(0, totalFrames - 1)));
+      playerRef.current?.seekTo(clamped);
+      await new Promise<void>((resolve) =>
+        requestAnimationFrame(() => requestAnimationFrame(() => resolve()))
+      );
+      return clamped;
+    };
+    let active = true;
+    const markReady = async () => {
+      try {
+        await document.fonts?.ready;
+      } catch {
+        // ignore font loading fallback
+      }
+      await new Promise<void>((resolve) =>
+        requestAnimationFrame(() => requestAnimationFrame(() => resolve()))
+      );
+      if (active) {
+        window.__ELOFOCUS_RENDER_READY__ = true;
+      }
+    };
+    void markReady();
+    return () => {
+      active = false;
+      window.__ELOFOCUS_RENDER_READY__ = false;
+    };
+  });
+
+  if (!track) {
+    return (
+      <div style={{ minHeight: '100vh', display: 'grid', placeItems: 'center', background: '#fbf6f2', color: '#2b1915' }}>
+        <p>Waiting for window.__ELOFOCUS_RENDER_TRACK__ payload...</p>
+      </div>
+    );
+  }
+
+  const fps = track.fps && track.fps > 0 ? track.fps : 24;
+  const totalFrames =
+    track.totalFrames && track.totalFrames > 0
+      ? track.totalFrames
+      : track.clipDurationSec && track.clipDurationSec > 0
+        ? Math.max(1, Math.round(track.clipDurationSec * fps))
+        : totalVideoFrames(track.slides, fps);
+
+  return (
+    <div style={{ width: '100vw', height: '100vh', background: '#fbf6f2', display: 'grid', placeItems: 'center', overflow: 'hidden' }}>
+      <Player
+        ref={playerRef}
+        component={LessonVideoComposition}
+        inputProps={track}
+        durationInFrames={totalFrames}
+        compositionWidth={1920}
+        compositionHeight={1080}
+        fps={fps}
+        initialFrame={0}
+        autoPlay={false}
+        controls={false}
+        loop={false}
+        style={{ width: '100vw', height: '100vh', maxWidth: '177.78vh', maxHeight: '56.25vw' }}
+      />
+    </div>
+  );
+};
+
 export const IeltsVideoPreviewButton: React.FC<{
   episodeId: string;
   lang: 'th' | 'en';
