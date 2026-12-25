@@ -1,0 +1,172 @@
+{
+  "model": "ElevenLabs Eleven v4",
+  "attribution": "elevenlabs.io",
+  "recordings": [
+    {
+      "id": "ielts-ld-p1",
+      "file": "ielts-ld-p1-v1.mp3",
+      "durationSeconds": 25.39,
+      "sha256": "4cf519b1c1486b0cdcc4bb4a61a8bd21da9ca58e8db30d5586ebecad5f164864",
+      "cues": [
+        {
+          "speaker": "Coordinator",
+          "voice": "Alice",
+          "accent": "UK",
+          "text": "Good morning! You’re calling about the weekend pottery course, right? We usually charge £65 for materials.",
+          "generationId": "8SDTzMTlNj93DCZB691q"
+        },
+        {
+          "speaker": "Caller",
+          "voice": "George",
+          "accent": "UK",
+          "text": "Yes — I read online there’s a concession rate for local library members.",
+          "generationId": "mGmMbU4nx92lNEaPPBWe"
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "Alice",
+          "accent": "UK",
+          "text": "Oh, good catch! That drops the fee to £52 — wait, sorry, that was last term’s leaflet. From April the member rate is £58, which still includes kiln firing.",
+          "generationId": "M2rlZJFaY8ws7oYLbXUZ"
+        }
+      ],
+      "segments": [
+        {
+          "generationId": "8SDTzMTlNj93DCZB691q",
+          "spokenText": "Good morning! You’re calling about the weekend pottery course, right? We usually charge sixty-five pounds for materials.",
+          "start": 0.25,
+          "end": 7.37,
+          "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+        },
+        {
+          "generationId": "mGmMbU4nx92lNEaPPBWe",
+          "spokenText": "Yes — I read online there’s a concession rate for local library members.",
+          "start": 7.67,
+          "end": 12.23,
+          "voiceId": "JBFqnCBsd6RMkjVDRZzb"
+        },
+        {
+          "generationId": "M2rlZJFaY8ws7oYLbXUZ",
+          "spokenText": "Oh, good catch! That drops the fee to fifty-two pounds — wait, sorry, that was last term’s leaflet. From April the member rate is fifty-eight pounds, which still includes kiln firing.",
+          "start": 12.53,
+          "end": 25.09,
+          "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+        }
+      ]
+    },
+    {
+      "id": "ielts-ld-p2",
+      "file": "ielts-ld-p2-v1.mp3",
+      "durationSeconds": 20.07,
+      "sha256": "0634ccc685d59dcd10cc1f2d9b33e4ec1a0b9adebe14aef67fce40005c3192a0",
+      "cues": [
+        {
+          "speaker": "Park Guide",
+          "voice": "Daniel",
+          "accent": "UK",
+          "text": "Starting from the South Gate, walk straight north along Cedar Avenue past the lily pond on your left.",
+          "generationId": "i703iNhEpLJoaysOIVRu"
+        },
+        {
+          "speaker": "Park Guide",
+          "voice": "Daniel",
+          "accent": "UK",
+          "text": "Before you reach the Glass Conservatory at the far end, turn east onto the gravel path. You’ll see the Seed Library immediately on the north side of that path, directly across from the picnic lawn.",
+          "generationId": "i703iNhEpLJoaysOIVRu"
+        }
+      ],
+      "segments": [
+        {
+          "generationId": "i703iNhEpLJoaysOIVRu",
+          "spokenText": "Starting from the South Gate, walk straight north along Cedar Avenue past the lily pond on your left. Before you reach the Glass Conservatory at the far end, turn east onto the gravel path. You’ll see the Seed Library immediately on the north side of that path, directly across from the picnic lawn.",
+          "start": 0.25,
+          "end": 19.77,
+          "voiceId": "onwK4e9ZLuTAKqWW03F9"
+        }
+      ]
+    },
+    {
+      "id": "ielts-ld-p3",
+      "file": "ielts-ld-p3-v1.mp3",
+      "durationSeconds": 29.15,
+      "sha256": "9801c65abd908cda1c46bb54ed34fa38a1de3a1d21a8d628d7a1dfd2502e3892",
+      "cues": [
+        {
+          "speaker": "Maya",
+          "voice": "Sarah",
+          "accent": "US",
+          "text": "Dr. Patel suggested we interview 200 commuters at train stations. Should we keep that sample size?",
+          "generationId": "4K94Co3MOniwZIGni774"
+        },
+        {
+          "speaker": "Ken",
+          "voice": "Charlie",
+          "accent": "AU",
+          "text": "Two hundred sounds impressive on paper, though transcribing that many recordings before Friday would be unrealistic. What if we run an online survey of 200 people and do 15 deeper interviews?",
+          "generationId": "r9ErcK4vD1mbtxJF58UK"
+        },
+        {
+          "speaker": "Maya",
+          "voice": "Sarah",
+          "accent": "US",
+          "text": "That actually solves both problems — we keep statistical breadth and still capture rich personal stories. Let’s go with that.",
+          "generationId": "c480io8CzaNh1MvRQXWy"
+        }
+      ],
+      "segments": [
+        {
+          "generationId": "4K94Co3MOniwZIGni774",
+          "spokenText": "Doctor Patel suggested we interview two hundred commuters at train stations. Should we keep that sample size?",
+          "start": 0.25,
+          "end": 7.05,
+          "voiceId": "EXAVITQu4vr4xnSDxMaL"
+        },
+        {
+          "generationId": "r9ErcK4vD1mbtxJF58UK",
+          "spokenText": "Two hundred sounds impressive on paper, though transcribing that many recordings before Friday would be unrealistic. What if we run an online survey of two hundred people and do fifteen deeper interviews?",
+          "start": 7.35,
+          "end": 20.39,
+          "voiceId": "IKne3meq5aSn9XLyUdCD"
+        },
+        {
+          "generationId": "c480io8CzaNh1MvRQXWy",
+          "spokenText": "That actually solves both problems — we keep statistical breadth and still capture rich personal stories. Let’s go with that.",
+          "start": 20.69,
+          "end": 28.85,
+          "voiceId": "EXAVITQu4vr4xnSDxMaL"
+        }
+      ]
+    },
+    {
+      "id": "ielts-ld-p4",
+      "file": "ielts-ld-p4-v1.mp3",
+      "durationSeconds": 21.99,
+      "sha256": "799a241b1f38161cd1803120fa6d4e761969c1381c0595539d0451002c179590",
+      "cues": [
+        {
+          "speaker": "Lecturer",
+          "voice": "Bella",
+          "accent": "US",
+          "text": "Turning now to underground storage. Traditional concrete drains push storm water out as quickly as possible, which often overwhelms rivers downstream.",
+          "generationId": "66tC6HQnsM60heRGkjxB"
+        },
+        {
+          "speaker": "Lecturer",
+          "voice": "Bella",
+          "accent": "US",
+          "text": "By replacing solid asphalt with permeable paving, cities allow rainwater to filter slowly into the soil, replenishing local groundwater while cutting peak flood volume.",
+          "generationId": "66tC6HQnsM60heRGkjxB"
+        }
+      ],
+      "segments": [
+        {
+          "generationId": "66tC6HQnsM60heRGkjxB",
+          "spokenText": "Turning now to underground storage. Traditional concrete drains push storm water out as quickly as possible, which often overwhelms rivers downstream. By replacing solid asphalt with permeable paving, cities allow rainwater to filter slowly into the soil, replenishing local groundwater while cutting peak flood volume.",
+          "start": 0.25,
+          "end": 21.69,
+          "voiceId": "hpp4J3VqNfWAUOO0d1Us"
+        }
+      ]
+    }
+  ]
+}

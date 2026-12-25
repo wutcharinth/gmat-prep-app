@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import crypto from 'node:crypto';
 import path from 'node:path';
 import test from 'node:test';
 import { fileURLToPath } from 'node:url';
@@ -149,4 +150,21 @@ test('IELTS 22-track video manifest honors >=15s slide rule, real-audio gate, ch
     'Missing uploadedAt must never falsely trigger skip_already_rendered via undefined === undefined'
   );
   assert.equal(byKey['ielts-video-listening-mechanics-en'].action, 'pending_real_audio');
+});
+
+test('Every shared IELTS listening drill has a fixed, source-aligned, integrity-checked neural recording', () => {
+  const manifest = JSON.parse(fs.readFileSync(path.join(REPO_ROOT,'docs/ielts-listening-recordings.json'),'utf8'));
+  assert.equal(manifest.recordings.length, IELTS_LISTENING_DRILLS.length);
+  for (const drill of IELTS_LISTENING_DRILLS) {
+    const recording = manifest.recordings.find(r => r.id === drill.id);
+    assert.ok(recording);
+    assert.equal(recording.file, drill.id + '-v1.mp3');
+    assert.deepEqual(recording.cues.map(c => ({speaker:c.speaker,line:c.text})),drill.transcriptCues.map(c => ({speaker:c.speaker,line:c.line})));
+    assert.ok(recording.durationSeconds > 10 && recording.durationSeconds < drill.timeLimitSec);
+    const binary = fs.readFileSync(path.join(REPO_ROOT,'public/ielts-listening',recording.file));
+    assert.equal(crypto.createHash('sha256').update(binary).digest('hex'),recording.sha256);
+    if (drill.part === 1 || drill.part === 3) assert.ok(new Set(recording.cues.map(c => c.voice)).size > 1);
+  }
+  const view = fs.readFileSync(path.join(REPO_ROOT,'src/views/IeltsPracticeView.tsx'),'utf8');
+  assert.ok(!view.includes('speechSynthesis') && view.includes('new Audio('));
 });
