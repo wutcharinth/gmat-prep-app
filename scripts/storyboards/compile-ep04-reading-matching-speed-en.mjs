@@ -868,7 +868,7 @@ const RAW_SLIDES = [
     startSec: 1634,
     kind: 'worked_example',
     eyebrow: 'WORKED EXAMPLE 1 · FINAL VERDICT',
-    headline: 'Post-Pivot Energy Waste Locks In Heading 2 Confidently',
+    headline: 'Compare Post-Pivot Real Estate Against the Heading Pool',
     prompt: 'Compare paragraph real estate directly against the heading pool.',
     statement: 'Core message proves glass facades waste a massive amount of energy.',
     highlightWords: ['massive amount of energy'],
@@ -1076,9 +1076,9 @@ const RAW_SLIDES = [
     startSec: 2019,
     kind: 'worked_example',
     eyebrow: 'WORKED EXAMPLE 2 · VERDICT',
-    headline: 'Synthesize = Chemically Manufacture — Clean Dual-Filter Win',
+    headline: 'Test Remaining Verbs Against Passage Verb "Manufacture"',
     prompt: 'Eliminate opposite & unrelated verbs systematically.',
-    statement: 'A consume (opposite) · C eliminate (no) · D transport (no) · B synthesize (yes).',
+    statement: 'Remaining verbs: A consume · B synthesize · C eliminate · D transport.',
     highlightWords: ['B synthesize'],
     highlightCuePattern: 'Synthesize',
     steps: [
@@ -1399,18 +1399,18 @@ const RAW_SLIDES = [
     startSec: 2594,
     kind: 'worked_example',
     eyebrow: 'DRILL A · VERDICT & SCAFFOLDING',
-    headline: 'Sentence Completions First Is Wrong — Build the Map First',
-    prompt: 'Why override the instinct to start with ordered Sentence Completions?',
-    statement: 'Headings scan opening & closing lines of every ¶ → full passage map in 5 min.',
-    highlightWords: ['5 min', 'every ¶'],
-    highlightCuePattern: 'five minutes',
+    headline: 'Override the Ordered-First Instinct — Apply the Drone Map',
+    prompt: 'Why is starting with ordered Sentence Completions the wrong opening move?',
+    statement: 'Apply the structural map rule before zooming into details.',
+    highlightWords: ['structural map'],
+    highlightOffsetSec: 0.8,
     steps: [
-      'Drone map strategy overrides starting with Sentence Completions.',
-      'First 5 minutes construct complete high-level scaffolding.'
+      'Starting with Sentence Completions is entirely wrong here.',
+      'Scanning intro & closing lines builds a 5-min passage scaffold.'
     ],
-    stepCuePatterns: ['entirely wrong', 'scaffolding'],
+    stepOffsetsSec: [1.0, 11.5],
     answerReveal: 'Answer: Tackle Q14–18 Matching Headings FIRST',
-    answerCuePattern: '14 through 18 first'
+    answerOffsetSec: 12.2
   },
   {
     id: 'ep04-en-s88a-drill-a-researchers',
@@ -1501,14 +1501,14 @@ const RAW_SLIDES = [
     prompt: 'Why did the writers place "1998" and "Norway" right at sentence one?',
     statement: 'Distinct proper nouns in S1 bait anxious candidates hunting quick wins.',
     highlightWords: ['1998', 'Norway'],
-    highlightCuePattern: '1998',
+        highlightOffsetSec: 1.0,
     steps: [
-      '1998 Norway is purely a historical starting hook (1 sentence).',
-      'Writers intentionally bait anxious readers at sentence one.'
+      '1998 Norway is purely a single-sentence example trap.',
+      'Main idea tracks 5 sentences of global satellite monitoring.'
     ],
-    stepCuePatterns: ['single sentence example', 'quick win'],
+    stepOffsetsSec: [1.5, 4.2],
     answerReveal: 'Answer: Global Satellite Glacier Monitoring',
-    answerCuePattern: 'global satellite glacier monitoring'
+    answerOffsetSec: 5.5
   },
   {
     id: 'ep04-en-s94-drill-b-real-estate',
@@ -1554,19 +1554,19 @@ const RAW_SLIDES = [
     id: 'ep04-en-s96-drill-c-verdict',
     startSec: 2864,
     kind: 'worked_example',
-    eyebrow: 'DRILL C · HARSH TRUTH VERDICT',
-    headline: '82.5% Feels Like Band 7.0 — Steep GT Curve Says Otherwise',
-    prompt: 'GT Sections 1 & 2 test basic survival English → harsher band cutoffs.',
-    statement: '32–33 / 40 on GT Reading lands at approximately Band 6.5.',
-    highlightWords: ['Band 6.5'],
-    highlightCuePattern: 'band 6.5',
+    eyebrow: 'DRILL C · HARSH TRUTH DEBRIEF',
+    headline: 'Does an 82.5% (33 / 40) Raw Score Hit GT Band 7.0?',
+    prompt: 'In university, 82% is a solid B — test it against IELTS GT Reading.',
+    statement: 'Compare everyday survival texts in S1–S2 against the GT grading curve.',
+    highlightWords: ['GT grading curve'],
+    highlightOffsetSec: 3.0,
     steps: [
-      'University 82% = B, but GT Reading curve is notoriously steep.',
-      'Survival English in S1–S2 raises the raw-score threshold.'
+      'GT Reading has a notoriously steep grading curve (basic S1–S2).',
+      '32–33 / 40 on GT Reading averages approximately Band 6.5.'
     ],
-    stepCuePatterns: ['steep grading curve', 'survival English'],
+    stepOffsetsSec: [14.0, 25.0],
     answerReveal: 'Answer: Usually NO — 33/40 ≈ Band 6.5',
-    answerCuePattern: 'usually no'
+    answerOffsetSec: 26.0
   },
   {
     id: 'ep04-en-s97a-drill-c-equating',
