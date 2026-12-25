@@ -133,7 +133,9 @@ def main() -> int:
             word_timestamps=not args.no_word_timestamps,
             initial_prompt=None if args.lang == "th" else prompt,
             condition_on_previous_text=False,
-            repetition_penalty=1.05,
+            repetition_penalty=1.08,
+            no_repeat_ngram_size=3 if args.lang == "th" else 0,
+            temperature=0.0 if args.beam_size == 1 else [0.0, 0.2, 0.4],
             compression_ratio_threshold=2.4,
             no_speech_threshold=0.85,
         )
