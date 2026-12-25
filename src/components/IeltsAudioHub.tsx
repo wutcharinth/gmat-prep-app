@@ -22,6 +22,7 @@ import { usePodcastPlayer } from '../context/PodcastPlayerContext';
 import { buildPodcastShareUrl, shareOrCopyPodcastUrl } from '../utils/sharePodcast';
 import { podcastDownloadName, podcastDurationLabel } from '../utils/podcastDisplay';
 import { PLAYBACK_SPEEDS, type PlaybackSpeed } from '../utils/voice';
+import { IeltsVideoPreviewButton } from './IeltsVideoPreviewModal';
 
 interface IeltsAudioHubProps {
   isThai: boolean;
@@ -164,7 +165,7 @@ export const IeltsAudioHub: React.FC<IeltsAudioHubProps> = ({
       />
 
       <section className="podcast-controls">
-        <img src="/podcast-cover-192.png" alt="" />
+        <img src="/elofocus-owl-192.png" alt="EloFocus IELTS" />
         <div>
           <strong>{isThai ? 'IELTS 2026 พอดแคสต์สองพิธีกร' : 'IELTS 2026 two-host series'}</strong>
           <small>
@@ -378,6 +379,7 @@ export const IeltsAudioHub: React.FC<IeltsAudioHubProps> = ({
                 : 'Ready to play as soon as the 15–25 min NotebookLM episode uploads.'}
             </small>
           )}
+          <IeltsVideoPreviewButton episodeId={overview.id} lang={podcastLang} isThai={isThai} />
         </div>
       </div>
 

@@ -88,7 +88,24 @@ button svg {flex-shrink:0}
 .summit p {font-weight:550;font-size:14.5px;color:var(--ink-2);line-height:1.55;max-width:96%;text-wrap:pretty}
 .summit-actions {display:flex;align-items:center;gap:19px;margin-top:24px}
 .start-study.btn {border-radius:11px;gap:18px;font-size:14px;min-height:45px;padding:12px 21px;box-shadow:0 4px 8px #853e3021}
-.summit-actions span {display:flex;gap:6px;align-items:center;font-size:13px;font-weight:650;color:#694a3f}
+.summit-actions > span {display:flex;gap:6px;align-items:center;font-size:13px;font-weight:650;color:#694a3f}
+.exam-switch-topbar {display:none;width:auto !important;flex-shrink:0;padding:3px;border-radius:10px}
+.app-shell.sidebar-collapsed .exam-switch-topbar {display:inline-flex}
+@media (max-width:768px) {
+  .exam-switch-topbar {display:inline-flex}
+  .mobile-brand span {display:none}
+}
+/* Clean seg-tabs inside .elo-actions (no double border) & full-width fill on mobile */
+.elo-actions .seg-tabs {padding:3px;gap:3px}
+.elo-actions .seg-tabs button.seg-tab {border:0;min-height:34px;padding:7px 14px;border-radius:10px;background:transparent;color:var(--ink-2)}
+.elo-actions .seg-tabs button.seg-tab.active {background:var(--teal-soft);color:var(--teal-ink)}
+.ielts-seg-fill {display:flex}
+.ielts-seg-fill .seg-tab {flex:1 1 0;justify-content:center;text-align:center}
+/* Balanced 2-column hero row matching live GMAT Summit + Progress card proportions */
+.ielts-hero-row {display:grid;grid-template-columns:minmax(0,1.55fr) minmax(260px,0.85fr);gap:18px;align-items:stretch}
+@media (max-width:960px) {
+  .ielts-hero-row {grid-template-columns:minmax(0,1fr)}
+}
 .study-stats,.study-panel {background:var(--surface);border-radius:18px;border:1px solid var(--border);box-shadow:var(--shadow-sm)}
 .study-stats {display:grid;grid-template-columns:repeat(4,1fr);padding:20px 0}
 .study-stats button {display:flex;align-items:center;gap:clamp(10px,1.05vw,18px);padding:3px clamp(14px,1.85vw,32px);text-align:left}
@@ -173,10 +190,10 @@ html[lang=th] :is(h1,h2,h3,.panel-title h2,.trail-detail strong,.practice-jump s
 }
 @media(max-width:768px) {
   .topbar-left strong,.rail-toggle,.profile-control span {display:none}
-  .mobile-brand {display:flex;font-size:17px;gap:6px}
+  .mobile-brand {display:flex;font-size:17px;gap:6px;flex-shrink:0}
   .mobile-brand img {width:33px;height:33px}
-  .mobile-brand span {display:block}
-  .topbar {--topbar-row-height:61px;padding-inline:14px;gap:4px}
+  .mobile-brand span {display:none}
+  .topbar {--topbar-row-height:61px;padding-inline:14px;gap:6px}
   .topbar-controls {gap:3px}
   .profile-control,.theme-control {padding:0;width:35px;border:0}
   .language-control {font-size:12px;gap:5px}

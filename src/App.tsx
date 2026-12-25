@@ -4,6 +4,8 @@ import { Layout, type Destination } from './components/Layout';
 import { OnboardingModal } from './components/OnboardingModal';
 import type { SignedInUser } from './components/GoogleSignInPanel';
 import { SignInModal } from './components/SignInModal';
+import { AudioHubView } from './components/AudioHubView';
+import { FullscreenVideoPreviewStage } from './components/IeltsVideoPreviewModal';
 import { PodcastPlayerProvider } from './context/PodcastPlayerContext';
 import { CommunityView } from './views/CommunityView';
 import { HomeView, StudySettings } from './views/HomeView';
@@ -11,7 +13,12 @@ import { LearnView, type LearnTab } from './views/LearnView';
 import { PracticeView, type PracticeTab } from './views/PracticeView';
 import { MocksView } from './views/MocksView';
 import { TutorView } from './views/TutorView';
+import { IeltsHomeView } from './views/IeltsHomeView';
+import { IeltsLearnView } from './views/IeltsLearnView';
+import { IeltsPracticeView } from './views/IeltsPracticeView';
+import { IeltsGuideView } from './views/IeltsGuideView';
 import type { NavTab, SectionId, UserState } from './types/gmat';
+import type { ExamId, IeltsNavTab, IeltsSkill, IeltsTrack, IeltsUserState } from './types/ielts';
 import {
   getDefaultUserState,
   loadUserState,
@@ -19,6 +26,13 @@ import {
   pushCloudSync,
   saveUserState
 } from './utils/storage';
+import {
+  computeIeltsWeekDays,
+  computeIeltsXP,
+  loadIeltsState,
+  saveIeltsState,
+  touchIeltsActiveDay
+} from './utils/ieltsStorage';
 import { localDay, recordAnswer, totalXP, updateMission, weekProgress } from './utils/missions';
 import { reviewCardSM2 } from './utils/sm2';
 
@@ -30,10 +44,35 @@ function readInitialPodcastParam(): string | null {
   return raw ? raw.replace(/[^a-zA-Z0-9_-]/g, '').slice(0, 64) : null;
 }
 
-function readInitialExamParam(initialPodcastId: string | null): 'gmat' | 'ielts' {
-  if (initialPodcastId?.startsWith('ielts-')) return 'ielts';
+function readInitialLessonParam(): string | null {
+  if (typeof window === 'undefined') return null;
+  const raw = new URLSearchParams(window.location.search).get('lesson');
+  return raw ? raw.replace(/[^a-zA-Z0-9_-]/g, '').slice(0, 64) : null;
+}
+
+function readInitialExamParam(initialPodcastId: string | null, rawLesson: string | null): ExamId {
+  if (initialPodcastId?.startsWith('ielts-') || rawLesson?.startsWith('ielts-')) return 'ielts';
   if (typeof window === 'undefined') return 'gmat';
   return new URLSearchParams(window.location.search).get('exam')?.toLowerCase() === 'ielts' ? 'ielts' : 'gmat';
+}
+
+function readInitialIeltsTab(initialPodcastId: string | null, rawLesson: string | null): IeltsNavTab {
+  if (initialPodcastId?.startsWith('ielts-')) return 'audio';
+  if (rawLesson?.startsWith('ielts-')) return 'learn';
+  if (typeof window === 'undefined') return 'home';
+  const tab = new URLSearchParams(window.location.search).get('tab')?.toLowerCase();
+  if (tab === 'learn' || tab === 'practice' || tab === 'audio' || tab === 'guide' || tab === 'home') {
+    return tab;
+  }
+  return 'home';
+}
+
+function readInitialIeltsTrack(): IeltsTrack | null {
+  if (typeof window === 'undefined') return null;
+  const tr = new URLSearchParams(window.location.search).get('track')?.toLowerCase();
+  if (tr === 'gt' || tr === 'general_training' || tr === 'general') return 'GENERAL_TRAINING';
+  if (tr === 'academic') return 'ACADEMIC';
+  return null;
 }
 
 function readInitialStudioParam(): StudioArtifactType | null {
@@ -48,19 +87,33 @@ function readInitialStudioParam(): StudioArtifactType | null {
 export function App() {
   const [topic, setTopic] = useState('');
   const [initialPodcastId] = useState<string | null>(() => readInitialPodcastParam());
-  const [initialExam] = useState<'gmat' | 'ielts'>(() => readInitialExamParam(initialPodcastId));
+  const [rawLessonParam] = useState<string | null>(() => readInitialLessonParam());
+  const [activeExam, setActiveExam] = useState<ExamId>(() => readInitialExamParam(initialPodcastId, rawLessonParam));
   const [initialStudioSection] = useState<StudioArtifactType | null>(() => readInitialStudioParam());
-  // Only the shipped pilot has a public lesson deep link.
+  // Preserve GMAT's shipped public pilot deep link exactly.
   const [initialLessonId] = useState<string | null>(() =>
-    new URLSearchParams(window.location.search).get('lesson') === 'qr-ratios-percents'
-      ? 'qr-ratios-percents' : null
+    rawLessonParam === 'qr-ratios-percents' ? 'qr-ratios-percents' : null
   );
-  const hasDeepLink = Boolean(initialPodcastId || initialStudioSection || initialLessonId || initialExam === 'ielts');
+  const hasGmatDeepLink = activeExam === 'gmat' && Boolean(initialPodcastId || initialStudioSection || initialLessonId);
   const [state, setState] = useState<UserState>(() => loadUserState());
+  const [ieltsState, setIeltsState] = useState<IeltsUserState>(() => {
+    const loaded = loadIeltsState();
+    const urlTrack = readInitialIeltsTrack();
+    return urlTrack ? { ...loaded, track: urlTrack } : loaded;
+  });
+  const [ieltsTab, setIeltsTab] = useState<IeltsNavTab>(() => readInitialIeltsTab(initialPodcastId, rawLessonParam));
+  const [ieltsSkill, setIeltsSkill] = useState<IeltsSkill>('LISTENING');
+  const [ieltsLessonId, setIeltsLessonId] = useState<string | null>(() =>
+    rawLessonParam?.startsWith('ielts-') ? rawLessonParam : null
+  );
+  const [ieltsPodcastTarget, setIeltsPodcastTarget] = useState<string | null>(() =>
+    initialPodcastId?.startsWith('ielts-') ? initialPodcastId : null
+  );
+
   const [user, setUser] = useState<SignedInUser | null>(null);
-  const [activeTab, setActiveTab] = useState<NavTab>(() => (hasDeepLink ? 'learn' : 'home'));
+  const [activeTab, setActiveTab] = useState<NavTab>(() => (hasGmatDeepLink ? 'learn' : 'home'));
   const [learnTab, setLearnTab] = useState<LearnTab>(() =>
-    initialStudioSection ? 'STUDIO' : (initialPodcastId || initialExam === 'ielts') ? 'AUDIO' : 'LESSONS'
+    initialStudioSection ? 'STUDIO' : initialPodcastId && activeExam === 'gmat' ? 'AUDIO' : 'LESSONS'
   );
   const [practiceTab, setPracticeTab] = useState<PracticeTab>('ADAPTIVE');
   const [showOfficial, setShowOfficial] = useState(false);
@@ -83,15 +136,47 @@ export function App() {
       window.removeEventListener('focus', refreshDay);
     };
   }, []);
-  const xp = totalXP(state);
 
-  const destination: Destination = activeTab === 'learn'
+  useEffect(() => {
+    saveIeltsState(ieltsState);
+  }, [ieltsState]);
+
+  const gmatXp = totalXP(state);
+  const ieltsXp = computeIeltsXP(ieltsState);
+  const xp = activeExam === 'ielts' ? ieltsXp : gmatXp;
+  const weekly = activeExam === 'ielts' ? computeIeltsWeekDays(ieltsState, today) : weekProgress(state, today);
+
+  const gmatDestination: Destination = activeTab === 'learn'
     ? learnTab === 'AUDIO' ? 'audio' : learnTab === 'GUIDE' ? 'guide' : 'learn'
     : activeTab === 'practice'
       ? practiceTab === 'ERRORS' || practiceTab === 'FLASHCARDS' ? 'review' : 'practice'
       : activeTab;
 
+  const destination: Destination = activeExam === 'ielts' ? ieltsTab : gmatDestination;
+
+  const navigateIelts = (tab: IeltsNavTab, skill?: IeltsSkill, lessonId?: string) => {
+    if (skill) setIeltsSkill(skill);
+    if (lessonId) setIeltsLessonId(lessonId);
+    setIeltsTab(tab);
+    try {
+      const qs = new URLSearchParams({ exam: 'ielts' });
+      if (tab !== 'home') qs.set('tab', tab);
+      if (ieltsState.track === 'GENERAL_TRAINING') qs.set('track', 'gt');
+      if (tab === 'learn' && lessonId) qs.set('lesson', lessonId);
+      window.history.replaceState(null, '', `/?${qs.toString()}`);
+    } catch {
+      // ignore history errors
+    }
+    window.scrollTo(0, 0);
+  };
+
   const navigate = (to: Destination, section: SectionId | 'ALL' = 'ALL', lesson = '') => {
+    if (activeExam === 'ielts') {
+      const mapped: IeltsNavTab =
+        to === 'learn' || to === 'practice' || to === 'audio' || to === 'guide' ? to : 'home';
+      navigateIelts(mapped);
+      return;
+    }
     setTopic(lesson);
     setShowOfficial(false);
     if (to === 'learn' || to === 'guide' || to === 'audio') {
@@ -103,6 +188,16 @@ export function App() {
       setActiveTab('practice');
     } else {
       setActiveTab(to);
+    }
+    window.scrollTo(0, 0);
+  };
+
+  const handleExamSwitch = (nextExam: ExamId) => {
+    setActiveExam(nextExam);
+    try {
+      window.history.replaceState(null, '', nextExam === 'ielts' ? '/?exam=ielts' : '/');
+    } catch {
+      // ignore
     }
     window.scrollTo(0, 0);
   };
@@ -203,16 +298,34 @@ export function App() {
     );
   };
 
+  const previewParams = typeof window !== 'undefined' ? new URLSearchParams(window.location.search) : null;
+  const videoPreviewId = previewParams?.get('videoPreview');
+  if (videoPreviewId) {
+    const pLang = previewParams?.get('lang') === 'en' ? 'en' : 'th';
+    const pFrame = Number(previewParams?.get('frame') || '0') || 0;
+    const pAuto = previewParams?.get('autoplay') !== '0';
+    return (
+      <FullscreenVideoPreviewStage
+        episodeId={videoPreviewId.replace(/[^a-zA-Z0-9_-]/g, '')}
+        lang={pLang}
+        autoPlay={pAuto}
+        initialFrame={pFrame}
+      />
+    );
+  }
+
   return (
     <PodcastPlayerProvider>
       <Layout
+        exam={activeExam}
+        onExamChange={handleExamSwitch}
         activeTab={activeTab}
         destination={destination}
         onNavigate={navigate}
         onOpenPlan={() => settings.current?.showModal()}
         onTour={() => setShowOnboarding(true)}
         xp={xp}
-        weekly={weekProgress(state, today)}
+        weekly={weekly}
         languageMode={state.languageMode}
         onLanguageChange={(mode) => setState((prev) => ({ ...prev, languageMode: mode }))}
         darkMode={state.darkMode}
@@ -221,6 +334,126 @@ export function App() {
         user={user}
         onSyncNow={() => setSyncModalOpen(true)}
       >
+      {activeExam === 'ielts' ? (
+        <>
+          {ieltsTab === 'home' && (
+            <IeltsHomeView
+              languageMode={state.languageMode}
+              state={ieltsState}
+              user={user}
+              onTrackChange={(track) => setIeltsState((prev) => ({ ...prev, track }))}
+              onTargetBandChange={(targetBand) => setIeltsState((prev) => ({ ...prev, targetBand }))}
+              onNavigate={navigateIelts}
+            />
+          )}
+          {ieltsTab === 'learn' && (
+            <IeltsLearnView
+              languageMode={state.languageMode}
+              track={ieltsState.track}
+              onTrackChange={(track) => setIeltsState((prev) => ({ ...prev, track }))}
+              completedLessons={ieltsState.completedLessons}
+              initialLessonId={ieltsLessonId}
+              onToggleLessonComplete={(id) =>
+                setIeltsState((prev) => {
+                  const exists = prev.completedLessons.includes(id);
+                  const next = {
+                    ...prev,
+                    completedLessons: exists
+                      ? prev.completedLessons.filter((x) => x !== id)
+                      : [...prev.completedLessons, id]
+                  };
+                  return exists ? next : touchIeltsActiveDay(next, today);
+                })
+              }
+              onOpenPodcast={(episodeId) => {
+                setIeltsPodcastTarget(episodeId + (isThai ? '' : '-en'));
+                navigateIelts('audio');
+              }}
+              onPracticeSkill={(sk) => navigateIelts('practice', sk)}
+            />
+          )}
+          {ieltsTab === 'practice' && (
+            <IeltsPracticeView
+              languageMode={state.languageMode}
+              state={ieltsState}
+              initialSkill={ieltsSkill}
+              onTrackChange={(track) => setIeltsState((prev) => ({ ...prev, track }))}
+              onRecordAttempt={(attempt) =>
+                setIeltsState((prev) =>
+                  touchIeltsActiveDay(
+                    {
+                      ...prev,
+                      attempts: [
+                        { ...attempt, id: `ia-${Date.now()}`, timestamp: Date.now() },
+                        ...prev.attempts
+                      ].slice(0, 300)
+                    },
+                    today
+                  )
+                )
+              }
+              onSaveWritingDraft={(promptId, draft) =>
+                setIeltsState((prev) =>
+                  touchIeltsActiveDay(
+                    {
+                      ...prev,
+                      writingDrafts: { ...prev.writingDrafts, [promptId]: draft }
+                    },
+                    today
+                  )
+                )
+              }
+              onLogSpeaking={(session) =>
+                setIeltsState((prev) =>
+                  touchIeltsActiveDay(
+                    {
+                      ...prev,
+                      speakingSessions: [
+                        { ...session, id: `is-${Date.now()}`, timestamp: Date.now() },
+                        ...prev.speakingSessions
+                      ].slice(0, 100)
+                    },
+                    today
+                  )
+                )
+              }
+            />
+          )}
+          {ieltsTab === 'audio' && (
+            <AudioHubView
+              languageMode={state.languageMode}
+              initialExam="ielts"
+              initialPodcastId={ieltsPodcastTarget}
+            />
+          )}
+          {ieltsTab === 'guide' && (
+            <IeltsGuideView
+              languageMode={state.languageMode}
+              track={ieltsState.track}
+              officialScores={ieltsState.officialScores}
+              onTrackChange={(track) => setIeltsState((prev) => ({ ...prev, track }))}
+              onAddOfficialScore={(entry) =>
+                setIeltsState((prev) =>
+                  touchIeltsActiveDay(
+                    {
+                      ...prev,
+                      officialScores: [{ ...entry, id: `io-${Date.now()}` }, ...prev.officialScores]
+                    },
+                    today
+                  )
+                )
+              }
+              onDeleteOfficialScore={(id) =>
+                setIeltsState((prev) => ({
+                  ...prev,
+                  officialScores: prev.officialScores.filter((s) => s.id !== id)
+                }))
+              }
+            />
+          )}
+        </>
+      ) : (
+        <>
       {activeTab === 'community' && <CommunityView key={user?.email ?? 'guest'} th={isThai} signedIn={!!user}
         onSignIn={() => setSyncModalOpen(true)} initialLesson={topic}
         onLesson={id => navigate('learn', 'ALL', id)}/>}
@@ -255,7 +488,7 @@ export function App() {
           initialLesson={topic || initialLessonId || ''}
           startWalkthrough={!topic && Boolean(initialLessonId)}
           initialPodcastId={topic && learnTab === 'AUDIO' ? topic + (isThai ? '' : '-en') : initialPodcastId}
-          initialExam={topic && learnTab === 'AUDIO' ? 'gmat' : initialExam}
+          initialExam="gmat"
           initialStudioSection={initialStudioSection}
           onOpenMocks={() => navigate('mocks')}
           onToggleLessonComplete={(id) => {
@@ -363,6 +596,8 @@ export function App() {
             }))
           }
         />
+      )}
+        </>
       )}
 
       {/* Visual Encouraging Sign-In & Cloud Sync Modal */}

@@ -10,6 +10,7 @@ lerna-debug.log*
 node_modules
 notebooklm-audio-out-en/
 ielts-notebooklm-audio-out/
+qa-reports/
 __pycache__/
 dist
 dist-ssr

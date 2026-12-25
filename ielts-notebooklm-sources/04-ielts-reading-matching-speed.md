@@ -25,7 +25,7 @@ In Academic Reading, passages get progressively longer and denser:
 - **Passage 1 (Q1–Q13): 15 minutes** — Most concrete, factual text. Aim for **12–13/13** quickly.
 - **Passage 2 (Q14–Q26): 20 minutes** — Semi-academic, often includes Matching Headings or Matching Features. Aim for **10–12/13**.
 - **Passage 3 (Q27–Q40): 25 minutes** — Abstract, argument-heavy academic prose with YNNG and tricky MCQs. Aim for **10–13/14**.
-- **General Training Reading Warning:** Sections 1 and 2 have short workplace/everyday texts (finish both in **25–30 minutes total** with near-zero errors!) so you have **30–35 minutes** for long Section 3. Remember: GT Reading needs **34–35/40 for Band 7.0** and **37–38/40 for Band 8.0**!
+- **General Training Reading Warning:** Sections 1 and 2 have short workplace/everyday texts (finish both in **25–30 minutes total** with near-zero errors!) so you have **30–35 minutes** for long Section 3. Remember: GT Reading typically needs roughly **~34–35/40 for Band 7.0** and **~37–38/40 for Band 8.0** (approximate averages — exact raw cutoffs vary slightly across test versions)!
 
 ---
 
@@ -84,7 +84,7 @@ Two versions exist:
 ## 6. Interactive Audio Drills (Podcast Host Pause & Solve)
 - **Drill A (Question Order Strategy):** Passage 2 has 5 Matching Headings (Q14–18), 4 Matching Researchers (Q19–22), and 4 Sentence Completion (Q23–26). Which set should you tackle FIRST, and why? *(Answer: **Matching Headings Q14–18 FIRST** — it gives you a complete paragraph-by-paragraph map in 5 minutes so Q19–26 become lightning fast!)*
 - **Drill B (Main Idea vs. Detail):** A paragraph spends 1 sentence quoting a 1998 study in Norway, then 5 sentences explaining how modern remote-sensing satellites track glacier melt across Antarctica, Greenland, and the Himalayas. Should the heading focus on `Norwegian researchers` or `Global satellite glacier monitoring`? *(Answer: `Global satellite glacier monitoring` — ignore single-sentence examples!)*
-- **Drill C (GT Reading Reality Check):** You score 33/40 on General Training Reading. Is that Band 7.0? *(Answer: **No!** On GT Reading, 32–33/40 is **Band 6.5**; you need **34–35/40** for Band 7.0 and **37–38/40** for Band 8.0!)*
+- **Drill C (GT Reading Reality Check):** You score 33/40 on General Training Reading. Is that Band 7.0? *(Answer: **Usually No!** On GT Reading, ~32–33/40 is approximately **Band 6.5**; you typically need roughly **~34–35/40** for Band 7.0 and **~37–38/40** for Band 8.0, noting exact cutoffs vary slightly across test versions!)*
 
 ---
 

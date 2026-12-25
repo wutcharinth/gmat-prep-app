@@ -46,7 +46,9 @@ export interface PodcastEpisode {
 
 export type SleepTimerMode = 'off' | '15m' | '30m' | 'episode';
 
-const RESUME_KEY = 'gmat_podcast_resume_v1';
+const GMAT_RESUME_KEY = 'gmat_podcast_resume_v1';
+const IELTS_RESUME_KEY = 'ielts_podcast_resume_v1';
+const resumeKeyFor = (exam: PodcastExam) => (exam === 'ielts' ? IELTS_RESUME_KEY : GMAT_RESUME_KEY);
 
 export const PODCAST_EPISODES: PodcastEpisode[] = [
   {
@@ -414,7 +416,7 @@ export const PodcastPlayerProvider: React.FC<{ children: React.ReactNode }> = ({
       const queue = exam === 'ielts' ? IELTS_PODCAST_EPISODES : PODCAST_EPISODES;
       // Resume saved episode if it belongs to this exam and is available
       try {
-        const raw = localStorage.getItem(RESUME_KEY);
+        const raw = localStorage.getItem(resumeKeyFor(exam));
         if (raw) {
           const saved = JSON.parse(raw) as { id?: string; sec?: number; lang?: string };
           const savedKey = saved.id ? (targetLang === 'en' ? `${saved.id}-en` : saved.id) : '';
@@ -552,12 +554,13 @@ export const PodcastPlayerProvider: React.FC<{ children: React.ReactNode }> = ({
     }
   }, []);
 
-  // Save resume position periodically
+  // Save resume position periodically (namespaced by exam so IELTS never overwrites GMAT)
   useEffect(() => {
     if (!currentEpisodeId || currentTime < 3) return;
+    const examKey = resumeKeyFor(isIeltsEpisodeId(currentEpisodeId) ? 'ielts' : 'gmat');
     const timer = window.setTimeout(() => {
       try {
-        localStorage.setItem(RESUME_KEY, JSON.stringify({ id: currentEpisodeId, lang: trackLang, sec: Math.floor(currentTime) }));
+        localStorage.setItem(examKey, JSON.stringify({ id: currentEpisodeId, lang: trackLang, sec: Math.floor(currentTime) }));
       } catch {
         // ignore
       }
@@ -586,10 +589,15 @@ export const PodcastPlayerProvider: React.FC<{ children: React.ReactNode }> = ({
         title,
         artist: `EloFocus • ${trackLang === 'en' ? 'English' : 'ไทย'}`,
         album,
-        artwork: [
-          { src: `${origin}/podcast-cover-192.png`, sizes: '192x192', type: 'image/png' },
-          { src: `${origin}/podcast-cover-512.png`, sizes: '512x512', type: 'image/png' }
-        ]
+        artwork: currentEpisode.exam === 'ielts'
+          ? [
+              { src: `${origin}/elofocus-owl-192.png`, sizes: '192x192', type: 'image/png' },
+              { src: `${origin}/elofocus-owl-512.png`, sizes: '512x512', type: 'image/png' }
+            ]
+          : [
+              { src: `${origin}/podcast-cover-192.png`, sizes: '192x192', type: 'image/png' },
+              { src: `${origin}/podcast-cover-512.png`, sizes: '512x512', type: 'image/png' }
+            ]
       });
       navigator.mediaSession.playbackState = isPlaying ? 'playing' : 'paused';
     } catch {
