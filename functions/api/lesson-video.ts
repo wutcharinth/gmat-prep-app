@@ -1,6 +1,6 @@
 import release from '../../shared/video-release.json';
 
-type Video = { sha: string; bytes: number };
+type Video = { sha: string; bytes: number; origin?: string };
 const videos: Record<string, Video> = release.videos;
 const chunkSize = 8 * 1024 * 1024;
 
@@ -67,7 +67,8 @@ export async function onRequest({ request, env }: { request: Request; env: { ASS
   let data = await read(first);
   if (!data) {
     // A code-only deployment can still play the pinned, verified media build.
-    const origin = new URL(release.origin);
+    if (key.startsWith("ielts-") && !video.origin) return new Response(null, { status: 503 });
+    const origin = new URL(video.origin || release.origin);
     if (origin.host === new URL(request.url).host) return new Response(null, { status: 503 });
     origin.pathname = '/api/lesson-video';
     origin.search = params.toString();

@@ -132,6 +132,138 @@
       "bytes": 42702689,
       "chunks": 6,
       "duration": 1380.682
+    },
+    "ielts-master-overview-en": {
+      "sha": "5ead04ad11aae07afee1c2e5f2efa9b5c76d5f9261570a3b58657cf214d91668",
+      "bytes": 144886668,
+      "chunks": 18,
+      "duration": 3088.416009
+    },
+    "ielts-master-overview-th": {
+      "sha": "7d9b69c452e01eb263504678acab2cd1990a3ec1d9ca5fafd2498da0dd6faf0a",
+      "bytes": 85706396,
+      "chunks": 11,
+      "duration": 1698.5
+    },
+    "ielts-listening-mechanics-en": {
+      "sha": "2ee202a33826f3b25839b7dcc0b09d47318cc9b0623369d12cb6ae93d8811a9d",
+      "bytes": 132112919,
+      "chunks": 16,
+      "duration": 3168.625
+    },
+    "ielts-listening-mechanics-th": {
+      "sha": "2f87eafb2cba79878081d855e52db3610cec4d475467d95fcd91ca94ff9ac817",
+      "bytes": 80628060,
+      "chunks": 10,
+      "duration": 1710.125
+    },
+    "ielts-listening-academic-en": {
+      "sha": "1e8e77b961146c573c66392a0976f0fa6d34f32cbbff9033600cde58ba0bc128",
+      "bytes": 130492236,
+      "chunks": 16,
+      "duration": 2982.323991
+    },
+    "ielts-listening-academic-th": {
+      "sha": "f9d309f4e30e2e35788e757e9d38e28d58b0191484dfe7eb8836c1c06851c5c7",
+      "bytes": 48651595,
+      "chunks": 6,
+      "duration": 1473.283
+    },
+    "ielts-reading-tfng-ynng-en": {
+      "sha": "6bc3154046e81af9bfd245f14c7fabf54cd4614d6c727e8c2a6c410d336aeb59",
+      "bytes": 151045643,
+      "chunks": 19,
+      "duration": 3121.791667
+    },
+    "ielts-reading-tfng-ynng-th": {
+      "sha": "86928696758c6dae454fcba46d9d2caf9b8e6672ab26e887f00094563a15991a",
+      "bytes": 43612237,
+      "chunks": 6,
+      "duration": 1322.725
+    },
+    "ielts-reading-matching-speed-en": {
+      "sha": "5547941d95599ad5fe347e3e76a3038041c0651247c9acb315c42fd067df403e",
+      "bytes": 137467045,
+      "chunks": 17,
+      "duration": 3575.455011
+    },
+    "ielts-reading-matching-speed-th": {
+      "sha": "6ee58906f95f5c5a6cb9bb9c3ccdac352ea7092a33d735dc53724c9fa43f9cb7",
+      "bytes": 54781678,
+      "chunks": 7,
+      "duration": 1695.846
+    },
+    "ielts-writing-t1-academic-en": {
+      "sha": "3618b64073adda62ee8b5bf88cfc412abfe6dbe2f64055bddb7569190afce8da",
+      "bytes": 103845483,
+      "chunks": 13,
+      "duration": 2448.333333
+    },
+    "ielts-writing-t1-academic-th": {
+      "sha": "94730e226409bb4c58cd4c925866491afcfd6917f919f79fd82137409c10ff4c",
+      "bytes": 58890681,
+      "chunks": 8,
+      "duration": 1798.084
+    },
+    "ielts-writing-t1-gt-en": {
+      "sha": "589cb5187940cde740e6088e40cb2ef5a98d996b28f50d364c3a538464931d23",
+      "bytes": 120263907,
+      "chunks": 15,
+      "duration": 2897.455011
+    },
+    "ielts-writing-t1-gt-th": {
+      "sha": "f5031664197fbb10bbeb5f6f8ff625e8a73ab1c1435d3d95641565362e85d90f",
+      "bytes": 52613645,
+      "chunks": 7,
+      "duration": 1546.333
+    },
+    "ielts-writing-t2-blueprint-en": {
+      "sha": "40522072e644f8e7017ae1d48644a6bb17ae8aadd5e15a8e1b283bf3e1ba4431",
+      "bytes": 119313870,
+      "chunks": 15,
+      "duration": 2699.875
+    },
+    "ielts-writing-t2-blueprint-th": {
+      "sha": "312b9bc56b996d77be21c26109208236a2bb10b00f277589286d00da4c2b04ec",
+      "bytes": 59330312,
+      "chunks": 8,
+      "duration": 1802.797
+    },
+    "ielts-writing-lexis-grammar-en": {
+      "sha": "919413e160693b5b49accc86c9914a5a050e2f51214f59fbc4bccd610bb798bc",
+      "bytes": 94803118,
+      "chunks": 12,
+      "duration": 2903.841
+    },
+    "ielts-writing-lexis-grammar-th": {
+      "sha": "ba939aba28dbe583a2d933d85d101df05af794b3bf4155259dd3493d97e9e229",
+      "bytes": 56423192,
+      "chunks": 7,
+      "duration": 1604.917
+    },
+    "ielts-speaking-p1-p2-en": {
+      "sha": "6fcd71848061d544083d1d2e14ea40ebc4ede292d271cb92b6eb14d65101cc71",
+      "bytes": 111210561,
+      "chunks": 14,
+      "duration": 3384.833
+    },
+    "ielts-speaking-p1-p2-th": {
+      "sha": "a32cf32525e4ef423a1052a00736ab0472cd6f813ff745d372cb136ac9616dc9",
+      "bytes": 55804729,
+      "chunks": 7,
+      "duration": 1640.833
+    },
+    "ielts-speaking-p3-pronunciation-en": {
+      "sha": "2d728e4a07edd33e0dfe373011d830334cab4f2bc2712406e571536242d89c2d",
+      "bytes": 104747892,
+      "chunks": 13,
+      "duration": 3032.375
+    },
+    "ielts-speaking-p3-pronunciation-th": {
+      "sha": "37956b7adf374052a5933d8c698bccd4f917a176de3acdf932057f3cc7a2f7df",
+      "bytes": 55226003,
+      "chunks": 7,
+      "duration": 1614.333
     }
   },
   "previous": {

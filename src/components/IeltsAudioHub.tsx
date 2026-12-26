@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useRef, useState } from 'react';
+import React, { useMemo, useRef, useState } from 'react';
 import {
   Check,
   ChevronDown,
@@ -22,25 +22,7 @@ import { usePodcastPlayer } from '../context/PodcastPlayerContext';
 import { buildPodcastShareUrl, shareOrCopyPodcastUrl } from '../utils/sharePodcast';
 import { podcastDownloadName, podcastDurationLabel } from '../utils/podcastDisplay';
 import { PLAYBACK_SPEEDS, type PlaybackSpeed } from '../utils/voice';
-import { IeltsVideoPreviewButton } from './IeltsVideoPreviewModal';
 import { OverviewVideo } from './OverviewVideo';
-
-type PilotOverviewTrack = {
-  key: string;
-  sha: string;
-  bytes: number;
-  chunks: number;
-  duration: number;
-  labelEn: string;
-  labelTh: string;
-  videoUrl: string;
-};
-
-type PilotOverviewManifest = {
-  pilot: boolean;
-  label: string;
-  tracks: Partial<Record<'th' | 'en', PilotOverviewTrack>>;
-};
 
 interface IeltsAudioHubProps {
   isThai: boolean;
@@ -72,30 +54,10 @@ export const IeltsAudioHub: React.FC<IeltsAudioHubProps> = ({
   );
   const [sharedId, setSharedId] = useState<string | null>(null);
   const [uploadingKey, setUploadingKey] = useState<string | null>(null);
-  const [pilotManifest, setPilotManifest] = useState<PilotOverviewManifest | null>(null);
   const uploadTargetKeyRef = useRef<string | null>(null);
   const fileInputRef = useRef<HTMLInputElement | null>(null);
 
-  const isProdHost = ['elofocus.com', 'www.elofocus.com'].includes(window.location.hostname);
-
-  useEffect(() => {
-    if (isProdHost) return;
-    let active = true;
-    fetch('/ielts-overview-pilot.json')
-      .then((res) => (res.ok ? res.json() : null))
-      .then((data: PilotOverviewManifest | null) => {
-        if (active && data?.pilot && data.tracks) setPilotManifest(data);
-      })
-      .catch(() => {
-        // Not an isolated pilot preview stage; ignore silently
-      });
-    return () => {
-      active = false;
-    };
-  }, [isProdHost]);
-
   const isEn = podcastLang === 'en';
-  const pilotOverviewTrack = !isProdHost ? pilotManifest?.tracks?.[podcastLang] : undefined;
   const overview = IELTS_PODCAST_EPISODES[0];
   const lessonEpisodes = IELTS_PODCAST_EPISODES.slice(1);
 
@@ -417,24 +379,16 @@ export const IeltsAudioHub: React.FC<IeltsAudioHubProps> = ({
                 : 'This episode is being prepared and will be available to play when ready.'}
             </small>
           )}
-          {isProdHost ? (
-            <small style={{ color: 'var(--ink-soft)' }}>{isThai ? 'วิดีโอประกอบกำลังจัดทำ' : 'Companion video coming soon'}</small>
-          ) : pilotOverviewTrack ? (
-            <OverviewVideo
-              key={pilotOverviewTrack.key}
-              lang={podcastLang}
-              isThai={isThai}
-              audioPlaying={globalPlayer.isPlaying}
-              pauseAudio={globalPlayer.pausePlayback}
-              mediaKey={pilotOverviewTrack.key}
-              version={1}
-              episodeTitle={isThai ? pilotOverviewTrack.labelTh : pilotOverviewTrack.labelEn}
-              directVideoPath={pilotOverviewTrack.videoUrl}
-              pilotLabel="Pilot Preview"
-            />
-          ) : (
-            <IeltsVideoPreviewButton episodeId={overview.id} lang={podcastLang} isThai={isThai} />
-          )}
+          <OverviewVideo
+            key={overview.id + '-' + podcastLang}
+            lang={podcastLang}
+            isThai={isThai}
+            audioPlaying={globalPlayer.isPlaying}
+            pauseAudio={globalPlayer.pausePlayback}
+            mediaKey={overview.id + '-' + podcastLang}
+            version={undefined}
+            episodeTitle={titleFor(overview)}
+          />
         </div>
       </div>
 
@@ -515,6 +469,16 @@ export const IeltsAudioHub: React.FC<IeltsAudioHubProps> = ({
                 </button>
 
                 <div className="episode-actions">
+                  <OverviewVideo
+                    key={ep.id + '-' + podcastLang}
+                    lang={podcastLang}
+                    isThai={isThai}
+                    audioPlaying={globalPlayer.isPlaying}
+                    pauseAudio={globalPlayer.pausePlayback}
+                    mediaKey={ep.id + '-' + podcastLang}
+                    version={undefined}
+                    episodeTitle={title}
+                  />
                   {recording && (
                     <a
                       href={audioUrl}

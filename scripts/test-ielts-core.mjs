@@ -119,9 +119,15 @@ test('IELTS 22-track video manifest honors >=15s slide rule, real-audio gate, ch
   const gmatRelease = JSON.parse(
     fs.readFileSync(path.join(REPO_ROOT, 'shared', 'video-release.json'), 'utf8')
   );
-  assert.equal(Object.keys(gmatRelease.videos).length, 22, 'All 22 GMAT production videos must remain untouched');
-  for (const key of Object.keys(gmatRelease.videos)) {
-    assert.ok(!key.startsWith('ielts-'), 'GMAT production release must not be polluted by unreviewed IELTS entries');
+  const published = Object.keys(gmatRelease.videos);
+  assert.equal(published.filter(key => !key.startsWith('ielts-')).length, 22, 'All 22 GMAT production videos must remain untouched');
+  const ieltsPublished = published.filter(key => key.startsWith('ielts-'));
+  assert.equal(ieltsPublished.length, 22);
+  for (const key of ieltsPublished) {
+    const video = gmatRelease.videos[key];
+    assert.match(video.sha, /^[a-f0-9]{64}$/);
+    assert.equal(video.chunks, Math.ceil(video.bytes / (8 * 1024 * 1024)));
+    assert.ok(video.duration > 600, 'Published IELTS videos must be full episodes, not pilot clips');
   }
 
   const plan = planVideoQueue(
