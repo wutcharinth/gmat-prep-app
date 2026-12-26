@@ -1,0 +1,1452 @@
+{
+  "schemaVersion": 2,
+  "episodeId": "ielts-speaking-p3-pronunciation",
+  "epNumber": 10,
+  "lang": "th",
+  "title": "Speaking · Part 3 & Pronunciation",
+  "targetBadge": "IELTS",
+  "headerLabel": "EP 10 · Speaking · Part 3 & Pronunciation (TH)",
+  "audioPolicy": "original_notebooklm_only_zero_music_zero_synthetic_tts",
+  "clipStartSec": 0,
+  "clipEndSec": 1614.321,
+  "slides": [
+    {
+      "id": "ep10-th-1",
+      "startSec": 0,
+      "eyebrow": "การประเมินการพูด",
+      "headline": "เราวัดความแม่นยำได้อย่างไร?",
+      "kind": "statement",
+      "lines": [
+        "ลองนึกถึงการวินิจฉัยที่มีหลักฐานชัดเจน",
+        "ภาพเอกซเรย์ → เห็นรอยหักของกระดูก"
+      ],
+      "lineOffsetsSec": [
+        2,
+        14.04
+      ],
+      "endSec": 24,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-th-2",
+      "startSec": 24,
+      "eyebrow": "การประเมินการพูด",
+      "headline": "ทำไมเราชอบคำตอบที่ชัดเจน?",
+      "kind": "statement",
+      "lines": [
+        "เห็นหลักฐานแล้วตรวจสอบได้",
+        "ถ้าสิ่งที่ต้องประเมินคือการพูดล่ะ?"
+      ],
+      "lineOffsetsSec": [
+        2,
+        12.08
+      ],
+      "endSec": 48,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-th-3",
+      "startSec": 48,
+      "eyebrow": "การประเมินการพูด",
+      "headline": "คำถามหนึ่งข้ออาจมีหลายคำตอบ",
+      "kind": "statement",
+      "lines": [
+        "ผู้ฟังต้องพิจารณาวิธีที่เราสื่อความคิด",
+        "ลองแยกออกมาดูทีละทักษะ"
+      ],
+      "lineOffsetsSec": [
+        2.14,
+        15.06
+      ],
+      "endSec": 71,
+      "durationSec": 23
+    },
+    {
+      "id": "ep10-th-4",
+      "startSec": 71,
+      "eyebrow": "การประเมินการพูด",
+      "headline": "สองทักษะที่จะฝึกไปด้วยกัน",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "อธิบายความเห็น",
+          "detail": "Speaking Part 3"
+        },
+        {
+          "step": "2",
+          "title": "พูดให้ฟังเข้าใจ",
+          "detail": "Pronunciation"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.48,
+        13.02
+      ],
+      "endSec": 97,
+      "durationSec": 26
+    },
+    {
+      "id": "ep10-th-5",
+      "startSec": 97,
+      "eyebrow": "การประเมินการพูด",
+      "headline": "จากเรื่องส่วนตัวสู่ประเด็นกว้าง",
+      "kind": "statement",
+      "lines": [
+        "Part 1 และ 2 → เรื่องใกล้ตัวและประสบการณ์",
+        "Part 3 → อธิบายประเด็นเชิงนามธรรม"
+      ],
+      "lineOffsetsSec": [
+        2.36,
+        13.06
+      ],
+      "endSec": 122,
+      "durationSec": 25
+    },
+    {
+      "id": "ep10-th-6",
+      "startSec": 122,
+      "eyebrow": "การประเมินการพูด",
+      "headline": "ก่อนเข้าสอบ · ตรวจตัวเลือกที่ศูนย์สอบ",
+      "kind": "statement",
+      "lines": [
+        "ตัวอย่างการจัดสอบในประเทศไทย",
+        "ตรวจรูปแบบการเขียนที่เปิดให้เลือกก่อนสมัคร"
+      ],
+      "lineOffsetsSec": [
+        2.04,
+        16.08
+      ],
+      "endSec": 146,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-th-7",
+      "startSec": 146,
+      "eyebrow": "การประเมินการพูด",
+      "headline": "ดูตารางแปลงคะแนนให้ตรงทักษะ",
+      "kind": "statement",
+      "lines": [
+        "Raw score → จำนวนข้อที่ตอบถูก",
+        "ตารางแปลงคะแนนเป็นแนวทางโดยประมาณ"
+      ],
+      "lineOffsetsSec": [
+        2.04,
+        16
+      ],
+      "endSec": 169,
+      "durationSec": 23
+    },
+    {
+      "id": "ep10-th-8",
+      "startSec": 169,
+      "eyebrow": "การประเมินการพูด",
+      "headline": "แล้วการพูดวัดจากอะไร?",
+      "kind": "statement",
+      "lines": [
+        "แยกการนับข้อถูกออกจากการประเมินบทสนทนา",
+        "กลับมาฟังการอธิบายความคิดใน Part 3"
+      ],
+      "lineOffsetsSec": [
+        2.22,
+        15.3
+      ],
+      "endSec": 189,
+      "durationSec": 20
+    },
+    {
+      "id": "ep10-th-9",
+      "startSec": 189,
+      "eyebrow": "การประเมินการพูด",
+      "headline": "เปรียบการพูดกับการสร้างบ้าน",
+      "kind": "statement",
+      "lines": [
+        "Part 1 และ 2 → โครงสร้างพื้นฐาน",
+        "Part 3 และการออกเสียง → ส่วนที่เสริมให้สมบูรณ์"
+      ],
+      "lineOffsetsSec": [
+        2.22,
+        15.04
+      ],
+      "endSec": 211,
+      "durationSec": 22
+    },
+    {
+      "id": "ep10-th-10",
+      "startSec": 211,
+      "eyebrow": "การประเมินการพูด",
+      "headline": "ทำไม Part 3 ถึงน่ากังวล?",
+      "kind": "statement",
+      "lines": [
+        "เรายังใช้ภาษาเดียวกับสองช่วงแรก",
+        "ลองสังเกตว่าความกลัวเริ่มตรงไหน"
+      ],
+      "lineOffsetsSec": [
+        2.28,
+        12.06
+      ],
+      "endSec": 229,
+      "durationSec": 18
+    },
+    {
+      "id": "ep10-th-11",
+      "startSec": 229,
+      "eyebrow": "การประเมินการพูด",
+      "headline": "สองความเชื่อที่กดดันผู้สอบ",
+      "kind": "statement",
+      "lines": [
+        "ต้องรู้ลึกทุกเรื่องจริงหรือ?",
+        "ต้องพูดเหมือนคนลอนดอนหรือนิวยอร์กไหม?"
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        14.02
+      ],
+      "endSec": 250,
+      "durationSec": 21
+    },
+    {
+      "id": "ep10-th-12",
+      "startSec": 250,
+      "eyebrow": "การประเมินการพูด",
+      "headline": "ขยายมุมมองจากตัวเราไปสู่สังคม",
+      "kind": "statement",
+      "lines": [
+        "ฟังว่าคำถามพูดถึงใคร",
+        "รัฐบาล ประชาชน หรือคนต่างรุ่น"
+      ],
+      "lineOffsetsSec": [
+        2.04,
+        14.24
+      ],
+      "endSec": 270,
+      "durationSec": 20
+    },
+    {
+      "id": "ep10-th-13",
+      "startSec": 270,
+      "eyebrow": "การประเมินการพูด",
+      "headline": "อธิบายให้เห็นวิธีคิด",
+      "kind": "statement",
+      "lines": [
+        "เปรียบเทียบข้อมูล",
+        "ชั่งข้อดีข้อเสียแล้วให้เหตุผล"
+      ],
+      "lineOffsetsSec": [
+        2,
+        9
+      ],
+      "endSec": 285,
+      "durationSec": 15
+    },
+    {
+      "id": "ep10-th-14",
+      "startSec": 285,
+      "eyebrow": "การประเมินการพูด",
+      "headline": "การออกเสียงมีน้ำหนักหนึ่งในสี่",
+      "kind": "statement",
+      "lines": [
+        "ฟังจังหวะและการเน้นคำ",
+        "สำเนียงไทยยังสื่อสารได้ชัดเจน",
+        "คนฟังเข้าใจโดยไม่ต้องเพ่งฟังไหม?"
+      ],
+      "lineOffsetsSec": [
+        2.02,
+        13.06,
+        21.34
+      ],
+      "endSec": 312,
+      "durationSec": 27
+    },
+    {
+      "id": "ep10-th-15",
+      "startSec": 312,
+      "eyebrow": "การประเมินการพูด",
+      "headline": "มีเวลาคิดเพียงครู่เดียว",
+      "kind": "statement",
+      "lines": [
+        "เริ่มจากประเด็นที่อยากอธิบาย",
+        "ลองฝึกตอบใน 35–50 วินาทีเป็นแนวทาง"
+      ],
+      "lineOffsetsSec": [
+        2.12,
+        12.18
+      ],
+      "endSec": 333,
+      "durationSec": 21
+    },
+    {
+      "id": "ep10-th-16",
+      "startSec": 333,
+      "eyebrow": "Part 3 · ฝึกคิดสี่ขั้น",
+      "headline": "จัดลำดับก่อนเริ่มพูด",
+      "kind": "statement",
+      "lines": [
+        "เลือกหนึ่งจุดยืน",
+        "ถ้าพูดวนซ้ำ เราขาดอะไรในคำตอบ?"
+      ],
+      "lineOffsetsSec": [
+        2.04,
+        14.02
+      ],
+      "endSec": 354,
+      "durationSec": 21
+    },
+    {
+      "id": "ep10-th-17",
+      "startSec": 354,
+      "eyebrow": "Part 3 · ฝึกคิดสี่ขั้น",
+      "headline": "1 · บอกจุดยืนพร้อมเงื่อนไข",
+      "kind": "statement",
+      "lines": [
+        "เรื่องนี้ขึ้นอยู่กับอะไรบ้าง?",
+        "Well, it largely depends on …",
+        "It’s a bit of a grey area."
+      ],
+      "lineOffsetsSec": [
+        2.38,
+        16.3,
+        20.36
+      ],
+      "endSec": 377,
+      "durationSec": 23,
+      "lineCuePatterns": [
+        null,
+        "depends",
+        null
+      ]
+    },
+    {
+      "id": "ep10-th-18",
+      "startSec": 377,
+      "eyebrow": "Part 3 · ฝึกคิดสี่ขั้น",
+      "headline": "การบอกเงื่อนไขคือการเลี่ยงคำถามไหม?",
+      "kind": "statement",
+      "lines": [
+        "ระบุให้ชัดว่าอะไรทำให้คำตอบเปลี่ยน",
+        "แสดงให้เห็นว่าเรื่องเดียวมีหลายมุม"
+      ],
+      "lineOffsetsSec": [
+        2.1,
+        15
+      ],
+      "endSec": 400,
+      "durationSec": 23
+    },
+    {
+      "id": "ep10-th-19",
+      "startSec": 400,
+      "eyebrow": "Part 3 · ฝึกคิดสี่ขั้น",
+      "headline": "2 · อธิบายกลไกของเหตุและผล",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "จุดยืน",
+          "detail": "เราคิดอย่างไร"
+        },
+        {
+          "step": "2",
+          "title": "เหตุผล",
+          "detail": "ทำไมจึงคิดแบบนั้น"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.06,
+        9.08
+      ],
+      "endSec": 416,
+      "durationSec": 16
+    },
+    {
+      "id": "ep10-th-20",
+      "startSec": 416,
+      "eyebrow": "Part 3 · ฝึกคิดสี่ขั้น",
+      "headline": "3 · ยกตัวอย่างระดับสังคม",
+      "kind": "statement",
+      "lines": [
+        "จากเหตุผลไปสู่คนที่ได้รับผลกระทบ",
+        "เลือกคนกลุ่มหนึ่งแล้วอธิบายสิ่งที่เกิดขึ้น"
+      ],
+      "lineOffsetsSec": [
+        2.2,
+        11.14
+      ],
+      "endSec": 436,
+      "durationSec": 20
+    },
+    {
+      "id": "ep10-th-21",
+      "startSec": 436,
+      "eyebrow": "Part 3 · ฝึกคิดสี่ขั้น",
+      "headline": "4 · ชั่งน้ำหนักก่อนสรุป",
+      "kind": "statement",
+      "lines": [
+        "ฟังว่าผู้พูดจบคำตอบอย่างไร",
+        "ยอมรับอีกมุมหรือมองผลระยะยาว",
+        "ถ้าเงื่อนไขเปลี่ยน จะเกิดปัญหาอะไร?"
+      ],
+      "lineOffsetsSec": [
+        2,
+        9.04,
+        17.06
+      ],
+      "endSec": 459,
+      "durationSec": 23
+    },
+    {
+      "id": "ep10-th-22",
+      "startSec": 459,
+      "eyebrow": "Part 3 · ฝึกคิดสี่ขั้น",
+      "headline": "ใช้สี่ขั้นแล้วจะฟังเหมือนท่องบทไหม?",
+      "kind": "statement",
+      "lines": [
+        "ลองคิดถึงหน้าที่ของโครงสร้าง",
+        "ให้ลำดับความคิดช่วยนำทาง"
+      ],
+      "lineOffsetsSec": [
+        2,
+        17.4
+      ],
+      "endSec": 482,
+      "durationSec": 23
+    },
+    {
+      "id": "ep10-th-23",
+      "startSec": 482,
+      "eyebrow": "Part 3 · ฝึกคิดสี่ขั้น",
+      "headline": "คนที่ตอบคำถามยากได้ชัดเจน",
+      "kind": "statement",
+      "lines": [
+        "เริ่มจากประเด็นที่ต้องการสื่อ",
+        "เลือกเหตุผลและตัวอย่างให้เข้ากับโจทย์"
+      ],
+      "lineOffsetsSec": [
+        2.02,
+        14
+      ],
+      "endSec": 506,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-th-24",
+      "startSec": 506,
+      "eyebrow": "Part 3 · ฝึกคิดสี่ขั้น",
+      "headline": "เตรียมรูปประโยคให้ตรงชนิดคำถาม",
+      "kind": "statement",
+      "lines": [
+        "โครงช่วยบอกทางว่าจะเริ่มตรงไหน",
+        "เลือกเนื้อหาใหม่ตามสิ่งที่ถูกถาม"
+      ],
+      "lineOffsetsSec": [
+        2.1,
+        12.12
+      ],
+      "endSec": 524,
+      "durationSec": 18
+    },
+    {
+      "id": "ep10-th-25",
+      "startSec": 524,
+      "eyebrow": "Part 3 · ฝึกคิดสี่ขั้น",
+      "headline": "เปรียบเทียบอดีตกับปัจจุบัน",
+      "kind": "statement",
+      "lines": [
+        "เริ่มจากสิ่งที่เปลี่ยนมากที่สุด",
+        "The biggest shift has been convenience."
+      ],
+      "lineOffsetsSec": [
+        2.12,
+        13.02
+      ],
+      "endSec": 543,
+      "durationSec": 19
+    },
+    {
+      "id": "ep10-th-26",
+      "startSec": 543,
+      "eyebrow": "Part 3 · ฝึกคิดสี่ขั้น",
+      "headline": "ถ้าถามเรื่องนโยบายล่ะ?",
+      "kind": "statement",
+      "lines": [
+        "ควรบังคับให้ทำงานสัปดาห์ละสี่วันไหม?",
+        "On the surface, it sounds appealing, though …"
+      ],
+      "lineOffsetsSec": [
+        2.02,
+        11.16
+      ],
+      "endSec": 561,
+      "durationSec": 18
+    },
+    {
+      "id": "ep10-th-27",
+      "startSec": 561,
+      "eyebrow": "Part 3 · ฝึกคิดสี่ขั้น",
+      "headline": "คำเปิดบอกอะไรกับผู้ฟัง?",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "The biggest shift …",
+          "detail": "เตรียมฟังสิ่งที่เปลี่ยน"
+        },
+        {
+          "step": "2",
+          "title": "On the surface …",
+          "detail": "เตรียมฟังข้อพิจารณาอีกด้าน"
+        }
+      ],
+      "revealOffsetsSec": [
+        2,
+        13.02
+      ],
+      "endSec": 585,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-th-28",
+      "startSec": 585,
+      "eyebrow": "ตัวอย่างเปรียบเทียบ",
+      "headline": "ทำงานทางไกลแล้วชีวิตสมดุลขึ้นไหม?",
+      "kind": "statement",
+      "lines": [
+        "ลองคิดถึงผลดีและผลเสีย",
+        "ฟังว่าคำตอบแรกพูดถึงประสบการณ์ของใคร"
+      ],
+      "lineOffsetsSec": [
+        2.12,
+        15.3
+      ],
+      "endSec": 612,
+      "durationSec": 27
+    },
+    {
+      "id": "ep10-th-29",
+      "startSec": 612,
+      "eyebrow": "ตัวอย่างเปรียบเทียบ",
+      "headline": "คำตอบแรก · ชีวิตของคนคนเดียว",
+      "kind": "statement",
+      "lines": [
+        "ฟังเหตุผลทั้งสองด้าน",
+        "ไม่ต้องรถติด → นอนได้นานขึ้น",
+        "หัวหน้าโทรมาตอนกลางคืน → เหนื่อยและเครียด"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        13.1,
+        20.08
+      ],
+      "endSec": 636,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-th-30",
+      "startSec": 636,
+      "eyebrow": "ตัวอย่างเปรียบเทียบ",
+      "headline": "คำตอบนี้ขาดมุมไหน?",
+      "kind": "statement",
+      "lines": [
+        "สื่อสารได้เข้าใจ แต่ลองฟังคำที่ใช้ซ้ำ",
+        "I · for me · my boss",
+        "คนทำงานกลุ่มอื่นได้รับผลแบบเดียวกันไหม?"
+      ],
+      "lineOffsetsSec": [
+        2.02,
+        9.14,
+        13.08
+      ],
+      "endSec": 652,
+      "durationSec": 16
+    },
+    {
+      "id": "ep10-th-31",
+      "startSec": 652,
+      "eyebrow": "ตัวอย่างเปรียบเทียบ",
+      "headline": "ลองฟังคำตอบที่สอง",
+      "kind": "statement",
+      "lines": [
+        "สังเกตว่าผู้พูดขยายขอบเขตอย่างไร",
+        "a double-edged sword → ดาบสองคม",
+        "ขึ้นอยู่กับบทบาทและวัฒนธรรมองค์กร"
+      ],
+      "lineOffsetsSec": [
+        2.02,
+        12.69,
+        20.22
+      ],
+      "endSec": 677,
+      "durationSec": 25,
+      "lineCuePatterns": [
+        null,
+        "sword",
+        null
+      ]
+    },
+    {
+      "id": "ep10-th-32",
+      "startSec": 677,
+      "eyebrow": "ตัวอย่างเปรียบเทียบ",
+      "headline": "เวลาที่ได้คืนมา",
+      "kind": "statement",
+      "lines": [
+        "ลองฟังว่าเวลาที่ประหยัดได้มาจากไหน",
+        "ลดเวลาเดินทางวันละสองชั่วโมง",
+        "ลดความเหนื่อยล้าจากงานในแต่ละวัน"
+      ],
+      "lineOffsetsSec": [
+        2.04,
+        8.16,
+        14.08
+      ],
+      "endSec": 699,
+      "durationSec": 22
+    },
+    {
+      "id": "ep10-th-33",
+      "startSec": 699,
+      "eyebrow": "ตัวอย่างเปรียบเทียบ",
+      "headline": "อีกด้านของการทำงานที่บ้าน",
+      "kind": "statement",
+      "lines": [
+        "เส้นแบ่งเวลางานกับชีวิตส่วนตัวเริ่มเลือน",
+        "ถ้าหัวหน้าคาดหวังให้ตอบทันทีตอนสามทุ่มล่ะ?"
+      ],
+      "lineOffsetsSec": [
+        2.3,
+        11.58
+      ],
+      "endSec": 721,
+      "durationSec": 22
+    },
+    {
+      "id": "ep10-th-34",
+      "startSec": 721,
+      "eyebrow": "ตัวอย่างเปรียบเทียบ",
+      "headline": "ความยืดหยุ่นต้องมาคู่กับอะไร?",
+      "kind": "statement",
+      "lines": [
+        "ก่อนสรุป ลองคิดถึงเวลาหลังเลิกงาน",
+        "กำหนดขอบเขตที่ชัดเจน",
+        "right to disconnect → สิทธิที่จะไม่ติดต่องานนอกเวลา"
+      ],
+      "lineOffsetsSec": [
+        2,
+        12.1,
+        15.04
+      ],
+      "endSec": 744,
+      "durationSec": 23
+    },
+    {
+      "id": "ep10-th-35",
+      "startSec": 744,
+      "eyebrow": "ตัวอย่างเปรียบเทียบ",
+      "headline": "เปลี่ยนมุมกล้องของคำตอบ",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "ภาพแคบ",
+          "detail": "ฉันและหัวหน้า"
+        },
+        {
+          "step": "2",
+          "title": "ภาพกว้าง",
+          "detail": "พนักงาน ผู้จัดการ และองค์กร"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.02,
+        11.2
+      ],
+      "endSec": 766,
+      "durationSec": 22
+    },
+    {
+      "id": "ep10-th-36",
+      "startSec": 766,
+      "eyebrow": "ตัวอย่างเปรียบเทียบ",
+      "headline": "ไล่ตามเหตุผลทั้งสี่จังหวะ",
+      "kind": "statement",
+      "lines": [
+        "จุดยืน → มีทั้งผลดีและผลเสีย",
+        "กลไกและตัวอย่าง → ได้เวลาคืนแต่ขอบเขตเลือน",
+        "ทางออก → เคารพเวลาพักผ่อน"
+      ],
+      "lineOffsetsSec": [
+        2,
+        9.04,
+        17.08
+      ],
+      "endSec": 790,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-th-37",
+      "startSec": 790,
+      "eyebrow": "Pronunciation",
+      "headline": "ถ้าผู้ฟังตามเสียงพูดไม่ทันล่ะ?",
+      "kind": "statement",
+      "lines": [
+        "ต่อให้มีเหตุผลที่ดี ผู้ฟังก็ต้องได้ยินชัด",
+        "ลองตรวจจุดที่ทำให้ความหมายเปลี่ยน"
+      ],
+      "lineOffsetsSec": [
+        2.02,
+        17.02
+      ],
+      "endSec": 815,
+      "durationSec": 25
+    },
+    {
+      "id": "ep10-th-38",
+      "startSec": 815,
+      "eyebrow": "Pronunciation",
+      "headline": "1 · ตรวจเสียงท้ายคำ",
+      "kind": "statement",
+      "lines": [
+        "ฟังว่าคำจบที่เสียงไหน",
+        "สังเกตตัวลงท้าย -s และ -ed",
+        "work → worked"
+      ],
+      "lineOffsetsSec": [
+        2.04,
+        13.18,
+        22.4
+      ],
+      "endSec": 842,
+      "durationSec": 27
+    },
+    {
+      "id": "ep10-th-39",
+      "startSec": 842,
+      "eyebrow": "Pronunciation",
+      "headline": "เสียงท้ายคำบอกอะไร?",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "จำนวน",
+          "detail": "คำนามเอกพจน์หรือพหูพจน์"
+        },
+        {
+          "step": "2",
+          "title": "เวลา",
+          "detail": "เหตุการณ์ในอดีตหรือปัจจุบัน"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.4,
+        12.06
+      ],
+      "endSec": 862,
+      "durationSec": 20
+    },
+    {
+      "id": "ep10-th-40",
+      "startSec": 862,
+      "eyebrow": "Pronunciation",
+      "headline": "ลองออกเสียงจบคำเบา ๆ",
+      "kind": "statement",
+      "lines": [
+        "work → worked  /t/",
+        "ระวังการเติมเสียงสระต่อท้าย"
+      ],
+      "lineOffsetsSec": [
+        2.32,
+        13.08
+      ],
+      "endSec": 886,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-th-41",
+      "startSec": 886,
+      "eyebrow": "Pronunciation",
+      "headline": "2 · สังเกตตำแหน่งปาก",
+      "kind": "statement",
+      "lines": [
+        "ลองออกเสียง V แล้วเทียบกับ W",
+        "V → ฟันบนแตะริมฝีปากล่างเบา ๆ",
+        "W → ห่อปาก ไม่ให้ฟันแตะริมฝีปาก"
+      ],
+      "lineOffsetsSec": [
+        2.06,
+        9.02,
+        17.24
+      ],
+      "endSec": 905,
+      "durationSec": 19
+    },
+    {
+      "id": "ep10-th-42",
+      "startSec": 905,
+      "eyebrow": "Pronunciation",
+      "headline": "ลองเสียง th ในคำว่า think",
+      "kind": "statement",
+      "lines": [
+        "วางปลายลิ้นระหว่างฟันเบา ๆ",
+        "พูดว่า I think แล้วฟังเสียงลม",
+        "เสียงที่เปลี่ยนไปอาจทำให้ผู้ฟังตีความผิด"
+      ],
+      "lineOffsetsSec": [
+        2.06,
+        10.02,
+        17
+      ],
+      "endSec": 927,
+      "durationSec": 22
+    },
+    {
+      "id": "ep10-th-43",
+      "startSec": 927,
+      "eyebrow": "Pronunciation",
+      "headline": "3 · Word stress",
+      "kind": "statement",
+      "lines": [
+        "ในหนึ่งคำ พยางค์ไหนเด่นที่สุด?",
+        "ลองฟังความต่างระหว่างพยางค์หนักกับเบา"
+      ],
+      "lineOffsetsSec": [
+        2.06,
+        14.1
+      ],
+      "endSec": 950,
+      "durationSec": 23
+    },
+    {
+      "id": "ep10-th-44",
+      "startSec": 950,
+      "eyebrow": "Pronunciation",
+      "headline": "ลองเคาะจังหวะคำศัพท์",
+      "kind": "statement",
+      "lines": [
+        "development → เน้นพยางค์ไหน?",
+        "de-VEL-op-ment",
+        "comfortable → ตัวอย่างนี้ออกเสียงสามจังหวะ"
+      ],
+      "lineOffsetsSec": [
+        2,
+        9.5,
+        19.14
+      ],
+      "endSec": 974,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-th-45",
+      "startSec": 974,
+      "eyebrow": "Pronunciation",
+      "headline": "จากจังหวะคำสู่จังหวะประโยค",
+      "kind": "statement",
+      "lines": [
+        "เน้นทุกพยางค์เท่ากันแล้วฟังเป็นอย่างไร?",
+        "ลองเลือกคำที่ต้องการให้คนฟังจำ"
+      ],
+      "lineOffsetsSec": [
+        2.02,
+        14.02
+      ],
+      "endSec": 997,
+      "durationSec": 23
+    },
+    {
+      "id": "ep10-th-46",
+      "startSec": 997,
+      "eyebrow": "Pronunciation",
+      "headline": "4 · เน้นคำที่มีใจความ",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "คำหลัก",
+          "detail": "บอกสิ่งที่ต้องการสื่อ"
+        },
+        {
+          "step": "2",
+          "title": "คำสั้น ๆ",
+          "detail": "in · on · at มักออกเสียงเบากว่า"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.04,
+        14.16
+      ],
+      "endSec": 1017,
+      "durationSec": 20
+    },
+    {
+      "id": "ep10-th-47",
+      "startSec": 1017,
+      "eyebrow": "Pronunciation",
+      "headline": "ฟังการเปรียบเทียบการเดินทาง",
+      "kind": "statement",
+      "lines": [
+        "I think public transport is far more practical",
+        "than private cars.",
+        "แบ่งกลุ่มคำแล้วพักหายใจระหว่างกลุ่ม"
+      ],
+      "lineOffsetsSec": [
+        2.02,
+        6.28,
+        15
+      ],
+      "endSec": 1036,
+      "durationSec": 19
+    },
+    {
+      "id": "ep10-th-48",
+      "startSec": 1036,
+      "eyebrow": "Pronunciation",
+      "headline": "5 · ทิศทางของเสียง",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "จบความคิด ↘",
+          "detail": "น้ำเสียงมักลดลง"
+        },
+        {
+          "step": "2",
+          "title": "ยังมีรายการต่อ ↗",
+          "detail": "ใช้เสียงสูงขึ้นหรือค้างไว้"
+        }
+      ],
+      "revealOffsetsSec": [
+        2,
+        13.22
+      ],
+      "endSec": 1056,
+      "durationSec": 20
+    },
+    {
+      "id": "ep10-th-49",
+      "startSec": 1056,
+      "eyebrow": "Pronunciation",
+      "headline": "เน้นคำขยายให้ได้อารมณ์",
+      "kind": "statement",
+      "lines": [
+        "ฟังน้ำหนักของคำขยาย",
+        "genuinely · dramatically"
+      ],
+      "lineOffsetsSec": [
+        2.32,
+        11
+      ],
+      "endSec": 1073,
+      "durationSec": 17
+    },
+    {
+      "id": "ep10-th-50",
+      "startSec": 1073,
+      "eyebrow": "Pronunciation",
+      "headline": "6 · เมื่อผู้สอบถูกถามแทรก",
+      "kind": "statement",
+      "lines": [
+        "ถ้าได้ยินคำถามว่า Why? กลางคำตอบล่ะ?",
+        "ฟังว่าผู้ถามต้องการให้ขยายประเด็นไหน"
+      ],
+      "lineOffsetsSec": [
+        2.1,
+        16.22
+      ],
+      "endSec": 1094,
+      "durationSec": 21
+    },
+    {
+      "id": "ep10-th-51",
+      "startSec": 1094,
+      "eyebrow": "Pronunciation",
+      "headline": "หยุดคิดแล้วตอบกลับ",
+      "kind": "statement",
+      "lines": [
+        "ยิ้มและพักหายใจสั้น ๆ",
+        "That’s a fair point, actually.",
+        "กลับมาอธิบายเหตุผลของเราต่อ"
+      ],
+      "lineOffsetsSec": [
+        2.02,
+        11.46,
+        15
+      ],
+      "endSec": 1114,
+      "durationSec": 20,
+      "lineCuePatterns": [
+        null,
+        "fair",
+        null
+      ]
+    },
+    {
+      "id": "ep10-th-52",
+      "startSec": 1114,
+      "eyebrow": "Pronunciation",
+      "headline": "ลดความติดขัดในการสื่อสาร",
+      "kind": "statement",
+      "lines": [
+        "เป้าหมาย → ให้ผู้ฟังเข้าใจสิ่งที่พูด",
+        "ลองสังเกตเสียงที่ทำให้ต้องเดาความหมาย"
+      ],
+      "lineOffsetsSec": [
+        2,
+        13
+      ],
+      "endSec": 1136,
+      "durationSec": 22
+    },
+    {
+      "id": "ep10-th-53",
+      "startSec": 1136,
+      "eyebrow": "ฝึกออกเสียง",
+      "headline": "เตรียมพูดตามประโยคตัวอย่าง",
+      "kind": "statement",
+      "lines": [
+        "เริ่มจากฟังทั้งประโยค",
+        "รอบต่อไปจับเสียงท้ายแต่ละคำ"
+      ],
+      "lineOffsetsSec": [
+        2.22,
+        15.28
+      ],
+      "endSec": 1156,
+      "durationSec": 20
+    },
+    {
+      "id": "ep10-th-54",
+      "startSec": 1156,
+      "eyebrow": "ฝึกออกเสียง",
+      "headline": "ฝึกที่ 1 · ปล่อยเสียงท้ายคำ",
+      "kind": "statement",
+      "lines": [
+        "ฟังก่อนแล้วลองออกเสียงตาม",
+        "Most urban planners believed that expanded rail networks",
+        "solved the world’s worst traffic bottlenecks."
+      ],
+      "lineOffsetsSec": [
+        2.12,
+        8.1,
+        12.26
+      ],
+      "endSec": 1175,
+      "durationSec": 19
+    },
+    {
+      "id": "ep10-th-55",
+      "startSec": 1175,
+      "eyebrow": "ฝึกออกเสียง",
+      "headline": "ลองแยกกลุ่มเสียงท้าย",
+      "kind": "statement",
+      "lines": [
+        "most → /st/",
+        "networks → /ks/",
+        "รวมคำเข้าประโยคโดยรักษาจังหวะเดิม"
+      ],
+      "lineOffsetsSec": [
+        2.06,
+        10.38,
+        16
+      ],
+      "endSec": 1196,
+      "durationSec": 21
+    },
+    {
+      "id": "ep10-th-56",
+      "startSec": 1196,
+      "eyebrow": "ฝึกออกเสียง",
+      "headline": "คำไหนบอกว่าเกิดขึ้นแล้ว?",
+      "kind": "statement",
+      "lines": [
+        "ฟังคำกริยาสองคำ",
+        "believed · solved → จบด้วยเสียง /d/"
+      ],
+      "lineOffsetsSec": [
+        2.04,
+        6
+      ],
+      "endSec": 1211,
+      "durationSec": 15
+    },
+    {
+      "id": "ep10-th-57",
+      "startSec": 1211,
+      "eyebrow": "ฝึกออกเสียง",
+      "headline": "ฝึกที่ 2 · หาพยางค์ที่เด่น",
+      "kind": "statement",
+      "lines": [
+        "ลองตอบก่อนฟังเฉลย",
+        "en-VI-ron-ment",
+        "e-CON-o-my"
+      ],
+      "lineOffsetsSec": [
+        2.1,
+        13.18,
+        22
+      ],
+      "endSec": 1235,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-th-58",
+      "startSec": 1235,
+      "eyebrow": "ฝึกออกเสียง",
+      "headline": "ย้ายจังหวะเมื่อเปลี่ยนรูปคำ",
+      "kind": "statement",
+      "lines": [
+        "economic → เน้นพยางค์ไหน?",
+        "e-co-NOM-ic",
+        "comfortable → ลองรวบเป็นสามจังหวะ"
+      ],
+      "lineOffsetsSec": [
+        2.22,
+        8.42,
+        17.02
+      ],
+      "endSec": 1254,
+      "durationSec": 19
+    },
+    {
+      "id": "ep10-th-59",
+      "startSec": 1254,
+      "eyebrow": "ฝึกออกเสียง",
+      "headline": "คำที่ห้า · infrastructure",
+      "kind": "statement",
+      "lines": [
+        "ลองฟังน้ำหนักของแต่ละพยางค์",
+        "IN • fra • STRUC • ture"
+      ],
+      "lineOffsetsSec": [
+        2.18,
+        8.14
+      ],
+      "endSec": 1270,
+      "durationSec": 16
+    },
+    {
+      "id": "ep10-th-60",
+      "startSec": 1270,
+      "eyebrow": "ฝึกออกเสียง",
+      "headline": "ฝึกที่ 3 · วางโครงสด",
+      "kind": "statement",
+      "lines": [
+        "ลองใช้เวลาคิดห้าวินาที",
+        "จุดยืน → เหตุผล → ภาพสังคม → อนาคต",
+        "ร้านหนังสือแบบดั้งเดิมจะหายไปทั้งหมดไหม?"
+      ],
+      "lineOffsetsSec": [
+        2.26,
+        9.06,
+        17.02
+      ],
+      "endSec": 1292,
+      "durationSec": 22
+    },
+    {
+      "id": "ep10-th-61",
+      "startSec": 1292,
+      "eyebrow": "ฝึกออกเสียง",
+      "headline": "ขั้น 1 · กำหนดจุดยืน",
+      "kind": "statement",
+      "lines": [
+        "ต้องเลือกแค่หายไปหรืออยู่ต่อไหม?",
+        "อาจไม่หายไปทั้งหมด",
+        "แต่รูปแบบของร้านอาจเปลี่ยนไป"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        10.46,
+        14
+      ],
+      "endSec": 1309,
+      "durationSec": 17
+    },
+    {
+      "id": "ep10-th-62",
+      "startSec": 1309,
+      "eyebrow": "ฝึกออกเสียง",
+      "headline": "ขั้น 2 · หาเหตุผลรองรับ",
+      "kind": "statement",
+      "lines": [
+        "เปรียบเทียบร้านจริงกับการซื้อออนไลน์",
+        "ออนไลน์ → ความเร็วและราคา",
+        "ร้านจริง → ประสบการณ์เลือกหนังสือด้วยตัวเอง"
+      ],
+      "lineOffsetsSec": [
+        2,
+        7.32,
+        13.26
+      ],
+      "endSec": 1326,
+      "durationSec": 17
+    },
+    {
+      "id": "ep10-th-63",
+      "startSec": 1326,
+      "eyebrow": "ฝึกออกเสียง",
+      "headline": "ขั้น 3 · มองภาพระดับสังคม",
+      "kind": "statement",
+      "lines": [
+        "ร้านหนังสือเปลี่ยนหน้าที่อย่างไร?",
+        "คาเฟ่และวงเสวนาดึงคนมาพบกัน"
+      ],
+      "lineOffsetsSec": [
+        2,
+        9.02
+      ],
+      "endSec": 1342,
+      "durationSec": 16
+    },
+    {
+      "id": "ep10-th-64",
+      "startSec": 1342,
+      "eyebrow": "ฝึกออกเสียง",
+      "headline": "ขั้น 4 · คาดการณ์อนาคต",
+      "kind": "statement",
+      "lines": [
+        "ลองแยกตามรูปแบบร้าน",
+        "ร้านที่ขายหนังสืออย่างเดียวอาจลดลง",
+        "ร้านที่สร้างชุมชนได้อาจอยู่ต่อ"
+      ],
+      "lineOffsetsSec": [
+        2.4,
+        7.06,
+        12.02
+      ],
+      "endSec": 1358,
+      "durationSec": 16
+    },
+    {
+      "id": "ep10-th-65",
+      "startSec": 1358,
+      "eyebrow": "ฝึกออกเสียง",
+      "headline": "ลองทบทวนคำตอบของตัวเอง",
+      "kind": "statement",
+      "lines": [
+        "เหตุผลเชื่อมกับตัวอย่างชัดไหม?",
+        "จะนำวิธีนี้ไปฝึกในสองสัปดาห์สุดท้ายอย่างไร?"
+      ],
+      "lineOffsetsSec": [
+        2.38,
+        13
+      ],
+      "endSec": 1377,
+      "durationSec": 19
+    },
+    {
+      "id": "ep10-th-66",
+      "startSec": 1377,
+      "eyebrow": "ฝึกด้วยตัวเอง",
+      "headline": "วางแผน 14 วันสุดท้าย",
+      "kind": "statement",
+      "lines": [
+        "เน้นความสม่ำเสมอ",
+        "แผนมี 3 ช่วง ใช้เวลาฝึกวันละประมาณ 15 นาที"
+      ],
+      "lineOffsetsSec": [
+        2.02,
+        12.06
+      ],
+      "endSec": 1394,
+      "durationSec": 17
+    },
+    {
+      "id": "ep10-th-67",
+      "startSec": 1394,
+      "eyebrow": "ฝึกด้วยตัวเอง",
+      "headline": "วันที่ 1–5 · Shadowing",
+      "kind": "statement",
+      "lines": [
+        "ฝึกพูดตามวันละ 10 นาที",
+        "เลือกคลิปภาษาอังกฤษที่ยาวประมาณหนึ่งนาที",
+        "อ่านออกเสียงพร้อมผู้พูด"
+      ],
+      "lineOffsetsSec": [
+        3.4,
+        8.02,
+        14.08
+      ],
+      "endSec": 1411,
+      "durationSec": 17
+    },
+    {
+      "id": "ep10-th-68",
+      "startSec": 1411,
+      "eyebrow": "ฝึกด้วยตัวเอง",
+      "headline": "เลียนแบบจังหวะการพูด",
+      "kind": "statement",
+      "lines": [
+        "สังเกตว่าผู้พูดหายใจตรงไหน",
+        "เว้นช่วงและเน้นคำตามเสียงที่ได้ยิน"
+      ],
+      "lineOffsetsSec": [
+        2.02,
+        8
+      ],
+      "endSec": 1428,
+      "durationSec": 17
+    },
+    {
+      "id": "ep10-th-69",
+      "startSec": 1428,
+      "eyebrow": "ฝึกด้วยตัวเอง",
+      "headline": "วันที่ 6–10 · Record and Audit",
+      "kind": "statement",
+      "lines": [
+        "เปลี่ยนจากฟังคนอื่นเป็นฟังตัวเอง",
+        "อัดเสียงตอบคำถามวันละสองนาที",
+        "แล้วฟังเพียงรอบเดียวในการฝึกครั้งนี้"
+      ],
+      "lineOffsetsSec": [
+        2.06,
+        8.02,
+        13.16
+      ],
+      "endSec": 1445,
+      "durationSec": 17
+    },
+    {
+      "id": "ep10-th-70",
+      "startSec": 1445,
+      "eyebrow": "ฝึกด้วยตัวเอง",
+      "headline": "ทำไมให้ฟังรอบเดียว?",
+      "kind": "statement",
+      "lines": [
+        "ลองฟังจากมุมของคู่สนทนา",
+        "จุดไหนที่เข้าใจยากเมื่อได้ยินครั้งแรก?"
+      ],
+      "lineOffsetsSec": [
+        2.04,
+        12
+      ],
+      "endSec": 1460,
+      "durationSec": 15
+    },
+    {
+      "id": "ep10-th-71",
+      "startSec": 1460,
+      "eyebrow": "ฝึกด้วยตัวเอง",
+      "headline": "ตรวจสิ่งที่ทำให้ฟังติดขัด",
+      "kind": "statement",
+      "lines": [
+        "ได้ยินเสียงท้าย -s และ -ed ไหม?",
+        "มีช่วงให้พักหายใจระหว่างกลุ่มคำไหม?"
+      ],
+      "lineOffsetsSec": [
+        2,
+        6.1
+      ],
+      "endSec": 1476,
+      "durationSec": 16
+    },
+    {
+      "id": "ep10-th-72",
+      "startSec": 1476,
+      "eyebrow": "ฝึกด้วยตัวเอง",
+      "headline": "วันที่ 11–14 · เตรียมรับความกดดัน",
+      "kind": "statement",
+      "lines": [
+        "ลองจัดที่นั่งแบบวันสอบ",
+        "ฝึกสบตาและรักษาน้ำเสียงให้อบอุ่น"
+      ],
+      "lineOffsetsSec": [
+        2.12,
+        12.1
+      ],
+      "endSec": 1496,
+      "durationSec": 20
+    },
+    {
+      "id": "ep10-th-73",
+      "startSec": 1496,
+      "eyebrow": "ฝึกด้วยตัวเอง",
+      "headline": "ซ้อมครบทั้งสามช่วง",
+      "kind": "statement",
+      "lines": [
+        "จำลองการสอบพูดเต็มรอบ",
+        "จับเวลา 13 นาที ตั้งแต่ Part 1 ถึง Part 3",
+        "พูดต่อเนื่องโดยไม่เริ่มใหม่"
+      ],
+      "lineOffsetsSec": [
+        2.3,
+        6.1,
+        10.04
+      ],
+      "endSec": 1514,
+      "durationSec": 18
+    },
+    {
+      "id": "ep10-th-74",
+      "startSec": 1514,
+      "eyebrow": "ฝึกด้วยตัวเอง",
+      "headline": "ทบทวนสิ่งที่ฝึกได้",
+      "kind": "statement",
+      "lines": [
+        "แยกการพูดเป็นทักษะย่อย",
+        "วางเหตุผลสี่ขั้นแล้วฝึกจังหวะเสียง"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        13
+      ],
+      "endSec": 1536,
+      "durationSec": 22
+    },
+    {
+      "id": "ep10-th-75",
+      "startSec": 1536,
+      "eyebrow": "ฝึกด้วยตัวเอง",
+      "headline": "ให้ผู้ฟังเข้าใจความคิดที่ซับซ้อน",
+      "kind": "statement",
+      "lines": [
+        "ใช้แผนฝึกให้คล่องขึ้นทีละวัน",
+        "นึกถึงคู่สนทนาที่อยู่ตรงหน้า",
+        "อธิบายให้ชัดด้วยภาษาที่เป็นธรรมชาติ"
+      ],
+      "lineOffsetsSec": [
+        2,
+        11.08,
+        20
+      ],
+      "endSec": 1564,
+      "durationSec": 28
+    },
+    {
+      "id": "ep10-th-76",
+      "startSec": 1564,
+      "eyebrow": "ฝึกด้วยตัวเอง",
+      "headline": "หลังสอบจะใช้ทักษะนี้ที่ไหน?",
+      "kind": "statement",
+      "lines": [
+        "ลองนำโครงสี่ขั้นไปอธิบายความเห็น",
+        "เน้นคำที่อยากให้ผู้ฟังจำ",
+        "ใช้นำเสนองาน เจรจา หรือแลกเปลี่ยนมุมมอง"
+      ],
+      "lineOffsetsSec": [
+        4.56,
+        11,
+        20.08
+      ],
+      "endSec": 1590,
+      "durationSec": 26
+    },
+    {
+      "id": "ep10-th-77",
+      "startSec": 1590,
+      "eyebrow": "ฝึกด้วยตัวเอง",
+      "headline": "ย้อนมาที่ภาพเอกซเรย์",
+      "kind": "statement",
+      "lines": [
+        "ผลของการสื่อสารอยู่ที่คนฟัง",
+        "เราทำให้เรื่องที่ซับซ้อนชัดขึ้นได้",
+        "ฝึกอธิบายทีละเรื่องด้วยเสียงของตัวเอง"
+      ],
+      "lineOffsetsSec": [
+        2.06,
+        11.1,
+        19
+      ],
+      "endSec": 1614.321,
+      "durationSec": 24.321
+    }
+  ]
+}
