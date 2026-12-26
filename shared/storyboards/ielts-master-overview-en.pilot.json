@@ -1,0 +1,702 @@
+{
+  "schemaVersion": 2,
+  "episodeId": "ielts-master-overview",
+  "epNumber": "EP 00",
+  "lang": "en",
+  "title": "IELTS 2026 Master Guide: Computer Baseline, Writing on Paper & Strategy Shift",
+  "targetBadge": "Band 8.0+",
+  "headerLabel": "IELTS  /  OVERVIEW  •  EN",
+  "audioPolicy": "original_notebooklm_only_zero_music_zero_synthetic_tts",
+  "clipStartSec": 0,
+  "clipEndSec": 420,
+  "slides": [
+    {
+      "id": "en-s01-cheat-code-myth",
+      "kind": "statement",
+      "startSec": 0,
+      "endSec": 19,
+      "durationSec": 19,
+      "eyebrow": "EP 00 · OPENING MINDSET",
+      "headline": "Why Every Test-Taker Hunts for a Cheat Code",
+      "narrationCue": "0.0s-18.8s: universal human instinct to look for the cheat code, treat exams like a video game speedrun",
+      "lines": [
+        "High-stakes exams trigger one universal instinct:",
+        "Looking for a shortcut cheat code"
+      ],
+      "lineOffsetsSec": [
+        4.9,
+        10.1
+      ],
+      "lineCuePatterns": [
+        "standardized tests",
+        "cheat code"
+      ],
+      "tiles": [
+        {
+          "label": "High-Stakes Test",
+          "sub": "Universal pressure",
+          "tone": "cream"
+        },
+        {
+          "label": "Video-Game Speedrun",
+          "sub": "Looking for shortcuts",
+          "tone": "terracotta"
+        }
+      ],
+      "tileOffsetsSec": [
+        4,
+        14.9
+      ],
+      "tileCuePatterns": [
+        "high-stakes",
+        "speedrun|speed run"
+      ],
+      "takeaway": "We treat high-stakes exams like a game to speedrun",
+      "takeawayOffsetSec": 15,
+      "takeawayCuePattern": "speed run|speedrun"
+    },
+    {
+      "id": "en-s02-words-in-score-out",
+      "kind": "diagram",
+      "startSec": 19,
+      "endSec": 44,
+      "durationSec": 25,
+      "eyebrow": "THE OLD TEMPLATE ILLUSION",
+      "headline": "The Traditional Memorization Formula",
+      "narrationCue": "19.2s-43.5s: memorize obscure vocabulary (20.9s), fancy essay template (29.2s), hand you Band 8.0 (34.3s), words in score out feels predictable (39.5-42.2s)",
+      "nodes": [
+        {
+          "step": "01",
+          "title": "Obscure Word Lists",
+          "detail": "Memorize rare words outside natural usage"
+        },
+        {
+          "step": "02",
+          "title": "Rigid Essay Template",
+          "detail": "Plug ideas into labyrinthine pre-written frames"
+        },
+        {
+          "step": "03",
+          "title": "Expected Band 8.0?",
+          "detail": "Assumes examiners merely tick formula boxes"
+        }
+      ],
+      "revealOffsetsSec": [
+        2,
+        10.2,
+        15.5
+      ],
+      "revealCuePatterns": [
+        "obscure vocabulary",
+        "essay template",
+        "band 8\\.0"
+      ],
+      "callout": "'Words in → score out' feels predictable, yet creates a dangerous mindset",
+      "calloutOffsetSec": 21.5,
+      "calloutCuePattern": "score out|predictable"
+    },
+    {
+      "id": "en-s03-2026-hostility",
+      "kind": "comparison",
+      "startSec": 44,
+      "endSec": 73,
+      "durationSec": 29,
+      "eyebrow": "2026 REALITY CHECK",
+      "headline": "2026 IELTS Shatters the Binary Hack Illusion",
+      "narrationCue": "44.0s-72.5s: false sense of security (49.0s), transactional binary system from a decade ago (58.1s), resistant and actively hostile to rote memorization (70.8s)",
+      "leftTitle": "Old Transactional Myth",
+      "rightTitle": "2026 IELTS Reality",
+      "rows": [
+        {
+          "label": "Mindset",
+          "left": "Treats language as a hackable binary formula",
+          "right": "Creates a completely false sense of security"
+        },
+        {
+          "label": "Era",
+          "left": "Partially worked one or two decades ago",
+          "right": "2026 exam completely shatters that illusion"
+        },
+        {
+          "label": "Memorization",
+          "left": "Relies on rote scripts & memorized lists",
+          "right": "Resistant to rote drills — actively hostile"
+        }
+      ],
+      "revealOffsetsSec": [
+        5,
+        14.2,
+        26.9
+      ],
+      "revealCuePatterns": [
+        "false sense of security",
+        "decade",
+        "memorization"
+      ]
+    },
+    {
+      "id": "en-s04-guide-stakes",
+      "kind": "hero",
+      "startSec": 73,
+      "endSec": 103,
+      "durationSec": 30,
+      "eyebrow": "ELOFOCUS IELTS 2026 MASTER GUIDE",
+      "headline": "High-Stakes Pathways Covered in the Guide",
+      "badge": "2026 Guide",
+      "subline": "Systematically hostile to rote scripts — built for candidates whose admission or visa depends on genuine precision.",
+      "narrationCue": "73.0s-103.0s: systematically hostile, EloFocus IELTS 2026 Master Guide, top-tier university (91.7s), competitive MBA (94.1s), skilled migration (98.4s)",
+      "metrics": [
+        {
+          "label": "University",
+          "value": "Academic",
+          "note": "Top-tier bachelor's & master's admission"
+        },
+        {
+          "label": "Business School",
+          "value": "MBA",
+          "note": "Competitive global MBA cutoffs"
+        },
+        {
+          "label": "Migration",
+          "value": "GT",
+          "note": "Skilled visa points & work pathways"
+        }
+      ],
+      "revealOffsetsSec": [
+        18.8,
+        21.2,
+        25.5
+      ],
+      "revealCuePatterns": [
+        "university",
+        "MBA",
+        "migration"
+      ]
+    },
+    {
+      "id": "en-s05-rebuild-mental-model",
+      "kind": "math_board",
+      "startSec": 103,
+      "endSec": 127,
+      "durationSec": 24,
+      "eyebrow": "REBUILDING YOUR MENTAL MODEL",
+      "headline": "What IELTS 2026 Actually Measures",
+      "narrationCue": "103.0s-126.3s: Band 8.0+ life-changing (103.3s), rebuild mental model, unforgiving hyper-precise natural communication (118.7s) under strict time pressure (121.6s), magnitude of shift (123.5s)",
+      "prompt": "Tear Down the Old Mental Model — Focus on Three Core Demands",
+      "items": [
+        {
+          "badge": "Target Stakes",
+          "value": "Band 8.0+",
+          "note": "Life-changing threshold",
+          "tone": "cream"
+        },
+        {
+          "badge": "Precision",
+          "value": "Natural",
+          "note": "Hyper-precise real communication",
+          "tone": "gold"
+        },
+        {
+          "badge": "Constraint",
+          "value": "Strict Clock",
+          "note": "Zero hesitation margin",
+          "tone": "terracotta"
+        }
+      ],
+      "itemOffsetsSec": [
+        0.8,
+        15.8,
+        18.6
+      ],
+      "itemCuePatterns": [
+        "band 8\\.0",
+        "natural communication",
+        "time pressure"
+      ],
+      "result": {
+        "label": "2026 Shift",
+        "value": "Major Shift",
+        "explanation": "The magnitude of this year's shift cannot be overstated"
+      },
+      "resultOffsetSec": 20.5,
+      "resultCuePattern": "magnitude|cannot be overstated"
+    },
+    {
+      "id": "en-s06-why-rubrics-penalize",
+      "kind": "comparison",
+      "startSec": 127,
+      "endSec": 156,
+      "durationSec": 29,
+      "eyebrow": "WHY INSTITUTIONS DEMANDED CHANGE",
+      "headline": "What Universities & Visa Bodies Actually Want",
+      "narrationCue": "127.2s-156.0s: 10-year restructuring (132.5s), universities and immigration bodies (137.5s) want proof you survive and thrive, not a thesaurus (147.6s)",
+      "leftTitle": "Old 'Walking Thesaurus' Approach",
+      "rightTitle": "2026 Real-World Proof",
+      "rows": [
+        {
+          "label": "10-Year Shift",
+          "left": "Predictable memorized stock phrases",
+          "right": "Most fundamental IELTS reset in 10 years"
+        },
+        {
+          "label": "Stakeholders",
+          "left": "Trained for classroom word quizzes",
+          "right": "Universities & immigration need real fluency"
+        },
+        {
+          "label": "Everyday Voice",
+          "left": "Sounds like a walking thesaurus",
+          "right": "Natural register built to survive and thrive"
+        }
+      ],
+      "revealOffsetsSec": [
+        5.6,
+        10.5,
+        20.8
+      ],
+      "revealCuePatterns": [
+        "10 years",
+        "universities",
+        "source|thesaurus"
+      ]
+    },
+    {
+      "id": "en-s07-rehearsed-scripts-penalty",
+      "kind": "diagram",
+      "startSec": 156,
+      "endSec": 177.5,
+      "durationSec": 21.5,
+      "eyebrow": "SCORING RUBRIC ENFORCEMENT",
+      "headline": "Rehearsed Scripts Trigger Aggressive Penalties",
+      "narrationCue": "156.0s-177.1s: rehearsed scripts caught (156.5s) and penalized aggressively (162.9s); equip real tools (168.0s); rebuild strategy from the ground up (175.0s)",
+      "nodes": [
+        {
+          "step": "01",
+          "title": "Rehearsed Scripts",
+          "detail": "Rubrics are specifically tuned to spot stock lines"
+        },
+        {
+          "step": "02",
+          "title": "Aggressive Penalty",
+          "detail": "Memorized answers trigger immediate score caps"
+        },
+        {
+          "step": "03",
+          "title": "Rebuild Strategy",
+          "detail": "Build flexible tools from the ground up"
+        }
+      ],
+      "revealOffsetsSec": [
+        0.5,
+        7,
+        12.2
+      ],
+      "revealCuePatterns": [
+        "scripts|rubrics",
+        "penalize",
+        "actual tools|ground up"
+      ],
+      "callout": "We are rebuilding your IELTS strategy from the ground up",
+      "calloutOffsetSec": 19,
+      "calloutCuePattern": "ground up"
+    },
+    {
+      "id": "en-s08-deep-dive-roadmap",
+      "kind": "roadmap",
+      "startSec": 177.5,
+      "endSec": 207.5,
+      "durationSec": 30,
+      "eyebrow": "WHAT THIS DEEP DIVE COVERS",
+      "headline": "Four Pillars Inside the IELTS 2026 Master Guide",
+      "narrationCue": "177.6s-207.5s: 1) new delivery options (179.7s), 2) confusing rounding math (189.7s), 3) Thai L1 interference traps (197.5s), 4) interactive audio drills (205.6s)",
+      "milestones": [
+        {
+          "phase": "Pillar 01",
+          "title": "New Delivery Options",
+          "detail": "Physical test-day reality as old paper days fade"
+        },
+        {
+          "phase": "Pillar 02",
+          "title": "Band Rounding Math",
+          "detail": "Demystifying how your final score is calculated"
+        },
+        {
+          "phase": "Pillar 03",
+          "title": "Thai L1 Language Traps",
+          "detail": "High-frequency interferences to diagnose and fix"
+        },
+        {
+          "phase": "Pillar 04",
+          "title": "Interactive Audio Drills",
+          "detail": "Active practice loops to sharpen exam reflexes"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.2,
+        12.3,
+        20,
+        28.2
+      ],
+      "revealCuePatterns": [
+        "delivery options",
+        "rounding math",
+        "native speakers|interferences",
+        "audio drills"
+      ]
+    },
+    {
+      "id": "en-s09-mechanics-over-panic",
+      "kind": "statement",
+      "startSec": 207.5,
+      "endSec": 237.5,
+      "durationSec": 30,
+      "eyebrow": "EXAM ARCHITECTURE FIRST",
+      "headline": "Remove Mystery — Replace Panic with Mechanics",
+      "narrationCue": "207.5s-237.5s: 8-week cognitive endurance plan (210.4s), understanding exam architecture removes mystery, replaces panic with mechanics (220.5s); start with physical logistical reality of 2026 exam room",
+      "lines": [
+        "8-Week Cognitive Endurance Plan across all skills",
+        "Remove mystery — replace panic with mechanics"
+      ],
+      "lineOffsetsSec": [
+        3,
+        13.5
+      ],
+      "lineCuePatterns": [
+        "Endurance",
+        "removes mystery"
+      ],
+      "tiles": [
+        {
+          "label": "Architecture First",
+          "sub": "Before vocab or grammar",
+          "tone": "cream"
+        },
+        {
+          "label": "2026 Exam Room",
+          "sub": "Physical test-day reality",
+          "tone": "terracotta"
+        }
+      ],
+      "tileOffsetsSec": [
+        22.5,
+        27
+      ],
+      "takeaway": "Master physical test-day logistics before drilling questions",
+      "takeawayOffsetSec": 28
+    },
+    {
+      "id": "en-s10-mid2026-computer-shift",
+      "kind": "comparison",
+      "startSec": 237.5,
+      "endSec": 276.5,
+      "durationSec": 39,
+      "speechWarranted": true,
+      "pacingReason": "Complete contrast from tactile room setup (238.8s) through ballroom paper phase-out (266s) to IELTS on Computer baseline (272.4s) plus 4s readable dwell",
+      "eyebrow": "TEST-DAY LOGISTICS",
+      "headline": "How the Physical Exam Room Changed",
+      "narrationCue": "238.8s-276.5s: tactile experience, hotel ballroom (252.5s), erasing graphite paper booklet (258.2s), phased out mid-2026 (266.0s), new global baseline IELTS on Computer (272.4s)",
+      "factNote": "Global baseline shifted to IELTS on Computer in mid-2026; local hybrid Writing options remain in select centres (covered next).",
+      "factNoteOffsetSec": 35.1,
+      "factNoteCuePattern": "on Computer",
+      "leftTitle": "Legacy Ballroom Setup",
+      "rightTitle": "2026 Exam Reality",
+      "rows": [
+        {
+          "label": "Test Venue",
+          "left": "Echoing hotel ballroom with hundreds of desks",
+          "right": "Old mass-hall testing model is fading out"
+        },
+        {
+          "label": "Paperwork",
+          "left": "Pencil, eraser & graphite on paper booklets",
+          "right": "Standard paper-based phased out mid-2026"
+        },
+        {
+          "label": "New Baseline",
+          "left": "Legacy full-paper era officially ended",
+          "right": "IELTS on Computer is the new global baseline"
+        }
+      ],
+      "revealOffsetsSec": [
+        15.1,
+        28.6,
+        35
+      ],
+      "revealCuePatterns": [
+        "ballroom",
+        "mid-2026",
+        "on Computer"
+      ]
+    },
+    {
+      "id": "en-s11-screen-vs-pdf-practice",
+      "kind": "statement",
+      "startSec": 276.5,
+      "endSec": 296.5,
+      "durationSec": 20,
+      "eyebrow": "STUDY HABIT WARNING",
+      "headline": "Stop Practicing Exclusively on Printed PDFs",
+      "narrationCue": "276.5s-296.5s: drilling printed PDFs at kitchen table (277.3s); reading on a glowing screen changes processing (283.0s); tremendous upside is turnaround speed (293.8s)",
+      "lines": [
+        "Drilling only printed PDFs builds the wrong reflexes",
+        "Reading on a screen changes how you process text"
+      ],
+      "lineOffsetsSec": [
+        0.9,
+        6.6
+      ],
+      "lineCuePatterns": [
+        "printed PDFs",
+        "glowing screen"
+      ],
+      "tiles": [
+        {
+          "label": "Printed PDF Habit",
+          "sub": "Mismatches screen workflow",
+          "tone": "cream"
+        },
+        {
+          "label": "Screen Interface",
+          "sub": "Train digital scanning habits",
+          "tone": "terracotta"
+        }
+      ],
+      "tileOffsetsSec": [
+        2.2,
+        10
+      ],
+      "takeaway": "Tremendous candidate upside: unprecedented turnaround speed",
+      "takeawayOffsetSec": 17.4,
+      "takeawayCuePattern": "turnaround"
+    },
+    {
+      "id": "en-s12-turnaround-speed-chart",
+      "kind": "chart",
+      "startSec": 296.5,
+      "endSec": 324.5,
+      "durationSec": 28,
+      "eyebrow": "VERIFIED TURNAROUND SPEED (DAYS)",
+      "headline": "Score Turnaround Speed: Computer vs. Legacy Paper",
+      "narrationCue": "296.8s-324.6s: 1-5 days globally (300.9s), typically 1-2 days in Thailand (307.7s) vs waiting two full weeks / 14 days in the past (311.3s)",
+      "legendLeft": "Minimum Days",
+      "legendRight": "Typical Max Days",
+      "yMin": 0,
+      "yMax": 16,
+      "yPrefix": "",
+      "ySuffix": "d",
+      "series": [
+        {
+          "label": "Global Computer",
+          "acad": 1,
+          "gt": 5,
+          "listen": 1
+        },
+        {
+          "label": "Thailand Computer",
+          "acad": 1,
+          "gt": 2,
+          "listen": 1
+        },
+        {
+          "label": "Legacy Full-Paper",
+          "acad": 13,
+          "gt": 14,
+          "listen": 13
+        }
+      ],
+      "revealOffsetsSec": [
+        4.5,
+        11.3,
+        15
+      ],
+      "revealCuePatterns": [
+        "one to five",
+        "one to two",
+        "two full weeks"
+      ],
+      "footnote": "Faster 1–2 day turnaround in Thailand replaces the agonizing 2-week wait before university or visa deadlines.",
+      "footnoteOffsetSec": 22.5
+    },
+    {
+      "id": "en-s13-idp-silom-oct6",
+      "kind": "math_board",
+      "startSec": 324.5,
+      "endSec": 357.5,
+      "durationSec": 33,
+      "speechWarranted": true,
+      "pacingReason": "Complete Bangkok IDP Silom hybrid announcement from 324.6s (Oct 6) through 355.5s (1-2 day turnaround) with 2.6s readable dwell",
+      "eyebrow": "THAILAND TEST-CENTRE UPDATE",
+      "headline": "A Major New Test-Centre Option",
+      "narrationCue": "324.6s-357.5s: Oct 6 2026 Bangkok (325.4s-328.9s), IDP IELTS Silom test centre (335.1s), IELTS on computer writing on paper (343.2s), fee ~8,860 THB (349.7s), 1-2 day turnaround (354.8s)",
+      "factNote": "IDP IELTS Silom, Bangkok · Available for Academic & General Training (IELTS for UKVI remains on computer).",
+      "factNoteOffsetSec": 20,
+      "factNoteCuePattern": "writing on paper",
+      "prompt": "Verified Official Details Announced for Test-Takers",
+      "items": [
+        {
+          "badge": "Launch Date",
+          "value": "6 Oct 2026",
+          "note": "Bangkok test centre",
+          "tone": "cream"
+        },
+        {
+          "badge": "IDP Silom Fee",
+          "value": "THB 8,860",
+          "note": "Identical to computer",
+          "tone": "gold"
+        },
+        {
+          "badge": "Turnaround",
+          "value": "1–2 Days",
+          "note": "Same rapid release",
+          "tone": "terracotta"
+        }
+      ],
+      "itemOffsetsSec": [
+        4.5,
+        25.4,
+        30.4
+      ],
+      "itemCuePatterns": [
+        "Bangkok",
+        "8,860",
+        "one-to-two-day|turnaround"
+      ],
+      "result": {
+        "label": "Official Name",
+        "value": "Hybrid",
+        "explanation": "IELTS on Computer (Writing on Paper) — launched at IDP IELTS Silom"
+      },
+      "resultOffsetSec": 19,
+      "resultCuePattern": "writing on paper"
+    },
+    {
+      "id": "en-s14-hybrid-mechanics",
+      "kind": "diagram",
+      "startSec": 357.5,
+      "endSec": 376.5,
+      "durationSec": 19,
+      "eyebrow": "HOW WRITING ON PAPER WORKS",
+      "headline": "Section-by-Section Hybrid Exam Mechanics",
+      "narrationCue": "357.5s-376.3s: Listening and Reading on computer with digital highlighting and split-screen (359.3s); Writing prompts on monitor (368.8s) while handwriting Task 1 and Task 2 on official paper sheets (369.2-373.1s)",
+      "nodes": [
+        {
+          "step": "L+R",
+          "title": "On Computer",
+          "detail": "Digital highlighting & split-screen reading"
+        },
+        {
+          "step": "W",
+          "title": "Prompts On-Screen",
+          "detail": "Task 1 & Task 2 displayed cleanly on monitor"
+        },
+        {
+          "step": "PEN",
+          "title": "Handwritten Sheets",
+          "detail": "Hand-write Task 1 & 2 on official paper sheets"
+        }
+      ],
+      "revealOffsetsSec": [
+        2,
+        11.4,
+        13
+      ],
+      "revealCuePatterns": [
+        "listening and reading",
+        "monitor",
+        "hand-write"
+      ],
+      "callout": "Computer speed for Listening & Reading, official paper answer sheets for Writing",
+      "calloutOffsetSec": 15.7,
+      "calloutCuePattern": "paper answer sheets"
+    },
+    {
+      "id": "en-s15-cognitive-deceleration",
+      "kind": "comparison",
+      "startSec": 376.5,
+      "endSec": 405,
+      "durationSec": 28.5,
+      "eyebrow": "WRITING PSYCHOLOGY",
+      "headline": "Why Handwriting Can Improve Essay Structure",
+      "narrationCue": "376.3s-405.0s: different neural pathway (382.4s); typing too fast so fingers outpace structural planning (388.1s); pen forces slight deceleration (394.9s) -> better paragraph planning & vocab (400-405s)",
+      "leftTitle": "Fast Typing Risk",
+      "rightTitle": "Handwriting Deceleration",
+      "rows": [
+        {
+          "label": "Pacing",
+          "left": "Fingers can outpace structural planning",
+          "right": "Different neural pathway slows rush"
+        },
+        {
+          "label": "Planning",
+          "left": "Tempts rambling before outlining ideas",
+          "right": "Slight pen deceleration aids structure"
+        },
+        {
+          "label": "Draft Quality",
+          "left": "Risk of looser wording under speed",
+          "right": "More deliberate paragraphs & vocabulary"
+        }
+      ],
+      "revealOffsetsSec": [
+        11.6,
+        18.5,
+        24.5
+      ],
+      "revealCuePatterns": [
+        "too fast",
+        "deceleration",
+        "paragraph planning"
+      ]
+    },
+    {
+      "id": "en-s16-best-of-both-worlds",
+      "kind": "statement",
+      "startSec": 405,
+      "endSec": 420,
+      "durationSec": 15,
+      "eyebrow": "DELIVERY TAKEAWAY",
+      "headline": "Balancing Speed and Planning Clarity",
+      "narrationCue": "405.0s-419.8s: stronger logical cohesion (406.8s), best of both worlds (410.7s), modern digital interface for receptive skills (413.0-415.2s), tactile comfort for productive skills (417.6-419.8s)",
+      "lines": [
+        "Digital interface for receptive skills (Listening & Reading)",
+        "Tactile comfort when composing essays"
+      ],
+      "lineOffsetsSec": [
+        8,
+        12.7
+      ],
+      "lineCuePatterns": [
+        "digital interface",
+        "tactile comfort"
+      ],
+      "tiles": [
+        {
+          "label": "Logical Cohesion",
+          "sub": "Stronger essay flow",
+          "tone": "cream"
+        },
+        {
+          "label": "Receptive (L/R)",
+          "sub": "Speed on computer",
+          "tone": "terracotta"
+        },
+        {
+          "label": "Productive (W)",
+          "sub": "Tactile pen control",
+          "tone": "sage"
+        }
+      ],
+      "tileOffsetsSec": [
+        1.8,
+        9.2,
+        14
+      ],
+      "tileCuePatterns": [
+        "cohesion",
+        "receptive skills",
+        "productive"
+      ]
+    }
+  ]
+}

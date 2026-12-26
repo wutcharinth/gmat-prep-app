@@ -1,0 +1,1483 @@
+{
+  "schemaVersion": 2,
+  "episodeId": "ielts-speaking-p1-p2",
+  "epNumber": 9,
+  "lang": "th",
+  "title": "Speaking · Parts 1 & 2",
+  "targetBadge": "IELTS",
+  "headerLabel": "EP 09 · Speaking · Parts 1 & 2 (TH)",
+  "audioPolicy": "original_notebooklm_only_zero_music_zero_synthetic_tts",
+  "clipStartSec": 0,
+  "clipEndSec": 1640.815,
+  "slides": [
+    {
+      "id": "ep09-th-1",
+      "startSec": 0,
+      "eyebrow": "วันสอบพูด",
+      "headline": "ฟังเหมือนกำลังคุยหรือท่องบท?",
+      "kind": "statement",
+      "lines": [
+        "ลองนึกถึงคำถามง่าย ๆ ในห้องสอบ",
+        "“Every coin has two sides.”"
+      ],
+      "lineOffsetsSec": [
+        2.42,
+        18.22
+      ],
+      "endSec": 25,
+      "durationSec": 25
+    },
+    {
+      "id": "ep09-th-2",
+      "startSec": 25,
+      "eyebrow": "วันสอบพูด",
+      "headline": "ผู้ฟังสังเกตอะไรได้บ้าง?",
+      "kind": "statement",
+      "lines": [
+        "เราอาจคิดว่าสำนวนยากทำให้ดูเก่ง",
+        "แต่คำตอบที่ท่องมาอาจฟังไม่เป็นธรรมชาติ"
+      ],
+      "lineOffsetsSec": [
+        2.06,
+        10.02
+      ],
+      "endSec": 47,
+      "durationSec": 22
+    },
+    {
+      "id": "ep09-th-3",
+      "startSec": 47,
+      "eyebrow": "วันสอบพูด",
+      "headline": "กับดักของสูตรสำเร็จ",
+      "kind": "statement",
+      "lines": [
+        "ลองนึกถึงการป้อนคำสั่งเข้าคอมพิวเตอร์",
+        "ใส่ศัพท์ยากกับบทสำเร็จรูปแล้วจะเกิดอะไรขึ้น?",
+        "ผู้ฟังยังต้องเข้าใจสิ่งที่เราจะสื่อ"
+      ],
+      "lineOffsetsSec": [
+        2.02,
+        14.02,
+        21.02
+      ],
+      "endSec": 72,
+      "durationSec": 25
+    },
+    {
+      "id": "ep09-th-4",
+      "startSec": 72,
+      "eyebrow": "วันสอบพูด",
+      "headline": "เริ่มที่วิธีคิดของผู้พูด",
+      "kind": "statement",
+      "lines": [
+        "สำรวจเกณฑ์ที่ใช้ประเมิน",
+        "ฝึกตอบคำถามสั้นและเล่าเรื่องยาว"
+      ],
+      "lineOffsetsSec": [
+        2.04,
+        17.04
+      ],
+      "endSec": 99,
+      "durationSec": 27
+    },
+    {
+      "id": "ep09-th-5",
+      "startSec": 99,
+      "eyebrow": "วันสอบพูด",
+      "headline": "ตรวจรายละเอียดกับศูนย์สอบ",
+      "kind": "statement",
+      "lines": [
+        "ตัวอย่างในไทย → รูปแบบการจัดสอบ",
+        "แยกตัวเลือกของข้อเขียนออกจากการสอบพูด"
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        18
+      ],
+      "endSec": 125,
+      "durationSec": 26
+    },
+    {
+      "id": "ep09-th-6",
+      "startSec": 125,
+      "eyebrow": "วันสอบพูด",
+      "headline": "อ่านตารางแปลงคะแนนอย่างไร?",
+      "kind": "statement",
+      "lines": [
+        "ดูว่าตารางนั้นใช้กับทักษะใด",
+        "ใช้ตัวเลขเป็นแนวทางโดยประมาณ"
+      ],
+      "lineOffsetsSec": [
+        2.04,
+        15.04
+      ],
+      "endSec": 150,
+      "durationSec": 25
+    },
+    {
+      "id": "ep09-th-7",
+      "startSec": 150,
+      "eyebrow": "วันสอบพูด",
+      "headline": "เป้าหมายของการฝึกพูด",
+      "kind": "statement",
+      "lines": [
+        "ตัวเลขเป้าหมายบอกอะไรเราได้บ้าง?",
+        "ลองฟังว่าผู้สอบสื่อความคิดได้ชัดแค่ไหน"
+      ],
+      "lineOffsetsSec": [
+        2,
+        16.08
+      ],
+      "endSec": 175,
+      "durationSec": 25
+    },
+    {
+      "id": "ep09-th-8",
+      "startSec": 175,
+      "eyebrow": "วันสอบพูด",
+      "headline": "ก่อนวางโครงคำตอบ",
+      "kind": "statement",
+      "lines": [
+        "ผู้ฟังจะประเมินจากสิ่งที่เราแสดงออก",
+        "ต้องฟังทั้งวิธีพูดและภาษาที่เลือกใช้"
+      ],
+      "lineOffsetsSec": [
+        2.1,
+        17.02
+      ],
+      "endSec": 200,
+      "durationSec": 25
+    },
+    {
+      "id": "ep09-th-9",
+      "startSec": 200,
+      "eyebrow": "วันสอบพูด",
+      "headline": "เกณฑ์การพูดมีน้ำหนักเท่าไร?",
+      "kind": "statement",
+      "lines": [
+        "พิจารณาแต่ละทักษะแยกกัน",
+        "เกณฑ์ 4 ด้าน → ด้านละ 25%"
+      ],
+      "lineOffsetsSec": [
+        2,
+        14.06
+      ],
+      "endSec": 225,
+      "durationSec": 25
+    },
+    {
+      "id": "ep09-th-10",
+      "startSec": 225,
+      "eyebrow": "วันสอบพูด",
+      "headline": "1 · Fluency and Coherence",
+      "kind": "statement",
+      "lines": [
+        "พูดเร็วแค่ไหนถึงจะดี?",
+        "เล่าได้ต่อเนื่องและเชื่อมความคิดให้ผู้ฟังตามทัน"
+      ],
+      "lineOffsetsSec": [
+        2,
+        13.3
+      ],
+      "endSec": 250,
+      "durationSec": 25
+    },
+    {
+      "id": "ep09-th-11",
+      "startSec": 250,
+      "eyebrow": "วันสอบพูด",
+      "headline": "2 · Lexical Resource",
+      "kind": "statement",
+      "lines": [
+        "ใช้คำได้หลากหลายแค่ไหน?",
+        "ดูว่าคำที่เลือกเข้ากับสถานการณ์หรือเปล่า"
+      ],
+      "lineOffsetsSec": [
+        2.14,
+        16.08
+      ],
+      "endSec": 275,
+      "durationSec": 25
+    },
+    {
+      "id": "ep09-th-12",
+      "startSec": 275,
+      "eyebrow": "วันสอบพูด",
+      "headline": "สำนวนที่คุ้นหูเหมาะกับคำตอบไหม?",
+      "kind": "statement",
+      "lines": [
+        "“It’s raining cats and dogs.”",
+        "ลองเลือกคำที่ใช้จริงเวลาเล่าเรื่องอากาศ"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        14
+      ],
+      "endSec": 300,
+      "durationSec": 25
+    },
+    {
+      "id": "ep09-th-13",
+      "startSec": 300,
+      "eyebrow": "วันสอบพูด",
+      "headline": "3 · Grammatical Range and Accuracy",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "ความหลากหลาย",
+          "detail": "เลือกโครงสร้างตามความหมาย"
+        },
+        {
+          "step": "2",
+          "title": "ความถูกต้อง",
+          "detail": "ควบคุมรูปประโยคที่ใช้"
+        }
+      ],
+      "revealOffsetsSec": [
+        2,
+        15.12
+      ],
+      "endSec": 325,
+      "durationSec": 25
+    },
+    {
+      "id": "ep09-th-14",
+      "startSec": 325,
+      "eyebrow": "วันสอบพูด",
+      "headline": "4 · Pronunciation",
+      "kind": "statement",
+      "lines": [
+        "ผู้ฟังเข้าใจเราได้ง่ายไหม?",
+        "ออกเสียงให้ชัดโดยใช้สำเนียงของตัวเอง"
+      ],
+      "lineOffsetsSec": [
+        2,
+        14.18
+      ],
+      "endSec": 350,
+      "durationSec": 25
+    },
+    {
+      "id": "ep09-th-15",
+      "startSec": 350,
+      "eyebrow": "วันสอบพูด",
+      "headline": "คุยกับผู้ฟังตรงหน้า",
+      "kind": "statement",
+      "lines": [
+        "ลองเปลี่ยนจากการรายงานเป็นการสนทนา",
+        "เวลาสอบพูดรวมประมาณ 11–14 นาที"
+      ],
+      "lineOffsetsSec": [
+        2.06,
+        20
+      ],
+      "endSec": 375,
+      "durationSec": 25
+    },
+    {
+      "id": "ep09-th-16",
+      "startSec": 375,
+      "eyebrow": "วันสอบพูด",
+      "headline": "สามช่วงของการสนทนา",
+      "kind": "statement",
+      "lines": [
+        "Part 1 → คุยเรื่องใกล้ตัว 4–5 นาที",
+        "ลองฝึกตอบสั้น ๆ 2–4 ประโยค"
+      ],
+      "lineOffsetsSec": [
+        2,
+        14.1
+      ],
+      "endSec": 391,
+      "durationSec": 16
+    },
+    {
+      "id": "ep09-th-17",
+      "startSec": 391,
+      "eyebrow": "วันสอบพูด",
+      "headline": "จากการเล่าเรื่องสู่การอภิปราย",
+      "kind": "statement",
+      "lines": [
+        "Part 2 → รับบัตรหัวข้อ",
+        "เตรียม 1 นาที แล้วพูด 1–2 นาที",
+        "Part 3 → คุยต่อเชิงลึก 4–5 นาที"
+      ],
+      "lineOffsetsSec": [
+        2.1,
+        10.14,
+        19.1
+      ],
+      "endSec": 415,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-th-18",
+      "startSec": 415,
+      "eyebrow": "Part 1",
+      "headline": "คำตอบสั้นแค่ไหนถึงพอดี?",
+      "kind": "statement",
+      "lines": [
+        "เลือกใจความสำคัญของคำตอบ",
+        "ลองฟังตัวอย่างเรื่องการทำอาหาร"
+      ],
+      "lineOffsetsSec": [
+        2.06,
+        17.08
+      ],
+      "endSec": 435,
+      "durationSec": 20
+    },
+    {
+      "id": "ep09-th-19",
+      "startSec": 435,
+      "eyebrow": "Part 1",
+      "headline": "Do you like cooking?",
+      "kind": "statement",
+      "lines": [
+        "“No, I’m busy.”",
+        "ถ้าหยุดแค่นี้ ผู้ฟังจะรู้อะไรเกี่ยวกับเราบ้าง?"
+      ],
+      "lineOffsetsSec": [
+        2.44,
+        11
+      ],
+      "endSec": 458,
+      "durationSec": 23
+    },
+    {
+      "id": "ep09-th-20",
+      "startSec": 458,
+      "eyebrow": "Part 1",
+      "headline": "ฝึกตอบให้เป็นธรรมชาติในสามจังหวะ",
+      "kind": "statement",
+      "lines": [
+        "เริ่มจากคำถามที่ได้ยิน",
+        "จังหวะที่ 1 → ตอบตรงคำถาม"
+      ],
+      "lineOffsetsSec": [
+        2.32,
+        14.1
+      ],
+      "endSec": 477,
+      "durationSec": 19
+    },
+    {
+      "id": "ep09-th-21",
+      "startSec": 477,
+      "eyebrow": "Part 1",
+      "headline": "เริ่มจากคำตอบที่ชัดเจน",
+      "kind": "statement",
+      "lines": [
+        "Honestly … หรือ Actually …",
+        "จังหวะที่ 2 → ขยายเหตุผลหรือเพิ่มมุมต่าง"
+      ],
+      "lineOffsetsSec": [
+        2.04,
+        12.02
+      ],
+      "endSec": 495,
+      "durationSec": 18
+    },
+    {
+      "id": "ep09-th-22",
+      "startSec": 495,
+      "eyebrow": "Part 1",
+      "headline": "จังหวะที่ 3 · ใส่รายละเอียด",
+      "kind": "statement",
+      "lines": [
+        "เลือกจุดเล็ก ๆ ที่มองเห็นภาพได้",
+        "ลองเชื่อมประสบการณ์ในอดีตกับปัจจุบัน"
+      ],
+      "lineOffsetsSec": [
+        2.12,
+        14.42
+      ],
+      "endSec": 517,
+      "durationSec": 22
+    },
+    {
+      "id": "ep09-th-23",
+      "startSec": 517,
+      "eyebrow": "Part 1",
+      "headline": "บ้านหรืออพาร์ตเมนต์?",
+      "kind": "statement",
+      "lines": [
+        "ลองฟังคำตอบแรก",
+        "สะดวก ปลอดภัย และไปทำงานง่าย",
+        "บอกได้ไหมว่าสะดวกขึ้นแค่ไหน?"
+      ],
+      "lineOffsetsSec": [
+        2,
+        13.02,
+        19.1
+      ],
+      "endSec": 540,
+      "durationSec": 23
+    },
+    {
+      "id": "ep09-th-24",
+      "startSec": 540,
+      "eyebrow": "Part 1",
+      "headline": "เล่าให้เห็นความเปลี่ยนแปลง",
+      "kind": "statement",
+      "lines": [
+        "ฟังว่าผู้พูดเลือกอะไรและเพราะอะไร",
+        "ตอนนี้ → ชอบอพาร์ตเมนต์",
+        "ใกล้รถไฟฟ้า → ลดเวลาเดินทางได้ครึ่งหนึ่ง"
+      ],
+      "lineOffsetsSec": [
+        2.06,
+        13.02,
+        20.02
+      ],
+      "endSec": 563,
+      "durationSec": 23
+    },
+    {
+      "id": "ep09-th-25",
+      "startSec": 563,
+      "eyebrow": "Part 1",
+      "headline": "เติมอีกมุมให้คำตอบ",
+      "kind": "statement",
+      "lines": [
+        "สบายใจที่ไม่ต้องดูแลสวน",
+        "ตอนเด็ก → บ้านเดี่ยวที่มีสนามกว้าง",
+        "เวลาใครมาเยี่ยมก็คิดถึงพื้นที่นั้น"
+      ],
+      "lineOffsetsSec": [
+        2,
+        9,
+        13
+      ],
+      "endSec": 583,
+      "durationSec": 20
+    },
+    {
+      "id": "ep09-th-26",
+      "startSec": 583,
+      "eyebrow": "Part 1",
+      "headline": "รายละเอียดเปลี่ยนคำตอบอย่างไร?",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "สะดวก",
+          "detail": "บอกเพียงความรู้สึก"
+        },
+        {
+          "step": "2",
+          "title": "ลดเวลาเดินทางครึ่งหนึ่ง",
+          "detail": "เห็นผลในชีวิตจริง"
+        }
+      ],
+      "revealOffsetsSec": [
+        2,
+        13.08
+      ],
+      "endSec": 601,
+      "durationSec": 18
+    },
+    {
+      "id": "ep09-th-27",
+      "startSec": 601,
+      "eyebrow": "Part 1",
+      "headline": "สลับเวลาให้เป็นธรรมชาติ",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "ตอนนี้",
+          "detail": "อยู่ใกล้รถไฟฟ้า"
+        },
+        {
+          "step": "2",
+          "title": "ตอนเด็ก",
+          "detail": "เคยอยู่บ้านที่มีสนาม"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.08,
+        11.04
+      ],
+      "endSec": 618,
+      "durationSec": 17
+    },
+    {
+      "id": "ep09-th-28",
+      "startSec": 618,
+      "eyebrow": "Part 1",
+      "headline": "ตอนเด็กชอบอ่านหนังสือไหม?",
+      "kind": "statement",
+      "lines": [
+        "ลองนึกถึงหนังสือที่ชอบ",
+        "“ชอบการ์ตูน เพราะสนุกและน่าสนใจ”"
+      ],
+      "lineOffsetsSec": [
+        2.38,
+        11.02
+      ],
+      "endSec": 635,
+      "durationSec": 17
+    },
+    {
+      "id": "ep09-th-29",
+      "startSec": 635,
+      "eyebrow": "Part 1",
+      "headline": "เปลี่ยนคำว่า “สนุก” เป็นภาพ",
+      "kind": "statement",
+      "lines": [
+        "ตอนอายุสิบขวบอ่านอะไร?",
+        "hooked on → ติดนิยายผจญภัยและการ์ตูน",
+        "อ่านใต้ผ้าห่มด้วยไฟฉายให้จบตอน"
+      ],
+      "lineOffsetsSec": [
+        2.06,
+        10.08,
+        17.2
+      ],
+      "endSec": 656,
+      "durationSec": 21
+    },
+    {
+      "id": "ep09-th-30",
+      "startSec": 656,
+      "eyebrow": "Part 1",
+      "headline": "จากนิสัยในวัยเด็กถึงวันนี้",
+      "kind": "statement",
+      "lines": [
+        "อ่านต่อจนจบตอนบ่อย ๆ",
+        "ต่อมาจึงคุ้นเคยกับการอ่านเรื่องยาว",
+        "คนฟังนึกภาพตามได้จากรายละเอียดชิ้นเดียว"
+      ],
+      "lineOffsetsSec": [
+        2.38,
+        7.24,
+        15.02
+      ],
+      "endSec": 676,
+      "durationSec": 20
+    },
+    {
+      "id": "ep09-th-31",
+      "startSec": 676,
+      "eyebrow": "Part 1",
+      "headline": "จากคำตอบสั้นสู่เรื่องเล่ายาว",
+      "kind": "statement",
+      "lines": [
+        "เล่าสิ่งที่เคยทำเป็นประจำในอดีต",
+        "สามจังหวะช่วยให้ตอบ Part 1 ได้กระชับ"
+      ],
+      "lineOffsetsSec": [
+        2.04,
+        12
+      ],
+      "endSec": 694,
+      "durationSec": 18
+    },
+    {
+      "id": "ep09-th-32",
+      "startSec": 694,
+      "eyebrow": "Part 2",
+      "headline": "ถ้าต้องพูดต่อเนื่องจะเริ่มอย่างไร?",
+      "kind": "statement",
+      "lines": [
+        "รับบัตรหัวข้อแล้วเล่าด้วยตัวเอง",
+        "ถ้าเรื่องจบก่อนหมดเวลา เราจะเล่าอะไรต่อ?"
+      ],
+      "lineOffsetsSec": [
+        2,
+        15.02
+      ],
+      "endSec": 715,
+      "durationSec": 21
+    },
+    {
+      "id": "ep09-th-33",
+      "startSec": 715,
+      "eyebrow": "Part 2",
+      "headline": "เวลาหนึ่งนาทีมีค่าแค่ไหน?",
+      "kind": "statement",
+      "lines": [
+        "วางแผนก่อนพูดด้วยเวลาที่จำกัด",
+        "ลองนึกถึงการเขียนทุกอย่างเป็นประโยคเต็ม"
+      ],
+      "lineOffsetsSec": [
+        2,
+        15.08
+      ],
+      "endSec": 738,
+      "durationSec": 23
+    },
+    {
+      "id": "ep09-th-34",
+      "startSec": 738,
+      "eyebrow": "Part 2",
+      "headline": "กับดักที่ 1 · เขียนบทพูดทั้งเรื่อง",
+      "kind": "statement",
+      "lines": [
+        "เขียนได้แค่ช่วงเปิดเรื่อง",
+        "พอบทที่เขียนไว้จบก็ไม่มีแผนเล่าต่อ"
+      ],
+      "lineOffsetsSec": [
+        2.4,
+        16
+      ],
+      "endSec": 759,
+      "durationSec": 21
+    },
+    {
+      "id": "ep09-th-35",
+      "startSec": 759,
+      "eyebrow": "Part 2",
+      "headline": "กับดักที่ 2 · ไล่ตอบทีละข้อ",
+      "kind": "statement",
+      "lines": [
+        "ตอบสั้น ๆ ตามหัวข้อบนบัตร",
+        "ตอบครบแล้วแต่ยังเหลือเวลาอีกมาก"
+      ],
+      "lineOffsetsSec": [
+        2,
+        9
+      ],
+      "endSec": 775,
+      "durationSec": 16
+    },
+    {
+      "id": "ep09-th-36",
+      "startSec": 775,
+      "eyebrow": "Part 2",
+      "headline": "แบ่งกระดาษเป็นสี่ช่อง",
+      "kind": "statement",
+      "lines": [
+        "เริ่มจากตารางคำสำคัญ",
+        "ใช้เวลาเตรียมทั้งหมด 60 วินาที"
+      ],
+      "lineOffsetsSec": [
+        2,
+        15.08
+      ],
+      "endSec": 798,
+      "durationSec": 23
+    },
+    {
+      "id": "ep09-th-37",
+      "startSec": 798,
+      "eyebrow": "Part 2",
+      "headline": "ช่อง 1 · ปูเรื่อง",
+      "kind": "statement",
+      "lines": [
+        "จดเพียง 2–3 คำต่อช่อง",
+        "ใคร ทำอะไร ที่ไหน เมื่อไร",
+        "ลองใช้ช่วงเปิดเรื่องประมาณ 20 วินาที"
+      ],
+      "lineOffsetsSec": [
+        2.2,
+        12.1,
+        19.02
+      ],
+      "endSec": 820,
+      "durationSec": 22
+    },
+    {
+      "id": "ep09-th-38",
+      "startSec": 820,
+      "eyebrow": "Part 2",
+      "headline": "ช่อง 2 · เหตุการณ์หลัก",
+      "kind": "statement",
+      "lines": [
+        "เล่าเหตุการณ์หรืออุปสรรคให้เห็นภาพ",
+        "เผื่อเวลาช่วงนี้ประมาณ 45 วินาที"
+      ],
+      "lineOffsetsSec": [
+        2.02,
+        11
+      ],
+      "endSec": 836,
+      "durationSec": 16
+    },
+    {
+      "id": "ep09-th-39",
+      "startSec": 836,
+      "eyebrow": "Part 2",
+      "headline": "ช่อง 3 · ผลที่มีต่อเรา",
+      "kind": "statement",
+      "lines": [
+        "กลับมาที่ปัจจุบัน → มีอะไรเปลี่ยนไป?",
+        "เล่าผลที่เกิดขึ้นประมาณ 30 วินาที"
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        10.04
+      ],
+      "endSec": 851,
+      "durationSec": 15
+    },
+    {
+      "id": "ep09-th-40",
+      "startSec": 851,
+      "eyebrow": "Part 2",
+      "headline": "ช่อง 4 · มองไปข้างหน้า",
+      "kind": "statement",
+      "lines": [
+        "จะทำอีกไหม หรือจะแนะนำใคร?",
+        "ปิดท้ายประมาณ 25 วินาที",
+        "เวลาฝึก 20 + 45 + 30 + 25 = 120 วินาที"
+      ],
+      "lineOffsetsSec": [
+        2.04,
+        6,
+        13
+      ],
+      "endSec": 872,
+      "durationSec": 21
+    },
+    {
+      "id": "ep09-th-41",
+      "startSec": 872,
+      "eyebrow": "Part 2",
+      "headline": "ทำไมแบ่งเรื่องตามเวลา?",
+      "kind": "statement",
+      "lines": [
+        "ใช้เหตุการณ์เป็นตัวกำหนดรูปกริยา",
+        "อดีต → ผลในปัจจุบัน → แผนในอนาคต"
+      ],
+      "lineOffsetsSec": [
+        2.12,
+        14.2
+      ],
+      "endSec": 896,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-th-42",
+      "startSec": 896,
+      "eyebrow": "Part 2",
+      "headline": "ต้องพูดเรียงตามบัตรทุกข้อไหม?",
+      "kind": "statement",
+      "lines": [
+        "อ่านหัวข้อให้ครบและเล่าให้ตรงเรื่อง",
+        "ให้เหตุการณ์ต่อกันอย่างเป็นธรรมชาติ"
+      ],
+      "lineOffsetsSec": [
+        2.1,
+        18
+      ],
+      "endSec": 917,
+      "durationSec": 21
+    },
+    {
+      "id": "ep09-th-43",
+      "startSec": 917,
+      "eyebrow": "Part 2",
+      "headline": "ถ้าผู้สอบถูกขอให้หยุดพูด",
+      "kind": "statement",
+      "lines": [
+        "อาจถึงเวลาสิ้นสุดช่วงพูดแล้ว",
+        "หยุดตามสัญญาณและฟังคำถามต่อไป"
+      ],
+      "lineOffsetsSec": [
+        2.06,
+        9.04
+      ],
+      "endSec": 937,
+      "durationSec": 20
+    },
+    {
+      "id": "ep09-th-44",
+      "startSec": 937,
+      "eyebrow": "ตัวอย่างสี่ช่อง",
+      "headline": "ทักษะที่ใช้เวลาเรียนรู้นาน",
+      "kind": "statement",
+      "lines": [
+        "เลือกทักษะที่มีเรื่องให้เล่า",
+        "ลองจดเฉพาะคำที่ช่วยให้จำเหตุการณ์ได้"
+      ],
+      "lineOffsetsSec": [
+        2.02,
+        14
+      ],
+      "endSec": 955,
+      "durationSec": 18
+    },
+    {
+      "id": "ep09-th-45",
+      "startSec": 955,
+      "eyebrow": "ตัวอย่างสี่ช่อง",
+      "headline": "ครึ่งแรก · เริ่มต้นและเจอปัญหา",
+      "kind": "statement",
+      "lines": [
+        "ช่อง 1 → กาแฟดริป V60 ช่วงล็อกดาวน์",
+        "เพื่อนที่เป็นบาริสต้า",
+        "ช่อง 2 → ขมไป เปรี้ยวไป จดอุณหภูมิน้ำ"
+      ],
+      "lineOffsetsSec": [
+        2.06,
+        5,
+        16.02
+      ],
+      "endSec": 974,
+      "durationSec": 19
+    },
+    {
+      "id": "ep09-th-46",
+      "startSec": 974,
+      "eyebrow": "ตัวอย่างสี่ช่อง",
+      "headline": "ครึ่งหลัง · วันนี้และวันหน้า",
+      "kind": "statement",
+      "lines": [
+        "ช่อง 3 → กิจวัตรยามเช้าที่สงบ",
+        "ช่อง 4 → ลองคั่วเมล็ดเอง ซื้อชุดดริปเป็นของขวัญ"
+      ],
+      "lineOffsetsSec": [
+        2.02,
+        11.02
+      ],
+      "endSec": 992,
+      "durationSec": 18
+    },
+    {
+      "id": "ep09-th-47",
+      "startSec": 992,
+      "eyebrow": "ตัวอย่างสี่ช่อง",
+      "headline": "เริ่มเรื่องด้วยสิ่งที่คาดไม่ถึง",
+      "kind": "statement",
+      "lines": [
+        "กาแฟดริปดูเหมือนทำง่าย",
+        "deceptively simple → ดูง่ายกว่าที่เป็นจริง"
+      ],
+      "lineOffsetsSec": [
+        2,
+        11.02
+      ],
+      "endSec": 1008,
+      "durationSec": 16
+    },
+    {
+      "id": "ep09-th-48",
+      "startSec": 1008,
+      "eyebrow": "ตัวอย่างสี่ช่อง",
+      "headline": "ทำไมถึงเริ่มชงเอง?",
+      "kind": "statement",
+      "lines": [
+        "spending a fortune → หมดเงินไปกับกาแฟเย็น",
+        "เพื่อนสอนผ่านวิดีโอคอล",
+        "trial and error → ลองผิดลองถูก"
+      ],
+      "lineOffsetsSec": [
+        2.38,
+        8,
+        13.24
+      ],
+      "endSec": 1024,
+      "durationSec": 16
+    },
+    {
+      "id": "ep09-th-49",
+      "startSec": 1024,
+      "eyebrow": "ตัวอย่างสี่ช่อง",
+      "headline": "อุปสรรคกลายเป็นจุดเปลี่ยน",
+      "kind": "statement",
+      "lines": [
+        "บางแก้วเปรี้ยว บางแก้วขม",
+        "จดผลแล้วเปลี่ยนทีละตัวแปร",
+        "Everything finally clicked."
+      ],
+      "lineOffsetsSec": [
+        2,
+        10.14,
+        16.16
+      ],
+      "endSec": 1044,
+      "durationSec": 20
+    },
+    {
+      "id": "ep09-th-50",
+      "startSec": 1044,
+      "eyebrow": "ตัวอย่างสี่ช่อง",
+      "headline": "เชื่อมเรื่องจากวันนี้ไปปีหน้า",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "วันนี้",
+          "detail": "ชงกาแฟก่อนทำงาน"
+        },
+        {
+          "step": "2",
+          "title": "ปีหน้า",
+          "detail": "อยากลองเข้าชั้นเรียนคั่วกาแฟ"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.04,
+        13
+      ],
+      "endSec": 1061,
+      "durationSec": 17
+    },
+    {
+      "id": "ep09-th-51",
+      "startSec": 1061,
+      "eyebrow": "ตัวอย่างสี่ช่อง",
+      "headline": "เชื่อมเรื่องอย่างไรให้ฟังเป็นบทสนทนา?",
+      "kind": "statement",
+      "lines": [
+        "ฟังคำที่ผู้พูดใช้เปลี่ยนช่วง",
+        "จำเป็นต้องใช้ firstly หรือ in conclusion ไหม?"
+      ],
+      "lineOffsetsSec": [
+        2.12,
+        8.26
+      ],
+      "endSec": 1076,
+      "durationSec": 15
+    },
+    {
+      "id": "ep09-th-52",
+      "startSec": 1076,
+      "eyebrow": "ตัวอย่างสี่ช่อง",
+      "headline": "ใช้ภาษาของคนเล่าเรื่อง",
+      "kind": "statement",
+      "lines": [
+        "What surprised me was …",
+        "Eventually, though …",
+        "จากความทรงจำไปสู่แผนครั้งหน้า"
+      ],
+      "lineOffsetsSec": [
+        2.38,
+        7,
+        11.02
+      ],
+      "endSec": 1092,
+      "durationSec": 16
+    },
+    {
+      "id": "ep09-th-53",
+      "startSec": 1092,
+      "eyebrow": "ตัวอย่างสี่ช่อง",
+      "headline": "ถ้าได้หัวข้อที่ไม่คุ้นเคยล่ะ?",
+      "kind": "statement",
+      "lines": [
+        "นึกไม่ออกว่าจะเริ่มจากตรงไหน",
+        "เช่น สถานที่ทางประวัติศาสตร์ที่ไม่เคยไป"
+      ],
+      "lineOffsetsSec": [
+        2.06,
+        10.06
+      ],
+      "endSec": 1110,
+      "durationSec": 18
+    },
+    {
+      "id": "ep09-th-54",
+      "startSec": 1110,
+      "eyebrow": "ตัวอย่างสี่ช่อง",
+      "headline": "กลยุทธ์ที่ 1 · เริ่มจากสิ่งที่รู้",
+      "kind": "statement",
+      "lines": [
+        "ให้ตัวเองมีทางเริ่มพูด",
+        "The Honest Pivot → ยอมรับข้อจำกัดก่อน",
+        "“ประวัติศาสตร์ไม่ใช่เรื่องที่ฉันถนัด …”"
+      ],
+      "lineOffsetsSec": [
+        2.04,
+        11.08,
+        19.08
+      ],
+      "endSec": 1133,
+      "durationSec": 23
+    },
+    {
+      "id": "ep09-th-55",
+      "startSec": 1133,
+      "eyebrow": "ตัวอย่างสี่ช่อง",
+      "headline": "พากลับเข้าสู่หัวข้อ",
+      "kind": "statement",
+      "lines": [
+        "“แต่มีสถานที่หนึ่งที่ฉันนึกถึง …”",
+        "เล่าต่อจากรายละเอียดที่เรารู้จริง"
+      ],
+      "lineOffsetsSec": [
+        2.38,
+        12
+      ],
+      "endSec": 1156,
+      "durationSec": 23
+    },
+    {
+      "id": "ep09-th-56",
+      "startSec": 1156,
+      "eyebrow": "ตัวอย่างสี่ช่อง",
+      "headline": "กลยุทธ์ที่ 2 · ปรับจากเรื่องใกล้ตัว",
+      "kind": "statement",
+      "lines": [
+        "Real World Adaptation",
+        "ลองนึกถึงเหตุการณ์คล้ายกันที่เคยพบ"
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        14
+      ],
+      "endSec": 1176,
+      "durationSec": 20
+    },
+    {
+      "id": "ep09-th-57",
+      "startSec": 1176,
+      "eyebrow": "ตัวอย่างสี่ช่อง",
+      "headline": "เลือกเหตุการณ์ที่เล่าต่อได้",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "เหตุการณ์",
+          "detail": "ของสำคัญหาย"
+        },
+        {
+          "step": "2",
+          "title": "รายละเอียด",
+          "detail": "รู้ตัวเมื่อไร แล้วรู้สึกอย่างไร?"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.04,
+        13.2
+      ],
+      "endSec": 1198,
+      "durationSec": 22
+    },
+    {
+      "id": "ep09-th-58",
+      "startSec": 1198,
+      "eyebrow": "ตัวอย่างสี่ช่อง",
+      "headline": "ผู้ฟังกำลังประเมินอะไร?",
+      "kind": "statement",
+      "lines": [
+        "กลับไปที่คำถามบนบัตร",
+        "อธิบายเรื่องราวให้เข้าใจได้ต่อเนื่อง"
+      ],
+      "lineOffsetsSec": [
+        2,
+        16
+      ],
+      "endSec": 1219,
+      "durationSec": 21
+    },
+    {
+      "id": "ep09-th-59",
+      "startSec": 1219,
+      "eyebrow": "ตัวอย่างสี่ช่อง",
+      "headline": "กลยุทธ์ที่ 3 · ขอเวลาคิดสั้น ๆ",
+      "kind": "statement",
+      "lines": [
+        "หยุดอย่างเป็นธรรมชาติก่อนพูดต่อ",
+        "Let me think for a second.",
+        "How should I put this?"
+      ],
+      "lineOffsetsSec": [
+        2.36,
+        14.18,
+        17
+      ],
+      "endSec": 1240,
+      "durationSec": 21,
+      "lineCuePatterns": [
+        null,
+        "think",
+        null
+      ]
+    },
+    {
+      "id": "ep09-th-60",
+      "startSec": 1240,
+      "eyebrow": "ฝึกตอบสด",
+      "headline": "ลองพูดก่อนฟังตัวอย่าง",
+      "kind": "statement",
+      "lines": [
+        "เตรียมฟังประโยคที่เป็นทางการเกินไป",
+        "ลองตัดถ้อยคำที่ไม่ช่วยสื่อความหมาย"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        18.04
+      ],
+      "endSec": 1262,
+      "durationSec": 22
+    },
+    {
+      "id": "ep09-th-61",
+      "startSec": 1262,
+      "eyebrow": "ฝึกตอบสด",
+      "headline": "ถ้ากำลังคุยกับเพื่อนล่ะ?",
+      "kind": "statement",
+      "lines": [
+        "นึกถึงบทสนทนาในร้านกาแฟ",
+        "Drill A → เปลี่ยนบทท่องจำเป็นคำตอบของเรา"
+      ],
+      "lineOffsetsSec": [
+        2.12,
+        13.42
+      ],
+      "endSec": 1279,
+      "durationSec": 17
+    },
+    {
+      "id": "ep09-th-62",
+      "startSec": 1279,
+      "eyebrow": "ฝึกตอบสด",
+      "headline": "ดนตรีสำคัญกับคุณแค่ไหน?",
+      "kind": "statement",
+      "lines": [
+        "ฟังประโยคเปิดแบบเต็มยศ",
+        "In my humble opinion,",
+        "music plays an indispensable role in human existence."
+      ],
+      "lineOffsetsSec": [
+        2.04,
+        8,
+        12
+      ],
+      "endSec": 1298,
+      "durationSec": 19
+    },
+    {
+      "id": "ep09-th-63",
+      "startSec": 1298,
+      "eyebrow": "ฝึกตอบสด",
+      "headline": "เปลี่ยนจากเรื่องของมนุษย์เป็นเรื่องของเรา",
+      "kind": "statement",
+      "lines": [
+        "ข้อความเดิมบอกอะไรเกี่ยวกับตัวผู้พูดบ้าง?",
+        "ลองเลือกช่วงหนึ่งของวันที่คุณฟังเพลง"
+      ],
+      "lineOffsetsSec": [
+        2.06,
+        9.1
+      ],
+      "endSec": 1318,
+      "durationSec": 20
+    },
+    {
+      "id": "ep09-th-64",
+      "startSec": 1318,
+      "eyebrow": "ฝึกตอบสด",
+      "headline": "ดนตรีอยู่ตรงไหนในวันทำงาน?",
+      "kind": "statement",
+      "lines": [
+        "ฟังว่าเขาเปิดเพลงตอนไหน",
+        "I couldn’t get through a workday without music.",
+        "I usually have lo-fi beats playing in the background."
+      ],
+      "lineOffsetsSec": [
+        2.34,
+        7.48,
+        12.22
+      ],
+      "endSec": 1336,
+      "durationSec": 18,
+      "lineCuePatterns": [
+        null,
+        "music",
+        null
+      ]
+    },
+    {
+      "id": "ep09-th-65",
+      "startSec": 1336,
+      "eyebrow": "ฝึกตอบสด",
+      "headline": "อะไรทำให้คำตอบนี้เป็นเรื่องส่วนตัว?",
+      "kind": "statement",
+      "lines": [
+        "เลือกจังหวะเพลงเบา ๆ เพื่อช่วยให้มีสมาธิ",
+        "เราจึงเห็นทั้งกิจวัตรและเหตุผล"
+      ],
+      "lineOffsetsSec": [
+        2.14,
+        9
+      ],
+      "endSec": 1351,
+      "durationSec": 15
+    },
+    {
+      "id": "ep09-th-66",
+      "startSec": 1351,
+      "eyebrow": "ฝึกตอบสด",
+      "headline": "Drill B · สถานที่แออัดที่เพิ่งไปมา",
+      "kind": "statement",
+      "lines": [
+        "นึกถึงสถานที่หนึ่งแห่ง",
+        "ลองเดินเข้าตลาดนัดจตุจักรในความทรงจำ",
+        "อากาศเป็นอย่างไร ได้ยินเสียงอะไรบ้าง?"
+      ],
+      "lineOffsetsSec": [
+        2,
+        8.02,
+        16.06
+      ],
+      "endSec": 1376,
+      "durationSec": 25
+    },
+    {
+      "id": "ep09-th-67",
+      "startSec": 1376,
+      "eyebrow": "ฝึกตอบสด",
+      "headline": "ช่องเหตุการณ์หลัก · ให้ผู้ฟังรู้สึกถึงฝูงชน",
+      "kind": "statement",
+      "lines": [
+        "ถ้าไม่ใช้คำว่า “คนเยอะ” จะเล่าอย่างไร?",
+        "ทางเดินแคบจนไหล่ชนกัน",
+        "เสียงพ่อค้าแม่ค้าและไอศกรีมมะพร้าวเย็น ๆ"
+      ],
+      "lineOffsetsSec": [
+        3,
+        14.04,
+        19.08
+      ],
+      "endSec": 1397,
+      "durationSec": 21
+    },
+    {
+      "id": "ep09-th-68",
+      "startSec": 1397,
+      "eyebrow": "ฝึกตอบสด",
+      "headline": "รายละเอียดช่วยพาเราเข้าไปในเรื่อง",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "ภาพ",
+          "detail": "คนเบียดกันในตลาด"
+        },
+        {
+          "step": "2",
+          "title": "ความทรงจำ",
+          "detail": "นึกถึงสิ่งที่เห็นและได้ยิน"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.06,
+        8.02
+      ],
+      "endSec": 1413,
+      "durationSec": 16
+    },
+    {
+      "id": "ep09-th-69",
+      "startSec": 1413,
+      "eyebrow": "ฝึกตอบสด",
+      "headline": "Drill C · ชอบเล่นกีฬาไหม?",
+      "kind": "statement",
+      "lines": [
+        "ลองฟังคำตอบแรก",
+        "Yes, I like sport. I play badminton."
+      ],
+      "lineOffsetsSec": [
+        2.2,
+        11
+      ],
+      "endSec": 1429,
+      "durationSec": 16
+    },
+    {
+      "id": "ep09-th-70",
+      "startSec": 1429,
+      "eyebrow": "ฝึกตอบสด",
+      "headline": "ลองเติมความต่างและรายละเอียด",
+      "kind": "statement",
+      "lines": [
+        "ชอบเล่นกีฬาต้องชอบแข่งขันด้วยไหม?",
+        "นึกถึงคนที่เล่นด้วยและช่วงเวลา",
+        "I do, yeah. I’m not super competitive …"
+      ],
+      "lineOffsetsSec": [
+        2.02,
+        10.04,
+        17.4
+      ],
+      "endSec": 1448,
+      "durationSec": 19
+    },
+    {
+      "id": "ep09-th-71",
+      "startSec": 1448,
+      "eyebrow": "ฝึกตอบสด",
+      "headline": "ใคร เมื่อไร และช่วยอะไร?",
+      "kind": "statement",
+      "lines": [
+        "เล่นแบดกับเพื่อนร่วมงานทุกคืนวันพุธ",
+        "shake off midweek stress → คลายเครียดกลางสัปดาห์",
+        "มีเพื่อนเล่นด้วยจึงเล่นได้สม่ำเสมอ"
+      ],
+      "lineOffsetsSec": [
+        2,
+        6.18,
+        11.04
+      ],
+      "endSec": 1472,
+      "durationSec": 24,
+      "lineCuePatterns": [
+        null,
+        "stress",
+        null
+      ]
+    },
+    {
+      "id": "ep09-th-72",
+      "startSec": 1472,
+      "eyebrow": "ฝึกตอบสด",
+      "headline": "นำสามจังหวะไปใช้ต่อ",
+      "kind": "statement",
+      "lines": [
+        "ตอบตรงคำถาม → ขยายความ",
+        "เติมรายละเอียดจากชีวิตจริง"
+      ],
+      "lineOffsetsSec": [
+        2,
+        11
+      ],
+      "endSec": 1493,
+      "durationSec": 21
+    },
+    {
+      "id": "ep09-th-73",
+      "startSec": 1493,
+      "eyebrow": "ฝึกตอบสด",
+      "headline": "ช่วง 7–14 วันก่อนสอบ",
+      "kind": "statement",
+      "lines": [
+        "ลองฝึกวันละหนึ่งหัวข้อ",
+        "Part 1 ใช้สามจังหวะ · Part 2 ใช้สี่ช่อง"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        9.08
+      ],
+      "endSec": 1508,
+      "durationSec": 15
+    },
+    {
+      "id": "ep09-th-74",
+      "startSec": 1508,
+      "eyebrow": "ฝึกตอบสด",
+      "headline": "ฝึกจับเวลาจริง",
+      "kind": "statement",
+      "lines": [
+        "จดคำสำคัญ 1 นาที",
+        "อัดเสียงพูด 2 นาที",
+        "ฟังซ้ำ → สะดุดตรงไหน ขาดรายละเอียดอะไร?"
+      ],
+      "lineOffsetsSec": [
+        2.14,
+        5.12,
+        9.1
+      ],
+      "endSec": 1524,
+      "durationSec": 16
+    },
+    {
+      "id": "ep09-th-75",
+      "startSec": 1524,
+      "eyebrow": "ฝึกตอบสด",
+      "headline": "เช็กลิสต์วันสอบ",
+      "kind": "statement",
+      "lines": [
+        "เตรียมตัวให้พร้อมก่อนเข้าห้อง",
+        "พักผ่อนให้พอและวางบทท่องจำไว้ก่อน",
+        "ยิ้มและสบตาคู่สนทนา"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        7.02,
+        15.02
+      ],
+      "endSec": 1545,
+      "durationSec": 21
+    },
+    {
+      "id": "ep09-th-76",
+      "startSec": 1545,
+      "eyebrow": "ฝึกตอบสด",
+      "headline": "ทบทวนวิธีสร้างคำตอบ",
+      "kind": "statement",
+      "lines": [
+        "ลองนึกถึงตัวอย่างที่ผ่านมา",
+        "การจำศัพท์ได้มากอย่างเดียวเพียงพอไหม?"
+      ],
+      "lineOffsetsSec": [
+        2.14,
+        17.04
+      ],
+      "endSec": 1567,
+      "durationSec": 22
+    },
+    {
+      "id": "ep09-th-77",
+      "startSec": 1567,
+      "eyebrow": "ฝึกตอบสด",
+      "headline": "จัดลำดับความคิดให้คนฟังตามทัน",
+      "kind": "statement",
+      "lines": [
+        "เริ่มจากเรื่องที่รู้จักดี",
+        "ถ่ายทอดเหมือนกำลังคุยกัน"
+      ],
+      "lineOffsetsSec": [
+        2,
+        9.32
+      ],
+      "endSec": 1583,
+      "durationSec": 16
+    },
+    {
+      "id": "ep09-th-78",
+      "startSec": 1583,
+      "eyebrow": "ฝึกตอบสด",
+      "headline": "มองจากฝั่งคนฟัง",
+      "kind": "statement",
+      "lines": [
+        "ผู้ประเมินก็คือคู่สนทนาคนหนึ่ง",
+        "อะไรทำให้เราพูดได้ไม่เต็มที่?"
+      ],
+      "lineOffsetsSec": [
+        2.02,
+        13
+      ],
+      "endSec": 1602,
+      "durationSec": 19
+    },
+    {
+      "id": "ep09-th-79",
+      "startSec": 1602,
+      "eyebrow": "ฝึกตอบสด",
+      "headline": "ให้พื้นที่กับเสียงของตัวเอง",
+      "kind": "statement",
+      "lines": [
+        "เรากังวลเกินไปหรือเปล่า?",
+        "ลองเล่าเรื่องของเราโดยไม่ยึดติดกับบทเดิม"
+      ],
+      "lineOffsetsSec": [
+        2,
+        10
+      ],
+      "endSec": 1620,
+      "durationSec": 18
+    },
+    {
+      "id": "ep09-th-80",
+      "startSec": 1620,
+      "eyebrow": "ฝึกตอบสด",
+      "headline": "สำหรับการฝึกครั้งหน้า",
+      "kind": "statement",
+      "lines": [
+        "ลองเลือกเรื่องที่อยากเล่า",
+        "หาจังหวะพูดที่เป็นธรรมชาติของเราเอง"
+      ],
+      "lineOffsetsSec": [
+        2,
+        10.04
+      ],
+      "endSec": 1640.815,
+      "durationSec": 20.815
+    }
+  ]
+}

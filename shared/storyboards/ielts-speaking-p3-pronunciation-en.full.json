@@ -1,0 +1,2496 @@
+{
+  "schemaVersion": 2,
+  "episodeId": "ielts-speaking-p3-pronunciation",
+  "epNumber": 10,
+  "lang": "en",
+  "title": "Speaking · Part 3 & Pronunciation",
+  "targetBadge": "IELTS",
+  "headerLabel": "EP 10 · Speaking · Part 3 & Pronunciation (EN)",
+  "audioPolicy": "original_notebooklm_only_zero_music_zero_synthetic_tts",
+  "clipStartSec": 0,
+  "clipEndSec": 3032.364,
+  "slides": [
+    {
+      "id": "ep10-en-1",
+      "startSec": 0,
+      "eyebrow": "The shift in Part 3",
+      "headline": "What makes a question predictable?",
+      "kind": "statement",
+      "lines": [
+        "Imagine a problem with a single answer",
+        "Apply a rule and check the result"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        14.08
+      ],
+      "endSec": 24,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-2",
+      "startSec": 24,
+      "eyebrow": "The shift in Part 3",
+      "headline": "A conversation changes the rules",
+      "kind": "statement",
+      "lines": [
+        "A formula feels reassuring",
+        "What happens when a question has several possible answers?"
+      ],
+      "lineOffsetsSec": [
+        2,
+        15.2
+      ],
+      "endSec": 48,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-3",
+      "startSec": 48,
+      "eyebrow": "The shift in Part 3",
+      "headline": "Back in the interview room",
+      "kind": "statement",
+      "lines": [
+        "First the examiner asks about your hobbies",
+        "What kind of answer comes naturally?"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        14.32
+      ],
+      "endSec": 72,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-4",
+      "startSec": 72,
+      "eyebrow": "The shift in Part 3",
+      "headline": "Then the scale changes",
+      "kind": "statement",
+      "lines": [
+        "From personal experience to public policy",
+        "How would you evaluate government spending?"
+      ],
+      "lineOffsetsSec": [
+        2,
+        13.04
+      ],
+      "endSec": 96,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-5",
+      "startSec": 96,
+      "eyebrow": "The shift in Part 3",
+      "headline": "What can the harder question reveal?",
+      "kind": "statement",
+      "lines": [
+        "A chance to reason aloud",
+        "How do you organise a view you haven’t rehearsed?"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        15.04
+      ],
+      "endSec": 120,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-6",
+      "startSec": 120,
+      "eyebrow": "The shift in Part 3",
+      "headline": "Two skills to practise together",
+      "kind": "statement",
+      "lines": [
+        "Explain a position clearly",
+        "Make the reasoning easy to hear"
+      ],
+      "lineOffsetsSec": [
+        2,
+        16.08
+      ],
+      "endSec": 144,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-7",
+      "startSec": 144,
+      "eyebrow": "The shift in Part 3",
+      "headline": "Where does a speaker get stuck?",
+      "kind": "statement",
+      "lines": [
+        "Think of a conversation in your first language",
+        "What changes when you explain the same idea in English?"
+      ],
+      "lineOffsetsSec": [
+        2.48,
+        15.44
+      ],
+      "endSec": 168,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-8",
+      "startSec": 168,
+      "eyebrow": "The shift in Part 3",
+      "headline": "What does the listener notice?",
+      "kind": "statement",
+      "lines": [
+        "How the argument develops",
+        "How the voice carries meaning"
+      ],
+      "lineOffsetsSec": [
+        2,
+        15.44
+      ],
+      "endSec": 192,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-9",
+      "startSec": 192,
+      "eyebrow": "The shift in Part 3",
+      "headline": "Before the interview",
+      "kind": "statement",
+      "lines": [
+        "Uncertainty about arrangements adds pressure",
+        "Check the options at your test centre"
+      ],
+      "lineOffsetsSec": [
+        2.4,
+        13.6
+      ],
+      "endSec": 216,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-10",
+      "startSec": 216,
+      "eyebrow": "The shift in Part 3",
+      "headline": "Writing arrangements and Speaking",
+      "kind": "statement",
+      "lines": [
+        "Confirm local availability before booking",
+        "Keep logistics separate from language practice"
+      ],
+      "lineOffsetsSec": [
+        2.56,
+        16.24
+      ],
+      "endSec": 240,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-11",
+      "startSec": 240,
+      "eyebrow": "The shift in Part 3",
+      "headline": "Which numbers should guide practice?",
+      "kind": "statement",
+      "lines": [
+        "Check the source of any conversion chart",
+        "A raw mark is only part of the picture"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        15.44
+      ],
+      "endSec": 264,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-12",
+      "startSec": 264,
+      "eyebrow": "The shift in Part 3",
+      "headline": "Does one raw mark guarantee a band?",
+      "kind": "statement",
+      "lines": [
+        "Consider a practice result of 34 correct",
+        "Conversions can vary across test versions"
+      ],
+      "lineOffsetsSec": [
+        2,
+        15.6
+      ],
+      "endSec": 288,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-13",
+      "startSec": 288,
+      "eyebrow": "The shift in Part 3",
+      "headline": "Read the right table",
+      "kind": "statement",
+      "lines": [
+        "Academic and General Training Reading differ",
+        "A Reading conversion cannot predict Speaking"
+      ],
+      "lineOffsetsSec": [
+        2.56,
+        13.36
+      ],
+      "endSec": 312,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-14",
+      "startSec": 312,
+      "eyebrow": "Speaking",
+      "headline": "Why does Part 3 feel different?",
+      "kind": "statement",
+      "lines": [
+        "Think of an easy conversation with a friend",
+        "What changes when the subject becomes abstract?"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        16
+      ],
+      "endSec": 336,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-15",
+      "startSec": 336,
+      "eyebrow": "Speaking",
+      "headline": "Start with familiar material",
+      "kind": "statement",
+      "lines": [
+        "A question about your own life",
+        "Recall a detail you already know"
+      ],
+      "lineOffsetsSec": [
+        2,
+        15.04
+      ],
+      "endSec": 360,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-16",
+      "startSec": 360,
+      "eyebrow": "Speaking",
+      "headline": "Why the memory comes quickly",
+      "kind": "statement",
+      "lines": [
+        "You already have the experience",
+        "You can focus on putting it into words"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        13.52
+      ],
+      "endSec": 384,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-17",
+      "startSec": 384,
+      "eyebrow": "Speaking",
+      "headline": "Change the scale of the answer",
+      "kind": "statement",
+      "lines": [
+        "Look beyond one person to a group",
+        "Remote work → a cat on a keyboard?"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        17.04
+      ],
+      "endSec": 408,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-18",
+      "startSec": 408,
+      "eyebrow": "Speaking",
+      "headline": "What vocabulary does the story invite?",
+      "kind": "statement",
+      "lines": [
+        "Personal → funny, cute, annoying",
+        "Social → how work affects communities"
+      ],
+      "lineOffsetsSec": [
+        2,
+        16.08
+      ],
+      "endSec": 432,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-19",
+      "startSec": 432,
+      "eyebrow": "Speaking",
+      "headline": "A bigger question changes the vocabulary",
+      "kind": "statement",
+      "lines": [
+        "Name the group affected",
+        "Describe what changes for that group"
+      ],
+      "lineOffsetsSec": [
+        2.32,
+        14.08
+      ],
+      "endSec": 456,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-20",
+      "startSec": 456,
+      "eyebrow": "Speaking",
+      "headline": "Do you need specialist knowledge?",
+      "kind": "statement",
+      "lines": [
+        "Imagine a question about economic policy",
+        "Which parts can you explain from everyday experience?"
+      ],
+      "lineOffsetsSec": [
+        2,
+        15.12
+      ],
+      "endSec": 480,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-21",
+      "startSec": 480,
+      "eyebrow": "Speaking",
+      "headline": "Separate facts from reasoning",
+      "kind": "statement",
+      "lines": [
+        "What is being assessed in a language test?",
+        "A fact → the exact rate of GDP growth"
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        19
+      ],
+      "endSec": 504,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-22",
+      "startSec": 504,
+      "eyebrow": "Speaking",
+      "headline": "Show the connection",
+      "kind": "statement",
+      "lines": [
+        "Compare a city with a rural area",
+        "How might one change affect the other?"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        14
+      ],
+      "endSec": 528,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-23",
+      "startSec": 528,
+      "eyebrow": "Speaking",
+      "headline": "Give a reason a listener can follow",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Claim",
+          "detail": "What do you think?"
+        },
+        {
+          "step": "2",
+          "title": "Support",
+          "detail": "Why might that happen?"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.4,
+        15.04
+      ],
+      "endSec": 552,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-24",
+      "startSec": 552,
+      "eyebrow": "Speaking",
+      "headline": "The structure of an argument",
+      "kind": "statement",
+      "lines": [
+        "Check how the reasons support the claim",
+        "Could a listener follow each step?"
+      ],
+      "lineOffsetsSec": [
+        2.4,
+        15.2
+      ],
+      "endSec": 576,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-25",
+      "startSec": 576,
+      "eyebrow": "Pronunciation",
+      "headline": "Do you need a particular accent?",
+      "kind": "statement",
+      "lines": [
+        "Think about the pressure to imitate a voice",
+        "How would that affect your ability to explain?"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        15.28
+      ],
+      "endSec": 600,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-26",
+      "startSec": 600,
+      "eyebrow": "Pronunciation",
+      "headline": "What matters to the listener?",
+      "kind": "statement",
+      "lines": [
+        "An accent can be part of your identity",
+        "Check how easily the words can be understood"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        11.36
+      ],
+      "endSec": 616,
+      "durationSec": 16
+    },
+    {
+      "id": "ep10-en-27",
+      "startSec": 616,
+      "eyebrow": "Pronunciation",
+      "headline": "Imagine your voice as a car",
+      "kind": "statement",
+      "lines": [
+        "Start with a reliable Toyota",
+        "Would a different badge make the ride smoother?"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        11.04
+      ],
+      "endSec": 636,
+      "durationSec": 20
+    },
+    {
+      "id": "ep10-en-28",
+      "startSec": 636,
+      "eyebrow": "Pronunciation",
+      "headline": "Check the alignment",
+      "kind": "statement",
+      "lines": [
+        "Keep the car and adjust how it runs",
+        "Which parts of speech affect understanding?"
+      ],
+      "lineOffsetsSec": [
+        2,
+        15.28
+      ],
+      "endSec": 660,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-29",
+      "startSec": 660,
+      "eyebrow": "Pronunciation",
+      "headline": "Help the listener navigate",
+      "kind": "statement",
+      "lines": [
+        "Say the words clearly",
+        "Use stress and intonation to guide attention"
+      ],
+      "lineOffsetsSec": [
+        2,
+        15.2
+      ],
+      "endSec": 684,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-30",
+      "startSec": 684,
+      "eyebrow": "Part 3",
+      "headline": "Reasoning against the clock",
+      "kind": "statement",
+      "lines": [
+        "Choose an idea you can explain",
+        "What happens when the clock is running?"
+      ],
+      "lineOffsetsSec": [
+        2,
+        14.24
+      ],
+      "endSec": 708,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-31",
+      "startSec": 708,
+      "eyebrow": "Part 3",
+      "headline": "When an answer starts to circle",
+      "kind": "statement",
+      "lines": [
+        "Listen for a repeated idea",
+        "Does the next sentence add a reason?"
+      ],
+      "lineOffsetsSec": [
+        2.32,
+        15.04
+      ],
+      "endSec": 732,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-32",
+      "startSec": 732,
+      "eyebrow": "Part 3",
+      "headline": "A four-step practice method",
+      "kind": "statement",
+      "lines": [
+        "Build the reply in stages",
+        "Try 35–50 seconds in practice"
+      ],
+      "lineOffsetsSec": [
+        2,
+        14.48
+      ],
+      "endSec": 752,
+      "durationSec": 20
+    },
+    {
+      "id": "ep10-en-33",
+      "startSec": 752,
+      "eyebrow": "Part 3",
+      "headline": "Why keep it concise?",
+      "kind": "statement",
+      "lines": [
+        "Leave room for follow-up questions",
+        "The examiner may move the discussion on"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        16.08
+      ],
+      "endSec": 780,
+      "durationSec": 28
+    },
+    {
+      "id": "ep10-en-34",
+      "startSec": 780,
+      "eyebrow": "Part 3",
+      "headline": "Step 1 · take a position",
+      "kind": "statement",
+      "lines": [
+        "Give a direct answer with room for nuance",
+        "What makes the answer depend on context?"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        15.04
+      ],
+      "endSec": 800,
+      "durationSec": 20
+    },
+    {
+      "id": "ep10-en-35",
+      "startSec": 800,
+      "eyebrow": "Part 3",
+      "headline": "Open with a qualification",
+      "kind": "statement",
+      "lines": [
+        "“It really depends on …”",
+        "“Broadly speaking, I’d say …”",
+        "Follow the opening with your view"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        7.12,
+        16
+      ],
+      "endSec": 824,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-36",
+      "startSec": 824,
+      "eyebrow": "Part 3",
+      "headline": "Step 2 · explain the mechanism",
+      "kind": "statement",
+      "lines": [
+        "Ask why the pattern occurs",
+        "What drives people to choose fast food?"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        15.04
+      ],
+      "endSec": 844,
+      "durationSec": 20
+    },
+    {
+      "id": "ep10-en-37",
+      "startSec": 844,
+      "eyebrow": "Part 3",
+      "headline": "Look beyond taste",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "First thought",
+          "detail": "It tastes good"
+        },
+        {
+          "step": "2",
+          "title": "Deeper reason",
+          "detail": "Convenience under pressure"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.08,
+        13
+      ],
+      "endSec": 864,
+      "durationSec": 20
+    },
+    {
+      "id": "ep10-en-38",
+      "startSec": 864,
+      "eyebrow": "Part 3",
+      "headline": "Step 3 · show the pattern in society",
+      "kind": "statement",
+      "lines": [
+        "Pick a group or a place",
+        "Does one person’s lunch tell us enough?"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        16.08
+      ],
+      "endSec": 888,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-39",
+      "startSec": 888,
+      "eyebrow": "Part 3",
+      "headline": "Zoom out from one meal",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Place",
+          "detail": "Tokyo or New York"
+        },
+        {
+          "step": "2",
+          "title": "Group",
+          "detail": "Young professionals"
+        }
+      ],
+      "revealOffsetsSec": [
+        2,
+        10
+      ],
+      "endSec": 912,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-40",
+      "startSec": 912,
+      "eyebrow": "Part 3",
+      "headline": "Step 4 · bring in another angle",
+      "kind": "statement",
+      "lines": [
+        "What could make your answer more balanced?",
+        "Think of a competing priority"
+      ],
+      "lineOffsetsSec": [
+        2,
+        16.08
+      ],
+      "endSec": 936,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-41",
+      "startSec": 936,
+      "eyebrow": "Part 3",
+      "headline": "Consider the long-term effect",
+      "kind": "statement",
+      "lines": [
+        "A funding decision has consequences",
+        "Public health may come first",
+        "Neglecting the arts risks cultural stagnation"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        16.08,
+        21.2
+      ],
+      "endSec": 960,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-42",
+      "startSec": 960,
+      "eyebrow": "Part 3",
+      "headline": "Show that you see both sides",
+      "kind": "statement",
+      "lines": [
+        "Acknowledge the alternative",
+        "Use a contrast to explain your final position"
+      ],
+      "lineOffsetsSec": [
+        2,
+        14.24
+      ],
+      "endSec": 984,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-43",
+      "startSec": 984,
+      "eyebrow": "Question types",
+      "headline": "Prepare a way into the question",
+      "kind": "statement",
+      "lines": [
+        "Recognise what the question asks you to do",
+        "Keep your attention on the argument"
+      ],
+      "lineOffsetsSec": [
+        2,
+        15.12
+      ],
+      "endSec": 1003,
+      "durationSec": 19
+    },
+    {
+      "id": "ep10-en-44",
+      "startSec": 1003,
+      "eyebrow": "Question types",
+      "headline": "Reduce the load on your memory",
+      "kind": "statement",
+      "lines": [
+        "A familiar opening frees up attention",
+        "Use it to find words for the specific topic"
+      ],
+      "lineOffsetsSec": [
+        2,
+        9.16
+      ],
+      "endSec": 1018,
+      "durationSec": 15
+    },
+    {
+      "id": "ep10-en-45",
+      "startSec": 1018,
+      "eyebrow": "Question types",
+      "headline": "1 · How has shopping changed?",
+      "kind": "statement",
+      "lines": [
+        "Compare today with twenty years ago",
+        "Listen for two periods of time"
+      ],
+      "lineOffsetsSec": [
+        2.4,
+        17.2
+      ],
+      "endSec": 1044,
+      "durationSec": 26
+    },
+    {
+      "id": "ep10-en-46",
+      "startSec": 1044,
+      "eyebrow": "Question types",
+      "headline": "One change, two time frames",
+      "kind": "statement",
+      "lines": [
+        "Name the biggest shift",
+        "Whereas people used to …, nowadays …"
+      ],
+      "lineOffsetsSec": [
+        2,
+        14
+      ],
+      "endSec": 1063,
+      "durationSec": 19
+    },
+    {
+      "id": "ep10-en-47",
+      "startSec": 1063,
+      "eyebrow": "Question types",
+      "headline": "Shopping · what became easier?",
+      "kind": "statement",
+      "lines": [
+        "Main change → convenience",
+        "Then → a Saturday at the mall",
+        "Now → recommendations on a phone"
+      ],
+      "lineOffsetsSec": [
+        2.36,
+        8.12,
+        14.2
+      ],
+      "endSec": 1080,
+      "durationSec": 17
+    },
+    {
+      "id": "ep10-en-48",
+      "startSec": 1080,
+      "eyebrow": "Question types",
+      "headline": "2 · Compare views on job loyalty",
+      "kind": "statement",
+      "lines": [
+        "Connect the two sides with a contrast",
+        "Avoid making a claim about every worker"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        17.12
+      ],
+      "endSec": 1104,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-49",
+      "startSec": 1104,
+      "eyebrow": "Question types",
+      "headline": "Compare priorities instead of labelling people",
+      "kind": "statement",
+      "lines": [
+        "What might each group value?",
+        "Use language that allows exceptions"
+      ],
+      "lineOffsetsSec": [
+        2,
+        15.2
+      ],
+      "endSec": 1126,
+      "durationSec": 22
+    },
+    {
+      "id": "ep10-en-50",
+      "startSec": 1126,
+      "eyebrow": "Question types",
+      "headline": "Two possible priorities",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Stability",
+          "detail": "Long-term security"
+        },
+        {
+          "step": "2",
+          "title": "Flexibility",
+          "detail": "New skills and remote work"
+        }
+      ],
+      "revealOffsetsSec": [
+        2,
+        11.2
+      ],
+      "endSec": 1143,
+      "durationSec": 17
+    },
+    {
+      "id": "ep10-en-51",
+      "startSec": 1143,
+      "eyebrow": "Question types",
+      "headline": "3 · Why move to an expensive city?",
+      "kind": "statement",
+      "lines": [
+        "High living costs are a drawback",
+        "Identify two reasons people might still move"
+      ],
+      "lineOffsetsSec": [
+        2.2,
+        16.52
+      ],
+      "endSec": 1166,
+      "durationSec": 23
+    },
+    {
+      "id": "ep10-en-52",
+      "startSec": 1166,
+      "eyebrow": "Question types",
+      "headline": "Two forces can act together",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Work",
+          "detail": "Specialised careers"
+        },
+        {
+          "step": "2",
+          "title": "Culture",
+          "detail": "Access to cultural facilities"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.32,
+        11.28
+      ],
+      "endSec": 1187,
+      "durationSec": 21
+    },
+    {
+      "id": "ep10-en-53",
+      "startSec": 1187,
+      "eyebrow": "Question types",
+      "headline": "4 · Predict a change in education",
+      "kind": "statement",
+      "lines": [
+        "What might happen to university professors?",
+        "How certain can you be?"
+      ],
+      "lineOffsetsSec": [
+        2.12,
+        14.36
+      ],
+      "endSec": 1208,
+      "durationSec": 21
+    },
+    {
+      "id": "ep10-en-54",
+      "startSec": 1208,
+      "eyebrow": "Question types",
+      "headline": "Make the degree of certainty audible",
+      "kind": "statement",
+      "lines": [
+        "“In the coming decade, I strongly suspect …”",
+        "Contrast two possible outcomes"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        12.16
+      ],
+      "endSec": 1224,
+      "durationSec": 16
+    },
+    {
+      "id": "ep10-en-55",
+      "startSec": 1224,
+      "eyebrow": "Question types",
+      "headline": "What role might AI leave for professors?",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Possibility",
+          "detail": "More individual mentoring"
+        },
+        {
+          "step": "2",
+          "title": "Reason",
+          "detail": "Students need encouragement"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.24,
+        14.32
+      ],
+      "endSec": 1246,
+      "durationSec": 22
+    },
+    {
+      "id": "ep10-en-56",
+      "startSec": 1246,
+      "eyebrow": "Question types",
+      "headline": "5 · Evaluate a proposal",
+      "kind": "statement",
+      "lines": [
+        "Should multinational firms have to offer four-day weeks?",
+        "Look at the effect of a legal requirement"
+      ],
+      "lineOffsetsSec": [
+        2.32,
+        13.04
+      ],
+      "endSec": 1264,
+      "durationSec": 18
+    },
+    {
+      "id": "ep10-en-57",
+      "startSec": 1264,
+      "eyebrow": "Question types",
+      "headline": "Test the proposal from two angles",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "First impression",
+          "detail": "An appealing initiative"
+        },
+        {
+          "step": "2",
+          "title": "Reservation",
+          "detail": "A blanket rule could backfire"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.08,
+        8.48
+      ],
+      "endSec": 1288,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-58",
+      "startSec": 1288,
+      "eyebrow": "Question types",
+      "headline": "Is a useful frame a script?",
+      "kind": "statement",
+      "lines": [
+        "What stays the same across questions?",
+        "Keep the sentence structure flexible"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        15.2
+      ],
+      "endSec": 1312,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-59",
+      "startSec": 1312,
+      "eyebrow": "Question types",
+      "headline": "What belongs inside the frame?",
+      "kind": "statement",
+      "lines": [
+        "A reason that fits this question",
+        "Words that make the connection clear"
+      ],
+      "lineOffsetsSec": [
+        2,
+        16.16
+      ],
+      "endSec": 1336,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-60",
+      "startSec": 1336,
+      "eyebrow": "Worked discussion",
+      "headline": "Compare three replies",
+      "kind": "statement",
+      "lines": [
+        "Listen for a change in the scope of the answer",
+        "Separate word choice from reasoning"
+      ],
+      "lineOffsetsSec": [
+        2,
+        15.2
+      ],
+      "endSec": 1360,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-61",
+      "startSec": 1360,
+      "eyebrow": "Worked discussion",
+      "headline": "Has remote work improved work–life balance?",
+      "kind": "statement",
+      "lines": [
+        "Think of a benefit and a cost",
+        "Listen for whose experience we hear"
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        14.4
+      ],
+      "endSec": 1380,
+      "durationSec": 20
+    },
+    {
+      "id": "ep10-en-62",
+      "startSec": 1380,
+      "eyebrow": "Worked discussion",
+      "headline": "First reply · a personal story",
+      "kind": "statement",
+      "lines": [
+        "Focus on the speaker’s routine",
+        "My boss contacts me at night → I feel tired"
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        10.08
+      ],
+      "endSec": 1403,
+      "durationSec": 23
+    },
+    {
+      "id": "ep10-en-63",
+      "startSec": 1403,
+      "eyebrow": "Worked discussion",
+      "headline": "How far does this example reach?",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "One person",
+          "detail": "My experience"
+        },
+        {
+          "step": "2",
+          "title": "Wider claim",
+          "detail": "What about employees in general?"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.04,
+        14.28
+      ],
+      "endSec": 1424,
+      "durationSec": 21
+    },
+    {
+      "id": "ep10-en-64",
+      "startSec": 1424,
+      "eyebrow": "Worked discussion",
+      "headline": "Second reply · change the vocabulary",
+      "kind": "statement",
+      "lines": [
+        "Listen for the same story beneath the words",
+        "My boss → management",
+        "Tired → psychological exhaustion"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        19.36,
+        25.04
+      ],
+      "endSec": 1454,
+      "durationSec": 30
+    },
+    {
+      "id": "ep10-en-65",
+      "startSec": 1454,
+      "eyebrow": "Worked discussion",
+      "headline": "What has actually changed?",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "New wording",
+          "detail": "More formal"
+        },
+        {
+          "step": "2",
+          "title": "Same scope",
+          "detail": "One person’s experience"
+        }
+      ],
+      "revealOffsetsSec": [
+        4.4,
+        17.12
+      ],
+      "endSec": 1480,
+      "durationSec": 26
+    },
+    {
+      "id": "ep10-en-66",
+      "startSec": 1480,
+      "eyebrow": "Worked discussion",
+      "headline": "Third reply · widen the lens",
+      "kind": "statement",
+      "lines": [
+        "Think about the workplace as a system",
+        "The effect depends on the role and workplace culture"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        24.32
+      ],
+      "endSec": 1505,
+      "durationSec": 25,
+      "lineCuePatterns": [
+        null,
+        "culture"
+      ]
+    },
+    {
+      "id": "ep10-en-67",
+      "startSec": 1505,
+      "eyebrow": "Worked discussion",
+      "headline": "Follow the benefit",
+      "kind": "statement",
+      "lines": [
+        "Remove a two-hour commute",
+        "Gain time for exercise, cooking or school pickup",
+        "Less day-to-day burnout"
+      ],
+      "lineOffsetsSec": [
+        2.52,
+        11,
+        15.08
+      ],
+      "endSec": 1523,
+      "durationSec": 18
+    },
+    {
+      "id": "ep10-en-68",
+      "startSec": 1523,
+      "eyebrow": "Worked discussion",
+      "headline": "Now test the boundary",
+      "kind": "statement",
+      "lines": [
+        "A manager expects a reply at 9 pm",
+        "Home stops feeling like a place to rest",
+        "Pair flexibility with clear limits"
+      ],
+      "lineOffsetsSec": [
+        2.2,
+        9,
+        19.16
+      ],
+      "endSec": 1547,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-69",
+      "startSec": 1547,
+      "eyebrow": "Worked discussion",
+      "headline": "Trace the opening position",
+      "kind": "statement",
+      "lines": [
+        "A double-edged sword → benefits and costs",
+        "The conditions matter → role and culture"
+      ],
+      "lineOffsetsSec": [
+        2.2,
+        14.12
+      ],
+      "endSec": 1564,
+      "durationSec": 17
+    },
+    {
+      "id": "ep10-en-70",
+      "startSec": 1564,
+      "eyebrow": "Worked discussion",
+      "headline": "Make a social trend concrete",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Group",
+          "detail": "Employees and managers"
+        },
+        {
+          "step": "2",
+          "title": "Detail",
+          "detail": "Picking up children from school"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.4,
+        14
+      ],
+      "endSec": 1584,
+      "durationSec": 20,
+      "revealCuePatterns": [
+        null,
+        "school"
+      ]
+    },
+    {
+      "id": "ep10-en-71",
+      "startSec": 1584,
+      "eyebrow": "Worked discussion",
+      "headline": "Listen for natural combinations",
+      "kind": "statement",
+      "lines": [
+        "What expressions would fit an office conversation?",
+        "cut out a commute · blur the boundary",
+        "day-to-day burnout"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        14.32,
+        22.16
+      ],
+      "endSec": 1610,
+      "durationSec": 26
+    },
+    {
+      "id": "ep10-en-72",
+      "startSec": 1610,
+      "eyebrow": "Worked discussion",
+      "headline": "Why the ending works",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Vague",
+          "detail": "It depends on the company"
+        },
+        {
+          "step": "2",
+          "title": "Specific",
+          "detail": "Flexibility needs boundaries"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.08,
+        14.08
+      ],
+      "endSec": 1632,
+      "durationSec": 22
+    },
+    {
+      "id": "ep10-en-73",
+      "startSec": 1632,
+      "eyebrow": "Worked discussion",
+      "headline": "What to borrow from the example",
+      "kind": "statement",
+      "lines": [
+        "Explain the link between cause and effect",
+        "Choose precise, familiar workplace language"
+      ],
+      "lineOffsetsSec": [
+        2,
+        13.12
+      ],
+      "endSec": 1656,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-74",
+      "startSec": 1656,
+      "eyebrow": "Pronunciation",
+      "headline": "Can the listener hear the meaning?",
+      "kind": "statement",
+      "lines": [
+        "Move from the argument to its delivery",
+        "Which sounds carry information?"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        15.12
+      ],
+      "endSec": 1680,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-75",
+      "startSec": 1680,
+      "eyebrow": "Pronunciation",
+      "headline": "Listen across languages",
+      "kind": "statement",
+      "lines": [
+        "A familiar sound pattern can transfer into English",
+        "Focus on features that affect understanding"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        16.32
+      ],
+      "endSec": 1704,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-76",
+      "startSec": 1704,
+      "eyebrow": "Pronunciation",
+      "headline": "1 · Listen to the ends of words",
+      "kind": "statement",
+      "lines": [
+        "Where does the sound stop?",
+        "Compare the ways syllables can end"
+      ],
+      "lineOffsetsSec": [
+        2,
+        16.24
+      ],
+      "endSec": 1728,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-77",
+      "startSec": 1728,
+      "eyebrow": "Pronunciation",
+      "headline": "A small sound can carry grammar",
+      "kind": "statement",
+      "lines": [
+        "Listen to the last consonant",
+        "Can the listener hear the tense?"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        16.08
+      ],
+      "endSec": 1752,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-78",
+      "startSec": 1752,
+      "eyebrow": "Pronunciation",
+      "headline": "Is the ending audible?",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Time",
+          "detail": "Listen for a past-tense ending"
+        },
+        {
+          "step": "2",
+          "title": "Number",
+          "detail": "one student → two students"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.16,
+        12.08
+      ],
+      "endSec": 1776,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-79",
+      "startSec": 1776,
+      "eyebrow": "Pronunciation",
+      "headline": "Keep the ending light",
+      "kind": "statement",
+      "lines": [
+        "Make the final consonant audible",
+        "Avoid adding an extra vowel"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        15.04
+      ],
+      "endSec": 1800,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-80",
+      "startSec": 1800,
+      "eyebrow": "Pronunciation",
+      "headline": "Listen for the last sound",
+      "kind": "statement",
+      "lines": [
+        "Which consonant closes each word?",
+        "bag → /ɡ/",
+        "cab → /b/"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        14.08,
+        21
+      ],
+      "endSec": 1824,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-81",
+      "startSec": 1824,
+      "eyebrow": "Pronunciation",
+      "headline": "From one sound to a cluster",
+      "kind": "statement",
+      "lines": [
+        "prize → feel the final /z/",
+        "facts → /k/ + /t/ + /s/"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        14.16
+      ],
+      "endSec": 1848,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-82",
+      "startSec": 1848,
+      "eyebrow": "Pronunciation",
+      "headline": "2 · Where do the lips and teeth meet?",
+      "kind": "statement",
+      "lines": [
+        "Compare the physical movements",
+        "Try very and a word beginning with w"
+      ],
+      "lineOffsetsSec": [
+        2.4,
+        11.44
+      ],
+      "endSec": 1870,
+      "durationSec": 22
+    },
+    {
+      "id": "ep10-en-83",
+      "startSec": 1870,
+      "eyebrow": "Pronunciation",
+      "headline": "Feel the difference between V and W",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "V",
+          "detail": "Upper teeth touch lower lip"
+        },
+        {
+          "step": "2",
+          "title": "W",
+          "detail": "Round the lips without tooth contact"
+        }
+      ],
+      "revealOffsetsSec": [
+        2,
+        14.32
+      ],
+      "endSec": 1896,
+      "durationSec": 26
+    },
+    {
+      "id": "ep10-en-84",
+      "startSec": 1896,
+      "eyebrow": "Pronunciation",
+      "headline": "Two sounds written th",
+      "kind": "statement",
+      "lines": [
+        "Listen for vibration",
+        "No voice → think, theory",
+        "Voice → weather, breathe"
+      ],
+      "lineOffsetsSec": [
+        2,
+        13.04,
+        18.4
+      ],
+      "endSec": 1917,
+      "durationSec": 21
+    },
+    {
+      "id": "ep10-en-85",
+      "startSec": 1917,
+      "eyebrow": "Pronunciation",
+      "headline": "Check the tongue tip",
+      "kind": "statement",
+      "lines": [
+        "Put the tip lightly between your teeth",
+        "Let air pass without closing the gap"
+      ],
+      "lineOffsetsSec": [
+        2.44,
+        11.08
+      ],
+      "endSec": 1936,
+      "durationSec": 19
+    },
+    {
+      "id": "ep10-en-86",
+      "startSec": 1936,
+      "eyebrow": "Pronunciation",
+      "headline": "Compare light and right",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "L",
+          "detail": "Tongue tip touches the ridge behind upper teeth"
+        },
+        {
+          "step": "2",
+          "title": "R",
+          "detail": "Draw the tongue back without that contact"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.48,
+        18.32
+      ],
+      "endSec": 1960,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-87",
+      "startSec": 1960,
+      "eyebrow": "Pronunciation",
+      "headline": "3 · Listen for stress",
+      "kind": "statement",
+      "lines": [
+        "Think about how syllables carry meaning",
+        "How does the rhythm of English sound?"
+      ],
+      "lineOffsetsSec": [
+        2,
+        17.04
+      ],
+      "endSec": 1986,
+      "durationSec": 26
+    },
+    {
+      "id": "ep10-en-88",
+      "startSec": 1986,
+      "eyebrow": "Pronunciation",
+      "headline": "Which syllable stands out?",
+      "kind": "statement",
+      "lines": [
+        "Say one word slowly",
+        "Give its stressed syllable more prominence"
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        16.4
+      ],
+      "endSec": 2010,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-89",
+      "startSec": 2010,
+      "eyebrow": "Pronunciation",
+      "headline": "Let the other syllables shrink",
+      "kind": "statement",
+      "lines": [
+        "Unstressed vowels can become shorter",
+        "Listen for the weak vowel /ə/"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        15.44
+      ],
+      "endSec": 2034,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-90",
+      "startSec": 2034,
+      "eyebrow": "Pronunciation",
+      "headline": "Imagine a highlighter",
+      "kind": "statement",
+      "lines": [
+        "Highlight every word → nothing stands out",
+        "Leave space around the important detail"
+      ],
+      "lineOffsetsSec": [
+        2,
+        15.04
+      ],
+      "endSec": 2058,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-91",
+      "startSec": 2058,
+      "eyebrow": "Pronunciation",
+      "headline": "Try a contrast aloud",
+      "kind": "statement",
+      "lines": [
+        "First give every syllable equal weight",
+        "de-VEL-op-ment",
+        "en-VI-ron-ment"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        20.32,
+        26
+      ],
+      "endSec": 2088,
+      "durationSec": 30
+    },
+    {
+      "id": "ep10-en-92",
+      "startSec": 2088,
+      "eyebrow": "Pronunciation",
+      "headline": "Where does the stress move?",
+      "kind": "statement",
+      "lines": [
+        "Compare economy and economic",
+        "Noun → e-CON-o-my",
+        "Adjective → e-co-NOM-ic"
+      ],
+      "lineOffsetsSec": [
+        2.4,
+        8.08,
+        16
+      ],
+      "endSec": 2112,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-93",
+      "startSec": 2112,
+      "eyebrow": "Pronunciation",
+      "headline": "When syllables compress",
+      "kind": "statement",
+      "lines": [
+        "Listen for three beats in the example",
+        "comfortable → COMF • tuh • buhl"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        12
+      ],
+      "endSec": 2132,
+      "durationSec": 20
+    },
+    {
+      "id": "ep10-en-94",
+      "startSec": 2132,
+      "eyebrow": "Pronunciation",
+      "headline": "Try vegetable",
+      "kind": "statement",
+      "lines": [
+        "Count the beats aloud",
+        "VEJ • tuh • buhl"
+      ],
+      "lineOffsetsSec": [
+        2,
+        7.12
+      ],
+      "endSec": 2150,
+      "durationSec": 18
+    },
+    {
+      "id": "ep10-en-95",
+      "startSec": 2150,
+      "eyebrow": "Pronunciation",
+      "headline": "4 · Guide your listener",
+      "kind": "statement",
+      "lines": [
+        "Imagine listening to many interviews in a row",
+        "What makes a flat delivery hard to follow?"
+      ],
+      "lineOffsetsSec": [
+        2,
+        17.04
+      ],
+      "endSec": 2178,
+      "durationSec": 28
+    },
+    {
+      "id": "ep10-en-96",
+      "startSec": 2178,
+      "eyebrow": "Pronunciation",
+      "headline": "Give the key words room",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Content words",
+          "detail": "Carry the main idea"
+        },
+        {
+          "step": "2",
+          "title": "Function words",
+          "detail": "Often shorter and lighter"
+        }
+      ],
+      "revealOffsetsSec": [
+        2,
+        14
+      ],
+      "endSec": 2198,
+      "durationSec": 20
+    },
+    {
+      "id": "ep10-en-97",
+      "startSec": 2198,
+      "eyebrow": "Pronunciation",
+      "headline": "Try the transport comparison",
+      "kind": "statement",
+      "lines": [
+        "I think public transport is better than private cars.",
+        "Which words would you emphasise?"
+      ],
+      "lineOffsetsSec": [
+        2,
+        14.32
+      ],
+      "endSec": 2215,
+      "durationSec": 17
+    },
+    {
+      "id": "ep10-en-98",
+      "startSec": 2215,
+      "eyebrow": "Pronunciation",
+      "headline": "Make the contrast audible",
+      "kind": "statement",
+      "lines": [
+        "PUBLIC transport is far more practical than PRIVATE cars.",
+        "Group the words into units of meaning"
+      ],
+      "lineOffsetsSec": [
+        2.28,
+        13.24
+      ],
+      "endSec": 2238,
+      "durationSec": 23
+    },
+    {
+      "id": "ep10-en-99",
+      "startSec": 2238,
+      "eyebrow": "Pronunciation",
+      "headline": "Where would you pause?",
+      "kind": "statement",
+      "lines": [
+        "I think / public transport / is far more practical /",
+        "than private cars.",
+        "Keep far more practical together"
+      ],
+      "lineOffsetsSec": [
+        2,
+        7.04,
+        14.08
+      ],
+      "endSec": 2258,
+      "durationSec": 20
+    },
+    {
+      "id": "ep10-en-100",
+      "startSec": 2258,
+      "eyebrow": "Pronunciation",
+      "headline": "What does a falling tone signal?",
+      "kind": "statement",
+      "lines": [
+        "Listen to the end of a complete thought",
+        "A fall can signal that your turn is over"
+      ],
+      "lineOffsetsSec": [
+        2,
+        18.56
+      ],
+      "endSec": 2280,
+      "durationSec": 22
+    },
+    {
+      "id": "ep10-en-101",
+      "startSec": 2280,
+      "eyebrow": "Pronunciation",
+      "headline": "Is there more to come?",
+      "kind": "statement",
+      "lines": [
+        "Signal that the list continues",
+        "fast ↗   affordable ↗   reliable ↘"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        12.24
+      ],
+      "endSec": 2304,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-102",
+      "startSec": 2304,
+      "eyebrow": "Pronunciation",
+      "headline": "Make a word carry attitude",
+      "kind": "statement",
+      "lines": [
+        "genuinely · dramatically · actually",
+        "Say one with emphasis and listen to the difference"
+      ],
+      "lineOffsetsSec": [
+        2,
+        13.28
+      ],
+      "endSec": 2328,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-103",
+      "startSec": 2328,
+      "eyebrow": "Discussion",
+      "headline": "What if the examiner challenges you?",
+      "kind": "statement",
+      "lines": [
+        "You have just made a case",
+        "Now the examiner offers an opposing view"
+      ],
+      "lineOffsetsSec": [
+        2,
+        15.04
+      ],
+      "endSec": 2352,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-104",
+      "startSec": 2352,
+      "eyebrow": "Discussion",
+      "headline": "Does disagreement mean a mistake?",
+      "kind": "statement",
+      "lines": [
+        "Consider what the new question invites",
+        "Can you respond without a prepared script?"
+      ],
+      "lineOffsetsSec": [
+        2,
+        14
+      ],
+      "endSec": 2376,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-105",
+      "startSec": 2376,
+      "eyebrow": "Discussion",
+      "headline": "Treat pushback as a follow-up",
+      "kind": "statement",
+      "lines": [
+        "Listen to the objection",
+        "Pause briefly before responding"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        16.24
+      ],
+      "endSec": 2396,
+      "durationSec": 20
+    },
+    {
+      "id": "ep10-en-106",
+      "startSec": 2396,
+      "eyebrow": "Discussion",
+      "headline": "Recognise the point and respond",
+      "kind": "statement",
+      "lines": [
+        "“That’s a very fair point.”",
+        "“Yet I’d still lean towards …”"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        9.12
+      ],
+      "endSec": 2418,
+      "durationSec": 22
+    },
+    {
+      "id": "ep10-en-107",
+      "startSec": 2418,
+      "eyebrow": "Practice",
+      "headline": "Move from listening to speaking",
+      "kind": "statement",
+      "lines": [
+        "Take an active turn in the drills",
+        "Try the correction yourself before the example"
+      ],
+      "lineOffsetsSec": [
+        2,
+        17.12
+      ],
+      "endSec": 2448,
+      "durationSec": 30
+    },
+    {
+      "id": "ep10-en-108",
+      "startSec": 2448,
+      "eyebrow": "Practice",
+      "headline": "A · Final consonants",
+      "kind": "statement",
+      "lines": [
+        "Listen for endings that disappear",
+        "Which words lose a tense or plural marker?"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        16
+      ],
+      "endSec": 2468,
+      "durationSec": 20
+    },
+    {
+      "id": "ep10-en-109",
+      "startSec": 2468,
+      "eyebrow": "Practice",
+      "headline": "A sentence about rail networks",
+      "kind": "statement",
+      "lines": [
+        "Listen to the first attempt",
+        "Now compare the second reading",
+        "planners · believed · expanded · networks"
+      ],
+      "lineOffsetsSec": [
+        2.4,
+        11.28,
+        19.04
+      ],
+      "endSec": 2490,
+      "durationSec": 22
+    },
+    {
+      "id": "ep10-en-110",
+      "startSec": 2490,
+      "eyebrow": "Practice",
+      "headline": "Slow down the end of world’s",
+      "kind": "statement",
+      "lines": [
+        "Feel the last two consonants",
+        "/d/ → /z/  ·  Keep the final buzz"
+      ],
+      "lineOffsetsSec": [
+        2.4,
+        15.04
+      ],
+      "endSec": 2509,
+      "durationSec": 19
+    },
+    {
+      "id": "ep10-en-111",
+      "startSec": 2509,
+      "eyebrow": "Practice",
+      "headline": "What does the listener hear?",
+      "kind": "statement",
+      "lines": [
+        "Endings can mark tense and number",
+        "Next, listen for the strongest syllable"
+      ],
+      "lineOffsetsSec": [
+        2.36,
+        15.24
+      ],
+      "endSec": 2530,
+      "durationSec": 21
+    },
+    {
+      "id": "ep10-en-112",
+      "startSec": 2530,
+      "eyebrow": "Practice",
+      "headline": "B · Mark the strongest beat",
+      "kind": "statement",
+      "lines": [
+        "Say each word before checking the stress",
+        "en-VI-ron-ment",
+        "e-CON-o-my"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        14.24,
+        22.32
+      ],
+      "endSec": 2553,
+      "durationSec": 23
+    },
+    {
+      "id": "ep10-en-113",
+      "startSec": 2553,
+      "eyebrow": "Practice",
+      "headline": "Change the form, change the rhythm",
+      "kind": "statement",
+      "lines": [
+        "Try the adjective first",
+        "e-co-NOM-ic",
+        "comfortable → three beats in this example"
+      ],
+      "lineOffsetsSec": [
+        2.28,
+        7.16,
+        15.24
+      ],
+      "endSec": 2570,
+      "durationSec": 17
+    },
+    {
+      "id": "ep10-en-114",
+      "startSec": 2570,
+      "eyebrow": "Practice",
+      "headline": "Word five · infrastructure",
+      "kind": "statement",
+      "lines": [
+        "Listen to the first and third syllables",
+        "Stress varies by speaker. Try both patterns."
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        11
+      ],
+      "endSec": 2586,
+      "durationSec": 16
+    },
+    {
+      "id": "ep10-en-115",
+      "startSec": 2586,
+      "eyebrow": "Practice",
+      "headline": "C · Will physical bookshops disappear?",
+      "kind": "statement",
+      "lines": [
+        "Plan four steps as you listen",
+        "Choose a position before hearing the example"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        14.16
+      ],
+      "endSec": 2603,
+      "durationSec": 17
+    },
+    {
+      "id": "ep10-en-116",
+      "startSec": 2603,
+      "eyebrow": "Practice",
+      "headline": "1 · A qualified prediction",
+      "kind": "statement",
+      "lines": [
+        "Unlikely to vanish entirely",
+        "Their commercial role is changing"
+      ],
+      "lineOffsetsSec": [
+        2.12,
+        8.6
+      ],
+      "endSec": 2618,
+      "durationSec": 15,
+      "lineCuePatterns": [
+        null,
+        "commercial"
+      ]
+    },
+    {
+      "id": "ep10-en-117",
+      "startSec": 2618,
+      "eyebrow": "Practice",
+      "headline": "2 · What can’t an algorithm offer?",
+      "kind": "statement",
+      "lines": [
+        "Online → speed and selection",
+        "In store → unexpected physical discoveries"
+      ],
+      "lineOffsetsSec": [
+        2,
+        8.24
+      ],
+      "endSec": 2634,
+      "durationSec": 16
+    },
+    {
+      "id": "ep10-en-118",
+      "startSec": 2634,
+      "eyebrow": "Practice",
+      "headline": "3 · Look at city bookshops",
+      "kind": "statement",
+      "lines": [
+        "Retail shops become community spaces",
+        "Cafés and author events bring readers together"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        6.32
+      ],
+      "endSec": 2649,
+      "durationSec": 15,
+      "lineCuePatterns": [
+        null,
+        "caf"
+      ]
+    },
+    {
+      "id": "ep10-en-119",
+      "startSec": 2649,
+      "eyebrow": "Practice",
+      "headline": "4 · What might survive?",
+      "kind": "statement",
+      "lines": [
+        "Fewer traditional shops",
+        "A distinctive experience beyond selling books",
+        "Practice example only. No score is guaranteed."
+      ],
+      "lineOffsetsSec": [
+        2.28,
+        7.48,
+        15.16
+      ],
+      "endSec": 2670,
+      "durationSec": 21
+    },
+    {
+      "id": "ep10-en-120",
+      "startSec": 2670,
+      "eyebrow": "Practice",
+      "headline": "Check the four moves",
+      "kind": "statement",
+      "lines": [
+        "View and reason → why the role is changing",
+        "Example and forecast → how shops may adapt"
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        8.08
+      ],
+      "endSec": 2686,
+      "durationSec": 16
+    },
+    {
+      "id": "ep10-en-121",
+      "startSec": 2686,
+      "eyebrow": "Two-week routine",
+      "headline": "Turn the method into a habit",
+      "kind": "statement",
+      "lines": [
+        "Listening once is a starting point",
+        "What will you practise each day?"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        15
+      ],
+      "endSec": 2712,
+      "durationSec": 26
+    },
+    {
+      "id": "ep10-en-122",
+      "startSec": 2712,
+      "eyebrow": "Two-week routine",
+      "headline": "Days 1–5 · shadowing",
+      "kind": "statement",
+      "lines": [
+        "Set aside 10 minutes for shadowing",
+        "Pick a clear 60-second clip with a transcript"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        18
+      ],
+      "endSec": 2736,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-123",
+      "startSec": 2736,
+      "eyebrow": "Two-week routine",
+      "headline": "Read along with the speaker",
+      "kind": "statement",
+      "lines": [
+        "Speak at the same time as the recording",
+        "Match the rhythm as well as the words"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        16.16
+      ],
+      "endSec": 2758,
+      "durationSec": 22
+    },
+    {
+      "id": "ep10-en-124",
+      "startSec": 2758,
+      "eyebrow": "Two-week routine",
+      "headline": "From imitation to your own voice",
+      "kind": "statement",
+      "lines": [
+        "Notice where the pitch rises and falls",
+        "Days 6–10 → record two minutes of speech"
+      ],
+      "lineOffsetsSec": [
+        2,
+        15.36
+      ],
+      "endSec": 2784,
+      "durationSec": 26
+    },
+    {
+      "id": "ep10-en-125",
+      "startSec": 2784,
+      "eyebrow": "Two-week routine",
+      "headline": "Why listen to yourself?",
+      "kind": "statement",
+      "lines": [
+        "Your recorded voice can feel unfamiliar",
+        "What can you hear when you stop composing an answer?"
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        14.08
+      ],
+      "endSec": 2808,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-126",
+      "startSec": 2808,
+      "eyebrow": "Two-week routine",
+      "headline": "Listen as an observer",
+      "kind": "statement",
+      "lines": [
+        "Separate speaking from checking",
+        "Replay your answer with one feature in mind"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        14.32
+      ],
+      "endSec": 2826,
+      "durationSec": 18
+    },
+    {
+      "id": "ep10-en-127",
+      "startSec": 2826,
+      "eyebrow": "Two-week routine",
+      "headline": "Three checks on playback",
+      "kind": "statement",
+      "lines": [
+        "Can you hear final -s and -ed?",
+        "Can you distinguish V, W and TH?",
+        "Do pauses fall between meaningful groups?"
+      ],
+      "lineOffsetsSec": [
+        2,
+        10,
+        17.44
+      ],
+      "endSec": 2848,
+      "durationSec": 22
+    },
+    {
+      "id": "ep10-en-128",
+      "startSec": 2848,
+      "eyebrow": "Two-week routine",
+      "headline": "Days 11–14 · simulate the interview",
+      "kind": "statement",
+      "lines": [
+        "Practise the full sequence daily",
+        "Try a 13-minute mock interview"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        11.2
+      ],
+      "endSec": 2865,
+      "durationSec": 17
+    },
+    {
+      "id": "ep10-en-129",
+      "startSec": 2865,
+      "eyebrow": "Two-week routine",
+      "headline": "Practise your delivery too",
+      "kind": "statement",
+      "lines": [
+        "Sit upright and choose a point to look at",
+        "Keep a warm, unhurried tone"
+      ],
+      "lineOffsetsSec": [
+        2.12,
+        11.24
+      ],
+      "endSec": 2884,
+      "durationSec": 19
+    },
+    {
+      "id": "ep10-en-130",
+      "startSec": 2884,
+      "eyebrow": "Two-week routine",
+      "headline": "A question can take you beyond yourself",
+      "kind": "statement",
+      "lines": [
+        "Follow a change in direction",
+        "Move from one person to a wider social pattern"
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        15.6
+      ],
+      "endSec": 2904,
+      "durationSec": 20
+    },
+    {
+      "id": "ep10-en-131",
+      "startSec": 2904,
+      "eyebrow": "Two-week routine",
+      "headline": "Keep the structure within reach",
+      "kind": "statement",
+      "lines": [
+        "Position → mechanism → example → implication",
+        "Final consonants → stress → intonation"
+      ],
+      "lineOffsetsSec": [
+        2,
+        15
+      ],
+      "endSec": 2928,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-132",
+      "startSec": 2928,
+      "eyebrow": "Two-week routine",
+      "headline": "What becomes easier with repetition?",
+      "kind": "statement",
+      "lines": [
+        "A familiar sequence takes less effort to recall",
+        "Think beyond the exam room"
+      ],
+      "lineOffsetsSec": [
+        2.4,
+        15.28
+      ],
+      "endSec": 2952,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-133",
+      "startSec": 2952,
+      "eyebrow": "Two-week routine",
+      "headline": "Reason aloud under pressure",
+      "kind": "statement",
+      "lines": [
+        "Build a case on an unfamiliar topic",
+        "Recognise an opposing view"
+      ],
+      "lineOffsetsSec": [
+        2,
+        13.44
+      ],
+      "endSec": 2976,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-134",
+      "startSec": 2976,
+      "eyebrow": "Two-week routine",
+      "headline": "Where else could you use these skills?",
+      "kind": "statement",
+      "lines": [
+        "Lead a discussion",
+        "Respond to a challenge in a team meeting"
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        14.08
+      ],
+      "endSec": 3000,
+      "durationSec": 24
+    },
+    {
+      "id": "ep10-en-135",
+      "startSec": 3000,
+      "eyebrow": "Two-week routine",
+      "headline": "After the interview",
+      "kind": "statement",
+      "lines": [
+        "A result captures one performance",
+        "Keep practising the way you explain your ideas"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        14.08
+      ],
+      "endSec": 3016,
+      "durationSec": 16
+    },
+    {
+      "id": "ep10-en-136",
+      "startSec": 3016,
+      "eyebrow": "Two-week routine",
+      "headline": "Your next conversation",
+      "kind": "statement",
+      "lines": [
+        "Choose one idea you care about",
+        "Make it easy for someone else to follow"
+      ],
+      "lineOffsetsSec": [
+        3.2,
+        12.32
+      ],
+      "endSec": 3032.364,
+      "durationSec": 16.364
+    }
+  ]
+}

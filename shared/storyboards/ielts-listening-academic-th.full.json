@@ -1,0 +1,1205 @@
+{
+  "schemaVersion": 2,
+  "episodeId": "ielts-listening-academic",
+  "epNumber": 2,
+  "lang": "th",
+  "title": "Listening Parts 3 & 4",
+  "targetBadge": "IELTS",
+  "headerLabel": "EP 02 · Listening Parts 3 & 4 (TH)",
+  "audioPolicy": "original_notebooklm_only_zero_music_zero_synthetic_tts",
+  "clipStartSec": 0,
+  "clipEndSec": 1473.04,
+  "slides": [
+    {
+      "id": "ep02-th-1",
+      "startSec": 0,
+      "eyebrow": "Listening Parts 3 & 4",
+      "headline": "ฟังบ่อยขึ้นแล้วทำไมยังพลาดช่วงท้าย?",
+      "kind": "statement",
+      "lines": [
+        "เป้าหมายแรกของหลายคนคือจับศัพท์ให้ครบ",
+        "ลองสังเกตว่าเริ่มหลุดตรงไหนใน Part 3 และ 4"
+      ],
+      "lineOffsetsSec": [
+        3.22,
+        15.04
+      ],
+      "endSec": 25,
+      "durationSec": 25
+    },
+    {
+      "id": "ep02-th-2",
+      "startSec": 25,
+      "eyebrow": "Listening Parts 3 & 4",
+      "headline": "เมื่อหาคำที่จำมาจากโจทย์ไม่เจอ",
+      "kind": "statement",
+      "lines": [
+        "มองหาเสียงที่ตรงกับตัวเลือก",
+        "พอคำที่รอไม่มา สมาธิก็เริ่มหลุด"
+      ],
+      "lineOffsetsSec": [
+        3.02,
+        14.04
+      ],
+      "endSec": 50,
+      "durationSec": 25
+    },
+    {
+      "id": "ep02-th-3",
+      "startSec": 50,
+      "eyebrow": "Listening Parts 3 & 4",
+      "headline": "ฟังต่ออย่างไรเมื่อย้อนกลับไม่ได้",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "สิ่งที่พลาด",
+          "detail": "คำสั้น ๆ เพียงคำเดียว"
+        },
+        {
+          "step": "2",
+          "title": "สิ่งที่ต้องรักษา",
+          "detail": "สมาธิสำหรับคำถามถัดไป"
+        }
+      ],
+      "revealOffsetsSec": [
+        3.04,
+        14.32
+      ],
+      "endSec": 75,
+      "durationSec": 25
+    },
+    {
+      "id": "ep02-th-4",
+      "startSec": 75,
+      "eyebrow": "Listening Parts 3 & 4",
+      "headline": "เปลี่ยนวิธีคิดก่อนเพิ่มชั่วโมงฟัง",
+      "kind": "statement",
+      "lines": [
+        "จากการล่าคำศัพท์ทีละคำ",
+        "ไปสู่การตามเหตุผลและเจตนาของผู้พูด"
+      ],
+      "lineOffsetsSec": [
+        4.1,
+        15.38
+      ],
+      "endSec": 100,
+      "durationSec": 25
+    },
+    {
+      "id": "ep02-th-5",
+      "startSec": 100,
+      "eyebrow": "รูปแบบการสอบ",
+      "headline": "ตรวจรูปแบบที่ศูนย์สอบก่อนจอง",
+      "kind": "statement",
+      "lines": [
+        "ตรวจวันที่และตัวเลือกกับศูนย์สอบในพื้นที่",
+        "การเลือกวิธีเขียนไม่ได้เปลี่ยนวิธีฝึกฟัง"
+      ],
+      "lineOffsetsSec": [
+        5,
+        17
+      ],
+      "endSec": 125,
+      "durationSec": 25
+    },
+    {
+      "id": "ep02-th-6",
+      "startSec": 125,
+      "eyebrow": "รูปแบบการสอบ",
+      "headline": "ฝึกกับหน้าจอก่อนวันสอบ",
+      "kind": "statement",
+      "lines": [
+        "อ่านคำสั่งให้จบก่อนเริ่มพิมพ์",
+        "ฝึกสลับสายตาระหว่างโจทย์กับช่องคำตอบ"
+      ],
+      "lineOffsetsSec": [
+        3.02,
+        14.04
+      ],
+      "endSec": 150,
+      "durationSec": 25
+    },
+    {
+      "id": "ep02-th-7",
+      "startSec": 150,
+      "eyebrow": "รูปแบบการสอบ",
+      "headline": "คะแนนดิบไม่ใช่คะแนนแบนด์",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "คะแนนดิบ",
+          "detail": "นับข้อที่ตอบถูกจาก 40 ข้อ"
+        },
+        {
+          "step": "2",
+          "title": "การเทียบคะแนน",
+          "detail": "เกณฑ์อาจต่างกันเล็กน้อยตามชุดสอบ"
+        }
+      ],
+      "revealOffsetsSec": [
+        3.18,
+        14
+      ],
+      "endSec": 175,
+      "durationSec": 25
+    },
+    {
+      "id": "ep02-th-8",
+      "startSec": 175,
+      "eyebrow": "รูปแบบการสอบ",
+      "headline": "ใช้คะแนนซ้อมหาจุดที่เสียบ่อย",
+      "kind": "statement",
+      "lines": [
+        "แยกข้อผิดตามสาเหตุ",
+        "เปรียบเทียบจำนวนข้อที่พลาดช่วงต้นกับช่วงท้าย"
+      ],
+      "lineOffsetsSec": [
+        4.1,
+        14.02
+      ],
+      "endSec": 200,
+      "durationSec": 25
+    },
+    {
+      "id": "ep02-th-9",
+      "startSec": 200,
+      "eyebrow": "ถอดความ",
+      "headline": "ฟังเจอคำเดิมแล้วตอบได้เลยไหม?",
+      "kind": "statement",
+      "lines": [
+        "ตัวเลือกอาจยืมคำที่ได้ยินมาใช้",
+        "ตรวจว่าผู้พูดรับหรือปฏิเสธความคิดนั้น"
+      ],
+      "lineOffsetsSec": [
+        4.04,
+        15.06
+      ],
+      "endSec": 225,
+      "durationSec": 25
+    },
+    {
+      "id": "ep02-th-10",
+      "startSec": 225,
+      "eyebrow": "ถอดความ",
+      "headline": "คำที่คุ้นหูอาจเป็นตัวลวง",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "คำเหมือน",
+          "detail": "เสียงตรงกับคำในตัวเลือก"
+        },
+        {
+          "step": "2",
+          "title": "ความหมายตรง",
+          "detail": "ผู้พูดใช้คำอื่นแต่สื่อเรื่องเดียวกัน"
+        }
+      ],
+      "revealOffsetsSec": [
+        3.28,
+        14
+      ],
+      "endSec": 250,
+      "durationSec": 25
+    },
+    {
+      "id": "ep02-th-11",
+      "startSec": 250,
+      "eyebrow": "ถอดความ",
+      "headline": "ฝึกจับใจความแทนจับเสียง",
+      "kind": "statement",
+      "lines": [
+        "ลองเล่าสิ่งที่ได้ยินด้วยคำของตัวเอง",
+        "ค่อยเทียบใจความนั้นกับโจทย์"
+      ],
+      "lineOffsetsSec": [
+        4.04,
+        16.08
+      ],
+      "endSec": 275,
+      "durationSec": 25
+    },
+    {
+      "id": "ep02-th-12",
+      "startSec": 275,
+      "eyebrow": "Part 3 · สนทนาเชิงวิชาการ",
+      "headline": "หลายเสียง หลายความเห็น",
+      "kind": "statement",
+      "lines": [
+        "สังเกตว่าใครเป็นคนเสนอความคิด",
+        "โจทย์อาจให้เลือกคำตอบหรือจับคู่ข้อมูล"
+      ],
+      "lineOffsetsSec": [
+        3.34,
+        14.02
+      ],
+      "endSec": 300,
+      "durationSec": 25
+    },
+    {
+      "id": "ep02-th-13",
+      "startSec": 300,
+      "eyebrow": "Part 3 · สนทนาเชิงวิชาการ",
+      "headline": "แยกบทบาทก่อนตามบทสนทนา",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "ผู้เสนอ",
+          "detail": "อยากทำอะไร เพราะอะไร"
+        },
+        {
+          "step": "2",
+          "title": "ผู้ตอบ",
+          "detail": "เห็นด้วย แย้ง หรือขอเปลี่ยน"
+        }
+      ],
+      "revealOffsetsSec": [
+        3,
+        16.04
+      ],
+      "endSec": 325,
+      "durationSec": 25
+    },
+    {
+      "id": "ep02-th-14",
+      "startSec": 325,
+      "eyebrow": "Part 3 · สนทนาเชิงวิชาการ",
+      "headline": "เมื่อได้ยินทั้ง A B และ C",
+      "kind": "statement",
+      "lines": [
+        "A → B → C เป็นลำดับที่พูดถึง",
+        "ยังไม่มีข้อไหนถูกเพียงเพราะถูกพูดก่อน"
+      ],
+      "lineOffsetsSec": [
+        3,
+        14
+      ],
+      "endSec": 350,
+      "durationSec": 25
+    },
+    {
+      "id": "ep02-th-15",
+      "startSec": 350,
+      "eyebrow": "Part 3 · สนทนาเชิงวิชาการ",
+      "headline": "ได้ยินคำว่า budget แล้วต้องรออะไร?",
+      "kind": "statement",
+      "lines": [
+        "อย่าเพิ่งเลือกเพราะเห็นคำว่า budget ในโจทย์",
+        "ฟังต่อว่าข้อเสนอนั้นผ่านหรือถูกตัดออก"
+      ],
+      "lineOffsetsSec": [
+        3,
+        14.02
+      ],
+      "endSec": 375,
+      "durationSec": 25
+    },
+    {
+      "id": "ep02-th-16",
+      "startSec": 375,
+      "eyebrow": "Part 3 · สนทนาเชิงวิชาการ",
+      "headline": "สัญญาณว่าผู้พูดเริ่มเห็นด้วย",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Fair point.",
+          "detail": "ยอมรับว่ามีเหตุผล"
+        },
+        {
+          "step": "2",
+          "title": "Let’s go with that.",
+          "detail": "เลือกแนวทางนี้"
+        }
+      ],
+      "revealOffsetsSec": [
+        6.06,
+        17.04
+      ],
+      "endSec": 400,
+      "durationSec": 25
+    },
+    {
+      "id": "ep02-th-17",
+      "startSec": 400,
+      "eyebrow": "Part 3 · สนทนาเชิงวิชาการ",
+      "headline": "คำที่พลิกทิศทางของประโยค",
+      "kind": "statement",
+      "lines": [
+        "Although … บอกให้รอฟังข้อจำกัด",
+        "I’m not so sure … สื่อว่ายังไม่แน่ใจ"
+      ],
+      "lineOffsetsSec": [
+        4.06,
+        15.02
+      ],
+      "endSec": 425,
+      "durationSec": 25
+    },
+    {
+      "id": "ep02-th-18",
+      "startSec": 425,
+      "eyebrow": "Part 3 · สนทนาเชิงวิชาการ",
+      "headline": "โจทย์กำลังถามความเห็นของใคร?",
+      "kind": "statement",
+      "lines": [
+        "คนพูดมากที่สุดอาจไม่ใช่คนที่โจทย์ถาม",
+        "ขีดเส้นใต้ชื่อเป้าหมายก่อนฟัง"
+      ],
+      "lineOffsetsSec": [
+        4.12,
+        15.02
+      ],
+      "endSec": 450,
+      "durationSec": 25
+    },
+    {
+      "id": "ep02-th-19",
+      "startSec": 450,
+      "eyebrow": "Part 3 · สนทนาเชิงวิชาการ",
+      "headline": "เสียงที่ดังชัดอาจมาจากอีกคน",
+      "kind": "statement",
+      "lines": [
+        "ตรวจชื่อในคำถามอีกครั้ง",
+        "ถ้าถาม Maya ให้จดเฉพาะสิ่งที่ Maya คิด"
+      ],
+      "lineOffsetsSec": [
+        5.22,
+        15.38
+      ],
+      "endSec": 475,
+      "durationSec": 25
+    },
+    {
+      "id": "ep02-th-20",
+      "startSec": 475,
+      "eyebrow": "Part 3 · สนทนาเชิงวิชาการ",
+      "headline": "ทำแผนที่เสียงของคู่สนทนา",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Maya",
+          "detail": "จับน้ำเสียงและจุดยืนของเธอ"
+        },
+        {
+          "step": "2",
+          "title": "Liam",
+          "detail": "แยกข้อเสนอของเขาออกจากคำตอบของ Maya"
+        }
+      ],
+      "revealOffsetsSec": [
+        4.02,
+        16.04
+      ],
+      "endSec": 500,
+      "durationSec": 25
+    },
+    {
+      "id": "ep02-th-21",
+      "startSec": 500,
+      "eyebrow": "Part 3 · เตรียมตัวเลือก",
+      "headline": "ตัวเลือกยาว อ่านอะไรก่อน?",
+      "kind": "statement",
+      "lines": [
+        "อย่าพยายามจำทุกคำในทุกข้อ",
+        "แบ่งเวลาอ่านล่วงหน้าเป็นสองรอบ"
+      ],
+      "lineOffsetsSec": [
+        5.04,
+        17.02
+      ],
+      "endSec": 525,
+      "durationSec": 25
+    },
+    {
+      "id": "ep02-th-22",
+      "startSec": 525,
+      "eyebrow": "Part 3 · เตรียมตัวเลือก",
+      "headline": "ตัวอย่างการแบ่งเวลา 30 วินาที",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "รอบแรก 15 วินาที",
+          "detail": "อ่านคำถามว่าอยากรู้เหตุผลหรือปัญหา"
+        },
+        {
+          "step": "2",
+          "title": "รอบหลัง 15 วินาที",
+          "detail": "กวาดตาดู A B C"
+        }
+      ],
+      "revealOffsetsSec": [
+        3.04,
+        16
+      ],
+      "endSec": 550,
+      "durationSec": 25
+    },
+    {
+      "id": "ep02-th-23",
+      "startSec": 550,
+      "eyebrow": "Part 3 · เตรียมตัวเลือก",
+      "headline": "หาคำที่ทำให้แต่ละข้อแตกต่าง",
+      "kind": "statement",
+      "lines": [
+        "ตัดข้อความซ้ำในตัวเลือกออกจากความสนใจ",
+        "เก็บคำที่แยกความหมายของแต่ละข้อไว้"
+      ],
+      "lineOffsetsSec": [
+        4,
+        15.26
+      ],
+      "endSec": 575,
+      "durationSec": 25
+    },
+    {
+      "id": "ep02-th-24",
+      "startSec": 575,
+      "eyebrow": "Part 4 · บทบรรยาย",
+      "headline": "เมื่อเหลือเสียงบรรยายเพียงคนเดียว",
+      "kind": "statement",
+      "lines": [
+        "ไม่มีคู่สนทนาคอยถามย้ำให้",
+        "ใช้โครงสร้างของโน้ตเป็นแผนที่"
+      ],
+      "lineOffsetsSec": [
+        4.12,
+        16.06
+      ],
+      "endSec": 600,
+      "durationSec": 25
+    },
+    {
+      "id": "ep02-th-25",
+      "startSec": 600,
+      "eyebrow": "Part 4 · บทบรรยาย",
+      "headline": "อ่านโน้ตทั้งหน้าก่อนมองช่องว่าง",
+      "kind": "statement",
+      "lines": [
+        "สังเกตลำดับหัวข้อของบทบรรยาย",
+        "จับตำแหน่งคำถามที่เรียงต่อกัน"
+      ],
+      "lineOffsetsSec": [
+        5.06,
+        17.22
+      ],
+      "endSec": 625,
+      "durationSec": 25
+    },
+    {
+      "id": "ep02-th-26",
+      "startSec": 625,
+      "eyebrow": "Part 4 · บทบรรยาย",
+      "headline": "หัวข้อใหญ่เป็นจุดกลับเข้าสู่บทเรียน",
+      "kind": "statement",
+      "lines": [
+        "มองหาอักษรตัวหนาเหนือกลุ่มคำถาม",
+        "ถ้าหลุดข้อ 34 ให้มองหาตำแหน่งข้อ 35 และ 36"
+      ],
+      "lineOffsetsSec": [
+        3.02,
+        15.1
+      ],
+      "endSec": 650,
+      "durationSec": 25
+    },
+    {
+      "id": "ep02-th-27",
+      "startSec": 650,
+      "eyebrow": "Part 4 · บทบรรยาย",
+      "headline": "ได้ยินอะไรเมื่อผู้บรรยายเปลี่ยนหัวข้อ?",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Turning now to …",
+          "detail": "กำลังเปลี่ยนประเด็น"
+        },
+        {
+          "step": "2",
+          "title": "Moving on to …",
+          "detail": "ขยับไปยังหัวข้อถัดไป"
+        }
+      ],
+      "revealOffsetsSec": [
+        6.06,
+        14.04
+      ],
+      "endSec": 675,
+      "durationSec": 25
+    },
+    {
+      "id": "ep02-th-28",
+      "startSec": 675,
+      "eyebrow": "Part 4 · บทบรรยาย",
+      "headline": "แยกคำในโน้ตออกจากคำที่ต้องเติม",
+      "kind": "statement",
+      "lines": [
+        "ส่วนที่โจทย์ให้มาอาจถูกถอดความ",
+        "ส่วนที่หายไปต้องฟังจากเสียงจริง"
+      ],
+      "lineOffsetsSec": [
+        5.54,
+        17.06
+      ],
+      "endSec": 700,
+      "durationSec": 25
+    },
+    {
+      "id": "ep02-th-29",
+      "startSec": 700,
+      "eyebrow": "Part 4 · บทบรรยาย",
+      "headline": "ต้องเปลี่ยนรูปคำที่ได้ยินเองไหม?",
+      "kind": "statement",
+      "lines": [
+        "งานเติมคำให้ใช้คำจากเสียงตามคำสั่ง",
+        "ตรวจชนิดคำและจำนวนคำที่อนุญาต"
+      ],
+      "lineOffsetsSec": [
+        5.08,
+        16
+      ],
+      "endSec": 725,
+      "durationSec": 25
+    },
+    {
+      "id": "ep02-th-30",
+      "startSec": 725,
+      "eyebrow": "Part 4 · บทบรรยาย",
+      "headline": "ใช้ไวยากรณ์คาดรูปคำ",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "ก่อนช่องว่าง",
+          "detail": "มองหาคำนำหน้านามหรือกริยา"
+        },
+        {
+          "step": "2",
+          "title": "หลังช่องว่าง",
+          "detail": "ดูว่ามีคำนามตามมาหรือไม่"
+        }
+      ],
+      "revealOffsetsSec": [
+        4,
+        14.08
+      ],
+      "endSec": 750,
+      "durationSec": 25
+    },
+    {
+      "id": "ep02-th-31",
+      "startSec": 750,
+      "eyebrow": "Part 4 · บทบรรยาย",
+      "headline": "ทำนายชนิดคำโดยไม่เดาคำตอบ",
+      "kind": "statement",
+      "lines": [
+        "ถ้าช่องว่างขยายคำนาม ให้รอฟังคำคุณศัพท์",
+        "เก็บความหมายของทั้งวลีไว้ด้วย"
+      ],
+      "lineOffsetsSec": [
+        4.2,
+        15
+      ],
+      "endSec": 774,
+      "durationSec": 24
+    },
+    {
+      "id": "ep02-th-32",
+      "startSec": 774,
+      "eyebrow": "ตัวอย่าง · ตัดเนื้อหาสไลด์",
+      "headline": "ทั้งคู่จะตัดส่วนไหนออก?",
+      "kind": "statement",
+      "lines": [
+        "ข้อเสนอแรกเกี่ยวกับบทสัมภาษณ์เชฟ",
+        "ได้ยินคำตรงกับตัวเลือก แต่คู่สนทนาว่าอย่างไร?"
+      ],
+      "lineOffsetsSec": [
+        6.12,
+        15.12
+      ],
+      "endSec": 795,
+      "durationSec": 21
+    },
+    {
+      "id": "ep02-th-33",
+      "startSec": 795,
+      "eyebrow": "ตัวอย่าง · ตัดเนื้อหาสไลด์",
+      "headline": "เหตุผลที่ยังต้องเก็บข้อมูลไว้",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "บทสัมภาษณ์",
+          "detail": "อาจารย์ต้องการข้อมูลปฐมภูมิ"
+        },
+        {
+          "step": "2",
+          "title": "ตารางงบประมาณ",
+          "detail": "ช่วยยืนยันว่าโครงการทำได้จริง"
+        }
+      ],
+      "revealOffsetsSec": [
+        3,
+        11
+      ],
+      "endSec": 816,
+      "durationSec": 21
+    },
+    {
+      "id": "ep02-th-34",
+      "startSec": 816,
+      "eyebrow": "ตัวอย่าง · ตัดเนื้อหาสไลด์",
+      "headline": "ข้อเสนอไหนได้รับการยอมรับ?",
+      "kind": "statement",
+      "lines": [
+        "ฟังคำเห็นด้วยของ Priya",
+        "ตัดส่วนภูมิหลัง แล้วเข้าประเด็นปัจจุบัน"
+      ],
+      "lineOffsetsSec": [
+        3,
+        7.13
+      ],
+      "endSec": 837,
+      "durationSec": 21,
+      "lineCuePatterns": [
+        null,
+        "มิหลัง"
+      ]
+    },
+    {
+      "id": "ep02-th-35",
+      "startSec": 837,
+      "eyebrow": "ตัวอย่าง · ตัดเนื้อหาสไลด์",
+      "headline": "เชื่อมข้อสรุปกลับไปยังตัวเลือก",
+      "kind": "statement",
+      "lines": [
+        "ตารางต้นทุนยังจำเป็นต่อโครงการ",
+        "background section หมายถึงสไลด์ประวัติศาสตร์"
+      ],
+      "lineOffsetsSec": [
+        3.36,
+        11.33
+      ],
+      "endSec": 858,
+      "durationSec": 21,
+      "lineCuePatterns": [
+        null,
+        "background"
+      ]
+    },
+    {
+      "id": "ep02-th-36",
+      "startSec": 858,
+      "eyebrow": "ตัวอย่าง · ฟังเติมคำ",
+      "headline": "สิ่งที่เกิดขึ้นในรอยแยก",
+      "kind": "statement",
+      "lines": [
+        "อ่านข้อความรอบช่องว่างข้อ 36",
+        "ฟังคำอธิบายตำแหน่งที่เกิดผลึกแร่"
+      ],
+      "lineOffsetsSec": [
+        5.06,
+        16.26
+      ],
+      "endSec": 880,
+      "durationSec": 22
+    },
+    {
+      "id": "ep02-th-37",
+      "startSec": 880,
+      "eyebrow": "ตัวอย่าง · ฟังเติมคำ",
+      "headline": "คำบรรยายขนาดช่วยหาอะไร?",
+      "kind": "statement",
+      "lines": [
+        "Microscopic บอกว่ามีขนาดเล็กมาก",
+        "แยกคำขยายออกจากคำนามที่ต้องเติม"
+      ],
+      "lineOffsetsSec": [
+        1.12,
+        15.16
+      ],
+      "endSec": 902,
+      "durationSec": 22
+    },
+    {
+      "id": "ep02-th-38",
+      "startSec": 902,
+      "eyebrow": "ตัวอย่าง · ฟังเติมคำ",
+      "headline": "คำขยายไม่ได้เป็นคำตอบเสมอไป",
+      "kind": "statement",
+      "lines": [
+        "โจทย์ต้องการชื่อของสิ่งที่มีขนาดเล็ก",
+        "ฟังเสียงท้ายคำนามให้ครบ"
+      ],
+      "lineOffsetsSec": [
+        1.34,
+        17.04
+      ],
+      "endSec": 924,
+      "durationSec": 22
+    },
+    {
+      "id": "ep02-th-39",
+      "startSec": 924,
+      "eyebrow": "ตัวอย่าง · ฟังเติมคำ",
+      "headline": "ฟังรูปพหูพจน์ก่อนเปลี่ยนข้อ",
+      "kind": "statement",
+      "lines": [
+        "cracks มีเสียงท้ายที่ต้องเก็บไว้",
+        "เปลี่ยนจากเติมคำไปสู่การจับคู่รายงาน"
+      ],
+      "lineOffsetsSec": [
+        8.37,
+        15.16
+      ],
+      "endSec": 946,
+      "durationSec": 22,
+      "lineCuePatterns": [
+        "cracks",
+        null
+      ]
+    },
+    {
+      "id": "ep02-th-40",
+      "startSec": 946,
+      "eyebrow": "ตัวอย่าง · Henderson",
+      "headline": "รายงานนี้มีข้อบกพร่องอะไร?",
+      "kind": "statement",
+      "lines": [
+        "A เก่าเกินไป  ·  B กลุ่มตัวอย่างเล็ก",
+        "C ขาดสถิติ  ·  D ปัญหาการให้ทุน"
+      ],
+      "lineOffsetsSec": [
+        5.08,
+        9.02
+      ],
+      "endSec": 965,
+      "durationSec": 19
+    },
+    {
+      "id": "ep02-th-41",
+      "startSec": 965,
+      "eyebrow": "ตัวอย่าง · Henderson",
+      "headline": "ตัดตัวเลือกด้วยหลักฐานสองชิ้น",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "เพิ่งตีพิมพ์",
+          "detail": "ตัด A เรื่องความล้าสมัย"
+        },
+        {
+          "step": "2",
+          "title": "มีแผนภูมิสถิติ",
+          "detail": "ตัด C เรื่องขาดสถิติ"
+        }
+      ],
+      "revealOffsetsSec": [
+        3.02,
+        7.24
+      ],
+      "endSec": 980,
+      "durationSec": 15
+    },
+    {
+      "id": "ep02-th-42",
+      "startSec": 980,
+      "eyebrow": "ตัวอย่าง · Henderson",
+      "headline": "ตัวเลขในภาคผนวกบอกอะไร?",
+      "kind": "statement",
+      "lines": [
+        "สำรวจโรงงานเพียง 14 แห่ง",
+        "เลือก B เพราะผู้พูดมองว่ากลุ่มตัวอย่างเล็ก"
+      ],
+      "lineOffsetsSec": [
+        2.3,
+        9.99
+      ],
+      "endSec": 1002,
+      "durationSec": 22,
+      "lineCuePatterns": [
+        null,
+        "เล็กเกินไป"
+      ]
+    },
+    {
+      "id": "ep02-th-43",
+      "startSec": 1002,
+      "eyebrow": "จุดที่คนไทยมักพลาด",
+      "headline": "ทำไมเสียงท้ายคำจึงหายไปตอนพิมพ์?",
+      "kind": "statement",
+      "lines": [
+        "ย้อนดู cracks ในโจทย์ก่อนหน้า",
+        "สังเกตความต่างระหว่างหนึ่งรอยกับหลายรอย"
+      ],
+      "lineOffsetsSec": [
+        4.04,
+        16.04
+      ],
+      "endSec": 1025,
+      "durationSec": 23
+    },
+    {
+      "id": "ep02-th-44",
+      "startSec": 1025,
+      "eyebrow": "จุดที่คนไทยมักพลาด",
+      "headline": "ใช้คำรอบช่องว่างช่วยตรวจจำนวน",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "a หรือ an",
+          "detail": "มองหานามนับได้เอกพจน์"
+        },
+        {
+          "step": "2",
+          "title": "ไม่มีคำนำหน้านาม",
+          "detail": "ฟังรูปคำจริง อย่าเติม s อัตโนมัติ"
+        }
+      ],
+      "revealOffsetsSec": [
+        4.02,
+        16
+      ],
+      "endSec": 1050,
+      "durationSec": 25
+    },
+    {
+      "id": "ep02-th-45",
+      "startSec": 1050,
+      "eyebrow": "จุดที่คนไทยมักพลาด",
+      "headline": "คำตอบถูกแค่บางส่วนได้คะแนนไหม?",
+      "kind": "statement",
+      "lines": [
+        "ถ้าต้องใช้ cracks การเขียน crack ทำให้รูปคำผิด",
+        "ข้อฟังไม่มีคะแนนครึ่งข้อ"
+      ],
+      "lineOffsetsSec": [
+        5.08,
+        16.06
+      ],
+      "endSec": 1075,
+      "durationSec": 25
+    },
+    {
+      "id": "ep02-th-46",
+      "startSec": 1075,
+      "eyebrow": "จุดที่คนไทยมักพลาด",
+      "headline": "เมื่อประธานกับกรรมสลับตำแหน่ง",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Passive",
+          "detail": "… was discovered by …"
+        },
+        {
+          "step": "2",
+          "title": "Active",
+          "detail": "ใครเป็นผู้ค้นพบสิ่งนั้น?"
+        }
+      ],
+      "revealOffsetsSec": [
+        5.04,
+        17
+      ],
+      "endSec": 1100,
+      "durationSec": 25
+    },
+    {
+      "id": "ep02-th-47",
+      "startSec": 1100,
+      "eyebrow": "จุดที่คนไทยมักพลาด",
+      "headline": "ตามให้ทันว่าใครเป็นผู้กระทำ",
+      "kind": "statement",
+      "lines": [
+        "Professor Lin uncovered …",
+        "ชื่อ Lin ยังเป็นผู้ค้นพบแม้ลำดับคำเปลี่ยน"
+      ],
+      "lineOffsetsSec": [
+        4.14,
+        12.02
+      ],
+      "endSec": 1124,
+      "durationSec": 24
+    },
+    {
+      "id": "ep02-th-48",
+      "startSec": 1124,
+      "eyebrow": "Drill A · ซอฟต์แวร์",
+      "headline": "นักศึกษาทั้งสองคนบ่นเรื่องอะไร?",
+      "kind": "statement",
+      "lines": [
+        "ฟังทั้งปัญหาและสิ่งที่แต่ละคนชม",
+        "A พูดถึงหน้าจอเข้าใช้และการสร้างกราฟ"
+      ],
+      "lineOffsetsSec": [
+        1.14,
+        19.04
+      ],
+      "endSec": 1146,
+      "durationSec": 22
+    },
+    {
+      "id": "ep02-th-49",
+      "startSec": 1146,
+      "eyebrow": "Drill A · ซอฟต์แวร์",
+      "headline": "แยกคำชมออกจากปัญหา",
+      "kind": "statement",
+      "lines": [
+        "B ใช้เวลาสิบนาทีกว่าจะเข้าใช้ได้",
+        "เปรียบเทียบน้ำเสียงเมื่อทั้งคู่พูดถึงกราฟ"
+      ],
+      "lineOffsetsSec": [
+        4.04,
+        15
+      ],
+      "endSec": 1166,
+      "durationSec": 20
+    },
+    {
+      "id": "ep02-th-50",
+      "startSec": 1166,
+      "eyebrow": "Drill A · ซอฟต์แวร์",
+      "headline": "เรื่องไหนเป็นปัญหาร่วมกัน?",
+      "kind": "statement",
+      "lines": [
+        "ทั้งสองคนติดขัดที่ขั้นตอนไหน?",
+        "ทั้งคู่มีปัญหาในการเข้าสู่ระบบ",
+        "ระบบสร้างกราฟเป็นสิ่งที่ทั้งคู่ชม"
+      ],
+      "lineOffsetsSec": [
+        0.62,
+        6.43,
+        15.04
+      ],
+      "endSec": 1188,
+      "durationSec": 22,
+      "lineCuePatterns": [
+        null,
+        "Difficulty",
+        null
+      ]
+    },
+    {
+      "id": "ep02-th-51",
+      "startSec": 1188,
+      "eyebrow": "Drill B · นกบนพื้นที่สูง",
+      "headline": "นกปรับตัวโดยขยายขนาดอะไร?",
+      "kind": "statement",
+      "lines": [
+        "Birds at high altitudes enlarge their ____ .",
+        "ฟังว่าคำว่า enlarge ถูกพูดอีกแบบอย่างไร"
+      ],
+      "lineOffsetsSec": [
+        7.02,
+        16.1
+      ],
+      "endSec": 1210,
+      "durationSec": 22
+    },
+    {
+      "id": "ep02-th-52",
+      "startSec": 1210,
+      "eyebrow": "Drill B · นกบนพื้นที่สูง",
+      "headline": "จับคู่คำกริยากับวลีเปรียบเทียบ",
+      "kind": "statement",
+      "lines": [
+        "enlarge → develop larger …",
+        "เติม hearts ให้ครบเสียงพหูพจน์"
+      ],
+      "lineOffsetsSec": [
+        1,
+        14
+      ],
+      "endSec": 1238,
+      "durationSec": 28,
+      "lineCuePatterns": [
+        null,
+        "hearts"
+      ]
+    },
+    {
+      "id": "ep02-th-53",
+      "startSec": 1238,
+      "eyebrow": "Drill C · การสะกด",
+      "headline": "ลองสะกดศัพท์วิชาการก่อนดูเฉลย",
+      "kind": "statement",
+      "lines": [
+        "archaeology",
+        "hypothesis  ·  phenomenon",
+        "sustainability  ·  architecture"
+      ],
+      "lineOffsetsSec": [
+        11.94,
+        19.55,
+        26.24
+      ],
+      "endSec": 1267,
+      "durationSec": 29,
+      "lineCuePatterns": [
+        "Archaeology",
+        "Phenomenon",
+        "Architecture"
+      ]
+    },
+    {
+      "id": "ep02-th-54",
+      "startSec": 1267,
+      "eyebrow": "Drill C · การสะกด",
+      "headline": "สังเกตสระที่มักพิมพ์สลับ",
+      "kind": "statement",
+      "lines": [
+        "archaeology → arch + aeo + logy",
+        "phenomenon → phe + no + me + non"
+      ],
+      "lineOffsetsSec": [
+        3.02,
+        16.04
+      ],
+      "endSec": 1292,
+      "durationSec": 25
+    },
+    {
+      "id": "ep02-th-55",
+      "startSec": 1292,
+      "eyebrow": "รักษาจังหวะ",
+      "headline": "จะทำอย่างไรถ้าหลุดหนึ่งข้อ?",
+      "kind": "statement",
+      "lines": [
+        "ตั้งกติกาว่าจะปล่อยข้อที่ฟังไม่ทัน",
+        "อย่าใช้เวลาของข้อถัดไปคิดย้อนกลับ"
+      ],
+      "lineOffsetsSec": [
+        1.02,
+        21.42
+      ],
+      "endSec": 1320,
+      "durationSec": 28
+    },
+    {
+      "id": "ep02-th-56",
+      "startSec": 1320,
+      "eyebrow": "รักษาจังหวะ",
+      "headline": "ตัดความเสียหายให้เหลือข้อเดียว",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "พลาดข้อ 33",
+          "detail": "ย้ายสายตาไปข้อ 34"
+        },
+        {
+          "step": "2",
+          "title": "หาตำแหน่งใหม่",
+          "detail": "ใช้หัวข้อใหญ่เป็นจุดกลับเข้ามา"
+        }
+      ],
+      "revealOffsetsSec": [
+        6.08,
+        18.04
+      ],
+      "endSec": 1347,
+      "durationSec": 27
+    },
+    {
+      "id": "ep02-th-57",
+      "startSec": 1347,
+      "eyebrow": "รักษาจังหวะ",
+      "headline": "ช่วงตรวจคำตอบบนหน้าจอ",
+      "kind": "statement",
+      "lines": [
+        "ตรวจรูปเอกพจน์และพหูพจน์",
+        "ตรวจการสะกดและจำนวนคำตามคำสั่ง"
+      ],
+      "lineOffsetsSec": [
+        8.16,
+        20
+      ],
+      "endSec": 1375,
+      "durationSec": 28
+    },
+    {
+      "id": "ep02-th-58",
+      "startSec": 1375,
+      "eyebrow": "รักษาจังหวะ",
+      "headline": "จากคนฟังคำสู่คนฟังเหตุผล",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Part 3",
+          "detail": "ใครเสนอ ใครแย้ง ใครเห็นด้วย"
+        },
+        {
+          "step": "2",
+          "title": "Part 4",
+          "detail": "ตอนนี้อยู่ใต้หัวข้อไหน"
+        }
+      ],
+      "revealOffsetsSec": [
+        5.02,
+        17.02
+      ],
+      "endSec": 1400,
+      "durationSec": 25
+    },
+    {
+      "id": "ep02-th-59",
+      "startSec": 1400,
+      "eyebrow": "รักษาจังหวะ",
+      "headline": "ฟังเชิงรุกในการฝึกครั้งถัดไป",
+      "kind": "statement",
+      "lines": [
+        "จับจุดเปลี่ยนความคิดของผู้พูด",
+        "อธิบายว่าเหตุใดตัวเลือกอื่นจึงไม่ตรง"
+      ],
+      "lineOffsetsSec": [
+        1.04,
+        18.08
+      ],
+      "endSec": 1425,
+      "durationSec": 25
+    },
+    {
+      "id": "ep02-th-60",
+      "startSec": 1425,
+      "eyebrow": "รักษาจังหวะ",
+      "headline": "เลือกหนึ่งพฤติกรรมที่จะลองเปลี่ยน",
+      "kind": "statement",
+      "lines": [
+        "ครั้งหน้า ลองอ่านคำถามก่อนอ่านตัวเลือก",
+        "เมื่อฟังจบ ลองเล่าความหมายโดยไม่ทวนคำเดิม"
+      ],
+      "lineOffsetsSec": [
+        5.02,
+        16.02
+      ],
+      "endSec": 1450,
+      "durationSec": 25
+    },
+    {
+      "id": "ep02-th-61",
+      "startSec": 1450,
+      "eyebrow": "รักษาจังหวะ",
+      "headline": "เช็กตัวเองหลังฝึก Parts 3 และ 4",
+      "kind": "statement",
+      "lines": [
+        "จับความเห็นสุดท้ายของผู้พูดได้ไหม?",
+        "ถ้าหลุดหนึ่งข้อ กลับเข้าสู่ประเด็นได้เร็วแค่ไหน?"
+      ],
+      "lineOffsetsSec": [
+        5.08,
+        14
+      ],
+      "endSec": 1473.04,
+      "durationSec": 23.04
+    }
+  ]
+}

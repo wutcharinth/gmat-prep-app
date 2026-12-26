@@ -1,0 +1,2687 @@
+{
+  "schemaVersion": 2,
+  "episodeId": "ielts-speaking-p1-p2",
+  "epNumber": 9,
+  "lang": "en",
+  "title": "Speaking · Parts 1 & 2",
+  "targetBadge": "IELTS",
+  "headerLabel": "EP 09 · Speaking · Parts 1 & 2 (EN)",
+  "audioPolicy": "original_notebooklm_only_zero_music_zero_synthetic_tts",
+  "clipStartSec": 0,
+  "clipEndSec": 3384.819,
+  "slides": [
+    {
+      "id": "ep09-en-1",
+      "startSec": 0,
+      "eyebrow": "The interview",
+      "headline": "Picture the room",
+      "kind": "statement",
+      "lines": [
+        "A desk, a stranger and a clipboard",
+        "What would you say first?"
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        19.28
+      ],
+      "endSec": 24,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-2",
+      "startSec": 24,
+      "eyebrow": "The interview",
+      "headline": "The pressure of being watched",
+      "kind": "statement",
+      "lines": [
+        "Now imagine a face on a monitor",
+        "What happens when you hear the clock?"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        15.2
+      ],
+      "endSec": 48,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-3",
+      "startSec": 48,
+      "eyebrow": "The interview",
+      "headline": "Trying to construct a perfect sentence",
+      "kind": "statement",
+      "lines": [
+        "Worry about mistakes",
+        "Lose the thread of the conversation"
+      ],
+      "lineOffsetsSec": [
+        2,
+        13.12
+      ],
+      "endSec": 72,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-4",
+      "startSec": 72,
+      "eyebrow": "The interview",
+      "headline": "What is the examiner listening for?",
+      "kind": "statement",
+      "lines": [
+        "Think about communication",
+        "Which habits make speech sound rehearsed?"
+      ],
+      "lineOffsetsSec": [
+        2.32,
+        15.36
+      ],
+      "endSec": 96,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-5",
+      "startSec": 96,
+      "eyebrow": "The interview",
+      "headline": "A different way to prepare",
+      "kind": "statement",
+      "lines": [
+        "Practise responding to a person",
+        "What would you do without a script?"
+      ],
+      "lineOffsetsSec": [
+        2,
+        14.08
+      ],
+      "endSec": 120,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-6",
+      "startSec": 120,
+      "eyebrow": "The interview",
+      "headline": "An interview is a conversation",
+      "kind": "statement",
+      "lines": [
+        "Expect someone to listen and respond",
+        "Notice how that changes your posture"
+      ],
+      "lineOffsetsSec": [
+        2.48,
+        13
+      ],
+      "endSec": 144,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-7",
+      "startSec": 144,
+      "eyebrow": "The interview",
+      "headline": "How long will you speak?",
+      "kind": "statement",
+      "lines": [
+        "The interview lasts 11–14 minutes",
+        "In person or by video call at a test centre"
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        14.16
+      ],
+      "endSec": 168,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-8",
+      "startSec": 168,
+      "eyebrow": "The interview",
+      "headline": "The recorder on the desk",
+      "kind": "statement",
+      "lines": [
+        "Does a pause trigger a deduction?",
+        "Separate recording from assessment"
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        14.24
+      ],
+      "endSec": 192,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-9",
+      "startSec": 192,
+      "eyebrow": "The interview",
+      "headline": "Why the interview is recorded",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Quality checks",
+          "detail": "Review the assessment"
+        },
+        {
+          "step": "2",
+          "title": "Enquiries",
+          "detail": "Revisit the performance"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.08,
+        15.28
+      ],
+      "endSec": 216,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-10",
+      "startSec": 216,
+      "eyebrow": "The interview",
+      "headline": "Who assesses your speech?",
+      "kind": "statement",
+      "lines": [
+        "The examiner listens as you speak",
+        "Give them enough language to assess"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        14.08
+      ],
+      "endSec": 240,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-11",
+      "startSec": 240,
+      "eyebrow": "The interview",
+      "headline": "Keep logistics separate from skills",
+      "kind": "statement",
+      "lines": [
+        "Check the options at your test centre",
+        "Writing arrangements do not set your Speaking mark"
+      ],
+      "lineOffsetsSec": [
+        2.4,
+        15.04
+      ],
+      "endSec": 264,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-12",
+      "startSec": 264,
+      "eyebrow": "The interview",
+      "headline": "A conversion table has limits",
+      "kind": "statement",
+      "lines": [
+        "Raw marks apply to Listening and Reading",
+        "What evidence matters in a conversation?"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        14
+      ],
+      "endSec": 288,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-13",
+      "startSec": 288,
+      "eyebrow": "Speaking criteria",
+      "headline": "Four equal shares",
+      "kind": "statement",
+      "lines": [
+        "Each criterion contributes one quarter",
+        "Can vocabulary carry the whole interview?"
+      ],
+      "lineOffsetsSec": [
+        2,
+        15.04
+      ],
+      "endSec": 312,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-14",
+      "startSec": 312,
+      "eyebrow": "Speaking criteria",
+      "headline": "1 · Fluency and coherence",
+      "kind": "statement",
+      "lines": [
+        "Think about a conversation you can follow",
+        "Is speed enough?"
+      ],
+      "lineOffsetsSec": [
+        2.48,
+        15.12
+      ],
+      "endSec": 336,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-15",
+      "startSec": 336,
+      "eyebrow": "Speaking criteria",
+      "headline": "Keep a thought moving",
+      "kind": "statement",
+      "lines": [
+        "Speak at a comfortable pace",
+        "Develop an idea without losing your listener"
+      ],
+      "lineOffsetsSec": [
+        2,
+        13.28
+      ],
+      "endSec": 360,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-16",
+      "startSec": 360,
+      "eyebrow": "Speaking criteria",
+      "headline": "The correction spiral",
+      "kind": "statement",
+      "lines": [
+        "Notice one small mistake",
+        "Restart the phrase again and again"
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        13.04
+      ],
+      "endSec": 384,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-17",
+      "startSec": 384,
+      "eyebrow": "Speaking criteria",
+      "headline": "What does restarting cost?",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "One correction",
+          "detail": "Repair meaning"
+        },
+        {
+          "step": "2",
+          "title": "Repeated restarts",
+          "detail": "Interrupt the story"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.16,
+        13.44
+      ],
+      "endSec": 408,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-18",
+      "startSec": 408,
+      "eyebrow": "Speaking criteria",
+      "headline": "Coherence connects the ideas",
+      "kind": "statement",
+      "lines": [
+        "What happened first?",
+        "How does the next detail follow?"
+      ],
+      "lineOffsetsSec": [
+        2.32,
+        13.36
+      ],
+      "endSec": 432,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-19",
+      "startSec": 432,
+      "eyebrow": "Speaking criteria",
+      "headline": "2 · Lexical resource",
+      "kind": "statement",
+      "lines": [
+        "How do you show range naturally?",
+        "Think about idioms in an everyday conversation"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        14.24
+      ],
+      "endSec": 456,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-20",
+      "startSec": 456,
+      "eyebrow": "Speaking criteria",
+      "headline": "Would you really say this?",
+      "kind": "statement",
+      "lines": [
+        "It’s raining cats and dogs.",
+        "Does the expression sound natural in your answer?"
+      ],
+      "lineOffsetsSec": [
+        2.4,
+        14
+      ],
+      "endSec": 480,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-21",
+      "startSec": 480,
+      "eyebrow": "Speaking criteria",
+      "headline": "Choose language for the moment",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Everyday topic",
+          "detail": "Everyday language"
+        },
+        {
+          "step": "2",
+          "title": "Specific idea",
+          "detail": "Precise expression"
+        }
+      ],
+      "revealOffsetsSec": [
+        2,
+        15.28
+      ],
+      "endSec": 504,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-22",
+      "startSec": 504,
+      "eyebrow": "Speaking criteria",
+      "headline": "A phrase can sound memorised",
+      "kind": "statement",
+      "lines": [
+        "Does it answer the question?",
+        "Would you say it outside the test?"
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        13.12
+      ],
+      "endSec": 528,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-23",
+      "startSec": 528,
+      "eyebrow": "Speaking criteria",
+      "headline": "A question of register",
+      "kind": "statement",
+      "lines": [
+        "A tuxedo makes sense at a formal event",
+        "How formal is a chat about home?"
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        14.32
+      ],
+      "endSec": 552,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-24",
+      "startSec": 552,
+      "eyebrow": "Speaking criteria",
+      "headline": "Talking about hometown weather",
+      "kind": "statement",
+      "lines": [
+        "Listen for a mismatch in tone",
+        "Does the phrase fit the setting?"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        13.36
+      ],
+      "endSec": 576,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-25",
+      "startSec": 576,
+      "eyebrow": "Speaking criteria",
+      "headline": "What is a collocation?",
+      "kind": "statement",
+      "lines": [
+        "Two words that naturally go together",
+        "Which adjective belongs with rain?"
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        15.2
+      ],
+      "endSec": 600,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-26",
+      "startSec": 600,
+      "eyebrow": "Speaking criteria",
+      "headline": "Test the pairing",
+      "kind": "comparison",
+      "leftTitle": "Evidence",
+      "rightTitle": "Implication",
+      "rows": [
+        {
+          "label": "Rain",
+          "left": "heavy rain",
+          "right": "Avoid strong rain"
+        },
+        {
+          "label": "Mistake",
+          "left": "make a mistake",
+          "right": "Avoid do a mistake"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.08,
+        14
+      ],
+      "endSec": 624,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-27",
+      "startSec": 624,
+      "eyebrow": "Speaking criteria",
+      "headline": "When a familiar phrase shows range",
+      "kind": "statement",
+      "lines": [
+        "a steep learning curve",
+        "Use a phrase that captures the experience"
+      ],
+      "lineOffsetsSec": [
+        2,
+        13.6
+      ],
+      "endSec": 648,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-28",
+      "startSec": 648,
+      "eyebrow": "Speaking criteria",
+      "headline": "3 · Grammatical range and accuracy",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Accuracy",
+          "detail": "Control the form"
+        },
+        {
+          "step": "2",
+          "title": "Range",
+          "detail": "Vary the structures"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.08,
+        13.28
+      ],
+      "endSec": 672,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-29",
+      "startSec": 672,
+      "eyebrow": "Speaking criteria",
+      "headline": "Let the story change the tense",
+      "kind": "statement",
+      "lines": [
+        "A past event leads to a present result",
+        "A possibility invites a conditional"
+      ],
+      "lineOffsetsSec": [
+        2.48,
+        14.56
+      ],
+      "endSec": 696,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-30",
+      "startSec": 696,
+      "eyebrow": "Speaking criteria",
+      "headline": "4 · Pronunciation",
+      "kind": "statement",
+      "lines": [
+        "Can the listener follow you comfortably?",
+        "Focus on intelligibility"
+      ],
+      "lineOffsetsSec": [
+        2,
+        14.08
+      ],
+      "endSec": 720,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-31",
+      "startSec": 720,
+      "eyebrow": "Speaking criteria",
+      "headline": "Stress the important words",
+      "kind": "statement",
+      "lines": [
+        "Which word carries the new information?",
+        "Use your voice to guide the listener"
+      ],
+      "lineOffsetsSec": [
+        2,
+        14.08
+      ],
+      "endSec": 744,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-32",
+      "startSec": 744,
+      "eyebrow": "Part 1",
+      "headline": "Respond instead of reciting",
+      "kind": "statement",
+      "lines": [
+        "Aim for the rhythm of a conversation",
+        "How soon can a rehearsed answer stand out?"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        14
+      ],
+      "endSec": 768,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-33",
+      "startSec": 768,
+      "eyebrow": "Part 1",
+      "headline": "What a listener notices",
+      "kind": "statement",
+      "lines": [
+        "Compare a reply with a recital",
+        "Imagine hearing the same opening all day"
+      ],
+      "lineOffsetsSec": [
+        2,
+        15.12
+      ],
+      "endSec": 792,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-34",
+      "startSec": 792,
+      "eyebrow": "Part 1",
+      "headline": "The hobbies question",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Prompt",
+          "detail": "Your hobbies"
+        },
+        {
+          "step": "2",
+          "title": "Detour",
+          "detail": "The global importance of hobbies"
+        }
+      ],
+      "revealOffsetsSec": [
+        2,
+        9.28
+      ],
+      "endSec": 816,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-35",
+      "startSec": 816,
+      "eyebrow": "Part 1",
+      "headline": "When the examiner changes direction",
+      "kind": "statement",
+      "lines": [
+        "A script stops helping",
+        "Listen to the new question before continuing"
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        12.16
+      ],
+      "endSec": 840,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-36",
+      "startSec": 840,
+      "eyebrow": "Part 1",
+      "headline": "Offer a detail the listener can picture",
+      "kind": "statement",
+      "lines": [
+        "Start from your own experience",
+        "Which detail would you tell a friend?"
+      ],
+      "lineOffsetsSec": [
+        2,
+        13.36
+      ],
+      "endSec": 864,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-37",
+      "startSec": 864,
+      "eyebrow": "Part 1",
+      "headline": "The opening four to five minutes",
+      "kind": "statement",
+      "lines": [
+        "Familiar topics → home, work and hobbies",
+        "Be ready for an unexpected everyday question"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        12
+      ],
+      "endSec": 888,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-38",
+      "startSec": 888,
+      "eyebrow": "Part 1",
+      "headline": "Two ways to lose the conversation",
+      "kind": "statement",
+      "lines": [
+        "Think about how much you say",
+        "What happens at the very short end?"
+      ],
+      "lineOffsetsSec": [
+        2,
+        13.36
+      ],
+      "endSec": 912,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-39",
+      "startSec": 912,
+      "eyebrow": "Part 1",
+      "headline": "Do you like cooking?",
+      "kind": "statement",
+      "lines": [
+        "Imagine answering as briefly as possible",
+        "“No, I’m busy.”"
+      ],
+      "lineOffsetsSec": [
+        2.4,
+        14.16
+      ],
+      "endSec": 936,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-40",
+      "startSec": 936,
+      "eyebrow": "Part 1",
+      "headline": "What can the examiner hear?",
+      "kind": "statement",
+      "lines": [
+        "One short clause gives little evidence of range",
+        "What reason could you add?"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        12
+      ],
+      "endSec": 960,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-41",
+      "startSec": 960,
+      "eyebrow": "Part 1",
+      "headline": "The other extreme · a scripted opening",
+      "kind": "statement",
+      "lines": [
+        "A long introduction delays the answer",
+        "Listen for the first useful detail"
+      ],
+      "lineOffsetsSec": [
+        2,
+        14.08
+      ],
+      "endSec": 984,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-42",
+      "startSec": 984,
+      "eyebrow": "Part 1",
+      "headline": "Does this sound like a chat?",
+      "kind": "statement",
+      "lines": [
+        "“In my humble opinion …”",
+        "How much have we learned about the speaker?"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        13.04
+      ],
+      "endSec": 1008,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-43",
+      "startSec": 1008,
+      "eyebrow": "Part 1",
+      "headline": "Make the opening count",
+      "kind": "statement",
+      "lines": [
+        "Skip the ceremonial introduction",
+        "Give the listener an answer they can follow"
+      ],
+      "lineOffsetsSec": [
+        2.48,
+        14.16
+      ],
+      "endSec": 1032,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-44",
+      "startSec": 1032,
+      "eyebrow": "Part 1",
+      "headline": "A short practice target",
+      "kind": "statement",
+      "lines": [
+        "Try 15–25 seconds as a guide",
+        "Build a reply in three beats"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        15.04
+      ],
+      "endSec": 1056,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-45",
+      "startSec": 1056,
+      "eyebrow": "Part 1",
+      "headline": "Beat 1 · answer the question",
+      "kind": "statement",
+      "lines": [
+        "Give your preference straight away",
+        "Use your own conversational voice"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        15.36
+      ],
+      "endSec": 1080,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-46",
+      "startSec": 1080,
+      "eyebrow": "Part 1",
+      "headline": "A relaxed opening",
+      "kind": "statement",
+      "lines": [
+        "Choose one way in",
+        "“I’d say …” or “Yeah, absolutely.”"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        10.32
+      ],
+      "endSec": 1100,
+      "durationSec": 20
+    },
+    {
+      "id": "ep09-en-47",
+      "startSec": 1100,
+      "eyebrow": "Part 1",
+      "headline": "Beat 2 · explain",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Reason",
+          "detail": "Mostly because …"
+        },
+        {
+          "step": "2",
+          "title": "Contrast",
+          "detail": "That said, …"
+        }
+      ],
+      "revealOffsetsSec": [
+        2,
+        16.24
+      ],
+      "endSec": 1128,
+      "durationSec": 28
+    },
+    {
+      "id": "ep09-en-48",
+      "startSec": 1128,
+      "eyebrow": "Part 1",
+      "headline": "Beat 3 · make it concrete",
+      "kind": "statement",
+      "lines": [
+        "Think of one small detail",
+        "A place, a habit or a memory"
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        14.16
+      ],
+      "endSec": 1152,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-49",
+      "startSec": 1152,
+      "eyebrow": "Worked reply",
+      "headline": "House or apartment?",
+      "kind": "statement",
+      "lines": [
+        "Choose one for your life right now",
+        "Why does it suit you?"
+      ],
+      "lineOffsetsSec": [
+        2,
+        15.28
+      ],
+      "endSec": 1176,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-50",
+      "startSec": 1176,
+      "eyebrow": "Worked reply",
+      "headline": "The first attempt",
+      "kind": "statement",
+      "lines": [
+        "I prefer an apartment because it’s convenient.",
+        "What does convenient mean in this person’s day?"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        12.24
+      ],
+      "endSec": 1200,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-51",
+      "startSec": 1200,
+      "eyebrow": "Worked reply",
+      "headline": "What is missing from the sentence?",
+      "kind": "statement",
+      "lines": [
+        "A preference and a reason are already there",
+        "Add a detail that only this speaker could give"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        15.44
+      ],
+      "endSec": 1224,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-52",
+      "startSec": 1224,
+      "eyebrow": "Worked reply",
+      "headline": "Listen for a change in perspective",
+      "kind": "statement",
+      "lines": [
+        "House or apartment?",
+        "Now → an apartment",
+        "Bangkok transit cuts the commute in half"
+      ],
+      "lineOffsetsSec": [
+        2,
+        15.12,
+        22.16
+      ],
+      "endSec": 1248,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-53",
+      "startSec": 1248,
+      "eyebrow": "Worked reply",
+      "headline": "Add a counterpoint",
+      "kind": "statement",
+      "lines": [
+        "Childhood → a detached house with a yard",
+        "Family visits → missing the extra space"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        8.48
+      ],
+      "endSec": 1272,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-54",
+      "startSec": 1272,
+      "eyebrow": "Worked reply",
+      "headline": "Why the opening works",
+      "kind": "statement",
+      "lines": [
+        "“At this stage in my life …”",
+        "A preference can change over time"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        12.24
+      ],
+      "endSec": 1296,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-55",
+      "startSec": 1296,
+      "eyebrow": "Worked reply",
+      "headline": "Make convenient measurable",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Situation",
+          "detail": "Living near a transit line"
+        },
+        {
+          "step": "2",
+          "title": "Effect",
+          "detail": "Half the commute"
+        }
+      ],
+      "revealOffsetsSec": [
+        2,
+        12.08
+      ],
+      "endSec": 1320,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-56",
+      "startSec": 1320,
+      "eyebrow": "Worked reply",
+      "headline": "A specific household task",
+      "kind": "statement",
+      "lines": [
+        "“not having to worry about garden upkeep”",
+        "Notice the form after about"
+      ],
+      "lineOffsetsSec": [
+        2,
+        14.08
+      ],
+      "endSec": 1344,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-57",
+      "startSec": 1344,
+      "eyebrow": "Worked reply",
+      "headline": "Two words that belong together",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Garden",
+          "detail": "What needs attention?"
+        },
+        {
+          "step": "2",
+          "title": "Upkeep",
+          "detail": "The work of maintaining it"
+        }
+      ],
+      "revealOffsetsSec": [
+        2,
+        12.08
+      ],
+      "endSec": 1368,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-58",
+      "startSec": 1368,
+      "eyebrow": "Worked reply",
+      "headline": "Follow the timeline",
+      "kind": "comparison",
+      "leftTitle": "Evidence",
+      "rightTitle": "Implication",
+      "rows": [
+        {
+          "label": "Now",
+          "left": "I prefer",
+          "right": "Present"
+        },
+        {
+          "label": "Then",
+          "left": "I grew up",
+          "right": "Past"
+        },
+        {
+          "label": "Now",
+          "left": "I miss",
+          "right": "Present"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.32,
+        9.52,
+        17.12
+      ],
+      "endSec": 1392,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-59",
+      "startSec": 1392,
+      "eyebrow": "Worked reply",
+      "headline": "How much fits in one short reply?",
+      "kind": "statement",
+      "lines": [
+        "A preference, a reason and a memory",
+        "Change the topic to childhood reading"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        14.16
+      ],
+      "endSec": 1409,
+      "durationSec": 17
+    },
+    {
+      "id": "ep09-en-60",
+      "startSec": 1409,
+      "eyebrow": "Worked reply",
+      "headline": "Did you enjoy reading as a child?",
+      "kind": "statement",
+      "lines": [
+        "Think of a book you remember",
+        "“It was interesting.” What does that tell us?"
+      ],
+      "lineOffsetsSec": [
+        2.6,
+        12.12
+      ],
+      "endSec": 1432,
+      "durationSec": 23
+    },
+    {
+      "id": "ep09-en-61",
+      "startSec": 1432,
+      "eyebrow": "Worked reply",
+      "headline": "Turn an adjective into a scene",
+      "kind": "statement",
+      "lines": [
+        "What were you reading?",
+        "Adventure novels and comics at ten",
+        "A flashlight under the blanket"
+      ],
+      "lineOffsetsSec": [
+        2.48,
+        16.16,
+        22.08
+      ],
+      "endSec": 1457,
+      "durationSec": 25
+    },
+    {
+      "id": "ep09-en-62",
+      "startSec": 1457,
+      "eyebrow": "Worked reply",
+      "headline": "Why remember the flashlight?",
+      "kind": "statement",
+      "lines": [
+        "The habit helped with longer texts later",
+        "Is the detail relevant to the language test?"
+      ],
+      "lineOffsetsSec": [
+        2.6,
+        13
+      ],
+      "endSec": 1487,
+      "durationSec": 30
+    },
+    {
+      "id": "ep09-en-63",
+      "startSec": 1487,
+      "eyebrow": "Worked reply",
+      "headline": "A memory gives you language",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Object",
+          "detail": "A flashlight"
+        },
+        {
+          "step": "2",
+          "title": "Location",
+          "detail": "Under the blanket"
+        }
+      ],
+      "revealOffsetsSec": [
+        3,
+        14.28
+      ],
+      "endSec": 1512,
+      "durationSec": 25
+    },
+    {
+      "id": "ep09-en-64",
+      "startSec": 1512,
+      "eyebrow": "Worked reply",
+      "headline": "Make the memory visible",
+      "kind": "statement",
+      "lines": [
+        "Describe where you were",
+        "What did you do night after night?"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        13.28
+      ],
+      "endSec": 1536,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-65",
+      "startSec": 1536,
+      "eyebrow": "Worked reply",
+      "headline": "A repeated action in the past",
+      "kind": "statement",
+      "lines": [
+        "I used to stay up past my bedtime.",
+        "The story gives used to a reason to appear"
+      ],
+      "lineOffsetsSec": [
+        2,
+        14.08
+      ],
+      "endSec": 1560,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-66",
+      "startSec": 1560,
+      "eyebrow": "Worked reply",
+      "headline": "A detail can unlock grammar",
+      "kind": "statement",
+      "lines": [
+        "Picture the habit first",
+        "Let the tense follow the memory"
+      ],
+      "lineOffsetsSec": [
+        2,
+        13.04
+      ],
+      "endSec": 1584,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-67",
+      "startSec": 1584,
+      "eyebrow": "Part 2",
+      "headline": "From short replies to a long turn",
+      "kind": "statement",
+      "lines": [
+        "A short exchange has a natural back-and-forth",
+        "What changes when you have the floor?"
+      ],
+      "lineOffsetsSec": [
+        2.56,
+        14
+      ],
+      "endSec": 1608,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-68",
+      "startSec": 1608,
+      "eyebrow": "Part 2",
+      "headline": "The task card",
+      "kind": "statement",
+      "lines": [
+        "Read the topic and the prompts",
+        "One minute to prepare → one to two minutes to speak"
+      ],
+      "lineOffsetsSec": [
+        2.56,
+        12
+      ],
+      "endSec": 1632,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-69",
+      "startSec": 1632,
+      "eyebrow": "Part 2",
+      "headline": "Without a follow-up question",
+      "kind": "statement",
+      "lines": [
+        "Keep the topic moving on your own",
+        "Which part of the story will carry the time?"
+      ],
+      "lineOffsetsSec": [
+        2.48,
+        15.2
+      ],
+      "endSec": 1656,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-70",
+      "startSec": 1656,
+      "eyebrow": "Part 2",
+      "headline": "When a minute feels very long",
+      "kind": "statement",
+      "lines": [
+        "Two common preparation mistakes",
+        "What happens if you write a script?"
+      ],
+      "lineOffsetsSec": [
+        2,
+        15.36
+      ],
+      "endSec": 1680,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-71",
+      "startSec": 1680,
+      "eyebrow": "Part 2",
+      "headline": "Mistake 1 · writing every sentence",
+      "kind": "statement",
+      "lines": [
+        "Use the minute to compose an opening",
+        "Run out of preparation time before planning the rest"
+      ],
+      "lineOffsetsSec": [
+        2.48,
+        14.16
+      ],
+      "endSec": 1704,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-72",
+      "startSec": 1704,
+      "eyebrow": "Part 2",
+      "headline": "The first pause after the script",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Finished opening",
+          "detail": "No more notes"
+        },
+        {
+          "step": "2",
+          "title": "Next idea",
+          "detail": "No route to it"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.16,
+        12
+      ],
+      "endSec": 1728,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-73",
+      "startSec": 1728,
+      "eyebrow": "Part 2",
+      "headline": "Mistake 2 · rushing down the bullets",
+      "kind": "statement",
+      "lines": [
+        "One short answer per bullet",
+        "How much story is left to tell?"
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        13
+      ],
+      "endSec": 1752,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-74",
+      "startSec": 1752,
+      "eyebrow": "Part 2",
+      "headline": "A plan for a two-minute story",
+      "kind": "statement",
+      "lines": [
+        "Organise the minute before you speak",
+        "What will you put on the paper?"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        14
+      ],
+      "endSec": 1776,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-75",
+      "startSec": 1776,
+      "eyebrow": "Part 2",
+      "headline": "Draw a four-box window",
+      "kind": "statement",
+      "lines": [
+        "Divide the page with a cross",
+        "Use just two or three keywords per box"
+      ],
+      "lineOffsetsSec": [
+        2,
+        17.2
+      ],
+      "endSec": 1800,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-76",
+      "startSec": 1800,
+      "eyebrow": "Part 2",
+      "headline": "Box 1 · set the scene",
+      "kind": "statement",
+      "lines": [
+        "Start in the past",
+        "Who, what, when and where?",
+        "Aim for about 20 seconds"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        12.48,
+        19.44
+      ],
+      "endSec": 1822,
+      "durationSec": 22
+    },
+    {
+      "id": "ep09-en-77",
+      "startSec": 1822,
+      "eyebrow": "Part 2",
+      "headline": "Box 2 · tell the core story",
+      "kind": "statement",
+      "lines": [
+        "A sensory detail and an obstacle",
+        "Give the action about 45 seconds"
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        14.08
+      ],
+      "endSec": 1843,
+      "durationSec": 21
+    },
+    {
+      "id": "ep09-en-78",
+      "startSec": 1843,
+      "eyebrow": "Part 2",
+      "headline": "Box 3 · reflect",
+      "kind": "statement",
+      "lines": [
+        "What changed for you?",
+        "Spend about 30 seconds on the impact"
+      ],
+      "lineOffsetsSec": [
+        2.12,
+        13
+      ],
+      "endSec": 1861,
+      "durationSec": 18
+    },
+    {
+      "id": "ep09-en-79",
+      "startSec": 1861,
+      "eyebrow": "Part 2",
+      "headline": "Box 4 · look forward",
+      "kind": "statement",
+      "lines": [
+        "Would you do it again?",
+        "Allow about 25 seconds",
+        "20 + 45 + 30 + 25 = 120 seconds"
+      ],
+      "lineOffsetsSec": [
+        2.2,
+        13.08,
+        19.48
+      ],
+      "endSec": 1885,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-80",
+      "startSec": 1885,
+      "eyebrow": "Part 2",
+      "headline": "Why use keywords?",
+      "kind": "statement",
+      "lines": [
+        "A prompt leaves room to speak naturally",
+        "A script asks you to remember every word"
+      ],
+      "lineOffsetsSec": [
+        2.04,
+        14.44
+      ],
+      "endSec": 1908,
+      "durationSec": 23
+    },
+    {
+      "id": "ep09-en-81",
+      "startSec": 1908,
+      "eyebrow": "Part 2",
+      "headline": "The cost of remembering a script",
+      "kind": "statement",
+      "lines": [
+        "Keep track of the exact words",
+        "Lose one word and the sequence can break"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        14
+      ],
+      "endSec": 1932,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-82",
+      "startSec": 1932,
+      "eyebrow": "Part 2",
+      "headline": "Think of a bridge",
+      "kind": "statement",
+      "lines": [
+        "What needs to be in place before you cross?",
+        "Prepare the supports while you plan"
+      ],
+      "lineOffsetsSec": [
+        2,
+        17.12
+      ],
+      "endSec": 1956,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-83",
+      "startSec": 1956,
+      "eyebrow": "Part 2",
+      "headline": "Connect the supports as you speak",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Notes",
+          "detail": "Key moments"
+        },
+        {
+          "step": "2",
+          "title": "Speech",
+          "detail": "Connections between them"
+        }
+      ],
+      "revealOffsetsSec": [
+        2,
+        13.12
+      ],
+      "endSec": 1980,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-84",
+      "startSec": 1980,
+      "eyebrow": "Part 2",
+      "headline": "Chronology gives you range",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Before",
+          "detail": "How the story began"
+        },
+        {
+          "step": "2",
+          "title": "Now",
+          "detail": "Why it matters"
+        }
+      ],
+      "revealOffsetsSec": [
+        2,
+        15.2
+      ],
+      "endSec": 2004,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-85",
+      "startSec": 2004,
+      "eyebrow": "Part 2",
+      "headline": "What might happen next?",
+      "kind": "statement",
+      "lines": [
+        "A future plan invites a future form",
+        "An imagined outcome invites a conditional"
+      ],
+      "lineOffsetsSec": [
+        2,
+        13.6
+      ],
+      "endSec": 2028,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-86",
+      "startSec": 2028,
+      "eyebrow": "Part 2",
+      "headline": "Where do the card prompts fit?",
+      "kind": "statement",
+      "lines": [
+        "Check that your story covers the topic",
+        "Use the prompts to guide the details"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        15.12
+      ],
+      "endSec": 2052,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-87",
+      "startSec": 2052,
+      "eyebrow": "Part 2",
+      "headline": "How much time per bullet?",
+      "kind": "statement",
+      "lines": [
+        "Let the main event carry more of the story",
+        "The timings are a practice guide"
+      ],
+      "lineOffsetsSec": [
+        2.32,
+        14.32
+      ],
+      "endSec": 2076,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-88",
+      "startSec": 2076,
+      "eyebrow": "Part 2",
+      "headline": "Keep the long turn relevant",
+      "kind": "statement",
+      "lines": [
+        "Stay with the subject on the card",
+        "Connect the details into one account"
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        14.08
+      ],
+      "endSec": 2100,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-89",
+      "startSec": 2100,
+      "eyebrow": "Part 2",
+      "headline": "What if the examiner stops you?",
+      "kind": "statement",
+      "lines": [
+        "Imagine reaching the time limit mid-story",
+        "Does a missing conclusion mean failure?"
+      ],
+      "lineOffsetsSec": [
+        2.48,
+        15.04
+      ],
+      "endSec": 2124,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-90",
+      "startSec": 2124,
+      "eyebrow": "Part 2",
+      "headline": "Listen for the time signal",
+      "kind": "statement",
+      "lines": [
+        "Stop when asked",
+        "Reaching the limit is a normal way to finish"
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        15.12
+      ],
+      "endSec": 2148,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-91",
+      "startSec": 2148,
+      "eyebrow": "Worked card",
+      "headline": "Describe a difficult skill you learned",
+      "kind": "statement",
+      "lines": [
+        "Picture the first attempt",
+        "What made it difficult to master?"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        15.12
+      ],
+      "endSec": 2170,
+      "durationSec": 22
+    },
+    {
+      "id": "ep09-en-92",
+      "startSec": 2170,
+      "eyebrow": "Worked card",
+      "headline": "Minute of preparation · first two boxes",
+      "kind": "statement",
+      "lines": [
+        "Draw the cross and listen for keywords",
+        "Setup → pour-over coffee, lockdown",
+        "Obstacle → temperature, grind, taste"
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        16,
+        24.56
+      ],
+      "endSec": 2196,
+      "durationSec": 26
+    },
+    {
+      "id": "ep09-en-93",
+      "startSec": 2196,
+      "eyebrow": "Worked card",
+      "headline": "Impact and future",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Now",
+          "detail": "Calm morning ritual"
+        },
+        {
+          "step": "2",
+          "title": "Next",
+          "detail": "Try roasting beans"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.16,
+        10.32
+      ],
+      "endSec": 2212,
+      "durationSec": 16
+    },
+    {
+      "id": "ep09-en-94",
+      "startSec": 2212,
+      "eyebrow": "Worked card",
+      "headline": "Turn fragments into speech",
+      "kind": "statement",
+      "lines": [
+        "Follow the four ideas in sequence",
+        "Aim for a comfortable speaking pace"
+      ],
+      "lineOffsetsSec": [
+        2,
+        14.16
+      ],
+      "endSec": 2232,
+      "durationSec": 20
+    },
+    {
+      "id": "ep09-en-95",
+      "startSec": 2232,
+      "eyebrow": "Worked card",
+      "headline": "Box 1 · name the skill",
+      "kind": "statement",
+      "lines": [
+        "Listen for the specific goal",
+        "Brew a balanced cup of pour-over coffee"
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        12.08
+      ],
+      "endSec": 2254,
+      "durationSec": 22
+    },
+    {
+      "id": "ep09-en-96",
+      "startSec": 2254,
+      "eyebrow": "Worked card",
+      "headline": "What started the story?",
+      "kind": "statement",
+      "lines": [
+        "Working from home → expensive iced lattes",
+        "A friend in Chiang Mai explained the basics",
+        "Then came trial and error"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        18,
+        23.2
+      ],
+      "endSec": 2280,
+      "durationSec": 26
+    },
+    {
+      "id": "ep09-en-97",
+      "startSec": 2280,
+      "eyebrow": "Worked card",
+      "headline": "Box 2 · an unexpected obstacle",
+      "kind": "statement",
+      "lines": [
+        "“What surprised me was …”",
+        "Small changes in the brew made a difference"
+      ],
+      "lineOffsetsSec": [
+        3.12,
+        17.2
+      ],
+      "endSec": 2304,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-98",
+      "startSec": 2304,
+      "eyebrow": "Worked card",
+      "headline": "How did the coffee taste?",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "First result",
+          "detail": "Painfully sour"
+        },
+        {
+          "step": "2",
+          "title": "Other extreme",
+          "detail": "Overwhelmingly bitter"
+        }
+      ],
+      "revealOffsetsSec": [
+        2,
+        8.16
+      ],
+      "endSec": 2320,
+      "durationSec": 16
+    },
+    {
+      "id": "ep09-en-99",
+      "startSec": 2320,
+      "eyebrow": "Worked card",
+      "headline": "A small experiment",
+      "kind": "statement",
+      "lines": [
+        "Record the weight, temperature and brew time",
+        "Change one variable at a time"
+      ],
+      "lineOffsetsSec": [
+        2.32,
+        12.08
+      ],
+      "endSec": 2337,
+      "durationSec": 17
+    },
+    {
+      "id": "ep09-en-100",
+      "startSec": 2337,
+      "eyebrow": "Worked card",
+      "headline": "Box 3 · the turning point",
+      "kind": "statement",
+      "lines": [
+        "Three months later → a Saturday morning",
+        "Floral and citrus notes finally came through"
+      ],
+      "lineOffsetsSec": [
+        2.04,
+        12.28
+      ],
+      "endSec": 2353,
+      "durationSec": 16
+    },
+    {
+      "id": "ep09-en-101",
+      "startSec": 2353,
+      "eyebrow": "Worked card",
+      "headline": "From breakthrough to routine",
+      "kind": "statement",
+      "lines": [
+        "A moment of satisfaction",
+        "“has become my favourite way to clear my head”"
+      ],
+      "lineOffsetsSec": [
+        2.36,
+        12.04
+      ],
+      "endSec": 2370,
+      "durationSec": 17
+    },
+    {
+      "id": "ep09-en-102",
+      "startSec": 2370,
+      "eyebrow": "Worked card",
+      "headline": "Box 4 · the next experiment",
+      "kind": "statement",
+      "lines": [
+        "If I get a spare weekend …",
+        "A workshop on roasting beans"
+      ],
+      "lineOffsetsSec": [
+        2.56,
+        12.16
+      ],
+      "endSec": 2395,
+      "durationSec": 25
+    },
+    {
+      "id": "ep09-en-103",
+      "startSec": 2395,
+      "eyebrow": "Worked card",
+      "headline": "How did the speaker signal each turn?",
+      "kind": "statement",
+      "lines": [
+        "Compare the story with a formal list",
+        "Would you say firstly in this conversation?"
+      ],
+      "lineOffsetsSec": [
+        2.04,
+        13.08
+      ],
+      "endSec": 2420,
+      "durationSec": 25
+    },
+    {
+      "id": "ep09-en-104",
+      "startSec": 2420,
+      "eyebrow": "Worked card",
+      "headline": "Connect through meaning",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Surprise",
+          "detail": "What surprised me was …"
+        },
+        {
+          "step": "2",
+          "title": "Change",
+          "detail": "Eventually, though …"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.4,
+        16.4
+      ],
+      "endSec": 2448,
+      "durationSec": 28
+    },
+    {
+      "id": "ep09-en-105",
+      "startSec": 2448,
+      "eyebrow": "Worked card",
+      "headline": "Make taste easy to imagine",
+      "kind": "comparison",
+      "leftTitle": "Evidence",
+      "rightTitle": "Implication",
+      "rows": [
+        {
+          "label": "Sour",
+          "left": "painfully",
+          "right": "sour"
+        },
+        {
+          "label": "Bitter",
+          "left": "overwhelmingly",
+          "right": "bitter"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.4,
+        13.2
+      ],
+      "endSec": 2472,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-106",
+      "startSec": 2472,
+      "eyebrow": "Worked card",
+      "headline": "How the story carries grammar",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Setup",
+          "detail": "Past experience"
+        },
+        {
+          "step": "2",
+          "title": "Obstacle",
+          "detail": "What went wrong"
+        }
+      ],
+      "revealOffsetsSec": [
+        2,
+        14.08
+      ],
+      "endSec": 2496,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-107",
+      "startSec": 2496,
+      "eyebrow": "Worked card",
+      "headline": "Return to the present",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Result",
+          "detail": "It has become …"
+        },
+        {
+          "step": "2",
+          "title": "Possibility",
+          "detail": "If I get a spare weekend …"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.16,
+        14
+      ],
+      "endSec": 2520,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-108",
+      "startSec": 2520,
+      "eyebrow": "Worked card",
+      "headline": "Let time organise the answer",
+      "kind": "statement",
+      "lines": [
+        "Past → present → possibility",
+        "What if the topic feels completely unfamiliar?"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        14
+      ],
+      "endSec": 2544,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-109",
+      "startSec": 2544,
+      "eyebrow": "Recovery",
+      "headline": "When the card leaves you blank",
+      "kind": "statement",
+      "lines": [
+        "Think of a topic far from your interests",
+        "A historic building you have never visited"
+      ],
+      "lineOffsetsSec": [
+        2,
+        15.2
+      ],
+      "endSec": 2568,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-110",
+      "startSec": 2568,
+      "eyebrow": "Recovery",
+      "headline": "One minute and no ideas",
+      "kind": "statement",
+      "lines": [
+        "Running out of ideas happens to fluent speakers",
+        "How can you keep talking about the topic?"
+      ],
+      "lineOffsetsSec": [
+        2,
+        13.12
+      ],
+      "endSec": 2592,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-111",
+      "startSec": 2592,
+      "eyebrow": "Recovery",
+      "headline": "Find a way into the question",
+      "kind": "statement",
+      "lines": [
+        "Think of one connection you can make",
+        "Do you have to sound like an expert?"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        14.16
+      ],
+      "endSec": 2616,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-112",
+      "startSec": 2616,
+      "eyebrow": "Recovery",
+      "headline": "1 · Acknowledge what you don’t know",
+      "kind": "statement",
+      "lines": [
+        "State the limit briefly",
+        "Pivot to something you can describe"
+      ],
+      "lineOffsetsSec": [
+        2.48,
+        15.6
+      ],
+      "endSec": 2640,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-113",
+      "startSec": 2640,
+      "eyebrow": "Recovery",
+      "headline": "An unfamiliar landmark",
+      "kind": "statement",
+      "lines": [
+        "“History isn’t my strong suit …”",
+        "“One landmark I’ve seen in photos …”"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        14.56
+      ],
+      "endSec": 2664,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-114",
+      "startSec": 2664,
+      "eyebrow": "Recovery",
+      "headline": "Why the pivot works",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Limit",
+          "detail": "No dates or technical details"
+        },
+        {
+          "step": "2",
+          "title": "Connection",
+          "detail": "A place you can picture"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.4,
+        15.28
+      ],
+      "endSec": 2688,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-115",
+      "startSec": 2688,
+      "eyebrow": "Recovery",
+      "headline": "2 · Focus on the language",
+      "kind": "statement",
+      "lines": [
+        "Start with an ordinary experience",
+        "What detail could give it a story?"
+      ],
+      "lineOffsetsSec": [
+        2,
+        16.08
+      ],
+      "endSec": 2712,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-116",
+      "startSec": 2712,
+      "eyebrow": "Recovery",
+      "headline": "An everyday wallet",
+      "kind": "statement",
+      "lines": [
+        "Description alone may run out quickly",
+        "What if you lost the wallet?"
+      ],
+      "lineOffsetsSec": [
+        2,
+        15.52
+      ],
+      "endSec": 2736,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-117",
+      "startSec": 2736,
+      "eyebrow": "Recovery",
+      "headline": "Add a moment of uncertainty",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Place",
+          "detail": "At the airport"
+        },
+        {
+          "step": "2",
+          "title": "Emotion",
+          "detail": "How did you feel?"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.4,
+        13.28
+      ],
+      "endSec": 2760,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-118",
+      "startSec": 2760,
+      "eyebrow": "Recovery",
+      "headline": "Keep the account on topic",
+      "kind": "statement",
+      "lines": [
+        "Practise describing the experience vividly",
+        "Give the listener enough context to follow"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        15.12
+      ],
+      "endSec": 2784,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-119",
+      "startSec": 2784,
+      "eyebrow": "Recovery",
+      "headline": "3 · Buy a moment to think",
+      "kind": "statement",
+      "lines": [
+        "What if you stall halfway through?",
+        "Listen for a natural way to pause"
+      ],
+      "lineOffsetsSec": [
+        2,
+        15.04
+      ],
+      "endSec": 2808,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-120",
+      "startSec": 2808,
+      "eyebrow": "Recovery",
+      "headline": "Bridge a short pause",
+      "kind": "statement",
+      "lines": [
+        "Leave room to plan the next phrase",
+        "“Let me think for a second …”",
+        "“How should I put this?”"
+      ],
+      "lineOffsetsSec": [
+        2,
+        17.04,
+        22.16
+      ],
+      "endSec": 2832,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-121",
+      "startSec": 2832,
+      "eyebrow": "Recovery",
+      "headline": "Get back to the description",
+      "kind": "statement",
+      "lines": [
+        "The building is …",
+        "“The most striking feature …”"
+      ],
+      "lineOffsetsSec": [
+        2,
+        12.24
+      ],
+      "endSec": 2856,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-122",
+      "startSec": 2856,
+      "eyebrow": "Recovery",
+      "headline": "A pause with a purpose",
+      "kind": "statement",
+      "lines": [
+        "Keep the listener with you",
+        "Return to the idea as soon as it comes"
+      ],
+      "lineOffsetsSec": [
+        2,
+        15.04
+      ],
+      "endSec": 2880,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-123",
+      "startSec": 2880,
+      "eyebrow": "Practice round",
+      "headline": "Try an answer aloud",
+      "kind": "statement",
+      "lines": [
+        "Leave the template behind",
+        "Think about a familiar routine"
+      ],
+      "lineOffsetsSec": [
+        2,
+        16.24
+      ],
+      "endSec": 2900,
+      "durationSec": 20
+    },
+    {
+      "id": "ep09-en-124",
+      "startSec": 2900,
+      "eyebrow": "Practice round",
+      "headline": "How important is music in your day?",
+      "kind": "statement",
+      "lines": [
+        "Listen to the rehearsed version",
+        "“In my humble opinion …”",
+        "Where is the personal detail?"
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        14.4,
+        23.28
+      ],
+      "endSec": 2928,
+      "durationSec": 28
+    },
+    {
+      "id": "ep09-en-125",
+      "startSec": 2928,
+      "eyebrow": "Practice round",
+      "headline": "Bring music into a real day",
+      "kind": "statement",
+      "lines": [
+        "Which activity goes better with music?",
+        "I couldn’t get through a workday without music.",
+        "I play lo-fi beats while I focus."
+      ],
+      "lineOffsetsSec": [
+        2,
+        19.12,
+        23.12
+      ],
+      "endSec": 2954,
+      "durationSec": 26
+    },
+    {
+      "id": "ep09-en-126",
+      "startSec": 2954,
+      "eyebrow": "Practice round",
+      "headline": "Compare the openings",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Formal",
+          "detail": "Music is indispensable"
+        },
+        {
+          "step": "2",
+          "title": "Personal",
+          "detail": "I couldn’t get through a workday …"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.4,
+        13.04
+      ],
+      "endSec": 2976,
+      "durationSec": 22
+    },
+    {
+      "id": "ep09-en-127",
+      "startSec": 2976,
+      "eyebrow": "Practice round",
+      "headline": "Describe a crowded place you visited",
+      "kind": "statement",
+      "lines": [
+        "Picture a recent visit",
+        "Sketch the four boxes before you hear the example"
+      ],
+      "lineOffsetsSec": [
+        2,
+        15.36
+      ],
+      "endSec": 3000,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-128",
+      "startSec": 3000,
+      "eyebrow": "Practice round",
+      "headline": "Chatuchak Weekend Market",
+      "kind": "statement",
+      "lines": [
+        "Setup → a hot Sunday",
+        "Story → narrow lanes and bumping shoulders",
+        "Impact → exhausting yet energising"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        10.08,
+        16.08
+      ],
+      "endSec": 3020,
+      "durationSec": 20
+    },
+    {
+      "id": "ep09-en-129",
+      "startSec": 3020,
+      "eyebrow": "Practice round",
+      "headline": "Box 4 · Plan a return visit",
+      "kind": "statement",
+      "lines": [
+        "Future → go back at 8 am to avoid the heat",
+        "A sound, a taste, a crowd",
+        "Speak from the keywords in your own words"
+      ],
+      "lineOffsetsSec": [
+        1.44,
+        5.04,
+        13.28
+      ],
+      "endSec": 3046,
+      "durationSec": 26
+    },
+    {
+      "id": "ep09-en-130",
+      "startSec": 3046,
+      "eyebrow": "Practice round",
+      "headline": "Do you enjoy playing sports?",
+      "kind": "statement",
+      "lines": [
+        "A short reply → I play badminton.",
+        "Add a contrast and a specific routine"
+      ],
+      "lineOffsetsSec": [
+        2,
+        13.28
+      ],
+      "endSec": 3070,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-131",
+      "startSec": 3070,
+      "eyebrow": "Practice round",
+      "headline": "A weekly badminton game",
+      "kind": "statement",
+      "lines": [
+        "Listen for the extra details",
+        "Not competitive, but I play with colleagues",
+        "Wednesday nights help me shake off stress"
+      ],
+      "lineOffsetsSec": [
+        2.4,
+        10.32,
+        18.4
+      ],
+      "endSec": 3096,
+      "durationSec": 26
+    },
+    {
+      "id": "ep09-en-132",
+      "startSec": 3096,
+      "eyebrow": "Practice round",
+      "headline": "Break down the reply",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Contrast",
+          "detail": "Not competitive, but …"
+        },
+        {
+          "step": "2",
+          "title": "Detail",
+          "detail": "Who plays and when"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.56,
+        14
+      ],
+      "endSec": 3120,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-133",
+      "startSec": 3120,
+      "eyebrow": "Daily routine",
+      "headline": "Train the planning habit",
+      "kind": "statement",
+      "lines": [
+        "What would you practise away from the exam?",
+        "Start with something close at hand"
+      ],
+      "lineOffsetsSec": [
+        2,
+        16.24
+      ],
+      "endSec": 3144,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-134",
+      "startSec": 3144,
+      "eyebrow": "Daily routine",
+      "headline": "Choose an object in the room",
+      "kind": "statement",
+      "lines": [
+        "A mug, a pair of shoes or a book",
+        "Plan for 60 seconds with keywords"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        15.6
+      ],
+      "endSec": 3168,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-135",
+      "startSec": 3168,
+      "eyebrow": "Daily routine",
+      "headline": "Turn the plan into a story",
+      "kind": "statement",
+      "lines": [
+        "Speak for up to two minutes",
+        "Repeat with a different object"
+      ],
+      "lineOffsetsSec": [
+        2,
+        13.04
+      ],
+      "endSec": 3192,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-136",
+      "startSec": 3192,
+      "eyebrow": "Daily routine",
+      "headline": "Before you enter the room",
+      "kind": "statement",
+      "lines": [
+        "Resist a last-minute rush through flashcards",
+        "Get ready to talk to another person"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        14.24
+      ],
+      "endSec": 3216,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-137",
+      "startSec": 3216,
+      "eyebrow": "Daily routine",
+      "headline": "What are you demonstrating?",
+      "kind": "statement",
+      "lines": [
+        "Communication across four criteria",
+        "Use language you can control"
+      ],
+      "lineOffsetsSec": [
+        2.32,
+        14.4
+      ],
+      "endSec": 3240,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-138",
+      "startSec": 3240,
+      "eyebrow": "Daily routine",
+      "headline": "Part 1 · three beats",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Answer",
+          "detail": "State your view"
+        },
+        {
+          "step": "2",
+          "title": "Expand",
+          "detail": "Give a reason"
+        },
+        {
+          "step": "3",
+          "title": "Detail",
+          "detail": "Make it specific"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.24,
+        9.12,
+        15.36
+      ],
+      "endSec": 3260,
+      "durationSec": 20
+    },
+    {
+      "id": "ep09-en-139",
+      "startSec": 3260,
+      "eyebrow": "Daily routine",
+      "headline": "Part 2 · four moments",
+      "kind": "statement",
+      "lines": [
+        "Setup and obstacle → what happened?",
+        "Impact and future → what changed?"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        14.08
+      ],
+      "endSec": 3284,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-140",
+      "startSec": 3284,
+      "eyebrow": "Daily routine",
+      "headline": "Think about your first language",
+      "kind": "statement",
+      "lines": [
+        "Do you speak perfectly every time?",
+        "Notice the pauses in a familiar conversation"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        16.4
+      ],
+      "endSec": 3312,
+      "durationSec": 28
+    },
+    {
+      "id": "ep09-en-141",
+      "startSec": 3312,
+      "eyebrow": "Daily routine",
+      "headline": "How do you sound with friends?",
+      "kind": "statement",
+      "lines": [
+        "You rarely deliver textbook sentences",
+        "What if you allowed the same flexibility in English?"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        16.24
+      ],
+      "endSec": 3336,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-142",
+      "startSec": 3336,
+      "eyebrow": "Daily routine",
+      "headline": "A natural reply can have pauses",
+      "kind": "statement",
+      "lines": [
+        "Stay with your thought",
+        "Choose words that help your listener follow"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        17.44
+      ],
+      "endSec": 3360,
+      "durationSec": 24
+    },
+    {
+      "id": "ep09-en-143",
+      "startSec": 3360,
+      "eyebrow": "Daily routine",
+      "headline": "One last rehearsal",
+      "kind": "statement",
+      "lines": [
+        "Use the three beats or the four boxes",
+        "Tell the story as you would to a friend"
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        16.16
+      ],
+      "endSec": 3384.819,
+      "durationSec": 24.819
+    }
+  ]
+}

@@ -5,7 +5,7 @@ import { OnboardingModal } from './components/OnboardingModal';
 import type { SignedInUser } from './components/GoogleSignInPanel';
 import { SignInModal } from './components/SignInModal';
 import { AudioHubView } from './components/AudioHubView';
-import { FullscreenVideoPreviewStage } from './components/IeltsVideoPreviewModal';
+import { DeterministicVideoRenderStage, FullscreenVideoPreviewStage } from './components/IeltsVideoPreviewModal';
 import { PodcastPlayerProvider } from './context/PodcastPlayerContext';
 import { CommunityView } from './views/CommunityView';
 import { HomeView, StudySettings } from './views/HomeView';
@@ -299,6 +299,9 @@ export function App() {
   };
 
   const previewParams = typeof window !== 'undefined' ? new URLSearchParams(window.location.search) : null;
+  if (previewParams?.get('videoRender') === '1') {
+    return <DeterministicVideoRenderStage />;
+  }
   const videoPreviewId = previewParams?.get('videoPreview');
   if (videoPreviewId) {
     const pLang = previewParams?.get('lang') === 'en' ? 'en' : 'th';

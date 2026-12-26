@@ -1,0 +1,1396 @@
+{
+  "schemaVersion": 2,
+  "episodeId": "ielts-writing-t1-academic",
+  "epNumber": 5,
+  "lang": "th",
+  "title": "Academic Writing · Task 1",
+  "targetBadge": "IELTS",
+  "headerLabel": "EP 05 · Academic Writing · Task 1 (TH)",
+  "audioPolicy": "original_notebooklm_only_zero_music_zero_synthetic_tts",
+  "clipStartSec": 0,
+  "clipEndSec": 1797.76,
+  "slides": [
+    {
+      "id": "ep05-th-1",
+      "startSec": 0,
+      "eyebrow": "Academic Writing · Task 1",
+      "headline": "มีข้อมูลสิบจุด ต้องเขียนให้ครบทุกจุดไหม?",
+      "kind": "statement",
+      "lines": [
+        "มองกราฟแล้วลองเลือกประเด็นที่เด่นที่สุด",
+        "ถ้าไล่ตัวเลขทีละจุด ผู้อ่านจะเห็นอะไร?"
+      ],
+      "lineOffsetsSec": [
+        2.02,
+        15.02
+      ],
+      "endSec": 26,
+      "durationSec": 26
+    },
+    {
+      "id": "ep05-th-2",
+      "startSec": 26,
+      "eyebrow": "Academic Writing · Task 1",
+      "headline": "บอกข้อมูลครบ แต่ไม่เห็นภาพรวม",
+      "kind": "statement",
+      "lines": [
+        "การถอดทุกค่าลงกระดาษทำให้ประเด็นสำคัญหายไป",
+        "ลองสรุปภาพให้คนที่ไม่ได้เห็นกราฟฟัง"
+      ],
+      "lineOffsetsSec": [
+        2.04,
+        14.42
+      ],
+      "endSec": 50,
+      "durationSec": 24
+    },
+    {
+      "id": "ep05-th-3",
+      "startSec": 50,
+      "eyebrow": "Academic Writing · Task 1",
+      "headline": "เขียนเหมือนนักวิเคราะห์",
+      "kind": "statement",
+      "lines": [
+        "โจทย์ต้องการการคัดเลือกข้อมูล",
+        "อ่านให้ออกว่าอะไรควรเปรียบเทียบกับอะไร"
+      ],
+      "lineOffsetsSec": [
+        2,
+        14
+      ],
+      "endSec": 75,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-4",
+      "startSec": 75,
+      "eyebrow": "ก่อนสอบ",
+      "headline": "เช็กรูปแบบที่ศูนย์เปิดให้เลือก",
+      "kind": "statement",
+      "lines": [
+        "ตรวจข้อมูลการสอบของพื้นที่และวันที่จะสอบ",
+        "ซ้อมเขียนด้วยวิธีที่เลือกลงทะเบียนไว้"
+      ],
+      "lineOffsetsSec": [
+        2,
+        16.12
+      ],
+      "endSec": 100,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-5",
+      "startSec": 100,
+      "eyebrow": "ก่อนสอบ",
+      "headline": "อ่านโจทย์กับภาพให้คล่องบนจอ",
+      "kind": "statement",
+      "lines": [
+        "ดูตำแหน่งภาพและช่องคำตอบ",
+        "ตรวจว่าตัวเลือกวิธีเขียนมีเงื่อนไขใดบ้าง"
+      ],
+      "lineOffsetsSec": [
+        2.02,
+        16.06
+      ],
+      "endSec": 125,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-6",
+      "startSec": 125,
+      "eyebrow": "ก่อนสอบ",
+      "headline": "ความเร็วในการเขียนมีผลต่อแผนเวลา",
+      "kind": "statement",
+      "lines": [
+        "ทดลองเขียนรายงานโดยจับเวลาจริง",
+        "เหลือเวลาไว้ตรวจตัวเลขและรูปประโยค"
+      ],
+      "lineOffsetsSec": [
+        2.02,
+        15.28
+      ],
+      "endSec": 150,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-7",
+      "startSec": 150,
+      "eyebrow": "ก่อนสอบ",
+      "headline": "แบ่งเวลา Writing อย่างไร?",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Task 1",
+          "detail": "แนะนำประมาณ 20 นาที"
+        },
+        {
+          "step": "2",
+          "title": "Task 2",
+          "detail": "น้ำหนักเป็นสองเท่าของ Task 1"
+        }
+      ],
+      "revealOffsetsSec": [
+        2,
+        16.04
+      ],
+      "endSec": 175,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-8",
+      "startSec": 175,
+      "eyebrow": "Overview",
+      "headline": "ย่อหน้าที่ทำให้คนอ่านเห็นภาพใหญ่",
+      "kind": "statement",
+      "lines": [
+        "ลองสรุปภาพโดยไม่ไล่ตัวเลข",
+        "อะไรเปลี่ยนชัดที่สุด และอะไรคงที่?"
+      ],
+      "lineOffsetsSec": [
+        2.22,
+        13
+      ],
+      "endSec": 200,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-9",
+      "startSec": 200,
+      "eyebrow": "Overview",
+      "headline": "ถ้าขาดภาพรวมจะเสียอะไร?",
+      "kind": "statement",
+      "lines": [
+        "Task Achievement พิจารณาการสรุปลักษณะสำคัญ",
+        "การใช้ศัพท์ยากอย่างเดียวทดแทนภาพรวมไม่ได้"
+      ],
+      "lineOffsetsSec": [
+        2.14,
+        15.04
+      ],
+      "endSec": 225,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-10",
+      "startSec": 225,
+      "eyebrow": "Overview",
+      "headline": "นึกถึงรายงานที่ส่งให้ผู้บริหาร",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "รายละเอียด",
+          "detail": "ยอดในแต่ละช่วงเวลา"
+        },
+        {
+          "step": "2",
+          "title": "สิ่งที่อยากรู้ก่อน",
+          "detail": "ภาพรวมดีขึ้นหรือแย่ลง"
+        }
+      ],
+      "revealOffsetsSec": [
+        2,
+        13.12
+      ],
+      "endSec": 250,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-11",
+      "startSec": 250,
+      "eyebrow": "Overview",
+      "headline": "อ่านคำสั่ง Summarise the information",
+      "kind": "statement",
+      "lines": [
+        "ถอยออกมามองทั้งภาพ",
+        "เลือกแนวโน้มสำคัญแล้วเปรียบเทียบเมื่อเหมาะสม"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        15
+      ],
+      "endSec": 275,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-12",
+      "startSec": 275,
+      "eyebrow": "Overview",
+      "headline": "ก่อนเขียน ลองตอบสองคำถาม",
+      "kind": "statement",
+      "lines": [
+        "อะไรเป็นลักษณะเด่นของข้อมูล?",
+        "ควรจัดกลุ่มข้อมูลแบบใดให้เปรียบเทียบง่าย?"
+      ],
+      "lineOffsetsSec": [
+        2,
+        14.2
+      ],
+      "endSec": 300,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-13",
+      "startSec": 300,
+      "eyebrow": "Overview",
+      "headline": "ความยาวและความแม่นยำ",
+      "kind": "statement",
+      "lines": [
+        "ใช้กาลให้เข้ากับช่วงเวลาที่แสดง",
+        "เขียนอย่างน้อย 150 คำ"
+      ],
+      "lineOffsetsSec": [
+        2.1,
+        15.16
+      ],
+      "endSec": 325,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-14",
+      "startSec": 325,
+      "eyebrow": "Overview",
+      "headline": "เขียนเกินขั้นต่ำอย่างมีเป้าหมาย",
+      "kind": "statement",
+      "lines": [
+        "จำนวนคำมากขึ้นไม่ได้รับประกันคะแนน",
+        "อย่าเสียเวลารายงานทุกค่าที่ปรากฏในภาพ"
+      ],
+      "lineOffsetsSec": [
+        2,
+        13.04
+      ],
+      "endSec": 350,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-15",
+      "startSec": 350,
+      "eyebrow": "ขอบเขตของรายงาน",
+      "headline": "เห็นการเปลี่ยนแปลง แปลว่ารู้สาเหตุไหม?",
+      "kind": "statement",
+      "lines": [
+        "รายงานสิ่งที่ภาพแสดงเท่านั้น",
+        "ถ้าโจทย์ไม่ให้เหตุผล อย่าแต่งเหตุผลเพิ่ม"
+      ],
+      "lineOffsetsSec": [
+        2,
+        13.08
+      ],
+      "endSec": 375,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-16",
+      "startSec": 375,
+      "eyebrow": "ขอบเขตของรายงาน",
+      "headline": "แยกสิ่งที่วัดได้จากคำอธิบาย",
+      "kind": "comparison",
+      "leftTitle": "หลักฐาน",
+      "rightTitle": "สิ่งที่สรุปได้",
+      "rows": [
+        {
+          "label": "สังเกตได้",
+          "left": "ค่าต้นช่วงและปลายช่วง",
+          "right": "บอกขนาดการเปลี่ยนแปลง"
+        },
+        {
+          "label": "ไม่ปรากฏ",
+          "left": "แรงจูงใจของผู้คน",
+          "right": "ไม่ควรสรุปเอง"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.1,
+        14
+      ],
+      "endSec": 400,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-17",
+      "startSec": 400,
+      "eyebrow": "ขอบเขตของรายงาน",
+      "headline": "จากภาพไปสู่โครงร่าง",
+      "kind": "statement",
+      "lines": [
+        "ยึดหลัก Zero Speculation",
+        "จัดโครงให้ภาพรวมแยกจากหลักฐานตัวเลข"
+      ],
+      "lineOffsetsSec": [
+        2.3,
+        15.06
+      ],
+      "endSec": 425,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-18",
+      "startSec": 425,
+      "eyebrow": "ขอบเขตของรายงาน",
+      "headline": "ตัวอย่างโครงสี่ย่อหน้า",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Introduction",
+          "detail": "เขียนโจทย์ใหม่โดยคงความหมาย"
+        },
+        {
+          "step": "2",
+          "title": "Overview",
+          "detail": "ชี้แนวโน้มหลักสองถึงสามประเด็น"
+        }
+      ],
+      "revealOffsetsSec": [
+        2,
+        10.06
+      ],
+      "endSec": 450,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-19",
+      "startSec": 450,
+      "eyebrow": "ขอบเขตของรายงาน",
+      "headline": "จัดเนื้อหาตามกลุ่มที่สัมพันธ์กัน",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Body 1",
+          "detail": "อธิบายกลุ่มข้อมูลแรกพร้อมตัวเลข"
+        },
+        {
+          "step": "2",
+          "title": "Body 2",
+          "detail": "เปรียบเทียบกับกลุ่มที่เหลือ"
+        }
+      ],
+      "revealOffsetsSec": [
+        2,
+        9.2
+      ],
+      "endSec": 475,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-20",
+      "startSec": 475,
+      "eyebrow": "ภาพแบบที่ 1 · มีแกนเวลา",
+      "headline": "เริ่มจากตรวจช่วงปี",
+      "kind": "statement",
+      "lines": [
+        "เวลาเดินไปตามแกนนอนหรือไม่?",
+        "ช่วงปี 1990–2015 ที่จบไปแล้ว → past simple"
+      ],
+      "lineOffsetsSec": [
+        2,
+        14.24
+      ],
+      "endSec": 500,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-21",
+      "startSec": 500,
+      "eyebrow": "ภาพแบบที่ 1 · มีแกนเวลา",
+      "headline": "อย่าเขียนค่าคาดการณ์เป็นข้อเท็จจริง",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "อดีต",
+          "detail": "rose / declined / stood at"
+        },
+        {
+          "step": "2",
+          "title": "อนาคต",
+          "detail": "is projected to reach …"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.12,
+        16.22
+      ],
+      "endSec": 525,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-22",
+      "startSec": 525,
+      "eyebrow": "ภาพแบบที่ 1 · มีแกนเวลา",
+      "headline": "รูปทรงของเส้นกำหนดน้ำหนักของคำ",
+      "kind": "statement",
+      "lines": [
+        "ค่อย ๆ เพิ่มกับพุ่งขึ้นต่างกัน",
+        "อย่าใช้คำรุนแรงกับความเปลี่ยนแปลงเล็กน้อย"
+      ],
+      "lineOffsetsSec": [
+        2.06,
+        13.02
+      ],
+      "endSec": 550,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-23",
+      "startSec": 550,
+      "eyebrow": "ภาพแบบที่ 1 · มีแกนเวลา",
+      "headline": "ศัพท์ที่แรงเกินข้อมูลทำให้ภาพผิด",
+      "kind": "statement",
+      "lines": [
+        "skyrocketed และ plummeted สื่อการเปลี่ยนแปลงมาก",
+        "เลือกกริยาให้ตรงกับความชันและขนาดจริง"
+      ],
+      "lineOffsetsSec": [
+        2.04,
+        14.02
+      ],
+      "endSec": 575,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-24",
+      "startSec": 575,
+      "eyebrow": "ภาพแบบที่ 1 · มีแกนเวลา",
+      "headline": "เลือกวลีตามพฤติกรรมของเส้น",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "เพิ่มสม่ำเสมอ",
+          "detail": "climbed steadily"
+        },
+        {
+          "step": "2",
+          "title": "เริ่มทรงตัว",
+          "detail": "levelled off at …"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.24,
+        13.1
+      ],
+      "endSec": 600,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-25",
+      "startSec": 600,
+      "eyebrow": "ภาพแบบที่ 2 · จุดเวลาเดียว",
+      "headline": "ถ้ามีข้อมูลปีเดียวจะบอกว่าเพิ่มขึ้นได้ไหม?",
+      "kind": "statement",
+      "lines": [
+        "ลองมองแต่ละหมวดในปี 2024",
+        "เปรียบเทียบขนาดหรือสัดส่วน ณ เวลานั้น"
+      ],
+      "lineOffsetsSec": [
+        2.1,
+        15.4
+      ],
+      "endSec": 625,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-26",
+      "startSec": 625,
+      "eyebrow": "ภาพแบบที่ 2 · จุดเวลาเดียว",
+      "headline": "ข้อมูลปีเดียวไม่บอกการเปลี่ยนแปลง",
+      "kind": "statement",
+      "lines": [
+        "หลีกเลี่ยง increased ถ้าไม่มีค่าก่อนหน้า",
+        "รายงานว่าแต่ละกลุ่มคิดเป็นเท่าไร"
+      ],
+      "lineOffsetsSec": [
+        2,
+        14.02
+      ],
+      "endSec": 650,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-27",
+      "startSec": 650,
+      "eyebrow": "ภาพแบบที่ 2 · จุดเวลาเดียว",
+      "headline": "สองวิธีเขียนสัดส่วน",
+      "kind": "statement",
+      "lines": [
+        "accounted for 38% → คิดเป็น 38%",
+        "represented just under a quarter → น้อยกว่าหนึ่งในสี่เล็กน้อย"
+      ],
+      "lineOffsetsSec": [
+        3.58,
+        14.04
+      ],
+      "endSec": 675,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-28",
+      "startSec": 675,
+      "eyebrow": "ภาพแบบที่ 3 · แผนที่",
+      "headline": "ก่อนและหลังมีอะไรเปลี่ยน?",
+      "kind": "statement",
+      "lines": [
+        "หาจุดอ้างอิงที่อยู่ในทั้งสองแผนที่",
+        "แยกสิ่งที่เพิ่ม ถูกย้าย และหายไป"
+      ],
+      "lineOffsetsSec": [
+        2.04,
+        17
+      ],
+      "endSec": 700,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-29",
+      "startSec": 700,
+      "eyebrow": "ภาพแบบที่ 3 · แผนที่",
+      "headline": "สรุปลักษณะของพื้นที่ทั้งผืน",
+      "kind": "statement",
+      "lines": [
+        "มองว่าพื้นที่เปลี่ยนหน้าที่โดยรวมอย่างไร",
+        "แล้วเลือกตำแหน่งที่ยืนยันการเปลี่ยนแปลงนั้น"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        15.04
+      ],
+      "endSec": 725,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-30",
+      "startSec": 725,
+      "eyebrow": "ภาพแบบที่ 3 · แผนที่",
+      "headline": "เมื่อสิ่งปลูกสร้างสำคัญกว่าผู้สร้าง",
+      "kind": "statement",
+      "lines": [
+        "ใช้ passive voice เมื่อไม่ต้องระบุผู้กระทำ",
+        "ประธาน + was / were + กริยาช่องที่สาม"
+      ],
+      "lineOffsetsSec": [
+        2.32,
+        14
+      ],
+      "endSec": 750,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-31",
+      "startSec": 750,
+      "eyebrow": "ภาพแบบที่ 3 · แผนที่",
+      "headline": "เขียนการก่อสร้างโดยไม่เดาผู้สร้าง",
+      "kind": "statement",
+      "lines": [
+        "A new building was constructed.",
+        "เลือกกาลจากปีที่ระบุบนแผนที่"
+      ],
+      "lineOffsetsSec": [
+        2,
+        15.2
+      ],
+      "endSec": 775,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-32",
+      "startSec": 775,
+      "eyebrow": "ภาพแบบที่ 4 · กระบวนการ",
+      "headline": "เริ่มที่จุดไหน จบที่อะไร?",
+      "kind": "statement",
+      "lines": [
+        "ระบุจุดเริ่มต้นและผลลัพธ์",
+        "แยกกระบวนการผลิตออกจากวงจรธรรมชาติ"
+      ],
+      "lineOffsetsSec": [
+        2,
+        16.08
+      ],
+      "endSec": 800,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-33",
+      "startSec": 800,
+      "eyebrow": "ภาพแบบที่ 4 · กระบวนการ",
+      "headline": "กระบวนการผลิตที่วัตถุถูกกระทำ",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "เริ่ม",
+          "detail": "Clay is excavated."
+        },
+        {
+          "step": "2",
+          "title": "ขั้นต่อมา",
+          "detail": "It is mixed with …"
+        }
+      ],
+      "revealOffsetsSec": [
+        3,
+        11.18
+      ],
+      "endSec": 825,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-34",
+      "startSec": 825,
+      "eyebrow": "ภาพแบบที่ 4 · กระบวนการ",
+      "headline": "เมื่อสิ่งมีชีวิตเป็นผู้กระทำ",
+      "kind": "statement",
+      "lines": [
+        "ใช้ present simple เล่ากระบวนการทั่วไป",
+        "Salmon hatch in the upper reaches of rivers."
+      ],
+      "lineOffsetsSec": [
+        2.06,
+        15.44
+      ],
+      "endSec": 850,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-35",
+      "startSec": 850,
+      "eyebrow": "กรณีศึกษา · การผลิตไฟฟ้า",
+      "headline": "ลองวางแผนรายงานจากกราฟเดียวกัน",
+      "kind": "statement",
+      "lines": [
+        "รอบแรก ดูข้อจำกัดของการไล่ค่า",
+        "รอบถัดไป ลองจัดกลุ่มตามแนวโน้ม"
+      ],
+      "lineOffsetsSec": [
+        2.02,
+        14
+      ],
+      "endSec": 875,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-36",
+      "startSec": 875,
+      "eyebrow": "กรณีศึกษา · การผลิตไฟฟ้า",
+      "headline": "อ่านกราฟเส้นก่อนเขียน",
+      "kind": "statement",
+      "lines": [
+        "หน่วยที่วัดคือปริมาณการผลิตไฟฟ้า",
+        "ถ่านหิน  ·  ก๊าซธรรมชาติ  ·  แสงอาทิตย์"
+      ],
+      "lineOffsetsSec": [
+        3.5,
+        17.02
+      ],
+      "endSec": 895,
+      "durationSec": 20
+    },
+    {
+      "id": "ep05-th-37",
+      "startSec": 895,
+      "eyebrow": "กรณีศึกษา · การผลิตไฟฟ้า",
+      "headline": "เปรียบเทียบต้นช่วงกับปลายช่วง · TWh",
+      "kind": "comparison",
+      "leftTitle": "2005",
+      "rightTitle": "2025",
+      "rows": [
+        {
+          "label": "ถ่านหิน",
+          "left": "120",
+          "right": "40"
+        },
+        {
+          "label": "แสงอาทิตย์",
+          "left": "5",
+          "right": "110"
+        }
+      ],
+      "revealOffsetsSec": [
+        6,
+        16.1
+      ],
+      "barMax": 120,
+      "endSec": 916,
+      "durationSec": 21,
+      "revealCuePatterns": [
+        "120",
+        "110"
+      ]
+    },
+    {
+      "id": "ep05-th-38",
+      "startSec": 916,
+      "eyebrow": "กรณีศึกษา · การผลิตไฟฟ้า",
+      "headline": "เส้นไหนตัดกัน และเส้นไหนคงที่?",
+      "kind": "statement",
+      "lines": [
+        "แสงอาทิตย์แซงถ่านหินในปี 2020",
+        "ก๊าซธรรมชาติอยู่ในช่วง 75–85 TWh"
+      ],
+      "lineOffsetsSec": [
+        1.08,
+        7.02
+      ],
+      "endSec": 935,
+      "durationSec": 19
+    },
+    {
+      "id": "ep05-th-39",
+      "startSec": 935,
+      "eyebrow": "กรณีศึกษา · การผลิตไฟฟ้า",
+      "headline": "ลองอ่านวิธีที่ไล่ข้อมูลทีละปี",
+      "kind": "statement",
+      "lines": [
+        "เริ่มจากการบอกว่ากราฟนี้แสดงอะไร",
+        "แล้วรายงานเฉพาะตัวเลขของถ่านหิน"
+      ],
+      "lineOffsetsSec": [
+        2.28,
+        14.16
+      ],
+      "endSec": 957,
+      "durationSec": 22
+    },
+    {
+      "id": "ep05-th-40",
+      "startSec": 957,
+      "eyebrow": "กรณีศึกษา · การผลิตไฟฟ้า",
+      "headline": "ทำไมอ่านแล้วไม่เห็นภาพรวม?",
+      "kind": "statement",
+      "lines": [
+        "Coal → 80 TWh ในปี 2015 → 55 TWh ในปี 2020",
+        "ตัวเลขเรียงกัน แต่ยังไม่มีการเปรียบเทียบข้ามกลุ่ม"
+      ],
+      "lineOffsetsSec": [
+        1.18,
+        12
+      ],
+      "endSec": 978,
+      "durationSec": 21
+    },
+    {
+      "id": "ep05-th-41",
+      "startSec": 978,
+      "eyebrow": "กรณีศึกษา · การผลิตไฟฟ้า",
+      "headline": "ลองตรวจเหตุผลที่ผู้เขียนเติมเอง",
+      "kind": "statement",
+      "lines": [
+        "“because people care more about green energy”",
+        "กราฟให้ข้อมูลทัศนคติของประชาชนจริงไหม?"
+      ],
+      "lineOffsetsSec": [
+        3,
+        14
+      ],
+      "endSec": 1000,
+      "durationSec": 22
+    },
+    {
+      "id": "ep05-th-42",
+      "startSec": 1000,
+      "eyebrow": "กรณีศึกษา · การผลิตไฟฟ้า",
+      "headline": "จุดที่ควรแก้ก่อนเปลี่ยนคำศัพท์",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "เนื้อหา",
+          "detail": "ยังขาดภาพรวมและการจัดกลุ่ม"
+        },
+        {
+          "step": "2",
+          "title": "ภาษา",
+          "detail": "ประโยคมีโครงสร้างซ้ำ"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.06,
+        14.26
+      ],
+      "endSec": 1025,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-43",
+      "startSec": 1025,
+      "eyebrow": "กรณีศึกษา · การผลิตไฟฟ้า",
+      "headline": "ตัดเหตุผลที่ไม่มีหลักฐาน",
+      "kind": "statement",
+      "lines": [
+        "อย่าอ้างว่าประชาชนใส่ใจพลังงานสะอาดมากขึ้น",
+        "เปลี่ยนมาอธิบายว่าสัดส่วนการผลิตเปลี่ยนไปอย่างไร"
+      ],
+      "lineOffsetsSec": [
+        2.12,
+        15.06
+      ],
+      "endSec": 1050,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-44",
+      "startSec": 1050,
+      "eyebrow": "เขียนใหม่ · Overview",
+      "headline": "แหล่งพลังงานหลักเปลี่ยนจากอะไรเป็นอะไร?",
+      "kind": "statement",
+      "lines": [
+        "Overall, electricity generation shifted",
+        "from coal towards solar power."
+      ],
+      "lineOffsetsSec": [
+        3.08,
+        14.08
+      ],
+      "endSec": 1075,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-45",
+      "startSec": 1075,
+      "eyebrow": "เขียนใหม่ · Overview",
+      "headline": "เปรียบเทียบทิศทางแทนการไล่ปี",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "ถ่านหิน",
+          "detail": "จากมากที่สุดลดลงชัดเจน"
+        },
+        {
+          "step": "2",
+          "title": "แสงอาทิตย์",
+          "detail": "จากน้อยที่สุดขึ้นมาเป็นอันดับหนึ่ง"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.02,
+        12
+      ],
+      "endSec": 1100,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-46",
+      "startSec": 1100,
+      "eyebrow": "เขียนใหม่ · Overview",
+      "headline": "อย่าลืมเส้นที่ไม่เปลี่ยนทิศแรง",
+      "kind": "statement",
+      "lines": [
+        "Natural gas output remained relatively stable.",
+        "ภาพรวมควรครอบคลุมทั้งสามแหล่ง"
+      ],
+      "lineOffsetsSec": [
+        2.04,
+        14
+      ],
+      "endSec": 1125,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-47",
+      "startSec": 1125,
+      "eyebrow": "เขียนใหม่ · รายละเอียด",
+      "headline": "จับเส้นที่เคลื่อนสวนทางกันมาไว้ด้วยกัน",
+      "kind": "statement",
+      "lines": [
+        "Over the next two decades …",
+        "ใช้ however เพื่อเน้นทิศทางที่ต่างกัน"
+      ],
+      "lineOffsetsSec": [
+        2.06,
+        13.16
+      ],
+      "endSec": 1150,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-48",
+      "startSec": 1150,
+      "eyebrow": "เขียนใหม่ · รายละเอียด",
+      "headline": "เปลี่ยนค่าปลายทางเป็นสัดส่วนที่ลดลง",
+      "kind": "statement",
+      "lines": [
+        "ถ่านหินลดจาก 120 เหลือ 40 → ลดลง 80",
+        "80 ÷ 120 = 2/3 → a two-thirds reduction"
+      ],
+      "lineOffsetsSec": [
+        2,
+        12
+      ],
+      "endSec": 1175,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-49",
+      "startSec": 1175,
+      "eyebrow": "เขียนใหม่ · รายละเอียด",
+      "headline": "สรุปเส้นที่แกว่งในช่วงแคบ",
+      "kind": "statement",
+      "lines": [
+        "Gas output hovered between 75 and 85 TWh.",
+        "ตัวเลขสองค่าช่วยบอกขอบเขตโดยไม่ต้องไล่ทุกปี"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        14.28
+      ],
+      "endSec": 1200,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-50",
+      "startSec": 1200,
+      "eyebrow": "ตรวจภาษา",
+      "headline": "to, by และ at ใช้แทนกันได้ไหม?",
+      "kind": "statement",
+      "lines": [
+        "จุดปลายทางต่างจากขนาดการเปลี่ยนแปลง",
+        "เริ่มด้วยการวาดลูกศรจากค่าแรกไปค่าหลัง"
+      ],
+      "lineOffsetsSec": [
+        2.1,
+        16.1
+      ],
+      "endSec": 1225,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-51",
+      "startSec": 1225,
+      "eyebrow": "ตรวจภาษา",
+      "headline": "จาก 20 ไป 50",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "เริ่ม",
+          "detail": "rose from 20"
+        },
+        {
+          "step": "2",
+          "title": "จบ",
+          "detail": "rose to 50"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.02,
+        12.08
+      ],
+      "endSec": 1250,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-52",
+      "startSec": 1250,
+      "eyebrow": "ตรวจภาษา",
+      "headline": "แล้วเพิ่มขึ้นเท่าไร?",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "ส่วนต่าง",
+          "detail": "50 − 20 = 30 → rose by 30"
+        },
+        {
+          "step": "2",
+          "title": "ระดับ",
+          "detail": "stood at 20 / peaked at 50"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.44,
+        14
+      ],
+      "endSec": 1275,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-53",
+      "startSec": 1275,
+      "eyebrow": "ตรวจภาษา",
+      "headline": "ลองสลับ to กับ by",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "rose to 30",
+          "detail": "จบที่ 30"
+        },
+        {
+          "step": "2",
+          "title": "rose by 30",
+          "detail": "เพิ่มจากค่าเดิม 30"
+        }
+      ],
+      "revealOffsetsSec": [
+        2,
+        12.18
+      ],
+      "endSec": 1300,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-54",
+      "startSec": 1300,
+      "eyebrow": "ตรวจภาษา",
+      "headline": "คำบุพบทเปลี่ยนตัวเลขที่ผู้อ่านเข้าใจ",
+      "kind": "statement",
+      "lines": [
+        "ถ้าเริ่มที่ 20 แล้วเพิ่ม 30 จุด",
+        "ต้องจบที่ 50 จึงจะตรงกับภาพ"
+      ],
+      "lineOffsetsSec": [
+        2,
+        14
+      ],
+      "endSec": 1325,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-55",
+      "startSec": 1325,
+      "eyebrow": "ตรวจภาษา",
+      "headline": "อย่าลืมหน่วยบนแกนตั้ง",
+      "kind": "statement",
+      "lines": [
+        "อ่านชื่อหน่วยเต็มก่อนคัดตัวเลข",
+        "Visitors in thousands → หนึ่งหน่วยแทนพันคน"
+      ],
+      "lineOffsetsSec": [
+        2,
+        15
+      ],
+      "endSec": 1350,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-56",
+      "startSec": 1350,
+      "eyebrow": "ตรวจภาษา",
+      "headline": "เลข 45 บนแกนหมายถึงคนกี่คน?",
+      "kind": "statement",
+      "lines": [
+        "45 × 1,000",
+        "จำนวนจริงคือ 45,000 คน"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        23.19
+      ],
+      "endSec": 1375,
+      "durationSec": 25,
+      "lineCuePatterns": [
+        null,
+        "000"
+      ]
+    },
+    {
+      "id": "ep05-th-57",
+      "startSec": 1375,
+      "eyebrow": "ตรวจภาษา",
+      "headline": "ตรวจความแม่นของข้อมูลก่อนส่ง",
+      "kind": "statement",
+      "lines": [
+        "ภาษาถูกต้องแต่หน่วยผิดก็ทำให้ความหมายเปลี่ยน",
+        "เทียบตัวเลขในรายงานกับคำกำกับแกนอีกครั้ง"
+      ],
+      "lineOffsetsSec": [
+        2.06,
+        14
+      ],
+      "endSec": 1400,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-58",
+      "startSec": 1400,
+      "eyebrow": "แบบฝึก · การบริโภคกาแฟ",
+      "headline": "ประโยคนี้เป็นภาพรวมหรือรายการตัวเลข?",
+      "kind": "statement",
+      "lines": [
+        "ดูข้อมูลการบริโภคต่อคนในปีเดียว",
+        "อ่านประโยคที่เริ่มด้วย Overall"
+      ],
+      "lineOffsetsSec": [
+        4.3,
+        19.06
+      ],
+      "endSec": 1425,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-59",
+      "startSec": 1425,
+      "eyebrow": "แบบฝึก · การบริโภคกาแฟ",
+      "headline": "เติม Overall แล้วพอหรือยัง?",
+      "kind": "statement",
+      "lines": [
+        "ฟินแลนด์ 12  ·  นอร์เวย์ 9.9  ·  ไทย 1.2 กก. ต่อคน",
+        "ข้อมูลชุดนี้บอกความต่างระหว่างกลุ่มอย่างไร?"
+      ],
+      "lineOffsetsSec": [
+        2,
+        13.16
+      ],
+      "endSec": 1450,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-60",
+      "startSec": 1450,
+      "eyebrow": "แบบฝึก · การบริโภคกาแฟ",
+      "headline": "แยกหน้าที่ของแต่ละย่อหน้า",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Overview",
+          "detail": "ชี้ภาพรวมของกลุ่ม"
+        },
+        {
+          "step": "2",
+          "title": "Body",
+          "detail": "ใส่ตัวเลขที่รองรับคำเปรียบเทียบ"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.1,
+        14.04
+      ],
+      "endSec": 1475,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-61",
+      "startSec": 1475,
+      "eyebrow": "แบบฝึก · การบริโภคกาแฟ",
+      "headline": "ลองเขียนเปรียบเทียบเฉพาะประเทศที่แสดง",
+      "kind": "statement",
+      "lines": [
+        "จัดกลุ่มก่อนลงรายละเอียด",
+        "ในกลุ่มที่แสดง ประเทศนอร์ดิกบริโภคต่อคนมากกว่า"
+      ],
+      "lineOffsetsSec": [
+        3.08,
+        15.2
+      ],
+      "endSec": 1500,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-62",
+      "startSec": 1500,
+      "eyebrow": "แบบฝึก · การบริโภคกาแฟ",
+      "headline": "ทำให้คนอ่านเห็นภาพโดยไม่ต้องเห็นตาราง",
+      "kind": "statement",
+      "lines": [
+        "ตัดตัวเลขซ้ำออกจากภาพรวม",
+        "เก็บข้อมูลจำเพาะไว้เป็นหลักฐานในย่อหน้าถัดไป"
+      ],
+      "lineOffsetsSec": [
+        2.02,
+        13.1
+      ],
+      "endSec": 1525,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-63",
+      "startSec": 1525,
+      "eyebrow": "แผนฝึก 20 นาที",
+      "headline": "รักษาเวลาให้ Task 2",
+      "kind": "statement",
+      "lines": [
+        "Task 1 มีน้ำหนักหนึ่งในสามของ Writing",
+        "อย่าใช้เวลาทั้งชั่วโมงกับรายงานภาพ"
+      ],
+      "lineOffsetsSec": [
+        2.02,
+        15.08
+      ],
+      "endSec": 1550,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-64",
+      "startSec": 1550,
+      "eyebrow": "แผนฝึก 20 นาที",
+      "headline": "เวลาที่เกินจากงานแรกหายไปจากงานที่สอง",
+      "kind": "statement",
+      "lines": [
+        "Task 2 มีน้ำหนักสองเท่าของ Task 1",
+        "ฝึกหยุดงานแรกเมื่อครบประมาณ 20 นาที"
+      ],
+      "lineOffsetsSec": [
+        2,
+        14.28
+      ],
+      "endSec": 1575,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-65",
+      "startSec": 1575,
+      "eyebrow": "แผนฝึก 20 นาที",
+      "headline": "แบ่งช่วง 3 + 14 + 3 นาที",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "วางแผน 3 นาที",
+          "detail": "ดูแกน หน่วย และภาพรวม"
+        },
+        {
+          "step": "2",
+          "title": "เขียน 14 นาที",
+          "detail": "จัดกลุ่มเนื้อหาแล้วลงรายละเอียด"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.06,
+        13.18
+      ],
+      "endSec": 1600,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-66",
+      "startSec": 1600,
+      "eyebrow": "แผนฝึก 20 นาที",
+      "headline": "สามนาทีท้าย ตรวจอะไรบ้าง?",
+      "kind": "statement",
+      "lines": [
+        "อ่านทวนตัวเลขและหน่วย",
+        "ตรวจ at / to / by ให้ตรงกับความหมาย"
+      ],
+      "lineOffsetsSec": [
+        2.04,
+        14
+      ],
+      "endSec": 1625,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-67",
+      "startSec": 1625,
+      "eyebrow": "แผนฝึก 20 นาที",
+      "headline": "ตรวจ tense ก่อนจบรายงาน",
+      "kind": "statement",
+      "lines": [
+        "อดีต ปัจจุบัน หรือค่าคาดการณ์?",
+        "ซ้อมสลับกราฟ แผนที่ และกระบวนการ"
+      ],
+      "lineOffsetsSec": [
+        2.06,
+        14.06
+      ],
+      "endSec": 1650,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-68",
+      "startSec": 1650,
+      "eyebrow": "แผนฝึก 20 นาที",
+      "headline": "ฝึกทีละทักษะให้เป็นนิสัย",
+      "kind": "statement",
+      "lines": [
+        "ลองเขียนภาพรวมโดยจับเวลา",
+        "ตรวจจุดผิดซ้ำเกี่ยวกับบุพบทและกาล"
+      ],
+      "lineOffsetsSec": [
+        2,
+        13
+      ],
+      "endSec": 1675,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-69",
+      "startSec": 1675,
+      "eyebrow": "แผนฝึก 20 นาที",
+      "headline": "เป้าหมายของงานเขียนเชิงวิชาการ",
+      "kind": "statement",
+      "lines": [
+        "ความแม่นยำสำคัญกว่าการใส่ศัพท์หวือหวา",
+        "เลือกถ้อยคำให้เหมาะกับข้อมูลที่เห็น"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        14
+      ],
+      "endSec": 1700,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-70",
+      "startSec": 1700,
+      "eyebrow": "แผนฝึก 20 นาที",
+      "headline": "ลองสรุปรายงานให้เหลือสองประโยค",
+      "kind": "statement",
+      "lines": [
+        "ประโยคแรก บอกภาพรวมที่เด่นที่สุด",
+        "ประโยคถัดมา บอกจุดที่ต่างจากกลุ่ม"
+      ],
+      "lineOffsetsSec": [
+        2,
+        15
+      ],
+      "endSec": 1725,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-71",
+      "startSec": 1725,
+      "eyebrow": "แผนฝึก 20 นาที",
+      "headline": "กลับมาที่หลัก Zero Speculation",
+      "kind": "statement",
+      "lines": [
+        "แยกสิ่งที่เห็นออกจากสิ่งที่คิดว่าเป็นสาเหตุ",
+        "ถ้าไม่มีหลักฐาน ให้ตัดข้อสันนิษฐานนั้นออก"
+      ],
+      "lineOffsetsSec": [
+        2.02,
+        15.24
+      ],
+      "endSec": 1750,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-72",
+      "startSec": 1750,
+      "eyebrow": "แผนฝึก 20 นาที",
+      "headline": "อ่านข้อมูลโดยไม่เติมความคิดเห็น",
+      "kind": "statement",
+      "lines": [
+        "สังเกตว่าภาษาที่ใช้มีอารมณ์แฝงหรือไม่",
+        "ถามว่าผู้อ่านตรวจสิ่งที่เราเขียนจากภาพได้ไหม"
+      ],
+      "lineOffsetsSec": [
+        2.04,
+        13.6
+      ],
+      "endSec": 1775,
+      "durationSec": 25
+    },
+    {
+      "id": "ep05-th-73",
+      "startSec": 1775,
+      "eyebrow": "แผนฝึก 20 นาที",
+      "headline": "ก่อนเริ่มฝึกภาพถัดไป",
+      "kind": "statement",
+      "lines": [
+        "จัดกลุ่มข้อมูลที่เกี่ยวข้องกัน",
+        "เขียนภาพรวมที่ตรงกับหลักฐาน"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        13.1
+      ],
+      "endSec": 1797.76,
+      "durationSec": 22.76
+    }
+  ]
+}

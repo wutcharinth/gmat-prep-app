@@ -1,0 +1,2526 @@
+{
+  "schemaVersion": 2,
+  "episodeId": "ielts-writing-lexis-grammar",
+  "epNumber": 8,
+  "lang": "en",
+  "title": "Writing & Speaking · Language",
+  "targetBadge": "IELTS",
+  "headerLabel": "EP 08 · Writing & Speaking · Language (EN)",
+  "audioPolicy": "original_notebooklm_only_zero_music_zero_synthetic_tts",
+  "clipStartSec": 0,
+  "clipEndSec": 2903.841,
+  "slides": [
+    {
+      "id": "ep08-en-1",
+      "startSec": 0,
+      "eyebrow": "Vocabulary",
+      "headline": "Six months of flashcards",
+      "kind": "statement",
+      "lines": [
+        "Memorise the hardest words you can find",
+        "myriad · ubiquitous · plethora",
+        "Will they fit your essay?"
+      ],
+      "lineOffsetsSec": [
+        2.32,
+        11.2,
+        19.28
+      ],
+      "endSec": 25,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-en-2",
+      "startSec": 25,
+      "eyebrow": "Vocabulary",
+      "headline": "Why would a rare word cost you?",
+      "kind": "statement",
+      "lines": [
+        "Picture the examiner reading your sentence",
+        "What does the word actually add?"
+      ],
+      "lineOffsetsSec": [
+        2.12,
+        14.12
+      ],
+      "endSec": 48,
+      "durationSec": 23
+    },
+    {
+      "id": "ep08-en-3",
+      "startSec": 48,
+      "eyebrow": "Vocabulary",
+      "headline": "The flashcard assumption",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Input",
+          "detail": "Thousands of definitions"
+        },
+        {
+          "step": "2",
+          "title": "Test",
+          "detail": "One idea in context"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.32,
+        14.08
+      ],
+      "endSec": 73,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-en-4",
+      "startSec": 73,
+      "eyebrow": "Vocabulary",
+      "headline": "What makes language effective?",
+      "kind": "statement",
+      "lines": [
+        "Look beyond the vocabulary list",
+        "Check advice against real usage"
+      ],
+      "lineOffsetsSec": [
+        2.28,
+        16.28
+      ],
+      "endSec": 96,
+      "durationSec": 23
+    },
+    {
+      "id": "ep08-en-5",
+      "startSec": 96,
+      "eyebrow": "Vocabulary",
+      "headline": "A question of fit",
+      "kind": "statement",
+      "lines": [
+        "Picture an expensive outfit",
+        "Now imagine wearing it at the beach"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        18.24
+      ],
+      "endSec": 120,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-6",
+      "startSec": 120,
+      "eyebrow": "Vocabulary",
+      "headline": "A perfectly good suit in the wrong place",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Outfit",
+          "detail": "Formal evening wear"
+        },
+        {
+          "step": "2",
+          "title": "Setting",
+          "detail": "A beach party"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.24,
+        7.04
+      ],
+      "endSec": 144,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-7",
+      "startSec": 144,
+      "eyebrow": "Vocabulary",
+      "headline": "Can the reader hear the machinery?",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Forced",
+          "detail": "A word inserted to impress"
+        },
+        {
+          "step": "2",
+          "title": "Fluent",
+          "detail": "A phrase that fits the thought"
+        }
+      ],
+      "revealOffsetsSec": [
+        2,
+        14.16
+      ],
+      "endSec": 168,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-8",
+      "startSec": 168,
+      "eyebrow": "Vocabulary",
+      "headline": "Two criteria in each productive skill",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Words",
+          "detail": "Lexical Resource"
+        },
+        {
+          "step": "2",
+          "title": "Sentences",
+          "detail": "Grammatical Range and Accuracy"
+        }
+      ],
+      "revealOffsetsSec": [
+        2,
+        13.04
+      ],
+      "endSec": 192,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-9",
+      "startSec": 192,
+      "eyebrow": "Vocabulary",
+      "headline": "How do you carry an idea?",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Meaning",
+          "detail": "What you want to say"
+        },
+        {
+          "step": "2",
+          "title": "Language",
+          "detail": "How the reader receives it"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.48,
+        12.24
+      ],
+      "endSec": 216,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-10",
+      "startSec": 216,
+      "eyebrow": "Vocabulary",
+      "headline": "The temptation to show range",
+      "kind": "statement",
+      "lines": [
+        "More vocabulary on the page?",
+        "Longer sentences in every paragraph?"
+      ],
+      "lineOffsetsSec": [
+        2,
+        14.48
+      ],
+      "endSec": 240,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-11",
+      "startSec": 240,
+      "eyebrow": "Vocabulary",
+      "headline": "When a word sounds out of place",
+      "kind": "statement",
+      "lines": [
+        "Check whether it sounds dated",
+        "Check the words that surround it"
+      ],
+      "lineOffsetsSec": [
+        2,
+        14.16
+      ],
+      "endSec": 264,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-12",
+      "startSec": 264,
+      "eyebrow": "Vocabulary",
+      "headline": "What does skilful use sound like?",
+      "kind": "statement",
+      "lines": [
+        "Less common words still need natural partners",
+        "Would a fluent writer choose this phrase here?"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        14.24
+      ],
+      "endSec": 288,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-13",
+      "startSec": 288,
+      "eyebrow": "Vocabulary",
+      "headline": "Grammar has the same trap",
+      "kind": "statement",
+      "lines": [
+        "Start with a clear sentence",
+        "Keep adding clauses until the main verb gets lost"
+      ],
+      "lineOffsetsSec": [
+        2,
+        13
+      ],
+      "endSec": 312,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-14",
+      "startSec": 312,
+      "eyebrow": "Vocabulary",
+      "headline": "Can you still find the main clause?",
+      "kind": "statement",
+      "lines": [
+        "Check where the subject meets the verb",
+        "Count complete, accurate sentences"
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        14.24
+      ],
+      "endSec": 336,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-15",
+      "startSec": 336,
+      "eyebrow": "Vocabulary",
+      "headline": "Complexity has a cost",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Ambition",
+          "detail": "Several clauses"
+        },
+        {
+          "step": "2",
+          "title": "Risk",
+          "detail": "Several places to lose control"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.24,
+        13.04
+      ],
+      "endSec": 360,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-16",
+      "startSec": 360,
+      "eyebrow": "Vocabulary",
+      "headline": "Make accuracy repeatable",
+      "kind": "statement",
+      "lines": [
+        "Use a structure you can control",
+        "How does the test environment affect that control?"
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        13.04
+      ],
+      "endSec": 384,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-17",
+      "startSec": 384,
+      "eyebrow": "Vocabulary",
+      "headline": "Test day · check local options",
+      "kind": "statement",
+      "lines": [
+        "Thailand is the example here",
+        "Confirm availability with your test centre"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        15.12
+      ],
+      "endSec": 408,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-18",
+      "startSec": 408,
+      "eyebrow": "Vocabulary",
+      "headline": "Which medium suits your thinking?",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Screen",
+          "detail": "Navigate questions"
+        },
+        {
+          "step": "2",
+          "title": "Paper",
+          "detail": "Write by hand where offered"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.16,
+        13.12
+      ],
+      "endSec": 432,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-19",
+      "startSec": 432,
+      "eyebrow": "Vocabulary",
+      "headline": "Speed changes the editing process",
+      "kind": "statement",
+      "lines": [
+        "Typing lets you move quickly",
+        "How much checking happens before the next line?"
+      ],
+      "lineOffsetsSec": [
+        2.4,
+        14
+      ],
+      "endSec": 456,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-20",
+      "startSec": 456,
+      "eyebrow": "Vocabulary",
+      "headline": "Give each sentence a second look",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Keyboard",
+          "detail": "Pause before moving on"
+        },
+        {
+          "step": "2",
+          "title": "Handwriting",
+          "detail": "Use the natural pause to check"
+        }
+      ],
+      "revealOffsetsSec": [
+        2,
+        14.16
+      ],
+      "endSec": 480,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-21",
+      "startSec": 480,
+      "eyebrow": "Scoring",
+      "headline": "How exact is a conversion chart?",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Practice test",
+          "detail": "Count correct answers"
+        },
+        {
+          "step": "2",
+          "title": "Conversion",
+          "detail": "What does that count mean?"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.56,
+        14.08
+      ],
+      "endSec": 504,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-22",
+      "startSec": 504,
+      "eyebrow": "Scoring",
+      "headline": "An estimate has limits",
+      "kind": "statement",
+      "lines": [
+        "A chart gives an approximate conversion",
+        "Different test versions can vary in difficulty"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        12
+      ],
+      "endSec": 528,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-23",
+      "startSec": 528,
+      "eyebrow": "Scoring",
+      "headline": "Why a threshold can shift",
+      "kind": "statement",
+      "lines": [
+        "Compare versions of the same test",
+        "Keep the performance standard comparable"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        14.16
+      ],
+      "endSec": 552,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-24",
+      "startSec": 552,
+      "eyebrow": "Scoring",
+      "headline": "Which Reading test did you take?",
+      "kind": "comparison",
+      "leftTitle": "Evidence",
+      "rightTitle": "Implication",
+      "rows": [
+        {
+          "label": "Academic",
+          "left": "Academic texts",
+          "right": "Use Academic guidance"
+        },
+        {
+          "label": "General",
+          "left": "Everyday and work texts",
+          "right": "Use General guidance"
+        }
+      ],
+      "revealOffsetsSec": [
+        2,
+        13.2
+      ],
+      "endSec": 576,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-25",
+      "startSec": 576,
+      "eyebrow": "Scoring",
+      "headline": "Compare like with like",
+      "kind": "statement",
+      "lines": [
+        "General Training often requires more correct answers",
+        "Check the test type before using a chart"
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        15.12
+      ],
+      "endSec": 600,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-26",
+      "startSec": 600,
+      "eyebrow": "Collocations",
+      "headline": "What belongs together?",
+      "kind": "statement",
+      "lines": [
+        "An impressive word on its own is only a start",
+        "Which verb would you put beside the noun?"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        15.04
+      ],
+      "endSec": 624,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-27",
+      "startSec": 624,
+      "eyebrow": "Collocations",
+      "headline": "Learn the partnership",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Word",
+          "detail": "One dictionary entry"
+        },
+        {
+          "step": "2",
+          "title": "Chunk",
+          "detail": "Words used together"
+        }
+      ],
+      "revealOffsetsSec": [
+        2,
+        13.12
+      ],
+      "endSec": 648,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-28",
+      "startSec": 648,
+      "eyebrow": "Collocations",
+      "headline": "Three ways to express one idea",
+      "kind": "statement",
+      "lines": [
+        "First, listen for the basic meaning",
+        "Then compare forced and natural wording"
+      ],
+      "lineOffsetsSec": [
+        2,
+        14.08
+      ],
+      "endSec": 672,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-29",
+      "startSec": 672,
+      "eyebrow": "Collocations",
+      "headline": "A problem · how serious is it?",
+      "kind": "statement",
+      "lines": [
+        "What verb fits a challenge?",
+        "Basic → make a big problem",
+        "Forced → fabricate a colossal catastrophe"
+      ],
+      "lineOffsetsSec": [
+        2.32,
+        11.12,
+        17.12
+      ],
+      "endSec": 696,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-30",
+      "startSec": 696,
+      "eyebrow": "Collocations",
+      "headline": "Why does fabricate sound wrong?",
+      "kind": "statement",
+      "lines": [
+        "Fabricate often suggests inventing evidence",
+        "What would fit a housing issue?",
+        "pose a serious challenge"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        11.04,
+        18
+      ],
+      "endSec": 720,
+      "durationSec": 24,
+      "lineCuePatterns": [
+        null,
+        null,
+        "pose"
+      ]
+    },
+    {
+      "id": "ep08-en-31",
+      "startSec": 720,
+      "eyebrow": "Collocations",
+      "headline": "Crime · choose the verb",
+      "kind": "statement",
+      "lines": [
+        "Basic → do a crime",
+        "Forced → execute an unlawful transgression",
+        "Natural → commit an offence"
+      ],
+      "lineOffsetsSec": [
+        2,
+        10,
+        20
+      ],
+      "endSec": 744,
+      "durationSec": 24,
+      "lineCuePatterns": [
+        null,
+        null,
+        "commit"
+      ]
+    },
+    {
+      "id": "ep08-en-32",
+      "startSec": 744,
+      "eyebrow": "Collocations",
+      "headline": "Traffic · can a delay have muscles?",
+      "kind": "statement",
+      "lines": [
+        "Basic → strong traffic jam",
+        "Forced → muscular vehicular gridlock"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        12
+      ],
+      "endSec": 768,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-33",
+      "startSec": 768,
+      "eyebrow": "Collocations",
+      "headline": "Listen for associations",
+      "kind": "statement",
+      "lines": [
+        "What feelings does the word carry?",
+        "Which adjective fits a traffic report?",
+        "heavy congestion · chronic gridlock"
+      ],
+      "lineOffsetsSec": [
+        2.4,
+        11,
+        18.48
+      ],
+      "endSec": 791,
+      "durationSec": 23,
+      "lineCuePatterns": [
+        null,
+        null,
+        "heavy"
+      ]
+    },
+    {
+      "id": "ep08-en-34",
+      "startSec": 791,
+      "eyebrow": "Collocations",
+      "headline": "What does chronic add?",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Health",
+          "detail": "A persistent condition"
+        },
+        {
+          "step": "2",
+          "title": "Roads",
+          "detail": "A recurring transport problem"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.04,
+        9.32
+      ],
+      "endSec": 808,
+      "durationSec": 17
+    },
+    {
+      "id": "ep08-en-35",
+      "startSec": 808,
+      "eyebrow": "Collocations",
+      "headline": "Inequality · what happens to a gap?",
+      "kind": "statement",
+      "lines": [
+        "Draft → solve the gap between rich and poor",
+        "narrow the income gap",
+        "bridge socioeconomic disparities"
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        12.91,
+        17.52
+      ],
+      "endSec": 832,
+      "durationSec": 24,
+      "lineCuePatterns": [
+        null,
+        "narrow",
+        null
+      ]
+    },
+    {
+      "id": "ep08-en-36",
+      "startSec": 832,
+      "eyebrow": "Collocations",
+      "headline": "Schools · follow the budget",
+      "kind": "statement",
+      "lines": [
+        "Draft → give money for schools",
+        "Does a government bestow a budget?",
+        "allocate funding to public education"
+      ],
+      "lineOffsetsSec": [
+        2,
+        11.44,
+        20
+      ],
+      "endSec": 858,
+      "durationSec": 26,
+      "lineCuePatterns": [
+        null,
+        null,
+        "allocate"
+      ]
+    },
+    {
+      "id": "ep08-en-37",
+      "startSec": 858,
+      "eyebrow": "Collocations",
+      "headline": "Employment · choose a neutral description",
+      "kind": "statement",
+      "lines": [
+        "What happens when many jobs disappear?",
+        "Does forfeit suggest a choice?",
+        "widespread job displacement"
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        11,
+        24
+      ],
+      "endSec": 888,
+      "durationSec": 30,
+      "lineCuePatterns": [
+        null,
+        null,
+        "displacement"
+      ]
+    },
+    {
+      "id": "ep08-en-38",
+      "startSec": 888,
+      "eyebrow": "Collocations",
+      "headline": "A pattern across the examples",
+      "kind": "comparison",
+      "leftTitle": "Evidence",
+      "rightTitle": "Implication",
+      "rows": [
+        {
+          "label": "Traffic",
+          "left": "chronic",
+          "right": "gridlock"
+        },
+        {
+          "label": "Policy",
+          "left": "allocate",
+          "right": "funding"
+        },
+        {
+          "label": "Jobs",
+          "left": "job",
+          "right": "displacement"
+        }
+      ],
+      "revealOffsetsSec": [
+        2,
+        10,
+        16.32
+      ],
+      "endSec": 912,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-39",
+      "startSec": 912,
+      "eyebrow": "Collocations",
+      "headline": "Topic bank · the economy",
+      "kind": "statement",
+      "lines": [
+        "Build phrases around policy actions",
+        "automate routine tasks",
+        "upskill the workforce"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        19.04,
+        27
+      ],
+      "endSec": 942,
+      "durationSec": 30
+    },
+    {
+      "id": "ep08-en-40",
+      "startSec": 942,
+      "eyebrow": "Collocations",
+      "headline": "Why use upskill?",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Action",
+          "detail": "Train people in new skills"
+        },
+        {
+          "step": "2",
+          "title": "Target",
+          "detail": "The workforce"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.08,
+        14.08
+      ],
+      "endSec": 962,
+      "durationSec": 20
+    },
+    {
+      "id": "ep08-en-41",
+      "startSec": 962,
+      "eyebrow": "Collocations",
+      "headline": "Environment · match the scale",
+      "kind": "statement",
+      "lines": [
+        "carbon footprint · renewable energy",
+        "mitigate climate risks"
+      ],
+      "lineOffsetsSec": [
+        2,
+        16
+      ],
+      "endSec": 985,
+      "durationSec": 23
+    },
+    {
+      "id": "ep08-en-42",
+      "startSec": 985,
+      "eyebrow": "Collocations",
+      "headline": "What does mitigate promise?",
+      "kind": "statement",
+      "lines": [
+        "Reduce the severity of a risk",
+        "Does that mean removing it completely?"
+      ],
+      "lineOffsetsSec": [
+        2.44,
+        12.28
+      ],
+      "endSec": 1006,
+      "durationSec": 21
+    },
+    {
+      "id": "ep08-en-43",
+      "startSec": 1006,
+      "eyebrow": "Collocations",
+      "headline": "Technology · name the mechanism",
+      "kind": "statement",
+      "lines": [
+        "misinformation campaigns",
+        "algorithmic bias",
+        "blur the boundary between work and home"
+      ],
+      "lineOffsetsSec": [
+        2.56,
+        12.08,
+        23
+      ],
+      "endSec": 1035,
+      "durationSec": 29
+    },
+    {
+      "id": "ep08-en-44",
+      "startSec": 1035,
+      "eyebrow": "Collocations",
+      "headline": "Education and health",
+      "kind": "statement",
+      "lines": [
+        "critical thinking skills",
+        "preventive health care",
+        "alleviate pressure on hospitals"
+      ],
+      "lineOffsetsSec": [
+        2.12,
+        10,
+        17.16
+      ],
+      "endSec": 1056,
+      "durationSec": 21
+    },
+    {
+      "id": "ep08-en-45",
+      "startSec": 1056,
+      "eyebrow": "Collocations",
+      "headline": "Build a vocabulary you can retrieve",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Pressure",
+          "detail": "What can policy alleviate?"
+        },
+        {
+          "step": "2",
+          "title": "Risk",
+          "detail": "What can policy mitigate?"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.08,
+        13.04
+      ],
+      "endSec": 1080,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-46",
+      "startSec": 1080,
+      "eyebrow": "Hedging",
+      "headline": "How far does your claim reach?",
+      "kind": "statement",
+      "lines": [
+        "Find the limits of a generalisation",
+        "Watch for all and always"
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        16.16
+      ],
+      "endSec": 1104,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-47",
+      "startSec": 1104,
+      "eyebrow": "Hedging",
+      "headline": "Can one exception defeat the claim?",
+      "kind": "statement",
+      "lines": [
+        "Claim → technology always improves education",
+        "Where might the pattern differ?"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        14.08
+      ],
+      "endSec": 1128,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-48",
+      "startSec": 1128,
+      "eyebrow": "Hedging",
+      "headline": "Qualify the size of the group",
+      "kind": "statement",
+      "lines": [
+        "Frequency → tend to",
+        "Scope → a sizable proportion of",
+        "Many teenagers tend to experience disrupted sleep."
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        8.4,
+        21.6
+      ],
+      "endSec": 1153,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-en-49",
+      "startSec": 1153,
+      "eyebrow": "Hedging",
+      "headline": "How certain is the cause?",
+      "kind": "statement",
+      "lines": [
+        "Look for a claim you can defend",
+        "can contribute to · is likely to",
+        "may inadvertently undermine"
+      ],
+      "lineOffsetsSec": [
+        2.04,
+        14.04,
+        22.12
+      ],
+      "endSec": 1178,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-en-50",
+      "startSec": 1178,
+      "eyebrow": "Hedging",
+      "headline": "When the outcome is unintended",
+      "kind": "statement",
+      "lines": [
+        "A policy can have side effects",
+        "Consider electric vehicles and air quality"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        16.08
+      ],
+      "endSec": 1200,
+      "durationSec": 22
+    },
+    {
+      "id": "ep08-en-51",
+      "startSec": 1200,
+      "eyebrow": "Hedging",
+      "headline": "Balance competing effects",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Benefit",
+          "detail": "Cleaner city air"
+        },
+        {
+          "step": "2",
+          "title": "Cost",
+          "detail": "Logistical trade-offs"
+        }
+      ],
+      "revealOffsetsSec": [
+        2,
+        6.08
+      ],
+      "endSec": 1224,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-52",
+      "startSec": 1224,
+      "eyebrow": "Grammar",
+      "headline": "Build a small toolkit",
+      "kind": "statement",
+      "lines": [
+        "Choose a structure by the job it does",
+        "Practise until you can control it under pressure"
+      ],
+      "lineOffsetsSec": [
+        2,
+        15.2
+      ],
+      "endSec": 1248,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-53",
+      "startSec": 1248,
+      "eyebrow": "Grammar",
+      "headline": "1 · Concede a point",
+      "kind": "statement",
+      "lines": [
+        "Although · though · while",
+        "While expanding highways can ease bottlenecks,",
+        "it rarely solves chronic inner-city congestion."
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        16,
+        21.2
+      ],
+      "endSec": 1273,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-en-54",
+      "startSec": 1273,
+      "eyebrow": "Grammar",
+      "headline": "Why put while first?",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Opening",
+          "detail": "Acknowledge a benefit"
+        },
+        {
+          "step": "2",
+          "title": "Main clause",
+          "detail": "Limit its significance"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.04,
+        12.2
+      ],
+      "endSec": 1296,
+      "durationSec": 23
+    },
+    {
+      "id": "ep08-en-55",
+      "startSec": 1296,
+      "eyebrow": "Grammar",
+      "headline": "The double bridge",
+      "kind": "statement",
+      "lines": [
+        "Watch for a connector in each half",
+        "Does English need both signals?"
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        15.12
+      ],
+      "endSec": 1320,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-56",
+      "startSec": 1320,
+      "eyebrow": "Grammar",
+      "headline": "Use one signal for one contrast",
+      "kind": "statement",
+      "lines": [
+        "Although X, Y.",
+        "X, but Y."
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        11.44
+      ],
+      "endSec": 1336,
+      "durationSec": 16
+    },
+    {
+      "id": "ep08-en-57",
+      "startSec": 1336,
+      "eyebrow": "Grammar",
+      "headline": "2 · Add a result with which",
+      "kind": "statement",
+      "lines": [
+        "What changes when the commute disappears?",
+        "Remote work eliminates lengthy daily commutes,",
+        "which frees up time for family and exercise."
+      ],
+      "lineOffsetsSec": [
+        2,
+        9.12,
+        14.56
+      ],
+      "endSec": 1353,
+      "durationSec": 17
+    },
+    {
+      "id": "ep08-en-58",
+      "startSec": 1353,
+      "eyebrow": "Grammar",
+      "headline": "What does which refer to?",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Event",
+          "detail": "The commute disappears"
+        },
+        {
+          "step": "2",
+          "title": "Result",
+          "detail": "Time becomes available"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.2,
+        12.04
+      ],
+      "endSec": 1375,
+      "durationSec": 22
+    },
+    {
+      "id": "ep08-en-59",
+      "startSec": 1375,
+      "eyebrow": "Grammar",
+      "headline": "3 · Compress a supporting idea",
+      "kind": "statement",
+      "lines": [
+        "How do writers fit more into one sentence?",
+        "Look for a participle clause"
+      ],
+      "lineOffsetsSec": [
+        2.2,
+        11
+      ],
+      "endSec": 1394,
+      "durationSec": 19
+    },
+    {
+      "id": "ep08-en-60",
+      "startSec": 1394,
+      "eyebrow": "Grammar",
+      "headline": "Two positions for a participle",
+      "kind": "statement",
+      "lines": [
+        "Faced with rising housing costs, …",
+        "… graduates delay homeownership.",
+        "Rail moves commuters, sharply reducing emissions."
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        8.08,
+        15.2
+      ],
+      "endSec": 1412,
+      "durationSec": 18
+    },
+    {
+      "id": "ep08-en-61",
+      "startSec": 1412,
+      "eyebrow": "Grammar",
+      "headline": "What did the shorter clause replace?",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Full clause",
+          "detail": "This reduces emissions."
+        },
+        {
+          "step": "2",
+          "title": "Participle",
+          "detail": "… reducing emissions."
+        }
+      ],
+      "revealOffsetsSec": [
+        2,
+        11.28
+      ],
+      "endSec": 1429,
+      "durationSec": 17
+    },
+    {
+      "id": "ep08-en-62",
+      "startSec": 1429,
+      "eyebrow": "Grammar",
+      "headline": "4 · Test a hypothetical policy",
+      "kind": "statement",
+      "lines": [
+        "If municipal governments subsidised off-peak fares,",
+        "more drivers would consider leaving their cars."
+      ],
+      "lineOffsetsSec": [
+        2.04,
+        14.04
+      ],
+      "endSec": 1450,
+      "durationSec": 21
+    },
+    {
+      "id": "ep08-en-63",
+      "startSec": 1450,
+      "eyebrow": "Grammar",
+      "headline": "Signal an imagined outcome",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Condition",
+          "detail": "If they subsidised …"
+        },
+        {
+          "step": "2",
+          "title": "Consequence",
+          "detail": "… drivers would consider …"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.16,
+        8.56
+      ],
+      "endSec": 1468,
+      "durationSec": 18
+    },
+    {
+      "id": "ep08-en-64",
+      "startSec": 1468,
+      "eyebrow": "Grammar",
+      "headline": "5 · Make an action the subject",
+      "kind": "statement",
+      "lines": [
+        "Nominalisation turns an action into a noun",
+        "When governments invest in early education …"
+      ],
+      "lineOffsetsSec": [
+        2,
+        18.08
+      ],
+      "endSec": 1490,
+      "durationSec": 22
+    },
+    {
+      "id": "ep08-en-65",
+      "startSec": 1490,
+      "eyebrow": "Grammar",
+      "headline": "Move the focus to investment",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Action",
+          "detail": "Governments invest"
+        },
+        {
+          "step": "2",
+          "title": "Topic",
+          "detail": "Sustained investment in education"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.08,
+        9.12
+      ],
+      "endSec": 1512,
+      "durationSec": 22
+    },
+    {
+      "id": "ep08-en-66",
+      "startSec": 1512,
+      "eyebrow": "Grammar",
+      "headline": "What belongs at the front?",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "People",
+          "detail": "Who does it?"
+        },
+        {
+          "step": "2",
+          "title": "Concept",
+          "detail": "What produces the result?"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.24,
+        13.04
+      ],
+      "endSec": 1536,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-67",
+      "startSec": 1536,
+      "eyebrow": "Grammar",
+      "headline": "6 · Describe a process",
+      "kind": "statement",
+      "lines": [
+        "Follow what happens to the product",
+        "Is the person doing the work important?"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        14.16
+      ],
+      "endSec": 1559,
+      "durationSec": 23
+    },
+    {
+      "id": "ep08-en-68",
+      "startSec": 1559,
+      "eyebrow": "Grammar",
+      "headline": "Keep the coffee beans in focus",
+      "kind": "statement",
+      "lines": [
+        "The beans receive the action",
+        "The beans have been sorted."
+      ],
+      "lineOffsetsSec": [
+        2.44,
+        11.4
+      ],
+      "endSec": 1579,
+      "durationSec": 20
+    },
+    {
+      "id": "ep08-en-69",
+      "startSec": 1579,
+      "eyebrow": "Writing lab",
+      "headline": "Read like an editor",
+      "kind": "statement",
+      "lines": [
+        "Track the meaning of the education paragraph",
+        "Where does the reader have to stop?"
+      ],
+      "lineOffsetsSec": [
+        2.04,
+        16.12
+      ],
+      "endSec": 1605,
+      "durationSec": 26
+    },
+    {
+      "id": "ep08-en-70",
+      "startSec": 1605,
+      "eyebrow": "Writing lab",
+      "headline": "First draft · listen for friction",
+      "kind": "statement",
+      "lines": [
+        "Draft → technology develop very fast",
+        "Draft → Although online course … but …",
+        "Draft → more wider"
+      ],
+      "lineOffsetsSec": [
+        3,
+        12.12,
+        24.6
+      ],
+      "endSec": 1632,
+      "durationSec": 27
+    },
+    {
+      "id": "ep08-en-71",
+      "startSec": 1632,
+      "eyebrow": "Writing lab",
+      "headline": "How much work is the reader doing?",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "First pass",
+          "detail": "Decode the grammar"
+        },
+        {
+          "step": "2",
+          "title": "Second pass",
+          "detail": "Recover the idea"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.08,
+        14.4
+      ],
+      "endSec": 1656,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-72",
+      "startSec": 1656,
+      "eyebrow": "Writing lab",
+      "headline": "Repair the opening sentence",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Subject",
+          "detail": "Technology"
+        },
+        {
+          "step": "2",
+          "title": "Verbs",
+          "detail": "develops · brings"
+        }
+      ],
+      "revealOffsetsSec": [
+        2,
+        8.24
+      ],
+      "endSec": 1679,
+      "durationSec": 23
+    },
+    {
+      "id": "ep08-en-73",
+      "startSec": 1679,
+      "eyebrow": "Writing lab",
+      "headline": "Online learning · one contrast",
+      "kind": "statement",
+      "lines": [
+        "Although … but → remove but",
+        "online courses · many distractions"
+      ],
+      "lineOffsetsSec": [
+        2.12,
+        12.04
+      ],
+      "endSec": 1702,
+      "durationSec": 23
+    },
+    {
+      "id": "ep08-en-74",
+      "startSec": 1702,
+      "eyebrow": "Writing lab",
+      "headline": "What can you count?",
+      "kind": "comparison",
+      "leftTitle": "Evidence",
+      "rightTitle": "Implication",
+      "rows": [
+        {
+          "label": "Equipment",
+          "left": "Mass noun",
+          "right": "some equipment"
+        },
+        {
+          "label": "Laptop",
+          "left": "Count noun",
+          "right": "two laptops"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.08,
+        13
+      ],
+      "endSec": 1727,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-en-75",
+      "startSec": 1727,
+      "eyebrow": "Writing lab",
+      "headline": "Check the final sentence",
+      "kind": "statement",
+      "lines": [
+        "therefore is an adverb",
+        "Check the boundary before it",
+        "more wider → wider"
+      ],
+      "lineOffsetsSec": [
+        2.04,
+        11.4,
+        18.04
+      ],
+      "endSec": 1751,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-76",
+      "startSec": 1751,
+      "eyebrow": "Writing lab",
+      "headline": "Revision · follow the argument",
+      "kind": "statement",
+      "lines": [
+        "Listen for the change in rhythm",
+        "Advances in technology have expanded access.",
+        "Flexibility can come with distractions."
+      ],
+      "lineOffsetsSec": [
+        2.12,
+        16.12,
+        24.2
+      ],
+      "endSec": 1777,
+      "durationSec": 26
+    },
+    {
+      "id": "ep08-en-77",
+      "startSec": 1777,
+      "eyebrow": "Writing lab",
+      "headline": "Who still faces a barrier?",
+      "kind": "statement",
+      "lines": [
+        "Low-income households may lack reliable devices",
+        "Unequal access risks widening the achievement gap."
+      ],
+      "lineOffsetsSec": [
+        2.04,
+        11.32
+      ],
+      "endSec": 1800,
+      "durationSec": 23
+    },
+    {
+      "id": "ep08-en-78",
+      "startSec": 1800,
+      "eyebrow": "Writing lab",
+      "headline": "Why is the revision easier to read?",
+      "kind": "statement",
+      "lines": [
+        "Check the verbs and their partners",
+        "expand access · maintain concentration"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        11.04
+      ],
+      "endSec": 1824,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-79",
+      "startSec": 1824,
+      "eyebrow": "Writing lab",
+      "headline": "Put the contrast up front",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "While",
+          "detail": "Signal the concession"
+        },
+        {
+          "step": "2",
+          "title": "Main point",
+          "detail": "Students struggle to concentrate"
+        }
+      ],
+      "revealOffsetsSec": [
+        2,
+        12.16
+      ],
+      "endSec": 1848,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-80",
+      "startSec": 1848,
+      "eyebrow": "Writing lab",
+      "headline": "More meaning per sentence",
+      "kind": "statement",
+      "lines": [
+        "Keep the argument intact",
+        "Remove work the reader should not have to do"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        14
+      ],
+      "endSec": 1872,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-81",
+      "startSec": 1872,
+      "eyebrow": "Writing lab",
+      "headline": "An editing checklist for Thai speakers",
+      "kind": "statement",
+      "lines": [
+        "Which errors keep coming back?",
+        "Compare how the two languages express meaning"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        13.6
+      ],
+      "endSec": 1896,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-82",
+      "startSec": 1896,
+      "eyebrow": "Writing lab",
+      "headline": "Where does the grammar live?",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "English",
+          "detail": "Look for word endings"
+        },
+        {
+          "step": "2",
+          "title": "Thai",
+          "detail": "Look for context and markers"
+        }
+      ],
+      "revealOffsetsSec": [
+        2,
+        13.12
+      ],
+      "endSec": 1920,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-83",
+      "startSec": 1920,
+      "eyebrow": "Writing lab",
+      "headline": "Why direct transfer can mislead",
+      "kind": "statement",
+      "lines": [
+        "One subject changes to several",
+        "Does the English verb need to change too?"
+      ],
+      "lineOffsetsSec": [
+        2.32,
+        14.08
+      ],
+      "endSec": 1944,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-84",
+      "startSec": 1944,
+      "eyebrow": "Writing lab",
+      "headline": "1 · Check each singular count noun",
+      "kind": "statement",
+      "lines": [
+        "Read the noun with its surroundings",
+        "Is the reader meant to know which one?"
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        15.04
+      ],
+      "endSec": 1968,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-85",
+      "startSec": 1968,
+      "eyebrow": "Writing lab",
+      "headline": "A new metro line",
+      "kind": "statement",
+      "lines": [
+        "Draft → build new metro line in city centre",
+        "The government should build a new metro line",
+        "in the city centre."
+      ],
+      "lineOffsetsSec": [
+        2.32,
+        15.52,
+        17.2
+      ],
+      "endSec": 1992,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-86",
+      "startSec": 1992,
+      "eyebrow": "Writing lab",
+      "headline": "Give the noun a determiner",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "First mention",
+          "detail": "a new line"
+        },
+        {
+          "step": "2",
+          "title": "Known location",
+          "detail": "the city centre"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.08,
+        12.08
+      ],
+      "endSec": 2016,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-87",
+      "startSec": 2016,
+      "eyebrow": "Writing lab",
+      "headline": "2 · Does the noun take a plural?",
+      "kind": "statement",
+      "lines": [
+        "Look for a stray final s",
+        "Draft → informations"
+      ],
+      "lineOffsetsSec": [
+        2,
+        12.08
+      ],
+      "endSec": 2040,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-88",
+      "startSec": 2040,
+      "eyebrow": "Writing lab",
+      "headline": "Keep a short watchlist",
+      "kind": "statement",
+      "lines": [
+        "information · advice · research",
+        "equipment → a piece of equipment"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        9.44
+      ],
+      "endSec": 2064,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-89",
+      "startSec": 2064,
+      "eyebrow": "Writing lab",
+      "headline": "3 · Find the real subject",
+      "kind": "statement",
+      "lines": [
+        "The rapid growth of digital platforms …",
+        "Should the verb agree with platforms?",
+        "Look before the phrase beginning with of"
+      ],
+      "lineOffsetsSec": [
+        2.48,
+        11.04,
+        20.32
+      ],
+      "endSec": 2087,
+      "durationSec": 23
+    },
+    {
+      "id": "ep08-en-90",
+      "startSec": 2087,
+      "eyebrow": "Writing lab",
+      "headline": "Which word controls has?",
+      "kind": "statement",
+      "lines": [
+        "The rapid growth … has changed how people shop.",
+        "growth is the singular head noun"
+      ],
+      "lineOffsetsSec": [
+        2.36,
+        12.6
+      ],
+      "endSec": 2112,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-en-91",
+      "startSec": 2112,
+      "eyebrow": "Writing lab",
+      "headline": "4 · Remove duplicated links",
+      "kind": "comparison",
+      "leftTitle": "Evidence",
+      "rightTitle": "Implication",
+      "rows": [
+        {
+          "label": "Contrast",
+          "left": "Although X, Y.",
+          "right": "X, but Y."
+        },
+        {
+          "label": "Reason",
+          "left": "Because X, Y.",
+          "right": "X, so Y."
+        }
+      ],
+      "revealOffsetsSec": [
+        2.24,
+        14.16
+      ],
+      "endSec": 2136,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-92",
+      "startSec": 2136,
+      "eyebrow": "Writing lab",
+      "headline": "5 · Is one comma enough?",
+      "kind": "statement",
+      "lines": [
+        "Find the first complete sentence",
+        "Does another complete sentence follow?"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        13.36
+      ],
+      "endSec": 2160,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-93",
+      "startSec": 2160,
+      "eyebrow": "Writing lab",
+      "headline": "Check transition words",
+      "kind": "statement",
+      "lines": [
+        "moreover · therefore",
+        "These adverbs cannot join two sentences alone"
+      ],
+      "lineOffsetsSec": [
+        2.56,
+        14.16
+      ],
+      "endSec": 2184,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-94",
+      "startSec": 2184,
+      "eyebrow": "Writing lab",
+      "headline": "Two ways to mark the boundary",
+      "kind": "comparison",
+      "leftTitle": "Evidence",
+      "rightTitle": "Implication",
+      "rows": [
+        {
+          "label": "Semicolon",
+          "left": "X; therefore, Y.",
+          "right": "One sentence"
+        },
+        {
+          "label": "Full stop",
+          "left": "X. Therefore, Y.",
+          "right": "Two sentences"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.08,
+        7.28
+      ],
+      "endSec": 2200,
+      "durationSec": 16
+    },
+    {
+      "id": "ep08-en-95",
+      "startSec": 2200,
+      "eyebrow": "Writing lab",
+      "headline": "6 · Match the word to its job",
+      "kind": "statement",
+      "lines": [
+        "Draft → very benefit",
+        "Draft → grow rapid",
+        "beneficial · grow rapidly"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        12,
+        25.36
+      ],
+      "endSec": 2230,
+      "durationSec": 30
+    },
+    {
+      "id": "ep08-en-96",
+      "startSec": 2230,
+      "eyebrow": "Writing lab",
+      "headline": "Proofread by position",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "After very",
+          "detail": "Check for an adjective"
+        },
+        {
+          "step": "2",
+          "title": "Describing a verb",
+          "detail": "Check the adverb"
+        }
+      ],
+      "revealOffsetsSec": [
+        4.08,
+        16.24
+      ],
+      "endSec": 2256,
+      "durationSec": 26
+    },
+    {
+      "id": "ep08-en-97",
+      "startSec": 2256,
+      "eyebrow": "Live drills",
+      "headline": "Listen before you edit",
+      "kind": "statement",
+      "lines": [
+        "Hear the whole sentence first",
+        "Look for three separate repairs"
+      ],
+      "lineOffsetsSec": [
+        2.32,
+        14
+      ],
+      "endSec": 2280,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-98",
+      "startSec": 2280,
+      "eyebrow": "Live drills",
+      "headline": "A · Find three errors",
+      "kind": "statement",
+      "lines": [
+        "Although public transport is affordable,",
+        "but many commuter prefer driving private car.",
+        "Drop but after the opening although clause"
+      ],
+      "lineOffsetsSec": [
+        2.32,
+        6.16,
+        19.52
+      ],
+      "endSec": 2304,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-99",
+      "startSec": 2304,
+      "eyebrow": "Live drills",
+      "headline": "Check the two count nouns",
+      "kind": "statement",
+      "lines": [
+        "many commuters",
+        "private cars",
+        "Many commuters prefer driving private cars."
+      ],
+      "lineOffsetsSec": [
+        2.75,
+        11.12,
+        22.16
+      ],
+      "endSec": 2329,
+      "durationSec": 25,
+      "lineCuePatterns": [
+        "commuters",
+        "cars",
+        null
+      ]
+    },
+    {
+      "id": "ep08-en-100",
+      "startSec": 2329,
+      "eyebrow": "Live drills",
+      "headline": "B · Upgrade the phrasing",
+      "kind": "statement",
+      "lines": [
+        "Keep the meaning of the proposed law",
+        "The new law will make pollution become smaller",
+        "and save health of people."
+      ],
+      "lineOffsetsSec": [
+        2.44,
+        18.36,
+        21.16
+      ],
+      "endSec": 2353,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-101",
+      "startSec": 2353,
+      "eyebrow": "Live drills",
+      "headline": "Which verbs fit the two goals?",
+      "kind": "statement",
+      "lines": [
+        "What do we do to pollution?",
+        "curb pollution",
+        "safeguard public health"
+      ],
+      "lineOffsetsSec": [
+        2.12,
+        11,
+        19.32
+      ],
+      "endSec": 2376,
+      "durationSec": 23,
+      "lineCuePatterns": [
+        null,
+        null,
+        "safeguard"
+      ]
+    },
+    {
+      "id": "ep08-en-102",
+      "startSec": 2376,
+      "eyebrow": "Live drills",
+      "headline": "Read the revised policy statement",
+      "kind": "statement",
+      "lines": [
+        "The new regulation will …",
+        "curb air pollution and safeguard public health."
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        9.04
+      ],
+      "endSec": 2392,
+      "durationSec": 16
+    },
+    {
+      "id": "ep08-en-103",
+      "startSec": 2392,
+      "eyebrow": "Live drills",
+      "headline": "C · Repair the punctuation",
+      "kind": "statement",
+      "lines": [
+        "Tuition fees have risen sharply,",
+        "therefore fewer low-income students apply to university.",
+        "Can therefore join two complete clauses?"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        6,
+        14.08
+      ],
+      "endSec": 2410,
+      "durationSec": 18
+    },
+    {
+      "id": "ep08-en-104",
+      "startSec": 2410,
+      "eyebrow": "Live drills",
+      "headline": "Keep the adverb or switch connectors?",
+      "kind": "comparison",
+      "leftTitle": "Evidence",
+      "rightTitle": "Implication",
+      "rows": [
+        {
+          "label": "Adverb",
+          "left": "… sharply; therefore,",
+          "right": "fewer students …"
+        },
+        {
+          "label": "Conjunction",
+          "left": "… sharply, so",
+          "right": "fewer students …"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.56,
+        11.28
+      ],
+      "endSec": 2430,
+      "durationSec": 20
+    },
+    {
+      "id": "ep08-en-105",
+      "startSec": 2430,
+      "eyebrow": "Live drills",
+      "headline": "Editing under pressure",
+      "kind": "statement",
+      "lines": [
+        "Which repair could you make quickly?",
+        "Set aside a final check"
+      ],
+      "lineOffsetsSec": [
+        2,
+        14
+      ],
+      "endSec": 2454,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-106",
+      "startSec": 2454,
+      "eyebrow": "Live drills",
+      "headline": "A routine for the final five minutes",
+      "kind": "statement",
+      "lines": [
+        "Decide what to inspect before time gets tight",
+        "Resist the urge to start rewriting"
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        13.44
+      ],
+      "endSec": 2476,
+      "durationSec": 22
+    },
+    {
+      "id": "ep08-en-107",
+      "startSec": 2476,
+      "eyebrow": "Live drills",
+      "headline": "Why late rewrites are risky",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Anxiety",
+          "detail": "Change the argument"
+        },
+        {
+          "step": "2",
+          "title": "Risk",
+          "detail": "Leave a sentence unfinished"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.16,
+        15.04
+      ],
+      "endSec": 2500,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-108",
+      "startSec": 2500,
+      "eyebrow": "Live drills",
+      "headline": "Change the task from writing to checking",
+      "kind": "statement",
+      "lines": [
+        "Leave the ideas in place",
+        "Look for one type of error at a time"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        15.44
+      ],
+      "endSec": 2524,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-109",
+      "startSec": 2524,
+      "eyebrow": "Live drills",
+      "headline": "Pass 1 · Scan nouns",
+      "kind": "statement",
+      "lines": [
+        "Find each singular count noun",
+        "Does it have the determiner it needs?"
+      ],
+      "lineOffsetsSec": [
+        2,
+        14.08
+      ],
+      "endSec": 2544,
+      "durationSec": 20
+    },
+    {
+      "id": "ep08-en-110",
+      "startSec": 2544,
+      "eyebrow": "Live drills",
+      "headline": "Look for illegal plurals",
+      "kind": "statement",
+      "lines": [
+        "Check the endings of uncountable nouns",
+        "information · research · advice"
+      ],
+      "lineOffsetsSec": [
+        2.4,
+        13
+      ],
+      "endSec": 2564,
+      "durationSec": 20
+    },
+    {
+      "id": "ep08-en-111",
+      "startSec": 2564,
+      "eyebrow": "Live drills",
+      "headline": "Pass 2 · Scan verbs",
+      "kind": "statement",
+      "lines": [
+        "Start with each verb",
+        "Trace back past the modifying phrase to the subject"
+      ],
+      "lineOffsetsSec": [
+        2,
+        13.04
+      ],
+      "endSec": 2588,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-112",
+      "startSec": 2588,
+      "eyebrow": "Live drills",
+      "headline": "Pass 3 · Scan connectors",
+      "kind": "statement",
+      "lines": [
+        "Find although, because and moreover",
+        "Inspect the punctuation on each side"
+      ],
+      "lineOffsetsSec": [
+        2,
+        13.36
+      ],
+      "endSec": 2612,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-113",
+      "startSec": 2612,
+      "eyebrow": "Live drills",
+      "headline": "Pass 4 · Scan repeated words",
+      "kind": "statement",
+      "lines": [
+        "Which words keep returning?",
+        "important · people · problem",
+        "Replace only where a more precise word fits"
+      ],
+      "lineOffsetsSec": [
+        2,
+        9.12,
+        18
+      ],
+      "endSec": 2638,
+      "durationSec": 26
+    },
+    {
+      "id": "ep08-en-114",
+      "startSec": 2638,
+      "eyebrow": "Live drills",
+      "headline": "Can four passes fit the time?",
+      "kind": "statement",
+      "lines": [
+        "Picture the last minutes of the test",
+        "Compare a general reread with a targeted search"
+      ],
+      "lineOffsetsSec": [
+        2.56,
+        15.28
+      ],
+      "endSec": 2664,
+      "durationSec": 26
+    },
+    {
+      "id": "ep08-en-115",
+      "startSec": 2664,
+      "eyebrow": "Live drills",
+      "headline": "Why you miss your own mistakes",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Intention",
+          "detail": "What you meant to write"
+        },
+        {
+          "step": "2",
+          "title": "Evidence",
+          "detail": "What actually appears on the page"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.08,
+        15.12
+      ],
+      "endSec": 2688,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-116",
+      "startSec": 2688,
+      "eyebrow": "Live drills",
+      "headline": "Narrow your attention",
+      "kind": "statement",
+      "lines": [
+        "Read once for a single feature",
+        "Try tracing only the verbs"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        14.16
+      ],
+      "endSec": 2712,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-117",
+      "startSec": 2712,
+      "eyebrow": "Live drills",
+      "headline": "Practise before test day",
+      "kind": "statement",
+      "lines": [
+        "Take a finished essay",
+        "Run the checks against a clock"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        13.44
+      ],
+      "endSec": 2736,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-118",
+      "startSec": 2736,
+      "eyebrow": "Live drills",
+      "headline": "Make each pass automatic",
+      "kind": "statement",
+      "lines": [
+        "Repeat the same sequence",
+        "Which check catches the most errors for you?"
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        13.52
+      ],
+      "endSec": 2760,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-119",
+      "startSec": 2760,
+      "eyebrow": "Live drills",
+      "headline": "Takeaway · precision",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Natural pairings",
+          "detail": "Choose words in context"
+        },
+        {
+          "step": "2",
+          "title": "Grammar",
+          "detail": "Control the structure you choose"
+        }
+      ],
+      "revealOffsetsSec": [
+        2,
+        12.32
+      ],
+      "endSec": 2784,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-120",
+      "startSec": 2784,
+      "eyebrow": "Live drills",
+      "headline": "Takeaway · range",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Concession",
+          "detail": "While X, Y."
+        },
+        {
+          "step": "2",
+          "title": "Nominalisation",
+          "detail": "invest → investment"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.08,
+        11.2
+      ],
+      "endSec": 2805,
+      "durationSec": 21
+    },
+    {
+      "id": "ep08-en-121",
+      "startSec": 2805,
+      "eyebrow": "Live drills",
+      "headline": "Takeaway · repair",
+      "kind": "statement",
+      "lines": [
+        "Nouns and verbs → check endings",
+        "Connectors → check sentence boundaries",
+        "Word forms → check the job each word does"
+      ],
+      "lineOffsetsSec": [
+        2.2,
+        10.36,
+        19
+      ],
+      "endSec": 2832,
+      "durationSec": 27
+    },
+    {
+      "id": "ep08-en-122",
+      "startSec": 2832,
+      "eyebrow": "Live drills",
+      "headline": "What if you studied the spaces between words?",
+      "kind": "statement",
+      "lines": [
+        "Shift your attention from what you produce",
+        "Listen for how other writers connect ideas"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        15.28
+      ],
+      "endSec": 2856,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-123",
+      "startSec": 2856,
+      "eyebrow": "Live drills",
+      "headline": "Notice the invisible structure",
+      "kind": "statement",
+      "lines": [
+        "Which words travel together?",
+        "Where does one clause give way to another?"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        14.24
+      ],
+      "endSec": 2880,
+      "durationSec": 24
+    },
+    {
+      "id": "ep08-en-124",
+      "startSec": 2880,
+      "eyebrow": "Live drills",
+      "headline": "Listen for the pattern",
+      "kind": "statement",
+      "lines": [
+        "Notice the phrase in context",
+        "Try it with an idea of your own"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        14.16
+      ],
+      "endSec": 2903.841,
+      "durationSec": 23.841
+    }
+  ]
+}

@@ -22,7 +22,7 @@ import { usePodcastPlayer } from '../context/PodcastPlayerContext';
 import { buildPodcastShareUrl, shareOrCopyPodcastUrl } from '../utils/sharePodcast';
 import { podcastDownloadName, podcastDurationLabel } from '../utils/podcastDisplay';
 import { PLAYBACK_SPEEDS, type PlaybackSpeed } from '../utils/voice';
-import { IeltsVideoPreviewButton } from './IeltsVideoPreviewModal';
+import { OverviewVideo } from './OverviewVideo';
 
 interface IeltsAudioHubProps {
   isThai: boolean;
@@ -379,9 +379,16 @@ export const IeltsAudioHub: React.FC<IeltsAudioHubProps> = ({
                 : 'This episode is being prepared and will be available to play when ready.'}
             </small>
           )}
-          {['elofocus.com', 'www.elofocus.com'].includes(window.location.hostname) ? (
-            <small style={{ color: 'var(--ink-soft)' }}>{isThai ? 'วิดีโอประกอบกำลังจัดทำ' : 'Companion video coming soon'}</small>
-          ) : <IeltsVideoPreviewButton episodeId={overview.id} lang={podcastLang} isThai={isThai} />}
+          <OverviewVideo
+            key={overview.id + '-' + podcastLang}
+            lang={podcastLang}
+            isThai={isThai}
+            audioPlaying={globalPlayer.isPlaying}
+            pauseAudio={globalPlayer.pausePlayback}
+            mediaKey={overview.id + '-' + podcastLang}
+            version={undefined}
+            episodeTitle={titleFor(overview)}
+          />
         </div>
       </div>
 
@@ -462,6 +469,16 @@ export const IeltsAudioHub: React.FC<IeltsAudioHubProps> = ({
                 </button>
 
                 <div className="episode-actions">
+                  <OverviewVideo
+                    key={ep.id + '-' + podcastLang}
+                    lang={podcastLang}
+                    isThai={isThai}
+                    audioPlaying={globalPlayer.isPlaying}
+                    pauseAudio={globalPlayer.pausePlayback}
+                    mediaKey={ep.id + '-' + podcastLang}
+                    version={undefined}
+                    episodeTitle={title}
+                  />
                   {recording && (
                     <a
                       href={audioUrl}

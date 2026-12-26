@@ -1,0 +1,1356 @@
+{
+  "schemaVersion": 2,
+  "episodeId": "ielts-writing-t2-blueprint",
+  "epNumber": 7,
+  "lang": "th",
+  "title": "Writing Task 2 · Essay Blueprint",
+  "targetBadge": "IELTS",
+  "headerLabel": "EP 07 · Writing Task 2 · Essay Blueprint (TH)",
+  "audioPolicy": "original_notebooklm_only_zero_music_zero_synthetic_tts",
+  "clipStartSec": 0,
+  "clipEndSec": 1802.52,
+  "slides": [
+    {
+      "id": "ep07-th-1",
+      "startSec": 0,
+      "eyebrow": "Writing Task 2 · Essay Blueprint",
+      "headline": "เขียนลื่นแล้ว แปลว่าตอบตรงโจทย์ไหม?",
+      "kind": "statement",
+      "lines": [
+        "ลองนึกถึงบทความที่เราเขียนได้อย่างมั่นใจ",
+        "ถ้าย้อนอ่านคำสั่ง จะพบว่าเราตอบครบหรือยัง?"
+      ],
+      "lineOffsetsSec": [
+        2,
+        14.04
+      ],
+      "endSec": 25,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-2",
+      "startSec": 25,
+      "eyebrow": "Writing Task 2 · Essay Blueprint",
+      "headline": "แยกคุณภาพภาษาออกจากการทำตามโจทย์",
+      "kind": "statement",
+      "lines": [
+        "อ่านให้รู้ว่าโจทย์ต้องการให้ทำอะไร",
+        "เลือกเหตุผลที่พาไปสู่คำตอบนั้น"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        14.08
+      ],
+      "endSec": 50,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-3",
+      "startSec": 50,
+      "eyebrow": "Writing Task 2 · Essay Blueprint",
+      "headline": "ศัพท์ยากกับไวยากรณ์แม่นพอหรือยัง?",
+      "kind": "statement",
+      "lines": [
+        "ความถูกต้องทางภาษาเป็นเพียงส่วนหนึ่ง",
+        "กลับมาดูว่าทุกย่อหน้าตอบคำถามเดียวกันไหม"
+      ],
+      "lineOffsetsSec": [
+        2,
+        15.12
+      ],
+      "endSec": 75,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-4",
+      "startSec": 75,
+      "eyebrow": "Writing Task 2 · Essay Blueprint",
+      "headline": "ทำไมต้องให้เวลา Task 2 มากกว่า?",
+      "kind": "statement",
+      "lines": [
+        "น้ำหนักของงานนี้เป็นสองเท่าของ Task 1",
+        "จัดเวลาให้พอทั้งวางแผน เขียน และตรวจ"
+      ],
+      "lineOffsetsSec": [
+        3.02,
+        15.02
+      ],
+      "endSec": 100,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-5",
+      "startSec": 100,
+      "eyebrow": "Writing Task 2 · Essay Blueprint",
+      "headline": "วางแผนก่อนเขียนประโยคแรก",
+      "kind": "statement",
+      "lines": [
+        "เป้าหมายคือผู้อ่านตามความคิดได้ทุกขั้น",
+        "เริ่มที่คำสั่งและจุดยืนของเรา"
+      ],
+      "lineOffsetsSec": [
+        2.46,
+        16.06
+      ],
+      "endSec": 125,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-6",
+      "startSec": 125,
+      "eyebrow": "Task Response",
+      "headline": "งานนี้วัดการตอบคำถามอย่างไร?",
+      "kind": "statement",
+      "lines": [
+        "ระบุส่วนที่ต้องตอบให้ครบ",
+        "สนับสนุนจุดยืนด้วยเหตุผลและตัวอย่าง"
+      ],
+      "lineOffsetsSec": [
+        2.04,
+        13.04
+      ],
+      "endSec": 150,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-7",
+      "startSec": 150,
+      "eyebrow": "Task Response",
+      "headline": "เตรียมตัวตามรูปแบบที่ลงทะเบียน",
+      "kind": "statement",
+      "lines": [
+        "ตรวจตัวเลือกของศูนย์สอบในพื้นที่",
+        "ซ้อมเขียนภายใต้เงื่อนไขที่จะใช้จริง"
+      ],
+      "lineOffsetsSec": [
+        2.1,
+        15
+      ],
+      "endSec": 175,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-8",
+      "startSec": 175,
+      "eyebrow": "Task Response",
+      "headline": "สิ่งที่ควรตรวจใกล้วันสอบ",
+      "kind": "statement",
+      "lines": [
+        "เช็กประกาศเรื่องรูปแบบและวันสอบ",
+        "แยกวิธีส่งคำตอบออกจากเกณฑ์การเขียน"
+      ],
+      "lineOffsetsSec": [
+        2.06,
+        14.04
+      ],
+      "endSec": 200,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-9",
+      "startSec": 200,
+      "eyebrow": "Task Response",
+      "headline": "ภารกิจเดียวกันไม่ว่าจะพิมพ์หรือเขียน",
+      "kind": "statement",
+      "lines": [
+        "เขียนเรียงความอย่างน้อย 250 คำ",
+        "เผื่อเวลาให้การตรวจงานตั้งแต่ก่อนเริ่ม"
+      ],
+      "lineOffsetsSec": [
+        2.04,
+        15
+      ],
+      "endSec": 225,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-10",
+      "startSec": 225,
+      "eyebrow": "แบ่งเวลา 40 นาที",
+      "headline": "ถ้าลงมือเขียนทันที เราเสี่ยงอะไร?",
+      "kind": "statement",
+      "lines": [
+        "เสียเวลาย้อนแก้โครงเมื่อเขียนไปครึ่งทาง",
+        "ลองวางเส้นทางให้ครบก่อนเริ่ม"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        15.06
+      ],
+      "endSec": 250,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-11",
+      "startSec": 250,
+      "eyebrow": "แบ่งเวลา 40 นาที",
+      "headline": "แผนฝึกสามช่วง",
+      "kind": "statement",
+      "lines": [
+        "แบ่งเวลาตามงานที่ต้องทำ",
+        "วางแผน 5 นาที → เขียน 30 นาที → ตรวจ 5 นาที"
+      ],
+      "lineOffsetsSec": [
+        2.18,
+        18
+      ],
+      "endSec": 275,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-12",
+      "startSec": 275,
+      "eyebrow": "แบ่งเวลา 40 นาที",
+      "headline": "นาที 0–5 · สร้างแผนที่",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "คำสั่ง",
+          "detail": "ต้องตัดสิน อภิปราย หรือเสนอทางแก้?"
+        },
+        {
+          "step": "2",
+          "title": "จุดยืน",
+          "detail": "คำตอบหลักของเราคืออะไร?"
+        }
+      ],
+      "revealOffsetsSec": [
+        2,
+        14.06
+      ],
+      "endSec": 300,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-13",
+      "startSec": 300,
+      "eyebrow": "แบ่งเวลา 40 นาที",
+      "headline": "นาที 5–35 · ลงมือเขียน",
+      "kind": "statement",
+      "lines": [
+        "กำหนดหน้าที่ของแต่ละย่อหน้า",
+        "ใช้โครงที่วางไว้เพื่อลดการย้อนแก้"
+      ],
+      "lineOffsetsSec": [
+        2,
+        14.04
+      ],
+      "endSec": 325,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-14",
+      "startSec": 325,
+      "eyebrow": "แบ่งเวลา 40 นาที",
+      "headline": "เขียนยาวแค่ไหนจึงตรวจทัน?",
+      "kind": "statement",
+      "lines": [
+        "270–310 คำเป็นตัวอย่างช่วงฝึก",
+        "จำนวนคำเกินขั้นต่ำไม่ได้เพิ่มคะแนนโดยอัตโนมัติ"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        13
+      ],
+      "endSec": 350,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-15",
+      "startSec": 350,
+      "eyebrow": "แบ่งเวลา 40 นาที",
+      "headline": "ต้นทุนของบทความที่ยาวเกินแผน",
+      "kind": "statement",
+      "lines": [
+        "ยิ่งเขียนมาก ยิ่งมีจุดที่ต้องตรวจเพิ่ม",
+        "ถามว่าประโยคใหม่ช่วยขยายเหตุผลหรือไม่"
+      ],
+      "lineOffsetsSec": [
+        2.02,
+        14.2
+      ],
+      "endSec": 375,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-16",
+      "startSec": 375,
+      "eyebrow": "แบ่งเวลา 40 นาที",
+      "headline": "อ่านทวนให้เหมือนเป็นคนตรวจ",
+      "kind": "statement",
+      "lines": [
+        "ลองตามความหมายจากต้นประโยคไปท้ายประโยค",
+        "ตัดส่วนที่ซ้ำกับสิ่งที่เขียนไปแล้ว"
+      ],
+      "lineOffsetsSec": [
+        2.02,
+        15.04
+      ],
+      "endSec": 400,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-17",
+      "startSec": 400,
+      "eyebrow": "แบ่งเวลา 40 นาที",
+      "headline": "นาที 35–40 · รักษาเวลาตรวจงาน",
+      "kind": "statement",
+      "lines": [
+        "ถ้าจบช้า เวลาหาข้อผิดพลาดจะหายไป",
+        "วางขอบเขตการเขียนให้จบก่อนช่วงตรวจ"
+      ],
+      "lineOffsetsSec": [
+        2.6,
+        14.3
+      ],
+      "endSec": 425,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-18",
+      "startSec": 425,
+      "eyebrow": "จำแนกคำสั่ง",
+      "headline": "โครงเดียวตอบทุกโจทย์ได้จริงไหม?",
+      "kind": "statement",
+      "lines": [
+        "ตรวจจำนวนคำถามและคำกริยาหลัก",
+        "เลือกโครงตามสิ่งที่โจทย์ต้องการ"
+      ],
+      "lineOffsetsSec": [
+        2.34,
+        13
+      ],
+      "endSec": 450,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-19",
+      "startSec": 450,
+      "eyebrow": "จำแนกคำสั่ง",
+      "headline": "สองรูปแบบที่ต้องแยกให้ชัด",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Opinion",
+          "detail": "ระบุว่าคุณเห็นด้วยแค่ไหน"
+        },
+        {
+          "step": "2",
+          "title": "Discuss both views",
+          "detail": "อธิบายเหตุผลของทั้งสองฝ่าย"
+        }
+      ],
+      "revealOffsetsSec": [
+        7.28,
+        19.12
+      ],
+      "endSec": 475,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-20",
+      "startSec": 475,
+      "eyebrow": "จำแนกคำสั่ง",
+      "headline": "อีกสามรูปแบบที่ควรรู้จัก",
+      "kind": "statement",
+      "lines": [
+        "Advantages / Disadvantages → ข้อดีและข้อเสีย",
+        "Problem / Solution → ปัญหาและทางแก้",
+        "Two-part question → ตอบคำถามทั้งคู่"
+      ],
+      "lineOffsetsSec": [
+        3.1,
+        11.04,
+        19.04
+      ],
+      "endSec": 500,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-21",
+      "startSec": 500,
+      "eyebrow": "จำแนกคำสั่ง",
+      "headline": "ถ้าเจอคำว่า outweigh ต้องทำอะไรเพิ่ม?",
+      "kind": "statement",
+      "lines": [
+        "การเล่าข้อดีข้อเสียยังไม่ได้ชั่งน้ำหนัก",
+        "ระบุว่าฝั่งไหนสำคัญกว่าและเพราะอะไร"
+      ],
+      "lineOffsetsSec": [
+        2.1,
+        14.2
+      ],
+      "endSec": 525,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-22",
+      "startSec": 525,
+      "eyebrow": "จำแนกคำสั่ง",
+      "headline": "ทำให้คำตัดสินชัดตั้งแต่ต้น",
+      "kind": "statement",
+      "lines": [
+        "เขียนจุดยืนที่ตอบตรงคำถาม",
+        "ใช้เหตุผลในย่อหน้าเนื้อหาสนับสนุนจุดยืนนั้น"
+      ],
+      "lineOffsetsSec": [
+        2.2,
+        15.08
+      ],
+      "endSec": 550,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-23",
+      "startSec": 550,
+      "eyebrow": "จำแนกคำสั่ง",
+      "headline": "โจทย์สองคำถามต้องการสองคำตอบ",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "คำถามแรก",
+          "detail": "จดคำตอบสั้น ๆ ที่จะพัฒนา"
+        },
+        {
+          "step": "2",
+          "title": "คำถามที่สอง",
+          "detail": "ตรวจว่ามีเนื้อหารองรับแยกกัน"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.04,
+        14.08
+      ],
+      "endSec": 575,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-24",
+      "startSec": 575,
+      "eyebrow": "จำแนกคำสั่ง",
+      "headline": "ถ้าตอบเพียงครึ่งเดียว",
+      "kind": "statement",
+      "lines": [
+        "การเขียนละเอียดในข้อแรกไม่ทดแทนข้อที่ขาด",
+        "ตรวจ Task Response ก่อนขัดเกลาภาษา"
+      ],
+      "lineOffsetsSec": [
+        2.06,
+        15
+      ],
+      "endSec": 600,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-25",
+      "startSec": 600,
+      "eyebrow": "ย่อหน้าเนื้อหา",
+      "headline": "หนึ่งย่อหน้าควรพาคนอ่านไปไหน?",
+      "kind": "statement",
+      "lines": [
+        "เลือกความคิดหลักที่ตอบโจทย์",
+        "วางลำดับให้ผู้อ่านตามเหตุผลทัน"
+      ],
+      "lineOffsetsSec": [
+        2.12,
+        15.02
+      ],
+      "endSec": 625,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-26",
+      "startSec": 625,
+      "eyebrow": "ย่อหน้าเนื้อหา",
+      "headline": "PEEL · P คือ Point",
+      "kind": "statement",
+      "lines": [
+        "ประโยคแรกวางประเด็นของย่อหน้า",
+        "ลองอ่านเฉพาะประโยคนี้แล้วถามว่ารู้จุดยืนไหม"
+      ],
+      "lineOffsetsSec": [
+        3.16,
+        15.02
+      ],
+      "endSec": 650,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-27",
+      "startSec": 650,
+      "eyebrow": "ย่อหน้าเนื้อหา",
+      "headline": "PEEL · ตัว E สองตัวทำหน้าที่ต่างกัน",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Explain",
+          "detail": "อธิบายกลไกของเหตุผล"
+        },
+        {
+          "step": "2",
+          "title": "Example",
+          "detail": "ทำให้เห็นภาพในสถานการณ์จริง"
+        }
+      ],
+      "revealOffsetsSec": [
+        3.04,
+        15.22
+      ],
+      "endSec": 675,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-28",
+      "startSec": 675,
+      "eyebrow": "ย่อหน้าเนื้อหา",
+      "headline": "ตรวจว่าตัวอย่างสนับสนุนคำอธิบายหรือไม่",
+      "kind": "statement",
+      "lines": [
+        "เพราะอะไรจึงเกิดผลนี้?",
+        "มีกรณีใดที่ทำให้มองเห็นความเชื่อมโยงนั้น?"
+      ],
+      "lineOffsetsSec": [
+        2,
+        13.14
+      ],
+      "endSec": 700,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-29",
+      "startSec": 700,
+      "eyebrow": "ย่อหน้าเนื้อหา",
+      "headline": "PEEL · L คือ Link",
+      "kind": "statement",
+      "lines": [
+        "เชื่อมผลที่อธิบายไว้กลับเข้าหาโจทย์",
+        "ถ้าย่อหน้าจบตรงนี้ คนอ่านเข้าใจจุดยืนหรือยัง?"
+      ],
+      "lineOffsetsSec": [
+        2.02,
+        14
+      ],
+      "endSec": 725,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-30",
+      "startSec": 725,
+      "eyebrow": "ย่อหน้าเนื้อหา",
+      "headline": "ทำไมการไล่ข้อดีเป็นรายการจึงอ่อนกว่า?",
+      "kind": "statement",
+      "lines": [
+        "ลองดูย่อหน้าที่เสนอหลายเหตุผลติดกัน",
+        "แต่ละเหตุผลมีคำอธิบายว่าทำไมจริงไหม?"
+      ],
+      "lineOffsetsSec": [
+        2,
+        16
+      ],
+      "endSec": 750,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-31",
+      "startSec": 750,
+      "eyebrow": "ย่อหน้าเนื้อหา",
+      "headline": "Shallow listing คืออะไร?",
+      "kind": "statement",
+      "lines": [
+        "ระบุข้อดีหลายข้อโดยไม่พัฒนาเหตุผล",
+        "ลองเลือกเพียงประเด็นเดียวแล้วขยายให้ลึกขึ้น"
+      ],
+      "lineOffsetsSec": [
+        2.02,
+        15
+      ],
+      "endSec": 775,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-32",
+      "startSec": 775,
+      "eyebrow": "ย่อหน้าเนื้อหา",
+      "headline": "จาก “ประหยัดเวลา” ไปสู่ผลที่จับต้องได้",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "เหตุ",
+          "detail": "ลดเวลาเดินทางวันละสองชั่วโมง"
+        },
+        {
+          "step": "2",
+          "title": "ผล",
+          "detail": "เวลาที่ได้คืนนำไปทำอะไรได้บ้าง?"
+        }
+      ],
+      "revealOffsetsSec": [
+        3.04,
+        16.06
+      ],
+      "endSec": 800,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-33",
+      "startSec": 800,
+      "eyebrow": "กรณีศึกษา · งบประมาณรัฐ",
+      "headline": "สองคำตอบต่างกันตรงไหน?",
+      "kind": "statement",
+      "lines": [
+        "ฟังว่าแต่ละย่อหน้าทำหน้าที่อะไร",
+        "รัฐควรลงทุนกับการเดินทางรูปแบบไหน?"
+      ],
+      "lineOffsetsSec": [
+        2.1,
+        17.02
+      ],
+      "endSec": 825,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-34",
+      "startSec": 825,
+      "eyebrow": "กรณีศึกษา · งบประมาณรัฐ",
+      "headline": "อธิบายทั้งสองฝ่ายแล้วให้ความเห็น",
+      "kind": "statement",
+      "lines": [
+        "ขนส่งสาธารณะ หรือถนนและทางด่วน?",
+        "ตรวจว่าบทนำพาเข้าเรื่องหรือใช้เพียงวลีสำเร็จรูป"
+      ],
+      "lineOffsetsSec": [
+        2.06,
+        16.58
+      ],
+      "endSec": 850,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-35",
+      "startSec": 850,
+      "eyebrow": "กรณีศึกษา · งบประมาณรัฐ",
+      "headline": "ข้ออ้างแรก · สร้างถนนเพิ่ม",
+      "kind": "statement",
+      "lines": [
+        "More roads → more space for cars",
+        "ต้องอธิบายต่อว่าพื้นที่เพิ่มช่วยแก้ปัญหาอย่างไร"
+      ],
+      "lineOffsetsSec": [
+        3,
+        14
+      ],
+      "endSec": 875,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-36",
+      "startSec": 875,
+      "eyebrow": "กรณีศึกษา · งบประมาณรัฐ",
+      "headline": "ข้อถัดไปเชื่อมกับเหตุผลเดิมไหม?",
+      "kind": "statement",
+      "lines": [
+        "การกล่าวว่าคนขับเครียดน้อยลงต้องมีเหตุผลรองรับ",
+        "Firstly / Secondly ไม่ได้สร้างความเชื่อมโยงเอง"
+      ],
+      "lineOffsetsSec": [
+        2.48,
+        15.1
+      ],
+      "endSec": 900,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-37",
+      "startSec": 900,
+      "eyebrow": "กรณีศึกษา · งบประมาณรัฐ",
+      "headline": "ตัวเลขที่ไม่มีแหล่งรองรับ",
+      "kind": "statement",
+      "lines": [
+        "ตัวอย่างที่ควรระวัง “80% of drivers …”",
+        "ถ้าไม่รู้ผลสำรวจจริง อย่าสร้างตัวเลขมารองรับ"
+      ],
+      "lineOffsetsSec": [
+        3.04,
+        15.06
+      ],
+      "endSec": 925,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-38",
+      "startSec": 925,
+      "eyebrow": "ฉบับปรับปรุง",
+      "headline": "อธิบายข้อดีของถนนก่อนชี้ข้อจำกัด",
+      "kind": "statement",
+      "lines": [
+        "พื้นที่ถนนเพิ่มขึ้นอาจช่วยให้รถไหลคล่องช่วงแรก",
+        "แล้วจำนวนคนที่อยากขับรถเปลี่ยนตามหรือไม่?"
+      ],
+      "lineOffsetsSec": [
+        2,
+        17.04
+      ],
+      "endSec": 950,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-39",
+      "startSec": 950,
+      "eyebrow": "ฉบับปรับปรุง",
+      "headline": "มองผลระยะสั้นและผลที่ตามมา",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "ระยะแรก",
+          "detail": "การเดินทางด้วยรถสะดวกขึ้น"
+        },
+        {
+          "step": "2",
+          "title": "ผลต่อเนื่อง",
+          "detail": "คนอาจเลือกใช้รถมากขึ้น"
+        }
+      ],
+      "revealOffsetsSec": [
+        5.12,
+        18.02
+      ],
+      "endSec": 975,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-40",
+      "startSec": 975,
+      "eyebrow": "ฉบับปรับปรุง",
+      "headline": "เมื่อถนนใหม่ดึงความต้องการเพิ่ม",
+      "kind": "statement",
+      "lines": [
+        "รถเพิ่มขึ้น → พื้นที่ที่ว่างเริ่มเต็มอีกครั้ง",
+        "Induced demand → อุปสงค์เหนี่ยวนำ"
+      ],
+      "lineOffsetsSec": [
+        2,
+        17.12
+      ],
+      "endSec": 1001,
+      "durationSec": 26,
+      "lineCuePatterns": [
+        null,
+        "Induced"
+      ]
+    },
+    {
+      "id": "ep07-th-41",
+      "startSec": 1001,
+      "eyebrow": "ฉบับปรับปรุง",
+      "headline": "ย่อหน้าที่สอง · ฝั่งขนส่งสาธารณะ",
+      "kind": "statement",
+      "lines": [
+        "จุดยืนของผู้เขียนสนับสนุนขนส่งสาธารณะ",
+        "การบอกว่า “รถไฟดี” ยังขาดกลไก"
+      ],
+      "lineOffsetsSec": [
+        4.08,
+        12
+      ],
+      "endSec": 1025,
+      "durationSec": 24
+    },
+    {
+      "id": "ep07-th-42",
+      "startSec": 1025,
+      "eyebrow": "ฉบับปรับปรุง",
+      "headline": "ตัวอย่างเมืองต้องทำหน้าที่อะไร?",
+      "kind": "statement",
+      "lines": [
+        "สิงคโปร์และโตเกียวเป็นกรณีประกอบ",
+        "เชื่อมตัวอย่างกลับไปยังทางเลือกในการเดินทาง"
+      ],
+      "lineOffsetsSec": [
+        2.06,
+        14.04
+      ],
+      "endSec": 1050,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-43",
+      "startSec": 1050,
+      "eyebrow": "ฉบับปรับปรุง",
+      "headline": "ตรวจเหตุผลแบบโดมิโน",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "จุดเริ่ม",
+          "detail": "เข้าถึงระบบขนส่งได้สะดวก"
+        },
+        {
+          "step": "2",
+          "title": "ผลตามมา",
+          "detail": "ผู้เดินทางมีทางเลือกนอกจากรถส่วนตัว"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.08,
+        14
+      ],
+      "endSec": 1075,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-44",
+      "startSec": 1075,
+      "eyebrow": "ฉบับปรับปรุง",
+      "headline": "อะไรทำให้เหตุผลอ่านแล้วหนักแน่น?",
+      "kind": "statement",
+      "lines": [
+        "ความลึกของคำอธิบายสำคัญกว่าจำนวนคำเชื่อม",
+        "ตรวจว่าประโยคถัดไปตอบคำถาม “ทำไม” หรือไม่"
+      ],
+      "lineOffsetsSec": [
+        2.06,
+        15.08
+      ],
+      "endSec": 1100,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-45",
+      "startSec": 1100,
+      "eyebrow": "ข้อผิดพลาดที่ควรระวัง",
+      "headline": "สถิติที่ฟังดูน่าเชื่อถือ",
+      "kind": "statement",
+      "lines": [
+        "ชื่อสถาบัน ปี และเลขทศนิยมทำให้ดูแม่น",
+        "ถ้าไม่มีข้อมูลจริง อย่าอ้างว่าเป็นผลวิจัย"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        14.08
+      ],
+      "endSec": 1125,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-46",
+      "startSec": 1125,
+      "eyebrow": "ข้อผิดพลาดที่ควรระวัง",
+      "headline": "ต้องมีงานวิจัยทุกครั้งหรือไม่?",
+      "kind": "statement",
+      "lines": [
+        "แสดงเหตุผลผ่านตัวอย่างที่สมจริงได้",
+        "แยกกรณีสมมติออกจากข้อเท็จจริงที่อ้างอิง"
+      ],
+      "lineOffsetsSec": [
+        2,
+        14.08
+      ],
+      "endSec": 1150,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-47",
+      "startSec": 1150,
+      "eyebrow": "ข้อผิดพลาดที่ควรระวัง",
+      "headline": "สร้างตัวอย่างโดยไม่แต่งหลักฐาน",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "ใคร",
+          "detail": "ระบุกลุ่มที่เกี่ยวข้อง"
+        },
+        {
+          "step": "2",
+          "title": "สถานการณ์",
+          "detail": "มีข้อจำกัดอะไรเกิดขึ้น?"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.04,
+        14.1
+      ],
+      "endSec": 1175,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-48",
+      "startSec": 1175,
+      "eyebrow": "ข้อผิดพลาดที่ควรระวัง",
+      "headline": "ต่อเรื่องให้เห็นผลของการเปลี่ยนแปลง",
+      "kind": "statement",
+      "lines": [
+        "ระบุว่าพฤติกรรมหรือสภาพแวดล้อมเปลี่ยนอย่างไร",
+        "อธิบายว่าผลนี้สนับสนุนประเด็นใด"
+      ],
+      "lineOffsetsSec": [
+        2.02,
+        15.06
+      ],
+      "endSec": 1200,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-49",
+      "startSec": 1200,
+      "eyebrow": "ข้อผิดพลาดที่ควรระวัง",
+      "headline": "อย่าเหมารวมเกินสิ่งที่พิสูจน์ได้",
+      "kind": "statement",
+      "lines": [
+        "ลองตรวจคำว่า all, always และ never",
+        "มีข้อยกเว้นที่ทำให้ประโยคนี้ไม่จริงไหม?"
+      ],
+      "lineOffsetsSec": [
+        3,
+        16.16
+      ],
+      "endSec": 1225,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-50",
+      "startSec": 1225,
+      "eyebrow": "ข้อผิดพลาดที่ควรระวัง",
+      "headline": "Hedging · จำกัดขอบเขตคำกล่าว",
+      "kind": "statement",
+      "lines": [
+        "เลือก may หรือ can เมื่อผลขึ้นกับเงื่อนไข",
+        "ระบุกลุ่มคนและสถานการณ์ให้ชัดเจนด้วย"
+      ],
+      "lineOffsetsSec": [
+        2.22,
+        15.16
+      ],
+      "endSec": 1250,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-51",
+      "startSec": 1250,
+      "eyebrow": "Drill A · จับคำสั่ง",
+      "headline": "โจทย์กำลังถามเรื่องอะไร?",
+      "kind": "statement",
+      "lines": [
+        "อ่านคำกริยาหลักก่อนเสนอเหตุผล",
+        "คนหนุ่มสาวเปลี่ยนงานบ่อยขึ้น"
+      ],
+      "lineOffsetsSec": [
+        3.24,
+        18.06
+      ],
+      "endSec": 1275,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-52",
+      "startSec": 1275,
+      "eyebrow": "Drill A · จับคำสั่ง",
+      "headline": "Do the advantages outweigh the disadvantages?",
+      "kind": "statement",
+      "lines": [
+        "โจทย์ให้ชั่งน้ำหนักสองด้าน",
+        "ถ้าเขียนเฉพาะสาเหตุที่คนเปลี่ยนงานล่ะ?"
+      ],
+      "lineOffsetsSec": [
+        3.02,
+        13
+      ],
+      "endSec": 1298,
+      "durationSec": 23
+    },
+    {
+      "id": "ep07-th-53",
+      "startSec": 1298,
+      "eyebrow": "Drill A · จับคำสั่ง",
+      "headline": "ภาษาดีช่วยชดเชยได้ไหม?",
+      "kind": "statement",
+      "lines": [
+        "คำตอบยังไม่ตรงโจทย์",
+        "การอธิบายสาเหตุไม่ได้ชั่งน้ำหนักผลดีและผลเสีย"
+      ],
+      "lineOffsetsSec": [
+        9.08,
+        19.24
+      ],
+      "endSec": 1325,
+      "durationSec": 27,
+      "lineCuePatterns": [
+        "ไม่รอด",
+        null
+      ]
+    },
+    {
+      "id": "ep07-th-54",
+      "startSec": 1325,
+      "eyebrow": "Drill A · จับคำสั่ง",
+      "headline": "ตรวจคำสั่งก่อนตรวจไวยากรณ์",
+      "kind": "statement",
+      "lines": [
+        "ถามว่า “ทำไม” หรือ “ด้านไหนหนักกว่า”?",
+        "อ่านจุดยืนเทียบกับคำถามอีกครั้ง"
+      ],
+      "lineOffsetsSec": [
+        2,
+        13
+      ],
+      "endSec": 1344,
+      "durationSec": 19
+    },
+    {
+      "id": "ep07-th-55",
+      "startSec": 1344,
+      "eyebrow": "Drill B · สถิติสมมติ",
+      "headline": "ตัดตัวเลขปลอมแล้วพอหรือยัง?",
+      "kind": "statement",
+      "lines": [
+        "ตัวอย่างที่แต่งขึ้น “Oxford … 76% …”",
+        "ลองเปลี่ยนเป็น “คนส่วนใหญ่มีความสุขขึ้น”"
+      ],
+      "lineOffsetsSec": [
+        10.08,
+        18.06
+      ],
+      "endSec": 1367,
+      "durationSec": 23
+    },
+    {
+      "id": "ep07-th-56",
+      "startSec": 1367,
+      "eyebrow": "Drill B · สถิติสมมติ",
+      "headline": "ทำไมประโยคใหม่ยังกว้างเกินไป?",
+      "kind": "statement",
+      "lines": [
+        "คำว่า “คนส่วนใหญ่” ยังขาดขอบเขต",
+        "ลองเล่าเป็นสถานการณ์เฉพาะ"
+      ],
+      "lineOffsetsSec": [
+        5.79,
+        12
+      ],
+      "endSec": 1384,
+      "durationSec": 17,
+      "lineCuePatterns": [
+        "กว้าง",
+        null
+      ]
+    },
+    {
+      "id": "ep07-th-57",
+      "startSec": 1384,
+      "eyebrow": "Drill B · สถิติสมมติ",
+      "headline": "ระบุกลุ่มคนและเวลาที่ได้คืน",
+      "kind": "statement",
+      "lines": [
+        "พ่อแม่วัยทำงานในเมืองใหญ่",
+        "ไม่ต้องเดินทางสองชั่วโมง → มีเวลาให้ลูกมากขึ้น"
+      ],
+      "lineOffsetsSec": [
+        4.02,
+        11
+      ],
+      "endSec": 1402,
+      "durationSec": 18
+    },
+    {
+      "id": "ep07-th-58",
+      "startSec": 1402,
+      "eyebrow": "Drill C · โซเชียลมีเดีย",
+      "headline": "จะแก้ข้อสรุปที่เหมารวมอย่างไร?",
+      "kind": "statement",
+      "lines": [
+        "มองหาข้อความที่ใช้ได้กับทุกคนอย่างไม่มีเงื่อนไข",
+        "ลองเขียนว่าอาจส่งผลเสียต่อวัยรุ่นในบางครั้ง"
+      ],
+      "lineOffsetsSec": [
+        3,
+        19.18
+      ],
+      "endSec": 1425,
+      "durationSec": 23
+    },
+    {
+      "id": "ep07-th-59",
+      "startSec": 1425,
+      "eyebrow": "Drill C · โซเชียลมีเดีย",
+      "headline": "ประโยคที่ปลอดภัยอาจยังไม่ชัด",
+      "kind": "statement",
+      "lines": [
+        "ระบุเงื่อนไขการใช้งานแบบไหน?",
+        "เลือกกริยาที่ชัดขึ้นโดยไม่กล่าวเกินจริง"
+      ],
+      "lineOffsetsSec": [
+        4.04,
+        13.04
+      ],
+      "endSec": 1441,
+      "durationSec": 16
+    },
+    {
+      "id": "ep07-th-60",
+      "startSec": 1441,
+      "eyebrow": "Drill C · โซเชียลมีเดีย",
+      "headline": "จากคำกว้าง ๆ สู่ผลที่ตรวจสอบได้",
+      "kind": "statement",
+      "lines": [
+        "เงื่อนไขคือใช้มากเกินไปโดยขาดการกำกับ",
+        "Excessive, unregulated social media use",
+        "can undermine sleep quality and self-esteem."
+      ],
+      "lineOffsetsSec": [
+        4.46,
+        14.36,
+        19.18
+      ],
+      "endSec": 1468,
+      "durationSec": 27,
+      "lineCuePatterns": [
+        null,
+        "Excessive",
+        "Sleep"
+      ]
+    },
+    {
+      "id": "ep07-th-61",
+      "startSec": 1468,
+      "eyebrow": "ช่วงตรวจงาน",
+      "headline": "ห้านาทีสุดท้ายทำอะไรได้บ้าง?",
+      "kind": "statement",
+      "lines": [
+        "เริ่มจากงานตรวจที่มีผลต่อความหมายมากที่สุด",
+        "เทียบคำสั่งกับเนื้อหาทุกย่อหน้า"
+      ],
+      "lineOffsetsSec": [
+        4.4,
+        17
+      ],
+      "endSec": 1495,
+      "durationSec": 27
+    },
+    {
+      "id": "ep07-th-62",
+      "startSec": 1495,
+      "eyebrow": "ช่วงตรวจงาน",
+      "headline": "ตรวจจำนวนประเด็นและจุดยืน",
+      "kind": "statement",
+      "lines": [
+        "วงคำที่ระบุว่าต้องเสนอหลายข้อ",
+        "ถามว่าผู้อ่านรู้ไหมว่าเราให้น้ำหนักด้านใด"
+      ],
+      "lineOffsetsSec": [
+        3.12,
+        15.16
+      ],
+      "endSec": 1520,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-63",
+      "startSec": 1520,
+      "eyebrow": "ช่วงตรวจงาน",
+      "headline": "ตรวจความยาวบนหน้าจอ",
+      "kind": "statement",
+      "lines": [
+        "ดูจำนวนคำที่เขียนจริง",
+        "ถ้ายังขาดเนื้อหา ให้ขยายเหตุผลแทนการเติมคำลอย ๆ"
+      ],
+      "lineOffsetsSec": [
+        4,
+        17.04
+      ],
+      "endSec": 1545,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-64",
+      "startSec": 1545,
+      "eyebrow": "ช่วงตรวจงาน",
+      "headline": "ตรวจ grammar ที่มักหลุด",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "คำนามเอกพจน์",
+          "detail": "ตรวจ a / an / the"
+        },
+        {
+          "step": "2",
+          "title": "พหูพจน์",
+          "detail": "ตรวจรูปคำนามและกริยาที่ใช้คู่กัน"
+        }
+      ],
+      "revealOffsetsSec": [
+        4,
+        18.34
+      ],
+      "endSec": 1575,
+      "durationSec": 30
+    },
+    {
+      "id": "ep07-th-65",
+      "startSec": 1575,
+      "eyebrow": "ช่วงตรวจงาน",
+      "headline": "อย่าพึ่งคำเชื่อมซ้ำ ๆ อย่างเดียว",
+      "kind": "statement",
+      "lines": [
+        "ลองหา Moreover / Furthermore ที่ใช้ติดกัน",
+        "ใช้คำอ้างถึงความคิดก่อนหน้าเมื่อเหมาะสม"
+      ],
+      "lineOffsetsSec": [
+        3.14,
+        16
+      ],
+      "endSec": 1600,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-66",
+      "startSec": 1600,
+      "eyebrow": "ช่วงตรวจงาน",
+      "headline": "เชื่อมกลับไปหาประเด็นเดิม",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "This policy",
+          "detail": "อ้างถึงมาตรการที่เพิ่งกล่าว"
+        },
+        {
+          "step": "2",
+          "title": "Despite these gains",
+          "detail": "ยอมรับข้อดีก่อนเสนอข้อจำกัด"
+        }
+      ],
+      "revealOffsetsSec": [
+        3.38,
+        9.02
+      ],
+      "endSec": 1620,
+      "durationSec": 20
+    },
+    {
+      "id": "ep07-th-67",
+      "startSec": 1620,
+      "eyebrow": "ช่วงตรวจงาน",
+      "headline": "ตรวจว่าย่อหน้าสรุปตอบคำถามเดิม",
+      "kind": "statement",
+      "lines": [
+        "ย้ำจุดยืนโดยใช้ถ้อยคำใหม่",
+        "อย่าเปิดประเด็นใหม่ที่ไม่มีการอธิบาย"
+      ],
+      "lineOffsetsSec": [
+        3.1,
+        16.08
+      ],
+      "endSec": 1645,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-68",
+      "startSec": 1645,
+      "eyebrow": "ช่วงตรวจงาน",
+      "headline": "ทวนแผน 40 นาที",
+      "kind": "statement",
+      "lines": [
+        "วางโครง 5 นาที → เขียน 30 นาที",
+        "เก็บ 5 นาทีสุดท้ายไว้ตรวจ"
+      ],
+      "lineOffsetsSec": [
+        3.02,
+        16.04
+      ],
+      "endSec": 1670,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-69",
+      "startSec": 1670,
+      "eyebrow": "ช่วงตรวจงาน",
+      "headline": "ใช้ PEEL ตรวจทีละย่อหน้า",
+      "kind": "statement",
+      "lines": [
+        "Point → Explain → Example → Link",
+        "ดูว่าทุกขั้นช่วยตอบโจทย์เดียวกันหรือไม่"
+      ],
+      "lineOffsetsSec": [
+        5.02,
+        19.08
+      ],
+      "endSec": 1695,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-70",
+      "startSec": 1695,
+      "eyebrow": "ช่วงตรวจงาน",
+      "headline": "ทดสอบความต่อเนื่องของเหตุผล",
+      "kind": "statement",
+      "lines": [
+        "ลองอ่านทีละคู่ประโยค",
+        "ประโยคหลังเป็นผลจากประโยคแรกอย่างไร?"
+      ],
+      "lineOffsetsSec": [
+        3,
+        15
+      ],
+      "endSec": 1720,
+      "durationSec": 25
+    },
+    {
+      "id": "ep07-th-71",
+      "startSec": 1720,
+      "eyebrow": "ช่วงตรวจงาน",
+      "headline": "ใช้ทักษะนี้กับงานเขียนในมหาวิทยาลัย",
+      "kind": "statement",
+      "lines": [
+        "เลือกหลักฐานที่สัมพันธ์กับข้อเสนอ",
+        "อธิบายว่าหลักฐานนั้นมีความหมายอย่างไร"
+      ],
+      "lineOffsetsSec": [
+        5.1,
+        16.54
+      ],
+      "endSec": 1748,
+      "durationSec": 28
+    },
+    {
+      "id": "ep07-th-72",
+      "startSec": 1748,
+      "eyebrow": "ช่วงตรวจงาน",
+      "headline": "ลองกลับไปอ่านงานเขียนเก่า",
+      "kind": "statement",
+      "lines": [
+        "เลือกย่อหน้าที่เป็นเพียงรายการเหตุผล",
+        "ลองขยายหนึ่งเหตุผลให้เห็นกลไกที่ชัดขึ้น"
+      ],
+      "lineOffsetsSec": [
+        3.04,
+        16
+      ],
+      "endSec": 1776,
+      "durationSec": 28
+    },
+    {
+      "id": "ep07-th-73",
+      "startSec": 1776,
+      "eyebrow": "ช่วงตรวจงาน",
+      "headline": "ก่อนฝึกบทความชิ้นถัดไป",
+      "kind": "statement",
+      "lines": [
+        "อ่านคำสั่ง → วางจุดยืน → พัฒนาเหตุผล",
+        "ตรวจว่าเหตุผลทุกสายพากลับไปยังคำถาม"
+      ],
+      "lineOffsetsSec": [
+        3.06,
+        14.2
+      ],
+      "endSec": 1802.52,
+      "durationSec": 26.52
+    }
+  ]
+}
