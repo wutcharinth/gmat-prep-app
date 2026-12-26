@@ -1,0 +1,137 @@
+ielts-speaking-p3-pronunciation|10|Speaking · Part 3 & Pronunciation
+0|The shift in Part 3>What makes a question predictable?|2 Imagine a problem with a single answer|14 Apply a rule and check the result
+24|A conversation changes the rules|26 A formula feels reassuring|39 What happens when a question has several possible answers?
+48|Back in the interview room|50 First the examiner asks about your hobbies|62 What kind of answer comes naturally?
+72|Then the scale changes|74 From personal experience to public policy|85 How would you evaluate government spending?
+96|What can the harder question reveal?|98 A chance to reason aloud|111 How do you organise a view you haven’t rehearsed?
+120|Two skills to practise together|122 Explain a position clearly|136 Make the reasoning easy to hear
+144|Where does a speaker get stuck?|146 Think of a conversation in your first language|159 What changes when you explain the same idea in English?
+168|What does the listener notice?|170 How the argument develops|183 How the voice carries meaning
+192|Before the interview|194 Uncertainty about arrangements adds pressure|205 Check the options at your test centre
+216|Writing arrangements and Speaking|218 Confirm local availability before booking|232 Keep logistics separate from language practice
+240|Which numbers should guide practice?|242 Check the source of any conversion chart|255 A raw mark is only part of the picture
+264|Does one raw mark guarantee a band?|266 Consider a practice result of 34 correct|279 Conversions can vary across test versions
+288|Read the right table|290 Academic and General Training Reading differ|301 A Reading conversion cannot predict Speaking
+312|Speaking>Why does Part 3 feel different?|314 Think of an easy conversation with a friend|328 What changes when the subject becomes abstract?
+336|Start with familiar material|338 A question about your own life|351 Recall a detail you already know
+360|Why the memory comes quickly|362 You already have the experience|373 You can focus on putting it into words
+384|Change the scale of the answer|386 Look beyond one person to a group|401 Remote work → a cat on a keyboard?
+408|What vocabulary does the story invite?|410 Personal → funny, cute, annoying|424 Social → how work affects communities
+432|A bigger question changes the vocabulary|434 Name the group affected|446 Describe what changes for that group
+456|Do you need specialist knowledge?|458 Imagine a question about economic policy|471 Which parts can you explain from everyday experience?
+480|Separate facts from reasoning|482 What is being assessed in a language test?|499 A fact → the exact rate of GDP growth
+504|Show the connection|506 Compare a city with a rural area|518 How might one change affect the other?
+528|Give a reason a listener can follow|530 Claim:What do you think?|543 Support:Why might that happen?
+552|The structure of an argument|554 Check how the reasons support the claim|567 Could a listener follow each step?
+576|Pronunciation>Do you need a particular accent?|578 Think about the pressure to imitate a voice|591 How would that affect your ability to explain?
+600|What matters to the listener?|602 An accent can be part of your identity|611 Check how easily the words can be understood
+616|Imagine your voice as a car|618 Start with a reliable Toyota|627 Would a different badge make the ride smoother?
+636|Check the alignment|638 Keep the car and adjust how it runs|651 Which parts of speech affect understanding?
+660|Help the listener navigate|662 Say the words clearly|675 Use stress and intonation to guide attention
+684|Part 3>Reasoning against the clock|686 Choose an idea you can explain|698 What happens when the clock is running?
+708|When an answer starts to circle|710 Listen for a repeated idea|723 Does the next sentence add a reason?
+732|A four-step practice method|734 Build the reply in stages|746 Try 35–50 seconds in practice
+752|Why keep it concise?|754 Leave room for follow-up questions|768 The examiner may move the discussion on
+780|Step 1 · take a position|782 Give a direct answer with room for nuance|795 What makes the answer depend on context?
+800|Open with a qualification|802 “It really depends on …”|807 “Broadly speaking, I’d say …”|816 Follow the opening with your view
+824|Step 2 · explain the mechanism|826 Ask why the pattern occurs|839 What drives people to choose fast food?
+844|Look beyond taste|846 First thought:It tastes good|857 Deeper reason:Convenience under pressure
+864|Step 3 · show the pattern in society|866 Pick a group or a place|880 Does one person’s lunch tell us enough?
+888|Zoom out from one meal|890 Place:Tokyo or New York|898 Group:Young professionals
+912|Step 4 · bring in another angle|914 What could make your answer more balanced?|928 Think of a competing priority
+936|Consider the long-term effect|938 A funding decision has consequences|952 Public health may come first|957 Neglecting the arts risks cultural stagnation
+960|Show that you see both sides|962 Acknowledge the alternative|974 Use a contrast to explain your final position
+984|Question types>Prepare a way into the question|986 Recognise what the question asks you to do|999 Keep your attention on the argument
+1003|Reduce the load on your memory|1005 A familiar opening frees up attention|1012 Use it to find words for the specific topic
+1018|1 · How has shopping changed?|1020 Compare today with twenty years ago|1035 Listen for two periods of time
+1044|One change, two time frames|1046 Name the biggest shift|1058 Whereas people used to …, nowadays …
+1063|Shopping · what became easier?|1065 Main change → convenience|1071 Then → a Saturday at the mall|1077 Now → recommendations on a phone
+1080|2 · Compare views on job loyalty|1082 Connect the two sides with a contrast|1097 Avoid making a claim about every worker
+1104|Compare priorities instead of labelling people|1106 What might each group value?|1119 Use language that allows exceptions
+1126|Two possible priorities|1128 Stability:Long-term security|1137 Flexibility:New skills and remote work
+1143|3 · Why move to an expensive city?|1145 High living costs are a drawback|1159 Identify two reasons people might still move
+1166|Two forces can act together|1168 Work:Specialised careers|1177 Culture:Access to cultural facilities
+1187|4 · Predict a change in education|1189 What might happen to university professors?|1201 How certain can you be?
+1208|Make the degree of certainty audible|1210 “In the coming decade, I strongly suspect …”|1220 Contrast two possible outcomes
+1224|What role might AI leave for professors?|1226 Possibility:More individual mentoring|1238 Reason:Students need encouragement
+1246|5 · Evaluate a proposal|1248 Should multinational firms have to offer four-day weeks?|1259 Look at the effect of a legal requirement
+1264|Test the proposal from two angles|1266 First impression:An appealing initiative|1272 Reservation:A blanket rule could backfire
+1288|Is a useful frame a script?|1290 What stays the same across questions?|1303 Keep the sentence structure flexible
+1312|What belongs inside the frame?|1314 A reason that fits this question|1328 Words that make the connection clear
+1336|Worked discussion>Compare three replies|1338 Listen for a change in the scope of the answer|1351 Separate word choice from reasoning
+1360|Has remote work improved work–life balance?|1362 Think of a benefit and a cost|1374 Listen for whose experience we hear
+1380|First reply · a personal story|1382 Focus on the speaker’s routine|1390 My boss contacts me at night → I feel tired
+1403|How far does this example reach?|1405 One person:My experience|1417 Wider claim:What about employees in general?
+1424|Second reply · change the vocabulary|1426 Listen for the same story beneath the words|1443 My boss → management|1449 Tired → psychological exhaustion
+1454|What has actually changed?|1458 New wording:More formal|1471 Same scope:One person’s experience
+1480|Third reply · widen the lens|1482 Think about the workplace as a system|1504~culture The effect depends on the role and workplace culture
+1505|Follow the benefit|1507 Remove a two-hour commute|1516 Gain time for exercise, cooking or school pickup|1520 Less day-to-day burnout
+1523|Now test the boundary|1525 A manager expects a reply at 9 pm|1532 Home stops feeling like a place to rest|1542 Pair flexibility with clear limits
+1547|Trace the opening position|1549 A double-edged sword → benefits and costs|1561 The conditions matter → role and culture
+1564|Make a social trend concrete|1566 Group:Employees and managers|1578~school Detail:Picking up children from school
+1584|Listen for natural combinations|1586 What expressions would fit an office conversation?|1598 cut out a commute · blur the boundary|1606 day-to-day burnout
+1610|Why the ending works|1612 Vague:It depends on the company|1624 Specific:Flexibility needs boundaries
+1632|What to borrow from the example|1634 Explain the link between cause and effect|1645 Choose precise, familiar workplace language
+1656|Pronunciation>Can the listener hear the meaning?|1658 Move from the argument to its delivery|1671 Which sounds carry information?
+1680|Listen across languages|1682 A familiar sound pattern can transfer into English|1696 Focus on features that affect understanding
+1704|1 · Listen to the ends of words|1706 Where does the sound stop?|1720 Compare the ways syllables can end
+1728|A small sound can carry grammar|1730 Listen to the last consonant|1744 Can the listener hear the tense?
+1752|Is the ending audible?|1754 Time:Listen for a past-tense ending|1764 Number:one student → two students
+1776|Keep the ending light|1778 Make the final consonant audible|1791 Avoid adding an extra vowel
+1800|Listen for the last sound|1802 Which consonant closes each word?|1814 bag → /ɡ/|1821 cab → /b/
+1824|From one sound to a cluster|1826 prize → feel the final /z/|1838 facts → /k/ + /t/ + /s/
+1848|2 · Where do the lips and teeth meet?|1850 Compare the physical movements|1859 Try very and a word beginning with w
+1870|Feel the difference between V and W|1872 V:Upper teeth touch lower lip|1884 W:Round the lips without tooth contact
+1896|Two sounds written th|1898 Listen for vibration|1909 No voice → think, theory|1914 Voice → weather, breathe
+1917|Check the tongue tip|1919 Put the tip lightly between your teeth|1928 Let air pass without closing the gap
+1936|Compare light and right|1938 L:Tongue tip touches the ridge behind upper teeth|1954 R:Draw the tongue back without that contact
+1960|3 · Listen for stress|1962 Think about how syllables carry meaning|1977 How does the rhythm of English sound?
+1986|Which syllable stands out?|1988 Say one word slowly|2002 Give its stressed syllable more prominence
+2010|Let the other syllables shrink|2012 Unstressed vowels can become shorter|2025 Listen for the weak vowel /ə/
+2034|Imagine a highlighter|2036 Highlight every word → nothing stands out|2049 Leave space around the important detail
+2058|Try a contrast aloud|2060 First give every syllable equal weight|2078 de-VEL-op-ment|2084 en-VI-ron-ment
+2088|Where does the stress move?|2090 Compare economy and economic|2096 Noun → e-CON-o-my|2104 Adjective → e-co-NOM-ic
+2112|When syllables compress|2114 Listen for three beats in the example|2124 comfortable → COMF • tuh • buhl
+2132|Try vegetable|2134 Count the beats aloud|2139 VEJ • tuh • buhl
+2150|4 · Guide your listener|2152 Imagine listening to many interviews in a row|2167 What makes a flat delivery hard to follow?
+2178|Give the key words room|2180 Content words:Carry the main idea|2192 Function words:Often shorter and lighter
+2198|Try the transport comparison|2200 I think public transport is better than private cars.|2212 Which words would you emphasise?
+2215|Make the contrast audible|2217 PUBLIC transport is far more practical than PRIVATE cars.|2228 Group the words into units of meaning
+2238|Where would you pause?|2240 I think / public transport / is far more practical /|2245 than private cars.|2252 Keep far more practical together
+2258|What does a falling tone signal?|2260 Listen to the end of a complete thought|2276 A fall can signal that your turn is over
+2280|Is there more to come?|2282 Signal that the list continues|2292 fast ↗   affordable ↗   reliable ↘
+2304|Make a word carry attitude|2306 genuinely · dramatically · actually|2317 Say one with emphasis and listen to the difference
+2328|Discussion>What if the examiner challenges you?|2330 You have just made a case|2343 Now the examiner offers an opposing view
+2352|Does disagreement mean a mistake?|2354 Consider what the new question invites|2366 Can you respond without a prepared script?
+2376|Treat pushback as a follow-up|2378 Listen to the objection|2392 Pause briefly before responding
+2396|Recognise the point and respond|2398 “That’s a very fair point.”|2405 “Yet I’d still lean towards …”
+2418|Practice>Move from listening to speaking|2420 Take an active turn in the drills|2435 Try the correction yourself before the example
+2448|A · Final consonants|2450 Listen for endings that disappear|2464 Which words lose a tense or plural marker?
+2468|A sentence about rail networks|2470 Listen to the first attempt|2479 Now compare the second reading|2487 planners · believed · expanded · networks
+2490|Slow down the end of world’s|2492 Feel the last two consonants|2505 /d/ → /z/  ·  Keep the final buzz
+2509|What does the listener hear?|2511 Endings can mark tense and number|2524 Next, listen for the strongest syllable
+2530|B · Mark the strongest beat|2532 Say each word before checking the stress|2544 en-VI-ron-ment|2552 e-CON-o-my
+2553|Change the form, change the rhythm|2555 Try the adjective first|2560 e-co-NOM-ic|2568 comfortable → three beats in this example
+2570|Word five · infrastructure|2572 Listen to the first and third syllables|2581 Stress varies by speaker. Try both patterns.
+2586|C · Will physical bookshops disappear?|2588 Plan four steps as you listen|2600 Choose a position before hearing the example
+2603|1 · A qualified prediction|2605 Unlikely to vanish entirely|2611~commercial Their commercial role is changing
+2618|2 · What can’t an algorithm offer?|2620 Online → speed and selection|2626 In store → unexpected physical discoveries
+2634|3 · Look at city bookshops|2636 Retail shops become community spaces|2640~caf Cafés and author events bring readers together
+2649|4 · What might survive?|2651 Fewer traditional shops|2656 A distinctive experience beyond selling books|2664 Practice example only. No score is guaranteed.
+2670|Check the four moves|2672 View and reason → why the role is changing|2678 Example and forecast → how shops may adapt
+2686|Two-week routine>Turn the method into a habit|2688 Listening once is a starting point|2701 What will you practise each day?
+2712|Days 1–5 · shadowing|2714 Set aside 10 minutes for shadowing|2730 Pick a clear 60-second clip with a transcript
+2736|Read along with the speaker|2738 Speak at the same time as the recording|2752 Match the rhythm as well as the words
+2758|From imitation to your own voice|2760 Notice where the pitch rises and falls|2773 Days 6–10 → record two minutes of speech
+2784|Why listen to yourself?|2786 Your recorded voice can feel unfamiliar|2798 What can you hear when you stop composing an answer?
+2808|Listen as an observer|2810 Separate speaking from checking|2822 Replay your answer with one feature in mind
+2826|Three checks on playback|2828 Can you hear final -s and -ed?|2836 Can you distinguish V, W and TH?|2843 Do pauses fall between meaningful groups?
+2848|Days 11–14 · simulate the interview|2850 Practise the full sequence daily|2859 Try a 13-minute mock interview
+2865|Practise your delivery too|2867 Sit upright and choose a point to look at|2876 Keep a warm, unhurried tone
+2884|A question can take you beyond yourself|2886 Follow a change in direction|2899 Move from one person to a wider social pattern
+2904|Keep the structure within reach|2906 Position → mechanism → example → implication|2919 Final consonants → stress → intonation
+2928|What becomes easier with repetition?|2930 A familiar sequence takes less effort to recall|2943 Think beyond the exam room
+2952|Reason aloud under pressure|2954 Build a case on an unfamiliar topic|2965 Recognise an opposing view
+2976|Where else could you use these skills?|2978 Lead a discussion|2990 Respond to a challenge in a team meeting
+3000|After the interview|3002 A result captures one performance|3014 Keep practising the way you explain your ideas
+3016|Your next conversation|3019 Choose one idea you care about|3028 Make it easy for someone else to follow
