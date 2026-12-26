@@ -126,10 +126,16 @@ export function compileEpisodeStoryboard({
   headerLabel,
   transcriptPath,
   outPath,
+  audioEndSec,
   rawSlides
 }) {
   const transcript = loadAsrTranscriptFile(transcriptPath);
-  const totalDur = Number(transcript.durationSec.toFixed(3));
+  // The last recognised word may end just before the audio file does.
+  const end = audioEndSec ?? transcript.durationSec;
+  if (!Number.isFinite(end) || end < transcript.durationSec || end - transcript.durationSec > 2) {
+    throw Error('Check audio end against the final transcript timestamp');
+  }
+  const totalDur = Number(end.toFixed(3));
 
   // Ensure exact continuous coverage 0 .. totalDur
   const normalized = rawSlides.map((s, idx) => {

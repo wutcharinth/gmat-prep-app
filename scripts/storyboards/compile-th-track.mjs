@@ -8,7 +8,7 @@ import { loadAsrTranscriptFile, findCueTimestamp } from '../lib/asr-adapter.mjs'
 const [file, transcriptPath] = process.argv.slice(2);
 const lang = file.endsWith('.en.txt') ? 'en' : 'th';
 const [header, ...rows] = fs.readFileSync(file, 'utf8').trim().split(/\r?\n/);
-const [episodeId, num, title] = header.split('|');
+const [episodeId, num, title, audioEnd] = header.split('|');
 const asr = loadAsrTranscriptFile(transcriptPath);
 const words = asr.segments.flatMap(s => s.words);
 if (!words.length) throw Error('Word timestamps required for ' + episodeId);
@@ -65,6 +65,7 @@ const rawSlides = rows.map((line, i) => {
 });
 
 compileEpisodeStoryboard({
+  audioEndSec: audioEnd ? Number(audioEnd) : undefined,
   episodeId, epNumber: Number(num), title, lang,
   headerLabel: 'EP ' + num + ' · ' + title + ' (' + lang.toUpperCase() + ')', targetBadge: 'IELTS',
   transcriptPath, outPath: 'shared/storyboards/' + episodeId + '-' + lang + '.full.json', rawSlides
