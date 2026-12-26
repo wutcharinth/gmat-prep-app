@@ -1,11 +1,12 @@
 // Usage: node scripts/storyboards/compile-th-track.mjs scripts/storyboards/ep02.th.txt <local-ASR.json>
-// Absolute seconds are curated from the Thai conversation. A ~pattern additionally
+// Absolute seconds are curated from each language’s own conversation. A ~pattern additionally
 // guards a reveal against an ASR word. Never infer a timing from another language.
 import fs from 'node:fs';
 import { compileEpisodeStoryboard } from './storyboard-compiler-lib.mjs';
 import { loadAsrTranscriptFile, findCueTimestamp } from '../lib/asr-adapter.mjs';
 
 const [file, transcriptPath] = process.argv.slice(2);
+const lang = file.endsWith('.en.txt') ? 'en' : 'th';
 const [header, ...rows] = fs.readFileSync(file, 'utf8').trim().split(/\r?\n/);
 const [episodeId, num, title] = header.split('|');
 const asr = loadAsrTranscriptFile(transcriptPath);
@@ -19,7 +20,7 @@ function content(values, offsets, chart) {
       if (!label || !left || !right) throw Error('Incomplete comparison ' + v);
       return { label, left, right };
     });
-    const fields = { kind: 'comparison', leftTitle: 'หลักฐาน', rightTitle: 'สิ่งที่สรุปได้', rows, revealOffsetsSec: offsets };
+    const fields = { kind: 'comparison', leftTitle: lang === 'en' ? 'Evidence' : 'หลักฐาน', rightTitle: lang === 'en' ? 'Implication' : 'สิ่งที่สรุปได้', rows, revealOffsetsSec: offsets };
     if (chart) {
       [fields.leftTitle, fields.rightTitle] = chart.split('/');
       const data = rows.flatMap(r => [Number(r.left), Number(r.right)]);
@@ -44,7 +45,7 @@ const rawSlides = rows.map((line, i) => {
   const [h, chart] = heading.split('@@');
   const [label, topic] = h.split('>');
   if (topic) section = label;
-  const base = { id: 'ep' + num + '-th-' + (i + 1), startSec, eyebrow: section, headline: topic || h };
+  const base = { id: 'ep' + num + '-' + lang + '-' + (i + 1), startSec, eyebrow: section, headline: topic || h };
   const offsets = [], values = [], patterns = [];
   for (const item of items) {
     const [cue, ...text] = item.split(' ');
@@ -64,7 +65,7 @@ const rawSlides = rows.map((line, i) => {
 });
 
 compileEpisodeStoryboard({
-  episodeId, epNumber: Number(num), title, lang: 'th',
-  headerLabel: 'EP ' + num + ' · ' + title + ' (TH)', targetBadge: 'IELTS',
-  transcriptPath, outPath: 'shared/storyboards/' + episodeId + '-th.full.json', rawSlides
+  episodeId, epNumber: Number(num), title, lang,
+  headerLabel: 'EP ' + num + ' · ' + title + ' (' + lang.toUpperCase() + ')', targetBadge: 'IELTS',
+  transcriptPath, outPath: 'shared/storyboards/' + episodeId + '-' + lang + '.full.json', rawSlides
 });

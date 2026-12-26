@@ -1,0 +1,125 @@
+ielts-writing-lexis-grammar|08|Writing & Speaking · Language
+0|Vocabulary>Six months of flashcards|2 Memorise the hardest words you can find|11 myriad · ubiquitous · plethora|19 Will they fit your essay?
+25|Why would a rare word cost you?|27 Picture the examiner reading your sentence|39 What does the word actually add?
+48|The flashcard assumption|50 Input:Thousands of definitions|62 Test:One idea in context
+73|What makes language effective?|75 Look beyond the vocabulary list|89 Check advice against real usage
+96|A question of fit|98 Picture an expensive outfit|114 Now imagine wearing it at the beach
+120|A perfectly good suit in the wrong place|122 Outfit:Formal evening wear|127 Setting:A beach party
+144|Can the reader hear the machinery?|146 Forced:A word inserted to impress|158 Fluent:A phrase that fits the thought
+168|Two criteria in each productive skill|170 Words:Lexical Resource|181 Sentences:Grammatical Range and Accuracy
+192|How do you carry an idea?|194 Meaning:What you want to say|204 Language:How the reader receives it
+216|The temptation to show range|218 More vocabulary on the page?|230 Longer sentences in every paragraph?
+240|When a word sounds out of place|242 Check whether it sounds dated|254 Check the words that surround it
+264|What does skilful use sound like?|266 Less common words still need natural partners|278 Would a fluent writer choose this phrase here?
+288|Grammar has the same trap|290 Start with a clear sentence|301 Keep adding clauses until the main verb gets lost
+312|Can you still find the main clause?|314 Check where the subject meets the verb|326 Count complete, accurate sentences
+336|Complexity has a cost|338 Ambition:Several clauses|349 Risk:Several places to lose control
+360|Make accuracy repeatable|362 Use a structure you can control|373 How does the test environment affect that control?
+384|Test day · check local options|386 Thailand is the example here|399 Confirm availability with your test centre
+408|Which medium suits your thinking?|410 Screen:Navigate questions|421 Paper:Write by hand where offered
+432|Speed changes the editing process|434 Typing lets you move quickly|446 How much checking happens before the next line?
+456|Give each sentence a second look|458 Keyboard:Pause before moving on|470 Handwriting:Use the natural pause to check
+480|Scoring>How exact is a conversion chart?|482 Practice test:Count correct answers|494 Conversion:What does that count mean?
+504|An estimate has limits|506 A chart gives an approximate conversion|516 Different test versions can vary in difficulty
+528|Why a threshold can shift|530 Compare versions of the same test|542 Keep the performance standard comparable
+552|Which Reading test did you take?|554 Academic/@Academic texts/@Use Academic guidance|565 General/@Everyday and work texts/@Use General guidance
+576|Compare like with like|578 General Training often requires more correct answers|591 Check the test type before using a chart
+600|Collocations>What belongs together?|602 An impressive word on its own is only a start|615 Which verb would you put beside the noun?
+624|Learn the partnership|626 Word:One dictionary entry|637 Chunk:Words used together
+648|Three ways to express one idea|650 First, listen for the basic meaning|662 Then compare forced and natural wording
+672|A problem · how serious is it?|674 What verb fits a challenge?|683 Basic → make a big problem|689 Forced → fabricate a colossal catastrophe
+696|Why does fabricate sound wrong?|698 Fabricate often suggests inventing evidence|707 What would fit a housing issue?|714~pose pose a serious challenge
+720|Crime · choose the verb|722 Basic → do a crime|730 Forced → execute an unlawful transgression|740~commit Natural → commit an offence
+744|Traffic · can a delay have muscles?|746 Basic → strong traffic jam|756 Forced → muscular vehicular gridlock
+768|Listen for associations|770 What feelings does the word carry?|779 Which adjective fits a traffic report?|786~heavy heavy congestion · chronic gridlock
+791|What does chronic add?|793 Health:A persistent condition|800 Roads:A recurring transport problem
+808|Inequality · what happens to a gap?|810 Draft → solve the gap between rich and poor|819~narrow narrow the income gap|825 bridge socioeconomic disparities
+832|Schools · follow the budget|834 Draft → give money for schools|843 Does a government bestow a budget?|852~allocate allocate funding to public education
+858|Employment · choose a neutral description|860 What happens when many jobs disappear?|869 Does forfeit suggest a choice?|882~displacement widespread job displacement
+888|A pattern across the examples|890 Traffic/@chronic/@gridlock|898 Policy/@allocate/@funding|904 Jobs/@job/@displacement
+912|Topic bank · the economy|914 Build phrases around policy actions|931 automate routine tasks|939 upskill the workforce
+942|Why use upskill?|944 Action:Train people in new skills|956 Target:The workforce
+962|Environment · match the scale|964 carbon footprint · renewable energy|978 mitigate climate risks
+985|What does mitigate promise?|987 Reduce the severity of a risk|997 Does that mean removing it completely?
+1006|Technology · name the mechanism|1008 misinformation campaigns|1018 algorithmic bias|1029 blur the boundary between work and home
+1035|Education and health|1037 critical thinking skills|1045 preventive health care|1052 alleviate pressure on hospitals
+1056|Build a vocabulary you can retrieve|1058 Pressure:What can policy alleviate?|1069 Risk:What can policy mitigate?
+1080|Hedging>How far does your claim reach?|1082 Find the limits of a generalisation|1096 Watch for all and always
+1104|Can one exception defeat the claim?|1106 Claim → technology always improves education|1118 Where might the pattern differ?
+1128|Qualify the size of the group|1130 Frequency → tend to|1136 Scope → a sizable proportion of|1149 Many teenagers tend to experience disrupted sleep.
+1153|How certain is the cause?|1155 Look for a claim you can defend|1167 can contribute to · is likely to|1175 may inadvertently undermine
+1178|When the outcome is unintended|1180 A policy can have side effects|1194 Consider electric vehicles and air quality
+1200|Balance competing effects|1202 Benefit:Cleaner city air|1206 Cost:Logistical trade-offs
+1224|Grammar>Build a small toolkit|1226 Choose a structure by the job it does|1239 Practise until you can control it under pressure
+1248|1 · Concede a point|1250 Although · though · while|1264 While expanding highways can ease bottlenecks,|1269 it rarely solves chronic inner-city congestion.
+1273|Why put while first?|1275 Opening:Acknowledge a benefit|1285 Main clause:Limit its significance
+1296|The double bridge|1298 Watch for a connector in each half|1311 Does English need both signals?
+1320|Use one signal for one contrast|1322 Although X, Y.|1331 X, but Y.
+1336|2 · Add a result with which|1338 What changes when the commute disappears?|1345 Remote work eliminates lengthy daily commutes,|1350 which frees up time for family and exercise.
+1353|What does which refer to?|1355 Event:The commute disappears|1365 Result:Time becomes available
+1375|3 · Compress a supporting idea|1377 How do writers fit more into one sentence?|1386 Look for a participle clause
+1394|Two positions for a participle|1396 Faced with rising housing costs, …|1402 … graduates delay homeownership.|1409 Rail moves commuters, sharply reducing emissions.
+1412|What did the shorter clause replace?|1414 Full clause:This reduces emissions.|1423 Participle:… reducing emissions.
+1429|4 · Test a hypothetical policy|1431 If municipal governments subsidised off-peak fares,|1443 more drivers would consider leaving their cars.
+1450|Signal an imagined outcome|1452 Condition:If they subsidised …|1458 Consequence:… drivers would consider …
+1468|5 · Make an action the subject|1470 Nominalisation turns an action into a noun|1486 When governments invest in early education …
+1490|Move the focus to investment|1492 Action:Governments invest|1499 Topic:Sustained investment in education
+1512|What belongs at the front?|1514 People:Who does it?|1525 Concept:What produces the result?
+1536|6 · Describe a process|1538 Follow what happens to the product|1550 Is the person doing the work important?
+1559|Keep the coffee beans in focus|1561 The beans receive the action|1570 The beans have been sorted.
+1579|Writing lab>Read like an editor|1581 Track the meaning of the education paragraph|1595 Where does the reader have to stop?
+1605|First draft · listen for friction|1608 Draft → technology develop very fast|1617 Draft → Although online course … but …|1629 Draft → more wider
+1632|How much work is the reader doing?|1634 First pass:Decode the grammar|1646 Second pass:Recover the idea
+1656|Repair the opening sentence|1658 Subject:Technology|1664 Verbs:develops · brings
+1679|Online learning · one contrast|1681 Although … but → remove but|1691 online courses · many distractions
+1702|What can you count?|1704 Equipment/@Mass noun/@some equipment|1715 Laptop/@Count noun/@two laptops
+1727|Check the final sentence|1729 therefore is an adverb|1738 Check the boundary before it|1745 more wider → wider
+1751|Revision · follow the argument|1753 Listen for the change in rhythm|1767 Advances in technology have expanded access.|1775 Flexibility can come with distractions.
+1777|Who still faces a barrier?|1779 Low-income households may lack reliable devices|1788 Unequal access risks widening the achievement gap.
+1800|Why is the revision easier to read?|1802 Check the verbs and their partners|1811 expand access · maintain concentration
+1824|Put the contrast up front|1826 While:Signal the concession|1836 Main point:Students struggle to concentrate
+1848|More meaning per sentence|1850 Keep the argument intact|1862 Remove work the reader should not have to do
+1872|An editing checklist for Thai speakers|1874 Which errors keep coming back?|1885 Compare how the two languages express meaning
+1896|Where does the grammar live?|1898 English:Look for word endings|1909 Thai:Look for context and markers
+1920|Why direct transfer can mislead|1922 One subject changes to several|1934 Does the English verb need to change too?
+1944|1 · Check each singular count noun|1946 Read the noun with its surroundings|1959 Is the reader meant to know which one?
+1968|A new metro line|1970 Draft → build new metro line in city centre|1983 The government should build a new metro line|1985 in the city centre.
+1992|Give the noun a determiner|1994 First mention:a new line|2004 Known location:the city centre
+2016|2 · Does the noun take a plural?|2018 Look for a stray final s|2028 Draft → informations
+2040|Keep a short watchlist|2042 information · advice · research|2049 equipment → a piece of equipment
+2064|3 · Find the real subject|2066 The rapid growth of digital platforms …|2075 Should the verb agree with platforms?|2084 Look before the phrase beginning with of
+2087|Which word controls has?|2089 The rapid growth … has changed how people shop.|2099 growth is the singular head noun
+2112|4 · Remove duplicated links|2114 Contrast/@Although X, Y./@X, but Y.|2126 Reason/@Because X, Y./@X, so Y.
+2136|5 · Is one comma enough?|2138 Find the first complete sentence|2149 Does another complete sentence follow?
+2160|Check transition words|2162 moreover · therefore|2174 These adverbs cannot join two sentences alone
+2184|Two ways to mark the boundary|2186 Semicolon/@X; therefore, Y./@One sentence|2191 Full stop/@X. Therefore, Y./@Two sentences
+2200|6 · Match the word to its job|2202 Draft → very benefit|2212 Draft → grow rapid|2225 beneficial · grow rapidly
+2230|Proofread by position|2234 After very:Check for an adjective|2246 Describing a verb:Check the adverb
+2256|Live drills>Listen before you edit|2258 Hear the whole sentence first|2270 Look for three separate repairs
+2280|A · Find three errors|2282 Although public transport is affordable,|2286 but many commuter prefer driving private car.|2299 Drop but after the opening although clause
+2304|Check the two count nouns|2306~commuters many commuters|2315~cars private cars|2326 Many commuters prefer driving private cars.
+2329|B · Upgrade the phrasing|2331 Keep the meaning of the proposed law|2347 The new law will make pollution become smaller|2350 and save health of people.
+2353|Which verbs fit the two goals?|2355 What do we do to pollution?|2364 curb pollution|2372~safeguard safeguard public health
+2376|Read the revised policy statement|2378 The new regulation will …|2385 curb air pollution and safeguard public health.
+2392|C · Repair the punctuation|2394 Tuition fees have risen sharply,|2398 therefore fewer low-income students apply to university.|2406 Can therefore join two complete clauses?
+2410|Keep the adverb or switch connectors?|2412 Adverb/@… sharply; therefore,/@fewer students …|2421 Conjunction/@… sharply, so/@fewer students …
+2430|Editing under pressure|2432 Which repair could you make quickly?|2444 Set aside a final check
+2454|A routine for the final five minutes|2456 Decide what to inspect before time gets tight|2467 Resist the urge to start rewriting
+2476|Why late rewrites are risky|2478 Anxiety:Change the argument|2491 Risk:Leave a sentence unfinished
+2500|Change the task from writing to checking|2502 Leave the ideas in place|2515 Look for one type of error at a time
+2524|Pass 1 · Scan nouns|2526 Find each singular count noun|2538 Does it have the determiner it needs?
+2544|Look for illegal plurals|2546 Check the endings of uncountable nouns|2557 information · research · advice
+2564|Pass 2 · Scan verbs|2566 Start with each verb|2577 Trace back past the modifying phrase to the subject
+2588|Pass 3 · Scan connectors|2590 Find although, because and moreover|2601 Inspect the punctuation on each side
+2612|Pass 4 · Scan repeated words|2614 Which words keep returning?|2621 important · people · problem|2630 Replace only where a more precise word fits
+2638|Can four passes fit the time?|2640 Picture the last minutes of the test|2653 Compare a general reread with a targeted search
+2664|Why you miss your own mistakes|2666 Intention:What you meant to write|2679 Evidence:What actually appears on the page
+2688|Narrow your attention|2690 Read once for a single feature|2702 Try tracing only the verbs
+2712|Practise before test day|2714 Take a finished essay|2725 Run the checks against a clock
+2736|Make each pass automatic|2738 Repeat the same sequence|2749 Which check catches the most errors for you?
+2760|Takeaway · precision|2762 Natural pairings:Choose words in context|2772 Grammar:Control the structure you choose
+2784|Takeaway · range|2786 Concession:While X, Y.|2795 Nominalisation:invest → investment
+2805|Takeaway · repair|2807 Nouns and verbs → check endings|2815 Connectors → check sentence boundaries|2824 Word forms → check the job each word does
+2832|What if you studied the spaces between words?|2834 Shift your attention from what you produce|2847 Listen for how other writers connect ideas
+2856|Notice the invisible structure|2858 Which words travel together?|2870 Where does one clause give way to another?
+2880|Listen for the pattern|2882 Notice the phrase in context|2894 Try it with an idea of your own

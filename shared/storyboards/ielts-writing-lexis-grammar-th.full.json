@@ -1,0 +1,1310 @@
+{
+  "schemaVersion": 2,
+  "episodeId": "ielts-writing-lexis-grammar",
+  "epNumber": 8,
+  "lang": "th",
+  "title": "Writing & Speaking · Language",
+  "targetBadge": "IELTS",
+  "headerLabel": "EP 08 · Writing & Speaking · Language (TH)",
+  "audioPolicy": "original_notebooklm_only_zero_music_zero_synthetic_tts",
+  "clipStartSec": 0,
+  "clipEndSec": 1604.68,
+  "slides": [
+    {
+      "id": "ep08-th-1",
+      "startSec": 0,
+      "eyebrow": "Writing & Speaking · Language",
+      "headline": "ชุดทักซิโด้เหมาะกับทุกที่ไหม?",
+      "kind": "statement",
+      "lines": [
+        "ลองนึกถึงสูทเต็มยศกับรองเท้าหนังขัดเงา",
+        "แล้วเปลี่ยนฉากเป็นชายหาดกลางแดด"
+      ],
+      "lineOffsetsSec": [
+        3.02,
+        11.1
+      ],
+      "endSec": 25,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-th-2",
+      "startSec": 25,
+      "eyebrow": "Writing & Speaking · Language",
+      "headline": "คำศัพท์ก็ต้องแต่งตัวให้ถูกงาน",
+      "kind": "statement",
+      "lines": [
+        "สิ่งที่ดูดีในบริบทหนึ่งอาจแปลกในอีกบริบท",
+        "ลองฟังประโยคจากมุมของคนอ่าน"
+      ],
+      "lineOffsetsSec": [
+        2.06,
+        15.18
+      ],
+      "endSec": 50,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-th-3",
+      "startSec": 50,
+      "eyebrow": "Writing & Speaking · Language",
+      "headline": "สองเกณฑ์ด้านภาษาที่ต้องแยกกัน",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Lexical Resource",
+          "detail": "เลือกและใช้คำได้เหมาะสมแค่ไหน"
+        },
+        {
+          "step": "2",
+          "title": "Grammatical Range and Accuracy",
+          "detail": "โครงสร้างหลากหลายและถูกต้องไหม"
+        }
+      ],
+      "revealOffsetsSec": [
+        4.08,
+        17.02
+      ],
+      "endSec": 75,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-th-4",
+      "startSec": 75,
+      "eyebrow": "Writing & Speaking · Language",
+      "headline": "ทำไมรู้ศัพท์มากแล้วคะแนนยังไม่ขยับ?",
+      "kind": "statement",
+      "lines": [
+        "ตรวจว่าเราใช้คำเหล่านั้นได้ตรงความหมายไหม",
+        "สังเกตว่าคำที่อยู่รอบข้างเข้ากันหรือไม่"
+      ],
+      "lineOffsetsSec": [
+        2.06,
+        15
+      ],
+      "endSec": 100,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-th-5",
+      "startSec": 100,
+      "eyebrow": "ก่อนเริ่มฝึก",
+      "headline": "แยกรูปแบบการสอบจากทักษะที่วัด",
+      "kind": "statement",
+      "lines": [
+        "ตรวจทางเลือกการสอบกับศูนย์ในพื้นที่",
+        "ฝึกเขียนและตรวจแก้ด้วยวิธีที่จะใช้สอบ"
+      ],
+      "lineOffsetsSec": [
+        2.32,
+        16.22
+      ],
+      "endSec": 125,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-th-6",
+      "startSec": 125,
+      "eyebrow": "ก่อนเริ่มฝึก",
+      "headline": "ใช้ผลซ้อมเป็นแนวทาง",
+      "kind": "statement",
+      "lines": [
+        "อย่าใช้ตารางคะแนนดิบของทักษะอื่นมาตัดสินงานเขียน",
+        "ตรวจงานโดยแยกความแม่นยำของคำกับไวยากรณ์"
+      ],
+      "lineOffsetsSec": [
+        2,
+        12.04
+      ],
+      "endSec": 150,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-th-7",
+      "startSec": 150,
+      "eyebrow": "ก่อนเริ่มฝึก",
+      "headline": "เปลี่ยนวิธีคิดเรื่องศัพท์ยาก",
+      "kind": "statement",
+      "lines": [
+        "คำนี้บอกสิ่งที่เราตั้งใจจริงไหม?",
+        "ลองตัดคำที่เลือกมาเพียงเพื่อให้ประโยคดูหรู"
+      ],
+      "lineOffsetsSec": [
+        2.02,
+        16.12
+      ],
+      "endSec": 175,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-th-8",
+      "startSec": 175,
+      "eyebrow": "ก่อนเริ่มฝึก",
+      "headline": "คำที่ท่องมาวางตรงไหนได้บ้าง?",
+      "kind": "statement",
+      "lines": [
+        "ubiquitous → พบได้แทบทุกที่",
+        "a plethora of → จำนวนมากมาย"
+      ],
+      "lineOffsetsSec": [
+        4.16,
+        15.08
+      ],
+      "endSec": 200,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-th-9",
+      "startSec": 200,
+      "eyebrow": "ก่อนเริ่มฝึก",
+      "headline": "ตรวจความหมายในประโยคเต็ม",
+      "kind": "statement",
+      "lines": [
+        "อ่านคำก่อนหน้าและหลังคำที่เลือก",
+        "ถ้าคำแทนทำให้ความหมายเปลี่ยน ให้กลับไปใช้คำเดิม"
+      ],
+      "lineOffsetsSec": [
+        3,
+        15.44
+      ],
+      "endSec": 225,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-th-10",
+      "startSec": 225,
+      "eyebrow": "ก่อนเริ่มฝึก",
+      "headline": "ภาษาที่เป็นธรรมชาติเริ่มจากคำที่ใช้คล่อง",
+      "kind": "statement",
+      "lines": [
+        "เลือกคำพื้นฐานที่สื่อสารได้ชัด",
+        "เก็บคำเฉพาะไว้ตรงที่ต้องการความแม่นยำ"
+      ],
+      "lineOffsetsSec": [
+        3.22,
+        16.04
+      ],
+      "endSec": 250,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-th-11",
+      "startSec": 250,
+      "eyebrow": "ก่อนเริ่มฝึก",
+      "headline": "แล้วจะแสดงคลังศัพท์ได้อย่างไร?",
+      "kind": "statement",
+      "lines": [
+        "ลองประเมินเป็นวลีแทนการนับคำยาก",
+        "สังเกตว่ากริยากับคำนามมาคู่กันอย่างไร"
+      ],
+      "lineOffsetsSec": [
+        2.06,
+        12.1
+      ],
+      "endSec": 275,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-th-12",
+      "startSec": 275,
+      "eyebrow": "Collocations",
+      "headline": "คำที่เจ้าของภาษามักใช้ร่วมกัน",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "เลือกคำนาม",
+          "detail": "สิ่งที่เรากำลังพูดถึง"
+        },
+        {
+          "step": "2",
+          "title": "เลือกกริยา",
+          "detail": "การกระทำที่เข้ากับคำนามนั้น"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.04,
+        15
+      ],
+      "endSec": 300,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-th-13",
+      "startSec": 300,
+      "eyebrow": "Collocations",
+      "headline": "จะเขียนว่า “ก่อปัญหาใหญ่” อย่างไร?",
+      "kind": "statement",
+      "lines": [
+        "จุดเริ่มต้นคือ make a big problem",
+        "ถ้าเปิดพจนานุกรมแล้วแทนทีละคำจะเกิดอะไรขึ้น?"
+      ],
+      "lineOffsetsSec": [
+        3,
+        16.06
+      ],
+      "endSec": 325,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-th-14",
+      "startSec": 325,
+      "eyebrow": "Collocations",
+      "headline": "เมื่อคำที่ฟังดูใหญ่เปลี่ยนความหมาย",
+      "kind": "statement",
+      "lines": [
+        "ลองแทน make ด้วย fabricate",
+        "fabricate a colossal catastrophe ฟังเป็นธรรมชาติไหม?"
+      ],
+      "lineOffsetsSec": [
+        2.06,
+        9.24
+      ],
+      "endSec": 345,
+      "durationSec": 20
+    },
+    {
+      "id": "ep08-th-15",
+      "startSec": 345,
+      "eyebrow": "Collocations",
+      "headline": "ปัญหาอยู่ที่กริยา",
+      "kind": "statement",
+      "lines": [
+        "fabricate ในบริบทนี้สื่อถึงการกุเรื่อง",
+        "ไม่ตรงกับการก่อให้เกิดปัญหาจริง"
+      ],
+      "lineOffsetsSec": [
+        2,
+        14.2
+      ],
+      "endSec": 365,
+      "durationSec": 20
+    },
+    {
+      "id": "ep08-th-16",
+      "startSec": 365,
+      "eyebrow": "Collocations",
+      "headline": "เลือกวลีตามสิ่งที่ต้องการสื่อ",
+      "kind": "statement",
+      "lines": [
+        "pose a serious challenge → เป็นความท้าทายสำคัญ",
+        "exacerbate the issue → ทำให้ปัญหาหนักขึ้น"
+      ],
+      "lineOffsetsSec": [
+        9.14,
+        14.04
+      ],
+      "endSec": 385,
+      "durationSec": 20,
+      "lineCuePatterns": [
+        "Serious",
+        "Issue"
+      ]
+    },
+    {
+      "id": "ep08-th-17",
+      "startSec": 385,
+      "eyebrow": "Collocations",
+      "headline": "ลองเปลี่ยนคำนามเป็น crime",
+      "kind": "statement",
+      "lines": [
+        "do a crime ฟังเป็นธรรมชาติไหม?",
+        "อย่าแก้ด้วยการเพิ่มคำที่ซับซ้อนโดยไม่จำเป็น"
+      ],
+      "lineOffsetsSec": [
+        2.06,
+        10
+      ],
+      "endSec": 400,
+      "durationSec": 15
+    },
+    {
+      "id": "ep08-th-18",
+      "startSec": 400,
+      "eyebrow": "Collocations",
+      "headline": "จำกริยาและคำนามเป็นคู่",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "commit a crime",
+          "detail": "ก่ออาชญากรรม"
+        },
+        {
+          "step": "2",
+          "title": "commit an offence",
+          "detail": "กระทำความผิด"
+        }
+      ],
+      "revealOffsetsSec": [
+        5.34,
+        16.06
+      ],
+      "endSec": 425,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-th-19",
+      "startSec": 425,
+      "eyebrow": "Collocations",
+      "headline": "ช่องว่างระหว่างคนรวยกับคนจน",
+      "kind": "statement",
+      "lines": [
+        "solve the gap → ตรวจว่ากริยาเข้ากับ gap ไหม",
+        "bridge the gap → ลดช่องว่างระหว่างกลุ่ม"
+      ],
+      "lineOffsetsSec": [
+        2.04,
+        16.18
+      ],
+      "endSec": 450,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-th-20",
+      "startSec": 450,
+      "eyebrow": "Collocations",
+      "headline": "หลักเลือกวลีก่อนส่งงาน",
+      "kind": "statement",
+      "lines": [
+        "ลองอ่านทั้งวลีโดยไม่แปลทีละคำ",
+        "ตรวจว่าน้ำหนักคำตรงกับสิ่งที่อยากสื่อ"
+      ],
+      "lineOffsetsSec": [
+        2.04,
+        13.24
+      ],
+      "endSec": 475,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-th-21",
+      "startSec": 475,
+      "eyebrow": "ข้อโต้แย้ง",
+      "headline": "เขียนกว้างเกินหลักฐานหรือไม่?",
+      "kind": "statement",
+      "lines": [
+        "วงคำที่เหมารวมคนทุกกลุ่ม",
+        "ลองหาข้อยกเว้นที่ทำให้ประโยคไม่จริง"
+      ],
+      "lineOffsetsSec": [
+        2,
+        14.04
+      ],
+      "endSec": 500,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-th-22",
+      "startSec": 500,
+      "eyebrow": "ข้อโต้แย้ง",
+      "headline": "จำกัดขอบเขตให้เหมาะกับข้ออ้าง",
+      "kind": "statement",
+      "lines": [
+        "ถ้าพูดถึงแนวโน้ม ไม่ต้องยืนยันว่าจริงเสมอ",
+        "tend to → มีแนวโน้ม  ·  in many cases → ในหลายกรณี"
+      ],
+      "lineOffsetsSec": [
+        3.22,
+        16.12
+      ],
+      "endSec": 522,
+      "durationSec": 22
+    },
+    {
+      "id": "ep08-th-23",
+      "startSec": 522,
+      "eyebrow": "ข้อโต้แย้ง",
+      "headline": "เขียนทั้งประโยชน์และต้นทุน",
+      "kind": "statement",
+      "lines": [
+        "While undeniably convenient,",
+        "this shift carries notable trade-offs."
+      ],
+      "lineOffsetsSec": [
+        4.04,
+        9
+      ],
+      "endSec": 545,
+      "durationSec": 23
+    },
+    {
+      "id": "ep08-th-24",
+      "startSec": 545,
+      "eyebrow": "ไวยากรณ์",
+      "headline": "ประโยคยาวเท่ากับประโยคดีหรือไม่?",
+      "kind": "statement",
+      "lines": [
+        "ถ้าหาประธานและกริยาหลักไม่เจอ ให้ลองแยกประโยค",
+        "ใช้ความซับซ้อนเมื่อช่วยให้ความสัมพันธ์ชัดขึ้น"
+      ],
+      "lineOffsetsSec": [
+        3.28,
+        15.06
+      ],
+      "endSec": 570,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-th-25",
+      "startSec": 570,
+      "eyebrow": "ไวยากรณ์",
+      "headline": "เริ่มจากประโยคหลักที่สมบูรณ์",
+      "kind": "statement",
+      "lines": [
+        "ใครทำอะไร → จากนั้นเพิ่มรายละเอียด",
+        "ลองดูโครงสร้างหกแบบที่ทำหน้าที่ต่างกัน"
+      ],
+      "lineOffsetsSec": [
+        2.32,
+        15.12
+      ],
+      "endSec": 591,
+      "durationSec": 21
+    },
+    {
+      "id": "ep08-th-26",
+      "startSec": 591,
+      "eyebrow": "ไวยากรณ์",
+      "headline": "เพิ่มรายละเอียดโดยไม่ทำลายแกนหลัก",
+      "kind": "statement",
+      "lines": [
+        "Non-defining relative clause",
+        "คั่นข้อมูลเสริมด้วย comma เช่น …, which …,"
+      ],
+      "lineOffsetsSec": [
+        4.1,
+        9.04
+      ],
+      "endSec": 607,
+      "durationSec": 16
+    },
+    {
+      "id": "ep08-th-27",
+      "startSec": 607,
+      "eyebrow": "ไวยากรณ์",
+      "headline": "ย่อส่วนขยายด้วย participle",
+      "kind": "statement",
+      "lines": [
+        "Faced with rising housing costs, …",
+        "ประธานในส่วนหลักต้องเป็นผู้ที่เผชิญต้นทุนสูงขึ้น"
+      ],
+      "lineOffsetsSec": [
+        3,
+        13.1
+      ],
+      "endSec": 628,
+      "durationSec": 21
+    },
+    {
+      "id": "ep08-th-28",
+      "startSec": 628,
+      "eyebrow": "ไวยากรณ์",
+      "headline": "เชื่อมความคิดที่สวนทางกัน",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Although / While",
+          "detail": "ยอมรับมุมหนึ่งก่อน"
+        },
+        {
+          "step": "2",
+          "title": "ประโยคหลัก",
+          "detail": "ระบุสิ่งที่ยังคงเป็นจริง"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.08,
+        12.16
+      ],
+      "endSec": 650,
+      "durationSec": 22
+    },
+    {
+      "id": "ep08-th-29",
+      "startSec": 650,
+      "eyebrow": "ไวยากรณ์",
+      "headline": "สร้างความสัมพันธ์แบบมีเงื่อนไข",
+      "kind": "statement",
+      "lines": [
+        "If … ระบุเงื่อนไขให้ชัด",
+        "เลือก tense ตามเวลาและความเป็นไปได้"
+      ],
+      "lineOffsetsSec": [
+        2.14,
+        15.16
+      ],
+      "endSec": 675,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-th-30",
+      "startSec": 675,
+      "eyebrow": "ไวยากรณ์",
+      "headline": "ดูหน้าที่ก่อนเลือกโครงสร้าง",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Mixed conditionals",
+          "detail": "เงื่อนไขกับผลอาจอยู่ต่างช่วงเวลา"
+        },
+        {
+          "step": "2",
+          "title": "Passive voice",
+          "detail": "เน้นสิ่งที่ถูกกระทำ"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.26,
+        15.16
+      ],
+      "endSec": 700,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-th-31",
+      "startSec": 700,
+      "eyebrow": "ไวยากรณ์",
+      "headline": "เปลี่ยนกระบวนการเป็นคำนาม",
+      "kind": "statement",
+      "lines": [
+        "When governments invest …",
+        "government investment → กล่าวถึงการลงทุนเป็นหัวข้อ"
+      ],
+      "lineOffsetsSec": [
+        2.02,
+        15
+      ],
+      "endSec": 725,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-th-32",
+      "startSec": 725,
+      "eyebrow": "ไวยากรณ์",
+      "headline": "ใช้ความหลากหลายเพื่อสร้างจังหวะ",
+      "kind": "statement",
+      "lines": [
+        "ประโยคสั้นช่วยวางประเด็น",
+        "ประโยคซ้อนช่วยอธิบายเหตุผลหรือข้อจำกัด"
+      ],
+      "lineOffsetsSec": [
+        2,
+        14
+      ],
+      "endSec": 750,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-th-33",
+      "startSec": 750,
+      "eyebrow": "ไวยากรณ์",
+      "headline": "อย่าพยายามใส่ทั้งหกแบบในทุกย่อหน้า",
+      "kind": "statement",
+      "lines": [
+        "เลือกสิ่งที่ช่วยให้คนอ่านตามทัน",
+        "อ่านออกเสียงเพื่อตรวจจังหวะ"
+      ],
+      "lineOffsetsSec": [
+        2.22,
+        14
+      ],
+      "endSec": 775,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-th-34",
+      "startSec": 775,
+      "eyebrow": "ข้อผิดพลาดที่คนไทยพบได้",
+      "headline": "ย้อนหาต้นเหตุของจุดผิดซ้ำ",
+      "kind": "statement",
+      "lines": [
+        "โครงสร้างในภาษาไทยกับอังกฤษต่างกันตรงไหน?",
+        "เริ่มตรวจจากคำนามไปยังกริยา"
+      ],
+      "lineOffsetsSec": [
+        2,
+        15.08
+      ],
+      "endSec": 800,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-th-35",
+      "startSec": 800,
+      "eyebrow": "ข้อผิดพลาดที่คนไทยพบได้",
+      "headline": "รูปคำเปลี่ยนไปตามหน้าที่",
+      "kind": "statement",
+      "lines": [
+        "ดูว่าประธานเป็นเอกพจน์หรือพหูพจน์",
+        "ตรวจสิ่งที่ภาษาอังกฤษต้องระบุเพิ่ม"
+      ],
+      "lineOffsetsSec": [
+        2,
+        16.34
+      ],
+      "endSec": 825,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-th-36",
+      "startSec": 825,
+      "eyebrow": "ข้อผิดพลาดที่คนไทยพบได้",
+      "headline": "จุดที่ 1 · Article หายไปไหน?",
+      "kind": "statement",
+      "lines": [
+        "คำนามนับได้เอกพจน์มักต้องมีคำกำกับ",
+        "ตรวจว่าควรใช้ a, an, the หรือคำกำกับอื่น"
+      ],
+      "lineOffsetsSec": [
+        2,
+        14.06
+      ],
+      "endSec": 850,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-th-37",
+      "startSec": 850,
+      "eyebrow": "ข้อผิดพลาดที่คนไทยพบได้",
+      "headline": "จุดที่ 2 · นับได้หรือนับไม่ได้?",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "information",
+          "detail": "ใช้ a piece of information"
+        },
+        {
+          "step": "2",
+          "title": "equipment",
+          "detail": "ใช้ two pieces of equipment"
+        }
+      ],
+      "revealOffsetsSec": [
+        3.34,
+        15
+      ],
+      "endSec": 875,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-th-38",
+      "startSec": 875,
+      "eyebrow": "ข้อผิดพลาดที่คนไทยพบได้",
+      "headline": "จุดที่ 3 · กริยาตามคำนามตัวไหน?",
+      "kind": "statement",
+      "lines": [
+        "หาคำนามหลักก่อนมองส่วนขยาย",
+        "The rapid growth of digital platforms …"
+      ],
+      "lineOffsetsSec": [
+        3.24,
+        16.1
+      ],
+      "endSec": 896,
+      "durationSec": 21
+    },
+    {
+      "id": "ep08-th-39",
+      "startSec": 896,
+      "eyebrow": "ข้อผิดพลาดที่คนไทยพบได้",
+      "headline": "อย่าให้คำที่อยู่ใกล้กริยาที่สุดหลอกเรา",
+      "kind": "statement",
+      "lines": [
+        "platforms เป็นพหูพจน์ แต่ตามหลัง of",
+        "growth เป็นคำนามหลักเอกพจน์"
+      ],
+      "lineOffsetsSec": [
+        1.4,
+        9.14
+      ],
+      "endSec": 911,
+      "durationSec": 15,
+      "lineCuePatterns": [
+        null,
+        "Growth"
+      ]
+    },
+    {
+      "id": "ep08-th-40",
+      "startSec": 911,
+      "eyebrow": "ข้อผิดพลาดที่คนไทยพบได้",
+      "headline": "จุดที่ 4 · คำเชื่อมซ้อนกัน",
+      "kind": "statement",
+      "lines": [
+        "ระวังการแปลคำเชื่อมตรงตัวจากภาษาไทย",
+        "although … but … และ because … so …"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        10
+      ],
+      "endSec": 930,
+      "durationSec": 19
+    },
+    {
+      "id": "ep08-th-41",
+      "startSec": 930,
+      "eyebrow": "ข้อผิดพลาดที่คนไทยพบได้",
+      "headline": "เลือกคำเชื่อมให้ทำงานเพียงครั้งเดียว",
+      "kind": "statement",
+      "lines": [
+        "Although it rained, we walked home.",
+        "จุดที่ 5 → จุลภาคเดียวเชื่อมประโยคสมบูรณ์สองประโยคได้ไหม?"
+      ],
+      "lineOffsetsSec": [
+        2.26,
+        11.02
+      ],
+      "endSec": 950,
+      "durationSec": 20
+    },
+    {
+      "id": "ep08-th-42",
+      "startSec": 950,
+      "eyebrow": "ข้อผิดพลาดที่คนไทยพบได้",
+      "headline": "วาง however ระหว่างสองประโยค",
+      "kind": "statement",
+      "lines": [
+        "จุลภาคอย่างเดียวไม่พอเมื่อแต่ละฝั่งเป็นประโยค",
+        "It rained; however, we walked home."
+      ],
+      "lineOffsetsSec": [
+        3.38,
+        16.06
+      ],
+      "endSec": 975,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-th-43",
+      "startSec": 975,
+      "eyebrow": "ข้อผิดพลาดที่คนไทยพบได้",
+      "headline": "จุดที่ 6 · อยู่ในตำแหน่งที่ถูกต้องไหม?",
+      "kind": "statement",
+      "lines": [
+        "ตรวจหน้าที่ของคำก่อนเลือกคำลงท้าย",
+        "noun / adjective / adverb → แต่ละแบบทำหน้าที่ต่างกัน"
+      ],
+      "lineOffsetsSec": [
+        4.32,
+        13.02
+      ],
+      "endSec": 1000,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-th-44",
+      "startSec": 1000,
+      "eyebrow": "ข้อผิดพลาดที่คนไทยพบได้",
+      "headline": "ซ่อมโครงสร้างก่อนเพิ่มคำศัพท์",
+      "kind": "statement",
+      "lines": [
+        "อ่านทวนจุดผิดซ้ำทั้งหกกลุ่ม",
+        "ลองตรวจบทความสั้นจากจุดที่กระทบความหมาย"
+      ],
+      "lineOffsetsSec": [
+        2.18,
+        15.12
+      ],
+      "endSec": 1025,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-th-45",
+      "startSec": 1025,
+      "eyebrow": "กรณีศึกษา · การศึกษาออนไลน์",
+      "headline": "คำใหญ่ช่วยให้ประโยคดีขึ้นจริงไหม?",
+      "kind": "statement",
+      "lines": [
+        "ลองดูคำที่ใช้กับ technology",
+        "a plethora of benefits → ผู้เขียนกำลังจะสื่อประโยชน์อะไร?"
+      ],
+      "lineOffsetsSec": [
+        3,
+        15
+      ],
+      "endSec": 1050,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-th-46",
+      "startSec": 1050,
+      "eyebrow": "กรณีศึกษา · การศึกษาออนไลน์",
+      "headline": "ตรวจโครงสร้างก่อนแก้สำนวน",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "technology",
+          "detail": "ประธานเอกพจน์"
+        },
+        {
+          "step": "2",
+          "title": "develops / brings",
+          "detail": "กริยาต้องสอดคล้องกับประธาน"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.1,
+        10.44
+      ],
+      "endSec": 1075,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-th-47",
+      "startSec": 1075,
+      "eyebrow": "กรณีศึกษา · การศึกษาออนไลน์",
+      "headline": "หาจุดที่ภาษาไทยแทรกเข้ามา",
+      "kind": "statement",
+      "lines": [
+        "Although … but … → มีคำเชื่อมซ้ำ",
+        "ตรวจคำนามหลัง many และคำกริยาที่อยู่ข้างหน้า"
+      ],
+      "lineOffsetsSec": [
+        2,
+        13.16
+      ],
+      "endSec": 1100,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-th-48",
+      "startSec": 1100,
+      "eyebrow": "กรณีศึกษา · การศึกษาออนไลน์",
+      "headline": "ตรวจทีละกลุ่มคำ",
+      "kind": "statement",
+      "lines": [
+        "more wider → ใช้ wider ก็พอ",
+        "ตรวจ equipment และเครื่องหมายระหว่างประโยค"
+      ],
+      "lineOffsetsSec": [
+        3.14,
+        15.08
+      ],
+      "endSec": 1125,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-th-49",
+      "startSec": 1125,
+      "eyebrow": "ฉบับปรับปรุง",
+      "headline": "เปิดเรื่องด้วยสิ่งที่เปลี่ยนแปลง",
+      "kind": "statement",
+      "lines": [
+        "ใครหรืออะไรทำให้เข้าถึงการเรียนได้มากขึ้น?",
+        "Rapid advances in educational technology",
+        "have expanded access to learning."
+      ],
+      "lineOffsetsSec": [
+        2.02,
+        12.22,
+        16.06
+      ],
+      "endSec": 1146,
+      "durationSec": 21
+    },
+    {
+      "id": "ep08-th-50",
+      "startSec": 1146,
+      "eyebrow": "ฉบับปรับปรุง",
+      "headline": "เชื่อมข้อดีกับปัญหาโดยใช้ while",
+      "kind": "statement",
+      "lines": [
+        "While online courses offer flexibility,",
+        "many students struggle to concentrate at home."
+      ],
+      "lineOffsetsSec": [
+        3.06,
+        8.02
+      ],
+      "endSec": 1164,
+      "durationSec": 18
+    },
+    {
+      "id": "ep08-th-51",
+      "startSec": 1164,
+      "eyebrow": "ฉบับปรับปรุง",
+      "headline": "ผลกระทบต่อครอบครัวรายได้น้อย",
+      "kind": "statement",
+      "lines": [
+        "เลือกคำที่บอกปัญหาได้ตรงจุด",
+        "เปรียบเทียบความยาวของสองฉบับกับความชัดของเนื้อหา"
+      ],
+      "lineOffsetsSec": [
+        3.22,
+        16.06
+      ],
+      "endSec": 1190,
+      "durationSec": 26
+    },
+    {
+      "id": "ep08-th-52",
+      "startSec": 1190,
+      "eyebrow": "ฉบับปรับปรุง",
+      "headline": "วัดคุณภาพที่ความแม่นยำ",
+      "kind": "statement",
+      "lines": [
+        "วลีสั้นลงได้ถ้าเลือกกริยาให้ตรงกับคำนาม",
+        "widen the achievement gap → ทำให้ช่องว่างผลสัมฤทธิ์กว้างขึ้น"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        16.22
+      ],
+      "endSec": 1217,
+      "durationSec": 27
+    },
+    {
+      "id": "ep08-th-53",
+      "startSec": 1217,
+      "eyebrow": "Drill A · ตรวจสามจุด",
+      "headline": "ลองหาโครงสร้างที่ต้องแก้",
+      "kind": "statement",
+      "lines": [
+        "ดูทั้งคำเชื่อมและรูปคำนาม",
+        "เตรียมลองแก้เองก่อนดูคำตอบ"
+      ],
+      "lineOffsetsSec": [
+        3.02,
+        20.04
+      ],
+      "endSec": 1240,
+      "durationSec": 23
+    },
+    {
+      "id": "ep08-th-54",
+      "startSec": 1240,
+      "eyebrow": "Drill A · ตรวจสามจุด",
+      "headline": "ตรวจประโยคตัวอย่างนี้",
+      "kind": "statement",
+      "lines": [
+        "มองหาจุดที่แปลตรงตัวจากภาษาไทย",
+        "Although public transport is affordable,",
+        "but many commuter prefer driving private car."
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        9.16,
+        12.3
+      ],
+      "endSec": 1258,
+      "durationSec": 18
+    },
+    {
+      "id": "ep08-th-55",
+      "startSec": 1258,
+      "eyebrow": "Drill A · ตรวจสามจุด",
+      "headline": "แก้ทีละจุดก่อนอ่านใหม่",
+      "kind": "statement",
+      "lines": [
+        "ตัด but เพราะเริ่มด้วย although แล้ว",
+        "many ต้องตามด้วย commuters",
+        "private car เป็นนามนับได้เอกพจน์"
+      ],
+      "lineOffsetsSec": [
+        6.71,
+        16.75,
+        23.12
+      ],
+      "endSec": 1283,
+      "durationSec": 25,
+      "lineCuePatterns": [
+        "ตัด",
+        "commuters",
+        "Private"
+      ]
+    },
+    {
+      "id": "ep08-th-56",
+      "startSec": 1283,
+      "eyebrow": "Drill A · ตรวจสามจุด",
+      "headline": "อ่านประโยคหลังแก้",
+      "kind": "statement",
+      "lines": [
+        "ใช้ private cars หรือ a private car",
+        "Although public transport is affordable,",
+        "many commuters prefer driving private cars."
+      ],
+      "lineOffsetsSec": [
+        5.16,
+        9.28,
+        12.44
+      ],
+      "endSec": 1300,
+      "durationSec": 17
+    },
+    {
+      "id": "ep08-th-57",
+      "startSec": 1300,
+      "eyebrow": "Drill B · เลือกวลี",
+      "headline": "ทำให้ประโยคนี้กระชับขึ้นได้อย่างไร?",
+      "kind": "statement",
+      "lines": [
+        "The new law will make pollution become smaller",
+        "and save health of people."
+      ],
+      "lineOffsetsSec": [
+        4.16,
+        15
+      ],
+      "endSec": 1322,
+      "durationSec": 22
+    },
+    {
+      "id": "ep08-th-58",
+      "startSec": 1322,
+      "eyebrow": "Drill B · เลือกวลี",
+      "headline": "เปลี่ยนวลีแรกให้ตรงความหมาย",
+      "kind": "statement",
+      "lines": [
+        "ต้องการสื่อการควบคุมหรือลดมลพิษ",
+        "curb air pollution"
+      ],
+      "lineOffsetsSec": [
+        3.16,
+        20.54
+      ],
+      "endSec": 1345,
+      "durationSec": 23,
+      "lineCuePatterns": [
+        null,
+        "Pollution"
+      ]
+    },
+    {
+      "id": "ep08-th-59",
+      "startSec": 1345,
+      "eyebrow": "Drill B · เลือกวลี",
+      "headline": "เลือกกริยาให้เข้ากับ public health",
+      "kind": "statement",
+      "lines": [
+        "safeguard public health → ปกป้องสุขภาพประชาชน",
+        "The new regulation will curb air pollution",
+        "and safeguard public health."
+      ],
+      "lineOffsetsSec": [
+        5.33,
+        12.08,
+        16.3
+      ],
+      "endSec": 1369,
+      "durationSec": 24,
+      "lineCuePatterns": [
+        "Safeguard",
+        null,
+        null
+      ]
+    },
+    {
+      "id": "ep08-th-60",
+      "startSec": 1369,
+      "eyebrow": "Drill C · เครื่องหมายวรรคตอน",
+      "headline": "ข้อความสองฝั่งสมบูรณ์ในตัวเองไหม?",
+      "kind": "statement",
+      "lines": [
+        "Tuition fees have risen sharply,",
+        "therefore fewer low-income students apply."
+      ],
+      "lineOffsetsSec": [
+        8.02,
+        14.46
+      ],
+      "endSec": 1394,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-th-61",
+      "startSec": 1394,
+      "eyebrow": "Drill C · เครื่องหมายวรรคตอน",
+      "headline": "therefore เชื่อมสองประโยคอย่างไร?",
+      "kind": "statement",
+      "lines": [
+        "ใช้ comma อย่างเดียวไม่ได้",
+        "… sharply; therefore, fewer …",
+        "… sharply. Therefore, fewer …"
+      ],
+      "lineOffsetsSec": [
+        5.08,
+        13.38,
+        23.1
+      ],
+      "endSec": 1419,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-th-62",
+      "startSec": 1419,
+      "eyebrow": "Drill C · เครื่องหมายวรรคตอน",
+      "headline": "แก้ตรงจุดก่อนเพิ่มศัพท์",
+      "kind": "statement",
+      "lines": [
+        "ทบทวนโครงสร้างเดิม",
+        "ตรวจจุดเชื่อมระหว่างประโยค",
+        "กันเวลาตรวจท้ายบทความ 5 นาที"
+      ],
+      "lineOffsetsSec": [
+        2.02,
+        9.04,
+        19.18
+      ],
+      "endSec": 1445,
+      "durationSec": 26
+    },
+    {
+      "id": "ep08-th-63",
+      "startSec": 1445,
+      "eyebrow": "Drill C · เครื่องหมายวรรคตอน",
+      "headline": "ก่อนส่ง · ตรวจภาษาเป็นรอบ",
+      "kind": "statement",
+      "lines": [
+        "เวลาเหลือเพียง 5 นาที",
+        "เก็บใจความหลักไว้ตามเดิม",
+        "แบ่งการตรวจเป็น 4 รอบ"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        8.08,
+        12.02
+      ],
+      "endSec": 1465,
+      "durationSec": 20
+    },
+    {
+      "id": "ep08-th-64",
+      "startSec": 1465,
+      "eyebrow": "Drill C · เครื่องหมายวรรคตอน",
+      "headline": "รอบแรก · ตรวจคำนาม",
+      "kind": "statement",
+      "lines": [
+        "คำนามนับได้เอกพจน์มีคำกำกับหรือยัง?",
+        "ตรวจ articles และรูปพหูพจน์",
+        "informations → information"
+      ],
+      "lineOffsetsSec": [
+        2.12,
+        10.02,
+        14.04
+      ],
+      "endSec": 1483,
+      "durationSec": 18
+    },
+    {
+      "id": "ep08-th-65",
+      "startSec": 1483,
+      "eyebrow": "Drill C · เครื่องหมายวรรคตอน",
+      "headline": "รอบสอง · จับคู่ประธานกับกริยา",
+      "kind": "statement",
+      "lines": [
+        "หาประธานหลักของประโยค",
+        "ตรวจรูปกริยาให้ตรงกับประธาน",
+        "ระวังกลุ่มคำที่ตามหลัง of"
+      ],
+      "lineOffsetsSec": [
+        2.52,
+        8.06,
+        11.02
+      ],
+      "endSec": 1499,
+      "durationSec": 16
+    },
+    {
+      "id": "ep08-th-66",
+      "startSec": 1499,
+      "eyebrow": "Drill C · เครื่องหมายวรรคตอน",
+      "headline": "รอบสาม · ตรวจจุดเชื่อม",
+      "kind": "statement",
+      "lines": [
+        "อ่านรอยต่อระหว่างสองประโยค",
+        "although … but → เลือกใช้เพียงตัวเดียว",
+        "ตรวจ comma หน้า therefore และ however"
+      ],
+      "lineOffsetsSec": [
+        2.02,
+        6.02,
+        11.28
+      ],
+      "endSec": 1515,
+      "durationSec": 16
+    },
+    {
+      "id": "ep08-th-67",
+      "startSec": 1515,
+      "eyebrow": "Drill C · เครื่องหมายวรรคตอน",
+      "headline": "รอบสี่ · ตามหาคำซ้ำ",
+      "kind": "statement",
+      "lines": [
+        "วงคำที่ใช้บ่อยเกินไป",
+        "important → สำคัญในแง่ไหน?",
+        "เปลี่ยนเฉพาะจุดที่ช่วยให้ความหมายชัดขึ้น"
+      ],
+      "lineOffsetsSec": [
+        2.3,
+        9.1,
+        16
+      ],
+      "endSec": 1540,
+      "durationSec": 25
+    },
+    {
+      "id": "ep08-th-68",
+      "startSec": 1540,
+      "eyebrow": "Drill C · เครื่องหมายวรรคตอน",
+      "headline": "ย้อนกลับไปที่ชายหาด",
+      "kind": "statement",
+      "lines": [
+        "ลองนึกถึงคนใส่ชุดทักซิโด",
+        "ชุดนี้เหมาะกับสถานที่ไหม?",
+        "ลองถามแบบเดียวกันกับภาษาวิชาการ"
+      ],
+      "lineOffsetsSec": [
+        3.16,
+        8.2,
+        15.24
+      ],
+      "endSec": 1561,
+      "durationSec": 21
+    },
+    {
+      "id": "ep08-th-69",
+      "startSec": 1561,
+      "eyebrow": "Drill C · เครื่องหมายวรรคตอน",
+      "headline": "เขียนให้ผู้อ่านเข้าใจ",
+      "kind": "statement",
+      "lines": [
+        "เลือกถ้อยคำให้ตรงกับสิ่งที่คิด",
+        "ตรวจจุดเล็ก ๆ ที่ทำให้ความหมายสะดุด",
+        "เราเขียนเพื่อสื่อสารอะไร?"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        7.04,
+        16
+      ],
+      "endSec": 1584,
+      "durationSec": 23
+    },
+    {
+      "id": "ep08-th-70",
+      "startSec": 1584,
+      "eyebrow": "Drill C · เครื่องหมายวรรคตอน",
+      "headline": "ฝากไว้ก่อนลงมือเขียนครั้งต่อไป",
+      "kind": "statement",
+      "lines": [
+        "อ่านอีกครั้งจากมุมของผู้อ่าน",
+        "เก็บคำที่ช่วยสื่อความคิดให้ชัดเจน"
+      ],
+      "lineOffsetsSec": [
+        2,
+        10.44
+      ],
+      "endSec": 1604.68,
+      "durationSec": 20.68
+    }
+  ]
+}
