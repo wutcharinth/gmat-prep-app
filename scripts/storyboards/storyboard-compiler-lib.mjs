@@ -41,6 +41,7 @@ export function alignSlide(raw, transcript) {
   const alignArr = (offsetsKey, patternsKey, count, startMinOff = 0.3) => {
     const pats = s[patternsKey];
     const existing = s[offsetsKey];
+    if (existing && s.guardEvidence) { s[patternsKey] = s.guardEvidence; delete s.guardEvidence; return existing; }
     if (!pats && existing) return existing;
     if (!count) return [];
     const out = [];

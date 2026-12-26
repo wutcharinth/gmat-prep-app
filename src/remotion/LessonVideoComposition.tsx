@@ -54,6 +54,7 @@ export interface VideoSlideDiagram extends TimedSlideBase {
 }
 
 export interface VideoSlideComparison extends TimedSlideBase {
+  barMax?: number;
   kind: 'comparison';
   leftTitle: string;
   rightTitle: string;
@@ -606,6 +607,27 @@ function DiagramSlide({ slide }: { slide: VideoSlideDiagram }) {
 function ComparisonSlide({ slide }: { slide: VideoSlideComparison }) {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
+  const max = slide.barMax;
+  if (max) return (
+    <div style={{display:'grid',gap:18,background:BRAND.espresso,borderRadius:32,padding:40}}>
+      {slide.rows.map(({label,left,right},index)=>{
+        const start = offsetToFrame(slide.revealOffsetsSec?.[index],0,fps);
+        const progress = Math.min(1,beatSpring(frame,start,fps));
+        return <div key={label} style={{display:'grid',gridTemplateColumns:'250px 1fr',alignItems:'center',opacity:progress,color:BRAND.ivory,fontWeight:800,fontSize:38}}>
+          <div>{label}</div>
+          <div style={{display:'grid',gap:10}}>
+            {[left,right].map((value,i)=><div key={i} style={{display:'flex',alignItems:'center',gap:22}}>
+              <span style={{width:130,fontSize:32}}>{i ? slide.rightTitle : slide.leftTitle}</span>
+              <div style={{width:760,background:'#60433c',borderRadius:9,overflow:'hidden'}}>
+                <div style={{height:32,width:(100*Number(value)/max*progress)+'%',background:i?BRAND.gold:BRAND.creamTile}}/>
+              </div>
+              <span>{value}</span>
+            </div>)}
+          </div>
+        </div>;
+      })}
+    </div>
+  );
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 15 }}>
       <div style={{ display: 'grid', gridTemplateColumns: '0.82fr 1fr 1fr', gap: 18 }}>

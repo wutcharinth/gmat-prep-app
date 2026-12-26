@@ -540,7 +540,7 @@ async function main() {
       '-c:v', 'copy',
       ...(isTrimmed ? ['-c:a', 'aac', '-b:a', '96k'] : ['-c:a', 'copy']),
       '-movflags', '+faststart',
-      '-shortest',
+      ...(isTrimmed ? ['-shortest'] : []),
       outMp4
     ];
     console.log(`[FFMPEG] Lossless mux (${chunks.length} video parts + original AAC) -> ${outMp4}`);
@@ -574,7 +574,7 @@ async function main() {
       '-fps_mode', 'cfr',
       ...(isTrimmed ? ['-c:a', 'aac', '-b:a', '96k'] : ['-c:a', 'copy']),
       '-movflags', '+faststart',
-      '-shortest',
+      ...(isTrimmed ? ['-shortest'] : []),
       outMp4
     ];
 

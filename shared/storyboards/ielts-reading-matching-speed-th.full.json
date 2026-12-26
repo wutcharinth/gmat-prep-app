@@ -1,0 +1,1350 @@
+{
+  "schemaVersion": 2,
+  "episodeId": "ielts-reading-matching-speed",
+  "epNumber": 4,
+  "lang": "th",
+  "title": "Reading · Matching & Speed",
+  "targetBadge": "IELTS",
+  "headerLabel": "EP 04 · Reading · Matching & Speed (TH)",
+  "audioPolicy": "original_notebooklm_only_zero_music_zero_synthetic_tts",
+  "clipStartSec": 0,
+  "clipEndSec": 1695.68,
+  "slides": [
+    {
+      "id": "ep04-th-1",
+      "startSec": 0,
+      "eyebrow": "Reading · Matching & Speed",
+      "headline": "อ่านเข้าใจแล้วทำไมทำไม่ทัน?",
+      "kind": "statement",
+      "lines": [
+        "ลองนึกถึงคนที่อ่านภาษาอังกฤษได้คล่อง",
+        "เวลาหายไปตรงไหนระหว่างหาแต่ละคำตอบ?"
+      ],
+      "lineOffsetsSec": [
+        2,
+        14.28
+      ],
+      "endSec": 26,
+      "durationSec": 26
+    },
+    {
+      "id": "ep04-th-2",
+      "startSec": 26,
+      "eyebrow": "Reading · Matching & Speed",
+      "headline": "เปลี่ยนวิธีอ่านเมื่อมีเส้นตาย",
+      "kind": "statement",
+      "lines": [
+        "คำถามสำคัญคือจะค้นข้อมูลอย่างไร",
+        "ฝึกกับรูปแบบหน้าจอที่ใช้สอบจริง"
+      ],
+      "lineOffsetsSec": [
+        2.04,
+        16.1
+      ],
+      "endSec": 50,
+      "durationSec": 24
+    },
+    {
+      "id": "ep04-th-3",
+      "startSec": 50,
+      "eyebrow": "Reading · Matching & Speed",
+      "headline": "สองโจทย์ที่ใช้วิธีอ่านต่างกัน",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Matching Headings",
+          "detail": "หาใจความของทั้งย่อหน้า"
+        },
+        {
+          "step": "2",
+          "title": "Summary Completion",
+          "detail": "หาเนื้อหาที่เติมช่องว่างได้"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.02,
+        12.1
+      ],
+      "endSec": 75,
+      "durationSec": 25
+    },
+    {
+      "id": "ep04-th-4",
+      "startSec": 75,
+      "eyebrow": "Reading · Matching & Speed",
+      "headline": "อ่านทุกคำอย่างละเอียดตั้งแต่ต้นดีไหม?",
+      "kind": "statement",
+      "lines": [
+        "ข้อจำกัดคือเวลาที่ใช้ต่อบทอ่าน",
+        "ลองตั้งจุดหมายก่อนเริ่มอ่าน"
+      ],
+      "lineOffsetsSec": [
+        2,
+        15.06
+      ],
+      "endSec": 100,
+      "durationSec": 25
+    },
+    {
+      "id": "ep04-th-5",
+      "startSec": 100,
+      "eyebrow": "Reading · Matching & Speed",
+      "headline": "ค้นข้อมูลแบบจับเวลา",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "ตั้งคำถาม",
+          "detail": "ต้องหาอะไร"
+        },
+        {
+          "step": "2",
+          "title": "เลือกวิธีอ่าน",
+          "detail": "หาแนวคิดหรือหาจุดเฉพาะ"
+        }
+      ],
+      "revealOffsetsSec": [
+        1.08,
+        13.26
+      ],
+      "endSec": 125,
+      "durationSec": 25
+    },
+    {
+      "id": "ep04-th-6",
+      "startSec": 125,
+      "eyebrow": "Reading · Matching & Speed",
+      "headline": "เมื่อคำตอบเดินตามบทอ่าน",
+      "kind": "statement",
+      "lines": [
+        "ใช้ตำแหน่งคำตอบล่าสุดเป็นจุดตั้งต้น",
+        "ตัวอย่างเช่นชุดคำถาม Multiple Choice แบบคำตอบเดียว"
+      ],
+      "lineOffsetsSec": [
+        2.06,
+        14.32
+      ],
+      "endSec": 150,
+      "durationSec": 25
+    },
+    {
+      "id": "ep04-th-7",
+      "startSec": 150,
+      "eyebrow": "Reading · Matching & Speed",
+      "headline": "เมื่อคำตอบกระจายหลายจุด",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Matching Headings",
+          "detail": "จับหัวข้อให้ตรงย่อหน้า"
+        },
+        {
+          "step": "2",
+          "title": "Matching Information",
+          "detail": "ตามหารายละเอียดที่ระบุ"
+        }
+      ],
+      "revealOffsetsSec": [
+        1.02,
+        13.04
+      ],
+      "endSec": 175,
+      "durationSec": 25
+    },
+    {
+      "id": "ep04-th-8",
+      "startSec": 175,
+      "eyebrow": "สภาพห้องสอบ",
+      "headline": "ฝึกเลื่อนหน้าจอโดยไม่หลงบรรทัด",
+      "kind": "statement",
+      "lines": [
+        "สังเกตว่าโจทย์และบทอ่านอยู่ฝั่งไหน",
+        "เก็บจุดอ้างอิงก่อนเลื่อนข้อความ"
+      ],
+      "lineOffsetsSec": [
+        2.22,
+        12.04
+      ],
+      "endSec": 200,
+      "durationSec": 25
+    },
+    {
+      "id": "ep04-th-9",
+      "startSec": 200,
+      "eyebrow": "สภาพห้องสอบ",
+      "headline": "ตรวจตัวเลือกกับศูนย์สอบ",
+      "kind": "statement",
+      "lines": [
+        "เลือกรูปแบบที่ให้บริการในวันสอบ",
+        "แยกเงื่อนไขของ Writing ออกจากเวลา Reading"
+      ],
+      "lineOffsetsSec": [
+        2.06,
+        16.06
+      ],
+      "endSec": 225,
+      "durationSec": 25
+    },
+    {
+      "id": "ep04-th-10",
+      "startSec": 225,
+      "eyebrow": "เวลา 60 นาที",
+      "headline": "หารสามเท่ากันทุกบทดีไหม?",
+      "kind": "statement",
+      "lines": [
+        "Academic Reading มีบทอ่าน 3 ส่วน",
+        "แบ่งเท่ากันจะเหลือส่วนละ 20 นาที"
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        13.04
+      ],
+      "endSec": 250,
+      "durationSec": 25
+    },
+    {
+      "id": "ep04-th-11",
+      "startSec": 250,
+      "eyebrow": "เวลา 60 นาที",
+      "headline": "ต้นทุนของนาทีที่เสียไป",
+      "kind": "statement",
+      "lines": [
+        "ถ้าใช้เวลานานกับข้อที่ยังไม่พบหลักฐาน",
+        "เวลาสำหรับส่วนท้ายก็จะลดลงด้วย"
+      ],
+      "lineOffsetsSec": [
+        2.04,
+        12.12
+      ],
+      "endSec": 275,
+      "durationSec": 25
+    },
+    {
+      "id": "ep04-th-12",
+      "startSec": 275,
+      "eyebrow": "เวลา 60 นาที",
+      "headline": "แผนฝึกสำหรับ Academic Reading",
+      "kind": "statement",
+      "lines": [
+        "ทดลองกันเวลาให้ส่วนท้ายมากขึ้น",
+        "15 + 20 + 25 = 60 นาที เป็นแผนฝึกที่ปรับได้"
+      ],
+      "lineOffsetsSec": [
+        2.1,
+        13.22
+      ],
+      "endSec": 300,
+      "durationSec": 25
+    },
+    {
+      "id": "ep04-th-13",
+      "startSec": 300,
+      "eyebrow": "เวลา 60 นาที",
+      "headline": "ตั้งจุดตรวจหลังบทแรก",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Passage 1",
+          "detail": "พยายามจบในนาทีที่ 15"
+        },
+        {
+          "step": "2",
+          "title": "Passage 2",
+          "detail": "วางงบเวลาเพิ่มอีก 20 นาที"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.14,
+        15.04
+      ],
+      "endSec": 325,
+      "durationSec": 25
+    },
+    {
+      "id": "ep04-th-14",
+      "startSec": 325,
+      "eyebrow": "เวลา 60 นาที",
+      "headline": "อย่าปล่อยให้โจทย์จับคู่กินเวลาทั้งบท",
+      "kind": "statement",
+      "lines": [
+        "เมื่อครบ 35 นาที ลองเช็กจำนวนข้อที่เหลือ",
+        "กันไว้ 25 นาทีสำหรับ Passage 3"
+      ],
+      "lineOffsetsSec": [
+        2.04,
+        16.02
+      ],
+      "endSec": 350,
+      "durationSec": 25
+    },
+    {
+      "id": "ep04-th-15",
+      "startSec": 350,
+      "eyebrow": "เวลา 60 นาที",
+      "headline": "หากเตรียม General Training ด้วย",
+      "kind": "statement",
+      "lines": [
+        "อย่าใช้แผน Academic แบบตายตัว",
+        "ตรวจลักษณะของบทอ่านทั้งสามส่วนก่อน"
+      ],
+      "lineOffsetsSec": [
+        2.1,
+        15.02
+      ],
+      "endSec": 375,
+      "durationSec": 25
+    },
+    {
+      "id": "ep04-th-16",
+      "startSec": 375,
+      "eyebrow": "เวลา 60 นาที",
+      "headline": "แผนทางเลือกสำหรับ GT",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Sections 1–2",
+          "detail": "ฝึกทำรวมกันใน 25–30 นาที"
+        },
+        {
+          "step": "2",
+          "title": "Section 3",
+          "detail": "เก็บเวลาไว้ 30–35 นาที"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.12,
+        14
+      ],
+      "endSec": 400,
+      "durationSec": 25
+    },
+    {
+      "id": "ep04-th-17",
+      "startSec": 400,
+      "eyebrow": "เวลา 60 นาที",
+      "headline": "ทำไมคะแนนดิบจึงเทียบตรงกันไม่ได้?",
+      "kind": "statement",
+      "lines": [
+        "Academic และ GT ใช้มาตราแบนด์เดียวกัน",
+        "จำนวนข้อถูกที่ต้องใช้ในแต่ละแบบอาจต่างกัน"
+      ],
+      "lineOffsetsSec": [
+        2.2,
+        14.34
+      ],
+      "endSec": 425,
+      "durationSec": 25
+    },
+    {
+      "id": "ep04-th-18",
+      "startSec": 425,
+      "eyebrow": "เวลา 60 นาที",
+      "headline": "อ่านตารางเทียบคะแนนอย่างระวัง",
+      "kind": "statement",
+      "lines": [
+        "แยกตาราง Academic ออกจาก GT",
+        "ใช้เกณฑ์โดยประมาณและเผื่อความต่างของชุดสอบ"
+      ],
+      "lineOffsetsSec": [
+        2.3,
+        14
+      ],
+      "endSec": 450,
+      "durationSec": 25
+    },
+    {
+      "id": "ep04-th-19",
+      "startSec": 450,
+      "eyebrow": "เวลา 60 นาที",
+      "headline": "ปรับแผนจากผลที่ทำได้จริง",
+      "kind": "statement",
+      "lines": [
+        "จดทั้งเวลาและจำนวนข้อถูก",
+        "ดูว่าเสียเวลาไปกับโจทย์ประเภทไหน"
+      ],
+      "lineOffsetsSec": [
+        2.18,
+        15.22
+      ],
+      "endSec": 475,
+      "durationSec": 25
+    },
+    {
+      "id": "ep04-th-20",
+      "startSec": 475,
+      "eyebrow": "Matching Headings",
+      "headline": "ชื่อเรื่องไหนครอบคลุมทั้งย่อหน้า?",
+      "kind": "statement",
+      "lines": [
+        "แยกหัวข้อที่คล้ายกันออกจากกันก่อน",
+        "อย่าเริ่มด้วยการท่องรายการทั้งหมด"
+      ],
+      "lineOffsetsSec": [
+        2,
+        14.06
+      ],
+      "endSec": 500,
+      "durationSec": 25
+    },
+    {
+      "id": "ep04-th-21",
+      "startSec": 500,
+      "eyebrow": "Matching Headings",
+      "headline": "ถ้ามีสิบหัวข้อ ต้องจำทั้งสิบไหม?",
+      "kind": "statement",
+      "lines": [
+        "ดูความแตกต่างของแต่ละหัวข้อ",
+        "เก็บภาพรวมไว้ก่อนกลับไปอ่าน"
+      ],
+      "lineOffsetsSec": [
+        2.36,
+        14.26
+      ],
+      "endSec": 525,
+      "durationSec": 25
+    },
+    {
+      "id": "ep04-th-22",
+      "startSec": 525,
+      "eyebrow": "Matching Headings",
+      "headline": "แยกคำหลักออกจากหน้าที่ของย่อหน้า",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "คำสำคัญ",
+          "detail": "ย่อหน้าพูดเรื่องอะไร"
+        },
+        {
+          "step": "2",
+          "title": "หน้าที่",
+          "detail": "อธิบาย เปรียบเทียบ หรือโต้แย้ง"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.04,
+        14.02
+      ],
+      "endSec": 550,
+      "durationSec": 25
+    },
+    {
+      "id": "ep04-th-23",
+      "startSec": 550,
+      "eyebrow": "Matching Headings",
+      "headline": "ย่อหน้าหลายประโยคมีแกนเดียวกันไหม?",
+      "kind": "statement",
+      "lines": [
+        "อ่านประโยคเปิดและดูว่าตอนท้ายไปทางไหน",
+        "ตรวจประโยคกลางที่เปลี่ยนทิศเรื่อง"
+      ],
+      "lineOffsetsSec": [
+        2.14,
+        16.12
+      ],
+      "endSec": 575,
+      "durationSec": 25
+    },
+    {
+      "id": "ep04-th-24",
+      "startSec": 575,
+      "eyebrow": "ตัวอย่าง · ตึกกระจก",
+      "headline": "โจทย์กำลังล่อให้เรามองอะไร?",
+      "kind": "statement",
+      "lines": [
+        "ระวังรายละเอียดที่ชัดแต่แคบเกินไป",
+        "นักวางผังเมืองเคยชื่นชมตึกกระจก"
+      ],
+      "lineOffsetsSec": [
+        2.14,
+        15
+      ],
+      "endSec": 600,
+      "durationSec": 25
+    },
+    {
+      "id": "ep04-th-25",
+      "startSec": 600,
+      "eyebrow": "ตัวอย่าง · ตึกกระจก",
+      "headline": "เมืองที่ถูกเอ่ยชื่อคือใจความหลักหรือไม่?",
+      "kind": "statement",
+      "lines": [
+        "Chicago และ Frankfurt เป็นตัวอย่างที่จำง่าย",
+        "อ่านต่อว่าผู้เขียนเปลี่ยนไปพูดเรื่องอะไร"
+      ],
+      "lineOffsetsSec": [
+        2.2,
+        14.04
+      ],
+      "endSec": 623,
+      "durationSec": 23
+    },
+    {
+      "id": "ep04-th-26",
+      "startSec": 623,
+      "eyebrow": "ตัวอย่าง · ตึกกระจก",
+      "headline": "ข้อมูลใหม่เกี่ยวกับอาคาร",
+      "kind": "statement",
+      "lines": [
+        "ภาระทำความเย็นและทำความร้อนเพิ่มขึ้นได้ถึง 40%",
+        "หัวข้อแรกเน้นการท่องเที่ยวเชิงสถาปัตยกรรม"
+      ],
+      "lineOffsetsSec": [
+        3.02,
+        14
+      ],
+      "endSec": 644,
+      "durationSec": 21
+    },
+    {
+      "id": "ep04-th-27",
+      "startSec": 644,
+      "eyebrow": "ตัวอย่าง · ตึกกระจก",
+      "headline": "เปรียบเทียบขอบเขตของหัวข้อ",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "หัวข้อ ii",
+          "detail": "ปัญหาประสิทธิภาพพลังงาน"
+        },
+        {
+          "step": "2",
+          "title": "หัวข้อ iii",
+          "detail": "ต้นทุนการผลิตเหล็กกับคอนกรีต"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.18,
+        10
+      ],
+      "endSec": 670,
+      "durationSec": 26
+    },
+    {
+      "id": "ep04-th-28",
+      "startSec": 670,
+      "eyebrow": "ตัวอย่าง · ตึกกระจก",
+      "headline": "ชื่อเฉพาะที่ตรงกันอาจเป็นกับดัก",
+      "kind": "statement",
+      "lines": [
+        "สองเมืองเด่นสะดุดตา",
+        "แต่เมืองเหล่านี้อธิบายประเด็นพลังงานหรือไม่?"
+      ],
+      "lineOffsetsSec": [
+        2,
+        14.36
+      ],
+      "endSec": 695,
+      "durationSec": 25
+    },
+    {
+      "id": "ep04-th-29",
+      "startSec": 695,
+      "eyebrow": "ตัวอย่าง · ตึกกระจก",
+      "headline": "กลับไปหาจุดเปลี่ยนของผู้เขียน",
+      "kind": "statement",
+      "lines": [
+        "ตรวจสิ่งที่ข้อความทั้งย่อหน้าพยายามชี้ให้เห็น",
+        "หา Contrast Pivot หรือคำที่เปลี่ยนทิศของเนื้อหา"
+      ],
+      "lineOffsetsSec": [
+        2,
+        19
+      ],
+      "endSec": 720,
+      "durationSec": 25
+    },
+    {
+      "id": "ep04-th-30",
+      "startSec": 720,
+      "eyebrow": "ตัวอย่าง · ตึกกระจก",
+      "headline": "ประโยคที่สองพลิกเรื่องอย่างไร?",
+      "kind": "statement",
+      "lines": [
+        "Yet → มุมมองใหม่เริ่มตรงนี้",
+        "ในย่อหน้านี้คำชื่นชมเป็นเพียงบทนำ"
+      ],
+      "lineOffsetsSec": [
+        3.06,
+        13.04
+      ],
+      "endSec": 739,
+      "durationSec": 19
+    },
+    {
+      "id": "ep04-th-31",
+      "startSec": 739,
+      "eyebrow": "ตัวอย่าง · ตึกกระจก",
+      "headline": "หัวข้อใดอธิบายปัญหาที่ตามมา?",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "หลักฐาน",
+          "detail": "กักความร้อนและใช้พลังงานเพิ่ม"
+        },
+        {
+          "step": "2",
+          "title": "ข้อสรุป",
+          "detail": "เลือกหัวข้อ ii เรื่องประสิทธิภาพพลังงาน"
+        }
+      ],
+      "revealOffsetsSec": [
+        4.12,
+        14.02
+      ],
+      "endSec": 764,
+      "durationSec": 25,
+      "revealCuePatterns": [
+        null,
+        "40"
+      ]
+    },
+    {
+      "id": "ep04-th-32",
+      "startSec": 764,
+      "eyebrow": "Summary Completion",
+      "headline": "เติมคำจากรายการอย่างไรให้ไวขึ้น?",
+      "kind": "statement",
+      "lines": [
+        "เริ่มจากช่องว่างและบริบทรอบข้าง",
+        "ดูว่าต้องเลือกคำจากรายการหรือคัดจากบทอ่าน"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        15.48
+      ],
+      "endSec": 786,
+      "durationSec": 22
+    },
+    {
+      "id": "ep04-th-33",
+      "startSec": 786,
+      "eyebrow": "Summary Completion",
+      "headline": "กรองตัวเลือกก่อนย้อนหาหลักฐาน",
+      "kind": "statement",
+      "lines": [
+        "ทำนายชนิดคำ แล้วหาความหมายที่เข้ากัน",
+        "ตรวจคำสั่งและจำนวนคำที่อนุญาต"
+      ],
+      "lineOffsetsSec": [
+        2.24,
+        12.22
+      ],
+      "endSec": 803,
+      "durationSec": 17
+    },
+    {
+      "id": "ep04-th-34",
+      "startSec": 803,
+      "eyebrow": "ตัวอย่าง · แบคทีเรียใต้ทะเลลึก",
+      "headline": "หลัง to ต้องเติมคำแบบไหนในประโยคนี้?",
+      "kind": "statement",
+      "lines": [
+        "โครงสร้างที่ต้องเติมคือ to ____",
+        "ดูว่าคำใดทำหน้าที่เป็นกริยา"
+      ],
+      "lineOffsetsSec": [
+        8.02,
+        17.38
+      ],
+      "endSec": 825,
+      "durationSec": 22
+    },
+    {
+      "id": "ep04-th-35",
+      "startSec": 825,
+      "eyebrow": "ตัวอย่าง · แบคทีเรียใต้ทะเลลึก",
+      "headline": "ตรวจรายการตัวเลือก",
+      "kind": "statement",
+      "lines": [
+        "A consume  ·  B synthesize  ·  C eliminate",
+        "D transport  ·  E synthesis"
+      ],
+      "lineOffsetsSec": [
+        2.06,
+        11.08
+      ],
+      "endSec": 847,
+      "durationSec": 22
+    },
+    {
+      "id": "ep04-th-36",
+      "startSec": 847,
+      "eyebrow": "ตัวอย่าง · แบคทีเรียใต้ทะเลลึก",
+      "headline": "ตัดตัวเลือกด้วยไวยากรณ์",
+      "kind": "statement",
+      "lines": [
+        "หลัง to ในประโยคนี้ต้องใช้กริยารูปพื้นฐาน",
+        "ตัด E เพราะ synthesis เป็นคำนาม"
+      ],
+      "lineOffsetsSec": [
+        3,
+        17.57
+      ],
+      "endSec": 870,
+      "durationSec": 23,
+      "lineCuePatterns": [
+        null,
+        "Synthesis"
+      ]
+    },
+    {
+      "id": "ep04-th-37",
+      "startSec": 870,
+      "eyebrow": "ตัวอย่าง · แบคทีเรียใต้ทะเลลึก",
+      "headline": "หาคำอธิบายการสร้างสารอาหาร",
+      "kind": "statement",
+      "lines": [
+        "กลับไปอ่านส่วนที่กล่าวถึงแบคทีเรีย",
+        "สังเกต hydrogen sulfide และการสร้างอาหาร"
+      ],
+      "lineOffsetsSec": [
+        3.02,
+        15.02
+      ],
+      "endSec": 895,
+      "durationSec": 25
+    },
+    {
+      "id": "ep04-th-38",
+      "startSec": 895,
+      "eyebrow": "ตัวอย่าง · แบคทีเรียใต้ทะเลลึก",
+      "headline": "เทียบคำในบทอ่านกับสี่ตัวเลือก",
+      "kind": "statement",
+      "lines": [
+        "คำที่ต้องถอดความคือ manufacture",
+        "เปรียบเทียบความหมายของ A ถึง D"
+      ],
+      "lineOffsetsSec": [
+        6.02,
+        19.06
+      ],
+      "endSec": 917,
+      "durationSec": 22
+    },
+    {
+      "id": "ep04-th-39",
+      "startSec": 917,
+      "eyebrow": "ตัวอย่าง · แบคทีเรียใต้ทะเลลึก",
+      "headline": "เลือกคำที่เข้าทั้งรูปและความหมาย",
+      "kind": "statement",
+      "lines": [
+        "B · synthesize หมายถึงสังเคราะห์",
+        "ใส่กลับในประโยคแล้วตรวจความหมายอีกครั้ง"
+      ],
+      "lineOffsetsSec": [
+        4.04,
+        15.5
+      ],
+      "endSec": 942,
+      "durationSec": 25,
+      "lineCuePatterns": [
+        "Synthesize",
+        null
+      ]
+    },
+    {
+      "id": "ep04-th-40",
+      "startSec": 942,
+      "eyebrow": "กลยุทธ์จัดลำดับ",
+      "headline": "จำเป็นต้องเริ่มจากข้อแรกเสมอไหม?",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Q14–18",
+          "detail": "Matching Information"
+        },
+        {
+          "step": "2",
+          "title": "Q19 เป็นต้นไป",
+          "detail": "ตรวจข้อความและเติมบทสรุป"
+        }
+      ],
+      "revealOffsetsSec": [
+        8.02,
+        19
+      ],
+      "endSec": 970,
+      "durationSec": 28
+    },
+    {
+      "id": "ep04-th-41",
+      "startSec": 970,
+      "eyebrow": "กลยุทธ์จัดลำดับ",
+      "headline": "ต้นทุนของการค้นย้อนทั้งบท",
+      "kind": "statement",
+      "lines": [
+        "รายละเอียดแต่ละข้ออาจอยู่คนละย่อหน้า",
+        "ถ้าวนหาแยกทีละข้อ จะอ่านซ้ำหลายรอบ"
+      ],
+      "lineOffsetsSec": [
+        4.04,
+        19.04
+      ],
+      "endSec": 998,
+      "durationSec": 28
+    },
+    {
+      "id": "ep04-th-42",
+      "startSec": 998,
+      "eyebrow": "กลยุทธ์จัดลำดับ",
+      "headline": "สลับลำดับเพื่ออ่านซ้ำน้อยลง",
+      "kind": "statement",
+      "lines": [
+        "ลองพัก Matching Information ไว้ก่อน",
+        "เริ่มจากชุดที่ช่วยพาเราเดินผ่านบทอ่าน"
+      ],
+      "lineOffsetsSec": [
+        4,
+        17
+      ],
+      "endSec": 1025,
+      "durationSec": 27
+    },
+    {
+      "id": "ep04-th-43",
+      "startSec": 1025,
+      "eyebrow": "กลยุทธ์จัดลำดับ",
+      "headline": "ตัวอย่างลำดับทำข้อสอบ",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Q19–26",
+          "detail": "ตรวจข้อความและเติมสรุป"
+        },
+        {
+          "step": "2",
+          "title": "ระหว่างอ่าน",
+          "detail": "จำว่าข้อมูลสำคัญอยู่ย่อหน้าใด"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.06,
+        16.06
+      ],
+      "endSec": 1050,
+      "durationSec": 25
+    },
+    {
+      "id": "ep04-th-44",
+      "startSec": 1050,
+      "eyebrow": "กลยุทธ์จัดลำดับ",
+      "headline": "ใช้ตำแหน่งที่จำได้เป็นดัชนีชั่วคราว",
+      "kind": "statement",
+      "lines": [
+        "คำตอบก่อนหน้าช่วยบอกตำแหน่งของข้อมูล",
+        "ย้อนกลับมาหา Q14–18 จากจุดเหล่านั้น"
+      ],
+      "lineOffsetsSec": [
+        3.12,
+        15.02
+      ],
+      "endSec": 1075,
+      "durationSec": 25
+    },
+    {
+      "id": "ep04-th-45",
+      "startSec": 1075,
+      "eyebrow": "กลยุทธ์จัดลำดับ",
+      "headline": "วัดผลของการเปลี่ยนลำดับ",
+      "kind": "statement",
+      "lines": [
+        "เทียบเวลาค้นก่อนและหลัง",
+        "ตรวจความถูกต้องควบคู่กับความเร็ว"
+      ],
+      "lineOffsetsSec": [
+        2.04,
+        14.18
+      ],
+      "endSec": 1100,
+      "durationSec": 25
+    },
+    {
+      "id": "ep04-th-46",
+      "startSec": 1100,
+      "eyebrow": "จุดที่คนไทยมักพลาด",
+      "headline": "แปลทุกคำแล้วจำใจความได้ไหม?",
+      "kind": "statement",
+      "lines": [
+        "Word-for-word translation → แปลทีละคำ",
+        "ลองย่อใจความโดยไม่เรียงคำใหม่ทั้งหมด"
+      ],
+      "lineOffsetsSec": [
+        3.12,
+        16.2
+      ],
+      "endSec": 1125,
+      "durationSec": 25
+    },
+    {
+      "id": "ep04-th-47",
+      "startSec": 1125,
+      "eyebrow": "จุดที่คนไทยมักพลาด",
+      "headline": "เปลี่ยนสิ่งที่จดขณะอ่าน",
+      "kind": "statement",
+      "lines": [
+        "อ่านเป็นกลุ่มความหมาย",
+        "จบย่อหน้าแล้วสรุปว่าใครทำอะไร"
+      ],
+      "lineOffsetsSec": [
+        2.04,
+        15.04
+      ],
+      "endSec": 1150,
+      "durationSec": 25
+    },
+    {
+      "id": "ep04-th-48",
+      "startSec": 1150,
+      "eyebrow": "จุดที่คนไทยมักพลาด",
+      "headline": "คำเหมือนดึงสายตา แต่ไม่ได้ยืนยันคำตอบ",
+      "kind": "statement",
+      "lines": [
+        "ลองปิดชื่อเมืองและตัวเลขที่สะดุดตา",
+        "หัวข้อที่เลือกยังอธิบายทั้งย่อหน้าได้ไหม?"
+      ],
+      "lineOffsetsSec": [
+        2.02,
+        15
+      ],
+      "endSec": 1175,
+      "durationSec": 25
+    },
+    {
+      "id": "ep04-th-49",
+      "startSec": 1175,
+      "eyebrow": "จุดที่คนไทยมักพลาด",
+      "headline": "หันมาดูหน้าที่ของประโยค",
+      "kind": "statement",
+      "lines": [
+        "ประโยคนี้เสริมเหตุผลเดิมหรือเสนอข้อโต้แย้ง?",
+        "ทำเครื่องหมายคำที่เปลี่ยนทิศของเรื่อง"
+      ],
+      "lineOffsetsSec": [
+        3.1,
+        15.1
+      ],
+      "endSec": 1200,
+      "durationSec": 25
+    },
+    {
+      "id": "ep04-th-50",
+      "startSec": 1200,
+      "eyebrow": "จุดที่คนไทยมักพลาด",
+      "headline": "ฝึกสังเกตคำเปลี่ยนมุมมอง",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "However / Yet",
+          "detail": "ตรวจสิ่งที่ตามมา"
+        },
+        {
+          "step": "2",
+          "title": "In reality / Despite this",
+          "detail": "ดูว่าส่วนไหนถูกท้าทาย"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.06,
+        11.04
+      ],
+      "endSec": 1225,
+      "durationSec": 25
+    },
+    {
+      "id": "ep04-th-51",
+      "startSec": 1225,
+      "eyebrow": "Drill A · เลือกลำดับ",
+      "headline": "ควรเริ่มจากโจทย์ชุดไหน?",
+      "kind": "statement",
+      "lines": [
+        "สังเกตว่าข้อแรกถามหัวข้อหรือรายละเอียด",
+        "Q14–18 เป็น Matching Headings"
+      ],
+      "lineOffsetsSec": [
+        3.36,
+        15
+      ],
+      "endSec": 1249,
+      "durationSec": 24
+    },
+    {
+      "id": "ep04-th-52",
+      "startSec": 1249,
+      "eyebrow": "Drill A · เลือกลำดับ",
+      "headline": "อ่านรายการอีกสองชุด",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Q19–22",
+          "detail": "จับคู่กับนักวิจัย"
+        },
+        {
+          "step": "2",
+          "title": "Q23–26",
+          "detail": "เติมประโยคให้สมบูรณ์"
+        }
+      ],
+      "revealOffsetsSec": [
+        3.56,
+        8.16
+      ],
+      "endSec": 1272,
+      "durationSec": 23
+    },
+    {
+      "id": "ep04-th-53",
+      "startSec": 1272,
+      "eyebrow": "Drill A · เลือกลำดับ",
+      "headline": "วิธีเดิมที่ใช้กับรายละเอียดใช้ได้ไหม?",
+      "kind": "statement",
+      "lines": [
+        "ลองชั่งประโยชน์ของการรู้ใจความทุกย่อหน้า",
+        "ทบทวนความต่างระหว่างหัวข้อกับข้อมูลเฉพาะ"
+      ],
+      "lineOffsetsSec": [
+        3.16,
+        15.12
+      ],
+      "endSec": 1290,
+      "durationSec": 18
+    },
+    {
+      "id": "ep04-th-54",
+      "startSec": 1290,
+      "eyebrow": "Drill A · เลือกลำดับ",
+      "headline": "เฉลยลำดับในตัวอย่างนี้",
+      "kind": "statement",
+      "lines": [
+        "เริ่มจาก Matching Headings เพื่อสร้างแผนที่",
+        "แล้วใช้แผนที่นั้นกับข้อ 19–26"
+      ],
+      "lineOffsetsSec": [
+        6.02,
+        18
+      ],
+      "endSec": 1316,
+      "durationSec": 26,
+      "lineCuePatterns": [
+        "Matching",
+        null
+      ]
+    },
+    {
+      "id": "ep04-th-55",
+      "startSec": 1316,
+      "eyebrow": "Drill A · เลือกลำดับ",
+      "headline": "แยกกลยุทธ์ตามเป้าหมาย",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "หาหัวข้อ",
+          "detail": "สร้างภาพรวมของแต่ละย่อหน้า"
+        },
+        {
+          "step": "2",
+          "title": "หารายละเอียด",
+          "detail": "ใช้ภาพรวมช่วยชี้ตำแหน่ง"
+        }
+      ],
+      "revealOffsetsSec": [
+        3.1,
+        14
+      ],
+      "endSec": 1339,
+      "durationSec": 23
+    },
+    {
+      "id": "ep04-th-56",
+      "startSec": 1339,
+      "eyebrow": "Drill B · ธารน้ำแข็ง",
+      "headline": "ประโยคแรกเป็นตัวแทนทั้งย่อหน้าหรือไม่?",
+      "kind": "statement",
+      "lines": [
+        "ประโยคแรกกล่าวถึงนอร์เวย์ ปี 1998",
+        "อีกห้าประโยคกล่าวถึงดาวเทียมติดตามการละลาย"
+      ],
+      "lineOffsetsSec": [
+        6,
+        18
+      ],
+      "endSec": 1363,
+      "durationSec": 24
+    },
+    {
+      "id": "ep04-th-57",
+      "startSec": 1363,
+      "eyebrow": "Drill B · ธารน้ำแข็ง",
+      "headline": "ระวังชื่อสถานที่ที่จำง่าย",
+      "kind": "statement",
+      "lines": [
+        "Norway และ 1998 เป็นข้อมูลเฉพาะ",
+        "ลองหาหัวข้อที่รวมอีกห้าประโยคด้วย"
+      ],
+      "lineOffsetsSec": [
+        3.02,
+        15.04
+      ],
+      "endSec": 1383,
+      "durationSec": 20
+    },
+    {
+      "id": "ep04-th-58",
+      "startSec": 1383,
+      "eyebrow": "Drill B · ธารน้ำแข็ง",
+      "headline": "ดูน้ำหนักของเนื้อหาทั้งย่อหน้า",
+      "kind": "statement",
+      "lines": [
+        "งานวิจัยชิ้นเดียวเป็นเพียงตัวอย่าง",
+        "หัวข้อหลักคือระบบดาวเทียมติดตามทั่วโลก"
+      ],
+      "lineOffsetsSec": [
+        2,
+        13.25
+      ],
+      "endSec": 1404,
+      "durationSec": 21,
+      "lineCuePatterns": [
+        null,
+        "ระดับโลก"
+      ]
+    },
+    {
+      "id": "ep04-th-59",
+      "startSec": 1404,
+      "eyebrow": "Drill C · GT Reading",
+      "headline": "ตรวจเกณฑ์ของข้อสอบแบบไหน?",
+      "kind": "statement",
+      "lines": [
+        "General Training Reading",
+        "คะแนนดิบ 33 จาก 40",
+        "ได้แบนด์ 7 หรือไม่?"
+      ],
+      "lineOffsetsSec": [
+        3.04,
+        13.23,
+        16.02
+      ],
+      "endSec": 1427,
+      "durationSec": 23,
+      "lineCuePatterns": [
+        null,
+        "33",
+        null
+      ]
+    },
+    {
+      "id": "ep04-th-60",
+      "startSec": 1427,
+      "eyebrow": "Drill C · GT Reading",
+      "headline": "คะแนนดิบกับแบนด์",
+      "kind": "statement",
+      "lines": [
+        "เกิน 80% แล้วเพียงพอไหม?",
+        "ยังรับประกันแบนด์ 7 ไม่ได้",
+        "เกณฑ์แปลงคะแนนอาจต่างกันในแต่ละชุด"
+      ],
+      "lineOffsetsSec": [
+        1,
+        12.14,
+        19.04
+      ],
+      "endSec": 1451,
+      "durationSec": 24,
+      "lineCuePatterns": [
+        null,
+        "ไม่ใช่",
+        null
+      ]
+    },
+    {
+      "id": "ep04-th-61",
+      "startSec": 1451,
+      "eyebrow": "Drill C · GT Reading",
+      "headline": "เป้าหมายคะแนนกับแผนเวลา",
+      "kind": "statement",
+      "lines": [
+        "GT Reading แบนด์ 7 มักอยู่ราว 35 จาก 40 ข้อ",
+        "ดูว่าควรเพิ่มความแม่นในส่วนใด"
+      ],
+      "lineOffsetsSec": [
+        2.06,
+        13.08
+      ],
+      "endSec": 1475,
+      "durationSec": 24
+    },
+    {
+      "id": "ep04-th-62",
+      "startSec": 1475,
+      "eyebrow": "ก่อนลงสนาม",
+      "headline": "ซ้อมกับจอแบ่งสองฝั่ง",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "ฝั่งบทอ่าน",
+          "detail": "รักษาตำแหน่งที่พบหลักฐาน"
+        },
+        {
+          "step": "2",
+          "title": "ฝั่งคำถาม",
+          "detail": "ตรวจว่ากำลังกรอกข้อไหน"
+        }
+      ],
+      "revealOffsetsSec": [
+        2,
+        14.02
+      ],
+      "endSec": 1500,
+      "durationSec": 25
+    },
+    {
+      "id": "ep04-th-63",
+      "startSec": 1500,
+      "eyebrow": "ก่อนลงสนาม",
+      "headline": "สิ่งที่ต้องทำภายใน 60 นาที",
+      "kind": "statement",
+      "lines": [
+        "ทำเครื่องหมายคำเปลี่ยนทิศ เช่น however และ yet",
+        "Reading ไม่มีเวลาพิเศษสำหรับถ่ายคำตอบ"
+      ],
+      "lineOffsetsSec": [
+        2.06,
+        16.02
+      ],
+      "endSec": 1525,
+      "durationSec": 25
+    },
+    {
+      "id": "ep04-th-64",
+      "startSec": 1525,
+      "eyebrow": "ก่อนลงสนาม",
+      "headline": "ถ้ายังมีข้อว่างเมื่อใกล้หมดเวลา",
+      "kind": "statement",
+      "lines": [
+        "ข้อตอบผิดไม่ถูกหักคะแนนเพิ่ม",
+        "ตัดตัวเลือกที่ผิดแน่แล้วตอบให้ครบ"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        14
+      ],
+      "endSec": 1550,
+      "durationSec": 25
+    },
+    {
+      "id": "ep04-th-65",
+      "startSec": 1550,
+      "eyebrow": "สัปดาห์สุดท้าย",
+      "headline": "ทดลองแผนเวลาแบบเต็มชุด",
+      "kind": "statement",
+      "lines": [
+        "Academic → 15 / 20 / 25 นาที",
+        "ปรับหลังดูจุดที่เสียเวลาในแบบฝึก"
+      ],
+      "lineOffsetsSec": [
+        4,
+        16
+      ],
+      "endSec": 1575,
+      "durationSec": 25
+    },
+    {
+      "id": "ep04-th-66",
+      "startSec": 1575,
+      "eyebrow": "สัปดาห์สุดท้าย",
+      "headline": "ฝึกให้เหมือนวันจริง",
+      "kind": "statement",
+      "lines": [
+        "ทำชุดจำลองโดยไม่หยุดนาฬิกา",
+        "จดสาเหตุที่ต้องย้อนอ่านแต่ละจุด"
+      ],
+      "lineOffsetsSec": [
+        3.02,
+        16
+      ],
+      "endSec": 1600,
+      "durationSec": 25
+    },
+    {
+      "id": "ep04-th-67",
+      "startSec": 1600,
+      "eyebrow": "สัปดาห์สุดท้าย",
+      "headline": "อ่านเพื่อหาคำตอบ ไม่ใช่แค่แปลภาษา",
+      "kind": "statement",
+      "lines": [
+        "ระบุวัตถุประสงค์ก่อนเลือกวิธีอ่าน",
+        "ประเมินทั้งเวลาที่ใช้และความแม่นยำ"
+      ],
+      "lineOffsetsSec": [
+        2,
+        16.06
+      ],
+      "endSec": 1625,
+      "durationSec": 25
+    },
+    {
+      "id": "ep04-th-68",
+      "startSec": 1625,
+      "eyebrow": "สัปดาห์สุดท้าย",
+      "headline": "นำทักษะไปใช้กับบทความจริง",
+      "kind": "statement",
+      "lines": [
+        "หาข้อความที่เปลี่ยนทิศข้อโต้แย้ง",
+        "แยกใจความหลักจากตัวอย่าง"
+      ],
+      "lineOffsetsSec": [
+        3.08,
+        15.06
+      ],
+      "endSec": 1650,
+      "durationSec": 25
+    },
+    {
+      "id": "ep04-th-69",
+      "startSec": 1650,
+      "eyebrow": "สัปดาห์สุดท้าย",
+      "headline": "ฝึกตรวจสิ่งที่จำได้หลังอ่าน",
+      "kind": "statement",
+      "lines": [
+        "จำได้เพียงชื่อและตัวเลขหรือไม่?",
+        "ลองเล่าประเด็นหลักของผู้เขียนในหนึ่งประโยค"
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        13.16
+      ],
+      "endSec": 1674,
+      "durationSec": 24
+    },
+    {
+      "id": "ep04-th-70",
+      "startSec": 1674,
+      "eyebrow": "สัปดาห์สุดท้าย",
+      "headline": "รอบฝึกครั้งหน้า เริ่มจากเป้าหมาย",
+      "kind": "statement",
+      "lines": [
+        "หาใจความ หรือค้นรายละเอียด?",
+        "เลือกวิธีอ่านให้ตรงกับโจทย์"
+      ],
+      "lineOffsetsSec": [
+        3.06,
+        12.32
+      ],
+      "endSec": 1695.68,
+      "durationSec": 21.68
+    }
+  ]
+}

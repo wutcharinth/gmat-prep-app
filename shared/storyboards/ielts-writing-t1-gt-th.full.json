@@ -1,0 +1,1189 @@
+{
+  "schemaVersion": 2,
+  "episodeId": "ielts-writing-t1-gt",
+  "epNumber": 6,
+  "lang": "th",
+  "title": "General Training · Writing Task 1",
+  "targetBadge": "IELTS",
+  "headerLabel": "EP 06 · General Training · Writing Task 1 (TH)",
+  "audioPolicy": "original_notebooklm_only_zero_music_zero_synthetic_tts",
+  "clipStartSec": 0,
+  "clipEndSec": 1546.22,
+  "slides": [
+    {
+      "id": "ep06-th-1",
+      "startSec": 0,
+      "eyebrow": "General Training · Writing Task 1",
+      "headline": "ศัพท์ดูดี แต่จดหมายฟังเป็นธรรมชาติไหม?",
+      "kind": "statement",
+      "lines": [
+        "ลองนึกถึงข้อความที่ใช้คำสุภาพทุกคำ",
+        "ถ้าส่งให้เพื่อนสนิท เขาจะรู้สึกอย่างไร?"
+      ],
+      "lineOffsetsSec": [
+        2.28,
+        12.1
+      ],
+      "endSec": 25,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-2",
+      "startSec": 25,
+      "eyebrow": "General Training · Writing Task 1",
+      "headline": "โจทย์จดหมายวัดอะไรบ้าง?",
+      "kind": "statement",
+      "lines": [
+        "General Training Writing Task 1",
+        "อ่านสถานการณ์ให้รู้ว่าใครเขียนถึงใคร"
+      ],
+      "lineOffsetsSec": [
+        2.14,
+        14.2
+      ],
+      "endSec": 50,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-3",
+      "startSec": 50,
+      "eyebrow": "General Training · Writing Task 1",
+      "headline": "เขียนเพื่อใช้ในสถานการณ์จริง",
+      "kind": "statement",
+      "lines": [
+        "ตั้งเป้าหมายให้ชัดก่อนเลือกคำ",
+        "แยกจดหมายส่วนตัวออกจากจดหมายถึงองค์กร"
+      ],
+      "lineOffsetsSec": [
+        2.06,
+        13.08
+      ],
+      "endSec": 75,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-4",
+      "startSec": 75,
+      "eyebrow": "General Training · Writing Task 1",
+      "headline": "ศัพท์ราคาแพงใช้แทนความเหมาะสมไม่ได้",
+      "kind": "statement",
+      "lines": [
+        "บอกเรื่องที่เกิดขึ้นให้ชัดเจน",
+        "เลือกถ้อยคำให้เหมาะกับความสัมพันธ์"
+      ],
+      "lineOffsetsSec": [
+        2.18,
+        14.12
+      ],
+      "endSec": 100,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-5",
+      "startSec": 100,
+      "eyebrow": "General Training · Writing Task 1",
+      "headline": "เริ่มจากบริบท ไม่ใช่ประโยคสำเร็จรูป",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "ผู้รับ",
+          "detail": "รู้จักเป็นการส่วนตัวแค่ไหน"
+        },
+        {
+          "step": "2",
+          "title": "จุดประสงค์",
+          "detail": "ต้องการให้ผู้รับทำอะไร"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.36,
+        13.24
+      ],
+      "endSec": 125,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-6",
+      "startSec": 125,
+      "eyebrow": "เงื่อนไขของงาน",
+      "headline": "อ่านคำสั่งก่อนเริ่มจับเวลา",
+      "kind": "statement",
+      "lines": [
+        "ตรวจว่าเป็น General Training Task 1",
+        "จดหมายต้องมีอย่างน้อย 150 คำ"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        14.06
+      ],
+      "endSec": 150,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-7",
+      "startSec": 150,
+      "eyebrow": "เงื่อนไขของงาน",
+      "headline": "วางแผนให้จบในประมาณ 20 นาที",
+      "kind": "statement",
+      "lines": [
+        "กำหนดความยาวให้เขียนและตรวจทัน",
+        "มองหาประเด็นบังคับทั้งสามข้อ"
+      ],
+      "lineOffsetsSec": [
+        2,
+        13.04
+      ],
+      "endSec": 175,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-8",
+      "startSec": 175,
+      "eyebrow": "เงื่อนไขของงาน",
+      "headline": "สิ่งที่ต้องคุมพร้อมกันสองอย่าง",
+      "kind": "statement",
+      "lines": [
+        "จดหมายถึงคนต่างกันใช้เสียงต่างกัน",
+        "เนื้อหาต้องตอบทุกส่วนของคำสั่ง"
+      ],
+      "lineOffsetsSec": [
+        2.06,
+        14.02
+      ],
+      "endSec": 200,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-9",
+      "startSec": 200,
+      "eyebrow": "เงื่อนไขของงาน",
+      "headline": "ตรวจระดับภาษากับความครบถ้วน",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Register",
+          "detail": "เลือกน้ำเสียงให้เข้ากับผู้รับ"
+        },
+        {
+          "step": "2",
+          "title": "Task Achievement",
+          "detail": "ตอบครบและขยายประเด็น"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.22,
+        11.02
+      ],
+      "endSec": 225,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-10",
+      "startSec": 225,
+      "eyebrow": "ระดับที่ 1 · Formal",
+      "headline": "ผู้รับเป็นคนที่เราไม่รู้จัก",
+      "kind": "statement",
+      "lines": [
+        "ระบุเหตุผลที่เขียนอย่างสุภาพและตรงประเด็น",
+        "ใช้รูปเต็มเพื่อรักษาน้ำเสียงเป็นทางการ"
+      ],
+      "lineOffsetsSec": [
+        3.06,
+        16
+      ],
+      "endSec": 250,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-11",
+      "startSec": 250,
+      "eyebrow": "ระดับที่ 1 · Formal",
+      "headline": "เลือกรูปคำให้เข้ากับจดหมายทางการ",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "รูปย่อ",
+          "detail": "I'm / can't"
+        },
+        {
+          "step": "2",
+          "title": "รูปเต็ม",
+          "detail": "I am / cannot"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.06,
+        8.14
+      ],
+      "endSec": 269,
+      "durationSec": 19
+    },
+    {
+      "id": "ep06-th-12",
+      "startSec": 269,
+      "eyebrow": "ระดับที่ 1 · Formal",
+      "headline": "เมื่อไม่ทราบชื่อผู้รับ",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "เปิดจดหมาย",
+          "detail": "Dear Sir or Madam,"
+        },
+        {
+          "step": "2",
+          "title": "ลงท้าย",
+          "detail": "Yours faithfully,"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.02,
+        13.1
+      ],
+      "endSec": 295,
+      "durationSec": 26
+    },
+    {
+      "id": "ep06-th-13",
+      "startSec": 295,
+      "eyebrow": "ระดับที่ 1 · Formal",
+      "headline": "ตรวจว่าน้ำเสียงสม่ำเสมอตลอดฉบับ",
+      "kind": "statement",
+      "lines": [
+        "ความสุภาพต้องอยู่ในคำขอด้วย",
+        "ดูว่าผู้เขียนมีความสัมพันธ์กับผู้รับอย่างไร"
+      ],
+      "lineOffsetsSec": [
+        2,
+        14.04
+      ],
+      "endSec": 320,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-14",
+      "startSec": 320,
+      "eyebrow": "ระดับที่ 2 · Semi-formal",
+      "headline": "รู้จักชื่อ แต่ยังมีระยะห่าง",
+      "kind": "statement",
+      "lines": [
+        "ผู้รับอาจเป็นหัวหน้างานหรือเจ้าของบ้าน",
+        "ตัวอย่างคำขึ้นต้น Dear Mr Henderson,"
+      ],
+      "lineOffsetsSec": [
+        1.06,
+        17.02
+      ],
+      "endSec": 345,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-15",
+      "startSec": 345,
+      "eyebrow": "ระดับที่ 2 · Semi-formal",
+      "headline": "ชื่อผู้รับช่วยเลือกคำลงท้าย",
+      "kind": "comparison",
+      "leftTitle": "หลักฐาน",
+      "rightTitle": "สิ่งที่สรุปได้",
+      "rows": [
+        {
+          "label": "ไม่ทราบชื่อ",
+          "left": "Dear Sir or Madam,",
+          "right": "Yours faithfully,"
+        },
+        {
+          "label": "ทราบชื่อ",
+          "left": "Dear Mr Henderson,",
+          "right": "Yours sincerely,"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.12,
+        10.12
+      ],
+      "endSec": 370,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-16",
+      "startSec": 370,
+      "eyebrow": "ระดับที่ 2 · Semi-formal",
+      "headline": "เมื่อไม่แน่ใจว่าควรสนิทแค่ไหน",
+      "kind": "statement",
+      "lines": [
+        "เลือกคำขอที่สุภาพและใช้รูปเต็มได้",
+        "ค่อยผ่อนระดับภาษาเมื่อผู้รับเป็นคนใกล้ชิด"
+      ],
+      "lineOffsetsSec": [
+        2,
+        15.1
+      ],
+      "endSec": 395,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-17",
+      "startSec": 395,
+      "eyebrow": "ระดับที่ 3 · Informal",
+      "headline": "เขียนให้เหมือนคุยกับเพื่อน",
+      "kind": "statement",
+      "lines": [
+        "ใช้รูปย่ออย่าง I'm หรือ can't ได้",
+        "Dear Alex, หรือ Hi Maya, ให้ความรู้สึกเป็นกันเอง"
+      ],
+      "lineOffsetsSec": [
+        3.04,
+        16.02
+      ],
+      "endSec": 420,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-18",
+      "startSec": 420,
+      "eyebrow": "สถานการณ์ที่พบบ่อย",
+      "headline": "ร้องเรียนบริการโดยยังรักษาความสุภาพ",
+      "kind": "statement",
+      "lines": [
+        "ระบุบริการและเหตุการณ์ที่มีปัญหา",
+        "บอกว่าต้องการให้ผู้รับแก้ไขอย่างไร"
+      ],
+      "lineOffsetsSec": [
+        5.1,
+        17.1
+      ],
+      "endSec": 445,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-19",
+      "startSec": 445,
+      "eyebrow": "สถานการณ์ที่พบบ่อย",
+      "headline": "ตัวอย่าง · เขียนถึงโรงแรม",
+      "kind": "statement",
+      "lines": [
+        "ลองเริ่มด้วยประสบการณ์ที่เคยพัก",
+        "Although I have stayed at your hotel before,",
+        "I was disappointed with my recent stay."
+      ],
+      "lineOffsetsSec": [
+        1.24,
+        6.06,
+        16.02
+      ],
+      "endSec": 470,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-20",
+      "startSec": 470,
+      "eyebrow": "สถานการณ์ที่พบบ่อย",
+      "headline": "ตัวอย่าง · ขออนุญาตในที่ทำงาน",
+      "kind": "statement",
+      "lines": [
+        "เขียนถึงหัวหน้าที่รู้จักชื่อ",
+        "บอกผลกระทบและวิธีจัดการงานล่วงหน้า"
+      ],
+      "lineOffsetsSec": [
+        1.12,
+        14.02
+      ],
+      "endSec": 495,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-21",
+      "startSec": 495,
+      "eyebrow": "สถานการณ์ที่พบบ่อย",
+      "headline": "ทำให้คำขอเห็นแผนที่ปฏิบัติได้",
+      "kind": "statement",
+      "lines": [
+        "บอกว่าจะจัดการงานก่อนลาอย่างไร",
+        "Before I leave, I will complete the Q3 budget.",
+        "ระบุงานที่จะส่งและเวลาที่จะทำเสร็จ"
+      ],
+      "lineOffsetsSec": [
+        1.12,
+        6.04,
+        18.14
+      ],
+      "endSec": 520,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-22",
+      "startSec": 520,
+      "eyebrow": "สถานการณ์ที่พบบ่อย",
+      "headline": "ตัวอย่าง · ขอโทษเพื่อน",
+      "kind": "statement",
+      "lines": [
+        "เริ่มจากความรู้สึกจริงของเรา",
+        "อธิบายว่าพลาดนัดอะไรไป"
+      ],
+      "lineOffsetsSec": [
+        3.3,
+        17.38
+      ],
+      "endSec": 545,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-23",
+      "startSec": 545,
+      "eyebrow": "สถานการณ์ที่พบบ่อย",
+      "headline": "ขอโทษให้ตรงกับเหตุการณ์",
+      "kind": "statement",
+      "lines": [
+        "ลองนึกถึงนัดที่เราไม่ได้ไป",
+        "I feel awful about missing your housewarming.",
+        "น้ำเสียงควรเหมือนเราพูดกับเพื่อน"
+      ],
+      "lineOffsetsSec": [
+        1.22,
+        6.22,
+        16.32
+      ],
+      "endSec": 570,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-24",
+      "startSec": 570,
+      "eyebrow": "สถานการณ์ที่พบบ่อย",
+      "headline": "ตัวอย่าง · เพื่อนกำลังจะมาเที่ยว",
+      "kind": "statement",
+      "lines": [
+        "Since you’ll be visiting Bangkok, …",
+        "เสนอแผนที่เจาะจงและชวนให้เพื่อนตอบกลับ"
+      ],
+      "lineOffsetsSec": [
+        5,
+        19.2
+      ],
+      "endSec": 600,
+      "durationSec": 30
+    },
+    {
+      "id": "ep06-th-25",
+      "startSec": 600,
+      "eyebrow": "กรณีศึกษา · จดหมายสองฉบับ",
+      "headline": "ถ้าสถานการณ์เดียวกันแต่น้ำเสียงต่างกัน",
+      "kind": "statement",
+      "lines": [
+        "ลองฟังจากมุมของคนรับจดหมาย",
+        "ตรวจว่าผู้เขียนตอบครบทั้งสามประเด็นไหม"
+      ],
+      "lineOffsetsSec": [
+        3.06,
+        16
+      ],
+      "endSec": 621,
+      "durationSec": 21
+    },
+    {
+      "id": "ep06-th-26",
+      "startSec": 621,
+      "eyebrow": "กรณีศึกษา · จดหมายสองฉบับ",
+      "headline": "ยืมกล้องเพื่อนแล้วทำเลนส์เสีย",
+      "kind": "statement",
+      "lines": [
+        "ผู้รับเป็นเพื่อนที่ให้ยืมกล้องช่วงสุดสัปดาห์",
+        "อธิบายเหตุการณ์ → ขอโทษและบอกสิ่งที่ทำแล้ว",
+        "เสนอเวลาคืนกล้อง"
+      ],
+      "lineOffsetsSec": [
+        5.08,
+        11.02,
+        18.02
+      ],
+      "endSec": 642,
+      "durationSec": 21
+    },
+    {
+      "id": "ep06-th-27",
+      "startSec": 642,
+      "eyebrow": "กรณีศึกษา · จดหมายสองฉบับ",
+      "headline": "ฉบับแรก · ตรวจคำทักทาย",
+      "kind": "statement",
+      "lines": [
+        "Dear Sir Friend …",
+        "การเรียกเพื่อนแบบพิธีการทำให้ความสัมพันธ์ไม่ชัด"
+      ],
+      "lineOffsetsSec": [
+        4,
+        14.18
+      ],
+      "endSec": 665,
+      "durationSec": 23
+    },
+    {
+      "id": "ep06-th-28",
+      "startSec": 665,
+      "eyebrow": "กรณีศึกษา · จดหมายสองฉบับ",
+      "headline": "ตรวจว่าจดหมายฟังเหมือนคนคุยกันไหม",
+      "kind": "statement",
+      "lines": [
+        "ลองอ่านจดหมายออกเสียง",
+        "ส่วนไหนที่เพื่อนไม่น่าจะใช้พูดกัน?"
+      ],
+      "lineOffsetsSec": [
+        2.12,
+        15.08
+      ],
+      "endSec": 690,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-29",
+      "startSec": 690,
+      "eyebrow": "กรณีศึกษา · จดหมายสองฉบับ",
+      "headline": "แทนถ้อยคำที่ห่างเหินด้วยคำตรงไปตรงมา",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "ผู้รับ",
+          "detail": "ใช้ชื่อเพื่อนแทน Sir"
+        },
+        {
+          "step": "2",
+          "title": "สิ่งของ",
+          "detail": "ใช้ camera แทน photographic equipment"
+        }
+      ],
+      "revealOffsetsSec": [
+        6.26,
+        19.08
+      ],
+      "endSec": 718,
+      "durationSec": 28
+    },
+    {
+      "id": "ep06-th-30",
+      "startSec": 718,
+      "eyebrow": "กรณีศึกษา · จดหมายสองฉบับ",
+      "headline": "คำลงท้ายและสิ่งที่ได้ทำไปแล้ว",
+      "kind": "statement",
+      "lines": [
+        "Yours faithfully เหมาะกับจดหมายทางการ",
+        "I will fix it เป็นสัญญาเรื่องอนาคต"
+      ],
+      "lineOffsetsSec": [
+        7.02,
+        18.16
+      ],
+      "endSec": 745,
+      "durationSec": 27
+    },
+    {
+      "id": "ep06-th-31",
+      "startSec": 745,
+      "eyebrow": "กรณีศึกษา · จดหมายสองฉบับ",
+      "headline": "บอกว่าจะซ่อม เท่ากับลงมือซ่อมแล้วไหม?",
+      "kind": "statement",
+      "lines": [
+        "ย้อนอ่านคำสั่งว่าถามถึงเวลาใด",
+        "ถ้าถามสิ่งที่ทำแล้ว ต้องมีการกระทำรองรับ"
+      ],
+      "lineOffsetsSec": [
+        3.04,
+        15.12
+      ],
+      "endSec": 770,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-32",
+      "startSec": 770,
+      "eyebrow": "ฉบับปรับปรุง · เขียนถึง Tom",
+      "headline": "เริ่มต้นแบบเพื่อนทักเพื่อน",
+      "kind": "statement",
+      "lines": [
+        "ผู้รับคือเพื่อนที่ให้ยืมกล้อง",
+        "Hi Tom,",
+        "I hope your week has been going smoothly."
+      ],
+      "lineOffsetsSec": [
+        1.1,
+        8.04,
+        16.08
+      ],
+      "endSec": 795,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-33",
+      "startSec": 795,
+      "eyebrow": "ฉบับปรับปรุง · เขียนถึง Tom",
+      "headline": "จากคำทักทายเข้าสู่เหตุผลที่เขียน",
+      "kind": "statement",
+      "lines": [
+        "เลือกคำสั้นและรูปย่อที่เป็นธรรมชาติ",
+        "ระบุว่าเกิดอะไรขึ้นกับกล้องที่ยืมมา"
+      ],
+      "lineOffsetsSec": [
+        3.12,
+        15
+      ],
+      "endSec": 820,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-34",
+      "startSec": 820,
+      "eyebrow": "ฉบับปรับปรุง · เขียนถึง Tom",
+      "headline": "อธิบายความเสียหายให้เพื่อนเห็นภาพ",
+      "kind": "statement",
+      "lines": [
+        "แยกสิ่งที่ยังใช้ได้ออกจากสิ่งที่เสีย",
+        "ตัวกล้องยังใช้งานได้ ภาพยังคมชัด"
+      ],
+      "lineOffsetsSec": [
+        3,
+        18.18
+      ],
+      "endSec": 845,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-35",
+      "startSec": 845,
+      "eyebrow": "ฉบับปรับปรุง · เขียนถึง Tom",
+      "headline": "บอกตำแหน่งปัญหาและขอโทษ",
+      "kind": "statement",
+      "lines": [
+        "มีรอยที่ขอบกระจกเลนส์",
+        "I feel terrible about this …"
+      ],
+      "lineOffsetsSec": [
+        1.1,
+        9.02
+      ],
+      "endSec": 870,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-36",
+      "startSec": 870,
+      "eyebrow": "ฉบับปรับปรุง · เขียนถึง Tom",
+      "headline": "เล่าการแก้ไขตามลำดับเวลา",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "เหตุการณ์",
+          "detail": "ใครทำอะไร เมื่อไร?"
+        },
+        {
+          "step": "2",
+          "title": "วันจันทร์",
+          "detail": "นำกล้องเข้าศูนย์บริการ"
+        },
+        {
+          "step": "3",
+          "title": "ต่อมา",
+          "detail": "ศูนย์สั่งชิ้นส่วนทดแทนแล้ว"
+        }
+      ],
+      "revealOffsetsSec": [
+        1.06,
+        7.5,
+        17.04
+      ],
+      "endSec": 895,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-37",
+      "startSec": 895,
+      "eyebrow": "ฉบับปรับปรุง · เขียนถึง Tom",
+      "headline": "เลือก tense ให้ตรงสิ่งที่เกิดขึ้น",
+      "kind": "comparison",
+      "leftTitle": "หลักฐาน",
+      "rightTitle": "สิ่งที่สรุปได้",
+      "rows": [
+        {
+          "label": "มีเวลาระบุ",
+          "left": "I took it in on Monday.",
+          "right": "Past simple"
+        },
+        {
+          "label": "เน้นผลตอนนี้",
+          "left": "I’ve paid for it in full.",
+          "right": "Present perfect"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.04,
+        11.28
+      ],
+      "endSec": 920,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-38",
+      "startSec": 920,
+      "eyebrow": "ฉบับปรับปรุง · เขียนถึง Tom",
+      "headline": "ปิดท้ายด้วยข้อเสนอคืนกล้อง",
+      "kind": "statement",
+      "lines": [
+        "เสนอเวลาและถามว่าเพื่อนสะดวกไหม",
+        "I’d love to hand it back in person."
+      ],
+      "lineOffsetsSec": [
+        2.16,
+        10
+      ],
+      "endSec": 945,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-39",
+      "startSec": 945,
+      "eyebrow": "ฉบับปรับปรุง · เขียนถึง Tom",
+      "headline": "เปรียบเทียบสองฉบับด้วยคำถามเดียวกัน",
+      "kind": "statement",
+      "lines": [
+        "ผู้รับรู้ไหมว่าเกิดอะไรขึ้น?",
+        "ได้รับคำขอโทษ แผนซ่อม และเวลาคืนครบไหม?"
+      ],
+      "lineOffsetsSec": [
+        2.46,
+        13.02
+      ],
+      "endSec": 970,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-40",
+      "startSec": 970,
+      "eyebrow": "จุดที่คนไทยมักพลาด",
+      "headline": "ความสุภาพที่มากเกินบริบท",
+      "kind": "statement",
+      "lines": [
+        "ลองเทียบคำขึ้นต้นกับระดับความสนิท",
+        "การแปลคำทางการตรงตัวอาจสร้างระยะห่าง"
+      ],
+      "lineOffsetsSec": [
+        5.02,
+        17.06
+      ],
+      "endSec": 995,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-41",
+      "startSec": 995,
+      "eyebrow": "จุดที่คนไทยมักพลาด",
+      "headline": "ขึ้นต้นแบบเดียวใช้ไม่ได้กับทุกคน",
+      "kind": "statement",
+      "lines": [
+        "Dear Sir, I am writing to inform you …",
+        "ถ้าเป็นเพื่อน ลองเรียกชื่อแล้วเข้าเรื่องโดยตรง"
+      ],
+      "lineOffsetsSec": [
+        6,
+        18.04
+      ],
+      "endSec": 1020,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-42",
+      "startSec": 1020,
+      "eyebrow": "จุดที่คนไทยมักพลาด",
+      "headline": "เมื่อรู้จักผู้รับในบริบทงาน",
+      "kind": "statement",
+      "lines": [
+        "คงความสุภาพแม้รู้จักชื่อ",
+        "ใช้คำขอที่ชัดโดยไม่ออกคำสั่ง"
+      ],
+      "lineOffsetsSec": [
+        6.26,
+        18.5
+      ],
+      "endSec": 1045,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-43",
+      "startSec": 1045,
+      "eyebrow": "จุดที่คนไทยมักพลาด",
+      "headline": "ตรวจ bullet point ให้ลึกกว่าคำกริยา",
+      "kind": "statement",
+      "lines": [
+        "วงคำที่บอกจำนวนสิ่งที่ต้องเสนอ",
+        "ถ้าโจทย์มีสองคำสั่งในข้อเดียว ต้องตอบทั้งคู่"
+      ],
+      "lineOffsetsSec": [
+        6.04,
+        19
+      ],
+      "endSec": 1070,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-44",
+      "startSec": 1070,
+      "eyebrow": "จุดที่คนไทยมักพลาด",
+      "headline": "ตัว s อาจเปลี่ยนจำนวนคำตอบที่ต้องเขียน",
+      "kind": "statement",
+      "lines": [
+        "Suggest possible improvements.",
+        "มองหาแนวทางที่ต่างกันมากกว่าหนึ่งข้อ"
+      ],
+      "lineOffsetsSec": [
+        6.24,
+        16.06
+      ],
+      "endSec": 1095,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-45",
+      "startSec": 1095,
+      "eyebrow": "จุดที่คนไทยมักพลาด",
+      "headline": "เขียนถูกไวยากรณ์แต่ตอบไม่ครบ",
+      "kind": "statement",
+      "lines": [
+        "แยกการตรวจภาษาออกจากการตรวจเนื้อหา",
+        "เทียบทีละย่อหน้ากับสิ่งที่โจทย์ขอ"
+      ],
+      "lineOffsetsSec": [
+        3.02,
+        17.06
+      ],
+      "endSec": 1120,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-46",
+      "startSec": 1120,
+      "eyebrow": "จุดที่คนไทยมักพลาด",
+      "headline": "ก่อนลงมือเขียน ให้ทำเครื่องหมายบนโจทย์",
+      "kind": "statement",
+      "lines": [
+        "ขีดเส้นใต้พหูพจน์และคำบอกเวลา",
+        "จดคำสำคัญสั้น ๆ ข้างแต่ละข้อ"
+      ],
+      "lineOffsetsSec": [
+        5.08,
+        17.12
+      ],
+      "endSec": 1145,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-47",
+      "startSec": 1145,
+      "eyebrow": "จุดที่คนไทยมักพลาด",
+      "headline": "ตั้งระดับภาษาให้ชัดตั้งแต่ต้น",
+      "kind": "statement",
+      "lines": [
+        "Formal / Semi-formal / Informal",
+        "ตรวจว่าคำทักทายและคำลงท้ายไปทางเดียวกัน"
+      ],
+      "lineOffsetsSec": [
+        5,
+        17
+      ],
+      "endSec": 1173,
+      "durationSec": 28
+    },
+    {
+      "id": "ep06-th-48",
+      "startSec": 1173,
+      "eyebrow": "แบบฝึก · ตอบก่อนฟังเฉลย",
+      "headline": "ลองคิดในช่วงที่ผู้พูดเว้นจังหวะ",
+      "kind": "statement",
+      "lines": [
+        "ดูผู้รับก่อนตัดสินระดับภาษา",
+        "เตรียมอธิบายเหตุผลที่เลือก"
+      ],
+      "lineOffsetsSec": [
+        4.08,
+        17
+      ],
+      "endSec": 1197,
+      "durationSec": 24
+    },
+    {
+      "id": "ep06-th-49",
+      "startSec": 1197,
+      "eyebrow": "Drill A · แจ้งซ่อม",
+      "headline": "เขียนถึงเจ้าของบ้านด้วยน้ำเสียงใด?",
+      "kind": "statement",
+      "lines": [
+        "แอร์ในห้องเช่าเสีย ต้องขอให้เจ้าของบ้านซ่อม",
+        "ถ้ารู้จักชื่อแต่ไม่ได้สนิทกัน จะเลือกแบบไหน?"
+      ],
+      "lineOffsetsSec": [
+        6.02,
+        17
+      ],
+      "endSec": 1217,
+      "durationSec": 20
+    },
+    {
+      "id": "ep06-th-50",
+      "startSec": 1217,
+      "eyebrow": "Drill A · แจ้งซ่อม",
+      "headline": "ตรวจความสัมพันธ์ของผู้เขียนกับผู้รับ",
+      "kind": "statement",
+      "lines": [
+        "รู้ชื่อเจ้าของบ้าน แต่ไม่ได้สนิทกัน",
+        "เลือกกึ่งทางการ เพราะรู้จักกันในฐานะผู้เช่ากับเจ้าของบ้าน",
+        "ใช้คำนำหน้าชื่อและนามสกุลของผู้รับ"
+      ],
+      "lineOffsetsSec": [
+        1,
+        6,
+        19.06
+      ],
+      "endSec": 1242,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-51",
+      "startSec": 1242,
+      "eyebrow": "Drill B · คลาสที่ยิม",
+      "headline": "ข้อเสนอเดียวเพียงพอหรือยัง?",
+      "kind": "statement",
+      "lines": [
+        "มองหาคำที่บอกจำนวนข้อเสนอ",
+        "Suggest ways the gym could improve its evening classes.",
+        "ถ้าอธิบายคลาสเดียวอย่างละเอียดล่ะ?"
+      ],
+      "lineOffsetsSec": [
+        1,
+        10.16,
+        23.1
+      ],
+      "endSec": 1268,
+      "durationSec": 26
+    },
+    {
+      "id": "ep06-th-52",
+      "startSec": 1268,
+      "eyebrow": "Drill B · คลาสที่ยิม",
+      "headline": "ตรวจจำนวนจากคำสั่ง",
+      "kind": "statement",
+      "lines": [
+        "ตรวจคำนามหลังคำว่า suggest",
+        "ways ลงท้ายด้วย s เป็นพหูพจน์",
+        "ควรเสนออย่างน้อยสองวิธีที่ต่างกัน"
+      ],
+      "lineOffsetsSec": [
+        1.04,
+        8.1,
+        18.06
+      ],
+      "endSec": 1291,
+      "durationSec": 23,
+      "lineCuePatterns": [
+        null,
+        null,
+        "สองข้อ"
+      ]
+    },
+    {
+      "id": "ep06-th-53",
+      "startSec": 1291,
+      "eyebrow": "Drill C · ตรวจ tense",
+      "headline": "คำบอกเวลาคือคำไหน?",
+      "kind": "statement",
+      "lines": [
+        "อ่านคำสั่งแล้วดูว่าถามถึงเวลาใด",
+        "Say what you have already tried.",
+        "already ชี้ว่าสิ่งนั้นเกิดขึ้นแล้ว"
+      ],
+      "lineOffsetsSec": [
+        1.2,
+        8.1,
+        16
+      ],
+      "endSec": 1314,
+      "durationSec": 23
+    },
+    {
+      "id": "ep06-th-54",
+      "startSec": 1314,
+      "eyebrow": "Drill C · ตรวจ tense",
+      "headline": "จับคู่กาลกับหลักฐานเรื่องเวลา",
+      "kind": "statement",
+      "lines": [
+        "เลือก past simple หรือ present perfect ตามบริบท",
+        "I have already restarted the router twice.",
+        "I called technical support yesterday."
+      ],
+      "lineOffsetsSec": [
+        3.06,
+        13.2,
+        17.08
+      ],
+      "endSec": 1340,
+      "durationSec": 26,
+      "lineCuePatterns": [
+        null,
+        "restarted",
+        null
+      ]
+    },
+    {
+      "id": "ep06-th-55",
+      "startSec": 1340,
+      "eyebrow": "แผน 20 นาที",
+      "headline": "แบ่งเวลาให้เหลือช่วงตรวจงาน",
+      "kind": "statement",
+      "lines": [
+        "เตรียมโครงก่อนพิมพ์ประโยคแรก",
+        "เริ่มจากตรวจผู้รับและคำสั่ง"
+      ],
+      "lineOffsetsSec": [
+        7.12,
+        16.24
+      ],
+      "endSec": 1360,
+      "durationSec": 20
+    },
+    {
+      "id": "ep06-th-56",
+      "startSec": 1360,
+      "eyebrow": "แผน 20 นาที",
+      "headline": "นาที 0–3 · วางแผน",
+      "kind": "statement",
+      "lines": [
+        "ขีดเส้นใต้คำนามพหูพจน์และเวลาที่โจทย์ระบุ",
+        "จดใจความที่จะใช้ตอบแต่ละข้อ"
+      ],
+      "lineOffsetsSec": [
+        2,
+        11.02
+      ],
+      "endSec": 1377,
+      "durationSec": 17
+    },
+    {
+      "id": "ep06-th-57",
+      "startSec": 1377,
+      "eyebrow": "แผน 20 นาที",
+      "headline": "นาที 3–17 · เขียน",
+      "kind": "statement",
+      "lines": [
+        "เปิดเรื่องให้ผู้รับรู้ว่าเขียนมาทำไม",
+        "แยกย่อหน้าตามประเด็นที่ต้องตอบ"
+      ],
+      "lineOffsetsSec": [
+        3.02,
+        13.42
+      ],
+      "endSec": 1400,
+      "durationSec": 23
+    },
+    {
+      "id": "ep06-th-58",
+      "startSec": 1400,
+      "eyebrow": "แผน 20 นาที",
+      "headline": "นาที 17–20 · ตรวจ",
+      "kind": "statement",
+      "lines": [
+        "อ่านทวน a / an / the และ tense",
+        "ตรวจว่าตอบครบทุกส่วนและลงท้ายเหมาะสม"
+      ],
+      "lineOffsetsSec": [
+        3.22,
+        15.26
+      ],
+      "endSec": 1425,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-59",
+      "startSec": 1425,
+      "eyebrow": "สัปดาห์ก่อนสอบ",
+      "headline": "ฝึกตัดสินน้ำเสียงให้ไวขึ้น",
+      "kind": "statement",
+      "lines": [
+        "อ่านโจทย์หลายแบบแล้วระบุผู้รับ",
+        "เลือกคำทักทายและคำลงท้ายให้เข้าคู่กัน"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        14.06
+      ],
+      "endSec": 1450,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-60",
+      "startSec": 1450,
+      "eyebrow": "สัปดาห์ก่อนสอบ",
+      "headline": "ทักษะทางสังคมในจดหมาย",
+      "kind": "statement",
+      "lines": [
+        "ผู้รับต้องการข้อมูลอะไรจากเรา?",
+        "ถ้าเป็นคนรับ เราจะรู้สึกอย่างไรกับน้ำเสียงนี้?"
+      ],
+      "lineOffsetsSec": [
+        2,
+        15.04
+      ],
+      "endSec": 1475,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-61",
+      "startSec": 1475,
+      "eyebrow": "สัปดาห์ก่อนสอบ",
+      "headline": "ลองเปลี่ยนผู้รับโดยคงเรื่องเดิมไว้",
+      "kind": "statement",
+      "lines": [
+        "เขียนถึงเพื่อนกับเขียนถึงผู้จัดการ",
+        "เปลี่ยนคำขอและระดับความเป็นทางการอย่างไร?"
+      ],
+      "lineOffsetsSec": [
+        2.06,
+        15.06
+      ],
+      "endSec": 1500,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-62",
+      "startSec": 1500,
+      "eyebrow": "สัปดาห์ก่อนสอบ",
+      "headline": "เชื่อมงานเขียนกับชีวิตจริง",
+      "kind": "statement",
+      "lines": [
+        "ฝึกเล่าเหตุการณ์อย่างตรงไปตรงมา",
+        "บอกสิ่งที่ต้องการให้ผู้รับทำต่ออย่างชัดเจน"
+      ],
+      "lineOffsetsSec": [
+        3.06,
+        16.04
+      ],
+      "endSec": 1525,
+      "durationSec": 25
+    },
+    {
+      "id": "ep06-th-63",
+      "startSec": 1525,
+      "eyebrow": "สัปดาห์ก่อนสอบ",
+      "headline": "เช็กสามจุดก่อนส่งจดหมาย",
+      "kind": "statement",
+      "lines": [
+        "ผู้รับถูกคน  ·  น้ำเสียงเหมาะสม",
+        "ตอบครบทั้งสามประเด็นและทุกคำสั่งย่อย"
+      ],
+      "lineOffsetsSec": [
+        2,
+        12.16
+      ],
+      "endSec": 1546.22,
+      "durationSec": 21.22
+    }
+  ]
+}

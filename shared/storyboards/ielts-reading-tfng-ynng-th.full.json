@@ -1,0 +1,1129 @@
+{
+  "schemaVersion": 2,
+  "episodeId": "ielts-reading-tfng-ynng",
+  "epNumber": 3,
+  "lang": "th",
+  "title": "Reading · TFNG & YNNG",
+  "targetBadge": "IELTS",
+  "headerLabel": "EP 03 · Reading · TFNG & YNNG (TH)",
+  "audioPolicy": "original_notebooklm_only_zero_music_zero_synthetic_tts",
+  "clipStartSec": 0,
+  "clipEndSec": 1322.56,
+  "slides": [
+    {
+      "id": "ep03-th-1",
+      "startSec": 0,
+      "eyebrow": "Reading · TFNG & YNNG",
+      "headline": "ทำไมคำตรงทุกคำแต่ยังตอบผิด?",
+      "kind": "statement",
+      "lines": [
+        "ออกจากห้องสอบอย่างมั่นใจว่าอ่านเจอคำตอบ",
+        "เจอศัพท์เหมือนในโจทย์ ไม่ได้แปลว่าใจความตรงกัน"
+      ],
+      "lineOffsetsSec": [
+        2.12,
+        9.26
+      ],
+      "endSec": 25,
+      "durationSec": 25
+    },
+    {
+      "id": "ep03-th-2",
+      "startSec": 25,
+      "eyebrow": "Reading · TFNG & YNNG",
+      "headline": "สองชุดคำตอบที่มักสับสน",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "ข้อเท็จจริง",
+          "detail": "True / False / Not Given"
+        },
+        {
+          "step": "2",
+          "title": "ความเห็นผู้เขียน",
+          "detail": "Yes / No / Not Given"
+        }
+      ],
+      "revealOffsetsSec": [
+        2,
+        15.42
+      ],
+      "endSec": 50,
+      "durationSec": 25
+    },
+    {
+      "id": "ep03-th-3",
+      "startSec": 50,
+      "eyebrow": "Reading · TFNG & YNNG",
+      "headline": "ขัดแย้ง หรือแค่ไม่มีข้อมูล?",
+      "kind": "statement",
+      "lines": [
+        "ลองหาหลักฐานที่ทำให้โจทย์เป็นไปไม่ได้",
+        "ถ้าหาไม่เจอ อย่าเพิ่งเดาจากความคุ้นเคย"
+      ],
+      "lineOffsetsSec": [
+        2.06,
+        14.04
+      ],
+      "endSec": 75,
+      "durationSec": 25
+    },
+    {
+      "id": "ep03-th-4",
+      "startSec": 75,
+      "eyebrow": "Reading · TFNG & YNNG",
+      "headline": "ก่อนเริ่มทำข้อสอบบนคอมพิวเตอร์",
+      "kind": "statement",
+      "lines": [
+        "ดูรูปแบบการสอบที่ศูนย์ของคุณเปิดให้เลือก",
+        "ฝึกอ่านและเลือกคำตอบบนหน้าจอ"
+      ],
+      "lineOffsetsSec": [
+        2.06,
+        14.1
+      ],
+      "endSec": 100,
+      "durationSec": 25
+    },
+    {
+      "id": "ep03-th-5",
+      "startSec": 100,
+      "eyebrow": "เกณฑ์ตัดสิน",
+      "headline": "อย่าเดาจากตารางคะแนน",
+      "kind": "statement",
+      "lines": [
+        "เป้าหมายคือเพิ่มจำนวนข้อที่มีหลักฐานรองรับ",
+        "เริ่มจากอ่านชุดคำตอบที่กำหนด"
+      ],
+      "lineOffsetsSec": [
+        2.14,
+        15
+      ],
+      "endSec": 125,
+      "durationSec": 25
+    },
+    {
+      "id": "ep03-th-6",
+      "startSec": 125,
+      "eyebrow": "เกณฑ์ตัดสิน",
+      "headline": "ถ้าโจทย์ให้ตอบ Yes เลือก True ได้ไหม?",
+      "kind": "statement",
+      "lines": [
+        "ใช้คำตอบตามคำสั่งของข้อนั้นเท่านั้น",
+        "ลองเปลี่ยนบทบาทจากผู้อ่านเป็นผู้ตัดสิน"
+      ],
+      "lineOffsetsSec": [
+        2.2,
+        15.02
+      ],
+      "endSec": 150,
+      "durationSec": 25
+    },
+    {
+      "id": "ep03-th-7",
+      "startSec": 150,
+      "eyebrow": "เกณฑ์ตัดสิน",
+      "headline": "คิดอย่างผู้พิพากษา",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "โจทย์",
+          "detail": "ข้อกล่าวอ้างที่ต้องตรวจ"
+        },
+        {
+          "step": "2",
+          "title": "บทอ่าน",
+          "detail": "หลักฐานที่ใช้ตัดสิน"
+        }
+      ],
+      "revealOffsetsSec": [
+        2,
+        14.22
+      ],
+      "endSec": 175,
+      "durationSec": 25
+    },
+    {
+      "id": "ep03-th-8",
+      "startSec": 175,
+      "eyebrow": "เกณฑ์ตัดสิน",
+      "headline": "ขีดเส้นรอบหลักฐานที่ใช้ได้",
+      "kind": "statement",
+      "lines": [
+        "ใช้เฉพาะข้อมูลในบทอ่าน",
+        "เก็บความรู้ส่วนตัวไว้นอกห้องพิจารณา"
+      ],
+      "lineOffsetsSec": [
+        2.02,
+        12.06
+      ],
+      "endSec": 200,
+      "durationSec": 25
+    },
+    {
+      "id": "ep03-th-9",
+      "startSec": 200,
+      "eyebrow": "เกณฑ์ตัดสิน",
+      "headline": "เรากำลังตรวจอะไรอยู่?",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "TFNG",
+          "detail": "ข้อเท็จจริง เช่น วันที่และผลทดลอง"
+        },
+        {
+          "step": "2",
+          "title": "YNNG",
+          "detail": "เจตนาหรือข้ออ้างของผู้เขียน"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.08,
+        15.08
+      ],
+      "endSec": 225,
+      "durationSec": 25
+    },
+    {
+      "id": "ep03-th-10",
+      "startSec": 225,
+      "eyebrow": "เกณฑ์ตัดสิน",
+      "headline": "ความหมายตรงกัน แม้ใช้คำต่างกัน",
+      "kind": "statement",
+      "lines": [
+        "เนื้อความสนับสนุนสิ่งที่โจทย์ระบุครบถ้วน",
+        "จึงเลือก True หรือ Yes ตามชุดคำตอบ"
+      ],
+      "lineOffsetsSec": [
+        2.08,
+        17.02
+      ],
+      "endSec": 250,
+      "durationSec": 25
+    },
+    {
+      "id": "ep03-th-11",
+      "startSec": 250,
+      "eyebrow": "เกณฑ์ตัดสิน",
+      "headline": "แยกสองกรณีที่เหลือ",
+      "kind": "comparison",
+      "leftTitle": "หลักฐาน",
+      "rightTitle": "สิ่งที่สรุปได้",
+      "rows": [
+        {
+          "label": "ขัดแย้ง",
+          "left": "ข้อความหักล้างข้ออ้าง",
+          "right": "False หรือ No"
+        },
+        {
+          "label": "ขาดข้อมูล",
+          "left": "ยังพิสูจน์ไม่ได้ทั้งสองทาง",
+          "right": "Not Given"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.04,
+        14.12
+      ],
+      "endSec": 275,
+      "durationSec": 25
+    },
+    {
+      "id": "ep03-th-12",
+      "startSec": 275,
+      "eyebrow": "ค้นหลักฐาน",
+      "headline": "ใช้ลำดับข้อช่วยจำกัดพื้นที่ค้น",
+      "kind": "statement",
+      "lines": [
+        "ถ้าข้อ 2 อยู่ในย่อหน้า B",
+        "และข้อ 4 อยู่ในย่อหน้า D ลองหาข้อ 3 ระหว่างนั้น"
+      ],
+      "lineOffsetsSec": [
+        3.04,
+        12.12
+      ],
+      "endSec": 300,
+      "durationSec": 25
+    },
+    {
+      "id": "ep03-th-13",
+      "startSec": 300,
+      "eyebrow": "ค้นหลักฐาน",
+      "headline": "ลำดับช่วยค้น แต่ไม่ใช่หลักฐาน",
+      "kind": "statement",
+      "lines": [
+        "อ่านช่วงที่เกี่ยวข้องให้ครบ",
+        "ก่อนเลือก Not Given ตรวจว่าโจทย์ถามรายละเอียดใด"
+      ],
+      "lineOffsetsSec": [
+        2.02,
+        14.16
+      ],
+      "endSec": 325,
+      "durationSec": 25
+    },
+    {
+      "id": "ep03-th-14",
+      "startSec": 325,
+      "eyebrow": "ค้นหลักฐาน",
+      "headline": "แยกหัวข้อออกจากคำที่กำหนดความหมาย",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "Topic",
+          "detail": "เรื่องที่เราต้องหา"
+        },
+        {
+          "step": "2",
+          "title": "Controlling claim",
+          "detail": "ส่วนที่ต้องพิสูจน์"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.02,
+        12
+      ],
+      "endSec": 350,
+      "durationSec": 25
+    },
+    {
+      "id": "ep03-th-15",
+      "startSec": 350,
+      "eyebrow": "ตัวอย่าง · แผงพลังงานแสงอาทิตย์",
+      "headline": "ติดตั้งที่ไหนเป็นหลัก?",
+      "kind": "statement",
+      "lines": [
+        "Early solar panels were primarily",
+        "installed on commercial buildings."
+      ],
+      "lineOffsetsSec": [
+        2,
+        7.08
+      ],
+      "endSec": 375,
+      "durationSec": 25
+    },
+    {
+      "id": "ep03-th-16",
+      "startSec": 375,
+      "eyebrow": "ตัวอย่าง · แผงพลังงานแสงอาทิตย์",
+      "headline": "คำไหนเปลี่ยนคำตัดสินได้?",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "หัวข้อ",
+          "detail": "early solar panels"
+        },
+        {
+          "step": "2",
+          "title": "เงื่อนไข",
+          "detail": "primarily + commercial buildings"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.14,
+        6.04
+      ],
+      "endSec": 397,
+      "durationSec": 22
+    },
+    {
+      "id": "ep03-th-17",
+      "startSec": 397,
+      "eyebrow": "ตัวอย่าง · แผงพลังงานแสงอาทิตย์",
+      "headline": "ทดสอบด้วยข้อความตรงข้าม",
+      "kind": "statement",
+      "lines": [
+        "มีหลักฐานที่ขัดแย้งโดยตรงไหม?",
+        "ถ้าส่วนใหญ่ติดตั้งที่บ้านพักอาศัย",
+        "ขัดกับอาคารพาณิชย์ → False"
+      ],
+      "lineOffsetsSec": [
+        1,
+        14.02,
+        24.1
+      ],
+      "endSec": 425,
+      "durationSec": 28,
+      "lineCuePatterns": [
+        null,
+        null,
+        "False"
+      ]
+    },
+    {
+      "id": "ep03-th-18",
+      "startSec": 425,
+      "eyebrow": "ตัวอย่าง · แผงพลังงานแสงอาทิตย์",
+      "headline": "ถ้าบทอ่านกล่าวถึงแค่ต้นทุนการผลิต",
+      "kind": "statement",
+      "lines": [
+        "ไม่ระบุสถานที่ติดตั้ง",
+        "จึงตัดสินเรื่องสถานที่ไม่ได้ → Not Given"
+      ],
+      "lineOffsetsSec": [
+        3.26,
+        17.1
+      ],
+      "endSec": 450,
+      "durationSec": 25,
+      "lineCuePatterns": [
+        null,
+        "Given"
+      ]
+    },
+    {
+      "id": "ep03-th-19",
+      "startSec": 450,
+      "eyebrow": "กับดักการอ่าน",
+      "headline": "ตรวจคำเล็ก ๆ ก่อนยืนยันคำตอบ",
+      "kind": "statement",
+      "lines": [
+        "ขีดเส้นใต้คำที่บอกขอบเขต",
+        "สังเกตคำที่เปลี่ยนระดับความแน่นอน"
+      ],
+      "lineOffsetsSec": [
+        2.02,
+        14
+      ],
+      "endSec": 475,
+      "durationSec": 25
+    },
+    {
+      "id": "ep03-th-20",
+      "startSec": 475,
+      "eyebrow": "กับดักการอ่าน",
+      "headline": "รูปคำคล้ายกัน แต่น้ำหนักต่างกัน",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "may",
+          "detail": "มีโอกาสเกิดขึ้น"
+        },
+        {
+          "step": "2",
+          "title": "must",
+          "detail": "จำเป็นต้องเกิดขึ้น"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.06,
+        15.04
+      ],
+      "endSec": 500,
+      "durationSec": 25
+    },
+    {
+      "id": "ep03-th-21",
+      "startSec": 500,
+      "eyebrow": "กับดักการอ่าน",
+      "headline": "โจทย์เปรียบเทียบต้องมีหลักฐานสองฝั่ง",
+      "kind": "statement",
+      "lines": [
+        "ถ้ารู้ตัวเลขของ A อย่างเดียว",
+        "จะตัดสินว่า A มากกว่า B ได้หรือยัง?"
+      ],
+      "lineOffsetsSec": [
+        2.04,
+        13
+      ],
+      "endSec": 525,
+      "durationSec": 25
+    },
+    {
+      "id": "ep03-th-22",
+      "startSec": 525,
+      "eyebrow": "กับดักการอ่าน",
+      "headline": "จำแนกสิ่งที่ข้อความยืนยัน",
+      "kind": "statement",
+      "lines": [
+        "มีตัวเลข ไม่ได้แปลว่ามีข้อมูลครบ",
+        "ตรวจทั้งกลุ่มที่เปรียบเทียบและช่วงเวลา"
+      ],
+      "lineOffsetsSec": [
+        2.02,
+        14
+      ],
+      "endSec": 550,
+      "durationSec": 25
+    },
+    {
+      "id": "ep03-th-23",
+      "startSec": 550,
+      "eyebrow": "กับดักการอ่าน",
+      "headline": "อย่าสับสนข้อขัดแย้งกับช่องว่าง",
+      "kind": "comparison",
+      "leftTitle": "หลักฐาน",
+      "rightTitle": "สิ่งที่สรุปได้",
+      "rows": [
+        {
+          "label": "ขัดแย้ง",
+          "left": "มีข้อความตรงข้าม",
+          "right": "หักล้างได้"
+        },
+        {
+          "label": "ช่องว่าง",
+          "left": "ไม่มีหลักฐานอีกด้าน",
+          "right": "ยังสรุปไม่ได้"
+        }
+      ],
+      "revealOffsetsSec": [
+        2.4,
+        15
+      ],
+      "endSec": 575,
+      "durationSec": 25
+    },
+    {
+      "id": "ep03-th-24",
+      "startSec": 575,
+      "eyebrow": "กับดักการอ่าน",
+      "headline": "ความรู้ทั่วไปไม่ใช่หลักฐานในบทอ่าน",
+      "kind": "statement",
+      "lines": [
+        "แม้รู้จัก A ก็ห้ามสร้างข้อมูลของ B ขึ้นเอง",
+        "ถามว่าผู้เขียนระบุความสัมพันธ์ไว้จริงไหม"
+      ],
+      "lineOffsetsSec": [
+        3,
+        15.16
+      ],
+      "endSec": 600,
+      "durationSec": 25
+    },
+    {
+      "id": "ep03-th-25",
+      "startSec": 600,
+      "eyebrow": "ตัวอย่าง · งบประมาณ",
+      "headline": "ตัวเลขหนึ่งเมืองเปรียบเทียบได้แค่ไหน?",
+      "kind": "statement",
+      "lines": [
+        "อ่านข้อกล่าวอ้างแยกจากข้อมูลตั้งต้น",
+        "Aarhus · ปี 2021 · ทางจักรยาน 40 ล้านยูโร"
+      ],
+      "lineOffsetsSec": [
+        5,
+        21.52
+      ],
+      "endSec": 626,
+      "durationSec": 26
+    },
+    {
+      "id": "ep03-th-26",
+      "startSec": 626,
+      "eyebrow": "ตัวอย่าง · งบประมาณ",
+      "headline": "เมืองไหนลงทุนมากกว่ากัน?",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "เมืองแรก",
+          "detail": "รู้ยอดเงินของ Aarhus"
+        },
+        {
+          "step": "2",
+          "title": "อีกเมือง",
+          "detail": "มีตัวเลขให้เทียบหรือไม่?"
+        }
+      ],
+      "revealOffsetsSec": [
+        3.48,
+        15.16
+      ],
+      "endSec": 650,
+      "durationSec": 24
+    },
+    {
+      "id": "ep03-th-27",
+      "startSec": 650,
+      "eyebrow": "ตัวอย่าง · งบประมาณ",
+      "headline": "เมื่อข้อมูลอีกฝั่งหายไป",
+      "kind": "statement",
+      "lines": [
+        "อย่าเดาว่าเมืองใหญ่ต้องลงทุนมากกว่า",
+        "คำตัดสินคือ Not Given"
+      ],
+      "lineOffsetsSec": [
+        3.02,
+        17.59
+      ],
+      "endSec": 671,
+      "durationSec": 21,
+      "lineCuePatterns": [
+        null,
+        "Given"
+      ]
+    },
+    {
+      "id": "ep03-th-28",
+      "startSec": 671,
+      "eyebrow": "ตัวอย่าง · การขนส่ง",
+      "headline": "คลองทางเหนือของอังกฤษใช้ขนอะไร?",
+      "kind": "statement",
+      "lines": [
+        "ถ่านหินและไม้เป็นสินค้าสองชนิดแรก",
+        "ยังมีเครื่องปั้นดินเผาด้วย"
+      ],
+      "lineOffsetsSec": [
+        4.08,
+        12.06
+      ],
+      "endSec": 692,
+      "durationSec": 21
+    },
+    {
+      "id": "ep03-th-29",
+      "startSec": 692,
+      "eyebrow": "ตัวอย่าง · การขนส่ง",
+      "headline": "Exclusively จำกัดรายการอย่างไร?",
+      "kind": "statement",
+      "lines": [
+        "ลองแปลว่า “เฉพาะสองอย่างนี้เท่านั้น”",
+        "ตรวจว่ามีสินค้าชนิดที่สามหรือไม่"
+      ],
+      "lineOffsetsSec": [
+        2,
+        12
+      ],
+      "endSec": 713,
+      "durationSec": 21
+    },
+    {
+      "id": "ep03-th-30",
+      "startSec": 713,
+      "eyebrow": "ตัวอย่าง · การขนส่ง",
+      "headline": "แค่ตัวอย่างเดียวก็หักล้างได้",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "ข้อความจริง",
+          "detail": "มีเครื่องปั้นดินเผาด้วย"
+        },
+        {
+          "step": "2",
+          "title": "ข้ออ้างว่าเฉพาะถ่านหินและไม้",
+          "detail": "False"
+        }
+      ],
+      "revealOffsetsSec": [
+        5.06,
+        18.41
+      ],
+      "endSec": 734,
+      "durationSec": 21,
+      "revealCuePatterns": [
+        null,
+        "ฟ้อส"
+      ]
+    },
+    {
+      "id": "ep03-th-31",
+      "startSec": 734,
+      "eyebrow": "ถอดความ",
+      "headline": "เปลี่ยนคำแล้วความหมายยังอยู่ไหม?",
+      "kind": "statement",
+      "lines": [
+        "Automated checkout lanes",
+        "Self-checkout → ช่องชำระเงินด้วยตนเอง"
+      ],
+      "lineOffsetsSec": [
+        8.24,
+        15.2
+      ],
+      "endSec": 752,
+      "durationSec": 18
+    },
+    {
+      "id": "ep03-th-32",
+      "startSec": 752,
+      "eyebrow": "ถอดความ",
+      "headline": "ตรวจความสัมพันธ์ระหว่างคนกับงาน",
+      "kind": "statement",
+      "lines": [
+        "พนักงานเก็บเงินถูกย้ายไปทำหน้าที่อื่น",
+        "จับคู่สิ่งที่เกิดขึ้น แทนการเทียบคำเดี่ยว"
+      ],
+      "lineOffsetsSec": [
+        3.1,
+        10.1
+      ],
+      "endSec": 770,
+      "durationSec": 18
+    },
+    {
+      "id": "ep03-th-33",
+      "startSec": 770,
+      "eyebrow": "ความเห็นของใคร?",
+      "headline": "ผู้เขียนกับผู้ที่ถูกอ้างถึงอาจเห็นต่างกัน",
+      "kind": "statement",
+      "lines": [
+        "แยกเสียงนักวิจารณ์ออกจากเสียงผู้เขียน",
+        "นักวิจารณ์มองว่าค่ารถติดเป็นภาระ"
+      ],
+      "lineOffsetsSec": [
+        3.02,
+        14
+      ],
+      "endSec": 787,
+      "durationSec": 17
+    },
+    {
+      "id": "ep03-th-34",
+      "startSec": 787,
+      "eyebrow": "ความเห็นของใคร?",
+      "headline": "คำว่า “ทว่า” พาไปสู่อีกด้าน",
+      "kind": "statement",
+      "lines": [
+        "หลักฐานกล่าวถึงการประหยัดของผู้มีรายได้น้อย",
+        "คำว่า “ภาระ” เป็นความเห็นของใคร?"
+      ],
+      "lineOffsetsSec": [
+        4.12,
+        14
+      ],
+      "endSec": 809,
+      "durationSec": 22
+    },
+    {
+      "id": "ep03-th-35",
+      "startSec": 809,
+      "eyebrow": "ความเห็นของใคร?",
+      "headline": "ตัดสินจากจุดยืนของผู้เขียน",
+      "kind": "statement",
+      "lines": [
+        "ตรวจว่าผู้เขียนเห็นด้วยกับนักวิจารณ์จริงไหม",
+        "ผู้เขียนโต้แย้งข้อกล่าวอ้างนั้น → No"
+      ],
+      "lineOffsetsSec": [
+        2.1,
+        20.11
+      ],
+      "endSec": 837,
+      "durationSec": 28,
+      "lineCuePatterns": [
+        null,
+        "No"
+      ]
+    },
+    {
+      "id": "ep03-th-36",
+      "startSec": 837,
+      "eyebrow": "ภาษาอังกฤษที่ต้องระวัง",
+      "headline": "คำเชิงลบที่ไม่ได้เขียนว่า not",
+      "kind": "statement",
+      "lines": [
+        "แปลทั้งวลีก่อนเลือกคำตอบ",
+        "มองหาคำบอกจำนวนและความถี่"
+      ],
+      "lineOffsetsSec": [
+        3,
+        16.14
+      ],
+      "endSec": 863,
+      "durationSec": 26
+    },
+    {
+      "id": "ep03-th-37",
+      "startSec": 863,
+      "eyebrow": "ภาษาอังกฤษที่ต้องระวัง",
+      "headline": "เติม a แล้วความหมายเปลี่ยน",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "few / little",
+          "detail": "มีน้อยจนแทบไม่พอ"
+        },
+        {
+          "step": "2",
+          "title": "a few / a little",
+          "detail": "มีอยู่บ้าง"
+        }
+      ],
+      "revealOffsetsSec": [
+        4.26,
+        15.04
+      ],
+      "endSec": 883,
+      "durationSec": 20
+    },
+    {
+      "id": "ep03-th-38",
+      "startSec": 883,
+      "eyebrow": "ภาษาอังกฤษที่ต้องระวัง",
+      "headline": "ความถี่มีผลต่อคำตัดสิน",
+      "kind": "statement",
+      "lines": [
+        "seldom → นาน ๆ ครั้ง",
+        "hardly / scarcely → แทบจะไม่"
+      ],
+      "lineOffsetsSec": [
+        2.06,
+        10.02
+      ],
+      "endSec": 900,
+      "durationSec": 17
+    },
+    {
+      "id": "ep03-th-39",
+      "startSec": 900,
+      "eyebrow": "ภาษาอังกฤษที่ต้องระวัง",
+      "headline": "จากคำกริยาไปเป็นคำนาม",
+      "kind": "statement",
+      "lines": [
+        "The population grew rapidly.",
+        "A sharp rise in the number of residents"
+      ],
+      "lineOffsetsSec": [
+        2.18,
+        13.14
+      ],
+      "endSec": 925,
+      "durationSec": 25
+    },
+    {
+      "id": "ep03-th-40",
+      "startSec": 925,
+      "eyebrow": "ภาษาอังกฤษที่ต้องระวัง",
+      "headline": "อ่านคำปฏิเสธสองชั้นให้ครบ",
+      "kind": "statement",
+      "lines": [
+        "rarely fails to attract …",
+        "แทบไม่เคยพลาด → มักดึงดูดคนได้"
+      ],
+      "lineOffsetsSec": [
+        2.2,
+        13.04
+      ],
+      "endSec": 950,
+      "durationSec": 25
+    },
+    {
+      "id": "ep03-th-41",
+      "startSec": 950,
+      "eyebrow": "Drill A · แบตเตอรี่",
+      "headline": "โจทย์ต้องการให้เทียบกับอะไร?",
+      "kind": "statement",
+      "lines": [
+        "ตั้งตารางในใจ แยกผลทดลองกับข้ออ้าง",
+        "ทีมของ Dr Chen ทดสอบโลหะผสมใหม่"
+      ],
+      "lineOffsetsSec": [
+        4.02,
+        20
+      ],
+      "endSec": 973,
+      "durationSec": 23
+    },
+    {
+      "id": "ep03-th-42",
+      "startSec": 973,
+      "eyebrow": "Drill A · แบตเตอรี่",
+      "headline": "ตัวเลข 92% พิสูจน์อะไรได้บ้าง?",
+      "kind": "statement",
+      "lines": [
+        "รักษาประจุได้ 92% ที่อุณหภูมิต่ำกว่าศูนย์",
+        "โจทย์อ้างว่าดีกว่าแบตเตอรี่ลิเทียมมาตรฐาน"
+      ],
+      "lineOffsetsSec": [
+        3.34,
+        15
+      ],
+      "endSec": 999,
+      "durationSec": 26
+    },
+    {
+      "id": "ep03-th-43",
+      "startSec": 999,
+      "eyebrow": "Drill A · แบตเตอรี่",
+      "headline": "ตรวจหลักฐานของแบตเตอรี่ทั้งสองชนิด",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "รุ่นใหม่",
+          "detail": "มีผลการทดลอง"
+        },
+        {
+          "step": "2",
+          "title": "รุ่นมาตรฐาน",
+          "detail": "ไม่มีตัวเลขอ้างอิง"
+        }
+      ],
+      "revealOffsetsSec": [
+        3,
+        13.16
+      ],
+      "endSec": 1015,
+      "durationSec": 16
+    },
+    {
+      "id": "ep03-th-44",
+      "startSec": 1015,
+      "eyebrow": "Drill A · แบตเตอรี่",
+      "headline": "อย่าเติมข้อมูลจากประสบการณ์ส่วนตัว",
+      "kind": "statement",
+      "lines": [
+        "เทียบประสิทธิภาพสองรุ่นไม่ได้",
+        "ข้อมูลไม่พอ → Not Given"
+      ],
+      "lineOffsetsSec": [
+        2.18,
+        11.53
+      ],
+      "endSec": 1031,
+      "durationSec": 16,
+      "lineCuePatterns": [
+        null,
+        "Given"
+      ]
+    },
+    {
+      "id": "ep03-th-45",
+      "startSec": 1031,
+      "eyebrow": "Drill B · การประชุม",
+      "headline": "การประชุมครั้งไหน?",
+      "kind": "diagram",
+      "nodes": [
+        {
+          "step": "1",
+          "title": "ครั้งแรก",
+          "detail": "มีผู้เข้าร่วมเพียงไม่กี่คน"
+        },
+        {
+          "step": "2",
+          "title": "ครั้งถัดมา",
+          "detail": "คนเกือบ 300 คนมาออกเสียง"
+        }
+      ],
+      "revealOffsetsSec": [
+        4.1,
+        11.1
+      ],
+      "endSec": 1054,
+      "durationSec": 23
+    },
+    {
+      "id": "ep03-th-46",
+      "startSec": 1054,
+      "eyebrow": "Drill B · การประชุม",
+      "headline": "ตรวจคำว่า first ในโจทย์",
+      "kind": "statement",
+      "lines": [
+        "few residents → คนไม่กี่คน",
+        "low attendance → มีผู้เข้าร่วมน้อย"
+      ],
+      "lineOffsetsSec": [
+        2.04,
+        10.22
+      ],
+      "endSec": 1072,
+      "durationSec": 18
+    },
+    {
+      "id": "ep03-th-47",
+      "startSec": 1072,
+      "eyebrow": "Drill B · การประชุม",
+      "headline": "เหตุการณ์ตรงกันหรือไม่?",
+      "kind": "statement",
+      "lines": [
+        "โจทย์กล่าวถึงการประชุมครั้งแรก",
+        "ข้อความตรงกับบทอ่าน → True"
+      ],
+      "lineOffsetsSec": [
+        3.1,
+        11.39
+      ],
+      "endSec": 1087,
+      "durationSec": 15,
+      "lineCuePatterns": [
+        null,
+        "True"
+      ]
+    },
+    {
+      "id": "ep03-th-48",
+      "startSec": 1087,
+      "eyebrow": "Drill C · เก็บปะการัง",
+      "headline": "ใครบ้างที่ได้รับอนุญาต?",
+      "kind": "statement",
+      "lines": [
+        "Only licensed marine biologists",
+        "โจทย์เสนอว่านักดำน้ำสมัครเล่นก็เก็บได้บางครั้ง"
+      ],
+      "lineOffsetsSec": [
+        5.54,
+        17
+      ],
+      "endSec": 1112,
+      "durationSec": 25
+    },
+    {
+      "id": "ep03-th-49",
+      "startSec": 1112,
+      "eyebrow": "Drill C · เก็บปะการัง",
+      "headline": "คำว่า “บางครั้ง” ลบข้อจำกัดได้ไหม?",
+      "kind": "statement",
+      "lines": [
+        "กฎจำกัดผู้มีสิทธิ์ ไม่ได้จำกัดแค่ปริมาณ",
+        "ต่อให้เก็บเพียงเล็กน้อยก็ยังต้องมีสิทธิ์"
+      ],
+      "lineOffsetsSec": [
+        3.04,
+        14.1
+      ],
+      "endSec": 1132,
+      "durationSec": 20
+    },
+    {
+      "id": "ep03-th-50",
+      "startSec": 1132,
+      "eyebrow": "Drill C · เก็บปะการัง",
+      "headline": "ทดสอบข้อยกเว้นกับคำว่า only",
+      "kind": "statement",
+      "lines": [
+        "ใครได้รับสิทธิ์ตามข้อกำหนด?",
+        "การเปิดให้นักดำน้ำทั่วไปเก็บได้ขัดกับกฎ → False",
+        "สรุปจากขอบเขตของคำว่า only"
+      ],
+      "lineOffsetsSec": [
+        1.04,
+        5,
+        12.04
+      ],
+      "endSec": 1152,
+      "durationSec": 20,
+      "lineCuePatterns": [
+        null,
+        "False",
+        null
+      ]
+    },
+    {
+      "id": "ep03-th-51",
+      "startSec": 1152,
+      "eyebrow": "บริหารเวลา",
+      "headline": "ฝึกอ่านบนหน้าจออย่างมีเป้าหมาย",
+      "kind": "statement",
+      "lines": [
+        "เน้นคำที่ทำให้คำตอบเปลี่ยน",
+        "อย่าระบายสีจนหาประเด็นหลักไม่เจอ"
+      ],
+      "lineOffsetsSec": [
+        3.02,
+        16
+      ],
+      "endSec": 1177,
+      "durationSec": 25
+    },
+    {
+      "id": "ep03-th-52",
+      "startSec": 1177,
+      "eyebrow": "บริหารเวลา",
+      "headline": "เมื่อค้นต่อแต่ไม่ได้หลักฐานเพิ่ม",
+      "kind": "statement",
+      "lines": [
+        "สังเกตว่ากำลังอ่านประโยคเดิมซ้ำหรือไม่",
+        "กำหนดเวลาที่จะหยุดค้น"
+      ],
+      "lineOffsetsSec": [
+        3.04,
+        14.18
+      ],
+      "endSec": 1200,
+      "durationSec": 23
+    },
+    {
+      "id": "ep03-th-53",
+      "startSec": 1200,
+      "eyebrow": "บริหารเวลา",
+      "headline": "ตัวอย่างเพดานเวลาฝึก 90 วินาที",
+      "kind": "statement",
+      "lines": [
+        "เลือกคำตอบชั่วคราวตามหลักฐานที่มี",
+        "ทำเครื่องหมายแล้วไปต่อหากยังไม่แน่ใจ"
+      ],
+      "lineOffsetsSec": [
+        3.02,
+        12.32
+      ],
+      "endSec": 1225,
+      "durationSec": 25
+    },
+    {
+      "id": "ep03-th-54",
+      "startSec": 1225,
+      "eyebrow": "บริหารเวลา",
+      "headline": "ก่อนตัดสินทุกข้อ ลองถามสองคำถาม",
+      "kind": "statement",
+      "lines": [
+        "บทอ่านระบุอะไรไว้จริง?",
+        "ส่วนไหนที่เราเผลอสรุปเพิ่มเอง?"
+      ],
+      "lineOffsetsSec": [
+        3,
+        14.56
+      ],
+      "endSec": 1250,
+      "durationSec": 25
+    },
+    {
+      "id": "ep03-th-55",
+      "startSec": 1250,
+      "eyebrow": "บริหารเวลา",
+      "headline": "นำวิธีนี้ไปอ่านข่าวบนโซเชียล",
+      "kind": "statement",
+      "lines": [
+        "แยกข้อเท็จจริงออกจากความเห็น",
+        "ถามว่าข้ออ้างมีหลักฐานเพียงพอหรือยัง"
+      ],
+      "lineOffsetsSec": [
+        3.06,
+        13.16
+      ],
+      "endSec": 1275,
+      "durationSec": 25
+    },
+    {
+      "id": "ep03-th-56",
+      "startSec": 1275,
+      "eyebrow": "บริหารเวลา",
+      "headline": "ภูมิคุ้มกันทางความคิด",
+      "kind": "statement",
+      "lines": [
+        "ใช้ทักษะตรวจสอบหลักฐานในชีวิตจริง",
+        "มองหากับดักแล้วคิดอย่างเป็นระบบ"
+      ],
+      "lineOffsetsSec": [
+        2.02,
+        15.02
+      ],
+      "endSec": 1300,
+      "durationSec": 25
+    },
+    {
+      "id": "ep03-th-57",
+      "startSec": 1300,
+      "eyebrow": "บริหารเวลา",
+      "headline": "ฝึกอ่านโดยให้หลักฐานมาก่อน",
+      "kind": "statement",
+      "lines": [
+        "ตรวจชุดคำตอบตามคำสั่ง",
+        "แยก “ขัดแย้ง” ออกจาก “ยังไม่ทราบ”"
+      ],
+      "lineOffsetsSec": [
+        3.04,
+        13.04
+      ],
+      "endSec": 1322.56,
+      "durationSec": 22.56
+    }
+  ]
+}

@@ -152,7 +152,7 @@ def main() -> int:
     astream = next((s for s in probe["streams"] if s["codec_type"] == "audio"), {})
     dur = float(probe["format"]["duration"])
 
-    md5_limit = max(1.0, dur - 1.0)
+    md5_limit = None  # Include the final AAC packet.
     mp4_md5 = audio_stream_md5(args.mp4, md5_limit)
     src_md5 = audio_stream_md5(args.audio, md5_limit)
 
