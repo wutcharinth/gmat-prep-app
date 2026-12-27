@@ -13,6 +13,13 @@ export async function onRequest({ request, env }: { request: Request; env: { ASS
   const video = Object.hasOwn(videos, key) ? videos[key] : undefined;
   if (!video || params.get('v') !== video.sha) {
     // Previously shared links and cached clients must still reach the original audio and video.
+    const retained: Record<string, string> = release.retained.versions;
+    if (Object.hasOwn(retained, key) && retained[key] === params.get('v')) {
+      const url = new URL('/api/lesson-video', release.retained.origin);
+      url.searchParams.set('key', key);
+      url.searchParams.set('v', retained[key]);
+      return Response.redirect(url.href, 307);
+    }
     const previous: Record<string, string> = release.previous.versions;
     if (Object.hasOwn(previous, key) && previous[key] === params.get('v')) {
       const url = new URL('/api/lesson-video', release.previous.origin);
