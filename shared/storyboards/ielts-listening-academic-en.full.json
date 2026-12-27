@@ -26,17 +26,23 @@
         "breaks this contract",
         "vending machine"
       ],
-      "endSec": 28,
-      "durationSec": 28,
+      "endSec": 29.599,
+      "durationSec": 29.599,
       "lineOffsetsSec": [
         15.09,
         18.21,
         25.05
-      ]
+      ],
+      "guide": {
+        "subject": "A printed question and a recording",
+        "question": "Will the speaker use the same words?",
+        "cueSec": 6.8,
+        "untilSec": 15.09
+      }
     },
     {
       "id": "ep02-en-s02-vending-machine-illusion",
-      "startSec": 28,
+      "startSec": 29.599,
       "kind": "comparison",
       "eyebrow": "THE ONE-TO-ONE ILLUSION",
       "headline": "Why the \"Vending Machine\" Model Breaks at High Bands",
@@ -59,10 +65,10 @@
         "entirely false"
       ],
       "endSec": 56,
-      "durationSec": 28,
+      "durationSec": 26.401,
       "revealOffsetsSec": [
-        7.57,
-        19.41
+        5.971,
+        17.811
       ]
     },
     {
@@ -132,7 +138,13 @@
       "revealOffsetsSec": [
         13.21,
         16.15
-      ]
+      ],
+      "guide": {
+        "subject": "Track the idea",
+        "question": "What could the speaker say instead?",
+        "cueSec": 4.56,
+        "untilSec": 13.21
+      }
     },
     {
       "id": "ep02-en-s05-functional-reality",
@@ -143,24 +155,26 @@
       "lines": [
         "Jumping from 6.5 to 8.0–9.0 is a massive cognitive processing leap",
         "A Band 6.5 listener is already highly functional in everyday English",
-        "Can handle a busy coffee shop, colleague chats, and movie plots"
+        "Example → a conversation in a busy coffee shop"
       ],
       "lineCuePatterns": [
         "8\\.0",
         "highly functional",
         "coffee shop"
       ],
-      "endSec": 140,
-      "durationSec": 28,
+      "endSec": 143.78,
+      "durationSec": 31.78,
       "lineOffsetsSec": [
         7.63,
-        24.25,
-        26.67
-      ]
+        24.14,
+        26.98
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep02-en-s06-drowning-in-lecture",
-      "startSec": 140,
+      "startSec": 143.78,
       "kind": "comparison",
       "eyebrow": "THE LECTURE HALL DIVIDE",
       "headline": "Why Word-by-Word Listeners Drown in University Lectures",
@@ -182,16 +196,22 @@
         "economic theories",
         "word by word"
       ],
-      "endSec": 168,
-      "durationSec": 28,
+      "endSec": 171.546,
+      "durationSec": 27.766,
       "revealOffsetsSec": [
-        11.91,
-        25.03
-      ]
+        8.13,
+        21.25
+      ],
+      "guide": {
+        "subject": "A fast academic discussion",
+        "question": "What happens when you translate every word?",
+        "cueSec": 2.63,
+        "untilSec": 8.13
+      }
     },
     {
       "id": "ep02-en-s07-architecture-not-bricks",
-      "startSec": 168,
+      "startSec": 171.546,
       "kind": "diagram",
       "eyebrow": "HOW AN ACADEMIC TRACKER LISTENS",
       "headline": "Track the Architecture of Ideas — Not Individual Bricks",
@@ -217,17 +237,17 @@
         "relationships between",
         "underlying consensus"
       ],
-      "endSec": 196,
-      "durationSec": 28,
+      "endSec": 198.441,
+      "durationSec": 26.895,
       "revealOffsetsSec": [
-        9.47,
-        18.47,
-        25.11
+        5.924,
+        14.924,
+        21.564
       ]
     },
     {
       "id": "ep02-en-s08-sleight-of-hand",
-      "startSec": 196,
+      "startSec": 198.441,
       "kind": "comparison",
       "eyebrow": "PARTS 1–2 VS. PARTS 3–4",
       "headline": "Well-Lit Park Stroll vs. Magician’s Sleight of Hand",
@@ -250,10 +270,10 @@
         "sleight of hand"
       ],
       "endSec": 224,
-      "durationSec": 28,
+      "durationSec": 25.559,
       "revealOffsetsSec": [
-        4.39,
-        19.31
+        1.949,
+        16.869
       ]
     },
     {
@@ -265,24 +285,32 @@
       "lines": [
         "Despite high stakes (admission, visa, career), patterns are repeatable",
         "Audio follows strict structural orchestration, never random noise",
-        "Step 1 to crack the puzzle: rewire your core mental model"
+        "Rethink the task."
       ],
       "lineCuePatterns": [
         "orchestrated",
         "crack this puzzle",
         "rewire"
       ],
-      "endSec": 252,
-      "durationSec": 28,
+      "endSec": 255.44,
+      "durationSec": 31.44,
       "lineOffsetsSec": [
         18.29,
-        23.67,
-        26.65
-      ]
+        23.56,
+        26.64
+      ],
+      "guide": {
+        "subject": "A discussion and a lecture",
+        "question": "How does each speaker signal a change?",
+        "cueSec": 11.88,
+        "untilSec": 18.29
+      },
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep02-en-s10-literal-trap",
-      "startSec": 252,
+      "startSec": 255.44,
       "kind": "statement",
       "eyebrow": "THE PARADIGM SHIFT",
       "headline": "Waiting for Exact Printed Words Is a Lethal Trap",
@@ -297,12 +325,18 @@
         "financial budget"
       ],
       "endSec": 280,
-      "durationSec": 28,
+      "durationSec": 24.56,
       "lineOffsetsSec": [
-        10.39,
-        21.05,
-        22.43
-      ]
+        6.95,
+        17.61,
+        18.99
+      ],
+      "guide": {
+        "subject": "A familiar phrase on the page",
+        "question": "What other wording could carry that meaning?",
+        "cueSec": 1.45,
+        "untilSec": 6.95
+      }
     },
     {
       "id": "ep02-en-s11-school-conditioning",
@@ -354,8 +388,8 @@
         },
         {
           "step": "03",
-          "title": "Speaker Agreement",
-          "detail": "Monitor who actually endorses the final choice"
+          "title": "Agreement",
+          "detail": "Who agrees?"
         }
       ],
       "revealCuePatterns": [
@@ -363,17 +397,25 @@
         "paraphrase recognition",
         "multi-speaker agreement"
       ],
-      "endSec": 336,
-      "durationSec": 28,
+      "endSec": 339.54,
+      "durationSec": 31.54,
       "revealOffsetsSec": [
         14.05,
-        24.13,
-        26.63
-      ]
+        24.04,
+        26.74
+      ],
+      "guide": {
+        "subject": "Follow the speaker",
+        "question": "What information do you need to keep track of?",
+        "cueSec": 3.56,
+        "untilSec": 14.05
+      },
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep02-en-s13-map-not-terrain",
-      "startSec": 336,
+      "startSec": 339.54,
       "kind": "worked_example",
       "eyebrow": "CORE MENTAL MODEL",
       "headline": "Treat Printed Options as a Conceptual Map — Not the Terrain",
@@ -387,20 +429,22 @@
         "Step 1: Map \"financial budget\" to concepts of money, funding, or limits.",
         "Step 2: Link spoken \"don’t have the capital to fund\" instantly to Option A."
       ],
-      "answerReveal": "Map Concept → Match Disguised Spoken Terrain",
+      "answerReveal": "Capital → budget",
       "answerCuePattern": "capital to fund",
-      "endSec": 364,
-      "durationSec": 28,
-      "highlightOffsetSec": 6.11,
+      "endSec": 365.8,
+      "durationSec": 26.26,
+      "highlightOffsetSec": 2.57,
       "stepOffsetsSec": [
-        14.73,
-        26.31
+        11.19,
+        18.46
       ],
-      "answerOffsetSec": 26.66
+      "answerOffsetSec": 21.46,
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep02-en-s14-defense-against-literalism",
-      "startSec": 364,
+      "startSec": 365.8,
       "kind": "statement",
       "eyebrow": "FROM MENTAL MODEL TO 2026 INTERFACE",
       "headline": "Play Active Defense Against Literalism on a Digital Screen",
@@ -414,17 +458,23 @@
         "cognitive load",
         "idp thailand"
       ],
-      "endSec": 392,
-      "durationSec": 28,
+      "endSec": 394.649,
+      "durationSec": 28.849,
       "lineOffsetsSec": [
-        10.03,
-        18.15,
-        26.11
-      ]
+        8.23,
+        16.35,
+        24.31
+      ],
+      "guide": {
+        "subject": "Compare the two phrases",
+        "question": "Which words do the same job?",
+        "cueSec": 2.73,
+        "untilSec": 8.23
+      }
     },
     {
       "id": "ep02-en-s15-idp-oct6-hybrid",
-      "startSec": 392,
+      "startSec": 394.649,
       "kind": "hero",
       "eyebrow": "2026 DELIVERY DATA · IDP THAILAND",
       "headline": "Breaking the Binary Paper vs. Computer Choice",
@@ -452,17 +502,17 @@
         "october 6th, 2026",
         "press release"
       ],
-      "endSec": 420,
-      "durationSec": 28,
+      "endSec": 420.703,
+      "durationSec": 26.054,
       "revealOffsetsSec": [
-        11.95,
-        13.73,
-        24.53
+        9.301,
+        11.081,
+        21.881
       ]
     },
     {
       "id": "ep02-en-s16-listening-stays-digital",
-      "startSec": 420,
+      "startSec": 420.703,
       "kind": "comparison",
       "eyebrow": "WHAT THE HYBRID MODE MEANS FOR LISTENING",
       "headline": "Listening & Reading Stay 100% Screen-Based",
@@ -485,10 +535,10 @@
         "pencil and paper"
       ],
       "endSec": 448,
-      "durationSec": 28,
+      "durationSec": 27.297,
       "revealOffsetsSec": [
-        3.69,
-        13.37
+        2.987,
+        12.667
       ]
     },
     {
@@ -584,23 +634,31 @@
         "raw score of 30"
       ],
       "result": {
-        "label": "Key Principle",
-        "value": "Approximate Guide",
-        "explanation": "Published raw-to-band charts are statistical averages"
+        "label": "Conversion",
+        "value": "Approximate",
+        "explanation": "Varies by test."
       },
       "resultTone": "gold",
       "resultCuePattern": "band 7.0",
-      "endSec": 532,
-      "durationSec": 28,
+      "endSec": 535.528,
+      "durationSec": 31.528,
       "itemOffsetsSec": [
         10.21,
-        24.45
+        24.34
       ],
-      "resultOffsetSec": 26.67
+      "resultOffsetSec": 26.6,
+      "guide": {
+        "subject": "Practice scores",
+        "question": "How precise is a conversion chart?",
+        "cueSec": 4.44,
+        "untilSec": 10.21
+      },
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep02-en-s20-irt-statistical-fairness",
-      "startSec": 532,
+      "startSec": 535.528,
       "kind": "diagram",
       "eyebrow": "PSYCHOMETRIC FAIRNESS",
       "headline": "How Item Response Theory Protects Band Score Integrity",
@@ -627,11 +685,11 @@
         "slightly lower"
       ],
       "endSec": 562,
-      "durationSec": 30,
+      "durationSec": 26.472,
       "revealOffsetsSec": [
-        3.81,
-        13.81,
-        21.85
+        0.282,
+        10.282,
+        18.322
       ]
     },
     {
@@ -693,17 +751,19 @@
         "two to four speakers",
         "long multiple choice"
       ],
-      "endSec": 622,
-      "durationSec": 30,
+      "endSec": 623.503,
+      "durationSec": 31.503,
       "revealOffsetsSec": [
         4.29,
         11.01,
         26.55
-      ]
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep02-en-s23-30sec-overload",
-      "startSec": 622,
+      "startSec": 623.503,
       "kind": "statement",
       "eyebrow": "THE 30-SECOND COGNITIVE OVERLOAD",
       "headline": "Why Reading 5 Dense MCQs Wipes Your Brain Blank",
@@ -717,17 +777,17 @@
         "30 seconds",
         "completely wiped"
       ],
-      "endSec": 650,
-      "durationSec": 28,
+      "endSec": 651.102,
+      "durationSec": 27.599,
       "lineOffsetsSec": [
-        4.59,
-        8.51,
-        24.19
+        3.087,
+        7.007,
+        22.687
       ]
     },
     {
       "id": "ep02-en-s24-working-memory-bottleneck",
-      "startSec": 650,
+      "startSec": 651.102,
       "kind": "math_board",
       "eyebrow": "WHY READING EVERYTHING FAILS",
       "headline": "The 7-Item Working-Memory Bottleneck in 30 Seconds",
@@ -757,17 +817,17 @@
       },
       "resultTone": "sage",
       "resultCuePattern": "two pass",
-      "endSec": 678,
-      "durationSec": 28,
+      "endSec": 680.305,
+      "durationSec": 29.203,
       "itemOffsetsSec": [
-        6.29,
-        10.51
+        5.188,
+        9.408
       ],
-      "resultOffsetSec": 21.57
+      "resultOffsetSec": 20.468
     },
     {
       "id": "ep02-en-s25-pass1-stems-only",
-      "startSec": 678,
+      "startSec": 680.305,
       "kind": "worked_example",
       "eyebrow": "PART 3 TWO-PASS PREP · PASS 1 (0–15 SECONDS)",
       "headline": "Ignore A/B/C Completely — Tag Exact Question Parameters",
@@ -784,13 +844,13 @@
       "answerReveal": "Isolate the Exact Parameter Before Touching Options",
       "answerCuePattern": "main reason",
       "endSec": 706,
-      "durationSec": 28,
-      "highlightOffsetSec": 4.73,
+      "durationSec": 25.695,
+      "highlightOffsetSec": 2.425,
       "stepOffsetsSec": [
-        8.43,
-        18.59
+        6.125,
+        16.285
       ],
-      "answerOffsetSec": 18.94
+      "answerOffsetSec": 16.635
     },
     {
       "id": "ep02-en-s26-pass1-agree-to-change",
@@ -899,7 +959,13 @@
       "revealOffsetsSec": [
         12.23,
         14.75
-      ]
+      ],
+      "guide": {
+        "subject": "One lecturer or several students?",
+        "question": "Which voice is easier to follow?",
+        "cueSec": 6.73,
+        "untilSec": 12.23
+      }
     },
     {
       "id": "ep02-en-s30-part4-predictability",
@@ -930,7 +996,13 @@
       "revealOffsetsSec": [
         18.29,
         20.43
-      ]
+      ],
+      "guide": {
+        "subject": "Discussion → lecture",
+        "question": "What changes when there is only one speaker?",
+        "cueSec": 6.4,
+        "untilSec": 18.29
+      }
     },
     {
       "id": "ep02-en-s31-part4-gps-intro",
@@ -948,41 +1020,43 @@
         "gps system",
         "four-step blueprint"
       ],
-      "endSec": 876,
-      "durationSec": 30,
+      "endSec": 877.354,
+      "durationSec": 31.354,
       "lineOffsetsSec": [
         3.35,
         13.05,
         26.03
-      ]
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep02-en-s32a-part4-40sec-scan",
-      "startSec": 876,
+      "startSec": 877.354,
       "kind": "statement",
       "eyebrow": "PART 4 GPS BLUEPRINT · STEP 1A (40-SECOND PREVIEW)",
       "headline": "Use the 40-Second Preview to Tag All 10 Grammar Slots",
       "lines": [
         "Part 4 gives a longer ~40-second preview before speech begins",
         "Scan every blank from Q31 to Q40 with rapid grammatical analysis",
-        "Look at words immediately preceding each blank to tag word class"
+        "Read before each gap."
       ],
       "lineCuePatterns": [
         "40 seconds",
         "q31 to q40",
         "grammar slot"
       ],
-      "endSec": 896,
-      "durationSec": 20,
+      "endSec": 897.87,
+      "durationSec": 20.516,
       "lineOffsetsSec": [
-        6.05,
-        10.77,
-        18.31
+        4.696,
+        9.416,
+        16.956
       ]
     },
     {
       "id": "ep02-en-s32b-caused-by-a",
-      "startSec": 896,
+      "startSec": 897.87,
       "kind": "worked_example",
       "eyebrow": "PART 4 STEP 1A · DEFINING THE PUZZLE PIECE",
       "headline": "Predict Singular Noun, Plural, Adjective, Verb or Number",
@@ -993,22 +1067,22 @@
       ],
       "steps": [
         "Step 1: Check article cue: \"caused by a\" → singular noun.",
-        "Step 2: Tag singular/plural, adjective, verb, or number on all 10 blanks."
+        "Predict the word class."
       ],
-      "answerReveal": "Shape of Every Puzzle Piece Defined Before Audio Plays",
+      "answerReveal": "Predict before listening.",
       "answerCuePattern": "adjective",
-      "endSec": 916,
-      "durationSec": 20,
-      "highlightOffsetSec": 7.07,
+      "endSec": 919.8,
+      "durationSec": 21.93,
+      "highlightOffsetSec": 5.2,
       "stepOffsetsSec": [
-        10.07,
-        16.11
+        8.2,
+        14.24
       ],
-      "answerOffsetSec": 16.46
+      "answerOffsetSec": 14.59
     },
     {
       "id": "ep02-en-s33-part4-step1-headings",
-      "startSec": 916,
+      "startSec": 919.8,
       "kind": "diagram",
       "eyebrow": "PART 4 GPS BLUEPRINT · STEP 1B",
       "headline": "Use Bold Subheadings as Instant Re-Sync Checkpoints",
@@ -1034,17 +1108,17 @@
         "historical background",
         "modern applications"
       ],
-      "endSec": 946,
-      "durationSec": 30,
+      "endSec": 946.74,
+      "durationSec": 26.94,
       "revealOffsetsSec": [
-        4.65,
-        13.03,
-        24.25
+        0.85,
+        9.23,
+        20.45
       ]
     },
     {
       "id": "ep02-en-s34-part4-step2-signposting",
-      "startSec": 946,
+      "startSec": 946.74,
       "kind": "diagram",
       "eyebrow": "PART 4 GPS BLUEPRINT · STEP 2A",
       "headline": "Track Verbal Street Signs (Academic Signposting)",
@@ -1056,31 +1130,39 @@
         },
         {
           "step": "02",
-          "title": "Verbal Street Signs",
-          "detail": "\"Turning now to...\" · \"Moving on to the second phase...\""
+          "title": "Signal",
+          "detail": "“Turning now…”"
         },
         {
           "step": "03",
-          "title": "Heading Lock",
-          "detail": "Spoken transitions map cleanly onto bold headings"
+          "title": "Listen",
+          "detail": "Where next?"
         }
       ],
       "revealCuePatterns": [
         "academic signposting",
         "turning now to",
-        "bold headings"
+        "turning now to"
       ],
-      "endSec": 976,
-      "durationSec": 30,
+      "endSec": 978.5,
+      "durationSec": 31.76,
       "revealOffsetsSec": [
-        11.03,
-        25.53,
-        28.17
-      ]
+        10.29,
+        24.79,
+        27.43
+      ],
+      "guide": {
+        "subject": "Verbal signposts",
+        "question": "Is the speaker moving on or giving an example?",
+        "cueSec": 2.86,
+        "untilSec": 10.29
+      },
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep02-en-s35-part4-micro-signposts",
-      "startSec": 976,
+      "startSec": 978.5,
       "kind": "statement",
       "eyebrow": "PART 4 GPS BLUEPRINT · STEP 2B",
       "headline": "Micro-Signposts Signal an Answer Word Is Seconds Away",
@@ -1094,17 +1176,17 @@
         "answer is imminent",
         "step three"
       ],
-      "endSec": 1004,
-      "durationSec": 28,
+      "endSec": 1005.578,
+      "durationSec": 27.078,
       "lineOffsetsSec": [
-        4.67,
-        16.25,
-        25.41
+        2.17,
+        13.75,
+        22.91
       ]
     },
     {
       "id": "ep02-en-s36-part4-step3-verbatim",
-      "startSec": 1004,
+      "startSec": 1005.578,
       "kind": "comparison",
       "eyebrow": "PART 4 GPS BLUEPRINT · STEP 3",
       "headline": "Disguised Surrounding Sentence vs. Verbatim Answer Word",
@@ -1127,10 +1209,10 @@
         "verbatim"
       ],
       "endSec": 1034,
-      "durationSec": 30,
+      "durationSec": 28.422,
       "revealOffsetsSec": [
-        0.53,
-        22.43
+        0.15,
+        20.852
       ]
     },
     {
@@ -1155,65 +1237,71 @@
         10.33,
         12.71,
         21.31
-      ]
+      ],
+      "guide": {
+        "subject": "Listen for the missing form",
+        "question": "Can the spoken word fit the blank unchanged?",
+        "cueSec": 4.24,
+        "untilSec": 10.33
+      }
     },
     {
       "id": "ep02-en-s38-sim1-amphibians",
       "startSec": 1062,
       "kind": "worked_example",
       "eyebrow": "STEP 3 SIMULATION 1 · PARAPHRASE MAPPING",
-      "headline": "Mapping Paraphrased Triggers to Exact Spoken \"Amphibians\"",
+      "headline": "Which population declined?",
       "prompt": "Printed paper: \"Rapid decline in _____ populations.\"",
-      "statement": "Audio: \"Numbers of amphibians dropped sharply over the decade.\"",
+      "statement": "Listen for the missing noun. The words around it may change.",
       "highlightWords": [
-        "dropped sharply",
-        "Numbers of"
+        "noun"
       ],
       "steps": [
-        "Step 1: \"dropped sharply\" = rapid decline · \"numbers of\" = populations.",
-        "Step 2: Exact word nestled inside the paraphrases → amphibians."
+        "Numbers of amphibians dropped sharply.",
+        "Step 1: \"dropped sharply\" = rapid decline · \"numbers of\" = populations."
       ],
       "answerReveal": "Verbatim Entry: amphibians",
       "answerCuePattern": "amphibians",
-      "endSec": 1092,
-      "durationSec": 30,
+      "endSec": 1093.378,
+      "durationSec": 31.378,
       "highlightOffsetSec": 12.15,
       "stepOffsetsSec": [
-        19.49,
-        27.51
+        14,
+        21
       ],
-      "answerOffsetSec": 27.86
+      "answerOffsetSec": 27.9,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep02-en-s39-sim2-earthquakes",
-      "startSec": 1092,
+      "startSec": 1093.378,
       "kind": "worked_example",
       "eyebrow": "STEP 3 SIMULATION 2 · CRYPTOGRAPHIC CODE",
-      "headline": "Mapping Paraphrased Triggers to Exact Spoken \"Earthquakes\"",
+      "headline": "What must the structure withstand?",
       "prompt": "Printed paper: \"Built to withstand severe _____.\"",
-      "statement": "Audio: \"Engineered to survive intense earthquakes.\"",
+      "statement": "Listen for the missing noun. The words around it may change.",
       "highlightWords": [
-        "Engineered to survive",
-        "intense"
+        "noun"
       ],
       "steps": [
-        "Step 1: \"engineered to survive\" = built to withstand · \"intense\" = severe.",
-        "Step 2: Spoken word fitting the blank verbatim → earthquakes."
+        "Engineered to survive intense earthquakes.",
+        "Step 1: \"engineered to survive\" = built to withstand · \"intense\" = severe."
       ],
       "answerReveal": "Verbatim Entry: earthquakes",
       "answerCuePattern": "earthquakes",
-      "endSec": 1122,
-      "durationSec": 30,
-      "highlightOffsetSec": 13.55,
+      "endSec": 1123.378,
+      "durationSec": 30.0,
+      "highlightOffsetSec": 12.172,
       "stepOffsetsSec": [
-        19.93,
-        27.01
+        12.622,
+        19.622
       ],
-      "answerOffsetSec": 27.36
+      "answerOffsetSec": 26.522
     },
     {
       "id": "ep02-en-s40-part4-step4-intro",
-      "startSec": 1122,
+      "startSec": 1123.378,
       "kind": "statement",
       "eyebrow": "PART 4 GPS BLUEPRINT · STEP 4",
       "headline": "Ultimate Defensive Maneuver: Always Track 1 Question Ahead",
@@ -1227,17 +1315,19 @@
         "one question ahead",
         "simultaneously"
       ],
-      "endSec": 1150,
-      "durationSec": 28,
+      "endSec": 1152.498,
+      "durationSec": 29.12,
       "lineOffsetsSec": [
-        5.29,
-        13.25,
-        24.03
-      ]
+        3.912,
+        11.872,
+        23.422
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep02-en-s41-part4-step4-cascade",
-      "startSec": 1150,
+      "startSec": 1152.498,
       "kind": "comparison",
       "eyebrow": "WHY DUAL TRACKING SAVES YOUR SCORE",
       "headline": "Single-Blank Tunnel Vision vs. Horizon Protection",
@@ -1259,16 +1349,16 @@
         "waiting indefinitely",
         "miss 34"
       ],
-      "endSec": 1176,
-      "durationSec": 26,
+      "endSec": 1176.74,
+      "durationSec": 24.242,
       "revealOffsetsSec": [
-        9.59,
-        20.27
+        7.092,
+        17.772
       ]
     },
     {
       "id": "ep02-en-s42-bridge-to-makeovers",
-      "startSec": 1176,
+      "startSec": 1176.74,
       "kind": "statement",
       "eyebrow": "FROM BLUEPRINTS TO LIVE MAKEOVERS",
       "headline": "Accept One Loss Fast — Now Test Every Trap Live",
@@ -1283,11 +1373,11 @@
         "makeovers"
       ],
       "endSec": 1206,
-      "durationSec": 30,
+      "durationSec": 29.26,
       "lineOffsetsSec": [
-        0.91,
-        8.81,
-        19.05
+        0.17,
+        8.07,
+        18.31
       ]
     },
     {
@@ -1318,17 +1408,25 @@
         "option b",
         "rooftop gardens"
       ],
-      "endSec": 1234,
-      "durationSec": 28,
+      "endSec": 1236.141,
+      "durationSec": 30.141,
       "revealOffsetsSec": [
         20.19,
         22.91,
         25.17
-      ]
+      ],
+      "guide": {
+        "subject": "Sam and Priya",
+        "question": "Listen for what they decide together.",
+        "cueSec": 6.52,
+        "untilSec": 20.19
+      },
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep02-en-s44-all-options-baited",
-      "startSec": 1234,
+      "startSec": 1236.141,
       "kind": "comparison",
       "eyebrow": "MAKEOVER 1 · WHY BAND 6.5 FALLS FOR BAIT",
       "headline": "Every Single Option Gets Mentioned Out Loud",
@@ -1341,25 +1439,31 @@
           "right": "Mentioning an option never proves agreement"
         },
         {
-          "label": "Bait A",
-          "left": "Hears \"cost figures\" → clicks A fast",
-          "right": "Passive matching walks straight into trap"
+          "label": "Cost",
+          "left": "Click A",
+          "right": "Wait for agreement"
         }
       ],
       "revealCuePatterns": [
         "chef interviews",
         "cost figures"
       ],
-      "endSec": 1260,
-      "durationSec": 26,
+      "endSec": 1262.13,
+      "durationSec": 25.989,
       "revealOffsetsSec": [
-        14.93,
-        21.23
-      ]
+        12.789,
+        19.089
+      ],
+      "guide": {
+        "subject": "Three possible answers",
+        "question": "Does mentioning an option mean choosing it?",
+        "cueSec": 7.179,
+        "untilSec": 12.789
+      }
     },
     {
       "id": "ep02-en-s45-polite-disagreement-culture",
-      "startSec": 1260,
+      "startSec": 1262.13,
       "kind": "statement",
       "eyebrow": "BRITISH & AUSTRALIAN ACADEMIC CULTURE",
       "headline": "Track Attitude & Consensus Beneath Polite Disagreement",
@@ -1373,17 +1477,19 @@
         "attitude and consensus",
         "terrible idea"
       ],
-      "endSec": 1288,
-      "durationSec": 28,
+      "endSec": 1289.614,
+      "durationSec": 27.484,
       "lineOffsetsSec": [
-        3.19,
-        9.95,
-        24.67
-      ]
+        1.06,
+        7.82,
+        22.54
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep02-en-s46-sam-suggests-c",
-      "startSec": 1288,
+      "startSec": 1289.614,
       "kind": "worked_example",
       "eyebrow": "MAKEOVER 1 · TURN 1 (SAM PROPOSES C)",
       "headline": "Do NOT Click Option C When Sam First Suggests It",
@@ -1398,18 +1504,18 @@
       ],
       "answerReveal": "Wait for Priya’s Response Before Clicking Anything",
       "answerCuePattern": "wait for agreement",
-      "endSec": 1314,
-      "durationSec": 26,
-      "highlightOffsetSec": 18.53,
+      "endSec": 1317.09,
+      "durationSec": 27.476,
+      "highlightOffsetSec": 16.916,
       "stepOffsetsSec": [
-        18.78,
-        19.13
+        17.166,
+        17.516
       ],
-      "answerOffsetSec": 19.48
+      "answerOffsetSec": 17.866
     },
     {
       "id": "ep02-en-s47-priya-protects-c",
-      "startSec": 1314,
+      "startSec": 1317.09,
       "kind": "worked_example",
       "eyebrow": "MAKEOVER 1 · TURN 2 (PRIYA PROTECTS C, FLOATS A)",
       "headline": "Polite Rejection Kills C — Now Hold Through Option A",
@@ -1421,22 +1527,22 @@
       ],
       "steps": [
         "Step 1: \"Keep those\" eliminates Option C immediately.",
-        "Step 2: Priya floats cost figures (Option A) — wait for Sam’s reply!"
+        "Priya suggests A."
       ],
-      "answerReveal": "C Eliminated · A Pending Sam’s Counter-Response",
+      "answerReveal": "Wait for Sam.",
       "answerCuePattern": "hold the line",
-      "endSec": 1340,
-      "durationSec": 26,
-      "highlightOffsetSec": 8.57,
+      "endSec": 1343.6,
+      "durationSec": 26.51,
+      "highlightOffsetSec": 5.48,
       "stepOffsetsSec": [
-        9.57,
-        23.15
+        6.48,
+        20.06
       ],
-      "answerOffsetSec": 23.5
+      "answerOffsetSec": 20.41
     },
     {
       "id": "ep02-en-s48-sam-protects-a",
-      "startSec": 1340,
+      "startSec": 1343.6,
       "kind": "worked_example",
       "eyebrow": "MAKEOVER 1 · TURN 3 (FINAL NEGOTIATION)",
       "headline": "Sam Responds on Option A — Wait for Mutual Agreement",
@@ -1445,24 +1551,24 @@
       "highlightWords": [
         "defends the budget table"
       ],
-      "highlightOffsetSec": 4.5,
+      "highlightOffsetSec": 0.9,
       "steps": [
         "Step 1: Sam defends Option A (\"nobody will believe they are viable without it\") → A eliminated.",
         "Step 2: Sam floats 19th-century gardens → Priya says \"Good call! Drop the background section\"."
       ],
       "stepOffsetsSec": [
-        5.5,
-        22
+        1.9,
+        18.4
       ],
       "answerReveal": "Consensus Locked: Option B (Drop Background = Historical Timeline)",
-      "answerOffsetSec": 22.61,
+      "answerOffsetSec": 19.01,
       "answerCuePattern": "background section",
-      "endSec": 1370,
-      "durationSec": 30
+      "endSec": 1371.434,
+      "durationSec": 27.834
     },
     {
       "id": "ep02-en-s49-makeover1-arc-takeaway",
-      "startSec": 1370,
+      "startSec": 1371.434,
       "kind": "comparison",
       "eyebrow": "MAKEOVER 1 · NEGOTIATION ARC TAKEAWAY",
       "headline": "Chasing Isolated Nouns vs. Tracking the Full Negotiation Arc",
@@ -1485,10 +1591,10 @@
         "isolated nouns"
       ],
       "endSec": 1400,
-      "durationSec": 30,
+      "durationSec": 28.566,
       "revealOffsetsSec": [
-        5.45,
-        13.85
+        4.016,
+        12.416
       ]
     },
     {
@@ -1507,17 +1613,19 @@
         "seal tiny",
         "one word only"
       ],
-      "endSec": 1428,
-      "durationSec": 28,
+      "endSec": 1430.563,
+      "durationSec": 30.563,
       "lineOffsetsSec": [
         7.31,
         19.03,
         25.27
-      ]
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep02-en-s51-roman-audio",
-      "startSec": 1428,
+      "startSec": 1430.563,
       "kind": "worked_example",
       "eyebrow": "MAKEOVER 2 · SPOKEN LECTURE TRACK",
       "headline": "Not One Trigger Phrase Matches the Printed Note Verbatim",
@@ -1533,18 +1641,18 @@
       ],
       "answerReveal": "Masterclass in Dynamic Paraphrase Mapping",
       "answerCuePattern": "paraphrase mapping",
-      "endSec": 1456,
-      "durationSec": 28,
-      "highlightOffsetSec": 11.87,
+      "endSec": 1457.628,
+      "durationSec": 27.065,
+      "highlightOffsetSec": 9.307,
       "stepOffsetsSec": [
-        12.12,
-        17.77
+        9.557,
+        15.207
       ],
-      "answerOffsetSec": 24.63
+      "answerOffsetSec": 22.067
     },
     {
       "id": "ep02-en-s52-roman-paraphrase-matrix",
-      "startSec": 1456,
+      "startSec": 1457.628,
       "kind": "comparison",
       "eyebrow": "MAKEOVER 2 · PARAPHRASE MATRIX",
       "headline": "Every Cue Around Blank 36 Was Disguised — Except the Target Word",
@@ -1572,17 +1680,23 @@
         "microscopic",
         "cracks"
       ],
-      "endSec": 1484,
-      "durationSec": 28,
+      "endSec": 1484.852,
+      "durationSec": 27.224,
       "revealOffsetsSec": [
-        12.55,
-        21.49,
-        21.84
-      ]
+        10.922,
+        19.862,
+        20.212
+      ],
+      "guide": {
+        "subject": "Check the gap",
+        "question": "Which clue comes immediately before it?",
+        "cueSec": 2.912,
+        "untilSec": 10.922
+      }
     },
     {
       "id": "ep02-en-s53-plural-s-cracks-why",
-      "startSec": 1484,
+      "startSec": 1484.852,
       "kind": "statement",
       "eyebrow": "CRITICAL INSIGHT · THE PLURAL -S",
       "headline": "Why the Final -s on \"Cracks\" Is Mathematically Devastating",
@@ -1596,17 +1710,23 @@
         "trivial",
         "devastating"
       ],
-      "endSec": 1512,
-      "durationSec": 28,
+      "endSec": 1514.474,
+      "durationSec": 29.622,
       "lineOffsetsSec": [
-        17.39,
-        23.61,
-        25.93
-      ]
+        16.538,
+        22.758,
+        25.078
+      ],
+      "guide": {
+        "subject": "A final consonant",
+        "question": "Does the recording refer to one or several?",
+        "cueSec": 5.788,
+        "untilSec": 16.538
+      }
     },
     {
       "id": "ep02-en-s54-seal-tiny-grammar",
-      "startSec": 1512,
+      "startSec": 1514.474,
       "kind": "worked_example",
       "eyebrow": "GRAMMAR SLOT ENFORCEMENT",
       "headline": "Zero Article Before \"Tiny\" Demands Plural \"Cracks\"",
@@ -1620,20 +1740,22 @@
         "Step 1: IELTS tests grammar awareness simultaneously with listening.",
         "Step 2: You cannot grammatically say \"seal tiny crack\"."
       ],
-      "answerReveal": "Grammar Slot Absolutely Demands a Plural Noun",
+      "answerReveal": "Use cracks.",
       "answerCuePattern": "seal tiny crack",
-      "endSec": 1542,
-      "durationSec": 30,
-      "highlightOffsetSec": 13.25,
+      "endSec": 1545.4,
+      "durationSec": 30.926,
+      "highlightOffsetSec": 10.776,
       "stepOffsetsSec": [
-        13.5,
-        28.65
+        14.526,
+        21.526
       ],
-      "answerOffsetSec": 28.8
+      "answerOffsetSec": 26.126,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep02-en-s55-binary-zero-credit",
-      "startSec": 1542,
+      "startSec": 1545.4,
       "kind": "comparison",
       "eyebrow": "ZERO PARTIAL CREDIT REALITY",
       "headline": "Exact Morphological Match (\"cracks\") or Instant Zero",
@@ -1656,11 +1778,17 @@
         "binary outcome"
       ],
       "endSec": 1572,
-      "durationSec": 30,
+      "durationSec": 26.6,
       "revealOffsetsSec": [
-        16.71,
-        20.21
-      ]
+        13.31,
+        16.81
+      ],
+      "guide": {
+        "subject": "Compare the word endings",
+        "question": "Which form did the speaker actually say?",
+        "cueSec": 7.81,
+        "untilSec": 13.31
+      }
     },
     {
       "id": "ep02-en-s56-makeover3-options",
@@ -1676,24 +1804,32 @@
         },
         {
           "step": "C · D",
-          "title": "No Proof · Biased Funding",
-          "detail": "C: lacks statistical proof · D: biased funding"
+          "title": "Weak data",
+          "detail": "Biased funding"
         }
       ],
       "revealCuePatterns": [
         "matching task",
         "evaluating"
       ],
-      "endSec": 1602,
-      "durationSec": 30,
+      "endSec": 1603.0,
+      "durationSec": 31.0,
       "revealOffsetsSec": [
         14.65,
-        17.35
-      ]
+        25.8
+      ],
+      "guide": {
+        "subject": "The Henderson report",
+        "question": "Which view does question 26 ask you to identify?",
+        "cueSec": 6.7,
+        "untilSec": 14.65
+      },
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep02-en-s57-henderson-transcript",
-      "startSec": 1602,
+      "startSec": 1603.0,
       "kind": "worked_example",
       "eyebrow": "MAKEOVER 3 · HENDERSON REPORT AUDIO",
       "headline": "Two Positive Concessions Followed by One Fatal Flaw",
@@ -1710,18 +1846,18 @@
       ],
       "answerReveal": "Watch How Anchoring Bias Trips Band 6.5 Listeners",
       "answerCuePattern": "anchoring bias",
-      "endSec": 1632,
-      "durationSec": 30,
-      "highlightOffsetSec": 16.03,
+      "endSec": 1632.483,
+      "durationSec": 29.483,
+      "highlightOffsetSec": 15.03,
       "stepOffsetsSec": [
-        16.99,
-        20.97
+        15.99,
+        19.97
       ],
-      "answerOffsetSec": 25.11
+      "answerOffsetSec": 24.11
     },
     {
       "id": "ep02-en-s58-henderson-anchoring-trap",
-      "startSec": 1632,
+      "startSec": 1632.483,
       "kind": "comparison",
       "eyebrow": "MAKEOVER 3 · BAND 6.5 ANCHORING TRAP",
       "headline": "Why Opposites Confuse Band 6.5 Listeners",
@@ -1744,10 +1880,10 @@
         "plenty of charts"
       ],
       "endSec": 1660,
-      "durationSec": 28,
+      "durationSec": 27.517,
       "revealOffsetsSec": [
-        3.81,
-        13.69
+        3.327,
+        13.207
       ]
     },
     {
@@ -1768,18 +1904,20 @@
       ],
       "answerReveal": "Confirmed Match for Q26: Option B (A & C Eliminated)",
       "answerCuePattern": "eliminate options",
-      "endSec": 1690,
-      "durationSec": 30,
+      "endSec": 1693.264,
+      "durationSec": 33.264,
       "highlightOffsetSec": 3.31,
       "stepOffsetsSec": [
         10.07,
         16.15
       ],
-      "answerOffsetSec": 27.93
+      "answerOffsetSec": 27.93,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep02-en-s60a-concession-sleight",
-      "startSec": 1690,
+      "startSec": 1693.264,
       "kind": "statement",
       "eyebrow": "MAKEOVER 3 TAKEAWAY",
       "headline": "Concessions Eliminate Distractors Before the Fatal Flaw",
@@ -1793,17 +1931,17 @@
         "appendix",
         "sleight of hand|slide of hand"
       ],
-      "endSec": 1716,
-      "durationSec": 26,
+      "endSec": 1717.295,
+      "durationSec": 24.031,
       "lineOffsetsSec": [
-        6.07,
-        18.57,
-        19.39
+        2.806,
+        15.306,
+        16.126
       ]
     },
     {
       "id": "ep02-en-s60b-internal-l1-traps",
-      "startSec": 1716,
+      "startSec": 1717.295,
       "kind": "statement",
       "eyebrow": "SHIFT TO INTERNAL BRAIN TRAPS",
       "headline": "What Happens When Your Own Brain Creates the Trap?",
@@ -1817,17 +1955,23 @@
         "l1 interference",
         "idp"
       ],
-      "endSec": 1744,
-      "durationSec": 28,
+      "endSec": 1746.394,
+      "durationSec": 29.099,
       "lineOffsetsSec": [
-        9.37,
-        16.23,
-        25.47
-      ]
+        8.725,
+        14.935,
+        24.175
+      ],
+      "guide": {
+        "subject": "More than one voice",
+        "question": "Whose view matters for this question?",
+        "cueSec": 2.505,
+        "untilSec": 8.725
+      }
     },
     {
       "id": "ep02-en-s61-trap1-speaker-identity",
-      "startSec": 1744,
+      "startSec": 1746.394,
       "kind": "statement",
       "eyebrow": "L1 & COGNITIVE PITFALL 1 · SPEAKER IDENTITY",
       "headline": "Trap 1: Solving the Wrong Speaker’s Opinion Under Stress",
@@ -1841,17 +1985,23 @@
         "mechanism",
         "specific speaker"
       ],
-      "endSec": 1772,
-      "durationSec": 28,
+      "endSec": 1773.026,
+      "durationSec": 26.632,
       "lineOffsetsSec": [
-        11.49,
-        17.43,
-        22.99
-      ]
+        9.096,
+        15.036,
+        20.596
+      ],
+      "guide": {
+        "subject": "A correct detail from the wrong person",
+        "question": "Check the name in the question first.",
+        "cueSec": 1.346,
+        "untilSec": 9.096
+      }
     },
     {
       "id": "ep02-en-s62-dopamine-wrong-puzzle",
-      "startSec": 1772,
+      "startSec": 1773.026,
       "kind": "worked_example",
       "eyebrow": "HOW SPEAKER CONFUSION HAPPENS",
       "headline": "The Dopamine Surge of Solving the Wrong Puzzle",
@@ -1862,22 +2012,22 @@
       ],
       "steps": [
         "Step 1: Candidate understands Liam perfectly and clicks the matching option.",
-        "Step 2: Feels dopamine relief — completely forgetting the stem asked for MAYA!"
+        "The first match feels reassuring."
       ],
       "answerReveal": "Understanding Liam Perfectly Still Solves the Wrong Puzzle",
       "answerCuePattern": "liam",
-      "endSec": 1800,
-      "durationSec": 28,
-      "highlightOffsetSec": 17.17,
+      "endSec": 1801.972,
+      "durationSec": 28.946,
+      "highlightOffsetSec": 16.144,
       "stepOffsetsSec": [
-        20.33,
-        20.68
+        19.304,
+        19.654
       ],
-      "answerOffsetSec": 21.03
+      "answerOffsetSec": 20.004
     },
     {
       "id": "ep02-en-s62b-aggressive-filtering",
-      "startSec": 1800,
+      "startSec": 1801.972,
       "kind": "statement",
       "eyebrow": "SPEAKER IDENTITY FIX · CALIBRATION",
       "headline": "Defeat Wrong-Person Traps With Aggressive Voice Filtering",
@@ -1891,17 +2041,23 @@
         "first 10 seconds",
         "gender and tone"
       ],
-      "endSec": 1828,
-      "durationSec": 28,
+      "endSec": 1829.102,
+      "durationSec": 27.13,
       "lineOffsetsSec": [
-        11.07,
-        19.13,
-        24.17
-      ]
+        9.098,
+        17.158,
+        22.198
+      ],
+      "guide": {
+        "subject": "Track the target speaker",
+        "question": "Who accepts or rejects the idea?",
+        "cueSec": 1.608,
+        "untilSec": 9.098
+      }
     },
     {
       "id": "ep02-en-s63-voice-mapping-10sec",
-      "startSec": 1828,
+      "startSec": 1829.102,
       "kind": "diagram",
       "eyebrow": "SPEAKER IDENTITY FIX · FIRST 10 SECONDS",
       "headline": "Calibrate Voice-to-Name Mapping During the Preamble",
@@ -1928,11 +2084,11 @@
         "mentally mute"
       ],
       "endSec": 1856,
-      "durationSec": 28,
+      "durationSec": 26.898,
       "revealOffsetsSec": [
-        3.37,
-        6.45,
-        19.09
+        2.268,
+        5.348,
+        17.988
       ]
     },
     {
@@ -1959,16 +2115,24 @@
         "totally agree",
         "wrong option"
       ],
-      "endSec": 1884,
-      "durationSec": 28,
+      "endSec": 1887.54,
+      "durationSec": 31.54,
       "revealOffsetsSec": [
         11.19,
         23.53
-      ]
+      ],
+      "guide": {
+        "subject": "Listen for agreement",
+        "question": "Does the named speaker adopt the suggestion?",
+        "cueSec": 3.74,
+        "untilSec": 11.19
+      },
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep02-en-s65-spelling-minefield-intro",
-      "startSec": 1884,
+      "startSec": 1887.54,
       "kind": "statement",
       "eyebrow": "L1 PITFALL 2 · ACADEMIC SPELLING MINEFIELD",
       "headline": "Your Ear Caught the Word — Can Your Hand Produce Every Letter?",
@@ -1983,11 +2147,11 @@
         "spelling"
       ],
       "endSec": 1912,
-      "durationSec": 28,
+      "durationSec": 24.46,
       "lineOffsetsSec": [
-        0.3,
-        13.25,
-        16.37
+        0.15,
+        9.71,
+        12.83
       ]
     },
     {
@@ -2006,17 +2170,17 @@
         "memorization",
         "rhythm"
       ],
-      "endSec": 1938,
-      "durationSec": 26,
+      "endSec": 1939.59,
+      "durationSec": 27.59,
       "lineOffsetsSec": [
-        7.43,
+        8.14,
         11.35,
         23.03
       ]
     },
     {
       "id": "ep02-en-s66-stress-timed-vs-syllable",
-      "startSec": 1938,
+      "startSec": 1939.59,
       "kind": "comparison",
       "eyebrow": "LINGUISTIC ROOT CAUSE · SCHWA REDUCTION",
       "headline": "English Stress-Timed Schwas vs. Thai Syllable-Timed Tones",
@@ -2039,11 +2203,17 @@
         "tonal language"
       ],
       "endSec": 1966,
-      "durationSec": 28,
+      "durationSec": 26.41,
       "revealOffsetsSec": [
-        12.57,
-        20.35
-      ]
+        10.98,
+        18.76
+      ],
+      "guide": {
+        "subject": "Strong and weak syllables",
+        "question": "Where do vowels become shorter?",
+        "cueSec": 2.43,
+        "untilSec": 10.98
+      }
     },
     {
       "id": "ep02-en-s67-slurring-archaeology",
@@ -2081,24 +2251,26 @@
       "lines": [
         "UK spelling uses A-R-C-H-A-E-O-L-O-G-Y (note: IELTS accepts US \"archeology\")",
         "Any genuine dropped silent letter (e.g., \"archaelogy\", \"enviroment\") earns 0",
-        "Next: audit 5 high-risk Part 4 academic words letter by letter"
+        "Next · five spelling traps"
       ],
       "lineCuePatterns": [
         "a-r-c-h-e-o-l-o-g-y",
         "entire 1\\.0 mark",
         "five incredibly lethal"
       ],
-      "endSec": 2022,
-      "durationSec": 28,
+      "endSec": 2025.46,
+      "durationSec": 31.46,
       "lineOffsetsSec": [
         0.3,
         11.03,
-        26.69
-      ]
+        26.66
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep02-en-s68-lethal-words-12",
-      "startSec": 2022,
+      "startSec": 2025.46,
       "kind": "diagram",
       "eyebrow": "5 LETHAL PART 4 SPELLING WORDS · #1 & #2",
       "headline": "Audit Your Exact Letters: Archaeology & Hypothesis",
@@ -2111,23 +2283,29 @@
         {
           "step": "02",
           "title": "hypothesis",
-          "detail": "No I in middle, no E at end: H-Y-P-O-T-H-E-S-I-S"
+          "detail": "Check the ending."
         }
       ],
       "revealCuePatterns": [
         "a-r-c-h-a-e-o-l-o-g-y",
         "hypothesis"
       ],
-      "endSec": 2050,
-      "durationSec": 28,
+      "endSec": 2053.8,
+      "durationSec": 28.34,
       "revealOffsetsSec": [
-        16.35,
-        23.45
-      ]
+        12.89,
+        19.99
+      ],
+      "guide": {
+        "subject": "A spelling check",
+        "question": "Which letters are easy to miss?",
+        "cueSec": 6.58,
+        "untilSec": 12.89
+      }
     },
     {
       "id": "ep02-en-s69-lethal-words-3",
-      "startSec": 2050,
+      "startSec": 2053.8,
       "kind": "worked_example",
       "eyebrow": "5 LETHAL PART 4 SPELLING WORDS · #3",
       "headline": "Phenomenon: The Schwa Traps \"E\" Into Looking Like \"I\"",
@@ -2138,22 +2316,22 @@
       ],
       "steps": [
         "Step 1: Spot the trap — middle vowel is E, never I.",
-        "Step 2: Verify exact sequence: P-H-E-N-O-M-E-N-O-N."
+        "Check the vowels."
       ],
-      "answerReveal": "Exact Spelling: P-H-E-N-O-M-E-N-O-N",
+      "answerReveal": "phenomenon",
       "answerCuePattern": "p-h-e-n-o-m-e-n-o-n",
-      "endSec": 2080,
-      "durationSec": 30,
-      "highlightOffsetSec": 14.03,
+      "endSec": 2082.31,
+      "durationSec": 28.51,
+      "highlightOffsetSec": 10.23,
       "stepOffsetsSec": [
-        24.95,
-        27.41
+        21.15,
+        23.61
       ],
-      "answerOffsetSec": 27.76
+      "answerOffsetSec": 23.96
     },
     {
       "id": "ep02-en-s70-lethal-words-45",
-      "startSec": 2080,
+      "startSec": 2082.31,
       "kind": "worked_example",
       "eyebrow": "5 LETHAL PART 4 SPELLING WORDS · #4",
       "headline": "Word #4: Sustainability — Keep the Hidden \"A\" in Sustain",
@@ -2164,22 +2342,22 @@
       ],
       "steps": [
         "Step 1: Verify the root first: S-U-S-T-A-I-N (keep A-I intact).",
-        "Step 2: Attach the suffix cleanly: S-U-S-T-A-I-N-A-B-I-L-I-T-Y."
+        "Add the suffix."
       ],
-      "answerReveal": "Exact Spelling: S-U-S-T-A-I-N-A-B-I-L-I-T-Y",
+      "answerReveal": "sustainability",
       "answerCuePattern": "s-u-s-t",
-      "endSec": 2106,
-      "durationSec": 26,
-      "highlightOffsetSec": 11.61,
+      "endSec": 2107.53,
+      "durationSec": 25.22,
+      "highlightOffsetSec": 9.3,
       "stepOffsetsSec": [
-        11.86,
-        19.37
+        9.55,
+        17.06
       ],
-      "answerOffsetSec": 19.72
+      "answerOffsetSec": 17.41
     },
     {
       "id": "ep02-en-s70b-architecture-trap",
-      "startSec": 2106,
+      "startSec": 2107.53,
       "kind": "worked_example",
       "eyebrow": "5 LETHAL PART 4 SPELLING WORDS · #5",
       "headline": "Word #5: Architecture — Watch CH (/k/) & Interior Vowels",
@@ -2196,13 +2374,13 @@
       "answerReveal": "Exact Spelling: A-R-C-H-I-T-E-C-T-U-R-E",
       "answerCuePattern": "a-r-c-h-i",
       "endSec": 2130,
-      "durationSec": 24,
-      "highlightOffsetSec": 3.23,
+      "durationSec": 22.47,
+      "highlightOffsetSec": 1.7,
       "stepOffsetsSec": [
-        3.48,
-        10.33
+        1.95,
+        8.8
       ],
-      "answerOffsetSec": 10.68
+      "answerOffsetSec": 9.15
     },
     {
       "id": "ep02-en-s71-admin-precision",
@@ -2298,12 +2476,12 @@
       ],
       "answerReveal": "Confirmed Mutual Problem: Difficulty Logging In / Login Process",
       "answerOffsetSec": 21.8,
-      "endSec": 2242,
-      "durationSec": 26
+      "endSec": 2242.772,
+      "durationSec": 26.772
     },
     {
       "id": "ep02-en-s75-drill-a-debrief-1",
-      "startSec": 2242,
+      "startSec": 2242.772,
       "kind": "comparison",
       "eyebrow": "DRILL A · WHY TECHNICAL BUZZWORDS WERE BAIT",
       "headline": "Both Students Liked the Graphing Engine & Charts",
@@ -2326,10 +2504,10 @@
         "problem they experienced"
       ],
       "endSec": 2272,
-      "durationSec": 30,
+      "durationSec": 29.228,
       "revealOffsetsSec": [
-        1.01,
-        18.95
+        0.238,
+        18.178
       ]
     },
     {
@@ -2353,8 +2531,14 @@
       "lineOffsetsSec": [
         11.37,
         17.39,
-        24.11
-      ]
+        25.16
+      ],
+      "guide": {
+        "subject": "Listen to the reaction",
+        "question": "Does the speaker approve or object?",
+        "cueSec": 5.0,
+        "untilSec": 11.37
+      }
     },
     {
       "id": "ep02-en-s77-drill-b-birds",
@@ -2376,14 +2560,16 @@
         14,
         21
       ],
-      "answerReveal": "Verified Verbatim Entry: HEARTS (Plural H-E-A-R-T-S)",
+      "answerReveal": "HEARTS · plural",
       "answerOffsetSec": 26.8,
-      "endSec": 2332,
-      "durationSec": 30
+      "endSec": 2333.51,
+      "durationSec": 31.51,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep02-en-s78-drill-b-paraphrase",
-      "startSec": 2332,
+      "startSec": 2333.51,
       "kind": "comparison",
       "eyebrow": "DRILL B · PARAPHRASE BREAKDOWN",
       "headline": "Exact Paraphrase Links — Yet Many Shout Singular \"Heart\"",
@@ -2406,11 +2592,17 @@
         "heart singular"
       ],
       "endSec": 2362,
-      "durationSec": 30,
+      "durationSec": 28.49,
       "revealOffsetsSec": [
-        0.3,
-        20.15
-      ]
+        10.09,
+        18.64
+      ],
+      "guide": {
+        "subject": "A paraphrase around a gap",
+        "question": "Which word must stay exactly as spoken?",
+        "cueSec": 2.29,
+        "untilSec": 10.09
+      }
     },
     {
       "id": "ep02-en-s79-drill-b-plural-logic",
@@ -2461,7 +2653,13 @@
         10.07,
         22.41,
         24.89
-      ]
+      ],
+      "guide": {
+        "subject": "Sustained attention",
+        "question": "How will you recover if you lose your place?",
+        "cueSec": 3.46,
+        "untilSec": 10.07
+      }
     },
     {
       "id": "ep02-en-s81-pacing-stamina-bridge",
@@ -2505,18 +2703,20 @@
       ],
       "answerReveal": "Let Q33 Go Immediately — Trying to Rewind Costs 4 Marks",
       "answerCuePattern": "sunk cost",
-      "endSec": 2482,
-      "durationSec": 30,
+      "endSec": 2484.152,
+      "durationSec": 32.152,
       "highlightOffsetSec": 15.37,
       "stepOffsetsSec": [
         21.23,
         21.58
       ],
-      "answerOffsetSec": 26.41
+      "answerOffsetSec": 26.41,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep02-en-s83-drop-the-baton",
-      "startSec": 2482,
+      "startSec": 2484.152,
       "kind": "math_board",
       "eyebrow": "THE RELAY-RACE ANALOGY",
       "headline": "Drop the Baton — Lose 1 Mark Instead of 4",
@@ -2529,9 +2729,9 @@
           "tone": "sage"
         },
         {
-          "badge": "Panic Cascade",
-          "value": "-4 Marks",
-          "note": "Rewinding Q33 ruins Q34, Q35 & Q36 too",
+          "badge": "Risk",
+          "value": "Q33",
+          "note": "Losing Q34–36",
           "tone": "terracotta"
         }
       ],
@@ -2540,23 +2740,31 @@
         "four marks"
       ],
       "result": {
-        "label": "Relay Rule",
-        "value": "Sprint Forward",
-        "explanation": "Never run backward against the track — sprint to the next heading"
+        "label": "Recover",
+        "value": "Move on",
+        "explanation": "Listen"
       },
       "resultTone": "gold",
       "resultCuePattern": "four marks",
-      "endSec": 2512,
-      "durationSec": 30,
+      "endSec": 2515.8,
+      "durationSec": 31.648,
       "itemOffsetsSec": [
-        13.69,
-        27.53
+        11.538,
+        25.378
       ],
-      "resultOffsetSec": 27.88
+      "resultOffsetSec": 25.728,
+      "guide": {
+        "subject": "One missed answer",
+        "question": "Where is the next anchor in your notes?",
+        "cueSec": 4.068,
+        "untilSec": 11.538
+      },
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep02-en-s84-sprint-to-checkpoint",
-      "startSec": 2512,
+      "startSec": 2515.8,
       "kind": "statement",
       "eyebrow": "NEXT CHECKPOINT → SYNTAX FLIP",
       "headline": "Sprint to the Next Bold Heading — Then Watch for Syntax Flips",
@@ -2571,11 +2779,11 @@
         "bolded headings"
       ],
       "endSec": 2542,
-      "durationSec": 30,
+      "durationSec": 26.2,
       "lineOffsetsSec": [
-        0.3,
-        13.37,
-        21.87
+        0.15,
+        9.57,
+        18.07
       ]
     },
     {
@@ -2607,7 +2815,13 @@
       "revealOffsetsSec": [
         12.79,
         19.95
-      ]
+      ],
+      "guide": {
+        "subject": "Who performs the action?",
+        "question": "Compare the subject in the notes and in the audio.",
+        "cueSec": 7.29,
+        "untilSec": 12.79
+      }
     },
     {
       "id": "ep02-en-s86-answer-before-trigger",
@@ -2707,17 +2921,19 @@
         "gut feeling",
         "25 minutes ago"
       ],
-      "endSec": 2688,
-      "durationSec": 30,
+      "endSec": 2688.8,
+      "durationSec": 30.8,
       "lineOffsetsSec": [
         8.95,
         15.93,
-        24.25
-      ]
+        26
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep02-en-s89-checks-1-and-2",
-      "startSec": 2688,
+      "startSec": 2688.8,
       "kind": "comparison",
       "eyebrow": "THE 120-SECOND MECHANICAL AUDIT · CHECKS 1 & 2",
       "headline": "Check 1: Plural -s Fit  |  Check 2: Academic Spelling",
@@ -2730,49 +2946,59 @@
           "right": "Check double letters & silent vowels"
         },
         {
-          "label": "Fix",
-          "left": "Add missing -s or fix glaring grammar clash",
-          "right": "Verify environment (N) & archaeology (A)"
+          "label": "Check",
+          "left": "Plural endings",
+          "right": "Spelling"
         }
       ],
       "revealCuePatterns": [
         "plural s",
         "academic spelling"
       ],
-      "endSec": 2718,
-      "durationSec": 30,
+      "endSec": 2720.8,
+      "durationSec": 32.0,
       "revealOffsetsSec": [
-        10.71,
-        26.53
-      ]
+        9.91,
+        25.73
+      ],
+      "guide": {
+        "subject": "Final check",
+        "question": "Do the ending and spelling fit the sentence?",
+        "cueSec": 3.72,
+        "untilSec": 9.91
+      },
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep02-en-s90-check-3-perimeter",
-      "startSec": 2718,
+      "startSec": 2720.8,
       "kind": "statement",
       "eyebrow": "THE 120-SECOND MECHANICAL AUDIT · CHECK 3",
       "headline": "Proofread Your Own Data Entry & Secure the Perimeter",
       "lines": [
         "Audit silent killers like \"environment\" (N) and \"archaeology\" (A)",
-        "Check 3: confirm exact data entry — zero stray typos or word-cap slips",
-        "Protect every legitimate point you worked hard to earn"
+        "Check the word limit.",
+        "Proofread."
       ],
       "lineCuePatterns": [
         "archaeology",
         "proofreading",
         "securing the perimeter"
       ],
-      "endSec": 2746,
-      "durationSec": 28,
+      "endSec": 2748.92,
+      "durationSec": 28.12,
       "lineOffsetsSec": [
-        6.49,
-        26.21,
-        26.56
-      ]
+        3.69,
+        23.32,
+        23.32
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep02-en-s91-recap-mindset-2026",
-      "startSec": 2746,
+      "startSec": 2748.92,
       "kind": "roadmap",
       "eyebrow": "EPISODE 02 RECAP · MINDSET & INTERFACE",
       "headline": "Map vs. Terrain + 2026 Digital Working Memory",
@@ -2798,17 +3024,23 @@
         "map versus the terrain",
         "2026 delivery"
       ],
-      "endSec": 2776,
-      "durationSec": 30,
+      "endSec": 2777.065,
+      "durationSec": 28.145,
       "revealOffsetsSec": [
-        13.69,
-        20.95,
-        25.39
-      ]
+        10.77,
+        18.03,
+        22.47
+      ],
+      "guide": {
+        "subject": "Use your notes as a map",
+        "question": "What tells you where the speaker is now?",
+        "cueSec": 4.82,
+        "untilSec": 10.77
+      }
     },
     {
       "id": "ep02-en-s92-recap-p3-p4",
-      "startSec": 2776,
+      "startSec": 2777.065,
       "kind": "comparison",
       "eyebrow": "EPISODE 02 RECAP · PART 3 & PART 4 SYSTEMS",
       "headline": "Two-Pass 30s Prep + 4-Step Lecture GPS Blueprint",
@@ -2831,10 +3063,10 @@
         "part 4"
       ],
       "endSec": 2802,
-      "durationSec": 26,
+      "durationSec": 24.935,
       "revealOffsetsSec": [
-        8.91,
-        16.51
+        7.845,
+        15.445
       ]
     },
     {
@@ -2905,7 +3137,7 @@
       "durationSec": 26,
       "revealOffsetsSec": [
         0.3,
-        6.81,
+        7.62,
         11.49
       ]
     },
@@ -3016,8 +3248,8 @@
         "actually agreed",
         "media spin"
       ],
-      "endSec": 2960,
-      "durationSec": 24,
+      "endSec": 2960.597,
+      "durationSec": 24.597,
       "lineOffsetsSec": [
         0.3,
         7.27,
@@ -3026,7 +3258,7 @@
     },
     {
       "id": "ep02-en-s98-closing-consensus",
-      "startSec": 2960,
+      "startSec": 2960.597,
       "kind": "hero",
       "eyebrow": "FINAL TAKEAWAY · EP 02 COMPLETE",
       "headline": "Wait for Consensus Before Writing Anything Down",
@@ -3044,9 +3276,9 @@
           "note": "Apply two-pass & GPS blueprints live"
         },
         {
-          "label": "GOLDEN RULE",
-          "value": "Verify First",
-          "note": "Check who agrees before locking an answer"
+          "label": "Rule",
+          "value": "Verify",
+          "note": "Who agrees?"
         }
       ],
       "revealCuePatterns": [
@@ -3055,11 +3287,11 @@
         "cut the budget"
       ],
       "endSec": 2982.324,
-      "durationSec": 22.324,
+      "durationSec": 21.727,
       "revealOffsetsSec": [
-        8.59,
-        13.79,
-        17.81
+        7.993,
+        13.193,
+        17.213
       ]
     }
   ]

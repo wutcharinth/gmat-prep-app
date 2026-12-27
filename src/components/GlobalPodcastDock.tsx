@@ -1,3 +1,4 @@
+import { IeltsStudyNote } from './IeltsStudyNote';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import {
   Check,
@@ -419,6 +420,9 @@ export const GlobalPodcastDock: React.FC<GlobalPodcastDockProps> = ({ isThai }) 
                   )}
                 </div>
 
+                {currentEpisode.exam === 'ielts' && sourceMode === 'recorded' && (
+                  <IeltsStudyNote mediaKey={currentEpisode.id + '-' + trackLang} seconds={currentTime} />
+                )}
                 {/* Title & Lock-Screen Controller Notice */}
                 <div style={{ display: 'flex', flexDirection: 'column', gap: 5 }}>
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: 10 }}>

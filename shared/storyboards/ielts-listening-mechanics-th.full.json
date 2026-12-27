@@ -5,7 +5,7 @@
   "lang": "th",
   "title": "IELTS Listening Parts 1 & 2: กลไกการฟัง กับดักเปลี่ยนคำตอบ และโปรโตคอล 30 วินาที",
   "targetBadge": "Band 8.0+",
-  "headerLabel": "EP 01 · LISTENING P1–P2 (TH)",
+  "headerLabel": "IELTS · EP 01 · LISTENING P1–P2 (TH)",
   "audioPolicy": "original_notebooklm_only_zero_music_zero_synthetic_tts",
   "clipStartSec": 0,
   "clipEndSec": 1710.126,
@@ -40,12 +40,12 @@
         15,
         22
       ],
-      "endSec": 28,
-      "durationSec": 28
+      "endSec": 29.65,
+      "durationSec": 29.65
     },
     {
       "id": "ep01-th-s02-psychology-not-just-ears",
-      "startSec": 28,
+      "startSec": 29.65,
       "kind": "statement",
       "eyebrow": "ความจริงของข้อสอบการฟัง",
       "headline": "IELTS Listening ไม่ได้วัดแค่ “หู” แต่วัดจิตวิทยาและความนิ่งภายใต้แรงกดดัน",
@@ -55,16 +55,16 @@
         "ความนิ่งและวินัยในเสี้ยววินาทีคือตัวตัดสินคะแนนจริง"
       ],
       "lineOffsetsSec": [
-        6,
-        14,
-        22
+        4.35,
+        12.35,
+        20.35
       ],
-      "endSec": 56,
-      "durationSec": 28
+      "endSec": 56.262,
+      "durationSec": 26.612
     },
     {
       "id": "ep01-th-s03-hidden-traps-unnoticed",
-      "startSec": 56,
+      "startSec": 56.262,
       "kind": "diagram",
       "eyebrow": "ทำไมคะแนนจึงหลุดแบบไม่รู้ตัว",
       "headline": "สามสาเหตุหลักที่ทำให้คนฟังเก่งเสียคะแนนฟรีในห้องสอบ",
@@ -86,12 +86,12 @@
         }
       ],
       "revealOffsetsSec": [
-        3,
-        11,
-        19
+        2.738,
+        10.738,
+        18.738
       ],
       "endSec": 84,
-      "durationSec": 28
+      "durationSec": 27.738
     },
     {
       "id": "ep01-th-s04-solid-foundation-need",
@@ -118,7 +118,7 @@
       "kind": "math_board",
       "eyebrow": "กติกาสนามสอบปี 2026",
       "headline": "Part 1 + Part 2 รวม 20 จาก 40 ข้อ = ครึ่งหนึ่งของคะแนนฟังทั้งหมด",
-      "prompt": "สัดส่วนคะแนนที่ง่ายที่สุดแต่ตัดสินเพดาน Band Score ทั้งหมด",
+      "prompt": "แต่ละข้อตอบถูกได้ 1 คะแนน รวมทั้งสี่พาร์ทก่อนแปลงเป็นแบนด์",
       "items": [
         {
           "badge": "Part 1 + Part 2",
@@ -138,18 +138,20 @@
         16
       ],
       "result": {
-        "label": "โครงสร้างเนื้อหา",
+        "label": "เนื้อหา",
         "value": "ชีวิตประจำวัน",
-        "explanation": "เป็นช่วงที่เก็บคะแนนเต็มได้ง่ายที่สุดในข้อสอบทั้ง 4 พาร์ต"
+        "explanation": "ฟังรายละเอียด"
       },
       "resultTone": "sage",
       "resultOffsetSec": 23,
-      "endSec": 140,
-      "durationSec": 28
+      "endSec": 143.8,
+      "durationSec": 31.8,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep01-th-s06-part1-vs-part2-format",
-      "startSec": 140,
+      "startSec": 143.8,
       "kind": "comparison",
       "eyebrow": "รูปแบบเสียงในสองพาร์ตแรก",
       "headline": "Part 1 บทสนทนา 2 คนในชีวิตประจำวัน · Part 2 พูดคนเดียวให้ข้อมูลสถานที่",
@@ -168,18 +170,18 @@
         }
       ],
       "revealOffsetsSec": [
-        4,
-        15
+        0.2,
+        11.2
       ],
       "endSec": 168,
-      "durationSec": 28
+      "durationSec": 24.2
     },
     {
       "id": "ep01-th-s07-band8-mindset-18-20",
       "startSec": 168,
       "kind": "math_board",
       "eyebrow": "MINDSET ของคนได้ BAND 8+",
-      "headline": "ห้ามต่อรองเด็ดขาด — ตั้งเป้าเก็บ 18–20 เต็ม 20 ใน Parts 1–2",
+      "headline": "ตัวอย่างเป้าหมายฝึก Parts 1–2 เก็บ 18–20 จาก 20 ข้อ",
       "prompt": "กันพื้นที่เผื่อความยากของ Part 3 และ Part 4 ไว้ล่วงหน้า",
       "items": [
         {
@@ -190,8 +192,8 @@
         },
         {
           "badge": "วินัย",
-          "value": "ห้ามต่อรอง",
-          "note": "พลาดง่ายในครึ่งแรก = ปิดประตู Band 8+",
+          "value": "ฝึกให้แม่น",
+          "note": "พลาดช่วงแรก ทำให้เหลือโอกาสผิดน้อยลง",
           "tone": "terracotta"
         }
       ],
@@ -200,18 +202,20 @@
         14
       ],
       "result": {
-        "label": "ทำไมต้องสูงขนาดนี้?",
-        "value": "กันชน Part 3–4",
-        "explanation": "Part 3–4 เป็นเนื้อหาวิชาการและเร็วกว่ามาก ต้องตุนแต้มตั้งแต่ต้น"
+        "label": "เป้าฝึก",
+        "value": "เก็บแต้มก่อน",
+        "explanation": "เผื่อ Part 3–4"
       },
       "resultTone": "sage",
       "resultOffsetSec": 22,
-      "endSec": 196,
-      "durationSec": 28
+      "endSec": 199.6,
+      "durationSec": 31.6,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep01-th-s08-approximate-raw-to-band",
-      "startSec": 196,
+      "startSec": 199.6,
       "kind": "comparison",
       "eyebrow": "เกณฑ์แปลงคะแนนดิบ (โดยประมาณ)",
       "headline": "คะแนนดิบ ~35–36 / 40 สำหรับ Band 8+ เป็นค่าเฉลี่ยโดยประมาณ",
@@ -230,11 +234,11 @@
         }
       ],
       "revealOffsetsSec": [
-        4,
-        16
+        0.4,
+        12.4
       ],
       "endSec": 224,
-      "durationSec": 28
+      "durationSec": 24.4
     },
     {
       "id": "ep01-th-s09-2026-idp-thailand-update",
@@ -252,12 +256,12 @@
         14,
         22
       ],
-      "endSec": 252,
-      "durationSec": 28
+      "endSec": 252.49,
+      "durationSec": 28.49
     },
     {
       "id": "ep01-th-s10-computer-single-play",
-      "startSec": 252,
+      "startSec": 252.49,
       "kind": "diagram",
       "eyebrow": "กติกาเหล็กพาร์ต LISTENING บนคอมพิวเตอร์",
       "headline": "เปิดเสียงแค่ “รอบเดียว” ไม่มีรีเพลย์ — พลาดแล้วหลุดทันที",
@@ -279,16 +283,16 @@
         }
       ],
       "revealOffsetsSec": [
-        4,
-        13,
-        21
+        3.51,
+        12.51,
+        20.51
       ],
-      "endSec": 280,
-      "durationSec": 28
+      "endSec": 280.239,
+      "durationSec": 27.749
     },
     {
       "id": "ep01-th-s11-no-10min-transfer-multitask",
-      "startSec": 280,
+      "startSec": 280.239,
       "kind": "comparison",
       "eyebrow": "ความต่างสำคัญของระบบคอมพิวเตอร์",
       "headline": "ไม่มีเวลา 10 นาทีคัดลอกคำตอบแล้ว — ต้องฟัง อ่าน และพิมพ์สดพร้อมกัน",
@@ -307,11 +311,11 @@
         }
       ],
       "revealOffsetsSec": [
-        3,
-        14
+        2.761,
+        13.761
       ],
       "endSec": 308,
-      "durationSec": 28
+      "durationSec": 27.761
     },
     {
       "id": "ep01-th-s12-gold-coins-and-mousetraps",
@@ -362,12 +366,12 @@
         14,
         22
       ],
-      "endSec": 364,
-      "durationSec": 28
+      "endSec": 364.517,
+      "durationSec": 28.517
     },
     {
       "id": "ep01-th-s14-30s-three-steps-action",
-      "startSec": 364,
+      "startSec": 364.517,
       "kind": "roadmap",
       "eyebrow": "ลงมือทำจริงใน 30 วินาทีทอง",
       "headline": "ห้ามนั่งรอเงียบ ๆ — ไล่ครบ 3 ขั้นตอนก่อนเสียงออดิโอเริ่ม",
@@ -389,16 +393,16 @@
         }
       ],
       "revealOffsetsSec": [
-        4,
-        14,
-        22
+        3.483,
+        13.483,
+        21.483
       ],
-      "endSec": 392,
-      "durationSec": 28
+      "endSec": 393.317,
+      "durationSec": 28.8
     },
     {
       "id": "ep01-th-s15-predict-grammar-and-keywords",
-      "startSec": 392,
+      "startSec": 393.317,
       "kind": "statement",
       "eyebrow": "ทำไม 30 วินาทีจึงดูเหมือนน้อยเกินไป",
       "headline": "อย่าพยายามอ่านทุกตัวอักษร — ให้ใช้สายตาสแกนเหมือนเรดาร์",
@@ -408,12 +412,12 @@
         "เลือกโฟกัสเฉพาะคีย์เวิร์ดที่เปลี่ยนรูปไม่ได้เท่านั้น"
       ],
       "lineOffsetsSec": [
-        3,
-        12,
-        21
+        1.683,
+        10.683,
+        19.683
       ],
       "endSec": 420,
-      "durationSec": 28
+      "durationSec": 26.683
     },
     {
       "id": "ep01-th-s16-radar-scan-unparaphrasable",
@@ -526,12 +530,12 @@
         15,
         21
       ],
-      "endSec": 532,
-      "durationSec": 28
+      "endSec": 532.639,
+      "durationSec": 28.639
     },
     {
       "id": "ep01-th-s20-never-stop-listening-pivots",
-      "startSec": 532,
+      "startSec": 532.639,
       "kind": "diagram",
       "eyebrow": "วัคซีนป้องกันทางเบี่ยง",
       "headline": "กฎเหล็ก: ห้ามหยุดฟังทันทีที่ได้ยินคำตอบแรก — เงี่ยหูรอ “Pivot Words”",
@@ -553,16 +557,16 @@
         }
       ],
       "revealOffsetsSec": [
-        4,
-        13,
-        21
+        3.361,
+        12.361,
+        20.361
       ],
-      "endSec": 560,
-      "durationSec": 28
+      "endSec": 560.439,
+      "durationSec": 27.8
     },
     {
       "id": "ep01-th-s21-five-pivot-words",
-      "startSec": 560,
+      "startSec": 560.439,
       "kind": "worked_example",
       "eyebrow": "5 สัญญาณเตือนภัยเปลี่ยนคำตอบ",
       "headline": "ได้ยินคำเหล่านี้เมื่อไหร่ เตรียมลบคำตอบแรกทิ้งได้เลย",
@@ -575,23 +579,23 @@
         "Originally",
         "Instead"
       ],
-      "highlightOffsetSec": 2,
+      "highlightOffsetSec": 1.561,
       "steps": [
         "คำเหล่านี้ส่งสัญญาณว่าข้อมูลก่อนหน้ากำลังถูกแก้หรือยกเลิก",
         "คำตอบที่ได้คะแนนจริงมักตามมาหลังคำจุดหมุนเสมอ"
       ],
       "stepOffsetsSec": [
-        8,
-        16
+        7.561,
+        15.561
       ],
       "answerReveal": "ฟังทะลุคำจุดหมุน = รอดกับดักเปลี่ยนคำตอบเกือบ 100%",
-      "answerOffsetSec": 22,
-      "endSec": 588,
-      "durationSec": 28
+      "answerOffsetSec": 21.561,
+      "endSec": 588.539,
+      "durationSec": 28.1
     },
     {
       "id": "ep01-th-s22-structure3-brutal-spelling",
-      "startSec": 588,
+      "startSec": 588.539,
       "kind": "math_board",
       "eyebrow": "โครงสร้างที่ 3 · สะกดคำและตัวเลขแบบโหดร้าย",
       "headline": "พิมพ์ผิดแค่ 1 ตัวอักษร หรือตกตัว -s ท้ายคำ = 0 คะแนนทันที",
@@ -611,8 +615,8 @@
         }
       ],
       "itemOffsetsSec": [
-        5,
-        14
+        4.461,
+        13.461
       ],
       "result": {
         "label": "มาตรฐานการตรวจ",
@@ -620,13 +624,15 @@
         "explanation": "ความแม่นยำในการสะกดและตัวเลขสำคัญเท่ากับการฟังออก"
       },
       "resultTone": "terracotta",
-      "resultOffsetSec": 22,
-      "endSec": 616,
-      "durationSec": 28
+      "resultOffsetSec": 21.461,
+      "endSec": 619.705,
+      "durationSec": 31.166,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep01-th-s23-double-letters-and-dates",
-      "startSec": 616,
+      "startSec": 619.705,
       "kind": "comparison",
       "eyebrow": "จุดพลาดยอดฮิตด้านตัวอักษรและวันที่",
       "headline": "ระวังเสียง Double · คู่เสียงคล้าย G/J, A/E · และรูปแบบวันที่มาตรฐาน",
@@ -645,11 +651,11 @@
         }
       ],
       "revealOffsetsSec": [
-        4,
-        15
+        0.295,
+        11.295
       ],
       "endSec": 644,
-      "durationSec": 28
+      "durationSec": 24.295
     },
     {
       "id": "ep01-th-s24-structure4-map-strategy-intro",
@@ -729,12 +735,12 @@
         13,
         21
       ],
-      "endSec": 728,
-      "durationSec": 28
+      "endSec": 729.658,
+      "durationSec": 29.658
     },
     {
       "id": "ep01-th-s27-case1-kayak-prompt",
-      "startSec": 728,
+      "startSec": 729.658,
       "kind": "statement",
       "eyebrow": "เคสตัวอย่างที่ 1 · ร้านเช่าเรือคายัค (PART 1)",
       "headline": "โจทย์ช่องว่างอุปกรณ์ที่แถมให้: \"Life jacket and ___\" (ONE WORD)",
@@ -744,12 +750,12 @@
         "โจทย์ให้เติมแค่ 1 คำต่อท้าย \"Life jacket and ___\""
       ],
       "lineOffsetsSec": [
-        3,
-        13,
-        21
+        1.342,
+        11.342,
+        19.342
       ],
       "endSec": 756,
-      "durationSec": 28
+      "durationSec": 26.342
     },
     {
       "id": "ep01-th-s28-case1-kayak-audio-trap",
@@ -775,12 +781,14 @@
       ],
       "answerReveal": "หลุมพรางซ้อนสองชั้น: อดีต (used to) + พหูพจน์ (-s)",
       "answerOffsetSec": 25,
-      "endSec": 784,
-      "durationSec": 28
+      "endSec": 787.074,
+      "durationSec": 31.074,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep01-th-s29-case1-band6-double-fail",
-      "startSec": 784,
+      "startSec": 787.074,
       "kind": "comparison",
       "eyebrow": "เคสที่ 1 · ทำไม BAND 6.0 ถึงตกม้าตาย",
       "headline": "หลงกล “cameras” หรือพิมพ์ “paddle” ขาด -s = สูญคะแนนทั้งคู่",
@@ -799,11 +807,11 @@
         }
       ],
       "revealOffsetsSec": [
-        4,
-        15
+        0.926,
+        11.926
       ],
       "endSec": 812,
-      "durationSec": 28
+      "durationSec": 24.926
     },
     {
       "id": "ep01-th-s30-case1-band85-mastery",
@@ -829,12 +837,12 @@
       ],
       "answerReveal": "คำตอบเต็มคะแนน: paddles (ครบทั้งความหมายและไวยากรณ์)",
       "answerOffsetSec": 22,
-      "endSec": 840,
-      "durationSec": 28
+      "endSec": 840.339,
+      "durationSec": 28.339
     },
     {
       "id": "ep01-th-s31-case2-park-map-setup",
-      "startSec": 840,
+      "startSec": 840.339,
       "kind": "roadmap",
       "eyebrow": "เคสตัวอย่างที่ 2 · แผนที่สวนสาธารณะ (PART 2)",
       "headline": "เริ่มประตูทิศใต้ → เดินขึ้นเหนือผ่านจุดขายตั๋วซ้ายมือ → เจอสระน้ำตรงหน้า",
@@ -856,12 +864,12 @@
         }
       ],
       "revealOffsetsSec": [
-        4,
-        12,
-        20
+        3.661,
+        11.661,
+        19.661
       ],
       "endSec": 868,
-      "durationSec": 28
+      "durationSec": 27.661
     },
     {
       "id": "ep01-th-s32-case2-park-audio-pivot",
@@ -882,17 +890,19 @@
         "คำจุดหมุน \"Don’t take\" + \"Instead\" สั่งให้ตัดทางตะวันตกทิ้ง"
       ],
       "stepOffsetsSec": [
-        12,
+        17,
         20
       ],
       "answerReveal": "ลากเมาส์อ้อมไปฝั่งตรงข้ามสระน้ำ (far side) = จุดศาลาปิกนิก",
       "answerOffsetSec": 24,
-      "endSec": 896,
-      "durationSec": 28
+      "endSec": 899.125,
+      "durationSec": 31.125,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep01-th-s33-case2-cursor-saves-score",
-      "startSec": 896,
+      "startSec": 899.125,
       "kind": "comparison",
       "eyebrow": "เคสที่ 2 · ใช้สายตาเปล่า vs. ลากเมาส์ตามเสียง",
       "headline": "จับคำว่า “Don’t take” + “Instead” แล้วลากเมาส์อ้อมฝั่งไกลของสระ",
@@ -911,57 +921,68 @@
         }
       ],
       "revealOffsetsSec": [
-        4,
-        15
+        0.875,
+        11.875
       ],
       "endSec": 924,
-      "durationSec": 28
+      "durationSec": 24.875
     },
     {
-      "id": "ep01-th-s34-case3-graeme-mcalister-trap",
+      "id": "ep01-th-case-form",
       "startSec": 924,
-      "kind": "worked_example",
-      "eyebrow": "เคสตัวอย่างที่ 3 · สะกดนามสกุลและรหัสไปรษณีย์",
-      "headline": "สะกดชื่อ “G-R-A-E-M-E” จนจบ — แล้วเพิ่งบอกว่า “ขอโทษ นั่นชื่อต้น นามสกุลคือ McAlister!”",
-      "prompt": "โจทย์ถาม Surname (นามสกุล) และ Postcode (รหัสไปรษณีย์):",
-      "statement": "\"G-R-A-E-M-E — oh sorry, that’s my first name! Surname is M-C-A-L-I-S-T-E-R. Postcode BH14 8QJ.\"",
-      "highlightWords": [
-        "sorry",
-        "M-C-A-L-I-S-T-E-R",
-        "BH14 8QJ"
-      ],
-      "highlightOffsetSec": 5,
-      "steps": [
-        "คนออกข้อสอบจงใจเล่นสงครามจิตวิทยาให้พิมพ์ชื่อต้นจนเสร็จก่อนหักมุม",
-        "ต่อด้วยรหัสไปรษณีย์ที่มีเสียงคล้ายกันมากอย่าง B/P และ 8/A"
-      ],
-      "stepOffsetsSec": [
-        12,
-        20
-      ],
-      "answerReveal": "คำตอบจริง: McAlister + BH14 8QJ",
-      "answerOffsetSec": 24,
-      "endSec": 952,
-      "durationSec": 28
-    },
-    {
-      "id": "ep01-th-s35-case3-psychological-fakeout",
-      "startSec": 952,
+      "endSec": 942.862,
+      "durationSec": 18.862,
       "kind": "statement",
-      "eyebrow": "สงครามจิตวิทยาใน PART 1",
-      "headline": "จงใจปล่อยให้พิมพ์ชื่อแรกจนจบเพื่อป่วนสมาธิ — ห้ามหงุดหงิดเด็ดขาด",
+      "eyebrow": "Listening · นามสกุลและรหัสไปรษณีย์",
+      "headline": "ฟังให้ตรงกับช่องที่ต้องกรอก",
       "lines": [
-        "ให้สะกด G-R-A-E-M-E จนเสร็จแล้วค่อยหักมุมว่า \"นั่นชื่อแรกของฉัน\"",
-        "เป้าหมายของข้อสอบคือทำให้คนสอบเสียจังหวะและพิมพ์นามสกุลไม่ทัน",
-        "คนได้ Band 8.5 จะไม่โวยวายในใจ — แค่ปล่อยผ่านแล้วพิมพ์คำจริงทันที"
+        "Surname → นามสกุล",
+        "Postcode → รหัสไปรษณีย์",
+        "ชื่อที่ได้ยินก่อนเป็นนามสกุลหรือเปล่า?"
       ],
       "lineOffsetsSec": [
-        5,
-        14,
-        22
+        2,
+        8,
+        14
+      ]
+    },
+    {
+      "id": "ep01-th-case-spell",
+      "startSec": 942.862,
+      "endSec": 962,
+      "durationSec": 19.138,
+      "kind": "statement",
+      "eyebrow": "Listening · นามสกุลและรหัสไปรษณีย์",
+      "headline": "ฟังคำแก้ไขก่อนกรอกชื่อ",
+      "lines": [
+        "G-R-A-E-M-E",
+        "“That’s my first name.” → ชื่อต้น",
+        "Surname → McAllister  ·  มี L สองตัว"
       ],
+      "lineOffsetsSec": [
+        0.15,
+        3.138,
+        12.138
+      ]
+    },
+    {
+      "id": "ep01-th-case-code",
+      "startSec": 962,
       "endSec": 980,
-      "durationSec": 28
+      "durationSec": 18,
+      "kind": "statement",
+      "eyebrow": "Listening · นามสกุลและรหัสไปรษณีย์",
+      "headline": "ตรวจคำตอบทั้งสองช่อง",
+      "lines": [
+        "Surname → McAllister",
+        "Postcode → BH14 8QJ",
+        "ถ้าเริ่มจดชื่อต้นแล้ว ให้กลับมาฟังนามสกุลทันที"
+      ],
+      "lineOffsetsSec": [
+        1,
+        3,
+        10
+      ]
     },
     {
       "id": "ep01-th-s36-case3-calm-band85-and-bh14",
@@ -1064,12 +1085,12 @@
         12,
         21
       ],
-      "endSec": 1092,
-      "durationSec": 28
+      "endSec": 1092.139,
+      "durationSec": 28.139
     },
     {
       "id": "ep01-th-s40-l1-no-ending-system",
-      "startSec": 1092,
+      "startSec": 1092.139,
       "kind": "statement",
       "eyebrow": "ผลกระทบจากภาษาแม่",
       "headline": "เพราะภาษาแม่ไม่มีเสียงท้ายคำเปลี่ยนความหมาย หูจึงปิดรับโดยอัตโนมัติ",
@@ -1079,12 +1100,12 @@
         "และยังมีกับดักคู่เสียงตัวเลขที่ปราบเซียนคนไทยอีกหนึ่งชุด"
       ],
       "lineOffsetsSec": [
-        3,
-        12,
-        21
+        2.861,
+        11.861,
+        20.861
       ],
       "endSec": 1120,
-      "durationSec": 28
+      "durationSec": 27.861
     },
     {
       "id": "ep01-th-s41-teen-vs-ty-stress-trap",
@@ -1137,7 +1158,7 @@
       "startSec": 1176,
       "kind": "worked_example",
       "eyebrow": "กุญแจสำคัญ · พยากรณ์ด้วยไวยากรณ์ล่วงหน้า",
-      "headline": "เห็นคำว่า \"available for ___\" โดยไม่มี a / an = รู้ล่วงหน้าว่าต้องเติม -s!",
+      "headline": "หลัง “available for” ต้องใช้คำนามรูปไหน?",
       "prompt": "ตัวอย่างการวิเคราะห์โจทย์ในช่วง 30 วินาทีแรกก่อนเสียงมา:",
       "statement": "โจทย์เขียนว่า \"available for ___\" (ไม่มี article a หรือ an อยู่ด้านหน้าช่องว่าง)",
       "highlightWords": [
@@ -1147,20 +1168,22 @@
       "highlightOffsetSec": 14,
       "steps": [
         "เมื่อหูอาจพึ่งพาได้ไม่ครบ 100% ให้ใช้หลักไวยากรณ์ช่วยล็อกคำตอบ",
-        "ไม่มี a/an นำหน้า → เตรียมใจรอคำนามพหูพจน์ (-s) หรือคำนามนับไม่ได้"
+        "ไม่มี a/an ลองเช็กชนิดคำนาม"
       ],
       "stepOffsetsSec": [
         15,
         22
       ],
-      "answerReveal": "99% เป็นคำนามพหูพจน์ (-s) หรือคำนามนับไม่ได้!",
+      "answerReveal": "พหูพจน์หรือนับไม่ได้?",
       "answerOffsetSec": 25,
-      "endSec": 1204,
-      "durationSec": 28
+      "endSec": 1206.77,
+      "durationSec": 30.77,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep01-th-s44-grammar-covers-ear-blindspot",
-      "startSec": 1204,
+      "startSec": 1206.77,
       "kind": "diagram",
       "eyebrow": "ปิดจุดอ่อนด้วยโครงสร้างประโยค",
       "headline": "ใช้ความรู้เรื่อง Article & โครงสร้างประโยคอุดรอยรั่วตอนหูฟังไม่ชัด",
@@ -1182,12 +1205,12 @@
         }
       ],
       "revealOffsetsSec": [
-        3,
-        11,
-        20
+        0.23,
+        8.23,
+        17.23
       ],
       "endSec": 1232,
-      "durationSec": 28
+      "durationSec": 25.23
     },
     {
       "id": "ep01-th-s45-drills-intro-realtime",
@@ -1238,12 +1261,14 @@
         16,
         24
       ],
-      "endSec": 1292,
-      "durationSec": 30
+      "endSec": 1292.962,
+      "durationSec": 30.962,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep01-th-s47-drill-a-reveal",
-      "startSec": 1292,
+      "startSec": 1292.962,
       "kind": "worked_example",
       "eyebrow": "เฉลยโจทย์ A · กฎสัญลักษณ์ซ้ำและโควตาคำ",
       "headline": "ได้ยิน “45 pounds” แล้วพิมพ์ £45 ซ้ำ = คะแนนหายวับทันที!",
@@ -1253,23 +1278,25 @@
         "23 October",
         "45"
       ],
-      "highlightOffsetSec": 17.5,
+      "highlightOffsetSec": 16.538,
       "steps": [
         "ได้ยินครบสองหูแต่พิมพ์เกินหรือใส่สัญลักษณ์ซ้ำ = 0 คะแนน",
         "หน้าช่องมีเครื่องหมาย £ อยู่แล้ว ห้ามพิมพ์ £ หรือ pounds ซ้ำเด็ดขาด"
       ],
       "stepOffsetsSec": [
-        18,
-        24
+        17.038,
+        23.038
       ],
       "answerReveal": "เฉลยเต็มคะแนน: 23 October และ 45 (ห้ามพิมพ์ £ ซ้ำ!)",
-      "answerOffsetSec": 26.5,
-      "endSec": 1322,
-      "durationSec": 30
+      "answerOffsetSec": 25.538,
+      "endSec": 1324.405,
+      "durationSec": 31.443,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep01-th-s48-drill-a-zero-symbol-rule",
-      "startSec": 1322,
+      "startSec": 1324.405,
       "kind": "comparison",
       "eyebrow": "กฎเหล็กโจทย์ A → เตรียมเข้าโจทย์ B",
       "headline": "หน้าช่องมีสัญลักษณ์ £ / $ / % อยู่แล้ว ห้ามพิมพ์ซ้ำลงไปเด็ดขาด",
@@ -1288,42 +1315,44 @@
         }
       ],
       "revealOffsetsSec": [
-        2,
-        11
+        0.15,
+        8.595
       ],
-      "endSec": 1342,
-      "durationSec": 20
+      "endSec": 1342.239,
+      "durationSec": 17.834
     },
     {
       "id": "ep01-th-s49-drill-b-parking-prompt-reveal",
-      "startSec": 1342,
+      "startSec": 1342.239,
       "kind": "worked_example",
       "eyebrow": "โจทย์ B · ลองคิดตามก่อนเฉลย",
       "headline": "โจทย์ถาม: Recommended parking area — ฟังเสียงแล้วเลือกที่จอดรถไหน?",
-      "prompt": "\"Visitors normally try the North lot first, which is right by the gate, except it’s closed for resurfacing all month, so head around to the riverfront garage instead.\"",
+      "prompt": "Recommended parking area: __________",
       "statement": "จับคำจุดหมุนให้ทันก่อนตัดสินใจเลือกที่จอดรถที่แนะนำจริง",
       "highlightWords": [
         "normally",
         "except",
         "instead"
       ],
-      "highlightOffsetSec": 19.5,
+      "highlightOffsetSec": 19.261,
       "steps": [
         "North lot คือกับดักสุดคลาสสิกที่วางไว้หลังคำว่า \"normally\"",
-        "คำว่า \"except\" และ \"instead\" พลิกคำตอบไปยังที่จอดรถจริงทันที"
+        "ฟัง except และ instead"
       ],
       "stepOffsetsSec": [
-        20,
-        23
+        19.761,
+        22.761
       ],
-      "answerReveal": "เฉลยโจทย์ B: Riverfront Garage (ไม่ใช่ North Lot!)",
-      "answerOffsetSec": 23.8,
-      "endSec": 1369,
-      "durationSec": 27
+      "answerReveal": "Riverfront Garage",
+      "answerOffsetSec": 23.561,
+      "endSec": 1372.8,
+      "durationSec": 30.561,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep01-th-s50-drill-b-pivot-debrief",
-      "startSec": 1369,
+      "startSec": 1372.8,
       "kind": "diagram",
       "eyebrow": "ถอดรหัสโจทย์ B · สัญญาณพลิกคำตอบ",
       "headline": "“Normally” (ปกติ) → “Except” (ยกเว้นว่า) → ตัดคำตอบแรกทิ้งทันที",
@@ -1345,16 +1374,16 @@
         }
       ],
       "revealOffsetsSec": [
-        2.5,
-        8.5,
-        14
+        0.15,
+        4.7,
+        10.2
       ],
-      "endSec": 1388,
-      "durationSec": 19
+      "endSec": 1389.29,
+      "durationSec": 16.49
     },
     {
       "id": "ep01-th-s51-drill-c-prompt",
-      "startSec": 1388,
+      "startSec": 1389.29,
       "kind": "statement",
       "eyebrow": "โจทย์ C · ลองคิดตามก่อนเฉลย",
       "headline": "โจทย์บนหน้าจอ: \"Volunteers must bring strong ___\" — คำตอบควรเป็นรูปไหน?",
@@ -1364,24 +1393,23 @@
         "ลองคิดในใจก่อน: คำนามในช่องว่างควรเป็นเอกพจน์หรือพหูพจน์?"
       ],
       "lineOffsetsSec": [
-        2,
-        9,
-        18
+        0.71,
+        7.71,
+        16.71
       ],
       "endSec": 1418,
-      "durationSec": 30
+      "durationSec": 28.71
     },
     {
       "id": "ep01-th-s52-drill-c-reveal-boots",
       "startSec": 1418,
       "kind": "worked_example",
       "eyebrow": "เฉลยโจทย์ C · ไวยากรณ์ช่วยเซฟคะแนน",
-      "headline": "หน้าคำว่า “strong” ไม่มี a / an → เฉลยต้องเป็นพหูพจน์ “boots” เติม -s!",
+      "headline": "ถ้าไม่ได้ยิน a หรือ an เรารู้อะไรได้บ้าง?",
       "prompt": "เหตุผลเชิงโครงสร้างที่ล็อกคำตอบได้แม้หูจะถูกกลบด้วยเสียงรบกวน:",
-      "statement": "โครงสร้าง \"bring strong ___\" ไม่มี article a/an → ต้องเติมคำนามพหูพจน์ \"boots\" (มี -s)",
+      "statement": "ไวยากรณ์ช่วยคาดรูปคำ แต่ยังต้องฟังว่าพูดถึงสิ่งใด",
       "highlightWords": [
-        "ไม่มี article a/an",
-        "boots"
+        "strong"
       ],
       "highlightOffsetSec": 2,
       "steps": [
@@ -1392,7 +1420,7 @@
         4,
         11
       ],
-      "answerReveal": "เฉลยเต็มคะแนน: boots (ไวยากรณ์ล็อกตัว -s แม่นยำ)",
+      "answerReveal": "gloves หรือ boots ก็เข้ากับ strong ได้ ต้องฟังคำจริง",
       "answerOffsetSec": 16,
       "endSec": 1441,
       "durationSec": 23
@@ -1429,12 +1457,14 @@
       },
       "resultTone": "sage",
       "resultOffsetSec": 23,
-      "endSec": 1471,
-      "durationSec": 30
+      "endSec": 1474.337,
+      "durationSec": 33.337,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep01-th-s54-2min-checklist-1-2",
-      "startSec": 1471,
+      "startSec": 1474.337,
       "kind": "comparison",
       "eyebrow": "เช็กลิสต์นักสืบ 2 นาที · ข้อ 1 & ข้อ 2",
       "headline": "สวมวิญญาณนักสืบ: 1) เช็กโควตาคำทุกข้อ · 2) เช็กไวยากรณ์และตัว -s",
@@ -1447,21 +1477,21 @@
           "right": "อ่านทวนประโยคเช็กการเติม -s และรูปกริยา"
         },
         {
-          "label": "ผลลัพธ์",
-          "left": "ป้องกันการถูกตัด 0 จากโควตาคำ",
-          "right": "กู้คะแนนจากคำนามพหูพจน์ที่ตกหล่น"
+          "label": "ตรวจ",
+          "left": "จำนวนคำ",
+          "right": "รูปพหูพจน์"
         }
       ],
       "revealOffsetsSec": [
-        12,
-        25
+        8.663,
+        21.663
       ],
-      "endSec": 1501,
-      "durationSec": 30
+      "endSec": 1503.8,
+      "durationSec": 29.463
     },
     {
       "id": "ep01-th-s55-2min-checklist-3-hotspots-1",
-      "startSec": 1501,
+      "startSec": 1503.8,
       "kind": "worked_example",
       "eyebrow": "เช็กลิสต์นักสืบ 2 นาที · ข้อ 3 SPELLING HOTSPOTS",
       "headline": "คำศัพท์คลาสสิกที่คนสอบสะกดผิดบ่อยสุดภายใต้แรงกดดัน",
@@ -1472,23 +1502,25 @@
         "mm",
         "environment"
       ],
-      "highlightOffsetSec": 18,
+      "highlightOffsetSec": 15.2,
       "steps": [
         "accommodation ต้องมีทั้ง cc และ mm ครบคู่ (พลาดกันบ่อยมาก)",
         "environment ห้ามลืมตัว n ตรงกลางเด็ดขาด"
       ],
       "stepOffsetsSec": [
-        20,
-        28
+        17.2,
+        20.2
       ],
-      "answerReveal": "ตรวจคำศัพท์เสี่ยงสูงทีละตัวอักษรใน 2 นาทีสุดท้าย",
-      "answerOffsetSec": 28.5,
-      "endSec": 1531,
-      "durationSec": 30
+      "answerReveal": "ตรวจการสะกดอีกครั้ง",
+      "answerOffsetSec": 23.2,
+      "endSec": 1531.97,
+      "durationSec": 28.17,
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep01-th-s56-spelling-hotspots-2",
-      "startSec": 1531,
+      "startSec": 1531.97,
       "kind": "comparison",
       "eyebrow": "คำศัพท์สะกดผิดบ่อยชุดที่ 2",
       "headline": "government · library · February · Wednesday · questionnaire",
@@ -1507,11 +1539,11 @@
         }
       ],
       "revealOffsetsSec": [
-        4,
-        16
+        3.03,
+        15.03
       ],
       "endSec": 1560,
-      "durationSec": 29
+      "durationSec": 28.03
     },
     {
       "id": "ep01-th-s57-spelling-hotspots-3-to-rule4",
@@ -1531,9 +1563,9 @@
           "detail": "ทุกช่องบนหน้าจอต้องมีคำตอบครบ 40 ข้อ"
         },
         {
-          "phase": "กติกา",
-          "title": "Zero Negative Marking",
-          "detail": "ตอบผิดไม่หักคะแนนติดลบ เดามีสิทธิ์ได้แต้ม"
+          "phase": "เดาได้",
+          "title": "ตอบผิด",
+          "detail": "ไม่ติดลบ"
         }
       ],
       "revealOffsetsSec": [
@@ -1541,12 +1573,12 @@
         16,
         24
       ],
-      "endSec": 1586,
-      "durationSec": 26
+      "endSec": 1589.8,
+      "durationSec": 29.8
     },
     {
       "id": "ep01-th-s58-zero-negative-marking",
-      "startSec": 1586,
+      "startSec": 1589.8,
       "kind": "statement",
       "eyebrow": "กฎทองข้อสุดท้าย · ZERO NEGATIVE MARKING",
       "headline": "ตอบผิดไม่ติดลบ — ถ้าฟังไม่ทันจริง ๆ ให้เดาอย่างมีหลักการลงไปเสมอ",
@@ -1556,12 +1588,12 @@
         "อย่าทิ้งช่องว่างให้เสียโอกาส — บริหาร 2 นาทีสุดท้ายอย่างผู้เชี่ยวชาญ"
       ],
       "lineOffsetsSec": [
-        2,
-        8,
-        16
+        0.15,
+        4.2,
+        12.2
       ],
       "endSec": 1610,
-      "durationSec": 24
+      "durationSec": 20.2
     },
     {
       "id": "ep01-th-s59-full-episode-recap",
@@ -1610,12 +1642,12 @@
         11,
         17
       ],
-      "endSec": 1662,
-      "durationSec": 22
+      "endSec": 1664.062,
+      "durationSec": 24.062
     },
     {
       "id": "ep01-th-s60b-daily-listening-upgrade",
-      "startSec": 1662,
+      "startSec": 1664.062,
       "kind": "comparison",
       "eyebrow": "เปลี่ยนวิธีฝึกฟังในชีวิตประจำวัน",
       "headline": "นำนิสัย “อ่านและคาดการณ์ล่วงหน้า” ไปใช้กับการรับสื่ออังกฤษทุกวัน",
@@ -1634,15 +1666,15 @@
         }
       ],
       "revealOffsetsSec": [
-        3,
-        11
+        0.938,
+        8.938
       ],
-      "endSec": 1682,
-      "durationSec": 20
+      "endSec": 1683.662,
+      "durationSec": 19.6
     },
     {
       "id": "ep01-th-s61-closing-band-85",
-      "startSec": 1682,
+      "startSec": 1683.662,
       "kind": "hero",
       "eyebrow": "EP 01 ครบถ้วน · พร้อมเดินเข้าห้องสอบอย่างมั่นใจ",
       "headline": "พกเทคนิคและกลยุทธ์จิตวิทยานี้ไปพิชิต Band 7.5–8.5+ ในปี 2026",
@@ -1666,12 +1698,12 @@
         }
       ],
       "revealOffsetsSec": [
-        4,
-        12,
-        20
+        2.338,
+        10.338,
+        18.338
       ],
       "endSec": 1710.126,
-      "durationSec": 28.126
+      "durationSec": 26.464
     }
   ]
 }

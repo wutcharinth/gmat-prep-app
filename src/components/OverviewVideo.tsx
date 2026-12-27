@@ -1,3 +1,4 @@
+import { IeltsStudyNote } from './IeltsStudyNote';
 import { useEffect, useId, useRef, useState } from 'react';
 import { Share2, Video, X } from 'lucide-react';
 
@@ -19,6 +20,7 @@ export function OverviewVideo({ lang, isThai, audioPlaying, pauseAudio, mediaKey
   directVideoPath?: string;
   pilotLabel?: string;
 }) {
+  const [second, setSecond] = useState(0);
   const [open, setOpen] = useState(false);
   const [unavailable, setUnavailable] = useState(false);
   const [shareStatus, setShareStatus] = useState<'idle' | 'copied' | 'manual'>('idle');
@@ -75,6 +77,7 @@ export function OverviewVideo({ lang, isThai, audioPlaying, pauseAudio, mediaKey
       pauseAudio();
       setUnavailable(false);
       setShareStatus('idle');
+      setSecond(0);
       setOpen(true);
       dialog.showModal();
     }}>
@@ -105,9 +108,11 @@ export function OverviewVideo({ lang, isThai, audioPlaying, pauseAudio, mediaKey
         preload="metadata"
         aria-label={title}
         onPlay={pauseAudio}
+        onTimeUpdate={mediaKey.startsWith('ielts-') ? e => setSecond(Math.floor(e.currentTarget.currentTime)) : undefined}
         onError={() => setUnavailable(true)}
         src={videoPath}
       />}
+      {open && !unavailable && !directVideoPath && <IeltsStudyNote mediaKey={mediaKey} seconds={second} />}
       {unavailable && <p role="status">{isThai ? 'ไม่สามารถเปิดวิดีโอได้ กรุณาลองอีกครั้ง' : 'The video could not be loaded. Please try again.'}</p>}
       <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '0.5rem', marginTop: '0.75rem' }}>
         <button type="button" className="btn btn-secondary" onClick={() => void shareVideo()}>

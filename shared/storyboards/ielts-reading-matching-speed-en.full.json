@@ -5,7 +5,7 @@
   "lang": "en",
   "title": "IELTS Reading Matching, Speed & 15-20-25 Pacing Strategy",
   "targetBadge": "Band 8.0+",
-  "headerLabel": "EP 04 · READING SPEED",
+  "headerLabel": "IELTS · EP 04 · READING SPEED",
   "audioPolicy": "original_notebooklm_only_zero_music_zero_synthetic_tts",
   "clipStartSec": 0,
   "clipEndSec": 3575.455,
@@ -40,17 +40,19 @@
         "London",
         "completely fail"
       ],
-      "endSec": 28,
-      "durationSec": 28,
+      "endSec": 30.697,
+      "durationSec": 30.697,
       "revealOffsetsSec": [
         4.65,
         23.53,
         23.88
-      ]
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep04-en-s02-trap-disguised-as-exam",
-      "startSec": 28,
+      "startSec": 30.697,
       "kind": "statement",
       "eyebrow": "THE CORE REALIZATION",
       "headline": "IELTS Reading Is a Trap Disguised as a Language Exam",
@@ -64,17 +66,23 @@
         "normal reading",
         "psychology"
       ],
-      "endSec": 56,
-      "durationSec": 28,
+      "endSec": 56.847,
+      "durationSec": 26.15,
       "lineOffsetsSec": [
-        14.91,
-        19.97,
-        24.65
-      ]
+        12.213,
+        17.273,
+        21.953
+      ],
+      "guide": {
+        "subject": "Reading for pleasure or for evidence?",
+        "question": "How does the purpose change your pace?",
+        "cueSec": 6.713,
+        "untilSec": 12.213
+      }
     },
     {
       "id": "ep04-en-s03-top-left-sabotage",
-      "startSec": 56,
+      "startSec": 56.847,
       "kind": "comparison",
       "eyebrow": "WHY LINEAR READING FAILS",
       "headline": "Savoring Every Word Actively Sabotages Your Score",
@@ -87,25 +95,27 @@
           "right": "3 massive, dense academic passages"
         },
         {
-          "label": "Result",
-          "left": "Savor prose & let the author build worlds",
-          "right": "Staring down a brutal 60-minute clock"
+          "label": "Goal",
+          "left": "Enjoy prose",
+          "right": "Finish in time"
         }
       ],
       "revealCuePatterns": [
         "every single word",
         "three massive"
       ],
-      "endSec": 84,
-      "durationSec": 28,
+      "endSec": 87.63,
+      "durationSec": 30.783,
       "revealOffsetsSec": [
-        6.83,
-        26.79
-      ]
+        5.983,
+        25.813
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep04-en-s04-2500-word-panic",
-      "startSec": 84,
+      "startSec": 87.63,
       "kind": "math_board",
       "eyebrow": "COGNITIVE PANIC THRESHOLD",
       "headline": "2,500+ Dense Words in 60 Minutes Triggers Physical Panic",
@@ -129,41 +139,41 @@
         "working memory"
       ],
       "result": {
-        "label": "Elite Requirement",
-        "value": "Paradigm Shift",
-        "explanation": "Stop treating IELTS like a cozy reading session"
+        "label": "Goal",
+        "value": "Find evidence",
+        "explanation": "Read selectively"
       },
       "resultTone": "cream",
       "resultCuePattern": "paradigm shift",
-      "endSec": 112,
-      "durationSec": 28,
+      "endSec": 114.8,
+      "durationSec": 27.17,
       "itemOffsetsSec": [
-        3.93,
-        15.17
+        0.3,
+        11.54
       ],
-      "resultOffsetSec": 25.93
+      "resultOffsetSec": 22.3
     },
     {
       "id": "ep04-en-s05-forensic-sprint",
-      "startSec": 112,
+      "startSec": 114.8,
       "kind": "diagram",
       "eyebrow": "IDENTITY SHIFT",
       "headline": "Timed Information Retrieval Sprint — Not Literary Appreciation",
       "nodes": [
         {
           "title": "Forensic Mode",
-          "subtitle": "Drop into a crime scene with a mission",
-          "tone": "gold"
+          "step": "01",
+          "detail": "Drop into a crime scene with a mission"
         },
         {
           "title": "3 Fingerprints",
-          "subtitle": "Extract exact evidence before collapse",
-          "tone": "cream"
+          "step": "02",
+          "detail": "Extract exact evidence before collapse"
         },
         {
-          "title": "Day-1 Trap",
-          "subtitle": "Most candidates break pacing immediately",
-          "tone": "terracotta"
+          "title": "Pacing",
+          "step": "03",
+          "detail": "Watch time."
         }
       ],
       "revealCuePatterns": [
@@ -171,17 +181,19 @@
         "fingerprints",
         "building collapses"
       ],
-      "endSec": 140,
-      "durationSec": 28,
+      "endSec": 143.3,
+      "durationSec": 28.5,
       "revealOffsetsSec": [
-        6.19,
-        24.85,
-        26.63
-      ]
+        3.39,
+        22.12,
+        23.7
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep04-en-s06-13-types-not-equal",
-      "startSec": 140,
+      "startSec": 143.3,
       "kind": "statement",
       "eyebrow": "THE DAY-ONE FATAL FLAW",
       "headline": "Treating All 13 Question Types Equally Breaks Time Management",
@@ -195,35 +207,35 @@
         "manage time",
         "new city"
       ],
-      "endSec": 168,
-      "durationSec": 28,
+      "endSec": 169.599,
+      "durationSec": 26.299,
       "lineOffsetsSec": [
-        7.17,
-        16.17,
-        25.05
+        3.87,
+        12.87,
+        21.75
       ]
     },
     {
       "id": "ep04-en-s07-wandering-streets",
-      "startSec": 168,
+      "startSec": 169.599,
       "kind": "diagram",
       "eyebrow": "THE AMATEUR APPROACH",
       "headline": "Top-to-Bottom Reading = Wandering Every Street by Chance",
       "nodes": [
         {
           "title": "3 Errands",
-          "subtitle": "Vintage cafe, tiny bookstore, monument",
-          "tone": "gold"
+          "step": "01",
+          "detail": "Vintage cafe, tiny bookstore, monument"
         },
         {
           "title": "Blind Walk",
-          "subtitle": "Start north edge & weave every single block",
-          "tone": "terracotta"
+          "step": "02",
+          "detail": "Start north edge & weave every single block"
         },
         {
           "title": "Weeks Lost",
-          "subtitle": "Linear reading hopes to bump into answers",
-          "tone": "cream"
+          "step": "03",
+          "detail": "Linear reading hopes to bump into answers"
         }
       ],
       "revealCuePatterns": [
@@ -231,17 +243,19 @@
         "walking south",
         "wander around"
       ],
-      "endSec": 196,
-      "durationSec": 28,
+      "endSec": 198.361,
+      "durationSec": 28.762,
       "revealOffsetsSec": [
-        2.45,
-        13.93,
-        24.63
-      ]
+        0.851,
+        12.331,
+        23.031
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep04-en-s08-express-train-map",
-      "startSec": 196,
+      "startSec": 198.361,
       "kind": "comparison",
       "eyebrow": "THE BAND 8.5 MINDSET",
       "headline": "Consult the City Map First → Take the Express Train Direct",
@@ -263,34 +277,34 @@
         "hoping for luck",
         "express train"
       ],
-      "endSec": 224,
-      "durationSec": 28,
+      "endSec": 224.615,
+      "durationSec": 26.254,
       "revealOffsetsSec": [
-        6.79,
-        22.11
+        4.429,
+        19.749
       ]
     },
     {
       "id": "ep04-en-s09-two-question-families",
-      "startSec": 224,
+      "startSec": 224.615,
       "kind": "diagram",
       "eyebrow": "EXAM ARCHITECTURE",
       "headline": "Memorize Two Distinct Families Before Entering the Room",
       "nodes": [
         {
           "title": "Mental Map",
-          "subtitle": "Architecture of all 13 question types",
-          "tone": "gold"
+          "step": "01",
+          "detail": "Architecture of all 13 question types"
         },
         {
           "title": "Ordered Family",
-          "subtitle": "Answers appear in passage sequence",
-          "tone": "sage"
+          "step": "02",
+          "detail": "Answers appear in passage sequence"
         },
         {
           "title": "Unordered Family",
-          "subtitle": "Answers can sit anywhere across passage",
-          "tone": "terracotta"
+          "step": "03",
+          "detail": "Answers can sit anywhere across passage"
         }
       ],
       "revealCuePatterns": [
@@ -298,17 +312,19 @@
         "two completely distinct",
         "ordered questions"
       ],
-      "endSec": 252,
-      "durationSec": 28,
+      "endSec": 254.899,
+      "durationSec": 30.284,
       "revealOffsetsSec": [
-        5.09,
-        20.91,
-        25.53
-      ]
+        4.475,
+        20.295,
+        24.915
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep04-en-s10-gravity-of-passage",
-      "startSec": 252,
+      "startSec": 254.899,
       "kind": "statement",
       "eyebrow": "ORDERED QUESTIONS · RULE 1",
       "headline": "Ordered Answers Flow Downward With Passage Gravity",
@@ -323,11 +339,11 @@
         "never under"
       ],
       "endSec": 280,
-      "durationSec": 28,
+      "durationSec": 25.101,
       "lineOffsetsSec": [
-        5.31,
-        19.51,
-        21.07
+        2.411,
+        16.611,
+        18.171
       ]
     },
     {
@@ -339,18 +355,18 @@
       "nodes": [
         {
           "title": "TFNG & YNNG",
-          "subtitle": "Always follow strict passage order",
-          "tone": "sage"
+          "step": "01",
+          "detail": "Always follow strict passage order"
         },
         {
           "title": "Completion & MCQ",
-          "subtitle": "Sentence, short-answer, MCQ, endings",
-          "tone": "gold"
+          "step": "02",
+          "detail": "Sentence, short-answer, MCQ, endings"
         },
         {
           "title": "Summary Caveat",
-          "subtitle": "Summary / table / flowchart needs care",
-          "tone": "terracotta"
+          "step": "03",
+          "detail": "Summary / table / flowchart needs care"
         }
       ],
       "revealCuePatterns": [
@@ -358,17 +374,23 @@
         "multiple choice",
         "slight caveat"
       ],
-      "endSec": 308,
-      "durationSec": 28,
+      "endSec": 308.314,
+      "durationSec": 28.314,
       "revealOffsetsSec": [
         10.85,
         18.35,
         23.35
-      ]
+      ],
+      "guide": {
+        "subject": "Follow the question order",
+        "question": "Which items lead you through the text?",
+        "cueSec": 4.92,
+        "untilSec": 10.85
+      }
     },
     {
       "id": "ep04-en-s12-summary-local-order",
-      "startSec": 308,
+      "startSec": 308.314,
       "kind": "comparison",
       "eyebrow": "SUMMARY COMPLETION CAVEAT",
       "headline": "Compressed Slices May Slightly Reorder Within 2–3 Paragraphs",
@@ -391,10 +413,10 @@
         "slightly reordered"
       ],
       "endSec": 336,
-      "durationSec": 28,
+      "durationSec": 27.686,
       "revealOffsetsSec": [
-        5.43,
-        12.49
+        5.116,
+        12.176
       ]
     },
     {
@@ -430,18 +452,18 @@
       "nodes": [
         {
           "title": "Matching Headings",
-          "subtitle": "Assign main-idea title to each paragraph",
-          "tone": "gold"
+          "step": "01",
+          "detail": "Assign main-idea title to each paragraph"
         },
         {
           "title": "Matching Info",
-          "subtitle": "Which paragraph contains specific detail?",
-          "tone": "terracotta"
+          "step": "02",
+          "detail": "Which paragraph contains specific detail?"
         },
         {
           "title": "Matching Features",
-          "subtitle": "Connect researchers to claims / theories",
-          "tone": "cream"
+          "step": "03",
+          "detail": "Connect researchers to claims / theories"
         }
       ],
       "revealCuePatterns": [
@@ -510,7 +532,13 @@
         11.31,
         20.53,
         23.17
-      ]
+      ],
+      "guide": {
+        "subject": "Look at the first question group",
+        "question": "Which set gives you a starting location?",
+        "cueSec": 4.26,
+        "untilSec": 11.31
+      }
     },
     {
       "id": "ep04-en-s17-drone-flyover-map",
@@ -520,33 +548,39 @@
       "headline": "Map All Neighborhoods Before Zooming Into Street Details",
       "milestones": [
         {
-          "step": "¶B",
           "title": "Historical Background",
-          "note": "Early origin & context logged on map"
+          "phase": "¶B",
+          "detail": "Early origin & context logged on map"
         },
         {
-          "step": "¶D",
           "title": "Experiment Method",
-          "note": "Lab protocol & variables pinpointed"
+          "phase": "¶D",
+          "detail": "Lab protocol & variables pinpointed"
         },
         {
-          "step": "¶F",
           "title": "Environmental Impact",
-          "note": "Consequences anchored for later Qs"
+          "phase": "¶F",
+          "detail": "Consequences anchored for later Qs"
         }
       ],
       "revealCuePatterns": [
-        "drone flyover",
+        "historical background",
         "paragraph D",
         "paragraph F"
       ],
       "endSec": 476,
       "durationSec": 28,
       "revealOffsetsSec": [
-        9.45,
+        17.12,
         18.41,
         20.87
-      ]
+      ],
+      "guide": {
+        "subject": "Survey the passage first",
+        "question": "Which paragraph covers each topic?",
+        "cueSec": 7.32,
+        "untilSec": 17.12
+      }
     },
     {
       "id": "ep04-en-s18-matching-info-last",
@@ -563,17 +597,17 @@
           "right": "Hyper-specific detail (Atlantic temp drop)"
         },
         {
-          "label": "Timing",
-          "left": "Jump straight to ¶F for TFNG / MCQ",
-          "right": "Execute LAST for that passage"
+          "label": "When",
+          "left": "Go to F",
+          "right": "Do last"
         }
       ],
       "revealCuePatterns": [
         "scaffolding",
         "do these last"
       ],
-      "endSec": 504,
-      "durationSec": 28,
+      "endSec": 505.65,
+      "durationSec": 29.65,
       "revealOffsetsSec": [
         8.37,
         23.61
@@ -581,7 +615,7 @@
     },
     {
       "id": "ep04-en-s19-anxiety-pushback",
-      "startSec": 504,
+      "startSec": 505.65,
       "kind": "statement",
       "eyebrow": "OVERCOMING SKIP ANXIETY",
       "headline": "Why Skipping Printed Order Actually Reduces Confusion",
@@ -595,35 +629,41 @@
         "most common fear",
         "unfamiliar"
       ],
-      "endSec": 532,
-      "durationSec": 28,
+      "endSec": 533.703,
+      "durationSec": 28.053,
       "lineOffsetsSec": [
-        14.29,
-        17.45,
-        24.85
-      ]
+        12.64,
+        15.8,
+        23.89
+      ],
+      "guide": {
+        "subject": "Decide where to start",
+        "question": "What helps you avoid searching the same page twice?",
+        "cueSec": 3.41,
+        "untilSec": 12.64
+      }
     },
     {
       "id": "ep04-en-s20-filter-less-ram-overload",
-      "startSec": 532,
+      "startSec": 533.703,
       "kind": "diagram",
       "eyebrow": "WORKING MEMORY MECHANICS",
       "headline": "Reading Without a Filter Overloads RAM by Paragraph H",
       "nodes": [
         {
           "title": "No Active Filter",
-          "subtitle": "8-paragraph marine biology read linearly",
-          "tone": "terracotta"
+          "step": "01",
+          "detail": "8-paragraph marine biology read linearly"
         },
         {
           "title": "RAM Saturated",
-          "subtitle": "By the end, ¶A is already forgotten",
-          "tone": "gold"
+          "step": "02",
+          "detail": "By the end, ¶A is already forgotten"
         },
         {
           "title": "Zero Structure",
-          "subtitle": "Words decoded, big picture missed",
-          "tone": "cream"
+          "step": "03",
+          "detail": "Words decoded, big picture missed"
         }
       ],
       "revealCuePatterns": [
@@ -631,35 +671,35 @@
         "forgotten what paragraph A",
         "didn't retain"
       ],
-      "endSec": 560,
-      "durationSec": 28,
+      "endSec": 561.064,
+      "durationSec": 27.361,
       "revealOffsetsSec": [
-        5.27,
-        20.07,
-        24.07
+        3.567,
+        18.367,
+        22.367
       ]
     },
     {
       "id": "ep04-en-s21-goal-driven-extraction",
-      "startSec": 560,
+      "startSec": 561.064,
       "kind": "diagram",
       "eyebrow": "FILTERED EFFICIENCY",
       "headline": "One Singular Goal per Paragraph Locks Structure In",
       "nodes": [
         {
           "title": "Step 1 · Target ¶A",
-          "subtitle": "Extract main idea & discard fluff",
-          "tone": "gold"
+          "step": "01",
+          "detail": "Extract main idea & discard fluff"
         },
         {
           "title": "Step 2 · Lock Map",
-          "subtitle": "Repeat briskly down through passage",
-          "tone": "sage"
+          "step": "02",
+          "detail": "Repeat briskly down through passage"
         },
         {
-          "title": "Step 3 · Needle Qs",
-          "subtitle": "Consult map — never full-rescan",
-          "tone": "cream"
+          "title": "Locate",
+          "step": "03",
+          "detail": "Use map"
         }
       ],
       "revealCuePatterns": [
@@ -667,17 +707,17 @@
         "discards the fluff",
         "scanning the whole"
       ],
-      "endSec": 588,
-      "durationSec": 28,
+      "endSec": 590.01,
+      "durationSec": 28.946,
       "revealOffsetsSec": [
-        8.29,
-        14.29,
-        25.03
+        7.226,
+        13.226,
+        23.966
       ]
     },
     {
       "id": "ep04-en-s22-80-percent-organic-map",
-      "startSec": 588,
+      "startSec": 590.01,
       "kind": "math_board",
       "eyebrow": "ORGANIC EXPOSURE DIVIDEND",
       "headline": "By the Final Block, You Already Know Where 80% Lives",
@@ -707,17 +747,19 @@
       },
       "resultTone": "cream",
       "resultCuePattern": "80%",
-      "endSec": 616,
-      "durationSec": 28,
+      "endSec": 618.781,
+      "durationSec": 28.771,
       "itemOffsetsSec": [
-        9.33,
-        21.91
+        7.32,
+        19.9
       ],
-      "resultOffsetSec": 24.29
+      "resultOffsetSec": 22.28,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep04-en-s23-five-rereads-trap",
-      "startSec": 616,
+      "startSec": 618.781,
       "kind": "comparison",
       "eyebrow": "THE AMATEUR INVERSION",
       "headline": "Doing Matching Info First Forces 5–6 Full Rereads",
@@ -740,10 +782,10 @@
         "five or six times"
       ],
       "endSec": 644,
-      "durationSec": 28,
+      "durationSec": 25.219,
       "revealOffsetsSec": [
-        9.09,
-        19.17
+        6.309,
+        16.389
       ]
     },
     {
@@ -762,17 +804,23 @@
         "passage three",
         "non-negotiable"
       ],
-      "endSec": 672,
-      "durationSec": 28,
+      "endSec": 673.597,
+      "durationSec": 29.597,
       "lineOffsetsSec": [
         12.25,
         18.95,
-        24.69
-      ]
+        25.4
+      ],
+      "guide": {
+        "subject": "A map and a clock",
+        "question": "How much time remains for the final passage?",
+        "cueSec": 6.64,
+        "untilSec": 12.25
+      }
     },
     {
       "id": "ep04-en-s25-15-20-25-vs-20-20-20",
-      "startSec": 672,
+      "startSec": 673.597,
       "kind": "comparison",
       "eyebrow": "THE 15-20-25 FORMULA",
       "headline": "Why the \"Fair\" 20-20-20 Split Is Statistically Fatal",
@@ -785,25 +833,25 @@
           "right": "15m / 20m / 25m (matches difficulty)"
         },
         {
-          "label": "Outcome",
-          "left": "Fatal collapse on Passage 3",
-          "right": "Banks 5 extra minutes for final boss"
+          "label": "Time",
+          "left": "Rush",
+          "right": "Save 5 min"
         }
       ],
       "revealCuePatterns": [
         "15 minutes",
         "balanced"
       ],
-      "endSec": 700,
-      "durationSec": 28,
+      "endSec": 702.89,
+      "durationSec": 29.293,
       "revealOffsetsSec": [
-        7.43,
-        25.75
+        5.833,
+        24.153
       ]
     },
     {
       "id": "ep04-en-s26-escalating-difficulty",
-      "startSec": 700,
+      "startSec": 702.89,
       "kind": "chart",
       "eyebrow": "ACADEMIC DIFFICULTY CURVE",
       "headline": "Passages Escalate in Length, Density & Cognitive Load",
@@ -835,17 +883,23 @@
         "longer",
         "Passage 1"
       ],
-      "endSec": 728,
-      "durationSec": 28,
+      "endSec": 730.218,
+      "durationSec": 27.328,
       "revealOffsetsSec": [
-        11.31,
-        14.53,
-        25.23
-      ]
+        8.42,
+        11.64,
+        22.34
+      ],
+      "guide": {
+        "subject": "Three passages, one hour",
+        "question": "Should every passage get the same time?",
+        "cueSec": 2.65,
+        "untilSec": 8.42
+      }
     },
     {
       "id": "ep04-en-s27-passage-1-sprint",
-      "startSec": 728,
+      "startSec": 730.218,
       "kind": "hero",
       "eyebrow": "PASSAGE 1 · 15-MINUTE BLOCK",
       "headline": "Shallow End of the Pool: Concrete, Factual, Blazing Speed",
@@ -873,17 +927,17 @@
         "bicycle",
         "shallow end"
       ],
-      "endSec": 756,
-      "durationSec": 28,
+      "endSec": 756.933,
+      "durationSec": 26.715,
       "revealOffsetsSec": [
-        2.79,
-        8.33,
-        24.37
+        0.572,
+        6.112,
+        22.152
       ]
     },
     {
       "id": "ep04-en-s28-passage-1-cutoff",
-      "startSec": 756,
+      "startSec": 756.933,
       "kind": "math_board",
       "eyebrow": "PASSAGE 1 · TARGET & CUTOFF",
       "headline": "Target 12–13 / 13 — Never Borrow Time From Passage 3",
@@ -913,35 +967,35 @@
       },
       "resultTone": "gold",
       "resultCuePattern": "stolen 3 minutes",
-      "endSec": 784,
-      "durationSec": 28,
+      "endSec": 785.118,
+      "durationSec": 28.185,
       "itemOffsetsSec": [
-        3.65,
-        16.45
+        2.717,
+        15.517
       ],
-      "resultOffsetSec": 22.25
+      "resultOffsetSec": 21.317
     },
     {
       "id": "ep04-en-s29-passage-2-step-up",
-      "startSec": 784,
+      "startSec": 785.118,
       "kind": "diagram",
       "eyebrow": "PASSAGE 2 · 20-MINUTE BLOCK",
       "headline": "Semi-Academic Prose + Unordered Question Complexity",
       "nodes": [
         {
           "title": "Time Block",
-          "subtitle": "20 minutes (Min 15 → Min 35)",
-          "tone": "gold"
+          "step": "01",
+          "detail": "20 minutes (Min 15 → Min 35)"
         },
         {
           "title": "Prose Shift",
-          "subtitle": "Compound & complex semi-academic clauses",
-          "tone": "cream"
+          "step": "02",
+          "detail": "Compound & complex semi-academic clauses"
         },
         {
           "title": "Task Shift",
-          "subtitle": "Matching Headings & Researcher attribution",
-          "tone": "terracotta"
+          "step": "03",
+          "detail": "Matching Headings & Researcher attribution"
         }
       ],
       "revealCuePatterns": [
@@ -949,17 +1003,17 @@
         "compound and complex",
         "unordered question"
       ],
-      "endSec": 812,
-      "durationSec": 28,
+      "endSec": 813.753,
+      "durationSec": 28.635,
       "revealOffsetsSec": [
-        7.81,
-        17.09,
-        24.15
+        6.692,
+        15.972,
+        23.682
       ]
     },
     {
       "id": "ep04-en-s30-passage-2-target",
-      "startSec": 812,
+      "startSec": 813.753,
       "kind": "math_board",
       "eyebrow": "PASSAGE 2 → PASSAGE 3 HANDOFF",
       "headline": "Synthesize Structure for 10–12 / 13, Preserve 25m for P3",
@@ -989,17 +1043,17 @@
       },
       "resultTone": "terracotta",
       "resultCuePattern": "25 full minutes",
-      "endSec": 840,
-      "durationSec": 28,
+      "endSec": 842.659,
+      "durationSec": 28.906,
       "itemOffsetsSec": [
-        6.89,
-        13.13
+        5.137,
+        11.377
       ],
-      "resultOffsetSec": 23.81
+      "resultOffsetSec": 22.057
     },
     {
       "id": "ep04-en-s31-passage-3-abstract",
-      "startSec": 840,
+      "startSec": 842.659,
       "kind": "statement",
       "eyebrow": "PASSAGE 3 · THE FINAL BOSS",
       "headline": "Abstract Theory, Argument-Heavy Prose & Tricky YNNG",
@@ -1013,17 +1067,19 @@
         "artificial intelligence",
         "yes, no not given"
       ],
-      "endSec": 868,
-      "durationSec": 28,
+      "endSec": 869.95,
+      "durationSec": 27.291,
       "lineOffsetsSec": [
-        3.77,
-        13.15,
-        25.15
-      ]
+        1.111,
+        15.341,
+        22.491
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep04-en-s32-tfng-vs-ynng-load",
-      "startSec": 868,
+      "startSec": 869.95,
       "kind": "comparison",
       "eyebrow": "MAXIMUM COGNITIVE LOAD",
       "headline": "TFNG Checks Facts — YNNG Demands Writer Claims & Tone",
@@ -1046,10 +1102,10 @@
         "underlying claims"
       ],
       "endSec": 896,
-      "durationSec": 28,
+      "durationSec": 26.05,
       "revealOffsetsSec": [
-        6.43,
-        9.69
+        4.48,
+        7.74
       ]
     },
     {
@@ -1061,18 +1117,18 @@
       "nodes": [
         {
           "title": "Min 40 Fatigue",
-          "subtitle": "40m spent, hardest text ahead",
-          "tone": "gold"
+          "step": "01",
+          "detail": "40m spent, hardest text ahead"
         },
         {
           "title": "Panic Mode",
-          "subtitle": "Executive function collapses into keyword scan",
-          "tone": "terracotta"
+          "step": "02",
+          "detail": "Executive function collapses into keyword scan"
         },
         {
           "title": "Blind Guesses",
-          "subtitle": "Walks straight into P3 keyword traps",
-          "tone": "terracotta"
+          "step": "03",
+          "detail": "Walks straight into P3 keyword traps"
         }
       ],
       "revealCuePatterns": [
@@ -1080,17 +1136,19 @@
         "keyword traps",
         "guess"
       ],
-      "endSec": 924,
-      "durationSec": 28,
+      "endSec": 926.961,
+      "durationSec": 30.961,
       "revealOffsetsSec": [
         1.19,
         24.01,
         25.57
-      ]
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep04-en-s34-attention-investment",
-      "startSec": 924,
+      "startSec": 926.961,
       "kind": "math_board",
       "eyebrow": "ATTENTION CAPITAL STRATEGY",
       "headline": "Bank Time Early on P1 → Spend Deep Analysis on P3",
@@ -1114,23 +1172,23 @@
         "10 to 13"
       ],
       "result": {
-        "label": "Combined Aim",
+        "label": "Target",
         "value": "32–38 / 40",
-        "explanation": "Consistent Band 7.5–8.5 Academic trajectory"
+        "explanation": "Practice range"
       },
       "resultTone": "cream",
       "resultCuePattern": "1520-25",
-      "endSec": 952,
-      "durationSec": 28,
+      "endSec": 955.8,
+      "durationSec": 28.839,
       "itemOffsetsSec": [
-        8.29,
-        22.41
+        5.329,
+        19.449
       ],
-      "resultOffsetSec": 22.76
+      "resultOffsetSec": 19.799
     },
     {
       "id": "ep04-en-s35-gt-track-shift",
-      "startSec": 952,
+      "startSec": 955.8,
       "kind": "comparison",
       "eyebrow": "GENERAL TRAINING (GT) NUANCES",
       "headline": "GT Reading Uses a Completely Different Landscape & Pacing",
@@ -1153,10 +1211,10 @@
         "landscape"
       ],
       "endSec": 980,
-      "durationSec": 28,
+      "durationSec": 24.2,
       "revealOffsetsSec": [
-        8.53,
-        20.47
+        4.73,
+        16.67
       ]
     },
     {
@@ -1185,41 +1243,49 @@
         "25 to 30"
       ],
       "result": {
-        "label": "Why Sprint S1–S2?",
-        "value": "Buy S3 Capital",
-        "explanation": "Every saved minute funds long Section 3 survival"
+        "label": "Pacing",
+        "value": "Save time",
+        "explanation": "For P3"
       },
       "resultTone": "sage",
       "resultCuePattern": "less than half",
-      "endSec": 1008,
-      "durationSec": 28,
+      "endSec": 1010.83,
+      "durationSec": 30.83,
       "itemOffsetsSec": [
         12.77,
         21.51
       ],
-      "resultOffsetSec": 25.91
+      "resultOffsetSec": 25.91,
+      "guide": {
+        "subject": "Familiar topics",
+        "question": "What does that mean for the raw score required?",
+        "cueSec": 3.26,
+        "untilSec": 12.77
+      },
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep04-en-s37-gt-section-3-equalizer",
-      "startSec": 1008,
+      "startSec": 1010.83,
       "kind": "diagram",
       "eyebrow": "GT SECTION 3 · THE EQUALIZER",
       "headline": "GT Section 3 Mirrors an Academic Passage — Preserve 30–35m",
       "nodes": [
         {
           "title": "S1 + S2 Flawless",
-          "subtitle": "Cannot drop marks on cooking-class ads",
-          "tone": "sage"
+          "step": "01",
+          "detail": "Cannot drop marks on cooking-class ads"
         },
         {
           "title": "S3 Complexity",
-          "subtitle": "Long academic-style prose & nuance",
-          "tone": "terracotta"
+          "step": "02",
+          "detail": "Long academic-style prose & nuance"
         },
         {
-          "title": "S3 Time Block",
-          "subtitle": "Reserve 30–35 minutes to survive S3",
-          "tone": "gold"
+          "title": "Section 3",
+          "step": "03",
+          "detail": "Plan 30–35 min"
         }
       ],
       "revealCuePatterns": [
@@ -1227,17 +1293,19 @@
         "section 3",
         "eat up"
       ],
-      "endSec": 1036,
-      "durationSec": 28,
+      "endSec": 1039.8,
+      "durationSec": 28.97,
       "revealOffsetsSec": [
-        8.55,
-        12.27,
-        25.81
-      ]
+        5.72,
+        9.44,
+        22.98
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep04-en-s38-gt-s3-block-and-fluid-scores",
-      "startSec": 1036,
+      "startSec": 1039.8,
       "kind": "statement",
       "eyebrow": "GT TIME & SCORING FLUIDITY",
       "headline": "30–35m Saved for S3 — Plus Why Online Score Charts Fluctuate",
@@ -1252,11 +1320,11 @@
         "fluid"
       ],
       "endSec": 1064,
-      "durationSec": 28,
+      "durationSec": 24.2,
       "lineOffsetsSec": [
-        3.07,
-        15.33,
-        20.39
+        0.15,
+        11.53,
+        16.59
       ]
     },
     {
@@ -1305,9 +1373,9 @@
           "tone": "gold"
         },
         {
-          "badge": "GT Band 8.0",
-          "value": "~37–38 / 40",
-          "note": "Razor-thin 2–3 mistake ceiling",
+          "badge": "GT",
+          "value": "≈37–38",
+          "note": "Band 8",
           "tone": "terracotta"
         }
       ],
@@ -1316,23 +1384,31 @@
         "37-38"
       ],
       "result": {
-        "label": "GT Reality",
-        "value": "Near-Perfection",
-        "explanation": "Equating shifts cutoffs slightly, yet margin stays brutal"
+        "label": "GT",
+        "value": "High",
+        "explanation": "Varies"
       },
       "resultTone": "cream",
       "resultCuePattern": "margin for error",
-      "endSec": 1120,
-      "durationSec": 28,
+      "endSec": 1123.6,
+      "durationSec": 31.6,
       "itemOffsetsSec": [
         17.01,
         25.95
       ],
-      "resultOffsetSec": 26.3
+      "resultOffsetSec": 26.3,
+      "guide": {
+        "subject": "General Training Reading",
+        "question": "Check the correct conversion table for your practice test.",
+        "cueSec": 6.62,
+        "untilSec": 17.01
+      },
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep04-en-s41-gt-unforgiving-margin",
-      "startSec": 1120,
+      "startSec": 1123.6,
       "kind": "statement",
       "eyebrow": "RAZOR-THIN GT MARGIN",
       "headline": "Miss Only 2–3 Qs for Band 8.0 — Bank S1–S2 Points Early",
@@ -1347,11 +1423,11 @@
         "gauntlet"
       ],
       "endSec": 1148,
-      "durationSec": 28,
+      "durationSec": 24.4,
       "lineOffsetsSec": [
-        7.23,
-        18.91,
-        21.53
+        3.63,
+        15.31,
+        17.93
       ]
     },
     {
@@ -1370,17 +1446,23 @@
         "micro level",
         "drain"
       ],
-      "endSec": 1176,
-      "durationSec": 28,
+      "endSec": 1177.349,
+      "durationSec": 29.349,
       "lineOffsetsSec": [
         15.41,
         21.37,
         24.81
-      ]
+      ],
+      "guide": {
+        "subject": "From pacing to paragraphs",
+        "question": "Which task takes the longest to locate?",
+        "cueSec": 5.98,
+        "untilSec": 15.41
+      }
     },
     {
       "id": "ep04-en-s43-elite-makeover-preview",
-      "startSec": 1176,
+      "startSec": 1177.349,
       "kind": "comparison",
       "eyebrow": "BAND 6.0 VS. BAND 8.5 BRAINS",
       "headline": "Live Cognitive Makeovers on IELTS Reading’s Hardest Tasks",
@@ -1402,16 +1484,24 @@
         "makeovers",
         "heavyweight"
       ],
-      "endSec": 1204,
-      "durationSec": 28,
+      "endSec": 1207.8,
+      "durationSec": 30.451,
       "revealOffsetsSec": [
-        10.37,
-        25.41
-      ]
+        9.021,
+        24.061
+      ],
+      "guide": {
+        "subject": "Try a heading question",
+        "question": "What is the paragraph mainly doing?",
+        "cueSec": 2.451,
+        "untilSec": 9.021
+      },
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep04-en-s44-headings-heavyweight",
-      "startSec": 1204,
+      "startSec": 1207.8,
       "kind": "hero",
       "eyebrow": "HEAVYWEIGHT #1 · MATCHING HEADINGS",
       "headline": "Assign Main Titles to ¶A–G While Dodging 2–3 Trap Distractors",
@@ -1429,9 +1519,9 @@
           "note": "Deceptive detail distractors"
         },
         {
-          "label": "SYSTEM",
-          "value": "4 Steps",
-          "note": "Strict Band 8.5 execution workflow"
+          "label": "Plan",
+          "value": "4 steps",
+          "note": "In order"
         }
       ],
       "revealCuePatterns": [
@@ -1439,17 +1529,17 @@
         "extra",
         "four-step"
       ],
-      "endSec": 1232,
-      "durationSec": 28,
+      "endSec": 1234.41,
+      "durationSec": 26.61,
       "revealOffsetsSec": [
-        8.91,
-        17.87,
-        26.23
+        5.11,
+        14.07,
+        22.43
       ]
     },
     {
       "id": "ep04-en-s45-step1-paragraph-first",
-      "startSec": 1232,
+      "startSec": 1234.41,
       "kind": "comparison",
       "eyebrow": "HEADINGS · STEP 1",
       "headline": "Read the Paragraph FIRST — Never Pre-Read the 10 Headings",
@@ -1462,43 +1552,45 @@
           "right": "Ignores list → reads ¶A first"
         },
         {
-          "label": "Effect",
-          "left": "Triggers confirmation & keyword bias",
-          "right": "Objective analysis of true main idea"
+          "label": "Focus",
+          "left": "Keywords",
+          "right": "Main idea"
         }
       ],
       "revealCuePatterns": [
         "paragraph first",
         "cognitive bias"
       ],
-      "endSec": 1260,
-      "durationSec": 28,
+      "endSec": 1263.36,
+      "durationSec": 28.95,
       "revealOffsetsSec": [
-        7.89,
-        26.65
-      ]
+        5.48,
+        24.15
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep04-en-s46-stray-keywords-ram",
-      "startSec": 1260,
+      "startSec": 1263.36,
       "kind": "diagram",
       "eyebrow": "HOW WORKING MEMORY BIAS STRIKES",
       "headline": "Stray Heading Keywords Hijack Your Brain Before You Read",
       "nodes": [
         {
           "title": "Pre-Read List",
-          "subtitle": "\"Chicago tourism\" or \"costs\" stick in RAM",
-          "tone": "terracotta"
+          "step": "01",
+          "detail": "\"Chicago tourism\" or \"costs\" stick in RAM"
         },
         {
           "title": "RAM Primed",
-          "subtitle": "Stray nouns float inside working memory",
-          "tone": "gold"
+          "step": "02",
+          "detail": "Stray nouns float inside working memory"
         },
         {
           "title": "Loss of Objectivity",
-          "subtitle": "Brain stops analyzing true paragraph job",
-          "tone": "cream"
+          "step": "03",
+          "detail": "Brain stops analyzing true paragraph job"
         }
       ],
       "revealCuePatterns": [
@@ -1506,59 +1598,67 @@
         "tourism in Chicago",
         "objectively"
       ],
-      "endSec": 1288,
-      "durationSec": 28,
+      "endSec": 1289.111,
+      "durationSec": 25.751,
       "revealOffsetsSec": [
-        3.23,
-        12.25,
-        23.35
+        0.4,
+        8.89,
+        19.99
       ]
     },
     {
       "id": "ep04-en-s47-tinted-glasses-to-step2",
-      "startSec": 1288,
+      "startSec": 1289.111,
       "kind": "statement",
       "eyebrow": "REMOVE THE TINTED GLASSES",
       "headline": "Let the Paragraph Dictate Its Purpose — Summarize in 5–8 Words",
       "lines": [
         "Pre-reading puts tinted glasses on — you force matches to traps",
         "Step 1: Ignore the heading list & go straight to the paragraph",
-        "Step 2: Summarize the paragraph’s job in 5–8 words of your own"
+        "Summarise in 5–8 words."
       ],
       "lineCuePatterns": [
         "tinted glasses",
         "ignore the headings",
         "five to eight"
       ],
-      "endSec": 1316,
-      "durationSec": 28,
+      "endSec": 1319.2,
+      "durationSec": 30.089,
       "lineOffsetsSec": [
-        12.19,
-        18.63,
-        26.49
-      ]
+        11.079,
+        17.519,
+        25.289
+      ],
+      "guide": {
+        "subject": "Paragraph purpose",
+        "question": "How would you summarise it in one short phrase?",
+        "cueSec": 3.789,
+        "untilSec": 11.079
+      },
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep04-en-s48-three-point-paragraph-scan",
-      "startSec": 1316,
+      "startSec": 1319.2,
       "kind": "roadmap",
       "eyebrow": "HEADINGS · STEP 2 STRUCTURE",
       "headline": "Opening Lines → Middle Contrast Pivot → Final Sentence",
       "milestones": [
         {
-          "step": "1",
           "title": "First 1–2 Lines",
-          "note": "Read opening setup & topic frame"
+          "phase": "1",
+          "detail": "Read opening setup & topic frame"
         },
         {
-          "step": "2",
           "title": "Contrast Pivot",
-          "note": "Scan middle for transition turn words"
+          "phase": "2",
+          "detail": "Scan middle for transition turn words"
         },
         {
-          "step": "3",
           "title": "Final Sentence",
-          "note": "Verify closing conclusion & takeaway"
+          "phase": "3",
+          "detail": "Verify closing conclusion & takeaway"
         }
       ],
       "revealCuePatterns": [
@@ -1567,11 +1667,11 @@
         "final sentence"
       ],
       "endSec": 1344,
-      "durationSec": 28,
+      "durationSec": 24.8,
       "revealOffsetsSec": [
-        5.31,
-        10.09,
-        12.41
+        2.11,
+        6.89,
+        9.21
       ]
     },
     {
@@ -1590,17 +1690,23 @@
         "first sentence",
         "old belief"
       ],
-      "endSec": 1372,
-      "durationSec": 28,
+      "endSec": 1373.644,
+      "durationSec": 29.644,
       "lineOffsetsSec": [
         11.23,
         16.07,
         24.69
-      ]
+      ],
+      "guide": {
+        "subject": "An old belief",
+        "question": "Does the author keep it or challenge it?",
+        "cueSec": 4.56,
+        "untilSec": 11.23
+      }
     },
     {
       "id": "ep04-en-s50-setup-vs-punchline",
-      "startSec": 1372,
+      "startSec": 1373.644,
       "kind": "comparison",
       "eyebrow": "SETUP VS. PUNCHLINE",
       "headline": "Sentences Before the Pivot Are Bait — The Real Claim Follows It",
@@ -1623,10 +1729,10 @@
         "punchline"
       ],
       "endSec": 1400,
-      "durationSec": 28,
+      "durationSec": 26.356,
       "revealOffsetsSec": [
-        3.03,
-        13.09
+        1.386,
+        11.446
       ]
     },
     {
@@ -1638,18 +1744,18 @@
       "nodes": [
         {
           "title": "Ask the Job",
-          "subtitle": "Cause? Comparison? Why a bridge failed?",
-          "tone": "gold"
+          "step": "01",
+          "detail": "Cause? Comparison? Why a bridge failed?"
         },
         {
           "title": "Insidious Trap",
-          "subtitle": "Distractor repeats 1 eye-catching sentence",
-          "tone": "terracotta"
+          "step": "02",
+          "detail": "Distractor repeats 1 eye-catching sentence"
         },
         {
           "title": "Broad Scope",
-          "subtitle": "Real heading covers the entire paragraph",
-          "tone": "sage"
+          "step": "03",
+          "detail": "Real heading covers the entire paragraph"
         }
       ],
       "revealCuePatterns": [
@@ -1663,7 +1769,13 @@
         10.77,
         17.77,
         21.71
-      ]
+      ],
+      "guide": {
+        "subject": "Topic versus purpose",
+        "question": "Does the heading describe the whole paragraph?",
+        "cueSec": 3.68,
+        "untilSec": 10.77
+      }
     },
     {
       "id": "ep04-en-s52-step4-paraphrase-and-pairs",
@@ -1692,7 +1804,7 @@
       "endSec": 1456,
       "durationSec": 28,
       "revealOffsetsSec": [
-        7.07,
+        7.96,
         19.21
       ]
     },
@@ -1705,24 +1817,26 @@
       "lines": [
         "No bonus points for agonizing over one hard item — keep moving",
         "Worked Example 1: Paragraph B on Glass Skyscrapers",
-        "S1: \"Early planners celebrated glass skyscrapers as transparent modernity\""
+        "Watch the turn."
       ],
       "lineCuePatterns": [
         "flag the question",
         "worked example",
         "Glass skyscrapers"
       ],
-      "endSec": 1486,
-      "durationSec": 30,
+      "endSec": 1487.8,
+      "durationSec": 31.8,
       "lineOffsetsSec": [
         5.61,
-        26.09,
-        26.44
-      ]
+        26.04,
+        27
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep04-en-s54-ex1-pivot-and-hvac",
-      "startSec": 1486,
+      "startSec": 1487.8,
       "kind": "statement",
       "eyebrow": "WORKED EXAMPLE 1 · PARAGRAPH B BODY",
       "headline": "Read Past Sentence 1 — Watch the Turn Into Thermal Reality",
@@ -1736,35 +1850,41 @@
         "thermal imaging",
         "curtain wall"
       ],
-      "endSec": 1515,
-      "durationSec": 29,
+      "endSec": 1517.313,
+      "durationSec": 29.513,
       "lineOffsetsSec": [
-        16.45,
-        20.73,
-        25.99
-      ]
+        14.65,
+        18.93,
+        24.19
+      ],
+      "guide": {
+        "subject": "Read beyond the opening",
+        "question": "Is there a turn in the argument?",
+        "cueSec": 6.86,
+        "untilSec": 14.65
+      }
     },
     {
       "id": "ep04-en-s55-ex1-three-choices",
-      "startSec": 1515,
+      "startSec": 1517.313,
       "kind": "diagram",
       "eyebrow": "WORKED EXAMPLE 1 · CANDIDATE HEADINGS",
       "headline": "Cooling & Heating Up 40% — Compare Three Heading Choices",
       "nodes": [
         {
           "title": "Heading 1",
-          "subtitle": "Booming architectural tourism in Chicago & Frankfurt",
-          "tone": "cream"
+          "step": "01",
+          "detail": "Booming architectural tourism in Chicago & Frankfurt"
         },
         {
           "title": "Heading 2",
-          "subtitle": "Why glass facades create severe energy efficiency drawbacks",
-          "tone": "cream"
+          "step": "02",
+          "detail": "Why glass facades create severe energy efficiency drawbacks"
         },
         {
           "title": "Heading 3",
-          "subtitle": "Comparison of steel & concrete manufacturing costs",
-          "tone": "cream"
+          "step": "03",
+          "detail": "Comparison of steel & concrete manufacturing costs"
         }
       ],
       "revealCuePatterns": [
@@ -1772,17 +1892,23 @@
         "energy efficiency",
         "manufacturing costs"
       ],
-      "endSec": 1545,
-      "durationSec": 30,
+      "endSec": 1545.941,
+      "durationSec": 28.628,
       "revealOffsetsSec": [
-        16.19,
-        20.73,
-        25.55
-      ]
+        13.877,
+        18.417,
+        23.237
+      ],
+      "guide": {
+        "subject": "Compare three headings",
+        "question": "Which one accounts for the whole trend?",
+        "cueSec": 3.307,
+        "untilSec": 13.877
+      }
     },
     {
       "id": "ep04-en-s56-ex1-band65-dopamine",
-      "startSec": 1545,
+      "startSec": 1545.941,
       "kind": "worked_example",
       "eyebrow": "WORKED EXAMPLE 1 · BAND 6.5 TRAP",
       "headline": "How Concrete Nouns Trigger a False Word-for-Word Dopamine Hit",
@@ -1793,22 +1919,22 @@
       ],
       "steps": [
         "Brain gets a dopamine rush: \"Aha! Word-for-word match!\"",
-        "Picks Heading 1 confidently — and walks straight into a trap."
+        "Chooses heading 1."
       ],
-      "answerReveal": "Heading 1 Fails: Classic Exact-Word S1 Bait",
+      "answerReveal": "Keyword trap.",
       "answerCuePattern": "confident",
-      "endSec": 1574,
-      "durationSec": 29,
-      "highlightOffsetSec": 9.91,
+      "endSec": 1575.81,
+      "durationSec": 29.869,
+      "highlightOffsetSec": 8.969,
       "stepOffsetsSec": [
-        21.03,
-        25.77
+        20.089,
+        24.829
       ],
-      "answerOffsetSec": 27.37
+      "answerOffsetSec": 26.429
     },
     {
       "id": "ep04-en-s57-ex1-detail-trap-to-pivot",
-      "startSec": 1574,
+      "startSec": 1575.81,
       "kind": "comparison",
       "eyebrow": "WORKED EXAMPLE 1 · BAND 8.5 PIVOT",
       "headline": "Reject Tourism Bait → Keep Scanning Until You Hit \"YET\"",
@@ -1830,16 +1956,18 @@
         "entirely wrong",
         "contrast pivot"
       ],
-      "endSec": 1604,
-      "durationSec": 30,
+      "endSec": 1606.15,
+      "durationSec": 30.34,
       "revealOffsetsSec": [
-        1.71,
-        25.77
-      ]
+        0.55,
+        23.96
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep04-en-s58-ex1-stop-sign-real-estate",
-      "startSec": 1604,
+      "startSec": 1606.15,
       "kind": "worked_example",
       "eyebrow": "WORKED EXAMPLE 1 · POST-PIVOT REAL ESTATE",
       "headline": "\"Yet, Thermal Imaging\" Acts Like a Giant Structural Stop Sign",
@@ -1853,20 +1981,22 @@
         "\"Yet\" signals: ignore S1 tourism setup; real argument starts now.",
         "Trapped heat & winter warmth leak dominate paragraph real estate."
       ],
-      "answerReveal": "Post-Pivot Dominates: Severe Heating & Cooling Waste",
+      "answerReveal": "Heating and cooling waste.",
       "answerCuePattern": "cooling",
-      "endSec": 1634,
-      "durationSec": 30,
-      "highlightOffsetSec": 8.35,
+      "endSec": 1637.2,
+      "durationSec": 31.05,
+      "highlightOffsetSec": 6.2,
       "stepOffsetsSec": [
-        12.51,
-        24.17
+        10.36,
+        22.02
       ],
-      "answerOffsetSec": 28.49
+      "answerOffsetSec": 26.25,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep04-en-s59a-ex1-heading2-verdict",
-      "startSec": 1634,
+      "startSec": 1637.2,
       "kind": "worked_example",
       "eyebrow": "WORKED EXAMPLE 1 · FINAL VERDICT",
       "headline": "Compare Post-Pivot Real Estate Against the Heading Pool",
@@ -1882,13 +2012,13 @@
       "answerReveal": "Answer: Heading 2 — Severe Energy Efficiency Drawbacks",
       "answerCuePattern": "heading 2",
       "endSec": 1656,
-      "durationSec": 22,
-      "highlightOffsetSec": 7.41,
+      "durationSec": 18.8,
+      "highlightOffsetSec": 4.21,
       "stepOffsetsSec": [
-        7.66,
-        12.91
+        4.46,
+        9.71
       ],
-      "answerOffsetSec": 16.63
+      "answerOffsetSec": 13.43
     },
     {
       "id": "ep04-en-s59b-ex1-paraphrase-lesson",
@@ -1961,17 +2091,17 @@
         "buses",
         "computer delivered"
       ],
-      "endSec": 1736,
-      "durationSec": 28,
+      "endSec": 1736.558,
+      "durationSec": 28.558,
       "lineOffsetsSec": [
-        1.41,
+        2.08,
         15.23,
         23.99
       ]
     },
     {
       "id": "ep04-en-s61-version-a-spelling-b-bank",
-      "startSec": 1736,
+      "startSec": 1736.558,
       "kind": "comparison",
       "eyebrow": "TYPO RISK VS. WORD BANK PARAPHRASE",
       "headline": "Zero Tolerance for Typos in A — Heavy Paraphrasing in B",
@@ -1993,34 +2123,34 @@
         "typo means zero",
         "heavily paraphrased"
       ],
-      "endSec": 1764,
-      "durationSec": 28,
+      "endSec": 1765.073,
+      "durationSec": 28.515,
       "revealOffsetsSec": [
-        1.59,
-        22.59
+        1.032,
+        22.032
       ]
     },
     {
       "id": "ep04-en-s62-summary-step1-beacon",
-      "startSec": 1764,
+      "startSec": 1765.073,
       "kind": "roadmap",
       "eyebrow": "SUMMARY WORKFLOW · STEP 1",
       "headline": "Find the Exact 2-Paragraph Slice via Title or Beacon Noun",
       "milestones": [
         {
-          "step": "1",
           "title": "Check Title",
-          "note": "Read summary box title or first major noun"
+          "phase": "1",
+          "detail": "Read summary box title or first major noun"
         },
         {
-          "step": "2",
           "title": "Beacon Scan",
-          "note": "Scan passage for \"discovery of penicillin\""
+          "phase": "2",
+          "detail": "Scan passage for \"discovery of penicillin\""
         },
         {
-          "step": "3",
           "title": "Narrow Slice",
-          "note": "Lock onto ¶C–D & ignore remaining text"
+          "phase": "3",
+          "detail": "Lock onto ¶C–D & ignore remaining text"
         }
       ],
       "revealCuePatterns": [
@@ -2029,12 +2159,18 @@
         "discovery"
       ],
       "endSec": 1794,
-      "durationSec": 30,
+      "durationSec": 28.927,
       "revealOffsetsSec": [
-        13.81,
-        22.77,
-        23.12
-      ]
+        12.737,
+        21.697,
+        22.047
+      ],
+      "guide": {
+        "subject": "Use the title as an anchor",
+        "question": "Which paragraphs contain the relevant detail?",
+        "cueSec": 4.487,
+        "untilSec": 12.737
+      }
     },
     {
       "id": "ep04-en-s63-summary-step2-predict-pos",
@@ -2077,8 +2213,8 @@
       ],
       "answerReveal": "Predicted Slot: Noun (emissions / cost)",
       "answerCuePattern": "emissions",
-      "endSec": 1846,
-      "durationSec": 24,
+      "endSec": 1847.712,
+      "durationSec": 25.712,
       "highlightOffsetSec": 4.65,
       "stepOffsetsSec": [
         9.69,
@@ -2088,7 +2224,7 @@
     },
     {
       "id": "ep04-en-s64b-grammar-adj-verb-slots",
-      "startSec": 1846,
+      "startSec": 1847.712,
       "kind": "comparison",
       "eyebrow": "GRAMMAR PREDICTION · ADJECTIVE & VERB",
       "headline": "Comparatives Demand Adjectives — \"to ___\" Demands Base Verbs",
@@ -2111,10 +2247,10 @@
         "attempted to"
       ],
       "endSec": 1874,
-      "durationSec": 28,
+      "durationSec": 26.288,
       "revealOffsetsSec": [
-        2.15,
-        15.43
+        0.438,
+        13.718
       ]
     },
     {
@@ -2126,18 +2262,18 @@
       "nodes": [
         {
           "title": "Instant 50% Cut",
-          "subtitle": "Eliminates wrong parts of speech upfront",
-          "tone": "gold"
+          "step": "01",
+          "detail": "Eliminates wrong parts of speech upfront"
         },
         {
           "title": "Dual Filter",
-          "subtitle": "Must pass BOTH grammar & meaning gates",
-          "tone": "sage"
+          "step": "02",
+          "detail": "Must pass BOTH grammar & meaning gates"
         },
         {
           "title": "Worked Ex 2",
-          "subtitle": "See it live on Deep-Sea Vent Bacteria",
-          "tone": "cream"
+          "step": "03",
+          "detail": "See it live on Deep-Sea Vent Bacteria"
         }
       ],
       "revealCuePatterns": [
@@ -2169,17 +2305,19 @@
         "blank 29",
         "synthesis"
       ],
-      "endSec": 1930,
-      "durationSec": 30,
+      "endSec": 1930.94,
+      "durationSec": 30.94,
       "lineOffsetsSec": [
         2.21,
         20.15,
         25.25
-      ]
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep04-en-s67a-ex2-infinitive-gate",
-      "startSec": 1930,
+      "startSec": 1930.94,
       "kind": "comparison",
       "eyebrow": "WORKED EXAMPLE 2 · GRAMMAR GATE",
       "headline": "Infinitive Marker \"to\" Locks Slot [29] Strictly to a Base Verb",
@@ -2201,16 +2339,18 @@
         "infinitive marker",
         "predict the grammar"
       ],
-      "endSec": 1960,
-      "durationSec": 30,
+      "endSec": 1961.409,
+      "durationSec": 30.469,
       "revealOffsetsSec": [
-        3.53,
-        24.51
-      ]
+        2.59,
+        23.57
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep04-en-s68-ex2-morphology-kill-e",
-      "startSec": 1960,
+      "startSec": 1961.409,
       "kind": "worked_example",
       "eyebrow": "WORKED EXAMPLE 2 · MORPHOLOGY FILTER",
       "headline": "Option E (\"synthesis\") Dies Instantly on \"-sis\" Noun Morphology",
@@ -2221,22 +2361,24 @@
       ],
       "steps": [
         "A, B, C, D pass the base-verb grammar gate.",
-        "E \"synthesis\" ends in -sis → NOUN → killed on grammar alone."
+        "E · synthesis is a noun."
       ],
-      "answerReveal": "Grammar Wall: Option E Killed Without Re-Reading Text",
+      "answerReveal": "Eliminate E.",
       "answerCuePattern": "synthesizing",
-      "endSec": 1990,
-      "durationSec": 30,
-      "highlightOffsetSec": 22.37,
+      "endSec": 1993.8,
+      "durationSec": 32.391,
+      "highlightOffsetSec": 20.961,
       "stepOffsetsSec": [
-        22.62,
-        27.55
+        21.211,
+        26.141
       ],
-      "answerOffsetSec": 27.9
+      "answerOffsetSec": 26.491,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep04-en-s69a-ex2-meaning-filter",
-      "startSec": 1990,
+      "startSec": 1993.8,
       "kind": "worked_example",
       "eyebrow": "WORKED EXAMPLE 2 · MEANING FILTER",
       "headline": "Match Passage Verb \"Manufacture\" Against Remaining Verbs A–D",
@@ -2251,18 +2393,18 @@
       ],
       "answerReveal": "Compare Remaining Verbs Against \"Manufacture\"",
       "answerCuePattern": "organic nutrients",
-      "endSec": 2019,
-      "durationSec": 29,
-      "highlightOffsetSec": 22.43,
+      "endSec": 2022.196,
+      "durationSec": 28.396,
+      "highlightOffsetSec": 18.63,
       "stepOffsetsSec": [
-        22.68,
-        23.03
+        18.88,
+        19.23
       ],
-      "answerOffsetSec": 23.38
+      "answerOffsetSec": 19.58
     },
     {
       "id": "ep04-en-s69b-ex2-verdict-b",
-      "startSec": 2019,
+      "startSec": 2022.196,
       "kind": "worked_example",
       "eyebrow": "WORKED EXAMPLE 2 · VERDICT",
       "headline": "Test Remaining Verbs Against Passage Verb \"Manufacture\"",
@@ -2278,13 +2420,13 @@
       "answerReveal": "Answer: B — synthesize (Unbreachable Dual Filter)",
       "answerCuePattern": "answer is B",
       "endSec": 2042,
-      "durationSec": 23,
-      "highlightOffsetSec": 6.67,
+      "durationSec": 19.804,
+      "highlightOffsetSec": 3.474,
       "stepOffsetsSec": [
-        6.92,
-        10.19
+        3.724,
+        6.994
       ],
-      "answerOffsetSec": 12.77
+      "answerOffsetSec": 9.574
     },
     {
       "id": "ep04-en-s70-analysis-beats-intuition",
@@ -2302,17 +2444,19 @@
         "Worked example three",
         "following information"
       ],
-      "endSec": 2070,
-      "durationSec": 28,
+      "endSec": 2072.186,
+      "durationSec": 30.186,
       "lineOffsetsSec": [
         0.53,
         14.31,
         25.23
-      ]
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep04-en-s71-ex3-time-vampire",
-      "startSec": 2070,
+      "startSec": 2072.186,
       "kind": "hero",
       "eyebrow": "WORKED EXAMPLE 3 · PASSAGE 2 LAYOUT",
       "headline": "7-Paragraph Passage With Q14–18 Matching Info Printed on Top",
@@ -2341,11 +2485,11 @@
         "24 through 26"
       ],
       "endSec": 2092,
-      "durationSec": 22,
+      "durationSec": 19.814,
       "revealOffsetsSec": [
-        8.53,
-        12.25,
-        15.73
+        6.344,
+        10.064,
+        13.544
       ]
     },
     {
@@ -2357,18 +2501,18 @@
       "nodes": [
         {
           "title": "Printed First",
-          "subtitle": "Band 6.5 blindly starts at Q14",
-          "tone": "terracotta"
+          "step": "01",
+          "detail": "Band 6.5 blindly starts at Q14"
         },
         {
           "title": "Full Scans ×5",
-          "subtitle": "Reads entire 7-paragraph text per item",
-          "tone": "terracotta"
+          "step": "02",
+          "detail": "Reads entire 7-paragraph text per item"
         },
         {
           "title": "16 Min Burned",
-          "subtitle": "Time vampire drains clock before Q19",
-          "tone": "gold"
+          "step": "03",
+          "detail": "Time vampire drains clock before Q19"
         }
       ],
       "revealCuePatterns": [
@@ -2391,19 +2535,19 @@
       "headline": "Ignore Q14–18 Initially → Jump Down to Ordered Q19–26",
       "milestones": [
         {
-          "step": "1",
           "title": "Spot Unordered",
-          "note": "Recognize Q14–18 as Matching Info"
+          "phase": "1",
+          "detail": "Recognize Q14–18 as Matching Info"
         },
         {
-          "step": "2",
           "title": "Bypass Q14–18",
-          "note": "Skip straight down to Q19–26 first"
+          "phase": "2",
+          "detail": "Skip straight down to Q19–26 first"
         },
         {
-          "step": "3",
           "title": "TFNG + Summary",
-          "note": "Tackle the ordered express-train block"
+          "phase": "3",
+          "detail": "Tackle the ordered express-train block"
         }
       ],
       "revealCuePatterns": [
@@ -2417,7 +2561,13 @@
         10.55,
         18.21,
         24.69
-      ]
+      ],
+      "guide": {
+        "subject": "Inspect the question groups",
+        "question": "Which group can guide you through the passage?",
+        "cueSec": 5.05,
+        "untilSec": 10.55
+      }
     },
     {
       "id": "ep04-en-s74-ex3-11min-ordered-sweep",
@@ -2445,49 +2595,59 @@
         "80%"
       ],
       "result": {
-        "label": "Geography Ready",
-        "value": "Map Locked In",
-        "explanation": "No memorization needed — built organically"
+        "label": "Recall",
+        "value": "Map",
+        "explanation": "Find the paragraph."
       },
       "resultTone": "cream",
       "resultCuePattern": "geography",
-      "endSec": 2182,
-      "durationSec": 30,
+      "endSec": 2185.8,
+      "durationSec": 33.8,
       "itemOffsetsSec": [
         17.73,
         23.69
       ],
-      "resultOffsetSec": 28.13
+      "resultOffsetSec": 28.13,
+      "guide": {
+        "subject": "Follow the ordered questions",
+        "question": "Which other clues do you collect along the way?",
+        "cueSec": 7.44,
+        "untilSec": 17.73
+      },
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep04-en-s75-ex3-lightbulb-ping",
-      "startSec": 2182,
+      "startSec": 2185.8,
       "kind": "worked_example",
       "eyebrow": "WORKED EXAMPLE 3 · THE LIGHTBULB PING",
-      "headline": "Return to Q14–18 Last — Brain Immediately Pings Paragraph E",
+      "headline": "Return to questions 14–18",
       "prompt": "Prompt asks for \"financial cost of the new filtration system\".",
-      "statement": "Brain pings: \"I read filtration costs during TFNG Q21 in Paragraph E!\"",
+      "statement": "Where did the passage discuss costs?",
       "highlightWords": [
-        "Paragraph E"
+        "costs"
       ],
       "steps": [
-        "4 out of 5 specific details are already located in memory.",
-        "Only quick verification needed instead of blind full-text scans."
+        "Recall the evidence from question 21.",
+        "Check paragraph E."
       ],
-      "answerReveal": "4 of 5 Details Already Mapped — Fast Verification Only",
+      "answerReveal": "Verify four locations.",
       "answerCuePattern": "question 21",
-      "endSec": 2212,
-      "durationSec": 30,
-      "highlightOffsetSec": 28.11,
+      "endSec": 2217.8,
+      "durationSec": 32.0,
+      "highlightOffsetSec": 16.6,
       "stepOffsetsSec": [
-        28.36,
-        28.71
+        19.2,
+        23.3
       ],
-      "answerOffsetSec": 28.8
+      "answerOffsetSec": 27.2,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep04-en-s76-ex3-12-minute-swing",
-      "startSec": 2212,
+      "startSec": 2217.8,
       "kind": "math_board",
       "eyebrow": "WORKED EXAMPLE 3 · MATH PROOF",
       "headline": "16 Min vs. 4 Min = A 12-Minute Swing on One Passage",
@@ -2518,12 +2678,12 @@
       "resultTone": "gold",
       "resultCuePattern": "12 minute swing",
       "endSec": 2238,
-      "durationSec": 26,
+      "durationSec": 20.2,
       "itemOffsetsSec": [
-        8.01,
-        8.77
+        2.21,
+        2.97
       ],
-      "resultOffsetSec": 11.55
+      "resultOffsetSec": 5.75
     },
     {
       "id": "ep04-en-s77-ghost-in-machine",
@@ -2564,25 +2724,31 @@
           "right": "Catches overarching paragraph purpose"
         },
         {
-          "label": "Freeze",
-          "left": "Gets bogged down in micro-details",
-          "right": "Skips micro-modifiers, keeps flow"
+          "label": "Focus",
+          "left": "Details",
+          "right": "Flow"
         }
       ],
       "revealCuePatterns": [
         "translation",
         "every single English"
       ],
-      "endSec": 2296,
-      "durationSec": 28,
+      "endSec": 2297.93,
+      "durationSec": 29.93,
       "revealOffsetsSec": [
         20.07,
         24.71
-      ]
+      ],
+      "guide": {
+        "subject": "Match the underlying idea",
+        "question": "How could the writer express it differently?",
+        "cueSec": 8.48,
+        "untilSec": 20.07
+      }
     },
     {
       "id": "ep04-en-s79a-hyphenated-forest-trap",
-      "startSec": 2296,
+      "startSec": 2297.93,
       "kind": "statement",
       "eyebrow": "COGNITIVE LOAD THEORY (JOHN SWELLER)",
       "headline": "Freezing on One Adjective Exhausts Working Memory RAM",
@@ -2596,17 +2762,23 @@
         "forest for the trees",
         "Sweller"
       ],
-      "endSec": 2324,
-      "durationSec": 28,
+      "endSec": 2324.266,
+      "durationSec": 26.336,
       "lineOffsetsSec": [
-        10.35,
-        17.73,
-        23.71
-      ]
+        8.42,
+        15.8,
+        21.78
+      ],
+      "guide": {
+        "subject": "An unfamiliar adjective",
+        "question": "Does it change the answer you need?",
+        "cueSec": 1.87,
+        "untilSec": 8.42
+      }
     },
     {
       "id": "ep04-en-s79b-90-percent-ram-burn",
-      "startSec": 2324,
+      "startSec": 2324.266,
       "kind": "math_board",
       "eyebrow": "WORKING MEMORY COLLAPSE",
       "headline": "Spending 90% of Mental RAM Translating Erases the Subject",
@@ -2636,17 +2808,19 @@
       },
       "resultTone": "cream",
       "resultCuePattern": "individual words",
-      "endSec": 2352,
-      "durationSec": 28,
+      "endSec": 2355.404,
+      "durationSec": 31.138,
       "itemOffsetsSec": [
-        6.89,
-        20.53
+        6.624,
+        20.264
       ],
-      "resultOffsetSec": 25.29
+      "resultOffsetSec": 25.024,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep04-en-s80a-drop-puzzle-10min-cost",
-      "startSec": 2352,
+      "startSec": 2355.404,
       "kind": "math_board",
       "eyebrow": "THE 10-MINUTE DIVIDEND",
       "headline": "Stop Translating Word-for-Word → Reclaim Nearly 10 Minutes",
@@ -2659,9 +2833,9 @@
           "tone": "sage"
         },
         {
-          "badge": "Exact Words",
-          "value": "Not Needed",
-          "note": "Headings care about structural purpose",
+          "badge": "Headings",
+          "value": "Purpose",
+          "note": "Beyond words",
           "tone": "gold"
         }
       ],
@@ -2670,41 +2844,41 @@
         "10 minutes"
       ],
       "result": {
-        "label": "Massive Swing",
-        "value": "Half of P2 Clock",
-        "explanation": "Reclaims enough time to finish with calm precision"
+        "label": "Time",
+        "value": "Half of P2",
+        "explanation": "For checking"
       },
       "resultTone": "cream",
       "resultCuePattern": "nearly 10",
-      "endSec": 2380,
-      "durationSec": 28,
+      "endSec": 2382.25,
+      "durationSec": 26.846,
       "itemOffsetsSec": [
-        4.71,
-        24.03
+        1.306,
+        20.626
       ],
-      "resultOffsetSec": 24.38
+      "resultOffsetSec": 20.976
     },
     {
       "id": "ep04-en-s81-translator-to-investigator",
-      "startSec": 2380,
+      "startSec": 2382.25,
       "kind": "diagram",
       "eyebrow": "PERMANENT FIX · IDENTITY SHIFT",
       "headline": "Stop Being a Translator → Become a Structural Investigator",
       "nodes": [
         {
           "title": "Finish Strong",
-          "subtitle": "Stop blindly bubbling C on final 10 Qs",
-          "tone": "terracotta"
+          "step": "01",
+          "detail": "Stop blindly bubbling C on final 10 Qs"
         },
         {
           "title": "Investigator",
-          "subtitle": "Hunt structural pivots (However / Yet)",
-          "tone": "gold"
+          "step": "02",
+          "detail": "Hunt structural pivots (However / Yet)"
         },
         {
           "title": "Purpose First",
-          "subtitle": "Summarize paragraph job, not literal words",
-          "tone": "sage"
+          "step": "03",
+          "detail": "Summarize paragraph job, not literal words"
         }
       ],
       "revealCuePatterns": [
@@ -2713,11 +2887,11 @@
         "structural pivot"
       ],
       "endSec": 2408,
-      "durationSec": 28,
+      "durationSec": 25.75,
       "revealOffsetsSec": [
-        5.69,
-        16.47,
-        19.03
+        3.44,
+        14.22,
+        16.78
       ]
     },
     {
@@ -2759,25 +2933,27 @@
           "right": "Uses contrast pivot as horizon line"
         },
         {
-          "label": "Clarity",
-          "left": "Completely misses the landscape",
-          "right": "Dots blur together → sees main idea"
+          "label": "Focus",
+          "left": "Details",
+          "right": "Main idea"
         }
       ],
       "revealCuePatterns": [
         "canvas",
         "horizon line"
       ],
-      "endSec": 2464,
-      "durationSec": 28,
+      "endSec": 2467.03,
+      "durationSec": 31.03,
       "revealOffsetsSec": [
         2.39,
         25.91
-      ]
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep04-en-s83-ambiguity-tolerance",
-      "startSec": 2464,
+      "startSec": 2467.03,
       "kind": "statement",
       "eyebrow": "HALLMARK OF BAND 8+ READERS",
       "headline": "Tolerate 3 Unknown Nouns While Tracking Functional Purpose",
@@ -2791,17 +2967,17 @@
         "three specific nouns",
         "tolerance for ambiguity"
       ],
-      "endSec": 2492,
-      "durationSec": 28,
+      "endSec": 2492.222,
+      "durationSec": 25.192,
       "lineOffsetsSec": [
-        2.25,
-        15.59,
-        24.03
+        0.15,
+        12.56,
+        21.0
       ]
     },
     {
       "id": "ep04-en-s84a-theory-to-execution",
-      "startSec": 2492,
+      "startSec": 2492.222,
       "kind": "statement",
       "eyebrow": "FROM THEORY TO EXECUTION",
       "headline": "Put Your Mental Map in the Hot Seat — Application Locks Memory",
@@ -2816,11 +2992,11 @@
         "interactive audio"
       ],
       "endSec": 2520,
-      "durationSec": 28,
+      "durationSec": 27.778,
       "lineOffsetsSec": [
-        4.39,
-        17.17,
-        22.89
+        4.168,
+        16.948,
+        22.668
       ]
     },
     {
@@ -2870,18 +3046,18 @@
       "nodes": [
         {
           "title": "Q14–18",
-          "subtitle": "5 Matching Headings",
-          "tone": "gold"
+          "step": "01",
+          "detail": "5 Matching Headings"
         },
         {
           "title": "Q19–22",
-          "subtitle": "4 Matching Researchers",
-          "tone": "cream"
+          "step": "02",
+          "detail": "4 Matching Researchers"
         },
         {
           "title": "Q23–26",
-          "subtitle": "4 Sentence Completions",
-          "tone": "cream"
+          "step": "03",
+          "detail": "4 Sentence Completions"
         }
       ],
       "revealCuePatterns": [
@@ -2895,7 +3071,13 @@
         10.53,
         14.99,
         17.35
-      ]
+      ],
+      "guide": {
+        "subject": "Passage 2 · three groups",
+        "question": "Decide which group to attempt first.",
+        "cueSec": 5.03,
+        "untilSec": 10.53
+      }
     },
     {
       "id": "ep04-en-s86-drill-a-pause",
@@ -2975,7 +3157,13 @@
       "revealOffsetsSec": [
         15.73,
         19.73
-      ]
+      ],
+      "guide": {
+        "subject": "Return to your map",
+        "question": "Which section do you no longer need to scan?",
+        "cueSec": 8.3,
+        "untilSec": 15.73
+      }
     },
     {
       "id": "ep04-en-s88b-drill-b-intro",
@@ -2986,24 +3174,26 @@
       "lines": [
         "Without a map you wander blind — with a map Q23–26 fly by",
         "Drill B tests Main Idea vs. single-sentence detail trap",
-        "Scenario: Paragraph opens with 1 line on a 1998 Norway study"
+        "Opening · 1998 study"
       ],
       "lineCuePatterns": [
         "wandering blindly",
         "drill B",
         "1998 study"
       ],
-      "endSec": 2678,
-      "durationSec": 26,
+      "endSec": 2681.36,
+      "durationSec": 29.36,
       "lineOffsetsSec": [
         4.33,
         7.35,
-        24.67
-      ]
+        24.56
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep04-en-s89-drill-b-setup",
-      "startSec": 2678,
+      "startSec": 2681.36,
       "kind": "comparison",
       "eyebrow": "DRILL B · SENTENCE PROPORTIONS",
       "headline": "1 Sentence on Norway vs. 5 Sentences on Global Satellites",
@@ -3025,16 +3215,16 @@
         "five long sentences",
         "Norwegian researchers"
       ],
-      "endSec": 2702,
-      "durationSec": 24,
+      "endSec": 2702.529,
+      "durationSec": 21.169,
       "revealOffsetsSec": [
-        5.37,
-        18.41
+        2.01,
+        15.05
       ]
     },
     {
       "id": "ep04-en-s90-drill-b-pause-1",
-      "startSec": 2702,
+      "startSec": 2702.529,
       "kind": "statement",
       "eyebrow": "DRILL B · PAUSE & CHECK",
       "headline": "Pause: Count Paragraph Real Estate — Resist Concrete-Noun Bait",
@@ -3049,11 +3239,11 @@
         "concrete noun"
       ],
       "endSec": 2728,
-      "durationSec": 26,
+      "durationSec": 25.471,
       "lineOffsetsSec": [
-        1.13,
-        8.31,
-        11.07
+        0.601,
+        7.781,
+        10.541
       ]
     },
     {
@@ -3065,18 +3255,18 @@
       "nodes": [
         {
           "title": "1 / 6 Lines (17%)",
-          "subtitle": "1998 Norway study — opening hook",
-          "tone": "terracotta"
+          "step": "01",
+          "detail": "1998 Norway study — opening hook"
         },
         {
           "title": "Immediate Pivot",
-          "subtitle": "Shifts from 1998 to modern remote sensing",
-          "tone": "gold"
+          "step": "02",
+          "detail": "Shifts from 1998 to modern remote sensing"
         },
         {
           "title": "5 / 6 Lines (83%)",
-          "subtitle": "Antarctica, Greenland & Himalayas tracking",
-          "tone": "sage"
+          "step": "03",
+          "detail": "Antarctica, Greenland & Himalayas tracking"
         }
       ],
       "revealCuePatterns": [
@@ -3084,17 +3274,25 @@
         "pivots",
         "Himalayas"
       ],
-      "endSec": 2758,
-      "durationSec": 30,
+      "endSec": 2760.65,
+      "durationSec": 32.65,
       "revealOffsetsSec": [
         13.73,
         19.31,
         27.33
-      ]
+      ],
+      "guide": {
+        "subject": "One sentence or the whole paragraph?",
+        "question": "How much space supports each proposed heading?",
+        "cueSec": 6.2,
+        "untilSec": 13.73
+      },
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep04-en-s92-drill-b-final-pause",
-      "startSec": 2758,
+      "startSec": 2760.65,
       "kind": "statement",
       "eyebrow": "DRILL B · FINAL LOCK-IN PAUSE",
       "headline": "Ignore the Shiny Concrete Noun — Lock Your Verdict Now",
@@ -3109,11 +3307,11 @@
         "jump on Norway"
       ],
       "endSec": 2780,
-      "durationSec": 22,
+      "durationSec": 19.35,
       "lineOffsetsSec": [
-        2.15,
-        7.53,
-        15.95
+        0.15,
+        4.88,
+        13.3
       ]
     },
     {
@@ -3174,8 +3372,8 @@
       },
       "resultTone": "gold",
       "resultCuePattern": "global monitoring",
-      "endSec": 2834,
-      "durationSec": 26,
+      "endSec": 2834.154,
+      "durationSec": 26.154,
       "itemOffsetsSec": [
         5.65,
         9.97
@@ -3184,7 +3382,7 @@
     },
     {
       "id": "ep04-en-s95-drill-c-prompt",
-      "startSec": 2834,
+      "startSec": 2834.154,
       "kind": "math_board",
       "eyebrow": "DRILL C · PAUSE & SOLVE",
       "headline": "33 / 40 (82.5%) on GT Reading — Did You Hit Band 7.0?",
@@ -3208,23 +3406,31 @@
         "82.5"
       ],
       "result": {
-        "label": "Pause & Decide",
-        "value": "Yes or No?",
-        "explanation": "Think about the steep GT grading curve"
+        "label": "GT",
+        "value": "Decide",
+        "explanation": "Yes/no"
       },
       "resultTone": "terracotta",
       "resultCuePattern": "Yes or no",
-      "endSec": 2864,
-      "durationSec": 30,
+      "endSec": 2865.77,
+      "durationSec": 31.616,
       "itemOffsetsSec": [
-        12.69,
-        18.01
+        12.536,
+        17.856
       ],
-      "resultOffsetSec": 27.45
+      "resultOffsetSec": 27.296,
+      "guide": {
+        "subject": "33 correct answers out of 40",
+        "question": "Which Reading test are we converting?",
+        "cueSec": 4.686,
+        "untilSec": 12.536
+      },
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep04-en-s96-drill-c-verdict",
-      "startSec": 2864,
+      "startSec": 2865.77,
       "kind": "worked_example",
       "eyebrow": "DRILL C · HARSH TRUTH DEBRIEF",
       "headline": "Does an 82.5% (33 / 40) Raw Score Hit GT Band 7.0?",
@@ -3233,23 +3439,25 @@
       "highlightWords": [
         "GT grading curve"
       ],
-      "highlightOffsetSec": 3,
+      "highlightOffsetSec": 1.23,
       "steps": [
         "GT Reading has a notoriously steep grading curve (basic S1–S2).",
         "32–33 / 40 on GT Reading averages approximately Band 6.5."
       ],
       "stepOffsetsSec": [
-        14,
-        25
+        12.23,
+        23.23
       ],
       "answerReveal": "Answer: Usually NO — 33/40 ≈ Band 6.5",
-      "answerOffsetSec": 26,
-      "endSec": 2894,
-      "durationSec": 30
+      "answerOffsetSec": 24.23,
+      "endSec": 2897.487,
+      "durationSec": 31.717,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep04-en-s97a-drill-c-equating",
-      "startSec": 2894,
+      "startSec": 2897.487,
       "kind": "statement",
       "eyebrow": "DRILL C · BENCHMARK & EQUATING",
       "headline": "~34–35 Needed for GT Band 7.0 (Approx.) — Zero S1 Slips",
@@ -3264,12 +3472,18 @@
         "brutally clear"
       ],
       "endSec": 2924,
-      "durationSec": 30,
+      "durationSec": 26.513,
       "lineOffsetsSec": [
-        10.81,
-        20.27,
-        23.47
-      ]
+        7.323,
+        16.783,
+        19.983
+      ],
+      "guide": {
+        "subject": "A target band",
+        "question": "How close was the practice result?",
+        "cueSec": 1.173,
+        "untilSec": 7.323
+      }
     },
     {
       "id": "ep04-en-s98a-exam-room-transition",
@@ -3325,17 +3539,19 @@
         "split screen",
         "left side"
       ],
-      "endSec": 2984,
-      "durationSec": 30,
+      "endSec": 2986.03,
+      "durationSec": 32.03,
       "revealOffsetsSec": [
         8.41,
         17.73,
         27.23
-      ]
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep04-en-s100-horizontal-tennis-scan",
-      "startSec": 2984,
+      "startSec": 2986.03,
       "kind": "comparison",
       "eyebrow": "DIGITAL TACTIC #1 · EYE MECHANICS",
       "headline": "Horizontal \"Slow Tennis\" Scan Keeps Keywords in Peripheral View",
@@ -3348,43 +3564,51 @@
           "right": "Keeps target keywords in peripheral view"
         },
         {
-          "label": "Cost",
-          "left": "Loses place repeatedly returning left",
-          "right": "Smooth horizontal scan without place-loss"
+          "label": "Scan",
+          "left": "Lose place",
+          "right": "Stay aligned"
         }
       ],
       "revealCuePatterns": [
         "losing your place",
         "slow tennis"
       ],
-      "endSec": 3014,
-      "durationSec": 30,
+      "endSec": 3016.39,
+      "durationSec": 30.36,
       "revealOffsetsSec": [
-        19.99,
-        27.11
-      ]
+        17.96,
+        25.08
+      ],
+      "guide": {
+        "subject": "Scanning on screen",
+        "question": "How do you keep the keyword in view?",
+        "cueSec": 8.58,
+        "untilSec": 17.96
+      },
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep04-en-s101-yellow-pivot-highlight",
-      "startSec": 3014,
+      "startSec": 3016.39,
       "kind": "diagram",
       "eyebrow": "DIGITAL TACTIC #2 · ACTIVE HIGHLIGHTING",
       "headline": "Highlight Contrast Pivots in Bright Yellow During Your 5m Map",
       "nodes": [
         {
           "title": "No Paper Scribble",
-          "subtitle": "Digital highlight is your #1 anchor tool",
-          "tone": "cream"
+          "step": "01",
+          "detail": "Digital highlight is your #1 anchor tool"
         },
         {
           "title": "Mark Pivots",
-          "subtitle": "Highlight However / Despite / Yet yellow",
-          "tone": "gold"
+          "step": "02",
+          "detail": "Highlight However / Despite / Yet yellow"
         },
         {
           "title": "Visual Signposts",
-          "subtitle": "Guides return scans for Matching Info",
-          "tone": "sage"
+          "step": "03",
+          "detail": "Guides return scans for Matching Info"
         }
       ],
       "revealCuePatterns": [
@@ -3392,17 +3616,25 @@
         "bright yellow",
         "turns in the argument"
       ],
-      "endSec": 3044,
-      "durationSec": 30,
+      "endSec": 3047.358,
+      "durationSec": 30.968,
       "revealOffsetsSec": [
-        11.13,
-        25.95,
-        27.99
-      ]
+        8.74,
+        23.56,
+        25.6
+      ],
+      "guide": {
+        "subject": "Mark the contrast",
+        "question": "Where does the writer change direction?",
+        "cueSec": 1.37,
+        "untilSec": 8.74
+      },
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep04-en-s101b-signposts-to-hybrid",
-      "startSec": 3044,
+      "startSec": 3047.358,
       "kind": "statement",
       "eyebrow": "SIGNPOSTS & 2026 EXAM DELIVERY",
       "headline": "Yellow Highlights Guide Return Scans — Plus 2026 Hybrid Update",
@@ -3417,11 +3649,11 @@
         "IDP Thailand"
       ],
       "endSec": 3070,
-      "durationSec": 26,
+      "durationSec": 22.642,
       "lineOffsetsSec": [
-        6.05,
-        13.73,
-        19.29
+        2.692,
+        10.372,
+        15.932
       ]
     },
     {
@@ -3503,16 +3735,22 @@
         "no extra transfer",
         "screen locks"
       ],
-      "endSec": 3154,
-      "durationSec": 28,
+      "endSec": 3154.163,
+      "durationSec": 28.163,
       "revealOffsetsSec": [
         12.73,
         20.53
-      ]
+      ],
+      "guide": {
+        "subject": "The last minute",
+        "question": "Are all your answers in the right place?",
+        "cueSec": 5.78,
+        "untilSec": 12.73
+      }
     },
     {
       "id": "ep04-en-s105-enter-answers-live",
-      "startSec": 3154,
+      "startSec": 3154.163,
       "kind": "math_board",
       "eyebrow": "LIVE INPUT DISCIPLINE",
       "headline": "Scratch Paper Notes Score 0 — Type Every Answer Immediately",
@@ -3542,35 +3780,35 @@
       },
       "resultTone": "gold",
       "resultCuePattern": "flag function",
-      "endSec": 3178,
-      "durationSec": 24,
+      "endSec": 3179.486,
+      "durationSec": 25.323,
       "itemOffsetsSec": [
-        3.41,
-        10.45
+        3.247,
+        10.287
       ],
-      "resultOffsetSec": 19.01
+      "resultOffsetSec": 18.847
     },
     {
       "id": "ep04-en-s106-flag-and-two-min-trigger",
-      "startSec": 3178,
+      "startSec": 3179.486,
       "kind": "roadmap",
       "eyebrow": "DIGITAL TACTIC #3 · FLAG & MINUTE 58",
       "headline": "Guess, Flag & Move On — Then Trigger the 2-Minute Fail-Safe",
       "milestones": [
         {
-          "step": "1",
           "title": "Best Guess + Flag",
-          "note": "Enter best guess & flag bottom bar"
+          "phase": "1",
+          "detail": "Enter best guess & flag bottom bar"
         },
         {
-          "step": "2",
           "title": "Revisit Only If Free",
-          "note": "Return ONLY if 15-20-25 leaves surplus"
+          "phase": "2",
+          "detail": "Return ONLY if 15-20-25 leaves surplus"
         },
         {
-          "step": "58m",
           "title": "Final 2-Min Rule",
-          "note": "Stop deep reading at minute 58"
+          "phase": "58m",
+          "detail": "Stop deep reading at minute 58"
         }
       ],
       "revealCuePatterns": [
@@ -3579,11 +3817,11 @@
         "58 minutes"
       ],
       "endSec": 3208,
-      "durationSec": 30,
+      "durationSec": 28.514,
       "revealOffsetsSec": [
-        2.91,
-        14.31,
-        21.75
+        1.424,
+        12.824,
+        20.264
       ]
     },
     {
@@ -3612,23 +3850,25 @@
         "25%"
       ],
       "result": {
-        "label": "Minute 58 Order",
-        "value": "Fill Every Box",
-        "explanation": "Educated guess beats empty box infinitely"
+        "label": "Minute 58",
+        "value": "Fill gaps",
+        "explanation": "Guess if needed"
       },
       "resultTone": "gold",
       "resultCuePattern": "Fill every box",
-      "endSec": 3238,
-      "durationSec": 30,
+      "endSec": 3241.71,
+      "durationSec": 33.71,
       "itemOffsetsSec": [
         7.07,
         17.83
       ],
-      "resultOffsetSec": 27.55
+      "resultOffsetSec": 27.55,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep04-en-s108-train-nervous-system",
-      "startSec": 3238,
+      "startSec": 3241.71,
       "kind": "statement",
       "eyebrow": "ACTIONABLE DAILY ROUTINE",
       "headline": "Knowing 15-20-25 Isn’t Enough — Train Your Biological Clock",
@@ -3643,11 +3883,11 @@
         "concentration"
       ],
       "endSec": 3268,
-      "durationSec": 30,
+      "durationSec": 26.29,
       "lineOffsetsSec": [
-        6.15,
-        21.21,
-        25.81
+        2.44,
+        17.5,
+        22.1
       ]
     },
     {
@@ -3658,19 +3898,19 @@
       "headline": "Hard 15m → 20m → 25m Alarms Force the Retrieval Mindset",
       "milestones": [
         {
-          "step": "1",
           "title": "Ditch Passive Prep",
-          "note": "No coffee + leisurely 60-min timer"
+          "phase": "1",
+          "detail": "No coffee + leisurely 60-min timer"
         },
         {
-          "step": "15m",
           "title": "Hard Alarm P1",
-          "note": "Physically stop & move to Passage 2"
+          "phase": "15m",
+          "detail": "Physically stop & move to Passage 2"
         },
         {
-          "step": "20m",
           "title": "Simulate Stress",
-          "note": "Move even with 3 questions unfinished"
+          "phase": "20m",
+          "detail": "Move even with 3 questions unfinished"
         }
       ],
       "revealCuePatterns": [
@@ -3702,8 +3942,8 @@
         "cognitive growth",
         "childhood habit"
       ],
-      "endSec": 3323,
-      "durationSec": 25,
+      "endSec": 3324.014,
+      "durationSec": 26.014,
       "lineOffsetsSec": [
         4.31,
         13.83,
@@ -3712,7 +3952,7 @@
     },
     {
       "id": "ep04-en-s110b-one-week-speed-surge",
-      "startSec": 3323,
+      "startSec": 3324.014,
       "kind": "math_board",
       "eyebrow": "ONE-WEEK INTERVAL RESULT",
       "headline": "After 7 Days of Hard Intervals, Scanning Speed Surges",
@@ -3742,17 +3982,17 @@
       },
       "resultTone": "cream",
       "resultCuePattern": "60 minute clock",
-      "endSec": 3345,
-      "durationSec": 22,
+      "endSec": 3348.364,
+      "durationSec": 24.35,
       "itemOffsetsSec": [
-        2.33,
-        12.83
+        1.316,
+        11.816
       ],
-      "resultOffsetSec": 19.25
+      "resultOffsetSec": 18.236
     },
     {
       "id": "ep04-en-s111a-recap-mental-map",
-      "startSec": 3345,
+      "startSec": 3348.364,
       "kind": "comparison",
       "eyebrow": "MASTERCLASS RECAP · PART 1",
       "headline": "Dismantle Linear Reading → Map Ordered vs. Unordered First",
@@ -3774,34 +4014,40 @@
         "linear process",
         "drone map"
       ],
-      "endSec": 3374,
-      "durationSec": 29,
+      "endSec": 3376.74,
+      "durationSec": 28.376,
       "revealOffsetsSec": [
-        11.11,
-        25.25
-      ]
+        7.746,
+        21.886
+      ],
+      "guide": {
+        "subject": "Rebuild the search strategy",
+        "question": "Where would you start on a new passage?",
+        "cueSec": 2.246,
+        "untilSec": 7.746
+      }
     },
     {
       "id": "ep04-en-s111b-recap-pacing-curves",
-      "startSec": 3374,
+      "startSec": 3376.74,
       "kind": "diagram",
       "eyebrow": "MASTERCLASS RECAP · PART 2",
       "headline": "Lock 15-20-25 Pacing & Respect Harsh GT Margins",
       "nodes": [
         {
           "title": "Acad 15-20-25",
-          "subtitle": "Matches factual → abstract escalation",
-          "tone": "gold"
+          "step": "01",
+          "detail": "Matches factual → abstract escalation"
         },
         {
           "title": "GT Precision",
-          "subtitle": "Unforgiving margins demand zero S1 slips",
-          "tone": "terracotta"
+          "step": "02",
+          "detail": "Unforgiving margins demand zero S1 slips"
         },
         {
           "title": "4-Step Headings",
-          "subtitle": "Hunt Yet/However; kill 1-line detail traps",
-          "tone": "sage"
+          "step": "03",
+          "detail": "Hunt Yet/However; kill 1-line detail traps"
         }
       ],
       "revealCuePatterns": [
@@ -3809,35 +4055,35 @@
         "general training",
         "contrast pivots"
       ],
-      "endSec": 3401,
-      "durationSec": 27,
+      "endSec": 3401.49,
+      "durationSec": 24.75,
       "revealOffsetsSec": [
-        2.59,
-        15.25,
-        20.99
+        0.15,
+        12.51,
+        18.25
       ]
     },
     {
       "id": "ep04-en-s112-recap-micro-tactics",
-      "startSec": 3401,
+      "startSec": 3401.49,
       "kind": "diagram",
       "eyebrow": "MASTERCLASS RECAP · PART 3",
       "headline": "Grammar Wall, Pointillism & Zero Transfer Complete Blueprint",
       "nodes": [
         {
           "title": "Predict Grammar",
-          "subtitle": "Dual filter bypasses summary traps",
-          "tone": "gold"
+          "step": "01",
+          "detail": "Dual filter bypasses summary traps"
         },
         {
           "title": "Step Back",
-          "subtitle": "Drop L1 translation → preserve RAM",
-          "tone": "sage"
+          "step": "02",
+          "detail": "Drop L1 translation → preserve RAM"
         },
         {
           "title": "Digital Ready",
-          "subtitle": "0m transfer & Oct 2026 hybrid check",
-          "tone": "cream"
+          "step": "03",
+          "detail": "0m transfer & Oct 2026 hybrid check"
         }
       ],
       "revealCuePatterns": [
@@ -3845,17 +4091,17 @@
         "pointillism",
         "no transfer time"
       ],
-      "endSec": 3428,
-      "durationSec": 27,
+      "endSec": 3429.024,
+      "durationSec": 27.534,
       "revealOffsetsSec": [
-        1.37,
-        11.63,
-        22.67
+        0.88,
+        11.14,
+        22.18
       ]
     },
     {
       "id": "ep04-en-s113-blueprint-to-bigger-idea",
-      "startSec": 3428,
+      "startSec": 3429.024,
       "kind": "statement",
       "eyebrow": "A BROADER REALIZATION",
       "headline": "This Blueprint Conquers Something Bigger Than English Prose",
@@ -3870,11 +4116,11 @@
         "bigger than"
       ],
       "endSec": 3454,
-      "durationSec": 26,
+      "durationSec": 24.976,
       "lineOffsetsSec": [
-        2.35,
-        5.11,
-        20.45
+        1.326,
+        4.086,
+        19.426
       ]
     },
     {
@@ -3907,8 +4153,8 @@
         "prioritize",
         "extreme stress"
       ],
-      "endSec": 3482,
-      "durationSec": 28,
+      "endSec": 3482.972,
+      "durationSec": 28.972,
       "revealOffsetsSec": [
         13.23,
         18.31,
@@ -3917,7 +4163,7 @@
     },
     {
       "id": "ep04-en-s115-real-world-briefs",
-      "startSec": 3482,
+      "startSec": 3482.972,
       "kind": "comparison",
       "eyebrow": "LIFE BEYOND THE EXAM ROOM",
       "headline": "Map 50-Page Corporate Briefs Like an Information Landscape",
@@ -3940,10 +4186,10 @@
         "50 page"
       ],
       "endSec": 3510,
-      "durationSec": 28,
+      "durationSec": 27.028,
       "revealOffsetsSec": [
-        7.03,
-        12.99
+        6.058,
+        12.018
       ]
     },
     {
@@ -3962,8 +4208,8 @@
         "more powerful processor",
         "how to learn"
       ],
-      "endSec": 3534,
-      "durationSec": 24,
+      "endSec": 3534.854,
+      "durationSec": 24.854,
       "lineOffsetsSec": [
         0.81,
         15.81,
@@ -3972,7 +4218,7 @@
     },
     {
       "id": "ep04-en-s117a-no-straight-line",
-      "startSec": 3534,
+      "startSec": 3534.854,
       "kind": "statement",
       "eyebrow": "TRUST THE MENTAL MAP",
       "headline": "IELTS Never Gives a Straight Line — Your Coordinates Beat It",
@@ -3986,17 +4232,17 @@
         "confusing landscape",
         "coordinates"
       ],
-      "endSec": 3558,
-      "durationSec": 24,
+      "endSec": 3558.722,
+      "durationSec": 23.868,
       "lineOffsetsSec": [
-        2.83,
-        12.47,
-        20.55
+        1.976,
+        11.616,
+        19.696
       ]
     },
     {
       "id": "ep04-en-s117b-closing-compass",
-      "startSec": 3558,
+      "startSec": 3558.722,
       "kind": "hero",
       "eyebrow": "EP 04 COMPLETE · TRUST THE STRATEGY",
       "headline": "Practice Your Intervals & Trust the Map When Panic Hits",
@@ -4025,11 +4271,11 @@
         "intervals"
       ],
       "endSec": 3575.455,
-      "durationSec": 17.455,
+      "durationSec": 16.733,
       "revealOffsetsSec": [
-        2.49,
-        10.11,
-        12.53
+        1.768,
+        9.388,
+        11.808
       ]
     }
   ]

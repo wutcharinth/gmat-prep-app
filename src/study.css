@@ -323,3 +323,17 @@ html[lang=th] :is(h1,h2,h3,.panel-title h2,.trail-detail strong,.practice-jump s
   background:#261815;
   border-radius:10px;
 }
+
+.ielts-study-note {
+  background: #fbf6f2;
+  color: #36201c;
+  font-size: 1rem;
+  line-height: 1.55;
+  text-align: left;
+  border-inline-start: 4px solid #9c4b36;
+  padding: .65rem .85rem;
+  margin-block: .55rem;
+  border-radius: .55rem;
+  overflow-wrap: anywhere;
+}
+.ielts-study-note strong { color: #873d2e; }

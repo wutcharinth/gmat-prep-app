@@ -5,7 +5,7 @@
   "lang": "th",
   "title": "Speaking · Part 3 & Pronunciation",
   "targetBadge": "IELTS",
-  "headerLabel": "EP 10 · Speaking · Part 3 & Pronunciation (TH)",
+  "headerLabel": "IELTS · EP 10 · Speaking · Part 3 & Pronunciation (TH)",
   "audioPolicy": "original_notebooklm_only_zero_music_zero_synthetic_tts",
   "clipStartSec": 0,
   "clipEndSec": 1614.321,
@@ -308,8 +308,8 @@
         16.3,
         20.36
       ],
-      "endSec": 377,
-      "durationSec": 23,
+      "endSec": 378.551,
+      "durationSec": 24.551,
       "lineCuePatterns": [
         null,
         "depends",
@@ -318,7 +318,7 @@
     },
     {
       "id": "ep10-th-18",
-      "startSec": 377,
+      "startSec": 378.551,
       "eyebrow": "Part 3 · ฝึกคิดสี่ขั้น",
       "headline": "การบอกเงื่อนไขคือการเลี่ยงคำถามไหม?",
       "kind": "statement",
@@ -327,11 +327,11 @@
         "แสดงให้เห็นว่าเรื่องเดียวมีหลายมุม"
       ],
       "lineOffsetsSec": [
-        2.1,
-        15
+        0.549,
+        13.449
       ],
       "endSec": 400,
-      "durationSec": 23
+      "durationSec": 21.449
     },
     {
       "id": "ep10-th-19",
@@ -537,12 +537,12 @@
         13.1,
         20.08
       ],
-      "endSec": 636,
-      "durationSec": 24
+      "endSec": 637,
+      "durationSec": 25
     },
     {
       "id": "ep10-th-30",
-      "startSec": 636,
+      "startSec": 637,
       "eyebrow": "ตัวอย่างเปรียบเทียบ",
       "headline": "คำตอบนี้ขาดมุมไหน?",
       "kind": "statement",
@@ -552,16 +552,16 @@
         "คนทำงานกลุ่มอื่นได้รับผลแบบเดียวกันไหม?"
       ],
       "lineOffsetsSec": [
-        2.02,
-        9.14,
-        13.08
+        1.02,
+        8.14,
+        12.08
       ],
-      "endSec": 652,
-      "durationSec": 16
+      "endSec": 654.03,
+      "durationSec": 17.03
     },
     {
       "id": "ep10-th-31",
-      "startSec": 652,
+      "startSec": 654.03,
       "eyebrow": "ตัวอย่างเปรียบเทียบ",
       "headline": "ลองฟังคำตอบที่สอง",
       "kind": "statement",
@@ -571,12 +571,12 @@
         "ขึ้นอยู่กับบทบาทและวัฒนธรรมองค์กร"
       ],
       "lineOffsetsSec": [
-        2.02,
-        12.69,
-        20.22
+        0.15,
+        10.66,
+        18.19
       ],
       "endSec": 677,
-      "durationSec": 25,
+      "durationSec": 22.97,
       "lineCuePatterns": [
         null,
         "sword",
@@ -776,12 +776,12 @@
         9.02,
         17.24
       ],
-      "endSec": 905,
-      "durationSec": 19
+      "endSec": 907.412,
+      "durationSec": 21.412
     },
     {
       "id": "ep10-th-42",
-      "startSec": 905,
+      "startSec": 907.412,
       "eyebrow": "Pronunciation",
       "headline": "ลองเสียง th ในคำว่า think",
       "kind": "statement",
@@ -791,16 +791,16 @@
         "เสียงที่เปลี่ยนไปอาจทำให้ผู้ฟังตีความผิด"
       ],
       "lineOffsetsSec": [
-        2.06,
-        10.02,
-        17
+        0.15,
+        7.608,
+        14.588
       ],
-      "endSec": 927,
-      "durationSec": 22
+      "endSec": 927.162,
+      "durationSec": 19.75
     },
     {
       "id": "ep10-th-43",
-      "startSec": 927,
+      "startSec": 927.162,
       "eyebrow": "Pronunciation",
       "headline": "3 · Word stress",
       "kind": "statement",
@@ -809,11 +809,11 @@
         "ลองฟังความต่างระหว่างพยางค์หนักกับเบา"
       ],
       "lineOffsetsSec": [
-        2.06,
-        14.1
+        1.898,
+        13.938
       ],
       "endSec": 950,
-      "durationSec": 23
+      "durationSec": 22.838
     },
     {
       "id": "ep10-th-44",
@@ -873,12 +873,12 @@
         2.04,
         14.16
       ],
-      "endSec": 1017,
-      "durationSec": 20
+      "endSec": 1017.137,
+      "durationSec": 20.137
     },
     {
       "id": "ep10-th-47",
-      "startSec": 1017,
+      "startSec": 1017.137,
       "eyebrow": "Pronunciation",
       "headline": "ฟังการเปรียบเทียบการเดินทาง",
       "kind": "statement",
@@ -888,16 +888,16 @@
         "แบ่งกลุ่มคำแล้วพักหายใจระหว่างกลุ่ม"
       ],
       "lineOffsetsSec": [
-        2.02,
-        6.28,
-        15
+        1.883,
+        6.143,
+        14.863
       ],
-      "endSec": 1036,
-      "durationSec": 19
+      "endSec": 1036.662,
+      "durationSec": 19.525
     },
     {
       "id": "ep10-th-48",
-      "startSec": 1036,
+      "startSec": 1036.662,
       "eyebrow": "Pronunciation",
       "headline": "5 · ทิศทางของเสียง",
       "kind": "diagram",
@@ -914,11 +914,11 @@
         }
       ],
       "revealOffsetsSec": [
-        2,
-        13.22
+        1.338,
+        12.558
       ],
       "endSec": 1056,
-      "durationSec": 20
+      "durationSec": 19.338
     },
     {
       "id": "ep10-th-49",
@@ -1083,44 +1083,44 @@
         13.18,
         22
       ],
-      "endSec": 1235,
-      "durationSec": 24
+      "endSec": 1235.671,
+      "durationSec": 24.671
     },
     {
       "id": "ep10-th-58",
-      "startSec": 1235,
+      "startSec": 1235.671,
       "eyebrow": "ฝึกออกเสียง",
       "headline": "ย้ายจังหวะเมื่อเปลี่ยนรูปคำ",
       "kind": "statement",
       "lines": [
         "economic → เน้นพยางค์ไหน?",
         "e-co-NOM-ic",
-        "comfortable → ลองรวบเป็นสามจังหวะ"
+        "comfortable · 3 จังหวะ"
       ],
       "lineOffsetsSec": [
-        2.22,
-        8.42,
-        17.02
+        1.549,
+        7.749,
+        16.349
       ],
-      "endSec": 1254,
-      "durationSec": 19
+      "endSec": 1255,
+      "durationSec": 19.329
     },
     {
       "id": "ep10-th-59",
-      "startSec": 1254,
+      "startSec": 1255,
       "eyebrow": "ฝึกออกเสียง",
       "headline": "คำที่ห้า · infrastructure",
       "kind": "statement",
       "lines": [
         "ลองฟังน้ำหนักของแต่ละพยางค์",
-        "IN • fra • STRUC • ture"
+        "IN • fra • struc • ture → เน้นหลักที่พยางค์แรก"
       ],
       "lineOffsetsSec": [
-        2.18,
-        8.14
+        1.18,
+        7.14
       ],
       "endSec": 1270,
-      "durationSec": 16
+      "durationSec": 15
     },
     {
       "id": "ep10-th-60",
@@ -1157,31 +1157,31 @@
         10.46,
         14
       ],
-      "endSec": 1309,
-      "durationSec": 17
+      "endSec": 1310.162,
+      "durationSec": 18.162
     },
     {
       "id": "ep10-th-62",
-      "startSec": 1309,
+      "startSec": 1310.162,
       "eyebrow": "ฝึกออกเสียง",
       "headline": "ขั้น 2 · หาเหตุผลรองรับ",
       "kind": "statement",
       "lines": [
         "เปรียบเทียบร้านจริงกับการซื้อออนไลน์",
         "ออนไลน์ → ความเร็วและราคา",
-        "ร้านจริง → ประสบการณ์เลือกหนังสือด้วยตัวเอง"
+        "ร้านจริง · เลือกเล่มด้วยตัวเอง"
       ],
       "lineOffsetsSec": [
-        2,
-        7.32,
-        13.26
+        0.838,
+        6.158,
+        12.098
       ],
-      "endSec": 1326,
-      "durationSec": 17
+      "endSec": 1327,
+      "durationSec": 16.838
     },
     {
       "id": "ep10-th-63",
-      "startSec": 1326,
+      "startSec": 1327,
       "eyebrow": "ฝึกออกเสียง",
       "headline": "ขั้น 3 · มองภาพระดับสังคม",
       "kind": "statement",
@@ -1190,11 +1190,11 @@
         "คาเฟ่และวงเสวนาดึงคนมาพบกัน"
       ],
       "lineOffsetsSec": [
-        2,
-        9.02
+        1,
+        8.02
       ],
       "endSec": 1342,
-      "durationSec": 16
+      "durationSec": 15
     },
     {
       "id": "ep10-th-64",
@@ -1212,12 +1212,12 @@
         7.06,
         12.02
       ],
-      "endSec": 1358,
-      "durationSec": 16
+      "endSec": 1358.162,
+      "durationSec": 16.162
     },
     {
       "id": "ep10-th-65",
-      "startSec": 1358,
+      "startSec": 1358.162,
       "eyebrow": "ฝึกออกเสียง",
       "headline": "ลองทบทวนคำตอบของตัวเอง",
       "kind": "statement",
@@ -1226,11 +1226,11 @@
         "จะนำวิธีนี้ไปฝึกในสองสัปดาห์สุดท้ายอย่างไร?"
       ],
       "lineOffsetsSec": [
-        2.38,
-        13
+        2.218,
+        12.838
       ],
       "endSec": 1377,
-      "durationSec": 19
+      "durationSec": 18.838
     },
     {
       "id": "ep10-th-66",
@@ -1246,12 +1246,12 @@
         2.02,
         12.06
       ],
-      "endSec": 1394,
-      "durationSec": 17
+      "endSec": 1394.358,
+      "durationSec": 17.358
     },
     {
       "id": "ep10-th-67",
-      "startSec": 1394,
+      "startSec": 1394.358,
       "eyebrow": "ฝึกด้วยตัวเอง",
       "headline": "วันที่ 1–5 · Shadowing",
       "kind": "statement",
@@ -1261,16 +1261,16 @@
         "อ่านออกเสียงพร้อมผู้พูด"
       ],
       "lineOffsetsSec": [
-        3.4,
-        8.02,
-        14.08
+        3.042,
+        7.662,
+        13.722
       ],
-      "endSec": 1411,
-      "durationSec": 17
+      "endSec": 1412.24,
+      "durationSec": 17.882
     },
     {
       "id": "ep10-th-68",
-      "startSec": 1411,
+      "startSec": 1412.24,
       "eyebrow": "ฝึกด้วยตัวเอง",
       "headline": "เลียนแบบจังหวะการพูด",
       "kind": "statement",
@@ -1279,11 +1279,11 @@
         "เว้นช่วงและเน้นคำตามเสียงที่ได้ยิน"
       ],
       "lineOffsetsSec": [
-        2.02,
-        8
+        0.78,
+        6.76
       ],
       "endSec": 1428,
-      "durationSec": 17
+      "durationSec": 15.76
     },
     {
       "id": "ep10-th-69",
@@ -1301,29 +1301,29 @@
         8.02,
         13.16
       ],
-      "endSec": 1445,
-      "durationSec": 17
+      "endSec": 1445.928,
+      "durationSec": 17.928
     },
     {
       "id": "ep10-th-70",
-      "startSec": 1445,
+      "startSec": 1445.928,
       "eyebrow": "ฝึกด้วยตัวเอง",
       "headline": "ทำไมให้ฟังรอบเดียว?",
       "kind": "statement",
       "lines": [
         "ลองฟังจากมุมของคู่สนทนา",
-        "จุดไหนที่เข้าใจยากเมื่อได้ยินครั้งแรก?"
+        "ฟังยากตรงไหน?"
       ],
       "lineOffsetsSec": [
-        2.04,
-        12
+        1.112,
+        11.072
       ],
-      "endSec": 1460,
-      "durationSec": 15
+      "endSec": 1461,
+      "durationSec": 15.072
     },
     {
       "id": "ep10-th-71",
-      "startSec": 1460,
+      "startSec": 1461,
       "eyebrow": "ฝึกด้วยตัวเอง",
       "headline": "ตรวจสิ่งที่ทำให้ฟังติดขัด",
       "kind": "statement",
@@ -1332,11 +1332,11 @@
         "มีช่วงให้พักหายใจระหว่างกลุ่มคำไหม?"
       ],
       "lineOffsetsSec": [
-        2,
-        6.1
+        1,
+        5.1
       ],
       "endSec": 1476,
-      "durationSec": 16
+      "durationSec": 15
     },
     {
       "id": "ep10-th-72",

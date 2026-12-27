@@ -5,7 +5,7 @@
   "lang": "th",
   "title": "Academic Writing · Task 1",
   "targetBadge": "IELTS",
-  "headerLabel": "EP 05 · Academic Writing · Task 1 (TH)",
+  "headerLabel": "IELTS · EP 05 · Academic Writing · Task 1 (TH)",
   "audioPolicy": "original_notebooklm_only_zero_music_zero_synthetic_tts",
   "clipStartSec": 0,
   "clipEndSec": 1797.76,
@@ -657,16 +657,16 @@
     {
       "id": "ep05-th-35",
       "startSec": 850,
-      "eyebrow": "กรณีศึกษา · การผลิตไฟฟ้า",
-      "headline": "ลองวางแผนรายงานจากกราฟเดียวกัน",
+      "eyebrow": "Writing · Task 1",
+      "headline": "เลือกภาษาให้เหมาะกับสิ่งที่อธิบาย",
       "kind": "statement",
       "lines": [
-        "รอบแรก ดูข้อจำกัดของการไล่ค่า",
-        "รอบถัดไป ลองจัดกลุ่มตามแนวโน้ม"
+        "สิ่งที่ถูกกระทำ กับกระบวนการที่เกิดขึ้นเอง",
+        "ต่อไป ลองเปรียบเทียบรายงานสองแบบจากข้อมูลเดียวกัน"
       ],
       "lineOffsetsSec": [
-        2.02,
-        14
+        3.5,
+        16.8
       ],
       "endSec": 875,
       "durationSec": 25
@@ -678,19 +678,23 @@
       "headline": "อ่านกราฟเส้นก่อนเขียน",
       "kind": "statement",
       "lines": [
-        "หน่วยที่วัดคือปริมาณการผลิตไฟฟ้า",
-        "ถ่านหิน  ·  ก๊าซธรรมชาติ  ·  แสงอาทิตย์"
+        "กราฟเส้นแสดงปริมาณการผลิตไฟฟ้าของประเทศ X",
+        "ถ่านหิน",
+        "ก๊าซธรรมชาติ",
+        "พลังงานแสงอาทิตย์"
       ],
       "lineOffsetsSec": [
-        3.5,
-        17.02
+        6.1,
+        11.9,
+        14.9,
+        17.5
       ],
-      "endSec": 895,
-      "durationSec": 20
+      "endSec": 896.662,
+      "durationSec": 21.662
     },
     {
       "id": "ep05-th-37",
-      "startSec": 895,
+      "startSec": 896.662,
       "eyebrow": "กรณีศึกษา · การผลิตไฟฟ้า",
       "headline": "เปรียบเทียบต้นช่วงกับปลายช่วง · TWh",
       "kind": "comparison",
@@ -709,12 +713,12 @@
         }
       ],
       "revealOffsetsSec": [
-        6,
-        16.1
+        4.338,
+        14.438
       ],
       "barMax": 120,
       "endSec": 916,
-      "durationSec": 21,
+      "durationSec": 19.338,
       "revealCuePatterns": [
         "120",
         "110"
@@ -724,15 +728,15 @@
       "id": "ep05-th-38",
       "startSec": 916,
       "eyebrow": "กรณีศึกษา · การผลิตไฟฟ้า",
-      "headline": "เส้นไหนตัดกัน และเส้นไหนคงที่?",
+      "headline": "สรุปแนวโน้มก่อนเปรียบเทียบตัวอย่างงานเขียน",
       "kind": "statement",
       "lines": [
         "แสงอาทิตย์แซงถ่านหินในปี 2020",
         "ก๊าซธรรมชาติอยู่ในช่วง 75–85 TWh"
       ],
       "lineOffsetsSec": [
-        1.08,
-        7.02
+        0.5,
+        3.5
       ],
       "endSec": 935,
       "durationSec": 19
@@ -775,15 +779,15 @@
       "id": "ep05-th-41",
       "startSec": 978,
       "eyebrow": "กรณีศึกษา · การผลิตไฟฟ้า",
-      "headline": "ลองตรวจเหตุผลที่ผู้เขียนเติมเอง",
+      "headline": "ทำไมรายงานนี้ฟังเหมือนอ่านตาราง?",
       "kind": "statement",
       "lines": [
-        "“because people care more about green energy”",
-        "กราฟให้ข้อมูลทัศนคติของประชาชนจริงไหม?"
+        "ตัวเลขหลายค่า แต่ผู้อ่านเห็นแนวโน้มหรือยัง?",
+        "ลองฟังจุดที่ต้องแก้ทั้งสี่ข้อ"
       ],
       "lineOffsetsSec": [
-        3,
-        14
+        3.7,
+        15.2
       ],
       "endSec": 1000,
       "durationSec": 22
@@ -797,38 +801,44 @@
       "nodes": [
         {
           "step": "1",
-          "title": "เนื้อหา",
-          "detail": "ยังขาดภาพรวมและการจัดกลุ่ม"
+          "title": "ภาพรวม",
+          "detail": "ขาดแนวโน้มหลัก"
         },
         {
           "step": "2",
+          "title": "การจัดกลุ่ม",
+          "detail": "ไล่ทีละปีโดยไม่จัดกลุ่ม"
+        },
+        {
+          "step": "3",
           "title": "ภาษา",
-          "detail": "ประโยคมีโครงสร้างซ้ำ"
+          "detail": "ใช้ was ซ้ำทุกประโยค"
         }
       ],
       "revealOffsetsSec": [
-        2.06,
-        14.26
+        0.6,
+        9.2,
+        21.6
       ],
-      "endSec": 1025,
-      "durationSec": 25
+      "endSec": 1026.545,
+      "durationSec": 26.545
     },
     {
       "id": "ep05-th-43",
-      "startSec": 1025,
+      "startSec": 1026.545,
       "eyebrow": "กรณีศึกษา · การผลิตไฟฟ้า",
-      "headline": "ตัดเหตุผลที่ไม่มีหลักฐาน",
+      "headline": "ข้อ 4 · ตัดเหตุผลที่ไม่มีหลักฐาน",
       "kind": "statement",
       "lines": [
-        "อย่าอ้างว่าประชาชนใส่ใจพลังงานสะอาดมากขึ้น",
-        "เปลี่ยนมาอธิบายว่าสัดส่วนการผลิตเปลี่ยนไปอย่างไร"
+        "“because people care more about green energy”",
+        "กราฟแสดงการผลิตไฟฟ้า ไม่ได้แสดงทัศนคติของประชาชน"
       ],
       "lineOffsetsSec": [
-        2.12,
-        15.06
+        4.255,
+        12.555
       ],
       "endSec": 1050,
-      "durationSec": 25
+      "durationSec": 23.455
     },
     {
       "id": "ep05-th-44",
@@ -1080,8 +1090,8 @@
         2.16,
         23.19
       ],
-      "endSec": 1375,
-      "durationSec": 25,
+      "endSec": 1377.37,
+      "durationSec": 27.37,
       "lineCuePatterns": [
         null,
         "000"
@@ -1089,7 +1099,7 @@
     },
     {
       "id": "ep05-th-57",
-      "startSec": 1375,
+      "startSec": 1377.37,
       "eyebrow": "ตรวจภาษา",
       "headline": "ตรวจความแม่นของข้อมูลก่อนส่ง",
       "kind": "statement",
@@ -1098,11 +1108,11 @@
         "เทียบตัวเลขในรายงานกับคำกำกับแกนอีกครั้ง"
       ],
       "lineOffsetsSec": [
-        2.06,
-        14
+        0.15,
+        11.63
       ],
       "endSec": 1400,
-      "durationSec": 25
+      "durationSec": 22.63
     },
     {
       "id": "ep05-th-58",

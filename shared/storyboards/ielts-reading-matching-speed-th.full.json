@@ -5,7 +5,7 @@
   "lang": "th",
   "title": "Reading · Matching & Speed",
   "targetBadge": "IELTS",
-  "headerLabel": "EP 04 · Reading · Matching & Speed (TH)",
+  "headerLabel": "IELTS · EP 04 · Reading · Matching & Speed (TH)",
   "audioPolicy": "original_notebooklm_only_zero_music_zero_synthetic_tts",
   "clipStartSec": 0,
   "clipEndSec": 1695.68,
@@ -253,12 +253,12 @@
         {
           "step": "2",
           "title": "Passage 2",
-          "detail": "วางงบเวลาเพิ่มอีก 20 นาที"
+          "detail": "20 นาที"
         }
       ],
       "revealOffsetsSec": [
         2.14,
-        15.04
+        20
       ],
       "endSec": 325,
       "durationSec": 25
@@ -725,12 +725,12 @@
         6.02,
         19.06
       ],
-      "endSec": 917,
-      "durationSec": 22
+      "endSec": 918.453,
+      "durationSec": 23.453
     },
     {
       "id": "ep04-th-39",
-      "startSec": 917,
+      "startSec": 918.453,
       "eyebrow": "ตัวอย่าง · แบคทีเรียใต้ทะเลลึก",
       "headline": "เลือกคำที่เข้าทั้งรูปและความหมาย",
       "kind": "statement",
@@ -739,11 +739,11 @@
         "ใส่กลับในประโยคแล้วตรวจความหมายอีกครั้ง"
       ],
       "lineOffsetsSec": [
-        4.04,
-        15.5
+        2.587,
+        14.047
       ],
       "endSec": 942,
-      "durationSec": 25,
+      "durationSec": 23.547,
       "lineCuePatterns": [
         "Synthesize",
         null
@@ -1016,12 +1016,12 @@
         3.16,
         15.12
       ],
-      "endSec": 1290,
-      "durationSec": 18
+      "endSec": 1292.287,
+      "durationSec": 20.287
     },
     {
       "id": "ep04-th-54",
-      "startSec": 1290,
+      "startSec": 1292.287,
       "eyebrow": "Drill A · เลือกลำดับ",
       "headline": "เฉลยลำดับในตัวอย่างนี้",
       "kind": "statement",
@@ -1030,11 +1030,11 @@
         "แล้วใช้แผนที่นั้นกับข้อ 19–26"
       ],
       "lineOffsetsSec": [
-        6.02,
-        18
+        3.733,
+        15.713
       ],
       "endSec": 1316,
-      "durationSec": 26,
+      "durationSec": 23.713,
       "lineCuePatterns": [
         "Matching",
         null

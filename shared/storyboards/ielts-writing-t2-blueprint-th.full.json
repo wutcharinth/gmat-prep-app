@@ -5,7 +5,7 @@
   "lang": "th",
   "title": "Writing Task 2 · Essay Blueprint",
   "targetBadge": "IELTS",
-  "headerLabel": "EP 07 · Writing Task 2 · Essay Blueprint (TH)",
+  "headerLabel": "IELTS · EP 07 · Writing Task 2 · Essay Blueprint (TH)",
   "audioPolicy": "original_notebooklm_only_zero_music_zero_synthetic_tts",
   "clipStartSec": 0,
   "clipEndSec": 1802.52,
@@ -346,12 +346,12 @@
         7.28,
         19.12
       ],
-      "endSec": 475,
-      "durationSec": 25
+      "endSec": 475.196,
+      "durationSec": 25.196
     },
     {
       "id": "ep07-th-20",
-      "startSec": 475,
+      "startSec": 475.196,
       "eyebrow": "จำแนกคำสั่ง",
       "headline": "อีกสามรูปแบบที่ควรรู้จัก",
       "kind": "statement",
@@ -361,12 +361,12 @@
         "Two-part question → ตอบคำถามทั้งคู่"
       ],
       "lineOffsetsSec": [
-        3.1,
-        11.04,
-        19.04
+        2.904,
+        10.844,
+        18.844
       ],
       "endSec": 500,
-      "durationSec": 25
+      "durationSec": 24.804
     },
     {
       "id": "ep07-th-21",
@@ -634,15 +634,17 @@
       "id": "ep07-th-35",
       "startSec": 850,
       "eyebrow": "กรณีศึกษา · งบประมาณรัฐ",
-      "headline": "ข้ออ้างแรก · สร้างถนนเพิ่ม",
+      "headline": "คำเปิดย่อหน้าช่วยตอบโจทย์ไหม?",
       "kind": "statement",
       "lines": [
-        "More roads → more space for cars",
-        "ต้องอธิบายต่อว่าพื้นที่เพิ่มช่วยแก้ปัญหาอย่างไร"
+        "“Every coin has two sides”",
+        "วลีนี้บอกอะไรเกี่ยวกับการสร้างถนนบ้าง?",
+        "Firstly · สร้างถนนเพิ่ม → รถสัญจรได้สะดวกขึ้น"
       ],
       "lineOffsetsSec": [
-        3,
-        14
+        0.6,
+        7.2,
+        18.8
       ],
       "endSec": 875,
       "durationSec": 25
@@ -651,15 +653,17 @@
       "id": "ep07-th-36",
       "startSec": 875,
       "eyebrow": "กรณีศึกษา · งบประมาณรัฐ",
-      "headline": "ข้อถัดไปเชื่อมกับเหตุผลเดิมไหม?",
+      "headline": "สามข้ออ้างเชื่อมกันอย่างไร?",
       "kind": "statement",
       "lines": [
-        "การกล่าวว่าคนขับเครียดน้อยลงต้องมีเหตุผลรองรับ",
-        "Firstly / Secondly ไม่ได้สร้างความเชื่อมโยงเอง"
+        "Secondly · รถบรรทุกส่งของเร็วขึ้น → เศรษฐกิจเติบโต",
+        "Thirdly · คนขับเครียดน้อยลง",
+        "คำเชื่อมเรียงลำดับได้ แต่ยังไม่อธิบายเหตุผล"
       ],
       "lineOffsetsSec": [
-        2.48,
-        15.1
+        0.7,
+        6.4,
+        16.1
       ],
       "endSec": 900,
       "durationSec": 25
@@ -668,80 +672,85 @@
       "id": "ep07-th-37",
       "startSec": 900,
       "eyebrow": "กรณีศึกษา · งบประมาณรัฐ",
-      "headline": "ตัวเลขที่ไม่มีแหล่งรองรับ",
+      "headline": "ย่อหน้านี้ขาดเหตุผลตรงไหน?",
       "kind": "statement",
       "lines": [
-        "ตัวอย่างที่ควรระวัง “80% of drivers …”",
-        "ถ้าไม่รู้ผลสำรวจจริง อย่าสร้างตัวเลขมารองรับ"
-      ],
-      "lineOffsetsSec": [
-        3.04,
-        15.06
-      ],
-      "endSec": 925,
-      "durationSec": 25
-    },
-    {
-      "id": "ep07-th-38",
-      "startSec": 925,
-      "eyebrow": "ฉบับปรับปรุง",
-      "headline": "อธิบายข้อดีของถนนก่อนชี้ข้อจำกัด",
-      "kind": "statement",
-      "lines": [
-        "พื้นที่ถนนเพิ่มขึ้นอาจช่วยให้รถไหลคล่องช่วงแรก",
-        "แล้วจำนวนคนที่อยากขับรถเปลี่ยนตามหรือไม่?"
+        "การเรียงข้อดีหลายข้อยังไม่อธิบายกลไก",
+        "ตรวจว่าตัวเลขมีหลักฐานรองรับหรือไม่",
+        "“80% of drivers …” เป็นตัวอย่างสถิติที่แต่งขึ้น"
       ],
       "lineOffsetsSec": [
         2,
-        17.04
+        12,
+        17.5
       ],
-      "endSec": 950,
-      "durationSec": 25
+      "endSec": 930,
+      "durationSec": 30
+    },
+    {
+      "id": "ep07-th-38",
+      "startSec": 930,
+      "eyebrow": "กรณีศึกษา · งบประมาณรัฐ",
+      "headline": "จะขยายเหตุผลให้ชัดได้อย่างไร?",
+      "kind": "statement",
+      "lines": [
+        "เริ่มจากเหตุผลของฝ่ายสนับสนุนการขยายถนน",
+        "ลองนึกถึงการขนส่งสินค้าผ่านเมือง"
+      ],
+      "lineOffsetsSec": [
+        5,
+        16
+      ],
+      "endSec": 950.362,
+      "durationSec": 20.362
     },
     {
       "id": "ep07-th-39",
-      "startSec": 950,
+      "startSec": 950.362,
       "eyebrow": "ฉบับปรับปรุง",
-      "headline": "มองผลระยะสั้นและผลที่ตามมา",
+      "headline": "ประโยชน์ของถนนใหม่มีขอบเขตแค่ไหน?",
       "kind": "diagram",
       "nodes": [
         {
           "step": "1",
-          "title": "ระยะแรก",
-          "detail": "การเดินทางด้วยรถสะดวกขึ้น"
+          "title": "การขนส่งสินค้า",
+          "detail": "รถบรรทุกเลี่ยงเมืองได้ ช่วยลดต้นทุนขนส่ง"
         },
         {
           "step": "2",
-          "title": "ผลต่อเนื่อง",
-          "detail": "คนอาจเลือกใช้รถมากขึ้น"
+          "title": "ข้อจำกัด",
+          "detail": "พิจารณาว่าประโยชน์นี้ครอบคลุมปัญหาใดบ้าง"
         }
       ],
       "revealOffsetsSec": [
-        5.12,
-        18.02
+        4.638,
+        12.638
       ],
       "endSec": 975,
-      "durationSec": 25
+      "durationSec": 24.638
     },
     {
       "id": "ep07-th-40",
       "startSec": 975,
       "eyebrow": "ฉบับปรับปรุง",
-      "headline": "เมื่อถนนใหม่ดึงความต้องการเพิ่ม",
+      "headline": "ถนนใหม่ช่วยลดรถติดได้นานแค่ไหน?",
       "kind": "statement",
       "lines": [
-        "รถเพิ่มขึ้น → พื้นที่ที่ว่างเริ่มเต็มอีกครั้ง",
+        "บรรเทาปัญหาได้ชั่วคราว",
+        "ถนนที่โล่งขึ้นดึงให้คนใช้รถมากขึ้น",
         "Induced demand → อุปสงค์เหนี่ยวนำ"
       ],
       "lineOffsetsSec": [
-        2,
-        17.12
+        6.5,
+        13,
+        19
       ],
       "endSec": 1001,
       "durationSec": 26,
       "lineCuePatterns": [
         null,
-        "Induced"
+        null,
+        "Induced Demand"
       ]
     },
     {
@@ -1071,12 +1080,12 @@
         3,
         19.18
       ],
-      "endSec": 1425,
-      "durationSec": 23
+      "endSec": 1426.628,
+      "durationSec": 24.628
     },
     {
       "id": "ep07-th-59",
-      "startSec": 1425,
+      "startSec": 1426.628,
       "eyebrow": "Drill C · โซเชียลมีเดีย",
       "headline": "ประโยคที่ปลอดภัยอาจยังไม่ชัด",
       "kind": "statement",
@@ -1085,15 +1094,15 @@
         "เลือกกริยาที่ชัดขึ้นโดยไม่กล่าวเกินจริง"
       ],
       "lineOffsetsSec": [
-        4.04,
-        13.04
+        2.412,
+        11.412
       ],
-      "endSec": 1441,
-      "durationSec": 16
+      "endSec": 1443.095,
+      "durationSec": 16.467
     },
     {
       "id": "ep07-th-60",
-      "startSec": 1441,
+      "startSec": 1443.095,
       "eyebrow": "Drill C · โซเชียลมีเดีย",
       "headline": "จากคำกว้าง ๆ สู่ผลที่ตรวจสอบได้",
       "kind": "statement",
@@ -1103,12 +1112,12 @@
         "can undermine sleep quality and self-esteem."
       ],
       "lineOffsetsSec": [
-        4.46,
-        14.36,
-        19.18
+        2.365,
+        12.265,
+        17.085
       ],
       "endSec": 1468,
-      "durationSec": 27,
+      "durationSec": 24.905,
       "lineCuePatterns": [
         null,
         "Excessive",

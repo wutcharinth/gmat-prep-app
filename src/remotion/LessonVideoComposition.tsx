@@ -10,6 +10,7 @@ import {
 } from 'remotion';
 
 interface TimedSlideBase {
+  guide?: { subject: string; question: string; cueSec: number; untilSec: number };
   id: string;
   /** Exact real-audio start timestamp in seconds (from ASR transcript) */
   startSec?: number;
@@ -217,6 +218,7 @@ function OwlBadge() {
 }
 
 function SlideShell({
+  reading,
   eyebrow,
   headline,
   slideIdx,
@@ -224,9 +226,11 @@ function SlideShell({
   lang,
   factNote,
   factNoteOffsetSec,
+  guide,
   centeredTitle,
   children
 }: {
+  reading: string;
   eyebrow: string;
   headline: string;
   slideIdx: number;
@@ -234,6 +238,7 @@ function SlideShell({
   lang: 'th' | 'en';
   factNote?: string;
   factNoteOffsetSec?: number;
+  guide?: TimedSlideBase['guide'];
   centeredTitle?: boolean;
   children: React.ReactNode;
 }) {
@@ -242,6 +247,9 @@ function SlideShell({
   const isTh = lang === 'th';
   // Clean spring entrance with NO dip-to-black exit fade so transitions stay crisp
   const enter = spring({ frame, fps, config: { damping: 18, stiffness: 135 } });
+  // During a long setup, show the listening task without disclosing its answer.
+  const focus = guide ? beatSpring(frame, Math.round(guide.cueSec * fps), fps) : 0;
+  const swap = guide ? Math.min(1, beatSpring(frame, Math.round(guide.untilSec * fps), fps)) : 1;
   const factFrame = offsetToFrame(factNoteOffsetSec, 0, fps);
   const factSp = factNote ? beatSpring(frame, factFrame, fps) : 0;
 
@@ -300,7 +308,13 @@ function SlideShell({
       </div>
 
       <div style={{ flex: 1, display: 'flex', flexDirection: 'column', justifyContent: 'center', paddingTop: 2, paddingBottom: 4 }}>
-        {children}
+        {guide && swap < 1 && (
+          <div style={{ position: 'absolute', left: 86, right: 86, top: '35%', bottom: '17%', display: 'grid', gridTemplateRows: '1fr 1fr', gap: 24, alignItems: 'center', padding: '50px 84px', background: BRAND.espresso, borderRadius: 32, opacity: 1 - swap, transform: `translateY(${-20 * swap}px)` }}>
+            <div style={{ color: BRAND.gold, fontSize: 60, fontWeight: 800, lineHeight: 1.4, alignSelf: 'end' }}>{guide.subject}</div>
+            <div style={{ color: BRAND.ivory, borderLeft: '7px solid ' + BRAND.gold, paddingLeft: 32, fontSize: 48, fontWeight: 700, lineHeight: 1.45, alignSelf: 'start', opacity: focus, transform: `translateX(${24 * (1 - focus)}px)` }}>{guide.question}</div>
+          </div>
+        )}
+        <div className={reading ? 'lesson-body '+reading : undefined} style={{opacity:swap}}>{children}</div>
       </div>
 
       {factNote && (
@@ -310,7 +324,7 @@ function SlideShell({
             borderRadius: 14,
             background: BRAND.terracottaSoft,
             border: `1.5px solid ${BRAND.borderLight}`,
-            fontSize: 19,
+            fontSize: /^(Scoring check|Reading check|Tone check|ข้อควรรู้) ·/.test(factNote) ? 35 : reading ? 36 : 19,
             fontWeight: 700,
             color: BRAND.ink,
             lineHeight: 1.4,
@@ -1085,6 +1099,20 @@ export const LessonVideoComposition: React.FC<LessonVideoTrackProps> = ({
         color: BRAND.ink
       }}
     >
+      {trackLabel.includes('IELTS') && <style>{`
+        .lesson-body { --read: 43px; --label: 46px; }
+        .lesson-body :is([style*="font-size: 19px"],[style*="font-size: 20px"],[style*="font-size: 21px"],[style*="font-size: 22px"],[style*="font-size: 23px"],[style*="font-size: 24px"],[style*="font-size: 25px"],[style*="font-size: 26px"],[style*="font-size: 27px"],[style*="font-size: 28px"],[style*="font-size: 29px"],[style*="font-size: 32px"],[style*="font-size: 36px"]) {
+          font-size: var(--read) !important; line-height: 1.27 !important; overflow-wrap: anywhere;
+        }
+        .lesson-body :is([style*="font-weight: 800"],[style*="font-weight: 900"]) {letter-spacing:0!important}
+        .lesson-body.chart { --read: 39px; }
+        .lesson-body.chart [style*="width: 64px"] { width: 116px!important }
+        .lesson-body.diagram [style*="width: 56px"] {width:fit-content!important;white-space:nowrap;padding:0 15px;min-width:64px}
+        .lesson-body.diagram [style*="font-size: 27px"] {font-size:46px!important}
+        .lesson-body :is([style*="font-size: 19px"],[style*="font-size: 21px"]) {opacity:1!important}
+        .lesson-body :is([style*="padding: 20px"],[style*="padding: 22px"],[style*="padding: 28px"]) { padding: 12px 16px!important }
+        .lesson-body.worked_example>div { gap: 12px!important }
+      `}</style>}
       {/* Clean single-row brand header matching EloFocus live GMAT video identity */}
       <div
         style={{
@@ -1134,6 +1162,7 @@ export const LessonVideoComposition: React.FC<LessonVideoTrackProps> = ({
       {timeline.map(({ slide, from, durationFrames }, idx) => (
         <Sequence key={slide.id} from={from} durationInFrames={durationFrames}>
           <SlideShell
+            reading={trackLabel.includes("IELTS") ? slide.kind : ""}
             eyebrow={slide.eyebrow}
             headline={slide.headline}
             slideIdx={idx}
@@ -1141,6 +1170,7 @@ export const LessonVideoComposition: React.FC<LessonVideoTrackProps> = ({
             lang={lang}
             factNote={slide.factNote}
             factNoteOffsetSec={slide.factNoteOffsetSec}
+            guide={slide.guide}
             centeredTitle={slide.kind === 'statement'}
           >
             {slide.kind === 'hero' && <HeroSlide slide={slide} targetBadge={targetBadge} lang={lang} />}

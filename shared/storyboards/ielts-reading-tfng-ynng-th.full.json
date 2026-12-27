@@ -5,7 +5,7 @@
   "lang": "th",
   "title": "Reading · TFNG & YNNG",
   "targetBadge": "IELTS",
-  "headerLabel": "EP 03 · Reading · TFNG & YNNG (TH)",
+  "headerLabel": "IELTS · EP 03 · Reading · TFNG & YNNG (TH)",
   "audioPolicy": "original_notebooklm_only_zero_music_zero_synthetic_tts",
   "clipStartSec": 0,
   "clipEndSec": 1322.56,
@@ -293,25 +293,25 @@
     {
       "id": "ep03-th-15",
       "startSec": 350,
-      "eyebrow": "ตัวอย่าง · แผงพลังงานแสงอาทิตย์",
-      "headline": "ติดตั้งที่ไหนเป็นหลัก?",
+      "eyebrow": "ค้นหลักฐาน",
+      "headline": "คำไหนใช้ค้นหา คำไหนใช้ตัดสิน?",
       "kind": "statement",
       "lines": [
-        "Early solar panels were primarily",
-        "installed on commercial buildings."
+        "ใช้คำนามค้นหาตำแหน่งในบทความ",
+        "ตรวจคำขยายที่กำหนดขอบเขตของข้ออ้าง"
       ],
       "lineOffsetsSec": [
-        2,
-        7.08
+        4.8,
+        14.8
       ],
-      "endSec": 375,
-      "durationSec": 25
+      "endSec": 370.5,
+      "durationSec": 20.5
     },
     {
       "id": "ep03-th-16",
-      "startSec": 375,
+      "startSec": 370.5,
       "eyebrow": "ตัวอย่าง · แผงพลังงานแสงอาทิตย์",
-      "headline": "คำไหนเปลี่ยนคำตัดสินได้?",
+      "headline": "Early solar panels were primarily installed on commercial buildings.",
       "kind": "diagram",
       "nodes": [
         {
@@ -326,11 +326,11 @@
         }
       ],
       "revealOffsetsSec": [
-        2.14,
-        6.04
+        7,
+        14.5
       ],
       "endSec": 397,
-      "durationSec": 22
+      "durationSec": 26.5
     },
     {
       "id": "ep03-th-17",
@@ -348,8 +348,8 @@
         14.02,
         24.1
       ],
-      "endSec": 425,
-      "durationSec": 28,
+      "endSec": 425.245,
+      "durationSec": 28.245,
       "lineCuePatterns": [
         null,
         null,
@@ -358,7 +358,7 @@
     },
     {
       "id": "ep03-th-18",
-      "startSec": 425,
+      "startSec": 425.245,
       "eyebrow": "ตัวอย่าง · แผงพลังงานแสงอาทิตย์",
       "headline": "ถ้าบทอ่านกล่าวถึงแค่ต้นทุนการผลิต",
       "kind": "statement",
@@ -367,11 +367,11 @@
         "จึงตัดสินเรื่องสถานที่ไม่ได้ → Not Given"
       ],
       "lineOffsetsSec": [
-        3.26,
-        17.1
+        3.015,
+        16.855
       ],
       "endSec": 450,
-      "durationSec": 25,
+      "durationSec": 24.755,
       "lineCuePatterns": [
         null,
         "Given"
@@ -440,15 +440,17 @@
       "id": "ep03-th-22",
       "startSec": 525,
       "eyebrow": "กับดักการอ่าน",
-      "headline": "จำแนกสิ่งที่ข้อความยืนยัน",
+      "headline": "เปรียบเทียบงบลงทุนสองโครงการ",
       "kind": "statement",
       "lines": [
-        "มีตัวเลข ไม่ได้แปลว่ามีข้อมูลครบ",
-        "ตรวจทั้งกลุ่มที่เปรียบเทียบและช่วงเวลา"
+        "พลังงานลม   50 ล้านดอลลาร์",
+        "พลังงานแสงอาทิตย์   ได้รับความนิยมเพิ่มขึ้น",
+        "สรุปได้ไหมว่าโครงการพลังงานลมใช้งบมากกว่า?"
       ],
       "lineOffsetsSec": [
-        2.02,
-        14
+        2.7,
+        6.4,
+        15.1
       ],
       "endSec": 550,
       "durationSec": 25
@@ -553,8 +555,8 @@
         3.02,
         17.59
       ],
-      "endSec": 671,
-      "durationSec": 21,
+      "endSec": 671.745,
+      "durationSec": 21.745,
       "lineCuePatterns": [
         null,
         "Given"
@@ -562,7 +564,7 @@
     },
     {
       "id": "ep03-th-28",
-      "startSec": 671,
+      "startSec": 671.745,
       "eyebrow": "ตัวอย่าง · การขนส่ง",
       "headline": "คลองทางเหนือของอังกฤษใช้ขนอะไร?",
       "kind": "statement",
@@ -571,11 +573,11 @@
         "ยังมีเครื่องปั้นดินเผาด้วย"
       ],
       "lineOffsetsSec": [
-        4.08,
-        12.06
+        3.335,
+        11.315
       ],
       "endSec": 692,
-      "durationSec": 21
+      "durationSec": 20.255
     },
     {
       "id": "ep03-th-29",
@@ -608,7 +610,7 @@
         },
         {
           "step": "2",
-          "title": "ข้ออ้างว่าเฉพาะถ่านหินและไม้",
+          "title": "เฉพาะถ่านหินกับไม้?",
           "detail": "False"
         }
       ],
@@ -616,8 +618,8 @@
         5.06,
         18.41
       ],
-      "endSec": 734,
-      "durationSec": 21,
+      "endSec": 736.81,
+      "durationSec": 23.81,
       "revealCuePatterns": [
         null,
         "ฟ้อส"
@@ -625,7 +627,7 @@
     },
     {
       "id": "ep03-th-31",
-      "startSec": 734,
+      "startSec": 736.81,
       "eyebrow": "ถอดความ",
       "headline": "เปลี่ยนคำแล้วความหมายยังอยู่ไหม?",
       "kind": "statement",
@@ -634,15 +636,15 @@
         "Self-checkout → ช่องชำระเงินด้วยตนเอง"
       ],
       "lineOffsetsSec": [
-        8.24,
-        15.2
+        5.43,
+        12.39
       ],
-      "endSec": 752,
-      "durationSec": 18
+      "endSec": 753.37,
+      "durationSec": 16.56
     },
     {
       "id": "ep03-th-32",
-      "startSec": 752,
+      "startSec": 753.37,
       "eyebrow": "ถอดความ",
       "headline": "ตรวจความสัมพันธ์ระหว่างคนกับงาน",
       "kind": "statement",
@@ -651,11 +653,11 @@
         "จับคู่สิ่งที่เกิดขึ้น แทนการเทียบคำเดี่ยว"
       ],
       "lineOffsetsSec": [
-        3.1,
-        10.1
+        1.73,
+        8.73
       ],
       "endSec": 770,
-      "durationSec": 18
+      "durationSec": 16.63
     },
     {
       "id": "ep03-th-33",
@@ -671,12 +673,12 @@
         3.02,
         14
       ],
-      "endSec": 787,
-      "durationSec": 17
+      "endSec": 788.362,
+      "durationSec": 18.362
     },
     {
       "id": "ep03-th-34",
-      "startSec": 787,
+      "startSec": 788.362,
       "eyebrow": "ความเห็นของใคร?",
       "headline": "คำว่า “ทว่า” พาไปสู่อีกด้าน",
       "kind": "statement",
@@ -685,11 +687,11 @@
         "คำว่า “ภาระ” เป็นความเห็นของใคร?"
       ],
       "lineOffsetsSec": [
-        4.12,
-        14
+        2.758,
+        12.638
       ],
       "endSec": 809,
-      "durationSec": 22
+      "durationSec": 20.638
     },
     {
       "id": "ep03-th-35",
@@ -782,7 +784,7 @@
         "A sharp rise in the number of residents"
       ],
       "lineOffsetsSec": [
-        2.18,
+        7,
         13.14
       ],
       "endSec": 925,
@@ -819,12 +821,12 @@
         4.02,
         20
       ],
-      "endSec": 973,
-      "durationSec": 23
+      "endSec": 974.162,
+      "durationSec": 24.162
     },
     {
       "id": "ep03-th-42",
-      "startSec": 973,
+      "startSec": 974.162,
       "eyebrow": "Drill A · แบตเตอรี่",
       "headline": "ตัวเลข 92% พิสูจน์อะไรได้บ้าง?",
       "kind": "statement",
@@ -833,11 +835,11 @@
         "โจทย์อ้างว่าดีกว่าแบตเตอรี่ลิเทียมมาตรฐาน"
       ],
       "lineOffsetsSec": [
-        3.34,
-        15
+        2.178,
+        13.838
       ],
       "endSec": 999,
-      "durationSec": 26
+      "durationSec": 24.838
     },
     {
       "id": "ep03-th-43",
@@ -854,19 +856,19 @@
         {
           "step": "2",
           "title": "รุ่นมาตรฐาน",
-          "detail": "ไม่มีตัวเลขอ้างอิง"
+          "detail": "ไม่ระบุตัวเลข"
         }
       ],
       "revealOffsetsSec": [
         3,
         13.16
       ],
-      "endSec": 1015,
-      "durationSec": 16
+      "endSec": 1017.43,
+      "durationSec": 18.43
     },
     {
       "id": "ep03-th-44",
-      "startSec": 1015,
+      "startSec": 1017.43,
       "eyebrow": "Drill A · แบตเตอรี่",
       "headline": "อย่าเติมข้อมูลจากประสบการณ์ส่วนตัว",
       "kind": "statement",
@@ -875,15 +877,17 @@
         "ข้อมูลไม่พอ → Not Given"
       ],
       "lineOffsetsSec": [
-        2.18,
-        11.53
+        0.15,
+        9.1
       ],
       "endSec": 1031,
-      "durationSec": 16,
+      "durationSec": 13.57,
       "lineCuePatterns": [
         null,
         "Given"
-      ]
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep03-th-45",
@@ -941,8 +945,8 @@
         3.1,
         11.39
       ],
-      "endSec": 1087,
-      "durationSec": 15,
+      "endSec": 1087.49,
+      "durationSec": 15.49,
       "lineCuePatterns": [
         null,
         "True"
@@ -950,7 +954,7 @@
     },
     {
       "id": "ep03-th-48",
-      "startSec": 1087,
+      "startSec": 1087.49,
       "eyebrow": "Drill C · เก็บปะการัง",
       "headline": "ใครบ้างที่ได้รับอนุญาต?",
       "kind": "statement",
@@ -959,11 +963,11 @@
         "โจทย์เสนอว่านักดำน้ำสมัครเล่นก็เก็บได้บางครั้ง"
       ],
       "lineOffsetsSec": [
-        5.54,
-        17
+        5.05,
+        16.51
       ],
       "endSec": 1112,
-      "durationSec": 25
+      "durationSec": 24.51
     },
     {
       "id": "ep03-th-49",
@@ -1010,35 +1014,37 @@
       "id": "ep03-th-51",
       "startSec": 1152,
       "eyebrow": "บริหารเวลา",
-      "headline": "ฝึกอ่านบนหน้าจออย่างมีเป้าหมาย",
+      "headline": "หาหลักฐานบนหน้าจอ",
       "kind": "statement",
       "lines": [
-        "เน้นคำที่ทำให้คำตอบเปลี่ยน",
-        "อย่าระบายสีจนหาประเด็นหลักไม่เจอ"
+        "ใช้เครื่องมือไฮไลต์เฉพาะประโยคที่เป็นหลักฐาน",
+        "ทำเครื่องหมายตำแหน่งคำตอบที่พบทั้งสองจุด"
       ],
       "lineOffsetsSec": [
-        3.02,
-        16
+        13.9,
+        20.7
       ],
-      "endSec": 1177,
-      "durationSec": 25
+      "endSec": 1177.87,
+      "durationSec": 25.87
     },
     {
       "id": "ep03-th-52",
-      "startSec": 1177,
+      "startSec": 1177.87,
       "eyebrow": "บริหารเวลา",
-      "headline": "เมื่อค้นต่อแต่ไม่ได้หลักฐานเพิ่ม",
+      "headline": "ใช้ตำแหน่งคำตอบช่วยจำกัดพื้นที่ค้นหา",
       "kind": "statement",
       "lines": [
-        "สังเกตว่ากำลังอ่านประโยคเดิมซ้ำหรือไม่",
-        "กำหนดเวลาที่จะหยุดค้น"
+        "หลักฐานข้อก่อนหน้า  →  ช่วงที่ต้องตรวจ  →  หลักฐานข้อถัดไป",
+        "ใช้กับชุดคำถามที่เรียงตามบทอ่านเท่านั้น",
+        "ถ้ายังไม่พบหลักฐาน ควรค้นต่อนานแค่ไหน?"
       ],
       "lineOffsetsSec": [
-        3.04,
-        14.18
+        1.73,
+        7.13,
+        17.03
       ],
       "endSec": 1200,
-      "durationSec": 23
+      "durationSec": 22.13
     },
     {
       "id": "ep03-th-53",

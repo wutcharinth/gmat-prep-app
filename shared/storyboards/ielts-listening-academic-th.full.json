@@ -5,7 +5,7 @@
   "lang": "th",
   "title": "Listening Parts 3 & 4",
   "targetBadge": "IELTS",
-  "headerLabel": "EP 02 · Listening Parts 3 & 4 (TH)",
+  "headerLabel": "IELTS · EP 02 · Listening Parts 3 & 4 (TH)",
   "audioPolicy": "original_notebooklm_only_zero_music_zero_synthetic_tts",
   "clipStartSec": 0,
   "clipEndSec": 1473.04,
@@ -571,23 +571,23 @@
       "id": "ep02-th-30",
       "startSec": 725,
       "eyebrow": "Part 4 · บทบรรยาย",
-      "headline": "ใช้ไวยากรณ์คาดรูปคำ",
+      "headline": "อ่านล่วงหน้าหนึ่งข้อเพื่อไม่ให้หลุดจังหวะ",
       "kind": "diagram",
       "nodes": [
         {
-          "step": "1",
-          "title": "ก่อนช่องว่าง",
-          "detail": "มองหาคำนำหน้านามหรือกริยา"
+          "step": "34",
+          "title": "กำลังฟังข้อ 34",
+          "detail": "เหลือบดูคำสำคัญของข้อ 35"
         },
         {
-          "step": "2",
-          "title": "หลังช่องว่าง",
-          "detail": "ดูว่ามีคำนามตามมาหรือไม่"
+          "step": "35",
+          "title": "เมื่อเสียงเปลี่ยนไปข้อ 35",
+          "detail": "ปล่อยข้อที่พลาด แล้วตามเรื่องต่อ"
         }
       ],
       "revealOffsetsSec": [
-        4,
-        14.08
+        2.8,
+        10.4
       ],
       "endSec": 750,
       "durationSec": 25
@@ -595,16 +595,18 @@
     {
       "id": "ep02-th-31",
       "startSec": 750,
-      "eyebrow": "Part 4 · บทบรรยาย",
-      "headline": "ทำนายชนิดคำโดยไม่เดาคำตอบ",
+      "eyebrow": "Part 3 · บทสนทนา",
+      "headline": "Sam กับ Priya จะตัดอะไรจากงานนำเสนอสวนดาดฟ้า?",
       "kind": "statement",
       "lines": [
-        "ถ้าช่องว่างขยายคำนาม ให้รอฟังคำคุณศัพท์",
-        "เก็บความหมายของทั้งวลีไว้ด้วย"
+        "A   งบการเงิน",
+        "B   ประวัติสวนในศตวรรษที่ 19",
+        "C   บทสัมภาษณ์เชฟ"
       ],
       "lineOffsetsSec": [
-        4.2,
-        15
+        12.1,
+        13.85,
+        16.8
       ],
       "endSec": 774,
       "durationSec": 24
@@ -616,12 +618,12 @@
       "headline": "ทั้งคู่จะตัดส่วนไหนออก?",
       "kind": "statement",
       "lines": [
-        "ข้อเสนอแรกเกี่ยวกับบทสัมภาษณ์เชฟ",
-        "ได้ยินคำตรงกับตัวเลือก แต่คู่สนทนาว่าอย่างไร?"
+        "Sam เสนอให้ตัดบทสัมภาษณ์เชฟ เพราะเสียงไม่ชัด",
+        "ได้ยินคำว่า chef interview แล้วเลือก C ได้เลยหรือยัง?"
       ],
       "lineOffsetsSec": [
-        6.12,
-        15.12
+        1.8,
+        10.8
       ],
       "endSec": 795,
       "durationSec": 21
@@ -943,12 +945,12 @@
         1.14,
         19.04
       ],
-      "endSec": 1146,
-      "durationSec": 22
+      "endSec": 1147.98,
+      "durationSec": 23.98
     },
     {
       "id": "ep02-th-49",
-      "startSec": 1146,
+      "startSec": 1147.98,
       "eyebrow": "Drill A · ซอฟต์แวร์",
       "headline": "แยกคำชมออกจากปัญหา",
       "kind": "statement",
@@ -957,15 +959,15 @@
         "เปรียบเทียบน้ำเสียงเมื่อทั้งคู่พูดถึงกราฟ"
       ],
       "lineOffsetsSec": [
-        4.04,
-        15
+        2.06,
+        13.02
       ],
-      "endSec": 1166,
-      "durationSec": 20
+      "endSec": 1166.262,
+      "durationSec": 18.282
     },
     {
       "id": "ep02-th-50",
-      "startSec": 1166,
+      "startSec": 1166.262,
       "eyebrow": "Drill A · ซอฟต์แวร์",
       "headline": "เรื่องไหนเป็นปัญหาร่วมกัน?",
       "kind": "statement",
@@ -975,12 +977,12 @@
         "ระบบสร้างกราฟเป็นสิ่งที่ทั้งคู่ชม"
       ],
       "lineOffsetsSec": [
-        0.62,
-        6.43,
-        15.04
+        0.358,
+        6.168,
+        14.778
       ],
       "endSec": 1188,
-      "durationSec": 22,
+      "durationSec": 21.738,
       "lineCuePatterns": [
         null,
         "Difficulty",

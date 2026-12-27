@@ -5,7 +5,7 @@
   "lang": "th",
   "title": "General Training · Writing Task 1",
   "targetBadge": "IELTS",
-  "headerLabel": "EP 06 · General Training · Writing Task 1 (TH)",
+  "headerLabel": "IELTS · EP 06 · General Training · Writing Task 1 (TH)",
   "audioPolicy": "original_notebooklm_only_zero_music_zero_synthetic_tts",
   "clipStartSec": 0,
   "clipEndSec": 1546.22,
@@ -286,8 +286,8 @@
       "eyebrow": "ระดับที่ 2 · Semi-formal",
       "headline": "ชื่อผู้รับช่วยเลือกคำลงท้าย",
       "kind": "comparison",
-      "leftTitle": "หลักฐาน",
-      "rightTitle": "สิ่งที่สรุปได้",
+      "leftTitle": "คำขึ้นต้น",
+      "rightTitle": "คำลงท้าย",
       "rows": [
         {
           "label": "ไม่ทราบชื่อ",
@@ -402,13 +402,13 @@
       "kind": "statement",
       "lines": [
         "บอกว่าจะจัดการงานก่อนลาอย่างไร",
-        "Before I leave, I will complete the Q3 budget.",
-        "ระบุงานที่จะส่งและเวลาที่จะทำเสร็จ"
+        "ระบุงานที่จะทำให้เสร็จและคนที่จะรับช่วงต่อ",
+        "Before I leave, I will complete the Q3 budget draft …"
       ],
       "lineOffsetsSec": [
-        1.12,
-        6.04,
-        18.14
+        1.1,
+        8,
+        18.8
       ],
       "endSec": 520,
       "durationSec": 25
@@ -417,37 +417,39 @@
       "id": "ep06-th-22",
       "startSec": 520,
       "eyebrow": "สถานการณ์ที่พบบ่อย",
-      "headline": "ตัวอย่าง · ขอโทษเพื่อน",
+      "headline": "ส่งต่องานอย่างไรไม่ให้ทีมสะดุด?",
       "kind": "statement",
       "lines": [
-        "เริ่มจากความรู้สึกจริงของเรา",
-        "อธิบายว่าพลาดนัดอะไรไป"
+        "… and brief Priya on our two active client accounts …",
+        "… so the team experiences no disruption.",
+        "ระบุคนรับช่วง งานที่ต้องดูแล และผลต่อทีม"
       ],
       "lineOffsetsSec": [
-        3.3,
-        17.38
+        0.4,
+        4,
+        12
       ],
-      "endSec": 545,
-      "durationSec": 25
+      "endSec": 543,
+      "durationSec": 23
     },
     {
       "id": "ep06-th-23",
-      "startSec": 545,
+      "startSec": 543,
       "eyebrow": "สถานการณ์ที่พบบ่อย",
-      "headline": "ขอโทษให้ตรงกับเหตุการณ์",
+      "headline": "เขียนขอโทษเพื่อนที่พลาดนัด",
       "kind": "statement",
       "lines": [
-        "ลองนึกถึงนัดที่เราไม่ได้ไป",
-        "I feel awful about missing your housewarming.",
-        "น้ำเสียงควรเหมือนเราพูดกับเพื่อน"
+        "ยอมรับว่าพลาดนัดและเสนอวิธีชดเชย",
+        "I feel awful about missing your housewarming dinner",
+        "on Saturday."
       ],
       "lineOffsetsSec": [
-        1.22,
-        6.22,
-        16.32
+        3,
+        16,
+        19
       ],
       "endSec": 570,
-      "durationSec": 25
+      "durationSec": 27
     },
     {
       "id": "ep06-th-24",
@@ -635,15 +637,17 @@
       "id": "ep06-th-34",
       "startSec": 820,
       "eyebrow": "ฉบับปรับปรุง · เขียนถึง Tom",
-      "headline": "อธิบายความเสียหายให้เพื่อนเห็นภาพ",
+      "headline": "เกิดอะไรขึ้นกับกล้องของ Tom?",
       "kind": "statement",
       "lines": [
-        "แยกสิ่งที่ยังใช้ได้ออกจากสิ่งที่เสีย",
+        "หลังฝนตก ระหว่างเดินขึ้นจุดชมวิว",
+        "ลื่นบนขั้นบันได → กล้องกระแทกกำแพงหิน",
         "ตัวกล้องยังใช้งานได้ ภาพยังคมชัด"
       ],
       "lineOffsetsSec": [
-        3,
-        18.18
+        4.6,
+        11.5,
+        19.9
       ],
       "endSec": 845,
       "durationSec": 25
@@ -652,15 +656,15 @@
       "id": "ep06-th-35",
       "startSec": 845,
       "eyebrow": "ฉบับปรับปรุง · เขียนถึง Tom",
-      "headline": "บอกตำแหน่งปัญหาและขอโทษ",
+      "headline": "รายละเอียดไหนช่วยให้เพื่อนเห็นภาพ?",
       "kind": "statement",
       "lines": [
         "มีรอยที่ขอบกระจกเลนส์",
-        "I feel terrible about this …"
+        "เล่าเหตุการณ์ให้เห็นทั้งสาเหตุและผลที่เกิดขึ้น"
       ],
       "lineOffsetsSec": [
-        1.1,
-        9.02
+        0.4,
+        10.8
       ],
       "endSec": 870,
       "durationSec": 25
@@ -674,8 +678,8 @@
       "nodes": [
         {
           "step": "1",
-          "title": "เหตุการณ์",
-          "detail": "ใครทำอะไร เมื่อไร?"
+          "title": "ขอโทษ",
+          "detail": "I feel terrible about this …"
         },
         {
           "step": "2",
@@ -689,7 +693,7 @@
         }
       ],
       "revealOffsetsSec": [
-        1.06,
+        2.32,
         7.5,
         17.04
       ],
@@ -702,8 +706,8 @@
       "eyebrow": "ฉบับปรับปรุง · เขียนถึง Tom",
       "headline": "เลือก tense ให้ตรงสิ่งที่เกิดขึ้น",
       "kind": "comparison",
-      "leftTitle": "หลักฐาน",
-      "rightTitle": "สิ่งที่สรุปได้",
+      "leftTitle": "ตัวอย่างประโยค",
+      "rightTitle": "กาลที่ใช้",
       "rows": [
         {
           "label": "มีเวลาระบุ",
@@ -918,18 +922,18 @@
       "kind": "statement",
       "lines": [
         "แอร์ในห้องเช่าเสีย ต้องขอให้เจ้าของบ้านซ่อม",
-        "ถ้ารู้จักชื่อแต่ไม่ได้สนิทกัน จะเลือกแบบไหน?"
+        "รู้ชื่อแต่ไม่สนิท ใช้แบบไหน?"
       ],
       "lineOffsetsSec": [
         6.02,
         17
       ],
-      "endSec": 1217,
-      "durationSec": 20
+      "endSec": 1218.57,
+      "durationSec": 21.57
     },
     {
       "id": "ep06-th-50",
-      "startSec": 1217,
+      "startSec": 1218.57,
       "eyebrow": "Drill A · แจ้งซ่อม",
       "headline": "ตรวจความสัมพันธ์ของผู้เขียนกับผู้รับ",
       "kind": "statement",
@@ -939,12 +943,12 @@
         "ใช้คำนำหน้าชื่อและนามสกุลของผู้รับ"
       ],
       "lineOffsetsSec": [
-        1,
-        6,
-        19.06
+        0.15,
+        4.43,
+        17.49
       ],
       "endSec": 1242,
-      "durationSec": 25
+      "durationSec": 23.43
     },
     {
       "id": "ep06-th-51",
@@ -962,12 +966,12 @@
         10.16,
         23.1
       ],
-      "endSec": 1268,
-      "durationSec": 26
+      "endSec": 1269.545,
+      "durationSec": 27.545
     },
     {
       "id": "ep06-th-52",
-      "startSec": 1268,
+      "startSec": 1269.545,
       "eyebrow": "Drill B · คลาสที่ยิม",
       "headline": "ตรวจจำนวนจากคำสั่ง",
       "kind": "statement",
@@ -977,12 +981,12 @@
         "ควรเสนออย่างน้อยสองวิธีที่ต่างกัน"
       ],
       "lineOffsetsSec": [
-        1.04,
-        8.1,
-        18.06
+        0.15,
+        6.555,
+        16.515
       ],
       "endSec": 1291,
-      "durationSec": 23,
+      "durationSec": 21.455,
       "lineCuePatterns": [
         null,
         null,
@@ -1046,12 +1050,12 @@
         7.12,
         16.24
       ],
-      "endSec": 1360,
-      "durationSec": 20
+      "endSec": 1360.412,
+      "durationSec": 20.412
     },
     {
       "id": "ep06-th-56",
-      "startSec": 1360,
+      "startSec": 1360.412,
       "eyebrow": "แผน 20 นาที",
       "headline": "นาที 0–3 · วางแผน",
       "kind": "statement",
@@ -1060,11 +1064,11 @@
         "จดใจความที่จะใช้ตอบแต่ละข้อ"
       ],
       "lineOffsetsSec": [
-        2,
-        11.02
+        1.588,
+        10.608
       ],
       "endSec": 1377,
-      "durationSec": 17
+      "durationSec": 16.588
     },
     {
       "id": "ep06-th-57",

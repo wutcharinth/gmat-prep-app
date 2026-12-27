@@ -5,7 +5,7 @@
   "lang": "th",
   "title": "Speaking · Parts 1 & 2",
   "targetBadge": "IELTS",
-  "headerLabel": "EP 09 · Speaking · Parts 1 & 2 (TH)",
+  "headerLabel": "IELTS · EP 09 · Speaking · Parts 1 & 2 (TH)",
   "audioPolicy": "original_notebooklm_only_zero_music_zero_synthetic_tts",
   "clipStartSec": 0,
   "clipEndSec": 1640.815,
@@ -60,12 +60,12 @@
         14.02,
         21.02
       ],
-      "endSec": 72,
-      "durationSec": 25
+      "endSec": 72.662,
+      "durationSec": 25.662
     },
     {
       "id": "ep09-th-4",
-      "startSec": 72,
+      "startSec": 72.662,
       "eyebrow": "วันสอบพูด",
       "headline": "เริ่มที่วิธีคิดของผู้พูด",
       "kind": "statement",
@@ -74,11 +74,11 @@
         "ฝึกตอบคำถามสั้นและเล่าเรื่องยาว"
       ],
       "lineOffsetsSec": [
-        2.04,
-        17.04
+        1.378,
+        16.378
       ],
       "endSec": 99,
-      "durationSec": 27
+      "durationSec": 26.338
     },
     {
       "id": "ep09-th-5",
@@ -289,12 +289,12 @@
         2,
         14.1
       ],
-      "endSec": 391,
-      "durationSec": 16
+      "endSec": 393.245,
+      "durationSec": 18.245
     },
     {
       "id": "ep09-th-17",
-      "startSec": 391,
+      "startSec": 393.245,
       "eyebrow": "วันสอบพูด",
       "headline": "จากการเล่าเรื่องสู่การอภิปราย",
       "kind": "statement",
@@ -304,12 +304,12 @@
         "Part 3 → คุยต่อเชิงลึก 4–5 นาที"
       ],
       "lineOffsetsSec": [
-        2.1,
-        10.14,
-        19.1
+        0.15,
+        7.895,
+        16.855
       ],
       "endSec": 415,
-      "durationSec": 24
+      "durationSec": 21.755
     },
     {
       "id": "ep09-th-18",
@@ -325,12 +325,12 @@
         2.06,
         17.08
       ],
-      "endSec": 435,
-      "durationSec": 20
+      "endSec": 436.245,
+      "durationSec": 21.245
     },
     {
       "id": "ep09-th-19",
-      "startSec": 435,
+      "startSec": 436.245,
       "eyebrow": "Part 1",
       "headline": "Do you like cooking?",
       "kind": "statement",
@@ -339,11 +339,11 @@
         "ถ้าหยุดแค่นี้ ผู้ฟังจะรู้อะไรเกี่ยวกับเราบ้าง?"
       ],
       "lineOffsetsSec": [
-        2.44,
-        11
+        1.195,
+        9.755
       ],
       "endSec": 458,
-      "durationSec": 23
+      "durationSec": 21.755
     },
     {
       "id": "ep09-th-20",
@@ -412,12 +412,12 @@
         13.02,
         19.1
       ],
-      "endSec": 540,
-      "durationSec": 23
+      "endSec": 540.245,
+      "durationSec": 23.245
     },
     {
       "id": "ep09-th-24",
-      "startSec": 540,
+      "startSec": 540.245,
       "eyebrow": "Part 1",
       "headline": "เล่าให้เห็นความเปลี่ยนแปลง",
       "kind": "statement",
@@ -427,16 +427,16 @@
         "ใกล้รถไฟฟ้า → ลดเวลาเดินทางได้ครึ่งหนึ่ง"
       ],
       "lineOffsetsSec": [
-        2.06,
-        13.02,
-        20.02
+        1.815,
+        12.775,
+        19.775
       ],
-      "endSec": 563,
-      "durationSec": 23
+      "endSec": 564.913,
+      "durationSec": 24.668
     },
     {
       "id": "ep09-th-25",
-      "startSec": 563,
+      "startSec": 564.913,
       "eyebrow": "Part 1",
       "headline": "เติมอีกมุมให้คำตอบ",
       "kind": "statement",
@@ -446,12 +446,12 @@
         "เวลาใครมาเยี่ยมก็คิดถึงพื้นที่นั้น"
       ],
       "lineOffsetsSec": [
-        2,
-        9,
-        13
+        0.15,
+        7.087,
+        11.087
       ],
       "endSec": 583,
-      "durationSec": 20
+      "durationSec": 18.087
     },
     {
       "id": "ep09-th-26",
@@ -475,12 +475,12 @@
         2,
         13.08
       ],
-      "endSec": 601,
-      "durationSec": 18
+      "endSec": 602.422,
+      "durationSec": 19.422
     },
     {
       "id": "ep09-th-27",
-      "startSec": 601,
+      "startSec": 602.422,
       "eyebrow": "Part 1",
       "headline": "สลับเวลาให้เป็นธรรมชาติ",
       "kind": "diagram",
@@ -497,11 +497,11 @@
         }
       ],
       "revealOffsetsSec": [
-        2.08,
-        11.04
+        0.658,
+        9.618
       ],
       "endSec": 618,
-      "durationSec": 17
+      "durationSec": 15.578
     },
     {
       "id": "ep09-th-28",
@@ -536,12 +536,12 @@
         10.08,
         17.2
       ],
-      "endSec": 656,
-      "durationSec": 21
+      "endSec": 656.37,
+      "durationSec": 21.37
     },
     {
       "id": "ep09-th-30",
-      "startSec": 656,
+      "startSec": 656.37,
       "eyebrow": "Part 1",
       "headline": "จากนิสัยในวัยเด็กถึงวันนี้",
       "kind": "statement",
@@ -551,12 +551,12 @@
         "คนฟังนึกภาพตามได้จากรายละเอียดชิ้นเดียว"
       ],
       "lineOffsetsSec": [
-        2.38,
-        7.24,
-        15.02
+        2.01,
+        6.87,
+        14.65
       ],
       "endSec": 676,
-      "durationSec": 20
+      "durationSec": 19.63
     },
     {
       "id": "ep09-th-31",
@@ -669,19 +669,19 @@
       "lines": [
         "จดเพียง 2–3 คำต่อช่อง",
         "ใคร ทำอะไร ที่ไหน เมื่อไร",
-        "ลองใช้ช่วงเปิดเรื่องประมาณ 20 วินาที"
+        "เปิดเรื่อง 20 วิ"
       ],
       "lineOffsetsSec": [
         2.2,
         12.1,
         19.02
       ],
-      "endSec": 820,
-      "durationSec": 22
+      "endSec": 821,
+      "durationSec": 23
     },
     {
       "id": "ep09-th-38",
-      "startSec": 820,
+      "startSec": 821,
       "eyebrow": "Part 2",
       "headline": "ช่อง 2 · เหตุการณ์หลัก",
       "kind": "statement",
@@ -690,11 +690,11 @@
         "เผื่อเวลาช่วงนี้ประมาณ 45 วินาที"
       ],
       "lineOffsetsSec": [
-        2.02,
-        11
+        1.02,
+        10
       ],
       "endSec": 836,
-      "durationSec": 16
+      "durationSec": 15
     },
     {
       "id": "ep09-th-39",
@@ -763,12 +763,12 @@
         2.1,
         18
       ],
-      "endSec": 917,
-      "durationSec": 21
+      "endSec": 918.662,
+      "durationSec": 22.662
     },
     {
       "id": "ep09-th-43",
-      "startSec": 917,
+      "startSec": 918.662,
       "eyebrow": "Part 2",
       "headline": "ถ้าผู้สอบถูกขอให้หยุดพูด",
       "kind": "statement",
@@ -777,11 +777,11 @@
         "หยุดตามสัญญาณและฟังคำถามต่อไป"
       ],
       "lineOffsetsSec": [
-        2.06,
-        9.04
+        0.398,
+        7.378
       ],
       "endSec": 937,
-      "durationSec": 20
+      "durationSec": 18.338
     },
     {
       "id": "ep09-th-44",
@@ -797,12 +797,12 @@
         2.02,
         14
       ],
-      "endSec": 955,
-      "durationSec": 18
+      "endSec": 955.762,
+      "durationSec": 18.762
     },
     {
       "id": "ep09-th-45",
-      "startSec": 955,
+      "startSec": 955.762,
       "eyebrow": "ตัวอย่างสี่ช่อง",
       "headline": "ครึ่งแรก · เริ่มต้นและเจอปัญหา",
       "kind": "statement",
@@ -812,16 +812,16 @@
         "ช่อง 2 → ขมไป เปรี้ยวไป จดอุณหภูมิน้ำ"
       ],
       "lineOffsetsSec": [
-        2.06,
-        5,
-        16.02
+        1.298,
+        4.238,
+        15.258
       ],
-      "endSec": 974,
-      "durationSec": 19
+      "endSec": 975.539,
+      "durationSec": 19.777
     },
     {
       "id": "ep09-th-46",
-      "startSec": 974,
+      "startSec": 975.539,
       "eyebrow": "ตัวอย่างสี่ช่อง",
       "headline": "ครึ่งหลัง · วันนี้และวันหน้า",
       "kind": "statement",
@@ -830,11 +830,11 @@
         "ช่อง 4 → ลองคั่วเมล็ดเอง ซื้อชุดดริปเป็นของขวัญ"
       ],
       "lineOffsetsSec": [
-        2.02,
-        11.02
+        0.481,
+        9.481
       ],
       "endSec": 992,
-      "durationSec": 18
+      "durationSec": 16.461
     },
     {
       "id": "ep09-th-47",
@@ -869,12 +869,12 @@
         8,
         13.24
       ],
-      "endSec": 1024,
-      "durationSec": 16
+      "endSec": 1025.412,
+      "durationSec": 17.412
     },
     {
       "id": "ep09-th-49",
-      "startSec": 1024,
+      "startSec": 1025.412,
       "eyebrow": "ตัวอย่างสี่ช่อง",
       "headline": "อุปสรรคกลายเป็นจุดเปลี่ยน",
       "kind": "statement",
@@ -884,12 +884,12 @@
         "Everything finally clicked."
       ],
       "lineOffsetsSec": [
-        2,
-        10.14,
-        16.16
+        0.588,
+        8.728,
+        14.748
       ],
       "endSec": 1044,
-      "durationSec": 20
+      "durationSec": 18.588
     },
     {
       "id": "ep09-th-50",
@@ -906,19 +906,19 @@
         {
           "step": "2",
           "title": "ปีหน้า",
-          "detail": "อยากลองเข้าชั้นเรียนคั่วกาแฟ"
+          "detail": "เรียนคั่วกาแฟ"
         }
       ],
       "revealOffsetsSec": [
         2.04,
         13
       ],
-      "endSec": 1061,
-      "durationSec": 17
+      "endSec": 1062.3,
+      "durationSec": 18.3
     },
     {
       "id": "ep09-th-51",
-      "startSec": 1061,
+      "startSec": 1062.3,
       "eyebrow": "ตัวอย่างสี่ช่อง",
       "headline": "เชื่อมเรื่องอย่างไรให้ฟังเป็นบทสนทนา?",
       "kind": "statement",
@@ -927,11 +927,13 @@
         "จำเป็นต้องใช้ firstly หรือ in conclusion ไหม?"
       ],
       "lineOffsetsSec": [
-        2.12,
-        8.26
+        0.82,
+        6.96
       ],
       "endSec": 1076,
-      "durationSec": 15
+      "durationSec": 13.7,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep09-th-52",
@@ -985,12 +987,12 @@
         11.08,
         19.08
       ],
-      "endSec": 1133,
-      "durationSec": 23
+      "endSec": 1133.745,
+      "durationSec": 23.745
     },
     {
       "id": "ep09-th-55",
-      "startSec": 1133,
+      "startSec": 1133.745,
       "eyebrow": "ตัวอย่างสี่ช่อง",
       "headline": "พากลับเข้าสู่หัวข้อ",
       "kind": "statement",
@@ -999,11 +1001,11 @@
         "เล่าต่อจากรายละเอียดที่เรารู้จริง"
       ],
       "lineOffsetsSec": [
-        2.38,
-        12
+        1.635,
+        11.255
       ],
       "endSec": 1156,
-      "durationSec": 23
+      "durationSec": 22.255
     },
     {
       "id": "ep09-th-56",
@@ -1080,8 +1082,8 @@
         14.18,
         17
       ],
-      "endSec": 1240,
-      "durationSec": 21,
+      "endSec": 1240.162,
+      "durationSec": 21.162,
       "lineCuePatterns": [
         null,
         "think",
@@ -1090,7 +1092,7 @@
     },
     {
       "id": "ep09-th-60",
-      "startSec": 1240,
+      "startSec": 1240.162,
       "eyebrow": "ฝึกตอบสด",
       "headline": "ลองพูดก่อนฟังตัวอย่าง",
       "kind": "statement",
@@ -1099,15 +1101,15 @@
         "ลองตัดถ้อยคำที่ไม่ช่วยสื่อความหมาย"
       ],
       "lineOffsetsSec": [
-        2.08,
-        18.04
+        1.918,
+        17.878
       ],
-      "endSec": 1262,
-      "durationSec": 22
+      "endSec": 1262.603,
+      "durationSec": 22.441
     },
     {
       "id": "ep09-th-61",
-      "startSec": 1262,
+      "startSec": 1262.603,
       "eyebrow": "ฝึกตอบสด",
       "headline": "ถ้ากำลังคุยกับเพื่อนล่ะ?",
       "kind": "statement",
@@ -1116,15 +1118,15 @@
         "Drill A → เปลี่ยนบทท่องจำเป็นคำตอบของเรา"
       ],
       "lineOffsetsSec": [
-        2.12,
-        13.42
+        1.517,
+        12.817
       ],
-      "endSec": 1279,
-      "durationSec": 17
+      "endSec": 1280.333,
+      "durationSec": 17.73
     },
     {
       "id": "ep09-th-62",
-      "startSec": 1279,
+      "startSec": 1280.333,
       "eyebrow": "ฝึกตอบสด",
       "headline": "ดนตรีสำคัญกับคุณแค่ไหน?",
       "kind": "statement",
@@ -1134,12 +1136,12 @@
         "music plays an indispensable role in human existence."
       ],
       "lineOffsetsSec": [
-        2.04,
-        8,
-        12
+        0.707,
+        6.667,
+        10.667
       ],
       "endSec": 1298,
-      "durationSec": 19
+      "durationSec": 17.667
     },
     {
       "id": "ep09-th-63",
@@ -1227,19 +1229,19 @@
       "lines": [
         "ถ้าไม่ใช้คำว่า “คนเยอะ” จะเล่าอย่างไร?",
         "ทางเดินแคบจนไหล่ชนกัน",
-        "เสียงพ่อค้าแม่ค้าและไอศกรีมมะพร้าวเย็น ๆ"
+        "เสียงตลาด ไอศกรีมกะทิ"
       ],
       "lineOffsetsSec": [
         3,
         14.04,
         19.08
       ],
-      "endSec": 1397,
-      "durationSec": 21
+      "endSec": 1399.4,
+      "durationSec": 23.4
     },
     {
       "id": "ep09-th-68",
-      "startSec": 1397,
+      "startSec": 1399.4,
       "eyebrow": "ฝึกตอบสด",
       "headline": "รายละเอียดช่วยพาเราเข้าไปในเรื่อง",
       "kind": "diagram",
@@ -1256,11 +1258,13 @@
         }
       ],
       "revealOffsetsSec": [
-        2.06,
-        8.02
+        0.15,
+        5.62
       ],
       "endSec": 1413,
-      "durationSec": 16
+      "durationSec": 13.6,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep09-th-69",
@@ -1295,12 +1299,12 @@
         10.04,
         17.4
       ],
-      "endSec": 1448,
-      "durationSec": 19
+      "endSec": 1450.49,
+      "durationSec": 21.49
     },
     {
       "id": "ep09-th-71",
-      "startSec": 1448,
+      "startSec": 1450.49,
       "eyebrow": "ฝึกตอบสด",
       "headline": "ใคร เมื่อไร และช่วยอะไร?",
       "kind": "statement",
@@ -1310,12 +1314,12 @@
         "มีเพื่อนเล่นด้วยจึงเล่นได้สม่ำเสมอ"
       ],
       "lineOffsetsSec": [
-        2,
-        6.18,
-        11.04
+        0.15,
+        3.69,
+        8.55
       ],
       "endSec": 1472,
-      "durationSec": 24,
+      "durationSec": 21.51,
       "lineCuePatterns": [
         null,
         "stress",

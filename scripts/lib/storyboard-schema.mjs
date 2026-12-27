@@ -48,6 +48,8 @@ export function collectSlideRevealOffsets(slide) {
     }
   };
 
+  addOne(slide.guide?.cueSec);
+  addOne(slide.guide?.untilSec);
   addArr(slide.revealOffsetsSec);
   addArr(slide.lineOffsetsSec);
   addArr(slide.tileOffsetsSec);

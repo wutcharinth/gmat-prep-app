@@ -5,7 +5,7 @@
   "lang": "th",
   "title": "Writing & Speaking · Language",
   "targetBadge": "IELTS",
-  "headerLabel": "EP 08 · Writing & Speaking · Language (TH)",
+  "headerLabel": "IELTS · EP 08 · Writing & Speaking · Language (TH)",
   "audioPolicy": "original_notebooklm_only_zero_music_zero_synthetic_tts",
   "clipStartSec": 0,
   "clipEndSec": 1604.68,
@@ -316,12 +316,12 @@
         2.06,
         10
       ],
-      "endSec": 400,
-      "durationSec": 15
+      "endSec": 400.462,
+      "durationSec": 15.462
     },
     {
       "id": "ep08-th-18",
-      "startSec": 400,
+      "startSec": 400.462,
       "eyebrow": "Collocations",
       "headline": "จำกริยาและคำนามเป็นคู่",
       "kind": "diagram",
@@ -338,11 +338,11 @@
         }
       ],
       "revealOffsetsSec": [
-        5.34,
-        16.06
+        4.878,
+        15.598
       ],
       "endSec": 425,
-      "durationSec": 25
+      "durationSec": 24.538
     },
     {
       "id": "ep08-th-19",
@@ -974,12 +974,12 @@
         3.02,
         20.04
       ],
-      "endSec": 1240,
-      "durationSec": 23
+      "endSec": 1241.203,
+      "durationSec": 24.203
     },
     {
       "id": "ep08-th-54",
-      "startSec": 1240,
+      "startSec": 1241.203,
       "eyebrow": "Drill A · ตรวจสามจุด",
       "headline": "ตรวจประโยคตัวอย่างนี้",
       "kind": "statement",
@@ -989,12 +989,12 @@
         "but many commuter prefer driving private car."
       ],
       "lineOffsetsSec": [
-        2.24,
-        9.16,
-        12.3
+        1.037,
+        7.957,
+        11.097
       ],
       "endSec": 1258,
-      "durationSec": 18
+      "durationSec": 16.797
     },
     {
       "id": "ep08-th-55",
@@ -1005,15 +1005,15 @@
       "lines": [
         "ตัด but เพราะเริ่มด้วย although แล้ว",
         "many ต้องตามด้วย commuters",
-        "private car เป็นนามนับได้เอกพจน์"
+        "private car · เอกพจน์"
       ],
       "lineOffsetsSec": [
         6.71,
         16.75,
         23.12
       ],
-      "endSec": 1283,
-      "durationSec": 25,
+      "endSec": 1284.25,
+      "durationSec": 26.25,
       "lineCuePatterns": [
         "ตัด",
         "commuters",
@@ -1022,7 +1022,7 @@
     },
     {
       "id": "ep08-th-56",
-      "startSec": 1283,
+      "startSec": 1284.25,
       "eyebrow": "Drill A · ตรวจสามจุด",
       "headline": "อ่านประโยคหลังแก้",
       "kind": "statement",
@@ -1032,12 +1032,12 @@
         "many commuters prefer driving private cars."
       ],
       "lineOffsetsSec": [
-        5.16,
-        9.28,
-        12.44
+        3.91,
+        8.03,
+        11.19
       ],
       "endSec": 1300,
-      "durationSec": 17
+      "durationSec": 15.75
     },
     {
       "id": "ep08-th-57",
@@ -1050,7 +1050,7 @@
         "and save health of people."
       ],
       "lineOffsetsSec": [
-        4.16,
+        8,
         15
       ],
       "endSec": 1322,
@@ -1070,8 +1070,8 @@
         3.16,
         20.54
       ],
-      "endSec": 1345,
-      "durationSec": 23,
+      "endSec": 1345.203,
+      "durationSec": 23.203,
       "lineCuePatterns": [
         null,
         "Pollution"
@@ -1079,7 +1079,7 @@
     },
     {
       "id": "ep08-th-59",
-      "startSec": 1345,
+      "startSec": 1345.203,
       "eyebrow": "Drill B · เลือกวลี",
       "headline": "เลือกกริยาให้เข้ากับ public health",
       "kind": "statement",
@@ -1089,12 +1089,12 @@
         "and safeguard public health."
       ],
       "lineOffsetsSec": [
-        5.33,
-        12.08,
-        16.3
+        5.127,
+        11.877,
+        16.097
       ],
       "endSec": 1369,
-      "durationSec": 24,
+      "durationSec": 23.797,
       "lineCuePatterns": [
         "Safeguard",
         null,
@@ -1134,12 +1134,12 @@
         13.38,
         23.1
       ],
-      "endSec": 1419,
-      "durationSec": 25
+      "endSec": 1419.745,
+      "durationSec": 25.745
     },
     {
       "id": "ep08-th-62",
-      "startSec": 1419,
+      "startSec": 1419.745,
       "eyebrow": "Drill C · เครื่องหมายวรรคตอน",
       "headline": "แก้ตรงจุดก่อนเพิ่มศัพท์",
       "kind": "statement",
@@ -1149,17 +1149,17 @@
         "กันเวลาตรวจท้ายบทความ 5 นาที"
       ],
       "lineOffsetsSec": [
-        2.02,
-        9.04,
-        19.18
+        1.275,
+        8.295,
+        18.435
       ],
       "endSec": 1445,
-      "durationSec": 26
+      "durationSec": 25.255
     },
     {
       "id": "ep08-th-63",
       "startSec": 1445,
-      "eyebrow": "Drill C · เครื่องหมายวรรคตอน",
+      "eyebrow": "เช็กงานเขียนสี่รอบ",
       "headline": "ก่อนส่ง · ตรวจภาษาเป็นรอบ",
       "kind": "statement",
       "lines": [
@@ -1178,7 +1178,7 @@
     {
       "id": "ep08-th-64",
       "startSec": 1465,
-      "eyebrow": "Drill C · เครื่องหมายวรรคตอน",
+      "eyebrow": "เช็กงานเขียนสี่รอบ",
       "headline": "รอบแรก · ตรวจคำนาม",
       "kind": "statement",
       "lines": [
@@ -1197,7 +1197,7 @@
     {
       "id": "ep08-th-65",
       "startSec": 1483,
-      "eyebrow": "Drill C · เครื่องหมายวรรคตอน",
+      "eyebrow": "เช็กงานเขียนสี่รอบ",
       "headline": "รอบสอง · จับคู่ประธานกับกริยา",
       "kind": "statement",
       "lines": [
@@ -1216,7 +1216,7 @@
     {
       "id": "ep08-th-66",
       "startSec": 1499,
-      "eyebrow": "Drill C · เครื่องหมายวรรคตอน",
+      "eyebrow": "เช็กงานเขียนสี่รอบ",
       "headline": "รอบสาม · ตรวจจุดเชื่อม",
       "kind": "statement",
       "lines": [
@@ -1235,7 +1235,7 @@
     {
       "id": "ep08-th-67",
       "startSec": 1515,
-      "eyebrow": "Drill C · เครื่องหมายวรรคตอน",
+      "eyebrow": "เช็กงานเขียนสี่รอบ",
       "headline": "รอบสี่ · ตามหาคำซ้ำ",
       "kind": "statement",
       "lines": [
@@ -1254,7 +1254,7 @@
     {
       "id": "ep08-th-68",
       "startSec": 1540,
-      "eyebrow": "Drill C · เครื่องหมายวรรคตอน",
+      "eyebrow": "สรุปบทเรียน · เขียนให้ชัดเจน",
       "headline": "ย้อนกลับไปที่ชายหาด",
       "kind": "statement",
       "lines": [
@@ -1273,7 +1273,7 @@
     {
       "id": "ep08-th-69",
       "startSec": 1561,
-      "eyebrow": "Drill C · เครื่องหมายวรรคตอน",
+      "eyebrow": "สรุปบทเรียน · เขียนให้ชัดเจน",
       "headline": "เขียนให้ผู้อ่านเข้าใจ",
       "kind": "statement",
       "lines": [
@@ -1292,7 +1292,7 @@
     {
       "id": "ep08-th-70",
       "startSec": 1584,
-      "eyebrow": "Drill C · เครื่องหมายวรรคตอน",
+      "eyebrow": "สรุปบทเรียน · เขียนให้ชัดเจน",
       "headline": "ฝากไว้ก่อนลงมือเขียนครั้งต่อไป",
       "kind": "statement",
       "lines": [
