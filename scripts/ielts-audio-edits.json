@@ -1,0 +1,141 @@
+{
+  "ielts-speaking-p3-pronunciation-en": {
+    "originalSha256": "d0662ac1b779b25ab160b7a1d90ccb6d6a9dcf8ef2355d2c8525f4f84e4675f3",
+    "removeSeconds": [
+      [
+        2657.3333333333335,
+        2665.0
+      ]
+    ]
+  },
+  "ielts-speaking-p1-p2-en": {
+    "originalSha256": "58d76d3cc72e95f0bae8f18baaac3c4b5deb816158ba23646ce77793cab11df2",
+    "removeSeconds": [
+      [
+        2117.5,
+        2146.3333333333335
+      ]
+    ]
+  },
+  "ielts-writing-lexis-grammar-en": {
+    "originalSha256": "019f2bf17778a8abc32381b1226d15ffdc8bfa6c51fc19d4279dbbf2ba57ae7b",
+    "removeSeconds": [
+      [
+        1750.0,
+        1754.2083333333333
+      ],
+      [
+        2317.4166666666665,
+        2323.9166666666665
+      ]
+    ]
+  },
+  "ielts-writing-t1-gt-en": {
+    "originalSha256": "63c78288f85928a17a5e09c56d243d3fa94d156d88231bb3180c0850989b3092",
+    "removeSeconds": [
+      [
+        562.9583333333334,
+        573.8333333333334
+      ],
+      [
+        955.9583333333334,
+        966.875
+      ],
+      [
+        977.0416666666666,
+        992.3333333333334
+      ],
+      [
+        1775.2916666666667,
+        1783.0833333333333
+      ]
+    ]
+  },
+  "ielts-writing-t2-blueprint-en": {
+    "originalSha256": "51a2e8efadb1855cd261cef90ac91b5b2ef5be725466e36191da58c0d4e817d2",
+    "removeSeconds": [
+      [
+        863.7083333333334,
+        869.125
+      ],
+      [
+        1147.0833333333333,
+        1162.5
+      ],
+      [
+        1978.375,
+        1987.2083333333333
+      ]
+    ]
+  },
+  "ielts-writing-t1-academic-en": {
+    "originalSha256": "71cc29e2afc3d92e747bc8ca65d556fdd3ee3d3c2924675a7849d733738c221a",
+    "removeSeconds": [
+      [
+        674.875,
+        692.0416666666666
+      ],
+      [
+        739.1666666666666,
+        766.875
+      ],
+      [
+        783.25,
+        786.0833333333334
+      ],
+      [
+        972.7916666666666,
+        979.7083333333334
+      ]
+    ]
+  },
+  "ielts-master-overview-en": {
+    "originalSha256": "b2eb35fb6c310e7c73bc64b952f63a0522d18a80c47c13b8b80e1ffde64c5dce",
+    "removeSeconds": [
+      [
+        832.0,
+        863.125
+      ],
+      [
+        1742.7916666666667,
+        1789.375
+      ],
+      [
+        2561.125,
+        2575.1666666666665
+      ]
+    ]
+  },
+  "ielts-master-overview": {
+    "originalSha256": "9ac14d0a786e317d12aab954fc61df5fffa0fe4e1204e6ce6970bfda21265044",
+    "removeSeconds": [
+      [
+        927.0,
+        943.4166666666666
+      ]
+    ]
+  },
+  "ielts-reading-tfng-ynng-en": {
+    "originalSha256": "41ade3acd8929a0766267b075a72ec9b27cfa2ef371fbb53fdd93cb467739b68",
+    "removeSeconds": [
+      [
+        1062.2916666666667,
+        1070.5
+      ],
+      [
+        1279.75,
+        1284.0
+      ],
+      [
+        2023.1666666666667,
+        2062.3333333333335
+      ]
+    ],
+    "insertFromSource": {
+      "0": [
+        982.875,
+        984.5416666666666
+      ]
+    }
+  }
+}

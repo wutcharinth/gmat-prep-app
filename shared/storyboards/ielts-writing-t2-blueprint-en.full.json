@@ -5,10 +5,10 @@
   "lang": "en",
   "title": "IELTS Writing Task 2: The 5-30-5 Blueprint, 5 Essay Types & PEEL Depth Engine",
   "targetBadge": "Band 8.0+",
-  "headerLabel": "EP 07 · WRITING TASK 2",
+  "headerLabel": "IELTS · EP 07 · WRITING TASK 2",
   "audioPolicy": "original_notebooklm_only_zero_music_zero_synthetic_tts",
   "clipStartSec": 0,
-  "clipEndSec": 2699.877,
+  "clipEndSec": 2670.2103,
   "slides": [
     {
       "id": "ep07-en-s01-band65-invisible-wall",
@@ -38,7 +38,7 @@
       "revealOffsetsSec": [
         8,
         17,
-        27.9
+        23.0
       ],
       "endSec": 29,
       "durationSec": 29
@@ -57,7 +57,7 @@
       "lineOffsetsSec": [
         5,
         14,
-        28.4
+        24.0
       ],
       "endSec": 58,
       "durationSec": 29
@@ -77,21 +77,23 @@
           "right": "Misunderstanding what examiners measure"
         },
         {
-          "label": "Stakes",
-          "left": "Playing blind without knowing the board",
-          "right": "Task 2 carries DOUBLE Task 1 weight"
+          "label": "Goal",
+          "left": "Guesswork",
+          "right": "Know the task"
         }
       ],
       "revealOffsetsSec": [
         4,
         26.3
       ],
-      "endSec": 86,
-      "durationSec": 28
+      "endSec": 89.6,
+      "durationSec": 31.6,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep07-en-s04-task2-math-stakes",
-      "startSec": 86,
+      "startSec": 89.6,
       "kind": "math_board",
       "eyebrow": "WRITING SCORE ARITHMETIC",
       "headline": "66.7% of Your Writing Score Rides on One 40-Minute Essay",
@@ -121,17 +123,17 @@
       },
       "resultTone": "sage",
       "resultCuePattern": "pulling back",
-      "endSec": 113,
-      "durationSec": 27,
+      "endSec": 115.409,
+      "durationSec": 25.809,
       "itemOffsetsSec": [
-        0.91,
-        11.07
+        0.15,
+        7.47
       ],
-      "resultOffsetSec": 22.57
+      "resultOffsetSec": 18.97
     },
     {
       "id": "ep07-en-s05-persuasive-psychology",
-      "startSec": 113,
+      "startSec": 115.409,
       "kind": "diagram",
       "eyebrow": "BEYOND A LANGUAGE TEST",
       "headline": "The Psychology of Clear Persuasive Communication",
@@ -158,11 +160,11 @@
         "band 8.0"
       ],
       "endSec": 141,
-      "durationSec": 28,
+      "durationSec": 25.591,
       "revealOffsetsSec": [
-        6.75,
-        12.33,
-        21.83
+        4.341,
+        9.921,
+        19.421
       ]
     },
     {
@@ -179,7 +181,7 @@
       "lineOffsetsSec": [
         4,
         12,
-        28
+        23.0
       ],
       "endSec": 170,
       "durationSec": 29
@@ -199,25 +201,27 @@
           "right": "Big words ≠ clear persuasive intelligence"
         },
         {
-          "label": "Example",
-          "left": "Swap \"a lot of\" → \"a plethora of\"",
-          "right": "Treating exotic vocab as driver is a trap"
+          "label": "Words",
+          "left": "A lot of",
+          "right": "A plethora of"
         }
       ],
       "revealCuePatterns": [
         "90 of them",
         "thesaurus"
       ],
-      "endSec": 197,
-      "durationSec": 27,
+      "endSec": 200.6,
+      "durationSec": 30.6,
       "revealOffsetsSec": [
         3.47,
         23.49
-      ]
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep07-en-s08-actual-dividing-line",
-      "startSec": 197,
+      "startSec": 200.6,
       "kind": "worked_example",
       "eyebrow": "6.5 → 8.0 DIVIDING LINE",
       "headline": "Swapping \"A Lot Of\" → \"Plethora\" Will NEVER Jump a Full Band",
@@ -234,13 +238,13 @@
       "answerReveal": "Depth & Clarity Beat Flashy Thesaurus Swaps",
       "answerCuePattern": "Paragraph Development",
       "endSec": 225,
-      "durationSec": 28,
-      "highlightOffsetSec": 3.37,
+      "durationSec": 24.4,
+      "highlightOffsetSec": 0.15,
       "stepOffsetsSec": [
-        13.47,
-        20.69
+        9.87,
+        17.09
       ],
-      "answerOffsetSec": 22.73
+      "answerOffsetSec": 19.13
     },
     {
       "id": "ep07-en-s09-clarity-beats-sat-words",
@@ -258,24 +262,30 @@
         },
         {
           "label": "Reader",
-          "left": "Sounds unnatural & clouds core logic",
-          "right": "Effortless clarity wins every time"
+          "left": "Confusion",
+          "right": "Clarity"
         }
       ],
       "revealCuePatterns": [
         "compromises",
-        "standard"
+        "unnatural"
       ],
-      "endSec": 253,
-      "durationSec": 28,
+      "endSec": 253.7,
+      "durationSec": 28.7,
       "revealOffsetsSec": [
         12.13,
         24.87
-      ]
+      ],
+      "guide": {
+        "subject": "An unfamiliar word",
+        "question": "Does it express the exact meaning you need?",
+        "cueSec": 3.8,
+        "untilSec": 12.13
+      }
     },
     {
       "id": "ep07-en-s10-task-response-consistency",
-      "startSec": 253,
+      "startSec": 253.7,
       "kind": "roadmap",
       "eyebrow": "TASK RESPONSE CORE DEMANDS",
       "headline": "Answer Every Part + Hold One Unwavering Position End to End",
@@ -297,16 +307,18 @@
         }
       ],
       "revealOffsetsSec": [
-        5,
-        14,
-        27
+        4.3,
+        13.3,
+        26.3
       ],
-      "endSec": 282,
-      "durationSec": 29
+      "endSec": 286.453,
+      "durationSec": 32.753,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep07-en-s11-more-is-better-trap",
-      "startSec": 282,
+      "startSec": 286.453,
       "kind": "statement",
       "eyebrow": "THE \"MORE IS BETTER\" INSTINCT",
       "headline": "Five Shallow Reasons Overwhelm — Two Deep Ideas Persuade",
@@ -320,17 +332,17 @@
         "public transport",
         "more is better"
       ],
-      "endSec": 309,
-      "durationSec": 27,
+      "endSec": 311.631,
+      "durationSec": 25.178,
       "lineOffsetsSec": [
-        4.17,
-        13.25,
-        25.09
+        0.15,
+        8.797,
+        20.637
       ]
     },
     {
       "id": "ep07-en-s12-how-persuasion-works",
-      "startSec": 309,
+      "startSec": 311.631,
       "kind": "comparison",
       "eyebrow": "REAL-WORLD PERSUASION MECHANICS",
       "headline": "5 Rapid-Fire Points Trigger Skepticism · 1 Deep Mechanism Convinces",
@@ -353,18 +365,24 @@
         "central idea"
       ],
       "endSec": 336,
-      "durationSec": 27,
+      "durationSec": 24.369,
       "revealOffsetsSec": [
-        10.55,
-        18.71
-      ]
+        7.919,
+        16.079
+      ],
+      "guide": {
+        "subject": "Five ideas or one developed idea?",
+        "question": "Which argument can a reader follow?",
+        "cueSec": 2.419,
+        "untilSec": 7.919
+      }
     },
     {
       "id": "ep07-en-s13-thai-candidate-loop",
       "startSec": 336,
       "kind": "diagram",
       "eyebrow": "LINGUISTIC DATA · CLASSIC LOOP",
-      "headline": "Rushing at Min 0 + 4 Shallow Ideas + Rigid Mold = Band 6.0 Ceiling",
+      "headline": "Rushing can leave four ideas underdeveloped",
       "nodes": [
         {
           "step": "1",
@@ -387,8 +405,8 @@
         "three or four",
         "wet concrete"
       ],
-      "endSec": 364,
-      "durationSec": 28,
+      "endSec": 365.277,
+      "durationSec": 29.277,
       "revealOffsetsSec": [
         8.73,
         11.81,
@@ -397,7 +415,7 @@
     },
     {
       "id": "ep07-en-s14-band8-clean-architecture",
-      "startSec": 364,
+      "startSec": 365.277,
       "kind": "math_board",
       "eyebrow": "THE CORE MENTAL SHIFT",
       "headline": "Ask \"How Deeply Can I Explain This One Idea?\" — 4 Clean Paragraphs",
@@ -427,17 +445,25 @@
       },
       "resultTone": "sage",
       "resultCuePattern": "time management",
-      "endSec": 392,
-      "durationSec": 28,
+      "endSec": 395.6,
+      "durationSec": 30.323,
       "itemOffsetsSec": [
-        17.09,
-        18.91
+        15.813,
+        17.633
       ],
-      "resultOffsetSec": 25.47
+      "resultOffsetSec": 24.193,
+      "guide": {
+        "subject": "Choose one claim",
+        "question": "What explains it? What example supports it?",
+        "cueSec": 10.313,
+        "untilSec": 15.813
+      },
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep07-en-s15-five-thirty-five-intro",
-      "startSec": 392,
+      "startSec": 395.6,
       "kind": "roadmap",
       "eyebrow": "OPERATIONAL 40-MIN BLUEPRINT",
       "headline": "The Strict 5–30–5 Clock: Never Skip the First 5 Minutes",
@@ -464,11 +490,11 @@
         "never skip"
       ],
       "endSec": 420,
-      "durationSec": 28,
+      "durationSec": 24.4,
       "revealOffsetsSec": [
-        7.49,
-        16.09,
-        22.33
+        3.89,
+        12.49,
+        18.73
       ]
     },
     {
@@ -487,17 +513,19 @@
         "typing furiously",
         "band 6.0"
       ],
-      "endSec": 448,
-      "durationSec": 28,
+      "endSec": 450.943,
+      "durationSec": 30.943,
       "lineOffsetsSec": [
         2.47,
         8.89,
         24.89
-      ]
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep07-en-s17-mid-essay-drift",
-      "startSec": 448,
+      "startSec": 450.943,
       "kind": "diagram",
       "eyebrow": "ANATOMY OF SKIPPING PLANNING",
       "headline": "Write at Min 0 → Contradict Your Thesis & Drift Off-Topic at Min 20",
@@ -514,21 +542,21 @@
         },
         {
           "step": "3",
-          "title": "Mid-Essay Drift",
-          "detail": "Strays off-topic → tanks Task Response"
+          "title": "Drift",
+          "detail": "Refocus"
         }
       ],
       "revealOffsetsSec": [
-        4,
-        16,
-        27
+        1.057,
+        13.057,
+        24.057
       ],
-      "endSec": 477,
-      "durationSec": 29
+      "endSec": 479.32,
+      "durationSec": 28.377
     },
     {
       "id": "ep07-en-s18-measure-twice-cut-once",
-      "startSec": 477,
+      "startSec": 479.32,
       "kind": "comparison",
       "eyebrow": "THE TRUE TIME MATH",
       "headline": "Rushing to Save 5 Min Upfront Wastes 10–15 Min of Agony Midway",
@@ -541,21 +569,27 @@
           "right": "Prevents catastrophic structural failure"
         },
         {
-          "label": "Output",
-          "left": "Fragmented, illogical argument chain",
-          "right": "Coherent blueprint executed calmly"
+          "label": "Logic",
+          "left": "Fragments",
+          "right": "Linked ideas"
         }
       ],
       "revealOffsetsSec": [
-        10,
-        26
+        7.68,
+        23.68
       ],
-      "endSec": 505,
-      "durationSec": 28
+      "endSec": 506.5,
+      "durationSec": 27.18,
+      "guide": {
+        "subject": "Plan first",
+        "question": "What might need rewriting?",
+        "cueSec": 1.8,
+        "untilSec": 7.68
+      }
     },
     {
       "id": "ep07-en-s19-three-planning-decisions",
-      "startSec": 505,
+      "startSec": 506.5,
       "kind": "roadmap",
       "eyebrow": "MINUTES 0–5 · THREE DECISIONS",
       "headline": "Make the 3 Most Important Decisions Before Writing Sentence One",
@@ -572,8 +606,8 @@
         },
         {
           "phase": "D3",
-          "title": "Body 1 & 2 Map",
-          "detail": "Sketch core argument for each paragraph"
+          "title": "Plan",
+          "detail": "Two arguments"
         }
       ],
       "revealCuePatterns": [
@@ -581,17 +615,23 @@
         "thesis",
         "body two"
       ],
-      "endSec": 533,
-      "durationSec": 28,
+      "endSec": 534.82,
+      "durationSec": 28.32,
       "revealOffsetsSec": [
-        18.99,
-        22.71,
-        25.95
-      ]
+        17.49,
+        21.21,
+        24.45
+      ],
+      "guide": {
+        "subject": "Read the question again",
+        "question": "What must your essay decide?",
+        "cueSec": 7.43,
+        "untilSec": 17.49
+      }
     },
     {
       "id": "ep07-en-s20-skeleton-to-30m-execution",
-      "startSec": 533,
+      "startSec": 534.82,
       "kind": "diagram",
       "eyebrow": "NO FULL SENTENCES IN OUTLINE",
       "headline": "1 Core Argument + 1 Concrete Example Per ¶ → 30 Min Pure Execution",
@@ -608,21 +648,23 @@
         },
         {
           "step": "3",
-          "title": "Min 5–35 Flow",
-          "detail": "30 min pure execution following your map"
+          "title": "5–35 min",
+          "detail": "Draft"
         }
       ],
       "revealOffsetsSec": [
-        4,
-        15,
-        27.3
+        2.18,
+        13.18,
+        25.48
       ],
-      "endSec": 562,
-      "durationSec": 29
+      "endSec": 565.8,
+      "durationSec": 30.98,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep07-en-s21-dont-aim-for-450",
-      "startSec": 562,
+      "startSec": 565.8,
       "kind": "comparison",
       "eyebrow": "EXAMINER STERN WARNING",
       "headline": "Aim Strictly for 270–310 Words — NEVER Chase 450 Words",
@@ -645,10 +687,10 @@
         "450 words"
       ],
       "endSec": 589,
-      "durationSec": 27,
+      "durationSec": 23.2,
       "revealOffsetsSec": [
-        5.05,
-        13.01
+        1.25,
+        9.21
       ]
     },
     {
@@ -703,17 +745,19 @@
         "35 minutes",
         "proofreading phase"
       ],
-      "endSec": 644,
-      "durationSec": 28,
+      "endSec": 647.269,
+      "durationSec": 31.269,
       "lineOffsetsSec": [
         7.19,
         18.21,
         26.35
-      ]
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep07-en-s24-protect-proofread-to-types",
-      "startSec": 644,
+      "startSec": 647.269,
       "kind": "statement",
       "eyebrow": "HIGH-ROI FINAL 5 MIN → PROMPT TYPES",
       "headline": "Final 5 Min Salvages 6.5 → 7.0+ · Next: Match Your Prompt Shape",
@@ -727,17 +771,17 @@
         "at all costs",
         "trap hiding"
       ],
-      "endSec": 672,
-      "durationSec": 28,
+      "endSec": 675.565,
+      "durationSec": 28.296,
       "lineOffsetsSec": [
-        8.69,
-        15.19,
-        25.89
+        5.421,
+        11.921,
+        22.621
       ]
     },
     {
       "id": "ep07-en-s25-shopping-mall-template-trap",
-      "startSec": 672,
+      "startSec": 675.565,
       "kind": "comparison",
       "eyebrow": "FATAL TRAP · ONE-SIZE-FITS-ALL TEMPLATES",
       "headline": "Forcing Any Prompt Into 1 Memorized Mold = Shopping Mall Blueprint for a House",
@@ -750,36 +794,36 @@
           "right": "Matches macro blueprint to exact prompt"
         },
         {
-          "label": "Analogy",
-          "left": "Shopping mall plans for a family home",
-          "right": "Examiners spot forced templates in Line 1"
+          "label": "Plan",
+          "left": "Mall",
+          "right": "Home"
         }
       ],
       "revealOffsetsSec": [
-        8,
-        27.3
+        4.435,
+        23.735
       ],
-      "endSec": 701,
-      "durationSec": 29
+      "endSec": 703.8,
+      "durationSec": 28.235
     },
     {
       "id": "ep07-en-s26-five-official-types-intro",
-      "startSec": 701,
+      "startSec": 703.8,
       "kind": "statement",
       "eyebrow": "THE BEDROCK OF BAND 8.0",
       "headline": "Five Official Essay Types Demand Five Distinct Logical Approaches",
       "lines": [
         "Examiners spot forced templates from the very first sentence",
         "Mismatched macro structure causes Task Response to plummet",
-        "Walk through all 5 official types to lock in the Band 8.0 model"
+        "Five essay formats"
       ],
       "lineOffsetsSec": [
-        5,
-        14,
-        27.9
+        2.2,
+        11.2,
+        21.2
       ],
       "endSec": 730,
-      "durationSec": 29
+      "durationSec": 26.2
     },
     {
       "id": "ep07-en-s27-type1-opinion-intro",
@@ -801,13 +845,13 @@
         {
           "step": "3",
           "title": "Never Fence-Sit",
-          "detail": "Wishy-washy neutrality caps Task Response"
+          "detail": "Make your position clear throughout"
         }
       ],
       "revealOffsetsSec": [
         1,
         14,
-        27.3
+        22.0
       ],
       "endSec": 758,
       "durationSec": 28
@@ -830,8 +874,8 @@
       ],
       "answerReveal": "Examiners Grade Logic & Clarity — Never Personal Agreement",
       "answerCuePattern": "playing it safe",
-      "endSec": 784,
-      "durationSec": 26,
+      "endSec": 786.712,
+      "durationSec": 28.712,
       "highlightOffsetSec": 14.75,
       "stepOffsetsSec": [
         19.09,
@@ -841,7 +885,7 @@
     },
     {
       "id": "ep07-en-s29-qualified-position-model",
-      "startSec": 784,
+      "startSec": 786.712,
       "kind": "worked_example",
       "eyebrow": "TYPE 1 · CLEARLY QUALIFIED THESIS",
       "headline": "Concede a Minor Point — Yet Plant Your Flag Firmly on One Side",
@@ -855,19 +899,21 @@
         "Concedes a realistic counterpoint without turning neutral.",
         "Plants a firm, unmistakable flag on one side of the debate."
       ],
-      "answerReveal": "Nuanced Concession + Firm Verdict = Band 8.0 Authority",
-      "answerOffsetSec": 28.1,
-      "endSec": 813,
-      "durationSec": 29,
-      "highlightOffsetSec": 11.35,
+      "answerReveal": "Keep your stance.",
+      "answerOffsetSec": 23.288,
+      "endSec": 814.8,
+      "durationSec": 28.088,
+      "highlightOffsetSec": 8.638,
       "stepOffsetsSec": [
-        24.25,
-        27.05
-      ]
+        16.288,
+        20.288
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep07-en-s30-type1-four-para-map",
-      "startSec": 813,
+      "startSec": 814.8,
       "kind": "roadmap",
       "eyebrow": "TYPE 1 · LINEAR 4-PARAGRAPH MAP",
       "headline": "Intro Thesis → Reason 1 → Reason 2 (or Concession/Rebuttal) → Close",
@@ -899,42 +945,35 @@
         "rebuttal",
         "conclusion"
       ],
-      "endSec": 842,
-      "durationSec": 29,
+      "endSec": 842.703,
+      "durationSec": 27.903,
       "revealOffsetsSec": [
-        6.11,
-        13.73,
-        23.65,
-        25.53
+        4.31,
+        11.93,
+        21.85,
+        23.73
       ]
     },
     {
       "id": "ep07-en-s31-type2-discuss-both-intro",
-      "startSec": 842,
+      "startSec": 842.703,
+      "endSec": 866.5263,
       "kind": "statement",
-      "eyebrow": "TYPE 2 · DISCUSS BOTH VIEWS + OPINION",
-      "headline": "Two Separate Commands: Explore Both Sides Fairly AND Give Your View",
+      "headline": "Discuss both views",
+      "eyebrow": "IELTS · Practice",
       "lines": [
-        "Sounds like an invitation to fence-sit — massive trap for unwary writers",
-        "Commands TWO actions: (1) Discuss both views (2) Give your opinion",
-        "Discussing ONLY your own view fails Task Response immediately"
+        "Explain each position fairly.",
+        "Give your opinion too."
       ],
-      "lineCuePatterns": [
-        "Type 2",
-        "two separate actions",
-        "fail the task response"
-      ],
-      "endSec": 870,
-      "durationSec": 28,
       "lineOffsetsSec": [
-        1.83,
-        16.49,
-        25.37
-      ]
+        1,
+        17
+      ],
+      "durationSec": 23.8233
     },
     {
       "id": "ep07-en-s32-steelman-and-own-voice",
-      "startSec": 870,
+      "startSec": 866.5263,
       "kind": "comparison",
       "eyebrow": "TYPE 2 · STEELMANNING THE OPPOSITE VIEW",
       "headline": "Explain the Opposing View Fairly — Keep Your Own Opinion Clear Throughout",
@@ -956,16 +995,16 @@
         "opposing view",
         "throughout the entire"
       ],
-      "endSec": 896,
-      "durationSec": 26,
+      "endSec": 890.5833,
+      "durationSec": 24.057,
       "revealOffsetsSec": [
-        7.33,
-        18.25
+        5.387,
+        16.307
       ]
     },
     {
       "id": "ep07-en-s33-type2-paragraph-map",
-      "startSec": 896,
+      "startSec": 890.5833,
       "kind": "roadmap",
       "eyebrow": "TYPE 2 · DISTANCING VS. ENDORSEMENT",
       "headline": "Body 1 Reports the Other Side · Body 2 Argues Your Superior View",
@@ -991,8 +1030,8 @@
         "own voice",
         "re-inferms"
       ],
-      "endSec": 924,
-      "durationSec": 28,
+      "endSec": 919.8703,
+      "durationSec": 29.287,
       "revealOffsetsSec": [
         8.05,
         21.23,
@@ -1001,7 +1040,7 @@
     },
     {
       "id": "ep07-en-s34-debate-host-to-type3",
-      "startSec": 924,
+      "startSec": 919.8703,
       "kind": "diagram",
       "eyebrow": "DEBATE HOST ANALOGY → TYPE 3",
       "headline": "Type 2 = Fair Debate Host · Type 3 Hides One Lethal Word: \"OUTWEIGH\"",
@@ -1018,21 +1057,23 @@
         },
         {
           "step": "3",
-          "title": "Type 3 Trap",
-          "detail": "Advantages & Disadvantages: watch \"OUTWEIGH\""
+          "title": "Check",
+          "detail": "Outweigh?"
         }
       ],
       "revealOffsetsSec": [
-        2,
-        14,
-        28.6
+        0.713,
+        12.713,
+        24.713
       ],
-      "endSec": 954,
-      "durationSec": 30
+      "endSec": 949.3833,
+      "durationSec": 29.513,
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep07-en-s35-type3-outweigh-scales",
-      "startSec": 954,
+      "startSec": 949.3833,
       "kind": "comparison",
       "eyebrow": "TYPE 3 · JOURNALIST VS. JUDGE",
       "headline": "\"What Are Pros & Cons?\" = Balanced · \"Do Pros OUTWEIGH?\" = Declare Winner",
@@ -1054,16 +1095,16 @@
         "journalistic",
         "declare a winner"
       ],
-      "endSec": 982,
-      "durationSec": 28,
+      "endSec": 978.6143,
+      "durationSec": 29.231,
       "revealOffsetsSec": [
-        8.59,
-        23.53
+        7.79,
+        22.73
       ]
     },
     {
       "id": "ep07-en-s36-type3-bang-the-gavel",
-      "startSec": 982,
+      "startSec": 978.6143,
       "kind": "roadmap",
       "eyebrow": "TYPE 3 · OUTWEIGH BLUEPRINT",
       "headline": "Bang the Gavel: State Verdict in Intro → Weaker ¶1 → Stronger ¶2",
@@ -1080,21 +1121,23 @@
         },
         {
           "phase": "¶2–3",
-          "title": "Weak → Strong",
-          "detail": "Body 1 weaker side · Body 2 why winner dominates"
+          "title": "Compare",
+          "detail": "Weaker side first"
         }
       ],
       "revealOffsetsSec": [
-        6,
-        16,
-        27.4
+        3.969,
+        13.969,
+        25.369
       ],
-      "endSec": 1011,
-      "durationSec": 29
+      "endSec": 1009.1833,
+      "durationSec": 30.569,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep07-en-s37-type4-direct-correlation",
-      "startSec": 1011,
+      "startSec": 1009.1833,
       "kind": "statement",
       "eyebrow": "TYPE 4 · PROBLEM / CAUSE & SOLUTION",
       "headline": "Golden Rule: Every Solution in Body 2 Must Match Body 1’s Exact Cause",
@@ -1108,17 +1151,17 @@
         "type 4",
         "direct correlation"
       ],
-      "endSec": 1038,
-      "durationSec": 27,
+      "endSec": 1033.5623,
+      "durationSec": 24.379,
       "lineOffsetsSec": [
-        2.05,
-        11.49,
-        22.69
+        0.15,
+        7.89,
+        19.09
       ]
     },
     {
       "id": "ep07-en-s38-obesity-disconnect-trap",
-      "startSec": 1038,
+      "startSec": 1033.5623,
       "kind": "worked_example",
       "eyebrow": "TYPE 4 · DISCONNECTED BUZZWORD TRAP",
       "headline": "Cause = Expensive Healthy Food · Fix = \"Build More Gyms\" → Penalized!",
@@ -1129,23 +1172,25 @@
         "public gyms"
       ],
       "steps": [
-        "Building gyms does NOTHING to lower healthy grocery prices.",
-        "Examiner sees memorized buzzwords pasted with zero logical linkage."
+        "Gyms cannot cut food prices.",
+        "Wrong solution"
       ],
-      "answerReveal": "Disconnected Solutions Tank Task Response & Coherence",
+      "answerReveal": "Match cause and solution.",
       "answerCuePattern": "disconnected",
-      "endSec": 1068,
-      "durationSec": 30,
-      "highlightOffsetSec": 23.81,
+      "endSec": 1066.7833,
+      "durationSec": 33.221,
+      "highlightOffsetSec": 22.831,
       "stepOffsetsSec": [
-        27.53,
-        27.88
+        26.551,
+        26.901
       ],
-      "answerOffsetSec": 28.23
+      "answerOffsetSec": 27.251,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep07-en-s39-diagnosis-prescription-pair",
-      "startSec": 1068,
+      "startSec": 1066.7833,
       "kind": "comparison",
       "eyebrow": "TYPE 4 · AIRTIGHT CAUSE-FIX MATCH",
       "headline": "High Cost of Produce → Farm Subsidies & Grocery Store Tax Breaks",
@@ -1158,25 +1203,31 @@
           "right": "Subsidies for local farmers & tax breaks"
         },
         {
-          "label": "Goal",
-          "left": "Direct root-cause pricing barrier",
-          "right": "Directly lowers retail price of produce"
+          "label": "Cost",
+          "left": "High prices",
+          "right": "Lower prices"
         }
       ],
       "revealCuePatterns": [
         "pasting memorized",
         "subsidies"
       ],
-      "endSec": 1093,
-      "durationSec": 25,
+      "endSec": 1090.3833,
+      "durationSec": 23.6,
       "revealOffsetsSec": [
-        13.17,
-        22.27
-      ]
+        8.97,
+        18.07
+      ],
+      "guide": {
+        "subject": "A barrier to buying fresh food",
+        "question": "How would your solution lower that cost?",
+        "cueSec": 1.19,
+        "untilSec": 8.97
+      }
     },
     {
       "id": "ep07-en-s39b-medical-diagnosis-rule",
-      "startSec": 1093,
+      "startSec": 1090.3833,
       "kind": "diagram",
       "eyebrow": "TYPE 4 · BRAINSTORMING RULE",
       "headline": "Body 1 = Medical Diagnosis · Body 2 = Exact Prescription for That Cause",
@@ -1202,84 +1253,53 @@
         "prescription",
         "paired logically"
       ],
-      "endSec": 1118,
-      "durationSec": 25,
+      "endSec": 1112.5833,
+      "durationSec": 22.2,
       "revealOffsetsSec": [
-        8.05,
-        11.23,
-        19.61
+        5.25,
+        8.43,
+        16.81
       ]
     },
     {
       "id": "ep07-en-s40-type5-two-part-intro",
-      "startSec": 1118,
+      "startSec": 1112.5833,
+      "endSec": 1141.6667,
       "kind": "statement",
-      "eyebrow": "TYPE 5 · TWO-PART / DIRECT QUESTION",
-      "headline": "Two Distinct Questions — Answering Only Half Is the Most Punishing Trap",
+      "headline": "Two questions to answer",
+      "eyebrow": "IELTS · Practice",
       "lines": [
-        "Example: \"Why move to cities? Is this a positive or negative trend?\"",
-        "Writers craft a sweeping essay on Q1 — then forget to answer Q2!",
-        "Missing half the prompt triggers an instant, brutal score cap"
+        "What drives urbanisation?",
+        "Is the change positive or negative?"
       ],
-      "lineCuePatterns": [
-        "type 5",
-        "cognitive load",
-        "forget to explicitly"
-      ],
-      "endSec": 1146,
-      "durationSec": 28,
       "lineOffsetsSec": [
-        0.3,
-        10.39,
-        26.01
-      ]
+        2,
+        10
+      ],
+      "durationSec": 29.0834
     },
     {
       "id": "ep07-en-s41-type5-band5-cap-map",
-      "startSec": 1146,
-      "kind": "roadmap",
-      "eyebrow": "TYPE 5 · NON-NEGOTIABLE MAP",
-      "headline": "Miss Question 2 → Task Response Hard-Capped at Band 5.0 Instantly",
-      "milestones": [
-        {
-          "phase": "CAP",
-          "title": "Band 5.0 Max",
-          "detail": "Even flawless grammar fails if half is skipped"
-        },
-        {
-          "phase": "¶1",
-          "title": "Answer BOTH",
-          "detail": "State clear answers to Q1 & Q2 in Intro"
-        },
-        {
-          "phase": "¶2–3",
-          "title": "1 ¶ Per Q",
-          "detail": "Body 1 deep answer to Q1 · Body 2 deep Q2"
-        },
-        {
-          "phase": "¶4",
-          "title": "Close Both",
-          "detail": "Conclusion cleanly summarizes both answers"
-        }
+      "startSec": 1141.6667,
+      "endSec": 1157.6667,
+      "kind": "statement",
+      "headline": "Plan for both parts",
+      "eyebrow": "IELTS · Practice",
+      "lines": [
+        "State your answers.",
+        "First, explain the causes.",
+        "Then evaluate the change."
       ],
-      "revealCuePatterns": [
-        "5.0",
-        "both questions",
-        "question 1",
-        "question 2"
+      "lineOffsetsSec": [
+        1,
+        5,
+        10
       ],
-      "endSec": 1176,
-      "durationSec": 30,
-      "revealOffsetsSec": [
-        6.19,
-        21.13,
-        25.35,
-        28.33
-      ]
+      "durationSec": 16.0
     },
     {
       "id": "ep07-en-s42-peel-engine-intro",
-      "startSec": 1176,
+      "startSec": 1157.6667,
       "kind": "hero",
       "eyebrow": "FROM FLOOR PLAN TO LOAD-BEARING WALLS",
       "headline": "The PEEL Paragraph Depth Engine Separates Band 6.5 From Band 8.0",
@@ -1307,20 +1327,20 @@
         "shallow list",
         "Peel"
       ],
-      "endSec": 1205,
-      "durationSec": 29,
+      "endSec": 1184.1667,
+      "durationSec": 26.5,
       "revealOffsetsSec": [
-        3.93,
-        14.67,
-        24.17
+        1.43,
+        12.17,
+        21.67
       ]
     },
     {
       "id": "ep07-en-s43-shallow-listing-epidemic",
-      "startSec": 1205,
+      "startSec": 1184.1667,
       "kind": "worked_example",
       "eyebrow": "WHAT TO AVOID · SHALLOW LISTING",
-      "headline": "Typical Band 6.5 Paragraph = PowerPoint Bullet Points in Sentences",
+      "headline": "What happens when a paragraph only lists claims?",
       "prompt": "\"First, public transport saves money. Second, it saves commuters time. Third, it helps environment & health.\"",
       "statement": "Lists 3 rapid claims in full sentences with zero causal development.",
       "highlightWords": [
@@ -1337,14 +1357,14 @@
         12,
         22
       ],
-      "answerReveal": "Classic Band 6.5 Ceiling: Wide List, Zero Depth",
+      "answerReveal": "Develop one reason and show its effect.",
       "answerOffsetSec": 25,
-      "endSec": 1233,
-      "durationSec": 28
+      "endSec": 1214.1287,
+      "durationSec": 29.962
     },
     {
       "id": "ep07-en-s43b-loose-pile-of-bricks",
-      "startSec": 1233,
+      "startSec": 1214.1287,
       "kind": "comparison",
       "eyebrow": "MASONRY ANALOGY · PILE VS. WALL",
       "headline": "Band 6.5 = Loose Pile of Bricks · Band 8.0 = Load-Bearing Wall",
@@ -1357,25 +1377,31 @@
           "right": "Tightly mortared single causal chain"
         },
         {
-          "label": "Strength",
-          "left": "Push once → entire argument collapses",
-          "right": "4–5 connected sentences hold full weight"
+          "label": "Logic",
+          "left": "Fragile",
+          "right": "Supported"
         }
       ],
       "revealCuePatterns": [
         "loose pile",
         "collapses"
       ],
-      "endSec": 1260,
-      "durationSec": 27,
+      "endSec": 1241.9667,
+      "durationSec": 27.838,
       "revealOffsetsSec": [
-        13.23,
-        24.93
-      ]
+        11.268,
+        22.968
+      ],
+      "guide": {
+        "subject": "Several claims in a row",
+        "question": "How does one sentence lead to the next?",
+        "cueSec": 3.388,
+        "untilSec": 11.268
+      }
     },
     {
       "id": "ep07-en-s44-peel-load-bearing-wall-and-p",
-      "startSec": 1260,
+      "startSec": 1241.9667,
       "kind": "math_board",
       "eyebrow": "PEEL STEP 1 · POINT (FOUNDATION STONE)",
       "headline": "4–5 Tightly Connected Sentences (~95–115 Words) Build a Load-Bearing Wall",
@@ -1399,22 +1425,22 @@
         "foundation stone"
       ],
       "result": {
-        "label": "Rule for P",
-        "value": "Zero Vague Fluff",
-        "explanation": "State one specific argument you will rigorously prove next"
+        "label": "Point",
+        "value": "Be specific.",
+        "explanation": "One claim"
       },
       "resultTone": "sage",
-      "resultOffsetSec": 29.5,
-      "endSec": 1290,
-      "durationSec": 30,
+      "resultOffsetSec": 22.2,
+      "endSec": 1269.1667,
+      "durationSec": 27.2,
       "itemOffsetsSec": [
-        9.49,
-        22.57
+        6.69,
+        19.77
       ]
     },
     {
       "id": "ep07-en-s45-peel-explain-mechanism",
-      "startSec": 1290,
+      "startSec": 1269.1667,
       "kind": "diagram",
       "eyebrow": "PEEL STEP 2 · EXPLAIN (WHY / HOW CHAIN)",
       "headline": "Unpack the Exact Cause-and-Effect Chain — Ask Why & By What Mechanism",
@@ -1438,14 +1464,14 @@
       "revealOffsetsSec": [
         1.5,
         11,
-        25.8
+        21.0
       ],
-      "endSec": 1317,
-      "durationSec": 27
+      "endSec": 1296.1667,
+      "durationSec": 27.0
     },
     {
       "id": "ep07-en-s45b-show-your-math-work",
-      "startSec": 1317,
+      "startSec": 1296.1667,
       "kind": "comparison",
       "eyebrow": "TRANSPARENT CAUSAL LOGIC",
       "headline": "Never Assume the Examiner Connects the Dots — Show Your Math Step by Step",
@@ -1467,8 +1493,8 @@
         "connect the dots",
         "math problem"
       ],
-      "endSec": 1342,
-      "durationSec": 25,
+      "endSec": 1321.1667,
+      "durationSec": 25.0,
       "revealOffsetsSec": [
         1.71,
         9.49
@@ -1476,7 +1502,7 @@
     },
     {
       "id": "ep07-en-s46-peel-example-fake-stats-warning",
-      "startSec": 1342,
+      "startSec": 1321.1667,
       "kind": "worked_example",
       "eyebrow": "PEEL STEP 3 · EXAMPLE (THE FAKE STAT TRAP)",
       "headline": "\"According to a 2023 Harvard Study, 87.4% Prefer Buses\" — Classic Panic!",
@@ -1487,22 +1513,24 @@
         "87.4%"
       ],
       "steps": [
-        "Internal examiner notes flag fabricated academic studies immediately.",
-        "Under blank-mind panic, writers invent fake percentages to sound smart."
+        "Invented studies",
+        "Made-up percentages"
       ],
-      "answerReveal": "How Do Examiners React to Fake Stats? Watch Next",
+      "answerReveal": "Is that credible?",
       "answerOffsetSec": 28,
-      "endSec": 1372,
-      "durationSec": 30,
+      "endSec": 1353.9667,
+      "durationSec": 32.8,
       "highlightOffsetSec": 25.67,
       "stepOffsetsSec": [
         25.92,
         26.27
-      ]
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep07-en-s46b-examiners-spot-fakes-instantly",
-      "startSec": 1372,
+      "startSec": 1353.9667,
       "kind": "statement",
       "eyebrow": "EXAMINER PSYCHOLOGY",
       "headline": "Examiners Spot Fabricated Stats Instantly — It Looks Desperate, Not Academic",
@@ -1512,16 +1540,16 @@
         "Fabricated percentages destroy credibility instead of proving depth"
       ],
       "lineOffsetsSec": [
-        4,
-        16,
-        29.2
+        1.2,
+        13.2,
+        21.2
       ],
-      "endSec": 1402,
-      "durationSec": 30
+      "endSec": 1381.1667,
+      "durationSec": 27.2
     },
     {
       "id": "ep07-en-s47-grounded-observable-reality",
-      "startSec": 1402,
+      "startSec": 1381.1667,
       "kind": "diagram",
       "eyebrow": "PEEL STEP 3 · BAND 8.0 ALTERNATIVE",
       "headline": "Use Real-World Grounded Examples — Observable Societal Phenomena",
@@ -1538,8 +1566,8 @@
         },
         {
           "step": "3",
-          "title": "Undeniable Truth",
-          "detail": "Concrete realities need zero fake stats"
+          "title": "Evidence",
+          "detail": "Real examples"
         }
       ],
       "revealCuePatterns": [
@@ -1547,17 +1575,19 @@
         "observable societal",
         "reality"
       ],
-      "endSec": 1429,
-      "durationSec": 27,
+      "endSec": 1411.2167,
+      "durationSec": 30.05,
       "revealOffsetsSec": [
         1.47,
         16.59,
-        25.37
-      ]
+        25.25
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep07-en-s47b-bts-skytrain-model",
-      "startSec": 1429,
+      "startSec": 1411.2167,
       "kind": "worked_example",
       "eyebrow": "BAND 8.0 GROUNDED EXAMPLE MODEL",
       "headline": "Bangkok BTS Skytrain Example Proves Abstract Logic in Physical Reality",
@@ -1572,18 +1602,18 @@
         "Proves how your abstract argument operates in the physical world."
       ],
       "answerReveal": "Authentic World Knowledge Beats Invented Numbers Every Time",
-      "answerOffsetSec": 25,
-      "endSec": 1456,
-      "durationSec": 27,
-      "highlightOffsetSec": 13.07,
+      "answerOffsetSec": 21.95,
+      "endSec": 1438.1387,
+      "durationSec": 26.922,
+      "highlightOffsetSec": 10.02,
       "stepOffsetsSec": [
-        19.11,
-        23.23
+        16.06,
+        20.18
       ]
     },
     {
       "id": "ep07-en-s48-peel-link-mortar",
-      "startSec": 1456,
+      "startSec": 1438.1387,
       "kind": "diagram",
       "eyebrow": "PEEL STEP 4 · LINK / IMPACT (THE MORTAR)",
       "headline": "Finish Every Body ¶ With One Sentence Tying Macro Impact Back to Thesis",
@@ -1600,21 +1630,23 @@
         },
         {
           "step": "3",
-          "title": "Complete Loop",
-          "detail": "Paragraph feels circular, airtight & persuasive"
+          "title": "Link",
+          "detail": "Return to claim"
         }
       ],
       "revealOffsetsSec": [
-        1.5,
-        12,
-        27.9
+        0.15,
+        9.028,
+        24.928
       ],
-      "endSec": 1486,
-      "durationSec": 30
+      "endSec": 1468.2867,
+      "durationSec": 30.148,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep07-en-s49-makeover-prompt-setup",
-      "startSec": 1486,
+      "startSec": 1468.2867,
       "kind": "statement",
       "eyebrow": "LIVE MAKEOVER · TYPE 2 DISCUSS BOTH VIEWS",
       "headline": "Prompt: Invest Heavily in Public Transit vs. Expand Roads & Highways",
@@ -1628,17 +1660,25 @@
         "Type 2",
         "band 6.0"
       ],
-      "endSec": 1515,
-      "durationSec": 29,
+      "endSec": 1497.8097,
+      "durationSec": 29.523,
       "lineOffsetsSec": [
-        16.65,
-        22.93,
-        26.19
-      ]
+        13.53,
+        19.81,
+        23.07
+      ],
+      "guide": {
+        "subject": "Public transport or more roads?",
+        "question": "What trade-off does the question ask you to judge?",
+        "cueSec": 3.65,
+        "untilSec": 13.53
+      },
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep07-en-s50-band6-body-draft",
-      "startSec": 1515,
+      "startSec": 1497.8097,
       "kind": "statement",
       "eyebrow": "BEFORE · BAND 6.0 BODY PARAGRAPH",
       "headline": "\"Every Coin Has Two Sides... Firstly... Secondly... Thirdly...\"",
@@ -1652,17 +1692,23 @@
         "drive easily",
         "deliver goods"
       ],
-      "endSec": 1542,
-      "durationSec": 27,
+      "endSec": 1521.1667,
+      "durationSec": 23.357,
       "lineOffsetsSec": [
-        11.29,
-        19.77,
-        21.89
-      ]
+        8.407,
+        16.127,
+        18.247
+      ],
+      "guide": {
+        "subject": "A familiar introduction",
+        "question": "Does the opening tell us the writer’s position?",
+        "cueSec": 2.907,
+        "untilSec": 8.407
+      }
     },
     {
       "id": "ep07-en-s50b-band6-fake-stat-and-verdict",
-      "startSec": 1542,
+      "startSec": 1521.1667,
       "kind": "worked_example",
       "eyebrow": "BEFORE · BAND 6.0 ENDING & AUDIT",
       "headline": "Capped With Fake \"80% Survey\" + Mechanical Linkers & Memorized Filler",
@@ -1678,8 +1724,8 @@
       ],
       "answerReveal": "Zero Credit for Memorized Filler Phrases",
       "answerOffsetSec": 24,
-      "endSec": 1568,
-      "durationSec": 26,
+      "endSec": 1550.1287,
+      "durationSec": 28.962,
       "highlightOffsetSec": 2.39,
       "stepOffsetsSec": [
         13.05,
@@ -1688,7 +1734,7 @@
     },
     {
       "id": "ep07-en-s51-band6-cliche-and-listing-audit",
-      "startSec": 1568,
+      "startSec": 1550.1287,
       "kind": "comparison",
       "eyebrow": "FORENSIC AUDIT · BAND 6.0 FLAWS 1 & 2",
       "headline": "Examiners Ignore Empty Clichés & Penalize Unexplained Point A → Z Jumps",
@@ -1710,64 +1756,66 @@
         "ignore it",
         "superficial claims"
       ],
-      "endSec": 1598,
-      "durationSec": 30,
+      "endSec": 1577.1667,
+      "durationSec": 27.038,
       "revealOffsetsSec": [
-        4.83,
-        15.21
+        1.868,
+        12.248
       ]
     },
     {
       "id": "ep07-en-s52-band6-fake-survey-hollow",
-      "startSec": 1598,
+      "startSec": 1577.1667,
       "kind": "statement",
       "eyebrow": "FORENSIC AUDIT · BAND 6.0 FLAW 3",
       "headline": "Fake \"80% Like Wide Highways\" Survey Is Unbelievable AND Irrelevant",
       "lines": [
         "Jumps from Point A straight to Point Z skipping every logical step",
         "Glaring fake stat: liking wide roads ≠ solving macro urban gridlock",
-        "Verdict: a hollow shell — now inspect the 290-word Band 8.5 essay"
+        "Inspect the longer draft."
       ],
       "lineCuePatterns": [
         "Point A",
         "80%",
         "hollow shell"
       ],
-      "endSec": 1628,
-      "durationSec": 30,
+      "endSec": 1609.1467,
+      "durationSec": 31.98,
       "lineOffsetsSec": [
         2.55,
         11.25,
         26.11
-      ]
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep07-en-s53-band85-intro-read",
-      "startSec": 1628,
+      "startSec": 1609.1467,
       "kind": "statement",
       "eyebrow": "AFTER · BAND 8.5 INTRODUCTION (~290w ESSAY)",
       "headline": "Crisp Paraphrase + Short-Term Highway Concession + Durable Transit Thesis",
       "lines": [
         "\"Traffic congestion has become a defining challenge for growing cities...\"",
         "\"While wider highways can relieve short-term bottlenecks...\"",
-        "\"...prioritizing mass transit offers the only durable solution.\""
+        "Position · prioritise public transport."
       ],
       "lineCuePatterns": [
         "290 words",
         "short-term bottlenecks",
         "durable solution"
       ],
-      "endSec": 1654,
-      "durationSec": 26,
+      "endSec": 1634.8067,
+      "durationSec": 25.66,
       "lineOffsetsSec": [
-        3.05,
-        19.13,
-        24.23
+        1.07,
+        17.15,
+        22.25
       ]
     },
     {
       "id": "ep07-en-s53b-band85-intro-surgical-audit",
-      "startSec": 1654,
+      "startSec": 1634.8067,
       "kind": "worked_example",
       "eyebrow": "BAND 8.5 INTRO AUDIT · SURGICAL PRECISION",
       "headline": "Zero Clichés · Clean Paraphrase · Unmistakable Qualified Position",
@@ -1783,18 +1831,18 @@
       ],
       "answerReveal": "Next: Body 1 Fairly Explains Road Expansion + Subtle Turn",
       "answerCuePattern": "discuss both views",
-      "endSec": 1682,
-      "durationSec": 28,
-      "highlightOffsetSec": 0.99,
+      "endSec": 1662.3997,
+      "durationSec": 27.593,
+      "highlightOffsetSec": 0.15,
       "stepOffsetsSec": [
-        13.67,
-        19.59
+        12.03,
+        17.95
       ],
-      "answerOffsetSec": 23.89
+      "answerOffsetSec": 22.25
     },
     {
       "id": "ep07-en-s54-band85-body1-road-mechanics",
-      "startSec": 1682,
+      "startSec": 1662.3997,
       "kind": "statement",
       "eyebrow": "AFTER · BAND 8.5 BODY 1 (OPPOSING VIEW)",
       "headline": "Steelman Road Expansion With Real Logistics + Bangkok Expressways",
@@ -1804,16 +1852,16 @@
         "Grounded example: Bangkok elevated expressways link factories & ports"
       ],
       "lineOffsetsSec": [
-        2,
-        14,
-        28.9
+        0.767,
+        12.767,
+        21.767
       ],
-      "endSec": 1712,
-      "durationSec": 30
+      "endSec": 1691.1667,
+      "durationSec": 28.767
     },
     {
       "id": "ep07-en-s55-band85-induced-demand-turn",
-      "startSec": 1712,
+      "startSec": 1691.1667,
       "kind": "worked_example",
       "eyebrow": "BAND 8.5 BODY 1 · THE SUBTLE LIMITATION",
       "headline": "Close Body 1 With \"Induced Demand\" — Smoother Roads Attract More Cars",
@@ -1829,8 +1877,8 @@
       ],
       "answerReveal": "Grounded Bangkok Reality — Zero Fabricated Statistics",
       "answerOffsetSec": 24,
-      "endSec": 1738,
-      "durationSec": 26,
+      "endSec": 1720.1387,
+      "durationSec": 28.972,
       "highlightOffsetSec": 9.37,
       "stepOffsetsSec": [
         17.49,
@@ -1839,7 +1887,7 @@
     },
     {
       "id": "ep07-en-s55b-bangkok-reality-to-pivot",
-      "startSec": 1738,
+      "startSec": 1720.1387,
       "kind": "comparison",
       "eyebrow": "WHY BODY 1 SCORES BAND 8.5",
       "headline": "Concrete Bangkok Expressways + Clean Internal Turn Undermine Roads Fairly",
@@ -1852,25 +1900,31 @@
           "right": "Bangkok expressways: factories ↔ ports"
         },
         {
-          "label": "Strategy",
-          "left": "No connection to overall stance",
-          "right": "Crucial closing turn sets up Body 2"
+          "label": "Link",
+          "left": "Missing",
+          "right": "Explicit"
         }
       ],
       "revealCuePatterns": [
         "factories and ports",
         "turn at the very end"
       ],
-      "endSec": 1765,
-      "durationSec": 27,
+      "endSec": 1745.9067,
+      "durationSec": 25.768,
       "revealOffsetsSec": [
-        14.59,
-        22.09
-      ]
+        11.618,
+        19.118
+      ],
+      "guide": {
+        "subject": "A road example in Bangkok",
+        "question": "How does the example support the argument?",
+        "cueSec": 3.938,
+        "untilSec": 11.618
+      }
     },
     {
       "id": "ep07-en-s56-induced-demand-to-body2",
-      "startSec": 1765,
+      "startSec": 1745.9067,
       "kind": "diagram",
       "eyebrow": "BODY 1 → BODY 2 ARCHITECTURAL BRIDGE",
       "headline": "Induced Demand Sets Up Body 2’s Deep PEEL Case for Public Transit",
@@ -1887,45 +1941,47 @@
         },
         {
           "step": "3",
-          "title": "Body 2 Core",
-          "detail": "Mass transit moves far more per urban footprint"
+          "title": "Transit",
+          "detail": "More people per lane"
         }
       ],
       "revealOffsetsSec": [
-        2,
-        14,
-        26.3
+        0.26,
+        12.26,
+        24.56
       ],
-      "endSec": 1793,
-      "durationSec": 28
+      "endSec": 1775.7667,
+      "durationSec": 29.86,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep07-en-s57-band85-body2-full-read",
-      "startSec": 1793,
+      "startSec": 1775.7667,
       "kind": "statement",
       "eyebrow": "AFTER · BAND 8.5 BODY 2 (AUTHOR’S VIEW)",
       "headline": "Urban Footprint → Metro Capacity → Singapore & Tokyo → Dual Macro Gains",
       "lines": [
         "1 metro line carries thousands/hr, removing tens of thousands of cars",
         "Singapore & Tokyo show punctual rail draws even affluent car owners",
-        "Link: cuts municipal air pollution & household fuel costs long-term"
+        "Less pollution and fuel expense"
       ],
       "lineCuePatterns": [
         "thousands of passengers",
         "Singapore and Tokyo",
         "air pollution"
       ],
-      "endSec": 1823,
-      "durationSec": 30,
+      "endSec": 1804.0867,
+      "durationSec": 28.32,
       "lineOffsetsSec": [
-        8.07,
-        14.49,
-        27.27
+        4.47,
+        10.89,
+        23.67
       ]
     },
     {
       "id": "ep07-en-s58-band85-body2-peel-p-e",
-      "startSec": 1823,
+      "startSec": 1804.0867,
       "kind": "comparison",
       "eyebrow": "PEEL ENGINE AUDIT · POINT & EXPLAIN",
       "headline": "Body 2 Fires on Every Cylinder: Urban Footprint → Single-Occupancy Cars",
@@ -1938,25 +1994,31 @@
           "right": "1 metro line carries thousands per hour"
         },
         {
-          "label": "Chain",
-          "left": "Clear central claim tied to thesis",
-          "right": "Directly strips single-occupancy cars off roads"
+          "label": "Claim",
+          "left": "Thesis",
+          "right": "Support"
         }
       ],
       "revealCuePatterns": [
         "same physical footprint",
         "single occupancy"
       ],
-      "endSec": 1846,
-      "durationSec": 23,
+      "endSec": 1826.9467,
+      "durationSec": 22.86,
       "revealOffsetsSec": [
-        13.73,
-        19.81
-      ]
+        11.81,
+        17.89
+      ],
+      "guide": {
+        "subject": "Follow the second paragraph",
+        "question": "How much space does each traveller use?",
+        "cueSec": 4.55,
+        "untilSec": 11.81
+      }
     },
     {
       "id": "ep07-en-s58b-band85-body2-peel-e-l",
-      "startSec": 1846,
+      "startSec": 1826.9467,
       "kind": "comparison",
       "eyebrow": "PEEL ENGINE AUDIT · EXAMPLE & LINK",
       "headline": "Singapore & Tokyo Affluent Commuters → Long-Term Economic & Air Gains",
@@ -1978,16 +2040,16 @@
         "affluent",
         "long-term economic"
       ],
-      "endSec": 1870,
-      "durationSec": 24,
+      "endSec": 1849.1667,
+      "durationSec": 22.22,
       "revealOffsetsSec": [
-        6.01,
-        11.45
+        4.23,
+        9.67
       ]
     },
     {
       "id": "ep07-en-s59-band85-conclusion-read",
-      "startSec": 1870,
+      "startSec": 1849.1667,
       "kind": "statement",
       "eyebrow": "AFTER · CONCISE BAND 8.5 CONCLUSION",
       "headline": "Two Crisp Sentences Reaffirm Mass Transit Budget Priority Cleanly",
@@ -2001,8 +2063,8 @@
         "infrastructure budgets",
         "290 words"
       ],
-      "endSec": 1893,
-      "durationSec": 23,
+      "endSec": 1872.1667,
+      "durationSec": 23.0,
       "lineOffsetsSec": [
         0.3,
         8.93,
@@ -2011,7 +2073,7 @@
     },
     {
       "id": "ep07-en-s59b-depth-beats-breadth-proof",
-      "startSec": 1893,
+      "startSec": 1872.1667,
       "kind": "math_board",
       "eyebrow": "ULTIMATE PROOF · DEPTH > BREADTH",
       "headline": "1 Deep Footprint Argument Destroys 3 Shallow Claims Every Time",
@@ -2041,8 +2103,8 @@
       },
       "resultTone": "sage",
       "resultCuePattern": "test this",
-      "endSec": 1916,
-      "durationSec": 23,
+      "endSec": 1898.3497,
+      "durationSec": 26.183,
       "itemOffsetsSec": [
         0.97,
         17.03
@@ -2051,7 +2113,7 @@
     },
     {
       "id": "ep07-en-s60-drills-intro",
-      "startSec": 1916,
+      "startSec": 1898.3497,
       "kind": "hero",
       "eyebrow": "INTERACTIVE PAUSE & SOLVE",
       "headline": "Test Your Examiner Eye Across 3 Real Writing Task 2 Traps",
@@ -2079,17 +2141,17 @@
         "pause for a second",
         "unpack the examiner"
       ],
-      "endSec": 1941,
-      "durationSec": 25,
+      "endSec": 1921.9777,
+      "durationSec": 23.628,
       "revealOffsetsSec": [
-        3.57,
-        14.21,
-        21.85
+        0.387,
+        11.027,
+        18.667
       ]
     },
     {
       "id": "ep07-en-s61-drill-a-prompt",
-      "startSec": 1941,
+      "startSec": 1921.9777,
       "kind": "statement",
       "eyebrow": "DRILL A · PAUSE & SOLVE",
       "headline": "Job-Hopping Trend: \"Do the Advantages OUTWEIGH the Disadvantages?\"",
@@ -2103,43 +2165,34 @@
         "explaining why",
         "corporate culture"
       ],
-      "endSec": 1968,
-      "durationSec": 27,
+      "endSec": 1948.0367,
+      "durationSec": 26.059,
       "lineOffsetsSec": [
-        5.83,
-        17.39,
-        23.71
+        4.019,
+        15.579,
+        21.899
       ]
     },
     {
       "id": "ep07-en-s62-drill-a-pause-and-verdict",
-      "startSec": 1968,
-      "kind": "worked_example",
-      "eyebrow": "DRILL A · PAUSE & SOLVE",
-      "headline": "Conclusion Says \"Pros and Cons\" — What Is the Task Response Score?",
-      "prompt": "Candidate wrote 2 ¶s on CAUSES, then closed with 1 line: \"Therefore changing jobs has pros and cons.\"",
-      "statement": "Pause & diagnose: What Task Response cap hits this essay, and why?",
-      "highlightWords": [
-        "CAUSES",
-        "pros and cons"
+      "startSec": 1948.0367,
+      "endSec": 1965.3333,
+      "kind": "statement",
+      "headline": "Does the conclusion take a position?",
+      "eyebrow": "IELTS · Practice",
+      "lines": [
+        "“There are pros and cons.”",
+        "Which side outweighs the other?"
       ],
-      "highlightOffsetSec": 11.5,
-      "steps": [
-        "Prompt asked for an OUTWEIGH evaluation — NOT causes of job-hopping.",
-        "Even flawless grammar cannot rescue an off-topic essay."
+      "lineOffsetsSec": [
+        1,
+        9
       ],
-      "stepOffsetsSec": [
-        12,
-        19.5
-      ],
-      "answerReveal": "Answer: Hard-Capped at Band 5.0 (Off-Topic + No Verdict)",
-      "answerOffsetSec": 21,
-      "endSec": 1995,
-      "durationSec": 27
+      "durationSec": 17.2966
     },
     {
       "id": "ep07-en-s63-drill-a-architecture-debrief",
-      "startSec": 1995,
+      "startSec": 1965.3333,
       "kind": "comparison",
       "eyebrow": "DRILL A · STRUCTURAL DEBRIEF",
       "headline": "Two Fatal Misses: Answered Causes (Off-Topic) + Zero Outweigh Verdict",
@@ -2161,16 +2214,22 @@
         "off topic",
         "fence sitting"
       ],
-      "endSec": 2023,
-      "durationSec": 28,
+      "endSec": 1994.9893,
+      "durationSec": 29.656,
       "revealOffsetsSec": [
         11.99,
         23.15
-      ]
+      ],
+      "guide": {
+        "subject": "Causes versus evaluation",
+        "question": "Which task did the writer actually complete?",
+        "cueSec": 6.49,
+        "untilSec": 11.99
+      }
     },
     {
       "id": "ep07-en-s64-drill-b-prompt",
-      "startSec": 2023,
+      "startSec": 1994.9893,
       "kind": "statement",
       "eyebrow": "DRILL B · PAUSE & SOLVE",
       "headline": "Band 6.0 Draft: \"Oxford Survey Showed 76% of Remote Workers Are Happier\"",
@@ -2184,17 +2243,17 @@
         "76%",
         "Pause and think"
       ],
-      "endSec": 2048,
-      "durationSec": 25,
+      "endSec": 2018.3333,
+      "durationSec": 23.344,
       "lineOffsetsSec": [
-        1.95,
-        11.73,
-        15.19
+        0.294,
+        10.074,
+        13.534
       ]
     },
     {
       "id": "ep07-en-s65-drill-b-grounded-rewrite",
-      "startSec": 2048,
+      "startSec": 2018.3333,
       "kind": "worked_example",
       "eyebrow": "DRILL B · BAND 8.0 GROUNDED REWRITE",
       "headline": "Swap Fake Academic Authority for Undeniable Observable Daily Life",
@@ -2209,19 +2268,21 @@
         "Replaces fake Oxford percentages with observable daily reality.",
         "Specific picture: 2-hour commute reallocated to children + steady output."
       ],
-      "answerReveal": "Zero Fake Percentages — 100% Persuasive Real-World Proof",
-      "answerOffsetSec": 29,
-      "endSec": 2078,
-      "durationSec": 30,
+      "answerReveal": "Give an example.",
+      "answerOffsetSec": 27.0,
+      "endSec": 2051.0673,
+      "durationSec": 32.734,
       "highlightOffsetSec": 21.71,
       "stepOffsetsSec": [
         21.96,
         26.29
-      ]
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep07-en-s66-drill-b-living-reality",
-      "startSec": 2078,
+      "startSec": 2051.0673,
       "kind": "diagram",
       "eyebrow": "DRILL B · WHY IT PERSUADES",
       "headline": "Show a Living Reality Instead of Telling a Sterile Fabricated Fact",
@@ -2238,21 +2299,21 @@
         },
         {
           "step": "3",
-          "title": "Living Reality",
-          "detail": "Shows concrete outcome vs. sterile fake stats"
+          "title": "Evidence",
+          "detail": "Real outcome"
         }
       ],
       "revealOffsetsSec": [
-        4.5,
-        16,
-        25.4
+        1.766,
+        13.266,
+        22.666
       ],
-      "endSec": 2105,
-      "durationSec": 27
+      "endSec": 2079.1333,
+      "durationSec": 28.066
     },
     {
       "id": "ep07-en-s67-drill-c-prompt",
-      "startSec": 2105,
+      "startSec": 2079.1333,
       "kind": "statement",
       "eyebrow": "DRILL C · PAUSE & SOLVE",
       "headline": "Extreme Claim: \"Social Media Destroys ALL Teenagers’ Mental Health\"",
@@ -2262,16 +2323,16 @@
         "Remember: academic writing demands precision above all else"
       ],
       "lineOffsetsSec": [
-        1.5,
-        12,
-        21
+        0.15,
+        8.2,
+        17.2
       ],
-      "endSec": 2130,
-      "durationSec": 25
+      "endSec": 2100.5143,
+      "durationSec": 21.381
     },
     {
       "id": "ep07-en-s68-drill-c-hedging-explained",
-      "startSec": 2130,
+      "startSec": 2100.5143,
       "kind": "comparison",
       "eyebrow": "DRILL C · ABSOLUTE FALLACY VS. HEDGING",
       "headline": "Words Like \"Destroys\" & \"All\" Are Scientifically Impossible to Defend",
@@ -2284,25 +2345,25 @@
           "right": "Qualifying language shows nuance & control"
         },
         {
-          "label": "Rubric",
-          "left": "Penalized as poor reasoning & weak LR",
-          "right": "Calibrates claim to be logically bulletproof"
+          "label": "Claim",
+          "left": "Absolute",
+          "right": "Qualified"
         }
       ],
       "revealCuePatterns": [
         "impossible to defend",
         "art of hedging"
       ],
-      "endSec": 2157,
-      "durationSec": 27,
+      "endSec": 2130.1333,
+      "durationSec": 29.619,
       "revealOffsetsSec": [
-        6.89,
-        23.75
+        6.709,
+        23.569
       ]
     },
     {
       "id": "ep07-en-s69-drill-c-hedged-model",
-      "startSec": 2157,
+      "startSec": 2130.1333,
       "kind": "worked_example",
       "eyebrow": "DRILL C · BAND 8.0 HEDGED UPGRADE",
       "headline": "Hone a Blunt Instrument Into a Surgical Academic Scalpel",
@@ -2317,19 +2378,21 @@
         "Specifies exact condition (\"excessive, unregulated\") instead of ALL.",
         "Replaces \"destroys\" with hedged verb (\"can significantly undermine\")."
       ],
-      "answerReveal": "Precise Scope + Hedged Verb + Specific Outcome = Bulletproof",
-      "answerOffsetSec": 28.5,
-      "endSec": 2187,
-      "durationSec": 30,
-      "highlightOffsetSec": 9.11,
+      "answerReveal": "“Can” limits the claim.",
+      "answerOffsetSec": 24.2,
+      "endSec": 2159.1333,
+      "durationSec": 29.0,
+      "highlightOffsetSec": 6.31,
       "stepOffsetsSec": [
-        20.31,
-        27.95
-      ]
+        17.51,
+        21.2
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep07-en-s70-drill-c-scalpel-calibration",
-      "startSec": 2187,
+      "startSec": 2159.1333,
       "kind": "diagram",
       "eyebrow": "DRILL C · INTELLECTUALLY BULLETPROOF",
       "headline": "Specific Outcomes (Sleep & Self-Esteem) Lock In Band 8.0 Calibration",
@@ -2355,17 +2418,19 @@
         "scalpel",
         "precise calibration"
       ],
-      "endSec": 2217,
-      "durationSec": 30,
+      "endSec": 2189.9463,
+      "durationSec": 30.813,
       "revealOffsetsSec": [
-        9.57,
-        15.39,
-        26.49
-      ]
+        7.77,
+        13.59,
+        24.69
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep07-en-s71-proofread-roi-intro",
-      "startSec": 2217,
+      "startSec": 2189.9463,
       "kind": "statement",
       "eyebrow": "MINUTES 35–40 · HIGHEST ROI PHASE",
       "headline": "At Minute 35 (~280 Words), Stop Drafting & Enter the 5-Min Sweep",
@@ -2375,16 +2440,16 @@
         "Highest return on investment in the entire 40-minute exam"
       ],
       "lineOffsetsSec": [
-        6,
-        15,
-        25
+        3.387,
+        12.387,
+        18.387
       ],
-      "endSec": 2243,
-      "durationSec": 26
+      "endSec": 2213.3333,
+      "durationSec": 23.387
     },
     {
       "id": "ep07-en-s71b-dont-add-5th-para",
-      "startSec": 2243,
+      "startSec": 2213.3333,
       "kind": "comparison",
       "eyebrow": "MINUTES 35–40 · WHAT NOT TO DO",
       "headline": "NEVER Write a 5th ¶ or Fancy Rewrites — Hunt Mechanical Slips Only",
@@ -2397,25 +2462,27 @@
           "right": "Strictly hunts high-frequency error traps"
         },
         {
-          "label": "Payoff",
-          "left": "Introduces fresh typos under zero time",
-          "right": "Can salvage an entire full band score"
+          "label": "Risk",
+          "left": "New typos",
+          "right": "Catch errors"
         }
       ],
       "revealCuePatterns": [
         "fifth paragraph",
         "five point checklist"
       ],
-      "endSec": 2269,
-      "durationSec": 26,
+      "endSec": 2240.8733,
+      "durationSec": 27.54,
       "revealOffsetsSec": [
         5.83,
         22.57
-      ]
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep07-en-s72-check1-prompt-and-plurals",
-      "startSec": 2269,
+      "startSec": 2240.8733,
       "kind": "roadmap",
       "eyebrow": "PROOFREAD #1 · PROMPT & PLURALS",
       "headline": "Dispassionate Sanity Check: Every Part Answered + Plural Nouns Met",
@@ -2432,8 +2499,8 @@
         },
         {
           "phase": "1C",
-          "title": "Zero Misses",
-          "detail": "1 cause on a plural prompt breaks Task Response"
+          "title": "Check plurals",
+          "detail": "One cause or several?"
         }
       ],
       "revealCuePatterns": [
@@ -2441,17 +2508,17 @@
         "plural nouns",
         "subtle devastating"
       ],
-      "endSec": 2299,
-      "durationSec": 30,
+      "endSec": 2269.3333,
+      "durationSec": 28.46,
       "revealOffsetsSec": [
-        0.3,
-        15.15,
-        28.65
+        0.23,
+        13.61,
+        23.46
       ]
     },
     {
       "id": "ep07-en-s73-check2-word-count",
-      "startSec": 2299,
+      "startSec": 2269.3333,
       "kind": "math_board",
       "eyebrow": "PROOFREAD #2 · SAFE WORD COUNT",
       "headline": "Confirm 260+ Safe Buffer Above the 250-Word Floor (Stopped ~300)",
@@ -2475,18 +2542,20 @@
         20
       ],
       "result": {
-        "label": "Next Sweep",
-        "value": "Kill Linker Spam",
-        "explanation": "Eliminate robotic \"Moreover / Furthermore\" chains"
+        "label": "Next",
+        "value": "Linkers",
+        "explanation": "Avoid repetition."
       },
       "resultTone": "terracotta",
-      "resultOffsetSec": 28.5,
-      "endSec": 2329,
-      "durationSec": 30
+      "resultOffsetSec": 26.0,
+      "endSec": 2300.1333,
+      "durationSec": 30.8,
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep07-en-s74-check3-linker-overload",
-      "startSec": 2329,
+      "startSec": 2300.1333,
       "kind": "comparison",
       "eyebrow": "PROOFREAD #3 · LINKER OVERLOAD",
       "headline": "Delete Walls of \"Moreover / Furthermore\" — Use Natural Referencing",
@@ -2505,15 +2574,23 @@
         }
       ],
       "revealOffsetsSec": [
-        12,
-        26
+        11.2,
+        25.2
       ],
-      "endSec": 2359,
-      "durationSec": 30
+      "endSec": 2331.4463,
+      "durationSec": 31.313,
+      "guide": {
+        "subject": "Linking ideas",
+        "question": "Can the reader follow without another connector?",
+        "cueSec": 5.7,
+        "untilSec": 11.2
+      },
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep07-en-s75-natural-referencing-examples",
-      "startSec": 2359,
+      "startSec": 2331.4463,
       "kind": "worked_example",
       "eyebrow": "COHESION UPGRADE · DEMONSTRATIVE REFERENCING",
       "headline": "Swap \"Furthermore, the Government...\" → \"This Policy / Such Incentives\"",
@@ -2524,42 +2601,44 @@
         "Such incentives",
         "these economic gains"
       ],
-      "highlightOffsetSec": 11,
+      "highlightOffsetSec": 8.887,
       "steps": [
         "Demonstrative pronouns weave ideas directly back to previous nouns.",
         "Eliminates generic transition stickers stuck onto sentence fronts."
       ],
       "stepOffsetsSec": [
-        12,
-        19
+        9.887,
+        16.887
       ],
-      "answerReveal": "Tighter Interwoven Academic Texture → Band 8.0 CC",
-      "answerOffsetSec": 21.5,
-      "endSec": 2382,
-      "durationSec": 23
+      "answerReveal": "Refer back.",
+      "answerOffsetSec": 17.887,
+      "endSec": 2354.6143,
+      "durationSec": 23.168,
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep07-en-s75b-referencing-to-l1-sweep",
-      "startSec": 2382,
+      "startSec": 2354.6143,
       "kind": "statement",
       "eyebrow": "INTERWOVEN COHESION → PROOFREAD #4",
       "headline": "Direct Noun Referencing Elevates Flow — Next: Thai L1 Grammar Sweep",
       "lines": [
         "Referencing the prior noun beats slapping a linker on every sentence",
         "Creates a sophisticated, interwoven texture across paragraphs",
-        "Item #4 targets high-frequency Thai L1 (and universal L2) traps"
+        "Check language transfer."
       ],
       "lineOffsetsSec": [
-        2,
-        11,
-        23.2
+        0.15,
+        8.719,
+        16.719
       ],
-      "endSec": 2406,
-      "durationSec": 24
+      "endSec": 2376.3333,
+      "durationSec": 21.719
     },
     {
       "id": "ep07-en-s76-check4-l1-interference",
-      "startSec": 2406,
+      "startSec": 2376.3333,
       "kind": "diagram",
       "eyebrow": "PROOFREAD #4 · L1 INTERFERENCE MECHANICS",
       "headline": "Under Stress, Executive Function Drops & Brain Reverts to Mother Tongue OS",
@@ -2583,14 +2662,14 @@
       "revealOffsetsSec": [
         2,
         12,
-        20.5
+        16.0
       ],
-      "endSec": 2428,
-      "durationSec": 22
+      "endSec": 2398.3333,
+      "durationSec": 22.0
     },
     {
       "id": "ep07-en-s76b-thai-os-grammar-gaps",
-      "startSec": 2428,
+      "startSec": 2398.3333,
       "kind": "comparison",
       "eyebrow": "THAI L1 VS. ENGLISH MECHANICS",
       "headline": "Three Specific Structures Thai Default OS Omits Automatically",
@@ -2604,20 +2683,20 @@
         },
         {
           "label": "Verbs",
-          "left": "No past/present verb conjugation",
-          "right": "Mixes past & present tenses mid-essay"
+          "left": "No conjugation",
+          "right": "Tense shifts"
         }
       ],
       "revealOffsetsSec": [
         6,
-        22.8
+        18.0
       ],
-      "endSec": 2452,
-      "durationSec": 24
+      "endSec": 2422.3333,
+      "durationSec": 24.0
     },
     {
       "id": "ep07-en-s77-check4-search-and-destroy",
-      "startSec": 2452,
+      "startSec": 2422.3333,
       "kind": "roadmap",
       "eyebrow": "PROOFREAD #4 · SEARCH & DESTROY MISSION",
       "headline": "Stop Reading for Ideas — Run a Pure Mechanical Hunt",
@@ -2634,8 +2713,8 @@
         },
         {
           "phase": "3",
-          "title": "Pure Hunt",
-          "detail": "Ruthless sweep — zero idea rewriting here"
+          "title": "Check",
+          "detail": "Avoid rewriting"
         }
       ],
       "revealOffsetsSec": [
@@ -2643,12 +2722,12 @@
         15,
         21
       ],
-      "endSec": 2475,
-      "durationSec": 23
+      "endSec": 2447.7133,
+      "durationSec": 25.38
     },
     {
       "id": "ep07-en-s77b-tense-lock-to-check5",
-      "startSec": 2475,
+      "startSec": 2447.7133,
       "kind": "statement",
       "eyebrow": "L1 SWEEP COMPLETE → PROOFREAD #5",
       "headline": "Lock Past/Present Consistency — Then Run the Final Conclusion Check",
@@ -2658,16 +2737,16 @@
         "Item #5: verify your conclusion restates your exact position cleanly"
       ],
       "lineOffsetsSec": [
-        6,
-        15,
-        24.1
+        3.62,
+        12.62,
+        17.62
       ],
-      "endSec": 2500,
-      "durationSec": 25
+      "endSec": 2470.3333,
+      "durationSec": 22.62
     },
     {
       "id": "ep07-en-s78-check5-sudden-inspiration-trap",
-      "startSec": 2500,
+      "startSec": 2470.3333,
       "kind": "worked_example",
       "eyebrow": "PROOFREAD #5 · THE SUDDEN INSPIRATION TRAP",
       "headline": "NEVER Shove a Brand-New Argument Into Your Conclusion at Minute 38",
@@ -2685,34 +2764,38 @@
         9,
         19.5
       ],
-      "answerReveal": "Summary Only — Protect Essay Balance!",
-      "answerOffsetSec": 21.5,
-      "endSec": 2523,
-      "durationSec": 23,
-      "highlightOffsetSec": 7.13
+      "answerReveal": "Summarise only.",
+      "answerOffsetSec": 20.0,
+      "endSec": 2496.0673,
+      "durationSec": 25.734,
+      "highlightOffsetSec": 7.13,
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep07-en-s78b-wrap-up-proven-package",
-      "startSec": 2523,
+      "startSec": 2496.0673,
       "kind": "statement",
       "eyebrow": "THE CONCLUSION’S ONLY JOB",
       "headline": "Wrap Up ONLY What You Have Rigorously Proven in Body 1 & Body 2",
       "lines": [
         "A new argument at Min 38 has zero PEEL support & throws balance off",
         "Confirm your conclusion strictly reflects proven body arguments",
-        "Now recap the complete Band 8.0 Task 2 system end to end"
+        "Task 2 recap"
       ],
       "lineOffsetsSec": [
-        6,
-        15,
-        24.2
+        3.266,
+        12.266,
+        18.266
       ],
-      "endSec": 2548,
-      "durationSec": 25
+      "endSec": 2519.1333,
+      "durationSec": 23.066,
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep07-en-s79-recap-part1-clock-types",
-      "startSec": 2548,
+      "startSec": 2519.1333,
       "kind": "diagram",
       "eyebrow": "MASTERCLASS RECAP · PART 1",
       "headline": "Vocab Myth Busted · 5–30–5 Clock · 5 Distinct Essay Blueprints",
@@ -2729,21 +2812,21 @@
         },
         {
           "step": "3",
-          "title": "Zero Molds",
-          "detail": "Never use shopping mall blueprints for a house"
+          "title": "Templates",
+          "detail": "Adapt to task."
         }
       ],
       "revealOffsetsSec": [
-        4,
-        15,
-        27.8
+        3.2,
+        14.2,
+        23.2
       ],
-      "endSec": 2577,
-      "durationSec": 29
+      "endSec": 2547.3333,
+      "durationSec": 28.2
     },
     {
       "id": "ep07-en-s80-recap-part2-peel-proofread",
-      "startSec": 2577,
+      "startSec": 2547.3333,
       "kind": "diagram",
       "eyebrow": "MASTERCLASS RECAP · PART 2",
       "headline": "PEEL Depth Engine + 5-Point L1 Sweep = Engineering an Argument",
@@ -2769,8 +2852,8 @@
         "proofreading checklist",
         "engineering an argument"
       ],
-      "endSec": 2606,
-      "durationSec": 29,
+      "endSec": 2577.1073,
+      "durationSec": 29.774,
       "revealOffsetsSec": [
         1.83,
         15.51,
@@ -2779,7 +2862,7 @@
     },
     {
       "id": "ep07-en-s81-beyond-the-exam",
-      "startSec": 2606,
+      "startSec": 2577.1073,
       "kind": "statement",
       "eyebrow": "FINAL REFLECTION",
       "headline": "What If PEEL & Structural Clarity Are Far Bigger Than an English Test?",
@@ -2789,16 +2872,16 @@
         "Pause and ask: where else does rigorous persuasion change outcomes?"
       ],
       "lineOffsetsSec": [
-        3,
-        12,
-        18
+        2.226,
+        11.226,
+        17.226
       ],
-      "endSec": 2627,
-      "durationSec": 21
+      "endSec": 2599.2693,
+      "durationSec": 22.162
     },
     {
       "id": "ep07-en-s81b-real-world-pitches",
-      "startSec": 2627,
+      "startSec": 2599.2693,
       "kind": "diagram",
       "eyebrow": "EVERYDAY PERSUASION HABITS",
       "headline": "Pitching Your Boss, Negotiating Contracts, or Winning Over a Skeptic",
@@ -2820,16 +2903,16 @@
         }
       ],
       "revealOffsetsSec": [
-        5,
-        13,
-        19
+        3.064,
+        11.064,
+        17.064
       ],
-      "endSec": 2648,
-      "durationSec": 21
+      "endSec": 2622.0743,
+      "durationSec": 22.805
     },
     {
       "id": "ep07-en-s82-more-persuasive-human",
-      "startSec": 2648,
+      "startSec": 2622.0743,
       "kind": "comparison",
       "eyebrow": "REAL-WORLD SUPERPOWER",
       "headline": "Replacing Shallow Lists With 1 Causally Linked Idea Transforms Persuasion",
@@ -2851,16 +2934,16 @@
         "superficial points",
         "persuasive"
       ],
-      "endSec": 2674,
-      "durationSec": 26,
+      "endSec": 2644.3333,
+      "durationSec": 22.259,
       "revealOffsetsSec": [
-        5.47,
-        18.17
+        1.729,
+        14.429
       ]
     },
     {
       "id": "ep07-en-s83-closing-architecture-of-persuasion",
-      "startSec": 2674,
+      "startSec": 2644.3333,
       "kind": "hero",
       "eyebrow": "EP 07 COMPLETE · THE ARCHITECTURE OF PERSUASION",
       "headline": "Build Thoughts So Solid the Reader Has No Choice but to Respect Them",
@@ -2888,7 +2971,7 @@
         8,
         14.5
       ],
-      "endSec": 2699.877,
+      "endSec": 2670.2103,
       "durationSec": 25.877
     }
   ]

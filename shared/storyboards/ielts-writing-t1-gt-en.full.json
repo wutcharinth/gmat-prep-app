@@ -5,10 +5,10 @@
   "lang": "en",
   "title": "IELTS General Training Writing Task 1: The Three-Register Matrix & Letter Masterclass",
   "targetBadge": "Band 8.0+",
-  "headerLabel": "EP 06 · WRITING T1 GT",
+  "headerLabel": "IELTS · EP 06 · WRITING T1 GT",
   "audioPolicy": "original_notebooklm_only_zero_music_zero_synthetic_tts",
   "clipStartSec": 0,
-  "clipEndSec": 2897.455,
+  "clipEndSec": 2852.58,
   "slides": [
     {
       "id": "ep06-en-s01-sydney-engineer-stakes",
@@ -30,9 +30,9 @@
           "note": "Apartment packed — IELTS GT is the final step"
         },
         {
-          "label": "TASK",
-          "value": "Task 1 Letter",
-          "note": "Writes what feels like a persuasive letter"
+          "label": "Task 1",
+          "value": "Letter",
+          "note": "Address the reader"
         }
       ],
       "revealCuePatterns": [
@@ -40,8 +40,8 @@
         "Sydney",
         "final hurdle"
       ],
-      "endSec": 28,
-      "durationSec": 28,
+      "endSec": 29.81,
+      "durationSec": 29.81,
       "revealOffsetsSec": [
         3.11,
         13.97,
@@ -50,7 +50,7 @@
     },
     {
       "id": "ep06-en-s02-one-letter-s-denial",
-      "startSec": 28,
+      "startSec": 29.81,
       "kind": "worked_example",
       "eyebrow": "THE BRUTAL VERDICT",
       "headline": "Two Weeks Later: Visa Stalled Over a Single Letter \"S\"",
@@ -61,28 +61,28 @@
       ],
       "steps": [
         "Results arrive two weeks later — misses the required score.",
-        "One detailed idea fails when the prompt specifies plural \"ideas\"."
+        "The prompt asks for several."
       ],
-      "answerReveal": "One Missing Plural Detail Can Stall an Entire Visa",
-      "answerCuePattern": "ideas",
-      "endSec": 56,
-      "durationSec": 28,
-      "highlightOffsetSec": 5.04,
+      "answerReveal": "Is one enough?",
+      "answerCuePattern": "one brilliant",
+      "endSec": 59.8,
+      "durationSec": 29.99,
+      "highlightOffsetSec": 3.23,
       "stepOffsetsSec": [
-        8.29,
-        25.31
+        6.48,
+        23.5
       ],
-      "answerOffsetSec": 25.66
+      "answerOffsetSec": 23.85
     },
     {
       "id": "ep06-en-s03-hidden-trapdoors",
-      "startSec": 56,
+      "startSec": 59.8,
       "kind": "statement",
       "eyebrow": "HIDDEN LANGUAGE TRAPDOORS",
       "headline": "One Plural Noun or Tone Slip Creates a Massive Bottleneck",
       "lines": [
         "The plural trap trips thousands of capable professionals yearly",
-        "A tiny social-tone mismatch caps scores despite strong fluency",
+        "Tone should suit the person receiving your letter",
         "Core hurdle for skilled migration worldwide"
       ],
       "lineCuePatterns": [
@@ -90,17 +90,17 @@
         "thousands of times",
         "social tone"
       ],
-      "endSec": 84,
-      "durationSec": 28,
+      "endSec": 85.537,
+      "durationSec": 25.737,
       "lineOffsetsSec": [
-        7.41,
-        16.75,
-        25.37
+        3.61,
+        12.95,
+        21.57
       ]
     },
     {
       "id": "ep06-en-s04-migration-gravity-rules",
-      "startSec": 84,
+      "startSec": 85.537,
       "kind": "diagram",
       "eyebrow": "SKILLED MIGRATION GATEWAY",
       "headline": "Demystifying GT Task 1 for AU, CA, NZ & UK Pathways",
@@ -126,17 +126,17 @@
         "gravity",
         "Writing Task 1"
       ],
-      "endSec": 112,
-      "durationSec": 28,
+      "endSec": 114.516,
+      "durationSec": 28.979,
       "revealOffsetsSec": [
-        5.07,
-        11.29,
-        24.77
+        4.323,
+        9.753,
+        23.233
       ]
     },
     {
       "id": "ep06-en-s05-masterclass-mission",
-      "startSec": 112,
+      "startSec": 114.516,
       "kind": "roadmap",
       "eyebrow": "2026 EXHAUSTIVE MASTERCLASS",
       "headline": "Total Control Over Tone, Register & Bullet Execution",
@@ -163,11 +163,11 @@
         "subjective"
       ],
       "endSec": 140,
-      "durationSec": 28,
+      "durationSec": 25.484,
       "revealOffsetsSec": [
-        7.09,
-        17.17,
-        21.23
+        4.574,
+        14.654,
+        18.714
       ]
     },
     {
@@ -218,8 +218,8 @@
         "exact metrics",
         "Thailand"
       ],
-      "endSec": 196,
-      "durationSec": 28,
+      "endSec": 197.912,
+      "durationSec": 29.912,
       "lineOffsetsSec": [
         5.49,
         13.97,
@@ -228,7 +228,7 @@
     },
     {
       "id": "ep06-en-s08-idp-thailand-hybrid-2026",
-      "startSec": 196,
+      "startSec": 197.912,
       "kind": "comparison",
       "eyebrow": "IDP THAILAND · 2026 DELIVERY UPDATE",
       "headline": "How the IELTS Testing Landscape Is Evolving in Thailand",
@@ -250,16 +250,22 @@
         "October 6th",
         "writing on paper"
       ],
-      "endSec": 224,
-      "durationSec": 28,
+      "endSec": 227.102,
+      "durationSec": 29.19,
       "revealOffsetsSec": [
-        11.89,
-        25.37
-      ]
+        9.978,
+        23.458
+      ],
+      "guide": {
+        "subject": "Test arrangements",
+        "question": "Which options should you confirm locally?",
+        "cueSec": 1.948,
+        "untilSec": 9.978
+      }
     },
     {
       "id": "ep06-en-s09-pencil-finality",
-      "startSec": 224,
+      "startSec": 227.102,
       "kind": "statement",
       "eyebrow": "PAPER VS. KEYBOARD PLANNING",
       "headline": "On Paper You Cannot Copy-Paste — Plan With Finality Upfront",
@@ -273,17 +279,17 @@
         "copy paste",
         "finality"
       ],
-      "endSec": 251,
-      "durationSec": 27,
+      "endSec": 253.245,
+      "durationSec": 26.143,
       "lineOffsetsSec": [
-        4.33,
-        19.63,
-        25.09
+        1.228,
+        16.528,
+        21.988
       ]
     },
     {
       "id": "ep06-en-s10-approximate-equating",
-      "startSec": 251,
+      "startSec": 253.245,
       "kind": "comparison",
       "eyebrow": "OFFICIAL SCORING CLARITY",
       "headline": "Reading Tables Are Approximate Averages — Writing Rubric Is Fixed",
@@ -306,11 +312,17 @@
         "vary slightly"
       ],
       "endSec": 281,
-      "durationSec": 30,
+      "durationSec": 27.755,
       "revealOffsetsSec": [
-        18.15,
-        22.01
-      ]
+        15.905,
+        19.765
+      ],
+      "guide": {
+        "subject": "Raw scores and writing criteria",
+        "question": "Which skill uses a count of correct answers?",
+        "cueSec": 4.575,
+        "untilSec": 15.905
+      }
     },
     {
       "id": "ep06-en-s11-fixed-writing-rubric",
@@ -331,8 +343,8 @@
         },
         {
           "step": "3",
-          "title": "Universal Rules",
-          "detail": "Same bar on every test version worldwide"
+          "title": "Criteria",
+          "detail": "Same standard"
         }
       ],
       "revealCuePatterns": [
@@ -340,17 +352,19 @@
         "rigorously fixed",
         "rules are the rules"
       ],
-      "endSec": 309,
-      "durationSec": 28,
+      "endSec": 311.8,
+      "durationSec": 30.8,
       "revealOffsetsSec": [
         7.31,
         20.95,
         25.95
-      ]
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep06-en-s12-task-constraints-sweet-spot",
-      "startSec": 309,
+      "startSec": 311.8,
       "kind": "math_board",
       "eyebrow": "GT TASK 1 CONSTRAINTS",
       "headline": "20 Minutes · 3 Mandatory Bullets · 165–200 Word Sweet Spot",
@@ -374,49 +388,57 @@
         "three mandatory"
       ],
       "result": {
-        "label": "Band 8.0+ Length",
-        "value": "165–200 Words",
-        "explanation": "Optimal sweet spot for concrete depth without rushing"
+        "label": "Practice",
+        "value": "165–200 words",
+        "explanation": "Minimum 150"
       },
       "resultTone": "sage",
-      "resultOffsetSec": 29.5,
-      "endSec": 339,
-      "durationSec": 30,
+      "resultOffsetSec": 23.2,
+      "endSec": 339.97,
+      "durationSec": 28.17,
       "itemOffsetsSec": [
-        10.29,
-        18.03
-      ]
+        7.49,
+        15.23
+      ],
+      "guide": {
+        "subject": "A letter with three requests",
+        "question": "How much space will each request need?",
+        "cueSec": 1.99,
+        "untilSec": 7.49
+      },
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep06-en-s13-why-150-is-dangerous",
-      "startSec": 339,
+      "startSec": 339.97,
       "kind": "statement",
       "eyebrow": "THE 150-WORD DANGER ZONE",
-      "headline": "Minimum Is 150 Words — Yet Aiming for 150 Caps Depth",
+      "headline": "Write at least 150 words and develop each point",
       "lines": [
         "Instructions state a 150-word floor — aiming there is risky",
         "Band 8.0 Task Achievement requires deep bullet extension",
-        "You must fully develop and extend all 3 bullet points"
+        "Develop all three bullets."
       ],
       "lineCuePatterns": [
         "minimum of 150",
         "dangerous",
         "fully develop"
       ],
-      "endSec": 366,
-      "durationSec": 27,
+      "endSec": 367.85,
+      "durationSec": 27.88,
       "lineOffsetsSec": [
-        5.75,
-        11.21,
-        24.45
+        4.78,
+        10.24,
+        23.48
       ]
     },
     {
       "id": "ep06-en-s14-skeleton-vs-300-word-trap",
-      "startSec": 366,
+      "startSec": 367.85,
       "kind": "comparison",
       "eyebrow": "GOLDILOCKS LENGTH DISCIPLINE",
-      "headline": "150 = Empty Skeleton · 300 = Anxious Rambling Mess",
+      "headline": "Balance a complete response with the time available",
       "leftTitle": "Too Short (~150 Words)",
       "rightTitle": "Too Long (250–300 Words)",
       "rows": [
@@ -436,11 +458,17 @@
         "250 or 300"
       ],
       "endSec": 394,
-      "durationSec": 28,
+      "durationSec": 26.15,
       "revealOffsetsSec": [
-        11.41,
-        19.19
-      ]
+        9.56,
+        17.34
+      ],
+      "guide": {
+        "subject": "Minimum length → 150 words",
+        "question": "Does each sentence help the reader?",
+        "cueSec": 3.55,
+        "untilSec": 9.56
+      }
     },
     {
       "id": "ep06-en-s15-why-rushing-degrades-gra",
@@ -473,7 +501,7 @@
       "endSec": 420,
       "durationSec": 26,
       "revealOffsetsSec": [
-        8.85,
+        9.58,
         16.17,
         20.47
       ]
@@ -486,16 +514,16 @@
       "headline": "165–200 Forces Discipline — Avoid the Two Instant Score Killers",
       "lines": [
         "Tight length makes every single word pull real weight",
-        "Two isolated fatal flaws cap fluent speakers immediately",
-        "Fatal Flaw #1 (most pervasive): Tone or Register Mismatch"
+        "Check both tone and coverage, even if the writing flows",
+        "Which two problems should you check?"
       ],
       "lineCuePatterns": [
         "pull its weight",
         "two fatal flaws",
-        "most pervasive"
+        "two fatal flaws"
       ],
-      "endSec": 448,
-      "durationSec": 28,
+      "endSec": 448.759,
+      "durationSec": 28.759,
       "lineOffsetsSec": [
         5.55,
         21.99,
@@ -504,7 +532,7 @@
     },
     {
       "id": "ep06-en-s17-actor-breaking-character",
-      "startSec": 448,
+      "startSec": 448.759,
       "kind": "diagram",
       "eyebrow": "FATAL FLAW #1 · TONE MISMATCH",
       "headline": "Tone Mismatch = An Actor Breaking Character Live on Stage",
@@ -526,12 +554,18 @@
         }
       ],
       "revealOffsetsSec": [
-        10.5,
-        19.5,
-        29
+        9.741,
+        18.741,
+        24.241
       ],
       "endSec": 478,
-      "durationSec": 30
+      "durationSec": 29.241,
+      "guide": {
+        "subject": "Picture the recipient",
+        "question": "Would you say that to this person?",
+        "cueSec": 3.781,
+        "untilSec": 9.741
+      }
     },
     {
       "id": "ep06-en-s18-corporate-lawyer-in-living-room",
@@ -551,8 +585,8 @@
       ],
       "answerReveal": "Severe Register Penalty — Not a Big-Word Contest",
       "answerCuePattern": "lexical",
-      "endSec": 505,
-      "durationSec": 27,
+      "endSec": 506.064,
+      "durationSec": 28.064,
       "highlightOffsetSec": 4.86,
       "stepOffsetsSec": [
         8.07,
@@ -562,7 +596,7 @@
     },
     {
       "id": "ep06-en-s19-lexical-resource-redefined",
-      "startSec": 505,
+      "startSec": 506.064,
       "kind": "comparison",
       "eyebrow": "LEXICAL RESOURCE MYTH BUSTED",
       "headline": "Big Words in the Wrong Social Setting Earn a Severe Penalty",
@@ -584,64 +618,52 @@
         "vocabulary contest",
         "appropriateness"
       ],
-      "endSec": 533,
-      "durationSec": 28,
+      "endSec": 533.451,
+      "durationSec": 27.387,
       "revealOffsetsSec": [
-        2.21,
-        21.55
+        1.146,
+        20.486
       ]
     },
     {
       "id": "ep06-en-s20-flaw2-incomplete-bullets",
-      "startSec": 533,
+      "startSec": 533.451,
+      "endSec": 562.9583,
       "kind": "statement",
-      "eyebrow": "FATAL FLAW #2 · INCOMPLETE BULLETS",
-      "headline": "Skipping or Barely Touching 1 Bullet Hard-Caps Task Achievement",
+      "headline": "Did you cover every bullet?",
+      "eyebrow": "IELTS · Practice",
       "lines": [
-        "Saying \"photographic equipment\" to a buddy fails situational fit",
-        "Fatal Flaw #2: skipping, misreading, or under-developing a bullet",
-        "Even a half-sentence afterthought caps Task Achievement hard"
+        "Match the language to the reader.",
+        "Check all three instructions.",
+        "Develop each point clearly."
       ],
-      "lineCuePatterns": [
-        "photographic equipment",
-        "Incomplete bullet",
-        "half a sentence"
-      ],
-      "endSec": 562,
-      "durationSec": 29,
       "lineOffsetsSec": [
-        0.3,
-        16.13,
-        27.05
-      ]
+        2,
+        16,
+        22
+      ],
+      "durationSec": 29.5073
     },
     {
       "id": "ep06-en-s21-band8-three-layers-intro",
-      "startSec": 562,
+      "startSec": 562.9583,
+      "endSec": 583.505,
       "kind": "statement",
-      "eyebrow": "THE BAND 8.0+ MENTAL MODEL",
-      "headline": "Flawless Grammar Cannot Save an Incomplete Prompt Response",
+      "headline": "Check the whole letter",
+      "eyebrow": "IELTS · Practice",
       "lines": [
-        "Skip one directive → Task Achievement is instantly hard-capped",
-        "Even perfect grammar fails if you didn’t follow all instructions",
-        "Band 8.0+ demands surgical precision across 3 distinct layers"
+        "Address each part of the task.",
+        "Use a consistent tone."
       ],
-      "lineCuePatterns": [
-        "hard-kept",
-        "doesn't matter",
-        "three distinct layers"
-      ],
-      "endSec": 591,
-      "durationSec": 29,
       "lineOffsetsSec": [
-        4.21,
-        6.83,
-        27.61
-      ]
+        1,
+        8
+      ],
+      "durationSec": 20.5467
     },
     {
       "id": "ep06-en-s22-three-layer-architecture",
-      "startSec": 591,
+      "startSec": 583.505,
       "kind": "roadmap",
       "eyebrow": "THREE LAYERS OF BAND 8.0+ PRECISION",
       "headline": "Sentence 1 Purpose · Mapped Paragraphs · 100% Consistent Tone",
@@ -658,8 +680,8 @@
         },
         {
           "phase": "L3",
-          "title": "100% Tone Lock",
-          "detail": "Zero character drift greeting → sign-off"
+          "title": "Tone",
+          "detail": "Keep it consistent."
         }
       ],
       "revealCuePatterns": [
@@ -667,17 +689,19 @@
         "one focused paragraph",
         "map directly"
       ],
-      "endSec": 620,
-      "durationSec": 29,
+      "endSec": 609.925,
+      "durationSec": 26.42,
       "revealOffsetsSec": [
-        3.85,
-        13.27,
-        23.65
-      ]
+        0.47,
+        9.89,
+        21.62
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep06-en-s23-three-register-matrix-intro",
-      "startSec": 620,
+      "startSec": 609.925,
       "kind": "diagram",
       "eyebrow": "FOUNDATIONAL ARCHITECTURE",
       "headline": "The Three-Register Tone Matrix Governs Every GT Letter",
@@ -699,16 +723,18 @@
         }
       ],
       "revealOffsetsSec": [
-        2,
-        21.5,
-        26
+        1.2,
+        20.7,
+        25.2
       ],
-      "endSec": 650,
-      "durationSec": 30
+      "endSec": 640.106,
+      "durationSec": 30.181,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep06-en-s24-formal-register-defined",
-      "startSec": 650,
+      "startSec": 640.106,
       "kind": "statement",
       "eyebrow": "REGISTER 1 · FORMAL",
       "headline": "Formal = Unknown Recipient & Zero Personal Relationship",
@@ -722,17 +748,23 @@
         "unknown recipients",
         "do not know"
       ],
-      "endSec": 678,
-      "durationSec": 28,
+      "endSec": 668.787,
+      "durationSec": 28.681,
       "lineOffsetsSec": [
-        11.31,
-        21.39,
-        25.49
-      ]
+        10.329,
+        20.409,
+        24.509
+      ],
+      "guide": {
+        "subject": "An unfamiliar recipient",
+        "question": "How would you open a formal request?",
+        "cueSec": 4.829,
+        "untilSec": 10.329
+      }
     },
     {
       "id": "ep06-en-s25-formal-vs-semiformal-edge",
-      "startSec": 678,
+      "startSec": 668.787,
       "kind": "comparison",
       "eyebrow": "FACELESS ENTITY VS. KNOWN BOUNDARY",
       "headline": "City Council / Airline = Formal · Known Name + Boundary = Semi",
@@ -754,16 +786,16 @@
         "city council",
         "most nuanced"
       ],
-      "endSec": 706,
-      "durationSec": 28,
+      "endSec": 697.744,
+      "durationSec": 28.957,
       "revealOffsetsSec": [
-        4.97,
-        24.85
+        3.308,
+        23.188
       ]
     },
     {
       "id": "ep06-en-s26-semiformal-defined",
-      "startSec": 706,
+      "startSec": 697.744,
       "kind": "diagram",
       "eyebrow": "REGISTER 2 · SEMI-FORMAL",
       "headline": "You Know Their Name — Yet They Are NOT Your Casual Peer",
@@ -789,17 +821,17 @@
         "landlord",
         "neighbor"
       ],
-      "endSec": 732,
-      "durationSec": 26,
+      "endSec": 721.125,
+      "durationSec": 23.381,
       "revealOffsetsSec": [
-        2.99,
-        14.49,
-        18.51
+        0.371,
+        11.871,
+        15.891
       ]
     },
     {
       "id": "ep06-en-s27-informal-defined",
-      "startSec": 732,
+      "startSec": 721.125,
       "kind": "comparison",
       "eyebrow": "REGISTER 3 · INFORMAL",
       "headline": "Respectful Hierarchy = Semi-Formal · Friends & Family = Informal",
@@ -821,8 +853,8 @@
         "hierarchy",
         "close friends"
       ],
-      "endSec": 760,
-      "durationSec": 28,
+      "endSec": 749.125,
+      "durationSec": 28.0,
       "revealOffsetsSec": [
         0.3,
         8.29
@@ -830,7 +862,7 @@
     },
     {
       "id": "ep06-en-s28-opening-formal",
-      "startSec": 760,
+      "startSec": 749.125,
       "kind": "worked_example",
       "eyebrow": "MECHANICS #1 · FORMAL OPENING",
       "headline": "Signal Your Register From Word One: \"Dear Sir or Madam,\"",
@@ -844,19 +876,21 @@
         "Greeting immediately signals formal register to the examiner.",
         "Direct purpose in Sentence 1 — completely devoid of emotion."
       ],
-      "answerReveal": "Zero Small Talk — Straight to Official Purpose",
-      "answerOffsetSec": 27,
-      "endSec": 788,
-      "durationSec": 28,
+      "answerReveal": "State your purpose.",
+      "answerOffsetSec": 24.0,
+      "endSec": 777.925,
+      "durationSec": 28.8,
       "highlightOffsetSec": 15.19,
       "stepOffsetsSec": [
         15.44,
         21.29
-      ]
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep06-en-s29-opening-semiformal",
-      "startSec": 788,
+      "startSec": 777.925,
       "kind": "comparison",
       "eyebrow": "MECHANICS #1 · FORMAL VS. SEMI-FORMAL OPENINGS",
       "headline": "Formal Skips Small Talk · Semi-Formal Uses Surname + Brief Warmth",
@@ -878,16 +912,16 @@
         "small talk",
         "Henderson"
       ],
-      "endSec": 814,
-      "durationSec": 26,
+      "endSec": 803.125,
+      "durationSec": 25.2,
       "revealOffsetsSec": [
-        4.27,
-        15.31
+        3.47,
+        14.51
       ]
     },
     {
       "id": "ep06-en-s30-opening-semiformal-to-informal",
-      "startSec": 814,
+      "startSec": 803.125,
       "kind": "worked_example",
       "eyebrow": "SEMI-FORMAL MODEL → INFORMAL GREETING",
       "headline": "Acknowledge the Human Connection Without Dropping Boundaries",
@@ -899,12 +933,12 @@
       ],
       "steps": [
         "Softens approach without sounding rude or overly buddy-buddy.",
-        "Informal shifts to first names only: \"Dear Alex,\" or \"Hi Maya,\"."
+        "Dear Alex,"
       ],
-      "answerReveal": "Informal Opens With Authentic Spoken Warmth",
+      "answerReveal": "Use a friendly opening.",
       "answerCuePattern": "Alex",
-      "endSec": 841,
-      "durationSec": 27,
+      "endSec": 832.315,
+      "durationSec": 29.19,
       "highlightOffsetSec": 8.31,
       "stepOffsetsSec": [
         14.79,
@@ -914,7 +948,7 @@
     },
     {
       "id": "ep06-en-s31-informal-openings-contractions-intro",
-      "startSec": 841,
+      "startSec": 832.315,
       "kind": "statement",
       "eyebrow": "INFORMAL OPENINGS & CONTRACTION RULES",
       "headline": "Mirror Spoken Conversation — Now Master the Contraction Rule",
@@ -928,17 +962,17 @@
         "exclamation points",
         "contractions"
       ],
-      "endSec": 870,
-      "durationSec": 29,
+      "endSec": 860.773,
+      "durationSec": 28.458,
       "lineOffsetsSec": [
-        0.3,
-        11.11,
-        24.95
+        0.15,
+        8.92,
+        22.76
       ]
     },
     {
       "id": "ep06-en-s32-contractions-psychology",
-      "startSec": 870,
+      "startSec": 860.773,
       "kind": "diagram",
       "eyebrow": "MECHANICS #2 · CONTRACTIONS",
       "headline": "Contractions Signal Speed & Intimacy in Spoken English",
@@ -955,21 +989,29 @@
         },
         {
           "step": "3",
-          "title": "Strict Rubric",
-          "detail": "IELTS enforces hard lines across registers"
+          "title": "Tone",
+          "detail": "Fit the reader."
         }
       ],
       "revealOffsetsSec": [
-        11,
-        20,
-        27.6
+        9.352,
+        18.352,
+        22.352
       ],
-      "endSec": 898,
-      "durationSec": 28
+      "endSec": 888.095,
+      "durationSec": 27.322,
+      "guide": {
+        "subject": "I am → I’m",
+        "question": "How does the shorter form sound?",
+        "cueSec": 3.852,
+        "untilSec": 9.352
+      },
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep06-en-s33-formal-contractions-banned",
-      "startSec": 898,
+      "startSec": 888.095,
       "kind": "comparison",
       "eyebrow": "FORMAL REGISTER · ZERO CONTRACTIONS",
       "headline": "Contractions Are 100% BANNED in Formal Letters",
@@ -991,16 +1033,16 @@
         "completely banned",
         "cannot accept"
       ],
-      "endSec": 924,
-      "durationSec": 26,
+      "endSec": 913.125,
+      "durationSec": 25.03,
       "revealOffsetsSec": [
-        2.51,
-        11.47
+        1.54,
+        10.5
       ]
     },
     {
       "id": "ep06-en-s34-semiformal-tightrope",
-      "startSec": 924,
+      "startSec": 913.125,
       "kind": "statement",
       "eyebrow": "SEMI-FORMAL · THE TIGHTROPE WALK",
       "headline": "Semi-Formal Allows Light Contractions — Safer to Minimize Them",
@@ -1012,81 +1054,50 @@
       "lineOffsetsSec": [
         1,
         11,
-        28.2
+        22.0
       ],
-      "endSec": 953,
-      "durationSec": 29
+      "endSec": 942.125,
+      "durationSec": 29.0
     },
     {
       "id": "ep06-en-s35-informal-contractions-required",
-      "startSec": 953,
-      "kind": "comparison",
-      "eyebrow": "INFORMAL REGISTER · CONTRACTIONS REQUIRED",
-      "headline": "Skipping Contractions to a Best Friend Breaks Character",
-      "leftTitle": "Robot / Hostage Tone",
-      "rightTitle": "Required Informal Cadence",
-      "rows": [
-        {
-          "label": "Line",
-          "left": "\"I do not know... I cannot wait to see you.\"",
-          "right": "\"I don’t know... I can’t wait to see you!\""
-        },
-        {
-          "label": "Verdict",
-          "left": "Sounds bizarre → register penalty",
-          "right": "Contractions REQUIRED for Band 8+"
-        }
+      "startSec": 942.125,
+      "endSec": 955.25,
+      "kind": "statement",
+      "headline": "A note to a friend",
+      "eyebrow": "IELTS · Practice",
+      "lines": [
+        "I do not know → I don’t know",
+        "Contractions are optional."
       ],
-      "revealCuePatterns": [
-        "absolutely required",
-        "hostage"
+      "lineOffsetsSec": [
+        0.6,
+        5
       ],
-      "endSec": 982,
-      "durationSec": 29,
-      "revealOffsetsSec": [
-        6.21,
-        23.19
-      ]
+      "durationSec": 13.125,
+      "speechWarranted": true,
+      "pacingReason": "The edited conversation moves on here. Hold the final line through the end of the spoken idea."
     },
     {
       "id": "ep06-en-s36-vocab-across-matrix-formal",
-      "startSec": 982,
-      "kind": "diagram",
-      "eyebrow": "MECHANICS #3 · VOCABULARY ACROSS REGISTERS",
-      "headline": "Track One Idea (\"Fix a Problem\") Across All Three Registers",
-      "nodes": [
-        {
-          "step": "1",
-          "title": "Apostrophe Test",
-          "detail": "Tiny marks prove social intelligence"
-        },
-        {
-          "step": "2",
-          "title": "Latin Admin Tone",
-          "detail": "Formal relies on Latin administrative phrasing"
-        },
-        {
-          "step": "3",
-          "title": "Formal Phrasing",
-          "detail": "\"Rectify the inconvenience / enclosed docs\""
-        }
+      "startSec": 955.25,
+      "endSec": 978.1477,
+      "kind": "statement",
+      "headline": "How formal is the request?",
+      "eyebrow": "IELTS · Practice",
+      "lines": [
+        "The problem needs fixing.",
+        "Formal · rectify the inconvenience"
       ],
-      "revealCuePatterns": [
-        "apostrophe",
-        "Latin-based",
-        "rectify"
+      "lineOffsetsSec": [
+        6,
+        14
       ],
-      "endSec": 1012,
-      "durationSec": 30,
-      "revealOffsetsSec": [
-        5.57,
-        22.93,
-        28.25
-      ]
+      "durationSec": 22.8977
     },
     {
       "id": "ep06-en-s37-vocab-semiformal-vs-informal",
-      "startSec": 1012,
+      "startSec": 978.1477,
       "kind": "comparison",
       "eyebrow": "SEMI-FORMAL VS. INFORMAL WORDING",
       "headline": "\"Sort Out This Issue\" (Semi) vs. \"Huge Hassle / Fix This\" (Informal)",
@@ -1108,16 +1119,22 @@
         "sort out",
         "grounded"
       ],
-      "endSec": 1040,
-      "durationSec": 28,
+      "endSec": 1006.5167,
+      "durationSec": 28.369,
       "revealOffsetsSec": [
-        18.15,
-        25.55
-      ]
+        14.919,
+        22.319
+      ],
+      "guide": {
+        "subject": "Same problem, different audience",
+        "question": "What would you say to a friend? To a manager?",
+        "cueSec": 3.429,
+        "untilSec": 14.919
+      }
     },
     {
       "id": "ep06-en-s38-wardrobe-to-signoffs",
-      "startSec": 1040,
+      "startSec": 1006.5167,
       "kind": "statement",
       "eyebrow": "MATCHING THE WARDROBE TO THE OCCASION",
       "headline": "Phrasal Verbs Fit Friends — Next: The Rigid British Sign-Off Rule",
@@ -1131,17 +1148,17 @@
         "huge hassle",
         "wardrobe"
       ],
-      "endSec": 1066,
-      "durationSec": 26,
+      "endSec": 1028.9167,
+      "durationSec": 22.4,
       "lineOffsetsSec": [
-        3.95,
-        8.53,
-        12.93
+        0.35,
+        4.93,
+        9.33
       ]
     },
     {
       "id": "ep06-en-s39-signoff-rule1-formal",
-      "startSec": 1066,
+      "startSec": 1028.9167,
       "kind": "roadmap",
       "eyebrow": "MECHANICS #4 · RIGID SIGN-OFF PAIRING",
       "headline": "Rule 1: \"Dear Sir or Madam,\" Always Pairs With \"Yours faithfully,\"",
@@ -1167,17 +1184,23 @@
         "yours faithfully",
         "full name"
       ],
-      "endSec": 1094,
-      "durationSec": 28,
+      "endSec": 1057.6617,
+      "durationSec": 28.745,
       "revealOffsetsSec": [
         16.33,
         22.23,
         24.59
-      ]
+      ],
+      "guide": {
+        "subject": "Look at the greeting",
+        "question": "Do you know the recipient’s name?",
+        "cueSec": 6.74,
+        "untilSec": 16.33
+      }
     },
     {
       "id": "ep06-en-s40-signoff-rules-2-3",
-      "startSec": 1094,
+      "startSec": 1057.6617,
       "kind": "comparison",
       "eyebrow": "SIGN-OFF RULES 2 & 3",
       "headline": "Surname → \"Yours sincerely,\" · First Name → \"Best wishes / Cheers,\"",
@@ -1190,44 +1213,48 @@
           "right": "Dear Sam, / Hi Sam, (first name)"
         },
         {
-          "label": "Sign-Off",
-          "left": "Yours sincerely, + Full Name",
-          "right": "Best wishes / Cheers, + First Name ONLY"
+          "label": "Close",
+          "left": "Yours sincerely",
+          "right": "Best wishes"
         }
       ],
       "revealCuePatterns": [
         "yours sincerely",
         "first name only"
       ],
-      "endSec": 1122,
-      "durationSec": 28,
+      "endSec": 1087.7167,
+      "durationSec": 30.055,
       "revealOffsetsSec": [
-        7.61,
-        24.59
-      ]
+        6.865,
+        23.845
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep06-en-s41-why-yours-faithfully",
-      "startSec": 1122,
+      "startSec": 1087.7167,
       "kind": "statement",
       "eyebrow": "THE \"YOURS FAITHFULLY\" PARADOX",
       "headline": "Why Pledge \"Faithfulness\" to a Faceless Water Department?",
       "lines": [
         "Modern English links \"faithful\" to romantic or emotional loyalty",
         "Feels contradictory when writing a complaint to total strangers",
-        "The answer lies in centuries of British mercantile & legal history"
+        "Why “faithfully”?"
       ],
       "lineOffsetsSec": [
-        2,
-        13,
-        25.2
+        0.15,
+        10.2,
+        19.2
       ],
-      "endSec": 1148,
-      "durationSec": 26
+      "endSec": 1111.7167,
+      "durationSec": 24.0,
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep06-en-s42-mercantile-legal-handshake",
-      "startSec": 1148,
+      "startSec": 1111.7167,
       "kind": "comparison",
       "eyebrow": "HISTORICAL ORIGIN · FACTUAL TRUTH",
       "headline": "\"Yours Faithfully\" = Faithful to the Facts, Not Emotional Loyalty",
@@ -1240,25 +1267,33 @@
           "right": "Legalistic handshake: faithful to facts"
         },
         {
-          "label": "Purpose",
-          "left": "Feels awkward to modern test takers",
-          "right": "Certifies factual truth of document"
+          "label": "Use",
+          "left": "Unfamiliar",
+          "right": "Conventional"
         }
       ],
       "revealCuePatterns": [
         "British etiquette",
         "factual truth"
       ],
-      "endSec": 1177,
-      "durationSec": 29,
+      "endSec": 1142.7167,
+      "durationSec": 31.0,
       "revealOffsetsSec": [
-        14.43,
-        26.81
-      ]
+        13.63,
+        26.01
+      ],
+      "guide": {
+        "subject": "Signing off",
+        "question": "Which closing fits an unnamed recipient?",
+        "cueSec": 6.22,
+        "untilSec": 13.63
+      },
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep06-en-s43-cultural-gatekeepers",
-      "startSec": 1177,
+      "startSec": 1142.7167,
       "kind": "statement",
       "eyebrow": "WHY 2026 IELTS ENFORCES IT",
       "headline": "Language Tests Act as Cultural Gatekeepers for Host Countries",
@@ -1272,17 +1307,17 @@
         "archaic",
         "cultural gatekeepers"
       ],
-      "endSec": 1205,
-      "durationSec": 28,
+      "endSec": 1167.9167,
+      "durationSec": 25.2,
       "lineOffsetsSec": [
-        5.69,
-        16.99,
-        20.39
+        2.89,
+        14.19,
+        17.59
       ]
     },
     {
       "id": "ep06-en-s44-cultural-homework-compliance",
-      "startSec": 1205,
+      "startSec": 1167.9167,
       "kind": "diagram",
       "eyebrow": "SIGNALLING CULTURAL FLUENCY",
       "headline": "Get the Handshake Right — Prove You Did the Cultural Homework",
@@ -1306,38 +1341,40 @@
       "revealOffsetsSec": [
         2,
         12,
-        28.4
+        23.0
       ],
-      "endSec": 1234,
-      "durationSec": 29
+      "endSec": 1196.9167,
+      "durationSec": 29.0
     },
     {
       "id": "ep06-en-s45-theory-to-exam-room",
-      "startSec": 1234,
+      "startSec": 1196.9167,
       "kind": "statement",
       "eyebrow": "FROM THEORY TO LIVE MAKEOVER",
       "headline": "When the 20-Min Clock Ticks, Watch How Theory Fails or Wins",
       "lines": [
         "No need to love the idiom — just execute the compliance check",
         "Under 20-minute panic, beautiful theory often evaporates",
-        "Next: watch a real-world Band 6.0 letter vs. Band 8.5 Masterclass"
+        "Compare two letters."
       ],
       "lineCuePatterns": [
         "compliance check",
         "20 minutes",
         "vanishes"
       ],
-      "endSec": 1262,
-      "durationSec": 28,
+      "endSec": 1227.7167,
+      "durationSec": 30.8,
       "lineOffsetsSec": [
         7.03,
         20.07,
         25.15
-      ]
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep06-en-s46-camera-prompt-setup",
-      "startSec": 1262,
+      "startSec": 1227.7167,
       "kind": "roadmap",
       "eyebrow": "LIVE MAKEOVER · BROKEN CAMERA SCENARIO",
       "headline": "Prompt: You Accidentally Damaged a Friend’s Borrowed Camera Lens",
@@ -1354,21 +1391,21 @@
         },
         {
           "phase": "B3",
-          "title": "Suggest Meeting",
-          "detail": "Suggest when you can meet to return it"
+          "title": "Return",
+          "detail": "When can you meet?"
         }
       ],
       "revealOffsetsSec": [
-        4,
-        14,
-        27.3
+        1.2,
+        11.2,
+        20.2
       ],
-      "endSec": 1290,
-      "durationSec": 28
+      "endSec": 1252.9167,
+      "durationSec": 25.2
     },
     {
       "id": "ep06-en-s47-camera-register-and-b6-start",
-      "startSec": 1290,
+      "startSec": 1252.9167,
       "kind": "statement",
       "eyebrow": "STEP 1 REGISTER CHECK → BAND 6.0 DRAFT",
       "headline": "Letter to a Friend = Strictly Informal · Now Hear Band 6.0",
@@ -1382,17 +1419,25 @@
         "band 6.0 attempt",
         "Dear Sir friend Tom"
       ],
-      "endSec": 1318,
-      "durationSec": 28,
+      "endSec": 1283.3127,
+      "durationSec": 30.396,
       "lineOffsetsSec": [
         10.59,
         18.39,
         25.07
-      ]
+      ],
+      "guide": {
+        "subject": "Write to a friend",
+        "question": "How would you start this conversation in person?",
+        "cueSec": 3.68,
+        "untilSec": 10.59
+      },
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep06-en-s48-band6-victorian-lawyer",
-      "startSec": 1318,
+      "startSec": 1283.3127,
       "kind": "worked_example",
       "eyebrow": "BEFORE · BAND 6.0 LETTER AUDIT",
       "headline": "Sounds Like a Victorian Lawyer Texting a Liability Waiver",
@@ -1409,18 +1454,20 @@
       ],
       "answerReveal": "Classic L2 Over-Complication Backfires Hard",
       "answerCuePattern": "Victorian lawyer",
-      "endSec": 1348,
-      "durationSec": 30,
-      "highlightOffsetSec": 3.41,
+      "endSec": 1313.5937,
+      "durationSec": 30.281,
+      "highlightOffsetSec": 1.014,
       "stepOffsetsSec": [
-        9.41,
-        15.55
+        7.014,
+        13.154
       ],
-      "answerOffsetSec": 27.67
+      "answerOffsetSec": 25.274,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep06-en-s49-l2-academic-fallacy",
-      "startSec": 1348,
+      "startSec": 1313.5937,
       "kind": "comparison",
       "eyebrow": "WHY CANDIDATES WRITE LIKE ROBOTS",
       "headline": "The L2 Fallacy: Equating \"Good English\" Strictly With Academic English",
@@ -1433,25 +1480,31 @@
           "right": "Adapts word choice cleanly to context"
         },
         {
-          "label": "Trap",
-          "left": "Thinks \"photographic equipment\" > \"camera\"",
-          "right": "Knows natural peer phrasing wins LR"
+          "label": "Terms",
+          "left": "Photographic equipment",
+          "right": "Camera"
         }
       ],
       "revealCuePatterns": [
         "second language",
         "multi-syllabic"
       ],
-      "endSec": 1376,
-      "durationSec": 28,
+      "endSec": 1340.9067,
+      "durationSec": 27.313,
       "revealOffsetsSec": [
-        14.39,
-        24.91
-      ]
+        11.713,
+        23.123
+      ],
+      "guide": {
+        "subject": "Formal language",
+        "question": "Is sounding formal always a sign of skill?",
+        "cueSec": 1.803,
+        "untilSec": 11.713
+      }
     },
     {
       "id": "ep06-en-s50-band6-tone-deductions",
-      "startSec": 1376,
+      "startSec": 1340.9067,
       "kind": "diagram",
       "eyebrow": "BAND 6.0 DEDUCTIONS · TONE CLASH",
       "headline": "Four Catastrophic Tone Clashes Inside One Short Letter",
@@ -1477,17 +1530,25 @@
         "dear sir friend Tom",
         "hedging"
       ],
-      "endSec": 1404,
-      "durationSec": 28,
+      "endSec": 1369.0447,
+      "durationSec": 28.138,
       "revealOffsetsSec": [
-        12.83,
-        22.47,
-        25.17
-      ]
+        10.84,
+        20.48,
+        23.18
+      ],
+      "guide": {
+        "subject": "Read the letter as its recipient",
+        "question": "Where does the tone suddenly change?",
+        "cueSec": 1.81,
+        "untilSec": 10.84
+      },
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep06-en-s51-band6-bullet2-tense-fail",
-      "startSec": 1404,
+      "startSec": 1369.0447,
       "kind": "worked_example",
       "eyebrow": "BAND 6.0 DEDUCTIONS · BULLET 2 TENSE ERROR",
       "headline": "Prompt Asks \"What You HAVE DONE\" — Writing \"I Will Fix It\" Fails",
@@ -1503,18 +1564,18 @@
       ],
       "answerReveal": "Devastating Tense Error Breaks Timeline Control",
       "answerCuePattern": "I will fix it",
-      "endSec": 1434,
-      "durationSec": 30,
-      "highlightOffsetSec": 22.87,
+      "endSec": 1398.7747,
+      "durationSec": 29.73,
+      "highlightOffsetSec": 20.742,
       "stepOffsetsSec": [
-        23.12,
-        23.47
+        20.992,
+        21.342
       ],
-      "answerOffsetSec": 26.91
+      "answerOffsetSec": 24.782
     },
     {
       "id": "ep06-en-s52-present-perfect-timeline",
-      "startSec": 1434,
+      "startSec": 1398.7747,
       "kind": "comparison",
       "eyebrow": "TIMELINE CONTROL FAILURE",
       "headline": "Promising Future Action Fails to Report What You Have Already Done",
@@ -1536,18 +1597,18 @@
         "devastating tense",
         "present perfect"
       ],
-      "endSec": 1460,
-      "durationSec": 26,
+      "endSec": 1422.9167,
+      "durationSec": 24.142,
       "revealOffsetsSec": [
-        0.3,
-        12.89
+        0.15,
+        11.032
       ]
     },
     {
       "id": "ep06-en-s53-bullet3-dodged",
-      "startSec": 1460,
+      "startSec": 1422.9167,
       "kind": "worked_example",
-      "eyebrow": "BAND 6.0 DEDUCTIONS · BULLET 3 DODGED",
+      "eyebrow": "TASK ACHIEVEMENT · BULLET 3",
       "headline": "\"Inform Me of Your Availability\" Dodges \"Suggest When to Meet\"",
       "prompt": "Bullet 3: \"Suggest when you can meet to return it.\"",
       "statement": "Candidate threw the scheduling burden back onto the friend instead of proposing a time.",
@@ -1558,10 +1619,10 @@
         "Failed Bullet 2 by only promising a future fix.",
         "Dodged Bullet 3 completely — never suggested a day or time."
       ],
-      "answerReveal": "Bullet 3 Marked Incomplete → Hard Band 6.0 Ceiling",
+      "answerReveal": "Suggest a meeting time.",
       "answerCuePattern": "burden",
-      "endSec": 1488,
-      "durationSec": 28,
+      "endSec": 1452.0867,
+      "durationSec": 29.17,
       "highlightOffsetSec": 8.45,
       "stepOffsetsSec": [
         8.7,
@@ -1571,31 +1632,31 @@
     },
     {
       "id": "ep06-en-s54-palette-cleanse-to-b85",
-      "startSec": 1488,
+      "startSec": 1452.0867,
       "kind": "statement",
-      "eyebrow": "BAND 6.0 CEILING → BAND 8.5 UPGRADE",
-      "headline": "Three Stackable Failures Cap at 6.0 — Now Hear Band 8.5 Rhythm",
+      "eyebrow": "LETTER REVISION",
+      "headline": "Listen for three changes in the revised letter",
       "lines": [
-        "Tone clash + broken timeline + dodged bullet = Band 6.0 ceiling",
+        "Check tone, event order and the missing bullet point",
         "Tragedy of over-complication under exam pressure",
-        "Cleanse the palette: listen to Nat’s authentic Band 8.5 letter"
+        "Listen to Nat’s version."
       ],
       "lineCuePatterns": [
         "incomplete",
         "band 6.0",
         "Masterclass upgrade"
       ],
-      "endSec": 1514,
-      "durationSec": 26,
+      "endSec": 1477.9167,
+      "durationSec": 25.83,
       "lineOffsetsSec": [
-        0.3,
-        9.21,
-        22.57
+        0.15,
+        8.04,
+        21.4
       ]
     },
     {
       "id": "ep06-en-s55-band85-opening-narrative",
-      "startSec": 1514,
+      "startSec": 1477.9167,
       "kind": "statement",
       "eyebrow": "AFTER · BAND 8.5 OPENING & BULLET 1",
       "headline": "\"Hi Tom, ... Awkward News About the Sony Camera\" — Vivid Story",
@@ -1609,17 +1670,17 @@
         "muddy step",
         "stone wall"
       ],
-      "endSec": 1542,
-      "durationSec": 28,
+      "endSec": 1504.9167,
+      "durationSec": 27.0,
       "lineOffsetsSec": [
-        0.65,
-        15.61,
-        19.15
+        0.15,
+        14.61,
+        18.15
       ]
     },
     {
       "id": "ep06-en-s56-band85-action-and-close",
-      "startSec": 1542,
+      "startSec": 1504.9167,
       "kind": "statement",
       "eyebrow": "AFTER · BAND 8.5 BULLETS 2 & 3 + SIGN-OFF",
       "headline": "Concrete Repair Done + Specific Friday 6:30 Coffee + \"Best, Nat\"",
@@ -1633,8 +1694,8 @@
         "Thursday",
         "Friday"
       ],
-      "endSec": 1570,
-      "durationSec": 28,
+      "endSec": 1532.9167,
+      "durationSec": 28.0,
       "lineOffsetsSec": [
         6.67,
         14.43,
@@ -1643,7 +1704,7 @@
     },
     {
       "id": "ep06-en-s57-narrative-secret-engine",
-      "startSec": 1570,
+      "startSec": 1532.9167,
       "kind": "diagram",
       "eyebrow": "WHY BAND 8.5 FEELS LIKE A DIFFERENT LANGUAGE",
       "headline": "Authentic Micro-Narrative Is the Secret Engine of Band 8.0+",
@@ -1669,8 +1730,8 @@
         "sympathy",
         "secret engine"
       ],
-      "endSec": 1598,
-      "durationSec": 28,
+      "endSec": 1560.9167,
+      "durationSec": 28.0,
       "revealOffsetsSec": [
         1.93,
         17.23,
@@ -1679,7 +1740,7 @@
     },
     {
       "id": "ep06-en-s58-micronarrative-lexical-payoff",
-      "startSec": 1598,
+      "startSec": 1560.9167,
       "kind": "comparison",
       "eyebrow": "BULLET 1 · MICRO-NARRATIVE PAYOFF",
       "headline": "\"Dropped It on a Rock\" vs. Rain Shower → Muddy Step → Stone Wall",
@@ -1701,8 +1762,8 @@
         "bare minimum",
         "lexical flexibility"
       ],
-      "endSec": 1626,
-      "durationSec": 28,
+      "endSec": 1589.7007,
+      "durationSec": 28.784,
       "revealOffsetsSec": [
         4.11,
         21.91
@@ -1710,7 +1771,7 @@
     },
     {
       "id": "ep06-en-s59-effortless-informal-register",
-      "startSec": 1626,
+      "startSec": 1589.7007,
       "kind": "comparison",
       "eyebrow": "EFFORTLESS INFORMAL REGISTER",
       "headline": "Natural Contractions + Peer Vocabulary Lock In Character 100%",
@@ -1732,16 +1793,16 @@
         "Contractions are everywhere",
         "hassle"
       ],
-      "endSec": 1654,
-      "durationSec": 28,
+      "endSec": 1616.9167,
+      "durationSec": 27.216,
       "revealOffsetsSec": [
-        3.21,
-        21.69
+        2.426,
+        20.906
       ]
     },
     {
       "id": "ep06-en-s60-bullet2-tense-mastery",
-      "startSec": 1654,
+      "startSec": 1616.9167,
       "kind": "worked_example",
       "eyebrow": "BULLET 2 · FLAWLESS TENSE TIMELINE",
       "headline": "Past Simple + Present Perfect Proves the Fix Is Already Underway",
@@ -1758,45 +1819,53 @@
       ],
       "answerReveal": "Action Completed + Grounded Local Detail (\"Siam\")",
       "answerCuePattern": "geographical",
-      "endSec": 1682,
-      "durationSec": 28,
+      "endSec": 1646.9887,
+      "durationSec": 30.072,
       "highlightOffsetSec": 7.01,
       "stepOffsetsSec": [
         12.55,
         17.11
       ],
-      "answerOffsetSec": 25.13
+      "answerOffsetSec": 25.13,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep06-en-s61-bullet3-balanced-to-pitfalls",
-      "startSec": 1682,
+      "startSec": 1646.9887,
       "kind": "statement",
       "eyebrow": "BULLET 3 MASTERED → HIDDEN TRAPDOORS",
       "headline": "Friday 6:30 + Dinner Offer Nails Bullet 3 — Now Expose Trapdoors",
       "lines": [
         "Specific day, time & location cleanly satisfies \"suggest when\"",
         "Offering dinner maintains warm apologetic peer tone effortlessly",
-        "Next critical junction: High-Frequency Pitfalls (\"the trapdoors\")"
+        "Next · common mistakes"
       ],
       "lineCuePatterns": [
         "suggest when",
         "masterfully balanced",
         "critical junction"
       ],
-      "endSec": 1712,
-      "durationSec": 30,
+      "endSec": 1676.4267,
+      "durationSec": 29.438,
       "lineOffsetsSec": [
-        15.31,
-        21.87,
-        28.19
-      ]
+        13.238,
+        19.798,
+        26.118
+      ],
+      "guide": {
+        "subject": "A concrete invitation",
+        "question": "Does your friend know when and where to meet?",
+        "cueSec": 5.428,
+        "untilSec": 13.238
+      }
     },
     {
       "id": "ep06-en-s62-plural-trap-intro",
-      "startSec": 1712,
+      "startSec": 1676.4267,
       "kind": "statement",
       "eyebrow": "TRAPDOOR #1 · THE PLURAL NOUN TRAP",
-      "headline": "Microscopic Prompt Details Silently Cap Non-Native Scores",
+      "headline": "Small details in the prompt can change your response",
       "lines": [
         "High-frequency trapdoors hide inside single words of the prompt",
         "Miss them once → fall straight through every exam sitting",
@@ -1807,17 +1876,17 @@
         "silently destroy",
         "plural noun trap"
       ],
-      "endSec": 1739,
-      "durationSec": 27,
+      "endSec": 1701.9167,
+      "durationSec": 25.49,
       "lineOffsetsSec": [
-        3.55,
-        10.39,
-        20.47
+        2.04,
+        8.88,
+        18.96
       ]
     },
     {
       "id": "ep06-en-s63-improvements-pool-trap",
-      "startSec": 1739,
+      "startSec": 1701.9167,
       "kind": "worked_example",
       "eyebrow": "PLURAL TRAP IN ACTION",
       "headline": "Prompt: \"Suggest Possible IMPROVEMENTS\" — 1 Brilliant Pool Fails",
@@ -1831,59 +1900,38 @@
         "Exploits a strong writer’s urge to craft one gorgeous deep paragraph.",
         "Ignores the plural \"s\" on \"improvements\" in the bullet directive."
       ],
-      "answerReveal": "What Happens to Task Achievement? Watch Next",
-      "answerOffsetSec": 29.1,
-      "endSec": 1769,
-      "durationSec": 30,
+      "answerReveal": "Task covered?",
+      "answerOffsetSec": 27.0,
+      "endSec": 1734.6507,
+      "durationSec": 32.734,
       "highlightOffsetSec": 11.51,
       "stepOffsetsSec": [
         23.71,
         25.93
-      ]
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep06-en-s64-plural-automatic-penalty",
-      "startSec": 1769,
-      "kind": "math_board",
-      "eyebrow": "THE AUTOMATIC TA PENALTY",
-      "headline": "One Gorgeous Idea for a Plural Prompt = Automatic TA Deduction",
-      "prompt": "Prompt Asked for \"Improvements\" (Plural) — Depth Cannot Replace Count",
-      "items": [
-        {
-          "badge": "Written",
-          "value": "1 Pool Idea",
-          "note": "70 words of flawless grammar & vocab",
-          "tone": "gold"
-        },
-        {
-          "badge": "Required",
-          "value": ">= 2 Ideas",
-          "note": "Prompt explicitly specified plural noun",
-          "tone": "terracotta"
-        }
+      "startSec": 1734.6507,
+      "endSec": 1751.125,
+      "kind": "statement",
+      "headline": "Read the plural carefully",
+      "eyebrow": "IELTS · Practice",
+      "lines": [
+        "The prompt asks for improvements.",
+        "Develop more than one suggestion."
       ],
-      "itemCuePatterns": [
-        "best paragraph",
-        "automatically penalized"
+      "lineOffsetsSec": [
+        1,
+        7
       ],
-      "result": {
-        "label": "Hard Rule",
-        "value": "Min 2 Distinct",
-        "explanation": "Always deliver at least two separate items for plurals"
-      },
-      "resultTone": "sage",
-      "resultCuePattern": "only one",
-      "endSec": 1796,
-      "durationSec": 27,
-      "itemOffsetsSec": [
-        4.19,
-        9.85
-      ],
-      "resultOffsetSec": 17.99
+      "durationSec": 16.4743
     },
     {
       "id": "ep06-en-s65-pedantic-pushback",
-      "startSec": 1796,
+      "startSec": 1751.125,
       "kind": "statement",
       "eyebrow": "CANDIDATE PUSHBACK",
       "headline": "\"Why Grade Me on Counting Ideas Instead of English Fluency?\"",
@@ -1895,14 +1943,16 @@
       "lineOffsetsSec": [
         5.5,
         24.5,
-        29
+        26.0
       ],
-      "endSec": 1826,
-      "durationSec": 30
+      "endSec": 1781.925,
+      "durationSec": 30.8,
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep06-en-s65b-real-world-functionality",
-      "startSec": 1826,
+      "startSec": 1781.925,
       "kind": "diagram",
       "eyebrow": "WHY IELTS ENFORCES STRICT COMPLIANCE",
       "headline": "IELTS Tests English as a Vehicle for Real-World Functionality",
@@ -1928,17 +1978,19 @@
         "real-world functionality",
         "professional environment"
       ],
-      "endSec": 1848,
-      "durationSec": 22,
+      "endSec": 1807.159,
+      "durationSec": 25.234,
       "revealOffsetsSec": [
-        7.91,
-        11.01,
-        20.29
-      ]
+        7.11,
+        10.21,
+        19.49
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep06-en-s66-architect-lobby-analogy",
-      "startSec": 1848,
+      "startSec": 1807.159,
       "kind": "comparison",
       "eyebrow": "REAL-WORLD BUSINESS COMMUNICATION",
       "headline": "Architect Analogy: Client Asks for \"Options\" — 1 Design Fails",
@@ -1960,16 +2012,16 @@
         "architect",
         "ultimatum"
       ],
-      "endSec": 1872,
-      "durationSec": 24,
+      "endSec": 1827.125,
+      "durationSec": 19.966,
       "revealOffsetsSec": [
-        1.03,
-        15.23
+        0.15,
+        11.196
       ]
     },
     {
       "id": "ep06-en-s66b-compliance-masquerading",
-      "startSec": 1872,
+      "startSec": 1827.125,
       "kind": "statement",
       "eyebrow": "THE CORE INSIGHT",
       "headline": "A Reading Comprehension & Compliance Test Masquerading as Writing",
@@ -1983,8 +2035,8 @@
         "masquerading",
         "permanent fix"
       ],
-      "endSec": 1892,
-      "durationSec": 20,
+      "endSec": 1848.977,
+      "durationSec": 21.852,
       "lineOffsetsSec": [
         6.95,
         13.01,
@@ -1993,7 +2045,7 @@
     },
     {
       "id": "ep06-en-s67-circle-every-s-fix",
-      "startSec": 1892,
+      "startSec": 1848.977,
       "kind": "roadmap",
       "eyebrow": "PERMANENT FIX · HUNT FOR \"S\"",
       "headline": "Before Drafting, Circle Every Plural Noun in the 3 Bullets",
@@ -2015,35 +2067,35 @@
         }
       ],
       "revealOffsetsSec": [
-        2,
-        10.5,
-        16.5
+        0.15,
+        8.648,
+        14.648
       ],
-      "endSec": 1916,
-      "durationSec": 24
+      "endSec": 1871.125,
+      "durationSec": 22.148
     },
     {
       "id": "ep06-en-s68-trapdoor2-l1-tense-intro",
-      "startSec": 1916,
+      "startSec": 1871.125,
       "kind": "statement",
       "eyebrow": "TRAPDOOR #2 · TENSE ALIGNMENT",
       "headline": "Why Thai L1 Writers Slip Into \"I Will\" on Completed Past Prompts",
       "lines": [
         "Prompt asks \"what you have already tried\" → candidate writes \"I will\"",
         "High-frequency error for Thai learners via L1 interference",
-        "Root cause: a fascinating intersection of comparative linguistics"
+        "Compare how languages mark tense."
       ],
       "lineOffsetsSec": [
         2.5,
         11,
-        19.6
+        15.0
       ],
-      "endSec": 1936,
-      "durationSec": 20
+      "endSec": 1891.125,
+      "durationSec": 20.0
     },
     {
       "id": "ep06-en-s69-inflectional-vs-isolating",
-      "startSec": 1936,
+      "startSec": 1891.125,
       "kind": "comparison",
       "eyebrow": "LINGUISTIC MECHANICS · L1 INTERFERENCE",
       "headline": "English Mutates Verbs for Time · Thai Adds Time Markers Instead",
@@ -2065,8 +2117,8 @@
         "inflectional",
         "isolating languages"
       ],
-      "endSec": 1962,
-      "durationSec": 26,
+      "endSec": 1920.622,
+      "durationSec": 29.497,
       "revealOffsetsSec": [
         1.61,
         21.89
@@ -2074,7 +2126,7 @@
     },
     {
       "id": "ep06-en-s70-time-markers-native-reversion",
-      "startSec": 1962,
+      "startSec": 1920.622,
       "kind": "diagram",
       "eyebrow": "UNDER EXAM PRESSURE",
       "headline": "Under High Stress, the Brain Reverts to Native L1 Architecture",
@@ -2100,17 +2152,17 @@
         "native architecture",
         "translate it directly"
       ],
-      "endSec": 1986,
-      "durationSec": 24,
+      "endSec": 1942.816,
+      "durationSec": 22.194,
       "revealOffsetsSec": [
-        2.03,
-        18.75,
-        20.35
+        0.15,
+        15.253,
+        16.853
       ]
     },
     {
       "id": "ep06-en-s70b-time-collision-page",
-      "startSec": 1986,
+      "startSec": 1942.816,
       "kind": "worked_example",
       "eyebrow": "COGNITIVE TIME COLLISION",
       "headline": "Literal Translation Produces Clashes Like \"I Will Fix It Yesterday\"",
@@ -2122,22 +2174,22 @@
       ],
       "steps": [
         "Misses that \"what you have tried\" demands a completed past action.",
-        "Not just a typo — two time-processing systems colliding on the page."
+        "Check the time reference."
       ],
-      "answerReveal": "Double Rubric Penalty Strikes Next",
+      "answerReveal": "Check grammar and content.",
       "answerCuePattern": "colliding on the page",
-      "endSec": 2007,
-      "durationSec": 21,
-      "highlightOffsetSec": 2.35,
+      "endSec": 1963.655,
+      "durationSec": 20.839,
+      "highlightOffsetSec": 0.659,
       "stepOffsetsSec": [
-        12.55,
-        16.57
+        10.859,
+        14.879
       ],
-      "answerOffsetSec": 18.79
+      "answerOffsetSec": 17.099
     },
     {
       "id": "ep06-en-s71-double-score-hit",
-      "startSec": 2007,
+      "startSec": 1963.655,
       "kind": "math_board",
       "eyebrow": "DOUBLE RUBRIC PENALTY",
       "headline": "Wrong Tense Hits BOTH Grammatical Accuracy AND Task Achievement",
@@ -2161,23 +2213,23 @@
         "task achievement"
       ],
       "result": {
-        "label": "Core Failure",
-        "value": "Promised ≠ Done",
-        "explanation": "Prompt asked what you already did — not a future pledge"
+        "label": "Tense",
+        "value": "Done ≠ planned",
+        "explanation": "Report actions"
       },
       "resultTone": "gold",
       "resultCuePattern": "promised action",
-      "endSec": 2027,
-      "durationSec": 20,
+      "endSec": 1983.755,
+      "durationSec": 20.1,
       "itemOffsetsSec": [
-        3.65,
-        8.07
+        2.12,
+        6.54
       ],
-      "resultOffsetSec": 16.13
+      "resultOffsetSec": 14.6
     },
     {
       "id": "ep06-en-s71b-theory-to-reflexes",
-      "startSec": 2027,
+      "startSec": 1983.755,
       "kind": "statement",
       "eyebrow": "THEORY → MINUTE-18 REFLEXES",
       "headline": "Theory Alone Is Useless Without Automatic Minute-18 Reflexes",
@@ -2187,16 +2239,18 @@
         "Enter the Mental Flight Simulator: 3 live audio drills"
       ],
       "lineOffsetsSec": [
-        5,
-        17.5,
-        25.3
+        3.37,
+        15.87,
+        20.37
       ],
-      "endSec": 2053,
-      "durationSec": 26
+      "endSec": 2008.925,
+      "durationSec": 25.17,
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep06-en-s72-drills-flight-simulator",
-      "startSec": 2053,
+      "startSec": 2008.925,
       "kind": "hero",
       "eyebrow": "THE MENTAL FLIGHT SIMULATOR",
       "headline": "Lock In Your Answer During Each Pause — Build Minute-18 Reflexes",
@@ -2224,17 +2278,17 @@
         "pause the audio",
         "band 8"
       ],
-      "endSec": 2079,
-      "durationSec": 26,
+      "endSec": 2034.979,
+      "durationSec": 26.054,
       "revealOffsetsSec": [
-        3.35,
-        12.01,
-        21.55
+        2.55,
+        11.21,
+        20.75
       ]
     },
     {
       "id": "ep06-en-s73-drill-a-prompt",
-      "startSec": 2079,
+      "startSec": 2034.979,
       "kind": "statement",
       "eyebrow": "DRILL A · PAUSE & LOCK IN",
       "headline": "Broken AC in Midsummer — Write to Your Landlord: Which Register?",
@@ -2248,17 +2302,17 @@
         "landlord",
         "Which of the three"
       ],
-      "endSec": 2105,
-      "durationSec": 26,
+      "endSec": 2060.125,
+      "durationSec": 25.146,
       "lineOffsetsSec": [
-        1.85,
-        12.77,
-        17.43
+        0.996,
+        11.916,
+        16.576
       ]
     },
     {
       "id": "ep06-en-s74-drill-a-verdict-no-formal",
-      "startSec": 2105,
+      "startSec": 2060.125,
       "kind": "diagram",
       "eyebrow": "DRILL A · VERDICT & WHY NOT FORMAL",
       "headline": "Drill A Debrief — Register Verdict & Why Formal Fails",
@@ -2284,12 +2338,12 @@
         7.5,
         16
       ],
-      "endSec": 2129,
-      "durationSec": 24
+      "endSec": 2084.125,
+      "durationSec": 24.0
     },
     {
       "id": "ep06-en-s75-drill-a-no-informal",
-      "startSec": 2129,
+      "startSec": 2084.125,
       "kind": "comparison",
       "eyebrow": "DRILL A · TOO COLD VS. TOO CASUAL",
       "headline": "Formal Is Bizarrely Cold · Friendly Landlord Is Still NOT Your Peer",
@@ -2311,8 +2365,8 @@
         "bizarrely cold",
         "hierarchy"
       ],
-      "endSec": 2153,
-      "durationSec": 24,
+      "endSec": 2111.925,
+      "durationSec": 27.8,
       "revealOffsetsSec": [
         7.01,
         21.37
@@ -2320,7 +2374,7 @@
     },
     {
       "id": "ep06-en-s75b-drill-a-goldilocks",
-      "startSec": 2153,
+      "startSec": 2111.925,
       "kind": "comparison",
       "eyebrow": "DRILL A · THE SEMI-FORMAL GOLDILOCKS ZONE",
       "headline": "Acknowledge Humanity While Protecting the Business Boundary",
@@ -2342,16 +2396,16 @@
         "busted",
         "Goldilocks"
       ],
-      "endSec": 2178,
-      "durationSec": 25,
+      "endSec": 2133.125,
+      "durationSec": 21.2,
       "revealOffsetsSec": [
-        1.79,
-        8.53
+        0.15,
+        4.73
       ]
     },
     {
       "id": "ep06-en-s76-drill-b-prompt",
-      "startSec": 2178,
+      "startSec": 2133.125,
       "kind": "statement",
       "eyebrow": "DRILL B · PAUSE & LOCK IN",
       "headline": "Gym Prompt: \"Suggest WAYS to Improve\" — 1 Perfect Yoga Paragraph",
@@ -2365,12 +2419,14 @@
         12,
         27
       ],
-      "endSec": 2208,
-      "durationSec": 30
+      "endSec": 2165.061,
+      "durationSec": 31.936,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep06-en-s76b-drill-b-verdict",
-      "startSec": 2208,
+      "startSec": 2165.061,
       "kind": "worked_example",
       "eyebrow": "DRILL B · VERDICT & 2-MIN PANIC QUESTION",
       "headline": "Drill B Debrief — Plural \"Ways\" Impact & 2-Minute Clock Panic",
@@ -2380,24 +2436,24 @@
         "ways",
         "2 minutes"
       ],
-      "highlightOffsetSec": 0.8,
+      "highlightOffsetSec": 0.15,
       "steps": [
         "Your Task Achievement score drops immediately over that single \"S\".",
         "With 2 minutes left: do you cross out your yoga paragraph and restart?"
       ],
       "stepOffsetsSec": [
-        1,
-        12.5
+        0.15,
+        10.564
       ],
       "answerReveal": "Question: Cross Out & Rewrite Two Short ¶s? Watch Next",
       "answerCuePattern": "cross out",
-      "endSec": 2229,
-      "durationSec": 21,
-      "answerOffsetSec": 16.33
+      "endSec": 2184.655,
+      "durationSec": 19.594,
+      "answerOffsetSec": 14.394
     },
     {
       "id": "ep06-en-s77-drill-b-2min-salvage",
-      "startSec": 2229,
+      "startSec": 2184.655,
       "kind": "statement",
       "eyebrow": "DRILL B · TWO-MINUTE EXAM SALVAGE",
       "headline": "NEVER Erase a Strong Paragraph — Tack On a Distinct 2nd Idea",
@@ -2411,17 +2467,17 @@
         "comprehended",
         "second suggestion"
       ],
-      "endSec": 2253,
-      "durationSec": 24,
+      "endSec": 2208.125,
+      "durationSec": 23.47,
       "lineOffsetsSec": [
-        0.81,
-        8.45,
-        12.97
+        0.28,
+        7.92,
+        12.44
       ]
     },
     {
       "id": "ep06-en-s78-drill-b-salvage-model",
-      "startSec": 2253,
+      "startSec": 2208.125,
       "kind": "worked_example",
       "eyebrow": "DRILL B · GRACEFUL SALVAGE SENTENCE",
       "headline": "One Transitional Sentence Rescues Plural Compliance Cleanly",
@@ -2439,16 +2495,18 @@
         1.5,
         13
       ],
-      "answerReveal": "2 Distinct Ideas Confirmed → Next: Drill C (Tense)",
+      "answerReveal": "Two separate ideas covered.",
       "answerCuePattern": "Drill C",
-      "endSec": 2275,
-      "durationSec": 22,
+      "endSec": 2233.385,
+      "durationSec": 25.26,
       "highlightOffsetSec": 0.79,
-      "answerOffsetSec": 20.71
+      "answerOffsetSec": 20.46,
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep06-en-s79-drill-c-prompt-verdict",
-      "startSec": 2275,
+      "startSec": 2233.385,
       "kind": "worked_example",
       "eyebrow": "DRILL C · PAUSE & LOCK IN",
       "headline": "ISP Dropout: \"Describe What You HAVE ALREADY TRIED\" — Which Tense?",
@@ -2463,18 +2521,18 @@
       ],
       "answerReveal": "Answer: Present Perfect or Past Simple Tense",
       "answerCuePattern": "present perfect",
-      "endSec": 2304,
-      "durationSec": 29,
-      "highlightOffsetSec": 11.63,
+      "endSec": 2260.555,
+      "durationSec": 27.17,
+      "highlightOffsetSec": 8.37,
       "stepOffsetsSec": [
-        11.88,
-        20.93
+        8.62,
+        17.67
       ],
-      "answerOffsetSec": 25.51
+      "answerOffsetSec": 22.25
     },
     {
       "id": "ep06-en-s80-drill-c-no-past-perfect",
-      "startSec": 2304,
+      "startSec": 2260.555,
       "kind": "comparison",
       "eyebrow": "DRILL C · WHY \"HAD TRIED\" (PAST PERFECT) FAILS",
       "headline": "Past Perfect Distances the Problem From Now — Blend Tenses Instead",
@@ -2493,15 +2551,15 @@
         }
       ],
       "revealOffsetsSec": [
-        4,
-        22
+        2.57,
+        20.57
       ],
-      "endSec": 2334,
-      "durationSec": 30
+      "endSec": 2289.125,
+      "durationSec": 28.57
     },
     {
       "id": "ep06-en-s81-drill-c-band8-model",
-      "startSec": 2334,
+      "startSec": 2289.125,
       "kind": "worked_example",
       "eyebrow": "DRILL C · BAND 8+ BLENDED TIMELINE MODEL",
       "headline": "Present Perfect + Past Simple + Present State = Flawless Control",
@@ -2518,8 +2576,8 @@
       ],
       "answerReveal": "Timeline Control Locked → Next: 20-Min Exam Blueprint",
       "answerCuePattern": "present complaint",
-      "endSec": 2362,
-      "durationSec": 28,
+      "endSec": 2318.231,
+      "durationSec": 29.106,
       "highlightOffsetSec": 8.71,
       "stepOffsetsSec": [
         14.23,
@@ -2529,7 +2587,7 @@
     },
     {
       "id": "ep06-en-s82-clock-overload-blueprint",
-      "startSec": 2362,
+      "startSec": 2318.231,
       "kind": "statement",
       "eyebrow": "DRILLS COMPLETE → EXAM EXECUTION",
       "headline": "20 Minutes Induces Cognitive Overload Without a Strict Timing System",
@@ -2543,17 +2601,17 @@
         "cognitive overload",
         "bad habits"
       ],
-      "endSec": 2385,
-      "durationSec": 23,
+      "endSec": 2342.602,
+      "durationSec": 24.371,
       "lineOffsetsSec": [
-        0.3,
-        14.73,
-        20.53
+        0.15,
+        13.624,
+        19.424
       ]
     },
     {
       "id": "ep06-en-s82b-setup-phase-min0-3",
-      "startSec": 2385,
+      "startSec": 2342.602,
       "kind": "roadmap",
       "eyebrow": "EXAM-DAY PACING CHECKLIST · PHASE 1",
       "headline": "Minutes 0–3 (The Setup): Pen Down, Hands Off Keyboard",
@@ -2579,17 +2637,19 @@
         "zero to three",
         "hands should be off"
       ],
-      "endSec": 2410,
-      "durationSec": 25,
+      "endSec": 2368.445,
+      "durationSec": 25.843,
       "revealOffsetsSec": [
-        3.19,
-        11.71,
-        23.61
-      ]
+        0.713,
+        9.233,
+        21.043
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep06-en-s83-three-minutes-stillness",
-      "startSec": 2410,
+      "startSec": 2368.445,
       "kind": "statement",
       "eyebrow": "MINUTES 0–3 · RESISTING PEER PANIC",
       "headline": "40 People Start Typing at Minute 0 — Sit Still & Plan Anyway",
@@ -2599,16 +2659,16 @@
         "Those 3 quiet minutes are the most terrifying & most critical step"
       ],
       "lineOffsetsSec": [
-        1,
-        12,
-        28.5
+        0.4,
+        8.68,
+        19.68
       ],
-      "endSec": 2439,
-      "durationSec": 29
+      "endSec": 2394.125,
+      "durationSec": 25.68
     },
     {
       "id": "ep06-en-s84-organized-panic-warning",
-      "startSec": 2439,
+      "startSec": 2394.125,
       "kind": "statement",
       "eyebrow": "THE STARK REASSURANCE",
       "headline": "Start Writing at Minute 1 → Crash at Minute 15 (\"Organized Panic\")",
@@ -2622,8 +2682,8 @@
         "organized panic",
         "formal vocabulary"
       ],
-      "endSec": 2462,
-      "durationSec": 23,
+      "endSec": 2418.602,
+      "durationSec": 24.477,
       "lineOffsetsSec": [
         5.67,
         11.45,
@@ -2632,7 +2692,7 @@
     },
     {
       "id": "ep06-en-s84b-erasing-at-min15",
-      "startSec": 2462,
+      "startSec": 2418.602,
       "kind": "comparison",
       "eyebrow": "PLAN THE WORK, THEN WORK THE PLAN",
       "headline": "Frantic Erasing Destroys Cohesion — 3 Min Planning Prevents Chaos",
@@ -2654,16 +2714,16 @@
         "erasing",
         "work the plan"
       ],
-      "endSec": 2481,
-      "durationSec": 19,
+      "endSec": 2437.995,
+      "durationSec": 19.393,
       "revealOffsetsSec": [
-        5.91,
-        13.65
+        5.123,
+        12.173
       ]
     },
     {
       "id": "ep06-en-s85-four-step-tactical-audit",
-      "startSec": 2481,
+      "startSec": 2437.995,
       "kind": "roadmap",
       "eyebrow": "MINUTES 0–3 · FOUR-STEP TACTICAL AUDIT",
       "headline": "Steps 1–3: Lock Register, Circle Every Plural \"S\" & Map Verb Tenses",
@@ -2685,16 +2745,18 @@
         }
       ],
       "revealOffsetsSec": [
-        2.5,
-        15.5,
-        22.5
+        0.63,
+        13.63,
+        17.13
       ],
-      "endSec": 2504,
-      "durationSec": 23
+      "endSec": 2459.925,
+      "durationSec": 21.93,
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep06-en-s85b-invent-concrete-details",
-      "startSec": 2504,
+      "startSec": 2459.925,
       "kind": "diagram",
       "eyebrow": "STEP 4 · BUILD THE SCAFFOLDING",
       "headline": "Invent 1–2 Concrete Realistic Details Per Bullet Before Word One",
@@ -2720,17 +2782,17 @@
         "muddy step",
         "scaffolding"
       ],
-      "endSec": 2525,
-      "durationSec": 21,
+      "endSec": 2481.486,
+      "durationSec": 21.561,
       "revealOffsetsSec": [
-        5.01,
-        11.01,
-        17.39
+        4.21,
+        10.21,
+        16.59
       ]
     },
     {
       "id": "ep06-en-s86-pour-concrete-min3-17",
-      "startSec": 2525,
+      "startSec": 2481.486,
       "kind": "roadmap",
       "eyebrow": "MINUTES 3–17 · 14-MIN EXECUTION PHASE",
       "headline": "14 Minutes of Smooth Uninterrupted Writing — Zero Stopping to Think",
@@ -2752,16 +2814,16 @@
         }
       ],
       "revealOffsetsSec": [
-        2,
-        16,
-        25
+        0.639,
+        14.639,
+        23.639
       ],
-      "endSec": 2554,
-      "durationSec": 29
+      "endSec": 2510.061,
+      "durationSec": 28.575
     },
     {
       "id": "ep06-en-s87-min17-finish-sweet-spot",
-      "startSec": 2554,
+      "startSec": 2510.061,
       "kind": "math_board",
       "eyebrow": "MINUTES 3–17 PAYOFF · MINUTE 17 FINISH",
       "headline": "100% RAM on Language Hits 165–200 Words Cleanly by Minute 17",
@@ -2785,23 +2847,23 @@
         "165-200"
       ],
       "result": {
-        "label": "Minute 17 Mark",
-        "value": "Final Period",
-        "explanation": "Signature placed at bottom — 3 minutes left to audit"
+        "label": "17 min",
+        "value": "Sign off",
+        "explanation": "Check next"
       },
       "resultTone": "cream",
       "resultCuePattern": "minute 17",
-      "endSec": 2577,
-      "durationSec": 23,
+      "endSec": 2533.655,
+      "durationSec": 23.594,
       "itemOffsetsSec": [
-        4.39,
-        14.65
+        3.454,
+        13.714
       ],
-      "resultOffsetSec": 18.73
+      "resultOffsetSec": 17.794
     },
     {
       "id": "ep06-en-s87b-audit-tone-slips",
-      "startSec": 2577,
+      "startSec": 2533.655,
       "kind": "comparison",
       "eyebrow": "MINUTES 17–20 · THE 3-MINUTE AUDIT",
       "headline": "Zero New Ideas — Hunt Mechanical & Tone Slips That Break Band 8",
@@ -2814,25 +2876,25 @@
           "right": "Erase → replace with full \"I am\""
         },
         {
-          "label": "Informal",
-          "left": "\"Rectify\" inside a letter to a buddy",
-          "right": "Swap immediately → natural \"fix\""
+          "label": "Friend",
+          "left": "Rectify",
+          "right": "Fix"
         }
       ],
       "revealCuePatterns": [
         "final three minutes",
         "rectify"
       ],
-      "endSec": 2605,
-      "durationSec": 28,
+      "endSec": 2560.125,
+      "durationSec": 26.47,
       "revealOffsetsSec": [
-        1.57,
-        24.13
+        0.15,
+        22.6
       ]
     },
     {
       "id": "ep06-en-s88-audit-checklist-3-14-3",
-      "startSec": 2605,
+      "startSec": 2560.125,
       "kind": "roadmap",
       "eyebrow": "AUDIT CHECKLIST & 3-14-3 SYSTEM",
       "headline": "Verify Plural Counts, Articles, Agreement & Tenses → 3 · 14 · 3",
@@ -2849,8 +2911,8 @@
         },
         {
           "phase": "3",
-          "title": "3 · 14 · 3 Lock",
-          "detail": "Setup 3m · Execute 14m · Audit 3m"
+          "title": "Review",
+          "detail": "3 minutes"
         }
       ],
       "revealCuePatterns": [
@@ -2858,17 +2920,25 @@
         "articles",
         "balanced"
       ],
-      "endSec": 2635,
-      "durationSec": 30,
+      "endSec": 2592.015,
+      "durationSec": 31.89,
       "revealOffsetsSec": [
         10.49,
         14.85,
         28.17
-      ]
+      ],
+      "guide": {
+        "subject": "Read the letter once more",
+        "question": "Which small endings might be missing?",
+        "cueSec": 3.46,
+        "untilSec": 10.49
+      },
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep06-en-s89-stopwatch-muscle-memory",
-      "startSec": 2635,
+      "startSec": 2592.015,
       "kind": "comparison",
       "eyebrow": "DAILY PRACTICE PROTOCOL",
       "headline": "Practice With a Hard Stopwatch — Never Leisurely With Translate",
@@ -2890,16 +2960,22 @@
         "Google Translate",
         "Muscle memory"
       ],
-      "endSec": 2665,
-      "durationSec": 30,
+      "endSec": 2620.125,
+      "durationSec": 28.11,
       "revealOffsetsSec": [
-        12.91,
-        22.79
-      ]
+        11.02,
+        20.9
+      ],
+      "guide": {
+        "subject": "Time a complete attempt",
+        "question": "Can you plan, write and check within the limit?",
+        "cueSec": 4.69,
+        "untilSec": 11.02
+      }
     },
     {
       "id": "ep06-en-s90-recap-part1-matrix",
-      "startSec": 2665,
+      "startSec": 2620.125,
       "kind": "diagram",
       "eyebrow": "MASTERCLASS RECAP · PART 1",
       "headline": "Compliance Matrix, 165–200 Sweet Spot & Three-Register Architecture",
@@ -2925,8 +3001,8 @@
         "165-200",
         "three register"
       ],
-      "endSec": 2695,
-      "durationSec": 30,
+      "endSec": 2650.125,
+      "durationSec": 30.0,
       "revealOffsetsSec": [
         8.01,
         15.65,
@@ -2935,7 +3011,7 @@
     },
     {
       "id": "ep06-en-s91-recap-part2-makeover",
-      "startSec": 2695,
+      "startSec": 2650.125,
       "kind": "comparison",
       "eyebrow": "MASTERCLASS RECAP · PART 2",
       "headline": "Forensic Makeover: Victorian Lawyer Band 6.0 → Band 8.5 Craft",
@@ -2957,8 +3033,8 @@
         "Victorian",
         "narrative detail"
       ],
-      "endSec": 2717,
-      "durationSec": 22,
+      "endSec": 2672.125,
+      "durationSec": 22.0,
       "revealOffsetsSec": [
         7.17,
         12.51
@@ -2966,7 +3042,7 @@
     },
     {
       "id": "ep06-en-s91b-recap-part3-matrix",
-      "startSec": 2717,
+      "startSec": 2672.125,
       "kind": "diagram",
       "eyebrow": "MASTERCLASS RECAP · PART 3",
       "headline": "Internalize the System → Turn the Exam Into a Predictable Matrix",
@@ -2992,8 +3068,8 @@
         "blueprint",
         "compliance matrix"
       ],
-      "endSec": 2736,
-      "durationSec": 19,
+      "endSec": 2692.736,
+      "durationSec": 20.611,
       "revealOffsetsSec": [
         2.83,
         6.17,
@@ -3002,7 +3078,7 @@
     },
     {
       "id": "ep06-en-s92-philosophical-question",
-      "startSec": 2736,
+      "startSec": 2692.736,
       "kind": "statement",
       "eyebrow": "A DEEPER PERSPECTIVE",
       "headline": "Beyond Cold Mechanics, What Is GT Task 1 Actually Measuring?",
@@ -3016,17 +3092,19 @@
         "tone mismatch",
         "deeper question"
       ],
-      "endSec": 2762,
-      "durationSec": 26,
+      "endSec": 2720.255,
+      "durationSec": 27.519,
       "lineOffsetsSec": [
-        2.01,
-        19.83,
-        24.33
-      ]
+        0.399,
+        18.219,
+        22.719
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep06-en-s92b-empathy-and-eq",
-      "startSec": 2762,
+      "startSec": 2720.255,
       "kind": "statement",
       "eyebrow": "THE REAL CORE TEST",
       "headline": "GT Task 1 Is a High-Speed Test of Social Empathy & EQ",
@@ -3040,17 +3118,19 @@
         "vocabulary and grammar",
         "emotional intelligence"
       ],
-      "endSec": 2780,
-      "durationSec": 18,
+      "endSec": 2736.933,
+      "durationSec": 16.678,
       "lineOffsetsSec": [
-        1.85,
-        7.01,
-        15.25
-      ]
+        0.4,
+        3.88,
+        12.12
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Adjacent spoken example takes the opening seconds. Preserve the next narration boundary."
     },
     {
       "id": "ep06-en-s93-reading-the-room",
-      "startSec": 2780,
+      "startSec": 2736.933,
       "kind": "comparison",
       "eyebrow": "SITUATIONAL AWARENESS",
       "headline": "Modulating Tone Smoothly Proves You Can Read Any Room",
@@ -3072,16 +3152,16 @@
         "hotel manager",
         "read a room"
       ],
-      "endSec": 2802,
-      "durationSec": 22,
+      "endSec": 2760.203,
+      "durationSec": 23.27,
       "revealOffsetsSec": [
-        6.01,
-        17.85
+        4.202,
+        16.042
       ]
     },
     {
       "id": "ep06-en-s94-respecting-boundaries",
-      "startSec": 2802,
+      "startSec": 2760.203,
       "kind": "diagram",
       "eyebrow": "SEAMLESS HOST-COUNTRY INTEGRATION",
       "headline": "Respect Boundaries, Navigate Conflict & Integrate Without Friction",
@@ -3107,17 +3187,17 @@
         "hierarchies",
         "without causing friction"
       ],
-      "endSec": 2824,
-      "durationSec": 22,
+      "endSec": 2779.125,
+      "durationSec": 18.922,
       "revealOffsetsSec": [
-        3.97,
-        6.63,
-        13.41
+        0.892,
+        3.552,
+        10.332
       ]
     },
     {
       "id": "ep06-en-s94b-eq-is-the-paint",
-      "startSec": 2824,
+      "startSec": 2779.125,
       "kind": "comparison",
       "eyebrow": "GRAMMAR IS THE CANVAS — EQ IS THE PAINT",
       "headline": "Band 8.0+ Letters Handle Human Interaction With Grace",
@@ -3139,8 +3219,8 @@
         "actual paint",
         "grace"
       ],
-      "endSec": 2844,
-      "durationSec": 20,
+      "endSec": 2801.106,
+      "durationSec": 21.981,
       "revealOffsetsSec": [
         8.55,
         17.01
@@ -3148,7 +3228,7 @@
     },
     {
       "id": "ep06-en-s95-social-fabric-lock",
-      "startSec": 2844,
+      "startSec": 2801.106,
       "kind": "statement",
       "eyebrow": "THE COMBINATION TO THE VAULT",
       "headline": "The Lock Protects Social Fabric — Its Combination Is Empathy + Register",
@@ -3162,17 +3242,17 @@
         "social fabric",
         "perfect register"
       ],
-      "endSec": 2868,
-      "durationSec": 24,
+      "endSec": 2823.125,
+      "durationSec": 22.019,
       "lineOffsetsSec": [
-        0.47,
-        6.61,
-        16.89
+        0.15,
+        4.629,
+        14.909
       ]
     },
     {
       "id": "ep06-en-s95b-closing-align-the-dials",
-      "startSec": 2868,
+      "startSec": 2823.125,
       "kind": "hero",
       "eyebrow": "EP 06 COMPLETE · ALIGN THE DIALS",
       "headline": "Wait 3 Minutes, Align the Dials — And the Vault Opens",
@@ -3200,7 +3280,7 @@
         "muscle memory",
         "vault will open"
       ],
-      "endSec": 2897.455,
+      "endSec": 2852.58,
       "durationSec": 29.455,
       "revealOffsetsSec": [
         2.39,

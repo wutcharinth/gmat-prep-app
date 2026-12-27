@@ -5,10 +5,10 @@
   "lang": "en",
   "title": "IELTS Academic Writing Task 1: The 4-Paragraph Engine & Visual Families",
   "targetBadge": "Band 8.0+",
-  "headerLabel": "EP 05 · WRITING T1 ACAD",
+  "headerLabel": "IELTS · EP 05 · WRITING T1 ACAD",
   "audioPolicy": "original_notebooklm_only_zero_music_zero_synthetic_tts",
   "clipStartSec": 0,
-  "clipEndSec": 2448.335,
+  "clipEndSec": 2393.71,
   "slides": [
     {
       "id": "ep05-en-s01-street-story-instinct",
@@ -30,9 +30,9 @@
           "note": "Project motive onto static snapshots"
         },
         {
-          "label": "HABIT",
-          "value": "Connect Dots",
-          "note": "Build drama beyond visible facts"
+          "label": "Risk",
+          "value": "Stories",
+          "note": "Invented causes"
         }
       ],
       "revealCuePatterns": [
@@ -40,8 +40,8 @@
         "narrative creatures",
         "project a motive"
       ],
-      "endSec": 28,
-      "durationSec": 28,
+      "endSec": 29.51,
+      "durationSec": 29.51,
       "revealOffsetsSec": [
         7.61,
         17.05,
@@ -50,7 +50,7 @@
     },
     {
       "id": "ep05-en-s02-objectivity-trap",
-      "startSec": 28,
+      "startSec": 29.51,
       "kind": "statement",
       "eyebrow": "THE COGNITIVE TRAP",
       "headline": "In Objective Data Analysis, Storytelling Is Your Worst Enemy",
@@ -64,35 +64,37 @@
         "worst enemy",
         "lost objectivity"
       ],
-      "endSec": 56,
-      "durationSec": 28,
+      "endSec": 57.19,
+      "durationSec": 27.68,
       "lineOffsetsSec": [
-        3.79,
-        14.21,
-        24.39
-      ]
+        2.28,
+        12.7,
+        22.88
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep05-en-s03-data-literacy-mission",
-      "startSec": 56,
+      "startSec": 57.19,
       "kind": "diagram",
       "eyebrow": "21ST-CENTURY DATA LITERACY",
       "headline": "Move From Average Reports to Master-Level Data Briefings",
       "nodes": [
         {
           "title": "Rewire Reflex",
-          "subtitle": "Silence speculation on Academic Task 1",
-          "tone": "gold"
+          "step": "01",
+          "detail": "Silence speculation on Academic Task 1"
         },
         {
-          "title": "Climb Bands",
-          "subtitle": "Push from Band 6.0 up to Band 8.0+",
-          "tone": "sage"
+          "title": "Build accuracy",
+          "step": "02",
+          "detail": "Describe the data before interpreting it"
         },
         {
           "title": "Real-World Skill",
-          "subtitle": "21st-century visual data literacy",
-          "tone": "cream"
+          "step": "03",
+          "detail": "21st-century visual data literacy"
         }
       ],
       "revealCuePatterns": [
@@ -100,17 +102,19 @@
         "6.0",
         "data literacy"
       ],
-      "endSec": 84,
-      "durationSec": 28,
+      "endSec": 87.316,
+      "durationSec": 30.126,
       "revealOffsetsSec": [
-        7.99,
-        16.05,
-        25.95
-      ]
+        6.8,
+        14.86,
+        24.76
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep05-en-s04-boardroom-restraint",
-      "startSec": 84,
+      "startSec": 87.316,
       "kind": "statement",
       "eyebrow": "RESTRAINT & PRECISION",
       "headline": "Cut Noise & Extract the Big Picture — Like a Boardroom Brief",
@@ -124,17 +128,17 @@
         "restraint",
         "mathematical formula"
       ],
-      "endSec": 112,
-      "durationSec": 28,
+      "endSec": 112.266,
+      "durationSec": 24.95,
       "lineOffsetsSec": [
-        4.29,
-        15.91,
-        23.71
+        0.974,
+        12.594,
+        20.394
       ]
     },
     {
       "id": "ep05-en-s05-hybrid-2026-update",
-      "startSec": 112,
+      "startSec": 112.266,
       "kind": "comparison",
       "eyebrow": "2026 DELIVERY · IDP THAILAND",
       "headline": "Computer Delivery With Optional Paper Writing Starting Oct 2026",
@@ -157,10 +161,10 @@
         "October 6th"
       ],
       "endSec": 140,
-      "durationSec": 28,
+      "durationSec": 27.734,
       "revealOffsetsSec": [
-        9.85,
-        19.67
+        9.584,
+        19.404
       ]
     },
     {
@@ -172,18 +176,18 @@
       "nodes": [
         {
           "title": "Fast Typists",
-          "subtitle": "Breeze through Reading & Listening on screen",
-          "tone": "sage"
+          "step": "01",
+          "detail": "Breeze through Reading & Listening on screen"
         },
         {
           "title": "Visual Graph",
-          "subtitle": "Task 1 requires synthesizing raw visual data",
-          "tone": "gold"
+          "step": "02",
+          "detail": "Task 1 requires synthesizing raw visual data"
         },
         {
           "title": "Tactile Focus",
-          "subtitle": "Circling points & arrows grounds structure",
-          "tone": "cream"
+          "step": "03",
+          "detail": "Circling points & arrows grounds structure"
         }
       ],
       "revealCuePatterns": [
@@ -191,17 +195,25 @@
         "tactile sensation",
         "draw arrows"
       ],
-      "endSec": 168,
-      "durationSec": 28,
+      "endSec": 170.522,
+      "durationSec": 30.522,
       "revealOffsetsSec": [
         11.11,
         20.01,
         25.53
-      ]
+      ],
+      "guide": {
+        "subject": "Planning a visual report",
+        "question": "How would you sketch the main trend?",
+        "cueSec": 3.8,
+        "untilSec": 11.11
+      },
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep05-en-s07-scoring-equating-baseline",
-      "startSec": 168,
+      "startSec": 170.522,
       "kind": "statement",
       "eyebrow": "SCORING BASELINE",
       "headline": "Equating Keeps Scores Fair — Task 1 Psychology Never Changes",
@@ -215,20 +227,20 @@
         "approximate averages",
         "statistical fairness"
       ],
-      "endSec": 196,
-      "durationSec": 28,
+      "endSec": 196.898,
+      "durationSec": 26.376,
       "lineOffsetsSec": [
-        4.17,
-        17.91,
-        23.19
+        1.648,
+        15.388,
+        20.668
       ]
     },
     {
       "id": "ep05-en-s08-task1-ground-rules",
-      "startSec": 196,
+      "startSec": 196.898,
       "kind": "math_board",
       "eyebrow": "GROUND RULES · ESCAPING THE ROBOT TRAP",
-      "headline": "Objective Visual Report: 170–200 Word Sweet Spot in 20 Min",
+      "headline": "Choose a practical length for a clear visual report",
       "prompt": "Academic Writing Task 1 Baseline Parameters",
       "items": [
         {
@@ -256,12 +268,18 @@
       "resultTone": "gold",
       "resultCuePattern": "sweet spot",
       "endSec": 224,
-      "durationSec": 28,
+      "durationSec": 27.102,
       "itemOffsetsSec": [
-        14.15,
-        14.5
+        13.252,
+        13.602
       ],
-      "resultOffsetSec": 14.85
+      "resultOffsetSec": 13.952,
+      "guide": {
+        "subject": "Task 1 · at least 150 words",
+        "question": "How much detail does a clear report need?",
+        "cueSec": 7.042,
+        "untilSec": 13.252
+      }
     },
     {
       "id": "ep05-en-s09-why-300-words-fails",
@@ -292,7 +310,13 @@
       "revealOffsetsSec": [
         17.69,
         19.99
-      ]
+      ],
+      "guide": {
+        "subject": "One hour for two tasks",
+        "question": "How much time can the first report take?",
+        "cueSec": 6.06,
+        "untilSec": 17.69
+      }
     },
     {
       "id": "ep05-en-s10-three-examiner-pillars",
@@ -303,18 +327,18 @@
       "nodes": [
         {
           "title": "1 · Clear Overview",
-          "subtitle": "Immediate big-picture synthesis",
-          "tone": "gold"
+          "step": "01",
+          "detail": "Immediate big-picture synthesis"
         },
         {
           "title": "2 · Smart Grouping",
-          "subtitle": "Group trends logically, never linearly",
-          "tone": "sage"
+          "step": "02",
+          "detail": "Group trends logically, never linearly"
         },
         {
           "title": "3 · Exact Language",
-          "subtitle": "100% accurate comparisons & tenses",
-          "tone": "cream"
+          "step": "03",
+          "detail": "100% accurate comparisons & tenses"
         }
       ],
       "revealCuePatterns": [
@@ -322,19 +346,27 @@
         "clear overview",
         "logical grouping"
       ],
-      "endSec": 280,
-      "durationSec": 28,
+      "endSec": 283.347,
+      "durationSec": 31.347,
       "revealOffsetsSec": [
         10.31,
         23.41,
         24.35
-      ]
+      ],
+      "guide": {
+        "subject": "A reader sees your report",
+        "question": "Can they identify the important changes?",
+        "cueSec": 3.58,
+        "untilSec": 10.31
+      },
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep05-en-s11-human-spreadsheet-trap",
-      "startSec": 280,
+      "startSec": 283.347,
       "kind": "statement",
-      "eyebrow": "THE BAND 6.0 / 6.5 CEILING",
+      "eyebrow": "TASK ACHIEVEMENT",
       "headline": "Smart Candidates Stall by Acting Like Human Spreadsheets",
       "lines": [
         "Formula is simple: overview, grouping & accurate comparisons",
@@ -346,17 +378,23 @@
         "human spreadsheets",
         "transcribe"
       ],
-      "endSec": 308,
-      "durationSec": 28,
+      "endSec": 309.349,
+      "durationSec": 26.002,
       "lineOffsetsSec": [
-        11.23,
-        15.53,
-        24.79
-      ]
+        7.883,
+        12.183,
+        21.443
+      ],
+      "guide": {
+        "subject": "A chart full of values",
+        "question": "Which numbers deserve a sentence?",
+        "cueSec": 2.383,
+        "untilSec": 7.883
+      }
     },
     {
       "id": "ep05-en-s12-forest-not-leaves",
-      "startSec": 308,
+      "startSec": 309.349,
       "kind": "comparison",
       "eyebrow": "OFFICIAL BAND 8.0 REQUIREMENT",
       "headline": "Summarize Overarching Trends — See the Forest, Not Every Leaf",
@@ -369,43 +407,43 @@
           "right": "Summarizes overarching trends selectively"
         },
         {
-          "label": "Signal",
-          "left": "Demonstrates zero analytical skill",
-          "right": "Steps back to capture the whole forest"
+          "label": "Focus",
+          "left": "List",
+          "right": "Analyse"
         }
       ],
       "revealCuePatterns": [
         "2010",
-        "forest"
+        "listing every"
       ],
-      "endSec": 336,
-      "durationSec": 28,
+      "endSec": 338.8,
+      "durationSec": 29.451,
       "revealOffsetsSec": [
-        6.39,
-        25.09
+        5.041,
+        23.741
       ]
     },
     {
       "id": "ep05-en-s13-security-camera-analogy",
-      "startSec": 336,
+      "startSec": 338.8,
       "kind": "diagram",
       "eyebrow": "THE SECURITY CAMERA RULE",
       "headline": "Act Like a 2 AM CCTV Monitor — Report Only What Appears",
       "nodes": [
         {
           "title": "CCTV Feed",
-          "subtitle": "Alleyway footage at 2 AM — pure visuals",
-          "tone": "gold"
+          "step": "01",
+          "detail": "Alleyway footage at 2 AM — pure visuals"
         },
         {
           "title": "Guard’s Job",
-          "subtitle": "Report strictly what the lens recorded",
-          "tone": "sage"
+          "step": "02",
+          "detail": "Report strictly what the lens recorded"
         },
         {
           "title": "Zero Ego",
-          "subtitle": "No invented motive — nothing more, nothing less",
-          "tone": "cream"
+          "step": "03",
+          "detail": "No invented motive — nothing more, nothing less"
         }
       ],
       "revealCuePatterns": [
@@ -413,17 +451,25 @@
         "2am",
         "ego"
       ],
-      "endSec": 364,
-      "durationSec": 28,
+      "endSec": 367.214,
+      "durationSec": 28.414,
       "revealOffsetsSec": [
-        12.09,
-        17.41,
-        25.47
-      ]
+        9.29,
+        14.61,
+        22.67
+      ],
+      "guide": {
+        "subject": "Observe the evidence",
+        "question": "What can you report without guessing a cause?",
+        "cueSec": 3.3,
+        "untilSec": 9.29
+      },
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep05-en-s14-late-for-bus-failure",
-      "startSec": 364,
+      "startSec": 367.214,
       "kind": "worked_example",
       "eyebrow": "SECURITY CAMERA VIOLATION",
       "headline": "Speculating \"Probably Late for a Bus\" Fails the Report",
@@ -434,22 +480,24 @@
       ],
       "steps": [
         "Camera showed a man running — NEVER a bus or his motive.",
-        "Chart shows coal falling & solar rising — NEVER subsidies."
+        "Coal fell. Solar rose."
       ],
-      "answerReveal": "Speculation Breaks Task Achievement Immediately",
+      "answerReveal": "Subsidies? No evidence.",
       "answerCuePattern": "solar power",
-      "endSec": 392,
-      "durationSec": 28,
-      "highlightOffsetSec": 7.25,
+      "endSec": 400.2,
+      "durationSec": 32.986,
+      "highlightOffsetSec": 4.036,
       "stepOffsetsSec": [
-        12.59,
-        25.29
+        9.376,
+        27.4
       ],
-      "answerOffsetSec": 25.64
+      "answerOffsetSec": 29.5,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep05-en-s15-university-essay-pushback",
-      "startSec": 392,
+      "startSec": 400.2,
       "kind": "statement",
       "eyebrow": "WHY SMART STUDENTS LOSE MARKS",
       "headline": "One Smart-Sounding Speculation Sentence Can Tank Task 1",
@@ -464,11 +512,11 @@
         "push back"
       ],
       "endSec": 420,
-      "durationSec": 28,
+      "durationSec": 19.8,
       "lineOffsetsSec": [
-        6.11,
-        11.21,
-        15.75
+        0.15,
+        3.01,
+        7.55
       ]
     },
     {
@@ -541,17 +589,17 @@
           "right": "Scans whole chart for objective drama"
         },
         {
-          "label": "Targets",
-          "left": "Year 1 → Year 2 → Year 3 blindly",
-          "right": "Peaks, valleys, crossovers & flat lines"
+          "label": "Group",
+          "left": "By year",
+          "right": "By pattern"
         }
       ],
       "revealCuePatterns": [
         "x-axis",
         "objective drama"
       ],
-      "endSec": 504,
-      "durationSec": 28,
+      "endSec": 505.87,
+      "durationSec": 29.87,
       "revealOffsetsSec": [
         6.37,
         24.61
@@ -559,25 +607,25 @@
     },
     {
       "id": "ep05-en-s18-group-by-behavior",
-      "startSec": 504,
+      "startSec": 505.87,
       "kind": "diagram",
       "eyebrow": "MENTAL GROUPING ENGINE",
       "headline": "Look for Category Behaviors — Not Individual Years",
       "nodes": [
         {
           "title": "Spot Drama",
-          "subtitle": "Crossovers, peaks, valleys & flat lines",
-          "tone": "gold"
+          "step": "01",
+          "detail": "Crossovers, peaks, valleys & flat lines"
         },
         {
           "title": "Mental Sort",
-          "subtitle": "3 rising lines together · 2 falling together",
-          "tone": "sage"
+          "step": "02",
+          "detail": "3 rising lines together · 2 falling together"
         },
         {
           "title": "Behaviors",
-          "subtitle": "Group by movement patterns before writing",
-          "tone": "cream"
+          "step": "03",
+          "detail": "Group by movement patterns before writing"
         }
       ],
       "revealCuePatterns": [
@@ -586,11 +634,11 @@
         "behaviors"
       ],
       "endSec": 532,
-      "durationSec": 28,
+      "durationSec": 26.13,
       "revealOffsetsSec": [
-        3.31,
-        15.63,
-        21.35
+        1.44,
+        13.76,
+        19.48
       ]
     },
     {
@@ -658,7 +706,7 @@
       "startSec": 588,
       "kind": "math_board",
       "eyebrow": "INTRO PARAPHRASE · ZERO COPYING",
-      "headline": "Copied Prompt Words Are Subtracted From Your 150-Word Count",
+      "headline": "Explain the visual in your own words",
       "prompt": "Prompt: \"The graph below shows the consumption of fast food in the UK from 1990 to 2020.\"",
       "items": [
         {
@@ -685,17 +733,23 @@
       },
       "resultTone": "sage",
       "resultCuePattern": "penalty",
-      "endSec": 616,
-      "durationSec": 28,
+      "endSec": 617.95,
+      "durationSec": 29.95,
       "itemOffsetsSec": [
         18.03,
         21.43
       ],
-      "resultOffsetSec": 23.97
+      "resultOffsetSec": 23.97,
+      "guide": {
+        "subject": "Read the task description",
+        "question": "How could you restate it in your own words?",
+        "cueSec": 6.36,
+        "untilSec": 18.03
+      }
     },
     {
       "id": "ep05-en-s21b-paraphrase-model",
-      "startSec": 616,
+      "startSec": 617.95,
       "kind": "worked_example",
       "eyebrow": "INTRO PARAPHRASE · BAND 8+ REWRITE",
       "headline": "Reshape Sentence Grammar to Establish an Academic Tone",
@@ -711,18 +765,20 @@
       ],
       "answerReveal": "Add Span: \"...over a 30-year period between 1990 and 2020.\"",
       "answerCuePattern": "thirty year",
-      "endSec": 644,
-      "durationSec": 28,
-      "highlightOffsetSec": 9.11,
+      "endSec": 646.491,
+      "durationSec": 28.541,
+      "highlightOffsetSec": 7.16,
       "stepOffsetsSec": [
-        9.36,
-        11.79
+        11.05,
+        15.05
       ],
-      "answerOffsetSec": 24.37
+      "answerOffsetSec": 22.42,
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep05-en-s22a-para2-golden-overview",
-      "startSec": 644,
+      "startSec": 646.491,
       "kind": "hero",
       "eyebrow": "PARAGRAPH 2 · THE PIVOT POINT",
       "headline": "The Overview: 2–3 Striking Big-Picture Patterns Zoomed Out",
@@ -750,41 +806,34 @@
         "big picture",
         "Overall"
       ],
-      "endSec": 672,
-      "durationSec": 28,
+      "endSec": 673.412,
+      "durationSec": 26.921,
       "revealOffsetsSec": [
-        12.13,
-        18.75,
-        25.25
+        9.639,
+        16.259,
+        22.759
       ]
     },
     {
       "id": "ep05-en-s22b-zero-numbers-overview",
-      "startSec": 672,
+      "startSec": 673.412,
+      "endSec": 691.1333,
       "kind": "statement",
-      "eyebrow": "PARAGRAPH 2 · THE GOLDEN RULE",
-      "headline": "Non-Negotiable Rule: ZERO Specific Numbers in Your Overview",
+      "headline": "What is the overall pattern?",
+      "eyebrow": "IELTS · Practice",
       "lines": [
-        "Zero specific percentages, dollar figures, or granular data points",
-        "Overview is strictly for the forest — NEVER individual trees",
-        "Why place it in ¶2 instead of saving a conclusion for the end?"
+        "Focus on the big picture.",
+        "Save detailed figures for the body."
       ],
-      "lineCuePatterns": [
-        "Zero specific numbers",
-        "forest",
-        "why put"
-      ],
-      "endSec": 700,
-      "durationSec": 28,
       "lineOffsetsSec": [
-        9.61,
-        21.47,
-        26.23
-      ]
+        1,
+        7
+      ],
+      "durationSec": 17.7213
     },
     {
       "id": "ep05-en-s23-why-para2-insurance",
-      "startSec": 700,
+      "startSec": 691.1333,
       "kind": "comparison",
       "eyebrow": "STRATEGIC PLACEMENT · INSURANCE POLICY",
       "headline": "Paragraph 2 Overview Protects Your Score Against Running Out of Time",
@@ -806,80 +855,56 @@
         "insurance policy",
         "clock"
       ],
-      "endSec": 728,
-      "durationSec": 28,
+      "endSec": 712.4043,
+      "durationSec": 21.271,
       "revealOffsetsSec": [
-        20.89,
-        23.45
-      ]
+        12.59,
+        15.15
+      ],
+      "guide": {
+        "subject": "An overview near the start",
+        "question": "What does your reader need before the figures?",
+        "cueSec": 7.09,
+        "untilSec": 12.59
+      }
     },
     {
       "id": "ep05-en-s24a-band5-hard-cap",
-      "startSec": 728,
-      "kind": "math_board",
-      "eyebrow": "OFFICIAL RUBRIC HARD CAP",
-      "headline": "Missing or Buried Overview Locks Task Achievement at Band 5.0",
-      "prompt": "What Happens When Time Runs Out Before a Bottom Conclusion",
-      "items": [
-        {
-          "badge": "Time Up",
-          "value": "No Overview",
-          "note": "Planned at end → cut off by invigilator",
-          "tone": "terracotta"
-        },
-        {
-          "badge": "Official Cap",
-          "value": "Max Band 5.0",
-          "note": "Hard TA ceiling if overview missing/buried",
-          "tone": "terracotta"
-        }
+      "startSec": 712.4043,
+      "endSec": 722.0,
+      "kind": "statement",
+      "headline": "What if time runs out?",
+      "eyebrow": "IELTS · Practice",
+      "lines": [
+        "An overview at the end could be lost."
       ],
-      "itemCuePatterns": [
-        "pencils down",
-        "maximum of band 5.0"
+      "lineOffsetsSec": [
+        1
       ],
-      "result": {
-        "label": "Unforgiving Rule",
-        "value": "Hard TA Cap",
-        "explanation": "Cannot exceed 5.0 on TA regardless of grammar"
-      },
-      "resultTone": "gold",
-      "resultCuePattern": "hard cap",
-      "endSec": 756,
-      "durationSec": 28,
-      "itemOffsetsSec": [
-        6.41,
-        22.95
-      ],
-      "resultOffsetSec": 25.95
+      "durationSec": 9.5957,
+      "speechWarranted": true,
+      "pacingReason": "The edited conversation moves on here. Hold the final line through the end of the spoken idea."
     },
     {
       "id": "ep05-en-s24b-early-ta-lock",
-      "startSec": 756,
+      "startSec": 722.0,
+      "endSec": 738.375,
       "kind": "statement",
-      "eyebrow": "DEFENSIVE EXAM STRATEGY",
-      "headline": "Even Shakespearean Grammar Cannot Override a Missing Overview",
+      "headline": "Make the overview easy to find",
+      "eyebrow": "IELTS · Practice",
       "lines": [
-        "Flawless grammar & vocab still cap at 5.0 without an overview",
-        "Put overview in ¶2 → examiner sees high-level synthesis instantly",
-        "Even a short Body 2 keeps your Task Achievement score secure"
+        "Try placing it after the introduction.",
+        "Summarise the main trends."
       ],
-      "lineCuePatterns": [
-        "Shakespearean",
-        "reads it immediately",
-        "high-level synthesis"
-      ],
-      "endSec": 784,
-      "durationSec": 28,
       "lineOffsetsSec": [
-        3.07,
-        16.01,
-        23.83
-      ]
+        1,
+        9
+      ],
+      "durationSec": 16.375
     },
     {
       "id": "ep05-en-s25a-body-grouped-features",
-      "startSec": 784,
+      "startSec": 738.375,
       "kind": "comparison",
       "eyebrow": "PARAGRAPHS 3 & 4 · GROUPED FEATURES",
       "headline": "Bring Exact Figures Into Body 1 & Body 2 — Grouped Logically",
@@ -893,42 +918,48 @@
         },
         {
           "label": "Data",
-          "left": "Breaks trends awkwardly mid-story",
-          "right": "Deploys exact years, % & figures cleanly"
+          "left": "Splits a trend",
+          "right": "Keeps related figures together"
         }
       ],
       "revealCuePatterns": [
         "Group feature",
         "exact figures"
       ],
-      "endSec": 812,
-      "durationSec": 28,
+      "endSec": 764.2917,
+      "durationSec": 25.9167,
       "revealOffsetsSec": [
-        17.35,
-        21.11
-      ]
+        16.959,
+        20.719
+      ],
+      "guide": {
+        "subject": "Group the comparisons",
+        "question": "Which numbers belong in the same paragraph?",
+        "cueSec": 7.389,
+        "untilSec": 16.959
+      }
     },
     {
       "id": "ep05-en-s25b-set-a-vs-set-b",
-      "startSec": 812,
+      "startSec": 764.2917,
       "kind": "diagram",
       "eyebrow": "BEHAVIORAL GROUPING BLUEPRINT",
       "headline": "Body 1 = Growth / Top Leaders · Body 2 = Declines / Exceptions",
       "nodes": [
         {
           "title": "Behavioral Sort",
-          "subtitle": "Never chop the X-axis blindly in half",
-          "tone": "cream"
+          "step": "01",
+          "detail": "Never chop the X-axis blindly in half"
         },
         {
           "title": "Body 1 (Set A)",
-          "subtitle": "Rising categories or top 2 countries",
-          "tone": "sage"
+          "step": "02",
+          "detail": "Rising categories or top 2 countries"
         },
         {
           "title": "Body 2 (Set B)",
-          "subtitle": "Declining trends or contrasting exceptions",
-          "tone": "gold"
+          "step": "03",
+          "detail": "Declining trends or contrasting exceptions"
         }
       ],
       "revealCuePatterns": [
@@ -936,8 +967,8 @@
         "significant growth",
         "declining"
       ],
-      "endSec": 840,
-      "durationSec": 28,
+      "endSec": 792.9027,
+      "durationSec": 28.611,
       "revealOffsetsSec": [
         5.71,
         14.79,
@@ -946,7 +977,7 @@
     },
     {
       "id": "ep05-en-s26-dichotomy-to-makeover",
-      "startSec": 840,
+      "startSec": 792.9027,
       "kind": "statement",
       "eyebrow": "IMPOSING ORDER ON CHAOS",
       "headline": "A Clean A vs. B Dichotomy Proves Analytical Organization",
@@ -960,17 +991,17 @@
         "imposed order",
         "electricity generation"
       ],
-      "endSec": 868,
-      "durationSec": 28,
+      "endSec": 820.2917,
+      "durationSec": 27.389,
       "lineOffsetsSec": [
-        0.57,
-        6.39,
-        18.69
+        0.15,
+        5.779,
+        18.079
       ]
     },
     {
       "id": "ep05-en-s27a-country-x-coal-gas",
-      "startSec": 868,
+      "startSec": 820.2917,
       "kind": "math_board",
       "eyebrow": "MAKEOVER DATASET · COUNTRY X (2005–2025)",
       "headline": "Three Power Lines Across 20 Years: Coal, Natural Gas & Solar",
@@ -1000,17 +1031,25 @@
       },
       "resultTone": "sage",
       "resultCuePattern": "underdog",
-      "endSec": 896,
-      "durationSec": 28,
+      "endSec": 852.0047,
+      "durationSec": 31.713,
       "itemOffsetsSec": [
         12.11,
         20.99
       ],
-      "resultOffsetSec": 25.19
+      "resultOffsetSec": 25.19,
+      "guide": {
+        "subject": "Three energy sources",
+        "question": "Which lines are moving in the same direction?",
+        "cueSec": 4.44,
+        "untilSec": 12.11
+      },
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep05-en-s27b-solar-crossovers-band6-start",
-      "startSec": 896,
+      "startSec": 852.0047,
       "kind": "worked_example",
       "eyebrow": "SOLAR CROSSOVERS → BAND 6.0 ATTEMPT",
       "headline": "Solar Hits 110 TWh — Now Hear a Typical Band 6.0 Draft",
@@ -1026,18 +1065,18 @@
       ],
       "answerReveal": "Watch How Linear Listing Collapses Under Pressure",
       "answerCuePattern": "band 6.0",
-      "endSec": 924,
-      "durationSec": 28,
-      "highlightOffsetSec": 5.37,
+      "endSec": 876.2917,
+      "durationSec": 24.287,
+      "highlightOffsetSec": 1.657,
       "stepOffsetsSec": [
-        7.39,
-        10.47
+        3.677,
+        6.757
       ],
-      "answerOffsetSec": 10.82
+      "answerOffsetSec": 7.107
     },
     {
       "id": "ep05-en-s28-band6-spreadsheet-draft",
-      "startSec": 924,
+      "startSec": 876.2917,
       "kind": "statement",
       "eyebrow": "BEFORE · BAND 6.0 HUMAN SPREADSHEET",
       "headline": "Five Years of Raw Coal Coordinates + A Fatal \"Because\" Ending",
@@ -1051,8 +1090,8 @@
         "82 in 2025",
         "care more about green"
       ],
-      "endSec": 952,
-      "durationSec": 28,
+      "endSec": 904.2917,
+      "durationSec": 28.0,
       "lineOffsetsSec": [
         2.45,
         16.03,
@@ -1061,43 +1100,24 @@
     },
     {
       "id": "ep05-en-s29-band6-flaws-1-2",
-      "startSec": 952,
-      "kind": "diagram",
-      "eyebrow": "DIAGNOSING BAND 6.0 · FLAWS #1 & #2",
-      "headline": "Zero Overview Caps TA Immediately — Year Listing Adds Zero Value",
-      "nodes": [
-        {
-          "title": "Human Grid",
-          "subtitle": "Mechanically reads coordinates off axes",
-          "tone": "cream"
-        },
-        {
-          "title": "Flaw #1 · No ¶2",
-          "subtitle": "Copied prompt + zero overview → TA capped",
-          "tone": "terracotta"
-        },
-        {
-          "title": "Flaw #2 · Linear",
-          "subtitle": "Mechanical year-by-year listing begins",
-          "tone": "gold"
-        }
+      "startSec": 904.2917,
+      "endSec": 927.861,
+      "kind": "statement",
+      "headline": "What is missing?",
+      "eyebrow": "IELTS · Practice",
+      "lines": [
+        "The writer lists individual years.",
+        "Where is the overall pattern?"
       ],
-      "revealCuePatterns": [
-        "coordinates",
-        "no overview",
-        "capped"
+      "lineOffsetsSec": [
+        2,
+        14
       ],
-      "endSec": 980,
-      "durationSec": 28,
-      "revealOffsetsSec": [
-        7.85,
-        15.07,
-        24.75
-      ]
+      "durationSec": 23.5693
     },
     {
       "id": "ep05-en-s30a-band6-flaw3-grammar",
-      "startSec": 980,
+      "startSec": 927.861,
       "kind": "comparison",
       "eyebrow": "DIAGNOSING BAND 6.0 · FLAW #3",
       "headline": "Zero Cross-Fuel Comparison + Robotic Primary-School Syntax",
@@ -1119,16 +1139,16 @@
         "2005, 2010",
         "Repetitive sentence"
       ],
-      "endSec": 1008,
-      "durationSec": 28,
+      "endSec": 953.375,
+      "durationSec": 25.514,
       "revealOffsetsSec": [
-        4.53,
-        14.87
+        2.044,
+        12.384
       ]
     },
     {
       "id": "ep05-en-s30b-band6-flaw4-speculation",
-      "startSec": 1008,
+      "startSec": 953.375,
       "kind": "worked_example",
       "eyebrow": "DIAGNOSING BAND 6.0 · THE ULTIMATE SIN",
       "headline": "\"Because People Care About Green Energy\" Breaks CCTV Rule",
@@ -1144,8 +1164,8 @@
       ],
       "answerReveal": "Now Inspect the Band 8.5 Four-Paragraph Masterpiece",
       "answerCuePattern": "masterpiece",
-      "endSec": 1036,
-      "durationSec": 28,
+      "endSec": 982.774,
+      "durationSec": 29.399,
       "highlightOffsetSec": 12.03,
       "stepOffsetsSec": [
         12.28,
@@ -1155,7 +1175,7 @@
     },
     {
       "id": "ep05-en-s31-band85-intro-overview",
-      "startSec": 1036,
+      "startSec": 982.774,
       "kind": "comparison",
       "eyebrow": "AFTER · BAND 8.5 INTRO & OVERVIEW",
       "headline": "Clean Paraphrase + Zero-Number Synthesis Captures 20 Years",
@@ -1177,16 +1197,22 @@
         "20-year period",
         "Overall"
       ],
-      "endSec": 1064,
-      "durationSec": 28,
+      "endSec": 1010.37,
+      "durationSec": 27.596,
       "revealOffsetsSec": [
-        10.03,
-        21.73
-      ]
+        8.631,
+        20.331
+      ],
+      "guide": {
+        "subject": "Introduction and overview",
+        "question": "Which sentence names the subject? Which summarises it?",
+        "cueSec": 2.401,
+        "untilSec": 8.631
+      }
     },
     {
       "id": "ep05-en-s32-overview-magic-check",
-      "startSec": 1064,
+      "startSec": 1010.37,
       "kind": "statement",
       "eyebrow": "WHY THE BAND 8.5 OVERVIEW WORKS",
       "headline": "Two Number-Free Sentences Tell the Entire 20-Year Grid Story",
@@ -1200,17 +1226,17 @@
         "None at all",
         "group the data"
       ],
-      "endSec": 1092,
-      "durationSec": 28,
+      "endSec": 1039.224,
+      "durationSec": 28.854,
       "lineOffsetsSec": [
-        5.97,
-        12.77,
-        25.27
+        4.975,
+        11.775,
+        24.275
       ]
     },
     {
       "id": "ep05-en-s33a-band85-body1-coal",
-      "startSec": 1092,
+      "startSec": 1039.224,
       "kind": "worked_example",
       "eyebrow": "AFTER · BAND 8.5 BODY 1 (CROSSOVER PAIR)",
       "headline": "Pair Diverging Trajectories: Coal Starts High, Solar Starts Tiny",
@@ -1221,40 +1247,42 @@
       ],
       "steps": [
         "Opens head-to-head: 120 TWh (Coal) vs. negligible 5 TWh (Solar).",
-        "Coal fell steadily: 80 TWh (2015) → 40 TWh (2025), a 2/3 drop."
+        "Coal fell to 80 TWh, then 40 TWh."
       ],
-      "answerReveal": "Coal Plunged Two-Thirds Over Two Decades",
+      "answerReveal": "Coal fell two-thirds.",
       "answerCuePattern": "40 terawatt",
-      "endSec": 1120,
-      "durationSec": 28,
-      "highlightOffsetSec": 18.13,
+      "endSec": 1068.415,
+      "durationSec": 29.191,
+      "highlightOffsetSec": 16.281,
       "stepOffsetsSec": [
-        18.38,
-        26.33
+        16.531,
+        19.151
       ],
-      "answerOffsetSec": 26.68
+      "answerOffsetSec": 24.391,
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep05-en-s33b-band85-body1-solar-dance",
-      "startSec": 1120,
+      "startSec": 1068.415,
       "kind": "diagram",
       "eyebrow": "BODY 1 · CONVERSELY, SOLAR SURGES",
       "headline": "Put Opposing Fuels in One Ring Together — A Dramatic Dance",
       "nodes": [
         {
           "title": "Conversely...",
-          "subtitle": "Solar overtook coal (~2020) → 110 TWh (2025)",
-          "tone": "sage"
+          "step": "01",
+          "detail": "Solar overtook coal (~2020) → 110 TWh (2025)"
         },
         {
           "title": "Smart Grouping",
-          "subtitle": "One dying, one booming, crossing paths",
-          "tone": "gold"
+          "step": "02",
+          "detail": "One dying, one booming, crossing paths"
         },
         {
           "title": "Next: Vocab",
-          "subtitle": "Zoom into high-level academic collocations",
-          "tone": "cream"
+          "step": "03",
+          "detail": "Zoom into high-level academic collocations"
         }
       ],
       "revealCuePatterns": [
@@ -1262,17 +1290,17 @@
         "dramatic dance",
         "ring together"
       ],
-      "endSec": 1148,
-      "durationSec": 28,
+      "endSec": 1096.483,
+      "durationSec": 28.068,
       "revealOffsetsSec": [
-        8.91,
-        20.53,
-        25.73
+        5.87,
+        17.49,
+        22.69
       ]
     },
     {
       "id": "ep05-en-s34a-collocations-defined",
-      "startSec": 1148,
+      "startSec": 1096.483,
       "kind": "comparison",
       "eyebrow": "LEXICAL RESOURCE · COLLOCATIONS",
       "headline": "Collocations Are Natural Word Pairings That Stick Together",
@@ -1294,34 +1322,40 @@
         "heavy rain",
         "trajectories diverged"
       ],
-      "endSec": 1176,
-      "durationSec": 28,
+      "endSec": 1124.002,
+      "durationSec": 27.519,
       "revealOffsetsSec": [
-        19.55,
-        25.65
-      ]
+        16.442,
+        22.542
+      ],
+      "guide": {
+        "subject": "A word and its partner",
+        "question": "Which combination sounds natural?",
+        "cueSec": 7.032,
+        "untilSec": 16.442
+      }
     },
     {
       "id": "ep05-en-s34b-executive-collocations",
-      "startSec": 1176,
+      "startSec": 1124.002,
       "kind": "diagram",
       "eyebrow": "EXECUTIVE ANALYST PHRASING",
       "headline": "Precise Pairings Sound Like a Senior Analyst Briefing a CEO",
       "nodes": [
         {
           "title": "Declined Steadily",
-          "subtitle": "Natural pace — zero forced melodrama",
-          "tone": "gold"
+          "step": "01",
+          "detail": "Natural pace — zero forced melodrama"
         },
         {
           "title": "Negligible 5 TWh",
-          "subtitle": "Contextualizes tiny scale with precision",
-          "tone": "sage"
+          "step": "02",
+          "detail": "Contextualizes tiny scale with precision"
         },
         {
           "title": "Body 2 · Gas",
-          "subtitle": "\"By contrast, minor fluctuations (75–85)\"",
-          "tone": "cream"
+          "step": "03",
+          "detail": "\"By contrast, minor fluctuations (75–85)\""
         }
       ],
       "revealCuePatterns": [
@@ -1329,17 +1363,17 @@
         "negligible",
         "By contrast"
       ],
-      "endSec": 1204,
-      "durationSec": 28,
+      "endSec": 1149.527,
+      "durationSec": 25.525,
       "revealOffsetsSec": [
-        2.21,
-        12.55,
-        22.41
+        0.15,
+        9.923,
+        19.783
       ]
     },
     {
       "id": "ep05-en-s35-band85-body2-gas-cohesion",
-      "startSec": 1204,
+      "startSec": 1149.527,
       "kind": "worked_example",
       "eyebrow": "AFTER · BAND 8.5 BODY 2 (NATURAL GAS)",
       "headline": "\"By Contrast\" Links Steady Gas Back to Body 1’s Volatility",
@@ -1350,22 +1384,24 @@
       ],
       "steps": [
         "Ended at 82 TWh as second-largest contributor after 2022 crossover.",
-        "Opening with \"By contrast\" anchors Body 2 straight to Body 1."
+        "“By contrast” links paragraphs."
       ],
-      "answerReveal": "Cross-Paragraph Linking Elevates Coherence & Cohesion",
+      "answerReveal": "Show the contrast.",
       "answerCuePattern": "volatility",
-      "endSec": 1232,
-      "durationSec": 28,
-      "highlightOffsetSec": 20.81,
+      "endSec": 1180.385,
+      "durationSec": 30.858,
+      "highlightOffsetSec": 20.658,
       "stepOffsetsSec": [
-        21.06,
-        24.63
+        20.908,
+        24.478
       ],
-      "answerOffsetSec": 24.98
+      "answerOffsetSec": 24.828,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep05-en-s36-non-timeline-freeze",
-      "startSec": 1232,
+      "startSec": 1180.385,
       "kind": "statement",
       "eyebrow": "BEYOND LINE GRAPHS",
       "headline": "Don’t Freeze When Exam Day Hands You a Map or Process Diagram",
@@ -1379,35 +1415,35 @@
         "timeline",
         "coffee is decaffeinated"
       ],
-      "endSec": 1260,
-      "durationSec": 28,
+      "endSec": 1206.766,
+      "durationSec": 26.381,
       "lineOffsetsSec": [
-        7.71,
-        14.31,
-        24.83
+        4.7,
+        11.3,
+        21.82
       ]
     },
     {
       "id": "ep05-en-s37a-four-visual-families",
-      "startSec": 1260,
+      "startSec": 1206.766,
       "kind": "diagram",
       "eyebrow": "THE FOUR VISUAL FAMILIES",
       "headline": "Spot the Visual Family in 2 Seconds → Deploy Its Grammar Engine",
       "nodes": [
         {
           "title": "4 Families",
-          "subtitle": "Dynamic · Static · Maps · Processes",
-          "tone": "gold"
+          "step": "01",
+          "detail": "Dynamic · Static · Maps · Processes"
         },
         {
           "title": "Unique Engine",
-          "subtitle": "Each family carries its own traps & grammar",
-          "tone": "cream"
+          "step": "02",
+          "detail": "Each family carries its own traps & grammar"
         },
         {
           "title": "Family A First",
-          "subtitle": "Dynamic charts & multi-year tables over time",
-          "tone": "sage"
+          "step": "03",
+          "detail": "Dynamic charts & multi-year tables over time"
         }
       ],
       "revealCuePatterns": [
@@ -1415,17 +1451,17 @@
         "grammar engine",
         "dynamic charts"
       ],
-      "endSec": 1288,
-      "durationSec": 28,
+      "endSec": 1234.738,
+      "durationSec": 27.972,
       "revealOffsetsSec": [
-        6.33,
-        12.03,
-        23.25
+        4.939,
+        10.639,
+        21.859
       ]
     },
     {
       "id": "ep05-en-s37b-family-a-tense-shift",
-      "startSec": 1288,
+      "startSec": 1234.738,
       "kind": "comparison",
       "eyebrow": "FAMILY A · DYNAMIC TENSE SHIFTING",
       "headline": "Past Years Use Past Simple — Future Projections Must Shift Tense",
@@ -1447,40 +1483,46 @@
         "past simple",
         "2050"
       ],
-      "endSec": 1316,
-      "durationSec": 28,
+      "endSec": 1263.311,
+      "durationSec": 28.573,
       "revealOffsetsSec": [
-        14.07,
-        23.81
-      ]
+        12.707,
+        22.447
+      ],
+      "guide": {
+        "subject": "Find the dates",
+        "question": "Which years are observations and which are forecasts?",
+        "cueSec": 4.217,
+        "untilSec": 12.707
+      }
     },
     {
       "id": "ep05-en-s38-projection-language-trap",
-      "startSec": 1316,
+      "startSec": 1263.311,
       "kind": "statement",
       "eyebrow": "FAMILY A · PROJECTION & EXTREME VOCAB",
       "headline": "Use Projection Verbs — & Stop Overusing \"Skyrocketed\"",
       "lines": [
         "Use \"is projected to reach\", \"is forecast to\", or \"is expected to\"",
         "Missing a tense shift penalizes Grammatical Accuracy heavily",
-        "Major trap: writing \"skyrocketed\" or \"soared\" for small bumps"
+        "Reserve extreme verbs for extreme changes."
       ],
       "lineCuePatterns": [
         "projected to reach",
         "heavy hit",
-        "skyrocketed"
+        "extreme words"
       ],
-      "endSec": 1344,
-      "durationSec": 28,
+      "endSec": 1291.703,
+      "durationSec": 28.392,
       "lineOffsetsSec": [
-        6.95,
-        15.73,
-        26.17
+        5.014,
+        13.794,
+        24.234
       ]
     },
     {
       "id": "ep05-en-s39a-skyrocketed-calibration",
-      "startSec": 1344,
+      "startSec": 1291.703,
       "kind": "comparison",
       "eyebrow": "CALIBRATING VERB INTENSITY",
       "headline": "10% → 12% Is a Slight Increase — Reserve \"Skyrocketed\" for 10% → 80%",
@@ -1502,34 +1544,40 @@
         "10% to 12%",
         "10% to 80%"
       ],
-      "endSec": 1372,
-      "durationSec": 28,
+      "endSec": 1318.196,
+      "durationSec": 26.493,
       "revealOffsetsSec": [
-        11.05,
-        22.71
-      ]
+        8.722,
+        20.382
+      ],
+      "guide": {
+        "subject": "10% → 12%",
+        "question": "How large is the change in percentage points?",
+        "cueSec": 1.332,
+        "untilSec": 8.722
+      }
     },
     {
       "id": "ep05-en-s39b-natural-dynamic-verbs",
-      "startSec": 1372,
+      "startSec": 1318.196,
       "kind": "diagram",
       "eyebrow": "FAMILY A → FAMILY B TRANSITION",
       "headline": "Let the Data Dictate Verb Intensity — Next: Static Charts",
       "nodes": [
         {
           "title": "Steady Verbs",
-          "subtitle": "Climbed steadily · declined gradually",
-          "tone": "sage"
+          "step": "01",
+          "detail": "Climbed steadily · declined gradually"
         },
         {
           "title": "Sharp / Flat",
-          "subtitle": "Surged sharply · plateaued cleanly",
-          "tone": "gold"
+          "step": "02",
+          "detail": "Surged sharply · plateaued cleanly"
         },
         {
           "title": "Family B Next",
-          "subtitle": "Static charts (single point in time)",
-          "tone": "terracotta"
+          "step": "03",
+          "detail": "Static charts (single point in time)"
         }
       ],
       "revealCuePatterns": [
@@ -1537,17 +1585,17 @@
         "plateaued",
         "static charts"
       ],
-      "endSec": 1400,
-      "durationSec": 28,
+      "endSec": 1346.652,
+      "durationSec": 28.456,
       "revealOffsetsSec": [
-        8.87,
-        13.27,
-        23.55
+        8.049,
+        12.449,
+        22.729
       ]
     },
     {
       "id": "ep05-en-s40-family-b-static-zero-trends",
-      "startSec": 1400,
+      "startSec": 1346.652,
       "kind": "hero",
       "eyebrow": "FAMILY B · STATIC CHARTS & TABLES",
       "headline": "Single Point in Time = ZERO Trend Verbs Allowed",
@@ -1575,17 +1623,17 @@
         "fatal error",
         "no trend verbs"
       ],
-      "endSec": 1428,
-      "durationSec": 28,
+      "endSec": 1373.375,
+      "durationSec": 26.723,
       "revealOffsetsSec": [
-        3.81,
-        10.21,
-        19.03
+        2.533,
+        8.933,
+        17.753
       ]
     },
     {
       "id": "ep05-en-s41a-staircase-illusion",
-      "startSec": 1428,
+      "startSec": 1373.375,
       "kind": "worked_example",
       "eyebrow": "FAMILY B · THE STAIRCASE ILLUSION",
       "headline": "Why \"Budget Fell From Healthcare to Defense\" Is a Fatal Trap",
@@ -1596,22 +1644,24 @@
       ],
       "steps": [
         "40% → 25% → 10% looks visually like a downward staircase.",
-        "\"Fell\" falsely implies temporal movement between two dates."
+        "Two values, same year"
       ],
-      "answerReveal": "No Time Elapsed — \"Fell\" Is Factually Invalid",
+      "answerReveal": "No time change → avoid “fell”.",
       "answerCuePattern": "temporal change",
-      "endSec": 1456,
-      "durationSec": 28,
+      "endSec": 1405.875,
+      "durationSec": 32.5,
       "highlightOffsetSec": 17.73,
       "stepOffsetsSec": [
         17.98,
         25.97
       ],
-      "answerOffsetSec": 26.32
+      "answerOffsetSec": 26.32,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep05-en-s41b-frozen-snapshot",
-      "startSec": 1456,
+      "startSec": 1405.875,
       "kind": "statement",
       "eyebrow": "FAMILY B · FROZEN SNAPSHOT RULE",
       "headline": "No 2023 Baseline Exists — Switch to Comparison & Proportions",
@@ -1625,35 +1675,35 @@
         "frozen snapshot",
         "movement"
       ],
-      "endSec": 1484,
-      "durationSec": 28,
+      "endSec": 1429.375,
+      "durationSec": 23.5,
       "lineOffsetsSec": [
-        4.75,
-        12.79,
-        15.61
+        0.25,
+        8.29,
+        11.11
       ]
     },
     {
       "id": "ep05-en-s42-comparison-proportion-engine",
-      "startSec": 1484,
+      "startSec": 1429.375,
       "kind": "diagram",
       "eyebrow": "FAMILY B · PROPORTION & MULTIPLE ENGINE",
       "headline": "Compare Slice Sizes With Proportions, Fractions & Multiples",
       "nodes": [
         {
           "title": "Proportions",
-          "subtitle": "\"Accounted for the largest proportion\"",
-          "tone": "gold"
+          "step": "01",
+          "detail": "\"Accounted for the largest proportion\""
         },
         {
           "title": "Fractions",
-          "subtitle": "\"Represented exactly a quarter (25%)\"",
-          "tone": "sage"
+          "step": "02",
+          "detail": "\"Represented exactly a quarter (25%)\""
         },
         {
           "title": "Multiples",
-          "subtitle": "\"Four times higher than defense (40% vs 10%)\"",
-          "tone": "cream"
+          "step": "03",
+          "detail": "\"Four times the share for defense (40% vs 10%)\""
         }
       ],
       "revealCuePatterns": [
@@ -1661,8 +1711,8 @@
         "quarter",
         "four times"
       ],
-      "endSec": 1512,
-      "durationSec": 28,
+      "endSec": 1457.375,
+      "durationSec": 28.0,
       "revealOffsetsSec": [
         6.65,
         12.21,
@@ -1671,7 +1721,7 @@
     },
     {
       "id": "ep05-en-s43a-static-vocab-bank",
-      "startSec": 1512,
+      "startSec": 1457.375,
       "kind": "comparison",
       "eyebrow": "FAMILY B · AVOIDING ROBOT REPETITION",
       "headline": "Rotate Proportion Verbs & Subjects So Sentences Never Sound Robotic",
@@ -1693,16 +1743,16 @@
         "constituted",
         "percentage is the subject"
       ],
-      "endSec": 1540,
-      "durationSec": 28,
+      "endSec": 1485.375,
+      "durationSec": 28.0,
       "revealOffsetsSec": [
         3.97,
-        18.33
+        19.04
       ]
     },
     {
       "id": "ep05-en-s43b-ratio-to-maps",
-      "startSec": 1540,
+      "startSec": 1485.375,
       "kind": "roadmap",
       "eyebrow": "FAMILY B FINISH → FAMILY C MAPS",
       "headline": "Ratio Phrasing Completes Static Mastery — Next: Before/After Maps",
@@ -1728,8 +1778,8 @@
         "forbidden trend",
         "1990"
       ],
-      "endSec": 1568,
-      "durationSec": 28,
+      "endSec": 1513.375,
+      "durationSec": 28.0,
       "revealOffsetsSec": [
         3.65,
         10.81,
@@ -1738,7 +1788,7 @@
     },
     {
       "id": "ep05-en-s44-family-c-maps-character",
-      "startSec": 1568,
+      "startSec": 1513.375,
       "kind": "comparison",
       "eyebrow": "FAMILY C · BEFORE & AFTER MAPS",
       "headline": "Map Overviews Summarize the Overall Character Shift",
@@ -1760,8 +1810,8 @@
         "character shift",
         "IT center"
       ],
-      "endSec": 1596,
-      "durationSec": 28,
+      "endSec": 1541.375,
+      "durationSec": 28.0,
       "revealOffsetsSec": [
         4.33,
         19.81
@@ -1769,7 +1819,7 @@
     },
     {
       "id": "ep05-en-s45-map-overview-model",
-      "startSec": 1596,
+      "startSec": 1541.375,
       "kind": "worked_example",
       "eyebrow": "FAMILY C · BAND 8.5 MAP OVERVIEW",
       "headline": "Capture Physical Replacement Without Speculating Motive",
@@ -1782,20 +1832,22 @@
         "Names overarching character shift: modernization + green loss.",
         "\"At the expense of natural areas\" stays 100% objective."
       ],
-      "answerReveal": "Captures Replacement Without Guessing \"Why\"",
+      "answerReveal": "No invented motive.",
       "answerCuePattern": "still objective",
-      "endSec": 1624,
-      "durationSec": 28,
+      "endSec": 1572.735,
+      "durationSec": 31.36,
       "highlightOffsetSec": 12.85,
       "stepOffsetsSec": [
         13.1,
         19.81
       ],
-      "answerOffsetSec": 26.69
+      "answerOffsetSec": 26.56,
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep05-en-s46a-maps-why-passive",
-      "startSec": 1624,
+      "startSec": 1572.735,
       "kind": "statement",
       "eyebrow": "FAMILY C · WHY PASSIVE VOICE?",
       "headline": "Past & Present Perfect Passive Removes Unknown Human Actors",
@@ -1809,17 +1861,19 @@
         "subjective human",
         "receiver"
       ],
-      "endSec": 1652,
-      "durationSec": 28,
+      "endSec": 1600.555,
+      "durationSec": 27.82,
       "lineOffsetsSec": [
-        4.17,
-        16.27,
-        26.49
-      ]
+        0.81,
+        12.91,
+        23.02
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep05-en-s46b-maps-passive-compass",
-      "startSec": 1652,
+      "startSec": 1600.555,
       "kind": "comparison",
       "eyebrow": "FAMILY C · PASSIVE & COMPASS PRECISION",
       "headline": "Write \"Trees Were Demolished\" + Exact Compass Bearings",
@@ -1841,34 +1895,34 @@
         "demolished",
         "compass precision"
       ],
-      "endSec": 1680,
-      "durationSec": 28,
+      "endSec": 1627.964,
+      "durationSec": 27.409,
       "revealOffsetsSec": [
-        5.91,
-        23.71
+        2.73,
+        20.53
       ]
     },
     {
       "id": "ep05-en-s47a-family-d-process-intro",
-      "startSec": 1680,
+      "startSec": 1627.964,
       "kind": "diagram",
       "eyebrow": "FAMILY D · PROCESS DIAGRAMS",
       "headline": "Manufacturing vs. Nature Is the Key to Process Grammar",
       "nodes": [
         {
           "title": "Wildcard Task",
-          "subtitle": "Intimidates candidates most on exam day",
-          "tone": "cream"
+          "step": "01",
+          "detail": "Intimidates candidates most on exam day"
         },
         {
           "title": "Man-Made",
-          "subtitle": "e.g., Manufacturing clay into bricks",
-          "tone": "gold"
+          "step": "02",
+          "detail": "e.g., Manufacturing clay into bricks"
         },
         {
           "title": "Natural Cycle",
-          "subtitle": "e.g., Life cycle of a salmon",
-          "tone": "sage"
+          "step": "03",
+          "detail": "e.g., Life cycle of a salmon"
         }
       ],
       "revealCuePatterns": [
@@ -1876,17 +1930,23 @@
         "bricks",
         "salmon"
       ],
-      "endSec": 1708,
-      "durationSec": 28,
+      "endSec": 1654.819,
+      "durationSec": 26.855,
       "revealOffsetsSec": [
-        12.89,
-        21.25,
-        23.71
-      ]
+        10.301,
+        18.661,
+        21.121
+      ],
+      "guide": {
+        "subject": "Follow the process",
+        "question": "Who or what drives each stage?",
+        "cueSec": 2.931,
+        "untilSec": 10.301
+      }
     },
     {
       "id": "ep05-en-s47b-manmade-passive-bricks",
-      "startSec": 1708,
+      "startSec": 1654.819,
       "kind": "worked_example",
       "eyebrow": "FAMILY D · MAN-MADE PROCESSES",
       "headline": "Use Present Simple Passive to Track Material Across Stages",
@@ -1901,20 +1961,22 @@
         "Man-made processes rely strictly on Present Simple Passive.",
         "Worker stays invisible; material remains the clear subject."
       ],
-      "answerReveal": "Present Simple Passive Keeps Manufacturing Objective",
+      "answerReveal": "Focus on bricks.",
       "answerCuePattern": "900 degrees",
-      "endSec": 1736,
-      "durationSec": 28,
-      "highlightOffsetSec": 22.87,
+      "endSec": 1684.495,
+      "durationSec": 29.676,
+      "highlightOffsetSec": 17.056,
       "stepOffsetsSec": [
-        23.12,
-        26.41
+        17.556,
+        21.556
       ],
-      "answerOffsetSec": 26.76
+      "answerOffsetSec": 24.876,
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep05-en-s48-natural-cycle-active",
-      "startSec": 1736,
+      "startSec": 1684.495,
       "kind": "statement",
       "eyebrow": "FAMILY D · NATURAL CYCLES",
       "headline": "Nature Moves Under Its Own Power → Use Present Simple Active",
@@ -1928,17 +1990,23 @@
         "present simple active",
         "evaporates"
       ],
-      "endSec": 1764,
-      "durationSec": 28,
+      "endSec": 1709.375,
+      "durationSec": 24.88,
       "lineOffsetsSec": [
-        10.01,
-        14.01,
-        19.41
-      ]
+        6.89,
+        10.89,
+        16.29
+      ],
+      "guide": {
+        "subject": "A natural cycle",
+        "question": "What happens next without human intervention?",
+        "cueSec": 1.39,
+        "untilSec": 6.89
+      }
     },
     {
       "id": "ep05-en-s49a-process-overview-checklist",
-      "startSec": 1764,
+      "startSec": 1709.375,
       "kind": "roadmap",
       "eyebrow": "FAMILY D · PROCESS OVERVIEW CHECKLIST",
       "headline": "State Stage Count, Start/End & Linear vs. Cyclical Flow",
@@ -1964,8 +2032,8 @@
         "linear",
         "cyclical"
       ],
-      "endSec": 1794,
-      "durationSec": 30,
+      "endSec": 1739.375,
+      "durationSec": 30.0,
       "revealOffsetsSec": [
         4.93,
         11.65,
@@ -1974,7 +2042,7 @@
     },
     {
       "id": "ep05-en-s49b-process-sequencers",
-      "startSec": 1794,
+      "startSec": 1739.375,
       "kind": "comparison",
       "eyebrow": "FAMILY D · CLEAN SEQUENCERS",
       "headline": "Ditch \"And Then / Next\" — Use Sophisticated Stage Transitions",
@@ -1996,8 +2064,8 @@
         "packaged",
         "cohesion"
       ],
-      "endSec": 1824,
-      "durationSec": 30,
+      "endSec": 1769.375,
+      "durationSec": 30.0,
       "revealOffsetsSec": [
         5.09,
         7.41
@@ -2005,7 +2073,7 @@
     },
     {
       "id": "ep05-en-s50-drills-intro",
-      "startSec": 1824,
+      "startSec": 1769.375,
       "kind": "hero",
       "eyebrow": "INTERACTIVE AUDIO DRILLS",
       "headline": "Spot the Microscopic Slips That Drag Band 8.0 Down to 6.5",
@@ -2023,9 +2091,9 @@
           "note": "Axis units & comma + which"
         },
         {
-          "label": "DRILL 5",
-          "value": "Data Rule",
-          "note": "Sneaky \"because\" speculation"
+          "label": "Drill 5",
+          "value": "Because",
+          "note": "Evidence?"
         }
       ],
       "revealCuePatterns": [
@@ -2033,17 +2101,19 @@
         "6.5",
         "spot the error"
       ],
-      "endSec": 1854,
-      "durationSec": 30,
+      "endSec": 1801.405,
+      "durationSec": 32.03,
       "revealOffsetsSec": [
         0.31,
         18.93,
         28.09
-      ]
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep05-en-s51-drill1-prompt",
-      "startSec": 1854,
+      "startSec": 1801.405,
       "kind": "worked_example",
       "eyebrow": "DRILL 1 · PAUSE & SPOT THE ERROR",
       "headline": "Static 2023 Coffee Chart — Audit This Candidate’s Overview",
@@ -2054,49 +2124,50 @@
         "9.9 kg",
         "1.2 kg"
       ],
-      "highlightOffsetSec": 27.4,
+      "highlightOffsetSec": 25.37,
       "steps": [
-        "Numbers belong ONLY in Body 1 & Body 2 — never Paragraph 2.",
-        "Paragraph 2 must stay zoomed out with zero specific figures."
+        "Put precise figures in the body.",
+        "Summarise the pattern."
       ],
       "stepOffsetsSec": [
-        27.5,
-        27.9
+        25.47,
+        25.87
       ],
-      "answerReveal": "Fatal Error: Specific Numbers Placed Inside the Overview",
-      "answerOffsetSec": 28.3,
-      "endSec": 1884,
-      "durationSec": 30
+      "answerReveal": "Overview needs a trend.",
+      "answerOffsetSec": 26.27,
+      "endSec": 1833.875,
+      "durationSec": 32.47,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep05-en-s52-drill1-fix",
-      "startSec": 1884,
+      "startSec": 1833.875,
       "kind": "worked_example",
       "eyebrow": "DRILL 1 · BAND 8+ OVERVIEW FIX",
       "headline": "Diagnose & Fix the Overview Trap — Zoom Out to Big Patterns",
       "prompt": "How do you summarize 5 disparate countries without listing numbers?",
-      "statement": "Step out of the weeds — look for geographical or categorical clusters.",
+      "statement": "Which countries belong together?",
       "highlightWords": [
-        "Nordic",
-        "Asian"
+        "countries"
       ],
       "steps": [
-        "Listing 12 kg & 9.9 kg drags the examiner into granular weeds.",
-        "Band 8+: \"Nordic nations consumed far more than Asian countries.\""
+        "12 kg and 9.9 kg belong in the details.",
+        "Group the countries by region."
       ],
-      "answerReveal": "Note Finland Leads — Save 12 kg for Body Paragraph 1",
-      "answerOffsetSec": 28.5,
-      "endSec": 1914,
-      "durationSec": 30,
-      "highlightOffsetSec": 19.93,
+      "answerReveal": "Nordic countries consumed more per person.",
+      "answerOffsetSec": 20.1,
+      "endSec": 1859.375,
+      "durationSec": 25.5,
+      "highlightOffsetSec": 0.15,
       "stepOffsetsSec": [
-        20.18,
-        24.99
+        0.15,
+        14.7
       ]
     },
     {
       "id": "ep05-en-s53a-drill1-wrap-to-drill2",
-      "startSec": 1914,
+      "startSec": 1859.375,
       "kind": "statement",
       "eyebrow": "DRILL 1 RECAP → DRILL 2 PREPOSITIONS",
       "headline": "Save Exact Numbers for Body 1 — Next: The Preposition Minefield",
@@ -2110,8 +2181,8 @@
         "body paragraph one",
         "rose two"
       ],
-      "endSec": 1942,
-      "durationSec": 28,
+      "endSec": 1887.375,
+      "durationSec": 28.0,
       "lineOffsetsSec": [
         3.65,
         11.71,
@@ -2120,7 +2191,7 @@
     },
     {
       "id": "ep05-en-s53b-drill2-revenue-math",
-      "startSec": 1942,
+      "startSec": 1887.375,
       "kind": "math_board",
       "eyebrow": "DRILL 2 · CORPORATE REVENUE EXAMPLE",
       "headline": "Q1 Revenue $50M → Q2 Revenue $80M: Map Every Preposition",
@@ -2144,23 +2215,25 @@
         "80 million"
       ],
       "result": {
-        "label": "Growth Margin",
-        "value": "Rose BY $30M",
-        "explanation": "Actual distance traveled ($80M − $50M = $30M)"
+        "label": "Increase",
+        "value": "By $30M",
+        "explanation": "Difference"
       },
       "resultTone": "sage",
       "resultCuePattern": "by 30 million",
-      "endSec": 1972,
-      "durationSec": 30,
+      "endSec": 1921.025,
+      "durationSec": 33.65,
       "itemOffsetsSec": [
         4.31,
         9.71
       ],
-      "resultOffsetSec": 28.37
+      "resultOffsetSec": 28.37,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep05-en-s54-drill2-factual-penalty",
-      "startSec": 1972,
+      "startSec": 1921.025,
       "kind": "comparison",
       "eyebrow": "DRILL 2 · FACTUAL INTEGRITY TRAP",
       "headline": "Writing \"Rose BY $80M\" on a $50M → $80M Chart Is a Factual Error",
@@ -2182,34 +2255,42 @@
         "rose by 80",
         "stood at"
       ],
-      "endSec": 2002,
-      "durationSec": 30,
+      "endSec": 1948.951,
+      "durationSec": 27.926,
       "revealOffsetsSec": [
-        14.99,
-        24.71
-      ]
+        11.34,
+        21.06
+      ],
+      "guide": {
+        "subject": "$50M → $80M",
+        "question": "Which number is the endpoint? What is the increase?",
+        "cueSec": 2.45,
+        "untilSec": 11.34
+      },
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep05-en-s55-drill2-directional-physics",
-      "startSec": 2002,
+      "startSec": 1948.951,
       "kind": "diagram",
       "eyebrow": "DRILL 2 · THAI L1 PREPOSITION PHYSICS",
       "headline": "Visualize the Graph: TO = Destination · BY = Distance · AT = Spot",
       "nodes": [
         {
           "title": "AT (Location)",
-          "subtitle": "Plant a flag (\"stood at $50M\")",
-          "tone": "cream"
+          "step": "01",
+          "detail": "Plant a flag (\"stood at $50M\")"
         },
         {
           "title": "TO (Destination)",
-          "subtitle": "End coordinate (\"rose to $80M\")",
-          "tone": "gold"
+          "step": "02",
+          "detail": "End coordinate (\"rose to $80M\")"
         },
         {
           "title": "BY (Distance)",
-          "subtitle": "Margin traveled (\"rose by $30M\")",
-          "tone": "sage"
+          "step": "03",
+          "detail": "Margin traveled (\"rose by $30M\")"
         }
       ],
       "revealCuePatterns": [
@@ -2217,17 +2298,17 @@
         "destination",
         "distance"
       ],
-      "endSec": 2030,
-      "durationSec": 28,
+      "endSec": 1976.147,
+      "durationSec": 27.196,
       "revealOffsetsSec": [
-        4.11,
-        21.55,
-        23.77
+        2.534,
+        19.974,
+        22.194
       ]
     },
     {
       "id": "ep05-en-s56-drill3-unit-precision",
-      "startSec": 2030,
+      "startSec": 1976.147,
       "kind": "worked_example",
       "eyebrow": "DRILL 3 · PAUSE & SPOT THE ERROR",
       "headline": "Museum Bar Hits 45 — Audit: \"In 2020 There Were 45 Visitors\"",
@@ -2240,24 +2321,24 @@
         "Sounds insultingly simple, yet ruins strong essays daily.",
         "Check the tiny text printed at the top of the Y-axis!"
       ],
-      "answerReveal": "Missed Axis Label \"In Thousands\" → Actual = 45,000!",
-      "answerOffsetSec": 25,
-      "endSec": 2060,
-      "durationSec": 30,
-      "highlightOffsetSec": 20.41,
+      "answerReveal": "Which unit goes with 45?",
+      "answerOffsetSec": 24.228,
+      "endSec": 2005.375,
+      "durationSec": 29.228,
+      "highlightOffsetSec": 19.638,
       "stepOffsetsSec": [
-        20.66,
-        23.13
+        19.888,
+        22.358
       ]
     },
     {
       "id": "ep05-en-s57-drill3-check-every-unit",
-      "startSec": 2060,
+      "startSec": 2005.375,
       "kind": "statement",
       "eyebrow": "DRILL 3 · UNIT CHECKLIST",
       "headline": "Missing a Unit Turns an Entire Report Factually False",
       "lines": [
-        "45 vs. 45,000 turns a packed museum into an empty room",
+        "45 × 1,000 = 45,000 visitors",
         "Always scan prompt + both axes: %, $M, metric tons, grams/capita",
         "Missing units makes the entire essay factually incorrect"
       ],
@@ -2266,17 +2347,19 @@
         "metric tons",
         "factually incorrect"
       ],
-      "endSec": 2090,
-      "durationSec": 30,
+      "endSec": 2037.597,
+      "durationSec": 32.222,
       "lineOffsetsSec": [
         3.43,
         22.71,
         28.05
-      ]
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep05-en-s58a-drill4-choppy-prompt",
-      "startSec": 2090,
+      "startSec": 2037.597,
       "kind": "statement",
       "eyebrow": "DRILL 4 · PUNCTUATION & RELATIVE CLAUSES",
       "headline": "Upgrade Choppy Band 6 Lines Without Creating a Run-On",
@@ -2290,17 +2373,19 @@
         "30 terawatt",
         "which"
       ],
-      "endSec": 2112,
-      "durationSec": 22,
+      "endSec": 2060.495,
+      "durationSec": 22.898,
       "lineOffsetsSec": [
-        4.47,
-        11.07,
-        20.67
-      ]
+        2.248,
+        8.848,
+        18.098
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep05-en-s58b-drill4-band8-models",
-      "startSec": 2112,
+      "startSec": 2060.495,
       "kind": "worked_example",
       "eyebrow": "DRILL 4 · BAND 8+ CLAUSE COMBINATIONS",
       "headline": "Combine Choppy Sentences Smoothly — Two Band 8+ Upgrades",
@@ -2310,23 +2395,23 @@
         "before falling",
         ", which"
       ],
-      "highlightOffsetSec": 2.5,
+      "highlightOffsetSec": 0.4,
       "steps": [
         "Participle link smoothly bridges 2010 and 2020 in one clause.",
         "Option 2: \"...50 TWh in 2010, which was significantly higher than solar.\""
       ],
       "stepOffsetsSec": [
-        4,
-        10.5
+        0.88,
+        7.38
       ],
       "answerReveal": "Comma + \"Which\" Adds Supplementary Info Cleanly",
-      "answerOffsetSec": 17.5,
-      "endSec": 2140,
-      "durationSec": 28
+      "answerOffsetSec": 14.38,
+      "endSec": 2085.375,
+      "durationSec": 24.88
     },
     {
       "id": "ep05-en-s59-drill5-no-because",
-      "startSec": 2140,
+      "startSec": 2085.375,
       "kind": "worked_example",
       "eyebrow": "DRILL 5 · PAUSE & SPOT THE ERROR",
       "headline": "Fast Food Up, Sit-Down Down — Spot the Sneaky Violation",
@@ -2346,12 +2431,14 @@
       ],
       "answerReveal": "End the Sentence Cleanly — NEVER Add \"Because\"",
       "answerOffsetSec": 26.5,
-      "endSec": 2170,
-      "durationSec": 30
+      "endSec": 2116.837,
+      "durationSec": 31.462,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep05-en-s60a-final-boss-clock",
-      "startSec": 2170,
+      "startSec": 2116.837,
       "kind": "math_board",
       "eyebrow": "EXAM-DAY PACING · THE FINAL BOSS",
       "headline": "Task 1 = 1/3 (33.3%) · Task 2 = 2/3 (66.7%) of Writing Score",
@@ -2364,9 +2451,9 @@
           "tone": "gold"
         },
         {
-          "badge": "Task 2 Weight",
-          "value": "66.7% (2/3)",
-          "note": "Worth DOUBLE — needs full 40 minutes",
+          "badge": "Task 2",
+          "value": "2/3",
+          "note": "Double weight",
           "tone": "terracotta"
         }
       ],
@@ -2375,23 +2462,31 @@
         "33.3%"
       ],
       "result": {
-        "label": "Clock Rule",
-        "value": "Zero Over-Spend",
-        "explanation": "Disproportionate Task 1 time is self-sabotage"
+        "label": "Time",
+        "value": "Task 1",
+        "explanation": "Protect Task 2"
       },
       "resultTone": "sage",
       "resultCuePattern": "33.3%",
-      "endSec": 2200,
-      "durationSec": 30,
+      "endSec": 2149.175,
+      "durationSec": 32.338,
       "itemOffsetsSec": [
-        12.03,
-        25.93
+        10.568,
+        24.468
       ],
-      "resultOffsetSec": 26.28
+      "resultOffsetSec": 24.818,
+      "guide": {
+        "subject": "Compare the weights",
+        "question": "Which task needs more writing time?",
+        "cueSec": 3.338,
+        "untilSec": 10.568
+      },
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep05-en-s61-perfectionist-fallacy",
-      "startSec": 2200,
+      "startSec": 2149.175,
       "kind": "comparison",
       "eyebrow": "THE PERFECTIONIST’S FALLACY",
       "headline": "Spending 30 Min Chasing a Band 9 on Task 1 Collapses Task 2",
@@ -2413,19 +2508,46 @@
         "perfectionist",
         "double the points"
       ],
-      "endSec": 2230,
-      "durationSec": 30,
+      "endSec": 2177.995,
+      "durationSec": 28.82,
       "revealOffsetsSec": [
-        19.91,
-        25.35
+        16.11,
+        21.55
+      ],
+      "guide": {
+        "subject": "60 minutes minus 30 minutes",
+        "question": "What remains for the longer essay?",
+        "cueSec": 1.54,
+        "untilSec": 16.11
+      },
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
+    },
+    {
+      "id": "ep05-en-time-warning",
+      "startSec": 2177.995,
+      "endSec": 2194.375,
+      "durationSec": 16.38,
+      "kind": "statement",
+      "eyebrow": "Writing · time management",
+      "headline": "Why protect time for Task 2?",
+      "lines": [
+        "Task 2 needs a developed argument",
+        "What if only 30 minutes remain?",
+        "Plan the first 20 minutes"
+      ],
+      "lineOffsetsSec": [
+        0.15,
+        2.78,
+        10.48
       ]
     },
     {
       "id": "ep05-en-s62a-3-14-3-analyze-write",
-      "startSec": 2230,
+      "startSec": 2194.375,
       "kind": "roadmap",
       "eyebrow": "MINUTE-BY-MINUTE TASK 1 PROTOCOL",
-      "headline": "Execute the 3-14-3 Method Every Single Time (20 Min Total)",
+      "headline": "A suggested 20-minute plan for Task 1",
       "milestones": [
         {
           "phase": "3m",
@@ -2444,60 +2566,62 @@
         }
       ],
       "revealCuePatterns": [
-        "protocol",
-        "three minutes to analyze",
-        "touch your pencil"
+        "analyze",
+        "14 minutes",
+        "reserve three minutes"
       ],
-      "endSec": 2260,
-      "durationSec": 30,
+      "endSec": 2225.269,
+      "durationSec": 30.894,
       "revealOffsetsSec": [
-        15.63,
-        23.03,
-        26.29
-      ]
+        4.85,
+        19.2,
+        25.95
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep05-en-s62b-proofread-target-list",
-      "startSec": 2260,
+      "startSec": 2225.269,
       "kind": "diagram",
       "eyebrow": "THE 3-MINUTE BAND 7.5 → 8.0 SWEEP",
-      "headline": "Hunt Three High-Cost Slips in Your Final 3 Minutes",
+      "headline": "Which mistakes change the meaning of a figure?",
       "nodes": [
         {
           "title": "Prepositions",
-          "subtitle": "Did I write \"rose by\" instead of \"rose to\"?",
-          "tone": "gold"
+          "step": "01",
+          "detail": "Did I write \"rose by\" instead of \"rose to\"?"
         },
         {
           "title": "Axis Units",
-          "subtitle": "Did I keep \"in thousands\" on peak figures?",
-          "tone": "terracotta"
+          "step": "02",
+          "detail": "Did I keep \"in thousands\" on peak figures?"
         },
         {
           "title": "Static Verbs",
-          "subtitle": "Any forbidden \"increased\" on a static pie?",
-          "tone": "sage"
+          "step": "03",
+          "detail": "Any forbidden \"increased\" on a static pie?"
         }
       ],
       "revealCuePatterns": [
-        "blueprint",
-        "reserve three minutes",
-        "rose by"
+        "by instead",
+        "thousands",
+        "trend verb"
       ],
-      "endSec": 2290,
-      "durationSec": 30,
+      "endSec": 2247.031,
+      "durationSec": 21.762,
       "revealOffsetsSec": [
-        12.57,
-        14.91,
-        28.01
+        8.556,
+        12.126,
+        16.056
       ]
     },
     {
       "id": "ep05-en-s63-spelling-75-to-80",
-      "startSec": 2290,
+      "startSec": 2247.031,
       "kind": "math_board",
       "eyebrow": "HIGH-ROI FINAL REVIEW",
-      "headline": "That 3-Minute Check Separates Band 7.5 From Band 8.0",
+      "headline": "Check the language, then move to Task 2",
       "prompt": "Eliminating Careless Slips Protects Grammatical Range & Accuracy",
       "items": [
         {
@@ -2518,47 +2642,55 @@
         "spelling"
       ],
       "result": {
-        "label": "Band Lift",
-        "value": "7.5 → 8.0",
-        "explanation": "3 minutes of proofreading pays highest exam ROI"
+        "label": "Final check",
+        "value": "Accuracy",
+        "explanation": "Correct slips and protect time for the essay"
       },
       "resultTone": "gold",
       "resultCuePattern": "8.0",
-      "endSec": 2320,
-      "durationSec": 30,
+      "endSec": 2265.375,
+      "durationSec": 18.344,
       "itemOffsetsSec": [
-        7.81,
-        9.77
+        0.15,
+        0.15
       ],
-      "resultOffsetSec": 14.39
+      "resultOffsetSec": 2.734
     },
     {
       "id": "ep05-en-s64a-theme-restraint",
-      "startSec": 2320,
+      "startSec": 2265.375,
       "kind": "statement",
       "eyebrow": "THE OVERARCHING THEME · RESTRAINT",
       "headline": "Task 1 Rewards Restraint — Leave Opinions & Melodrama at the Door",
       "lines": [
         "Not about creative flair or proving worldly climate opinions",
-        "Leave personal commentary and forced thesaurus words outside",
-        "Pure restraint, precision & logical grouping win Band 8.0+"
+        "Avoid personal comments.",
+        "Group facts precisely."
       ],
       "lineCuePatterns": [
         "restraint",
         "climate change",
         "global economics"
       ],
-      "endSec": 2350,
-      "durationSec": 30,
+      "endSec": 2296.925,
+      "durationSec": 31.55,
       "lineOffsetsSec": [
         20.13,
         26.21,
         27.13
-      ]
+      ],
+      "guide": {
+        "subject": "Report what you can see",
+        "question": "Can you support every sentence with the visual?",
+        "cueSec": 6.7,
+        "untilSec": 20.13
+      },
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep05-en-s64b-ceo-brief-vs-dump",
-      "startSec": 2350,
+      "startSec": 2296.925,
       "kind": "comparison",
       "eyebrow": "SENIOR ANALYST IDENTITY",
       "headline": "Senior Analyst Briefing a CEO vs. Junior Dumping a Spreadsheet",
@@ -2580,16 +2712,22 @@
         "extract order",
         "executive briefing"
       ],
-      "endSec": 2378,
-      "durationSec": 28,
+      "endSec": 2323.375,
+      "durationSec": 26.45,
       "revealOffsetsSec": [
-        13.23,
-        16.95
-      ]
+        11.68,
+        15.4
+      ],
+      "guide": {
+        "subject": "Brief a busy reader",
+        "question": "What should they know before seeing the details?",
+        "cueSec": 4.89,
+        "untilSec": 11.68
+      }
     },
     {
       "id": "ep05-en-s65a-data-overload-world",
-      "startSec": 2378,
+      "startSec": 2323.375,
       "kind": "statement",
       "eyebrow": "BEYOND THE IELTS EXAM",
       "headline": "Cut Through Modern Data Overload & Emotional Chart Manipulation",
@@ -2603,8 +2741,8 @@
         "manipulate",
         "conclusions"
       ],
-      "endSec": 2406,
-      "durationSec": 28,
+      "endSec": 2353.181,
+      "durationSec": 29.806,
       "lineOffsetsSec": [
         4.23,
         18.63,
@@ -2613,25 +2751,25 @@
     },
     {
       "id": "ep05-en-s65b-21st-century-superpower",
-      "startSec": 2406,
+      "startSec": 2353.181,
       "kind": "diagram",
       "eyebrow": "CAREER & LIFE SUPERPOWER",
       "headline": "Objective Visual Literacy Outlasts Exam Day",
       "nodes": [
         {
           "title": "See Clearly",
-          "subtitle": "Cut through modern visual noise",
-          "tone": "gold"
+          "step": "01",
+          "detail": "Cut through modern visual noise"
         },
         {
           "title": "Street Photos",
-          "subtitle": "Save cinematic storytelling for real life",
-          "tone": "cream"
+          "step": "02",
+          "detail": "Save cinematic storytelling for real life"
         },
         {
-          "title": "Spreadsheets",
-          "subtitle": "Switch instantly to pure camera mode",
-          "tone": "sage"
+          "title": "Data",
+          "step": "03",
+          "detail": "Describe only"
         }
       ],
       "revealCuePatterns": [
@@ -2639,17 +2777,23 @@
         "visual noise",
         "photograph"
       ],
-      "endSec": 2432,
-      "durationSec": 26,
+      "endSec": 2379.51,
+      "durationSec": 26.329,
       "revealOffsetsSec": [
-        17.27,
-        21.33,
-        24.29
-      ]
+        15.464,
+        19.524,
+        22.484
+      ],
+      "guide": {
+        "subject": "A chart outside the exam",
+        "question": "How would you describe its message to a colleague?",
+        "cueSec": 8.594,
+        "untilSec": 15.464
+      }
     },
     {
       "id": "ep05-en-s66-closing-be-the-camera",
-      "startSec": 2432,
+      "startSec": 2379.51,
       "kind": "hero",
       "eyebrow": "EP 05 COMPLETE · BE THE CAMERA",
       "headline": "On Spreadsheets & Charts, Be the Camera — Report What You See",
@@ -2667,23 +2811,25 @@
           "note": "Analyze · Draft · Proofread (20m cap)"
         },
         {
-          "label": "MINDSET",
-          "value": "Be the Camera",
-          "note": "Report the WHAT, never speculate WHY"
+          "label": "Method",
+          "value": "Observe",
+          "note": "Report facts"
         }
       ],
       "revealCuePatterns": [
         "spreadsheet",
         "Be the camera",
-        "diving deep"
+        "be the camera"
       ],
-      "endSec": 2448.335,
-      "durationSec": 16.335,
+      "endSec": 2393.71,
+      "durationSec": 14.2,
       "revealOffsetsSec": [
-        5.83,
-        6.97,
-        13.89
-      ]
+        3.695,
+        4.835,
+        9.65
+      ],
+      "speechWarranted": true,
+      "pacingReason": "The edited conversation moves on here. Hold the final line through the end of the spoken idea."
     }
   ]
 }

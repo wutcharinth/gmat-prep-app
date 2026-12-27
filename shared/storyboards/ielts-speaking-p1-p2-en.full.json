@@ -5,10 +5,10 @@
   "lang": "en",
   "title": "Speaking · Parts 1 & 2",
   "targetBadge": "IELTS",
-  "headerLabel": "EP 09 · Speaking · Parts 1 & 2 (EN)",
+  "headerLabel": "IELTS · EP 09 · Speaking · Parts 1 & 2 (EN)",
   "audioPolicy": "original_notebooklm_only_zero_music_zero_synthetic_tts",
   "clipStartSec": 0,
-  "clipEndSec": 3384.819,
+  "clipEndSec": 3355.9857,
   "slides": [
     {
       "id": "ep09-en-1",
@@ -21,15 +21,17 @@
         "What would you say first?"
       ],
       "lineOffsetsSec": [
-        2.24,
+        7,
         19.28
       ],
-      "endSec": 24,
-      "durationSec": 24
+      "endSec": 24.08,
+      "durationSec": 24.08,
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep09-en-2",
-      "startSec": 24,
+      "startSec": 24.08,
       "eyebrow": "The interview",
       "headline": "The pressure of being watched",
       "kind": "statement",
@@ -38,11 +40,11 @@
         "What happens when you hear the clock?"
       ],
       "lineOffsetsSec": [
-        2.08,
-        15.2
+        2.0,
+        15.12
       ],
       "endSec": 48,
-      "durationSec": 24
+      "durationSec": 23.92
     },
     {
       "id": "ep09-en-3",
@@ -465,18 +467,18 @@
       "eyebrow": "Speaking criteria",
       "headline": "Test the pairing",
       "kind": "comparison",
-      "leftTitle": "Evidence",
-      "rightTitle": "Implication",
+      "leftTitle": "Natural pairing",
+      "rightTitle": "Avoid",
       "rows": [
         {
           "label": "Rain",
           "left": "heavy rain",
-          "right": "Avoid strong rain"
+          "right": "strong rain"
         },
         {
           "label": "Mistake",
           "left": "make a mistake",
-          "right": "Avoid do a mistake"
+          "right": "do a mistake"
         }
       ],
       "revealOffsetsSec": [
@@ -944,19 +946,19 @@
       "lines": [
         "House or apartment?",
         "Now → an apartment",
-        "Bangkok transit cuts the commute in half"
+        "Bangkok · half the commute"
       ],
       "lineOffsetsSec": [
         2,
         15.12,
         22.16
       ],
-      "endSec": 1248,
-      "durationSec": 24
+      "endSec": 1249.45,
+      "durationSec": 25.45
     },
     {
       "id": "ep09-en-53",
-      "startSec": 1248,
+      "startSec": 1249.45,
       "eyebrow": "Worked reply",
       "headline": "Add a counterpoint",
       "kind": "statement",
@@ -965,11 +967,11 @@
         "Family visits → missing the extra space"
       ],
       "lineOffsetsSec": [
-        2.16,
-        8.48
+        0.71,
+        7.03
       ],
       "endSec": 1272,
-      "durationSec": 24
+      "durationSec": 22.55
     },
     {
       "id": "ep09-en-54",
@@ -1061,8 +1063,8 @@
       "eyebrow": "Worked reply",
       "headline": "Follow the timeline",
       "kind": "comparison",
-      "leftTitle": "Evidence",
-      "rightTitle": "Implication",
+      "leftTitle": "Phrase",
+      "rightTitle": "Time reference",
       "rows": [
         {
           "label": "Now",
@@ -1102,12 +1104,12 @@
         2.08,
         14.16
       ],
-      "endSec": 1409,
-      "durationSec": 17
+      "endSec": 1410.328,
+      "durationSec": 18.328
     },
     {
       "id": "ep09-en-60",
-      "startSec": 1409,
+      "startSec": 1410.328,
       "eyebrow": "Worked reply",
       "headline": "Did you enjoy reading as a child?",
       "kind": "statement",
@@ -1116,11 +1118,11 @@
         "“It was interesting.” What does that tell us?"
       ],
       "lineOffsetsSec": [
-        2.6,
-        12.12
+        1.272,
+        10.792
       ],
       "endSec": 1432,
-      "durationSec": 23
+      "durationSec": 21.672
     },
     {
       "id": "ep09-en-61",
@@ -1135,8 +1137,8 @@
       ],
       "lineOffsetsSec": [
         2.48,
-        16.16,
-        22.08
+        10.4,
+        16.8
       ],
       "endSec": 1457,
       "durationSec": 25
@@ -1411,12 +1413,12 @@
         12.48,
         19.44
       ],
-      "endSec": 1822,
-      "durationSec": 22
+      "endSec": 1823.622,
+      "durationSec": 23.622
     },
     {
       "id": "ep09-en-77",
-      "startSec": 1822,
+      "startSec": 1823.622,
       "eyebrow": "Part 2",
       "headline": "Box 2 · tell the core story",
       "kind": "statement",
@@ -1425,11 +1427,11 @@
         "Give the action about 45 seconds"
       ],
       "lineOffsetsSec": [
-        2.24,
-        14.08
+        0.618,
+        12.458
       ],
       "endSec": 1843,
-      "durationSec": 21
+      "durationSec": 19.378
     },
     {
       "id": "ep09-en-78",
@@ -1648,31 +1650,14 @@
       ],
       "lineOffsetsSec": [
         2.48,
-        15.04
+        12
       ],
-      "endSec": 2124,
-      "durationSec": 24
-    },
-    {
-      "id": "ep09-en-90",
-      "startSec": 2124,
-      "eyebrow": "Part 2",
-      "headline": "Listen for the time signal",
-      "kind": "statement",
-      "lines": [
-        "Stop when asked",
-        "Reaching the limit is a normal way to finish"
-      ],
-      "lineOffsetsSec": [
-        2.24,
-        15.12
-      ],
-      "endSec": 2148,
-      "durationSec": 24
+      "endSec": 2119.1667,
+      "durationSec": 19.1667
     },
     {
       "id": "ep09-en-91",
-      "startSec": 2148,
+      "startSec": 2119.1667,
       "eyebrow": "Worked card",
       "headline": "Describe a difficult skill you learned",
       "kind": "statement",
@@ -1684,12 +1669,12 @@
         2.08,
         15.12
       ],
-      "endSec": 2170,
-      "durationSec": 22
+      "endSec": 2141.1667,
+      "durationSec": 22.0
     },
     {
       "id": "ep09-en-92",
-      "startSec": 2170,
+      "startSec": 2141.1667,
       "eyebrow": "Worked card",
       "headline": "Minute of preparation · first two boxes",
       "kind": "statement",
@@ -1701,14 +1686,14 @@
       "lineOffsetsSec": [
         2.24,
         16,
-        24.56
+        20
       ],
-      "endSec": 2196,
-      "durationSec": 26
+      "endSec": 2167.1667,
+      "durationSec": 26.0
     },
     {
       "id": "ep09-en-93",
-      "startSec": 2196,
+      "startSec": 2167.1667,
       "eyebrow": "Worked card",
       "headline": "Impact and future",
       "kind": "diagram",
@@ -1728,12 +1713,12 @@
         2.16,
         10.32
       ],
-      "endSec": 2212,
-      "durationSec": 16
+      "endSec": 2183.1667,
+      "durationSec": 16.0
     },
     {
       "id": "ep09-en-94",
-      "startSec": 2212,
+      "startSec": 2183.1667,
       "eyebrow": "Worked card",
       "headline": "Turn fragments into speech",
       "kind": "statement",
@@ -1745,12 +1730,12 @@
         2,
         14.16
       ],
-      "endSec": 2232,
-      "durationSec": 20
+      "endSec": 2203.1667,
+      "durationSec": 20.0
     },
     {
       "id": "ep09-en-95",
-      "startSec": 2232,
+      "startSec": 2203.1667,
       "eyebrow": "Worked card",
       "headline": "Box 1 · name the skill",
       "kind": "statement",
@@ -1762,12 +1747,12 @@
         2.24,
         12.08
       ],
-      "endSec": 2254,
-      "durationSec": 22
+      "endSec": 2225.1667,
+      "durationSec": 22.0
     },
     {
       "id": "ep09-en-96",
-      "startSec": 2254,
+      "startSec": 2225.1667,
       "eyebrow": "Worked card",
       "headline": "What started the story?",
       "kind": "statement",
@@ -1781,12 +1766,12 @@
         18,
         23.2
       ],
-      "endSec": 2280,
-      "durationSec": 26
+      "endSec": 2252.4567,
+      "durationSec": 27.29
     },
     {
       "id": "ep09-en-97",
-      "startSec": 2280,
+      "startSec": 2252.4567,
       "eyebrow": "Worked card",
       "headline": "Box 2 · an unexpected obstacle",
       "kind": "statement",
@@ -1795,15 +1780,15 @@
         "Small changes in the brew made a difference"
       ],
       "lineOffsetsSec": [
-        3.12,
-        17.2
+        1.83,
+        15.91
       ],
-      "endSec": 2304,
-      "durationSec": 24
+      "endSec": 2275.1667,
+      "durationSec": 22.71
     },
     {
       "id": "ep09-en-98",
-      "startSec": 2304,
+      "startSec": 2275.1667,
       "eyebrow": "Worked card",
       "headline": "How did the coffee taste?",
       "kind": "diagram",
@@ -1823,12 +1808,12 @@
         2,
         8.16
       ],
-      "endSec": 2320,
-      "durationSec": 16
+      "endSec": 2291.1667,
+      "durationSec": 16.0
     },
     {
       "id": "ep09-en-99",
-      "startSec": 2320,
+      "startSec": 2291.1667,
       "eyebrow": "Worked card",
       "headline": "A small experiment",
       "kind": "statement",
@@ -1840,12 +1825,12 @@
         2.32,
         12.08
       ],
-      "endSec": 2337,
-      "durationSec": 17
+      "endSec": 2308.1667,
+      "durationSec": 17.0
     },
     {
       "id": "ep09-en-100",
-      "startSec": 2337,
+      "startSec": 2308.1667,
       "eyebrow": "Worked card",
       "headline": "Box 3 · the turning point",
       "kind": "statement",
@@ -1857,12 +1842,12 @@
         2.04,
         12.28
       ],
-      "endSec": 2353,
-      "durationSec": 16
+      "endSec": 2324.6197,
+      "durationSec": 16.453
     },
     {
       "id": "ep09-en-101",
-      "startSec": 2353,
+      "startSec": 2324.6197,
       "eyebrow": "Worked card",
       "headline": "From breakthrough to routine",
       "kind": "statement",
@@ -1871,15 +1856,15 @@
         "“has become my favourite way to clear my head”"
       ],
       "lineOffsetsSec": [
-        2.36,
-        12.04
+        1.907,
+        11.587
       ],
-      "endSec": 2370,
-      "durationSec": 17
+      "endSec": 2341.1667,
+      "durationSec": 16.547
     },
     {
       "id": "ep09-en-102",
-      "startSec": 2370,
+      "startSec": 2341.1667,
       "eyebrow": "Worked card",
       "headline": "Box 4 · the next experiment",
       "kind": "statement",
@@ -1891,12 +1876,12 @@
         2.56,
         12.16
       ],
-      "endSec": 2395,
-      "durationSec": 25
+      "endSec": 2366.1667,
+      "durationSec": 25.0
     },
     {
       "id": "ep09-en-103",
-      "startSec": 2395,
+      "startSec": 2366.1667,
       "eyebrow": "Worked card",
       "headline": "How did the speaker signal each turn?",
       "kind": "statement",
@@ -1908,12 +1893,12 @@
         2.04,
         13.08
       ],
-      "endSec": 2420,
-      "durationSec": 25
+      "endSec": 2391.1667,
+      "durationSec": 25.0
     },
     {
       "id": "ep09-en-104",
-      "startSec": 2420,
+      "startSec": 2391.1667,
       "eyebrow": "Worked card",
       "headline": "Connect through meaning",
       "kind": "diagram",
@@ -1933,17 +1918,17 @@
         2.4,
         16.4
       ],
-      "endSec": 2448,
-      "durationSec": 28
+      "endSec": 2419.1667,
+      "durationSec": 28.0
     },
     {
       "id": "ep09-en-105",
-      "startSec": 2448,
+      "startSec": 2419.1667,
       "eyebrow": "Worked card",
       "headline": "Make taste easy to imagine",
       "kind": "comparison",
-      "leftTitle": "Evidence",
-      "rightTitle": "Implication",
+      "leftTitle": "Adverb",
+      "rightTitle": "Adjective",
       "rows": [
         {
           "label": "Sour",
@@ -1960,12 +1945,12 @@
         2.4,
         13.2
       ],
-      "endSec": 2472,
-      "durationSec": 24
+      "endSec": 2443.1667,
+      "durationSec": 24.0
     },
     {
       "id": "ep09-en-106",
-      "startSec": 2472,
+      "startSec": 2443.1667,
       "eyebrow": "Worked card",
       "headline": "How the story carries grammar",
       "kind": "diagram",
@@ -1985,12 +1970,12 @@
         2,
         14.08
       ],
-      "endSec": 2496,
-      "durationSec": 24
+      "endSec": 2467.1667,
+      "durationSec": 24.0
     },
     {
       "id": "ep09-en-107",
-      "startSec": 2496,
+      "startSec": 2467.1667,
       "eyebrow": "Worked card",
       "headline": "Return to the present",
       "kind": "diagram",
@@ -2010,12 +1995,12 @@
         2.16,
         14
       ],
-      "endSec": 2520,
-      "durationSec": 24
+      "endSec": 2491.1667,
+      "durationSec": 24.0
     },
     {
       "id": "ep09-en-108",
-      "startSec": 2520,
+      "startSec": 2491.1667,
       "eyebrow": "Worked card",
       "headline": "Let time organise the answer",
       "kind": "statement",
@@ -2027,12 +2012,12 @@
         2.08,
         14
       ],
-      "endSec": 2544,
-      "durationSec": 24
+      "endSec": 2515.1667,
+      "durationSec": 24.0
     },
     {
       "id": "ep09-en-109",
-      "startSec": 2544,
+      "startSec": 2515.1667,
       "eyebrow": "Recovery",
       "headline": "When the card leaves you blank",
       "kind": "statement",
@@ -2044,12 +2029,12 @@
         2,
         15.2
       ],
-      "endSec": 2568,
-      "durationSec": 24
+      "endSec": 2539.1667,
+      "durationSec": 24.0
     },
     {
       "id": "ep09-en-110",
-      "startSec": 2568,
+      "startSec": 2539.1667,
       "eyebrow": "Recovery",
       "headline": "One minute and no ideas",
       "kind": "statement",
@@ -2061,12 +2046,12 @@
         2,
         13.12
       ],
-      "endSec": 2592,
-      "durationSec": 24
+      "endSec": 2563.1667,
+      "durationSec": 24.0
     },
     {
       "id": "ep09-en-111",
-      "startSec": 2592,
+      "startSec": 2563.1667,
       "eyebrow": "Recovery",
       "headline": "Find a way into the question",
       "kind": "statement",
@@ -2078,12 +2063,12 @@
         2.08,
         14.16
       ],
-      "endSec": 2616,
-      "durationSec": 24
+      "endSec": 2587.1667,
+      "durationSec": 24.0
     },
     {
       "id": "ep09-en-112",
-      "startSec": 2616,
+      "startSec": 2587.1667,
       "eyebrow": "Recovery",
       "headline": "1 · Acknowledge what you don’t know",
       "kind": "statement",
@@ -2095,12 +2080,12 @@
         2.48,
         15.6
       ],
-      "endSec": 2640,
-      "durationSec": 24
+      "endSec": 2611.1667,
+      "durationSec": 24.0
     },
     {
       "id": "ep09-en-113",
-      "startSec": 2640,
+      "startSec": 2611.1667,
       "eyebrow": "Recovery",
       "headline": "An unfamiliar landmark",
       "kind": "statement",
@@ -2112,12 +2097,12 @@
         2.08,
         14.56
       ],
-      "endSec": 2664,
-      "durationSec": 24
+      "endSec": 2635.1667,
+      "durationSec": 24.0
     },
     {
       "id": "ep09-en-114",
-      "startSec": 2664,
+      "startSec": 2635.1667,
       "eyebrow": "Recovery",
       "headline": "Why the pivot works",
       "kind": "diagram",
@@ -2137,12 +2122,12 @@
         2.4,
         15.28
       ],
-      "endSec": 2688,
-      "durationSec": 24
+      "endSec": 2659.1667,
+      "durationSec": 24.0
     },
     {
       "id": "ep09-en-115",
-      "startSec": 2688,
+      "startSec": 2659.1667,
       "eyebrow": "Recovery",
       "headline": "2 · Focus on the language",
       "kind": "statement",
@@ -2154,12 +2139,12 @@
         2,
         16.08
       ],
-      "endSec": 2712,
-      "durationSec": 24
+      "endSec": 2683.1667,
+      "durationSec": 24.0
     },
     {
       "id": "ep09-en-116",
-      "startSec": 2712,
+      "startSec": 2683.1667,
       "eyebrow": "Recovery",
       "headline": "An everyday wallet",
       "kind": "statement",
@@ -2171,12 +2156,12 @@
         2,
         15.52
       ],
-      "endSec": 2736,
-      "durationSec": 24
+      "endSec": 2707.1667,
+      "durationSec": 24.0
     },
     {
       "id": "ep09-en-117",
-      "startSec": 2736,
+      "startSec": 2707.1667,
       "eyebrow": "Recovery",
       "headline": "Add a moment of uncertainty",
       "kind": "diagram",
@@ -2196,12 +2181,12 @@
         2.4,
         13.28
       ],
-      "endSec": 2760,
-      "durationSec": 24
+      "endSec": 2731.1667,
+      "durationSec": 24.0
     },
     {
       "id": "ep09-en-118",
-      "startSec": 2760,
+      "startSec": 2731.1667,
       "eyebrow": "Recovery",
       "headline": "Keep the account on topic",
       "kind": "statement",
@@ -2213,12 +2198,12 @@
         2.16,
         15.12
       ],
-      "endSec": 2784,
-      "durationSec": 24
+      "endSec": 2755.1667,
+      "durationSec": 24.0
     },
     {
       "id": "ep09-en-119",
-      "startSec": 2784,
+      "startSec": 2755.1667,
       "eyebrow": "Recovery",
       "headline": "3 · Buy a moment to think",
       "kind": "statement",
@@ -2230,12 +2215,12 @@
         2,
         15.04
       ],
-      "endSec": 2808,
-      "durationSec": 24
+      "endSec": 2779.1667,
+      "durationSec": 24.0
     },
     {
       "id": "ep09-en-120",
-      "startSec": 2808,
+      "startSec": 2779.1667,
       "eyebrow": "Recovery",
       "headline": "Bridge a short pause",
       "kind": "statement",
@@ -2249,12 +2234,12 @@
         17.04,
         22.16
       ],
-      "endSec": 2832,
-      "durationSec": 24
+      "endSec": 2805.4947,
+      "durationSec": 26.328
     },
     {
       "id": "ep09-en-121",
-      "startSec": 2832,
+      "startSec": 2805.4947,
       "eyebrow": "Recovery",
       "headline": "Get back to the description",
       "kind": "statement",
@@ -2263,15 +2248,15 @@
         "“The most striking feature …”"
       ],
       "lineOffsetsSec": [
-        2,
-        12.24
+        0.15,
+        9.912
       ],
-      "endSec": 2856,
-      "durationSec": 24
+      "endSec": 2827.1667,
+      "durationSec": 21.672
     },
     {
       "id": "ep09-en-122",
-      "startSec": 2856,
+      "startSec": 2827.1667,
       "eyebrow": "Recovery",
       "headline": "A pause with a purpose",
       "kind": "statement",
@@ -2283,12 +2268,12 @@
         2,
         15.04
       ],
-      "endSec": 2880,
-      "durationSec": 24
+      "endSec": 2851.1667,
+      "durationSec": 24.0
     },
     {
       "id": "ep09-en-123",
-      "startSec": 2880,
+      "startSec": 2851.1667,
       "eyebrow": "Practice round",
       "headline": "Try an answer aloud",
       "kind": "statement",
@@ -2300,12 +2285,12 @@
         2,
         16.24
       ],
-      "endSec": 2900,
-      "durationSec": 20
+      "endSec": 2871.5787,
+      "durationSec": 20.412
     },
     {
       "id": "ep09-en-124",
-      "startSec": 2900,
+      "startSec": 2871.5787,
       "eyebrow": "Practice round",
       "headline": "How important is music in your day?",
       "kind": "statement",
@@ -2315,16 +2300,16 @@
         "Where is the personal detail?"
       ],
       "lineOffsetsSec": [
-        2.24,
-        14.4,
-        23.28
+        1.828,
+        13.988,
+        22.868
       ],
-      "endSec": 2928,
-      "durationSec": 28
+      "endSec": 2899.1667,
+      "durationSec": 27.588
     },
     {
       "id": "ep09-en-125",
-      "startSec": 2928,
+      "startSec": 2899.1667,
       "eyebrow": "Practice round",
       "headline": "Bring music into a real day",
       "kind": "statement",
@@ -2338,12 +2323,12 @@
         19.12,
         23.12
       ],
-      "endSec": 2954,
-      "durationSec": 26
+      "endSec": 2926.4727,
+      "durationSec": 27.306
     },
     {
       "id": "ep09-en-126",
-      "startSec": 2954,
+      "startSec": 2926.4727,
       "eyebrow": "Practice round",
       "headline": "Compare the openings",
       "kind": "diagram",
@@ -2360,15 +2345,15 @@
         }
       ],
       "revealOffsetsSec": [
-        2.4,
-        13.04
+        1.094,
+        11.734
       ],
-      "endSec": 2976,
-      "durationSec": 22
+      "endSec": 2947.1667,
+      "durationSec": 20.694
     },
     {
       "id": "ep09-en-127",
-      "startSec": 2976,
+      "startSec": 2947.1667,
       "eyebrow": "Practice round",
       "headline": "Describe a crowded place you visited",
       "kind": "statement",
@@ -2380,12 +2365,12 @@
         2,
         15.36
       ],
-      "endSec": 3000,
-      "durationSec": 24
+      "endSec": 2971.1667,
+      "durationSec": 24.0
     },
     {
       "id": "ep09-en-128",
-      "startSec": 3000,
+      "startSec": 2971.1667,
       "eyebrow": "Practice round",
       "headline": "Chatuchak Weekend Market",
       "kind": "statement",
@@ -2399,12 +2384,12 @@
         10.08,
         16.08
       ],
-      "endSec": 3020,
-      "durationSec": 20
+      "endSec": 2991.1667,
+      "durationSec": 20.0
     },
     {
       "id": "ep09-en-129",
-      "startSec": 3020,
+      "startSec": 2991.1667,
       "eyebrow": "Practice round",
       "headline": "Box 4 · Plan a return visit",
       "kind": "statement",
@@ -2418,12 +2403,12 @@
         5.04,
         13.28
       ],
-      "endSec": 3046,
-      "durationSec": 26
+      "endSec": 3017.1667,
+      "durationSec": 26.0
     },
     {
       "id": "ep09-en-130",
-      "startSec": 3046,
+      "startSec": 3017.1667,
       "eyebrow": "Practice round",
       "headline": "Do you enjoy playing sports?",
       "kind": "statement",
@@ -2435,12 +2420,12 @@
         2,
         13.28
       ],
-      "endSec": 3070,
-      "durationSec": 24
+      "endSec": 3041.1667,
+      "durationSec": 24.0
     },
     {
       "id": "ep09-en-131",
-      "startSec": 3070,
+      "startSec": 3041.1667,
       "eyebrow": "Practice round",
       "headline": "A weekly badminton game",
       "kind": "statement",
@@ -2454,12 +2439,12 @@
         10.32,
         18.4
       ],
-      "endSec": 3096,
-      "durationSec": 26
+      "endSec": 3067.1667,
+      "durationSec": 26.0
     },
     {
       "id": "ep09-en-132",
-      "startSec": 3096,
+      "startSec": 3067.1667,
       "eyebrow": "Practice round",
       "headline": "Break down the reply",
       "kind": "diagram",
@@ -2479,12 +2464,12 @@
         2.56,
         14
       ],
-      "endSec": 3120,
-      "durationSec": 24
+      "endSec": 3091.1667,
+      "durationSec": 24.0
     },
     {
       "id": "ep09-en-133",
-      "startSec": 3120,
+      "startSec": 3091.1667,
       "eyebrow": "Daily routine",
       "headline": "Train the planning habit",
       "kind": "statement",
@@ -2496,12 +2481,12 @@
         2,
         16.24
       ],
-      "endSec": 3144,
-      "durationSec": 24
+      "endSec": 3115.1667,
+      "durationSec": 24.0
     },
     {
       "id": "ep09-en-134",
-      "startSec": 3144,
+      "startSec": 3115.1667,
       "eyebrow": "Daily routine",
       "headline": "Choose an object in the room",
       "kind": "statement",
@@ -2513,12 +2498,12 @@
         2.08,
         15.6
       ],
-      "endSec": 3168,
-      "durationSec": 24
+      "endSec": 3139.1667,
+      "durationSec": 24.0
     },
     {
       "id": "ep09-en-135",
-      "startSec": 3168,
+      "startSec": 3139.1667,
       "eyebrow": "Daily routine",
       "headline": "Turn the plan into a story",
       "kind": "statement",
@@ -2530,12 +2515,12 @@
         2,
         13.04
       ],
-      "endSec": 3192,
-      "durationSec": 24
+      "endSec": 3163.1667,
+      "durationSec": 24.0
     },
     {
       "id": "ep09-en-136",
-      "startSec": 3192,
+      "startSec": 3163.1667,
       "eyebrow": "Daily routine",
       "headline": "Before you enter the room",
       "kind": "statement",
@@ -2547,12 +2532,12 @@
         2.08,
         14.24
       ],
-      "endSec": 3216,
-      "durationSec": 24
+      "endSec": 3187.1667,
+      "durationSec": 24.0
     },
     {
       "id": "ep09-en-137",
-      "startSec": 3216,
+      "startSec": 3187.1667,
       "eyebrow": "Daily routine",
       "headline": "What are you demonstrating?",
       "kind": "statement",
@@ -2564,12 +2549,12 @@
         2.32,
         14.4
       ],
-      "endSec": 3240,
-      "durationSec": 24
+      "endSec": 3211.1667,
+      "durationSec": 24.0
     },
     {
       "id": "ep09-en-138",
-      "startSec": 3240,
+      "startSec": 3211.1667,
       "eyebrow": "Daily routine",
       "headline": "Part 1 · three beats",
       "kind": "diagram",
@@ -2595,12 +2580,12 @@
         9.12,
         15.36
       ],
-      "endSec": 3260,
-      "durationSec": 20
+      "endSec": 3231.5037,
+      "durationSec": 20.337
     },
     {
       "id": "ep09-en-139",
-      "startSec": 3260,
+      "startSec": 3231.5037,
       "eyebrow": "Daily routine",
       "headline": "Part 2 · four moments",
       "kind": "statement",
@@ -2609,15 +2594,15 @@
         "Impact and future → what changed?"
       ],
       "lineOffsetsSec": [
-        2.08,
-        14.08
+        1.743,
+        13.743
       ],
-      "endSec": 3284,
-      "durationSec": 24
+      "endSec": 3255.1667,
+      "durationSec": 23.663
     },
     {
       "id": "ep09-en-140",
-      "startSec": 3284,
+      "startSec": 3255.1667,
       "eyebrow": "Daily routine",
       "headline": "Think about your first language",
       "kind": "statement",
@@ -2629,12 +2614,12 @@
         2.16,
         16.4
       ],
-      "endSec": 3312,
-      "durationSec": 28
+      "endSec": 3283.1667,
+      "durationSec": 28.0
     },
     {
       "id": "ep09-en-141",
-      "startSec": 3312,
+      "startSec": 3283.1667,
       "eyebrow": "Daily routine",
       "headline": "How do you sound with friends?",
       "kind": "statement",
@@ -2646,12 +2631,12 @@
         2.08,
         16.24
       ],
-      "endSec": 3336,
-      "durationSec": 24
+      "endSec": 3307.1667,
+      "durationSec": 24.0
     },
     {
       "id": "ep09-en-142",
-      "startSec": 3336,
+      "startSec": 3307.1667,
       "eyebrow": "Daily routine",
       "headline": "A natural reply can have pauses",
       "kind": "statement",
@@ -2663,12 +2648,12 @@
         2.08,
         17.44
       ],
-      "endSec": 3360,
-      "durationSec": 24
+      "endSec": 3331.1667,
+      "durationSec": 24.0
     },
     {
       "id": "ep09-en-143",
-      "startSec": 3360,
+      "startSec": 3331.1667,
       "eyebrow": "Daily routine",
       "headline": "One last rehearsal",
       "kind": "statement",
@@ -2680,7 +2665,7 @@
         2.24,
         16.16
       ],
-      "endSec": 3384.819,
+      "endSec": 3355.9857,
       "durationSec": 24.819
     }
   ]

@@ -134,18 +134,16 @@
       "duration": 1380.682
     },
     "ielts-master-overview-en": {
-      "sha": "5ead04ad11aae07afee1c2e5f2efa9b5c76d5f9261570a3b58657cf214d91668",
-      "bytes": 144886668,
-      "chunks": 18,
-      "duration": 3088.416009,
-      "origin": "https://525e9913.gmat-prep-app-6af.pages.dev"
+      "sha": "34cacfe94b66a6e8339f534e9f1f3b98feda3fdcf788e305fbcec43cf75baa01",
+      "bytes": 165431029,
+      "chunks": 20,
+      "duration": 2996.666667
     },
     "ielts-master-overview-th": {
-      "sha": "7d9b69c452e01eb263504678acab2cd1990a3ec1d9ca5fafd2498da0dd6faf0a",
-      "bytes": 85706396,
+      "sha": "a9d71751031298c0a73722916571767f1e6f40be5957a2a99a30a541880531f0",
+      "bytes": 87731698,
       "chunks": 11,
-      "duration": 1698.5,
-      "origin": "https://525e9913.gmat-prep-app-6af.pages.dev"
+      "duration": 1682.083333
     },
     "ielts-listening-mechanics-en": {
       "sha": "66c616a13449359728adb7369c8115589b391b6066f34a83da9a3b500da2f5cb",
@@ -176,11 +174,10 @@
       "origin": "https://92778dde.gmat-prep-app-6af.pages.dev"
     },
     "ielts-reading-tfng-ynng-en": {
-      "sha": "6bc3154046e81af9bfd245f14c7fabf54cd4614d6c727e8c2a6c410d336aeb59",
-      "bytes": 151045643,
-      "chunks": 19,
-      "duration": 3121.791667,
-      "origin": "https://525e9913.gmat-prep-app-6af.pages.dev"
+      "sha": "699ef648bae809b42b374a78e1e319596236c79f1ef898cc25bd9eb455baf5c9",
+      "bytes": 167943576,
+      "chunks": 21,
+      "duration": 3071.833333
     },
     "ielts-reading-tfng-ynng-th": {
       "sha": "c3e218f2bf45ebd0c0edc7f26d11dd7d9884a622b2e305e598d660d05116cc20",
@@ -204,11 +201,10 @@
       "origin": "https://525e9913.gmat-prep-app-6af.pages.dev"
     },
     "ielts-writing-t1-academic-en": {
-      "sha": "3618b64073adda62ee8b5bf88cfc412abfe6dbe2f64055bddb7569190afce8da",
-      "bytes": 103845483,
-      "chunks": 13,
-      "duration": 2448.333333,
-      "origin": "https://525e9913.gmat-prep-app-6af.pages.dev"
+      "sha": "8b42b29e3fb97b4a603b51f71c681b0ecfd327e03e9bcd0536312c77b385cbdb",
+      "bytes": 126480664,
+      "chunks": 16,
+      "duration": 2393.708333
     },
     "ielts-writing-t1-academic-th": {
       "sha": "411d7141e1e7d2a97750d07f16885d66d59c4f462074a06cb95f20d8503ea562",
@@ -218,11 +214,10 @@
       "origin": "https://92778dde.gmat-prep-app-6af.pages.dev"
     },
     "ielts-writing-t1-gt-en": {
-      "sha": "589cb5187940cde740e6088e40cb2ef5a98d996b28f50d364c3a538464931d23",
-      "bytes": 120263907,
-      "chunks": 15,
-      "duration": 2897.455011,
-      "origin": "https://525e9913.gmat-prep-app-6af.pages.dev"
+      "sha": "f9e2d1272594375e3865dfd7c65fdf49dcec5b4a180d57e8ed1924087042fef8",
+      "bytes": 149519680,
+      "chunks": 18,
+      "duration": 2852.583333
     },
     "ielts-writing-t1-gt-th": {
       "sha": "d8ddb7031b6a8ac0b9899fe17be3ce66be097de6f753a9bec3c54c1627739414",
@@ -232,11 +227,10 @@
       "origin": "https://92778dde.gmat-prep-app-6af.pages.dev"
     },
     "ielts-writing-t2-blueprint-en": {
-      "sha": "40522072e644f8e7017ae1d48644a6bb17ae8aadd5e15a8e1b283bf3e1ba4431",
-      "bytes": 119313870,
-      "chunks": 15,
-      "duration": 2699.875,
-      "origin": "https://525e9913.gmat-prep-app-6af.pages.dev"
+      "sha": "e4e59afa1b3d5ea3ba71f15d49392ee9bc2f706557dbc674ff99d3dadde05ff2",
+      "bytes": 140425906,
+      "chunks": 17,
+      "duration": 2670.208333
     },
     "ielts-writing-t2-blueprint-th": {
       "sha": "d0a793e6787b803d74ee44bd2bdafd987769e3c2f972be83fb5c4d95dbdec853",
@@ -246,11 +240,10 @@
       "origin": "https://92778dde.gmat-prep-app-6af.pages.dev"
     },
     "ielts-writing-lexis-grammar-en": {
-      "sha": "919413e160693b5b49accc86c9914a5a050e2f51214f59fbc4bccd610bb798bc",
-      "bytes": 94803118,
-      "chunks": 12,
-      "duration": 2903.841,
-      "origin": "https://525e9913.gmat-prep-app-6af.pages.dev"
+      "sha": "0522c6477b6d278ea753fb7bb9e1767169b472254256468d9fad6a63b4d48c65",
+      "bytes": 106236298,
+      "chunks": 13,
+      "duration": 2893.125
     },
     "ielts-writing-lexis-grammar-th": {
       "sha": "b7e4001c3070c7a4473217140baba1f32d8a45eabf6c20715e2f33220f1900c0",
@@ -260,11 +253,10 @@
       "origin": "https://92778dde.gmat-prep-app-6af.pages.dev"
     },
     "ielts-speaking-p1-p2-en": {
-      "sha": "6fcd71848061d544083d1d2e14ea40ebc4ede292d271cb92b6eb14d65101cc71",
-      "bytes": 111210561,
-      "chunks": 14,
-      "duration": 3384.833,
-      "origin": "https://525e9913.gmat-prep-app-6af.pages.dev"
+      "sha": "0222b45aef8e27e78ea705a02d852f1fd15650b76ffdbb7e83550f951e91435e",
+      "bytes": 122189956,
+      "chunks": 15,
+      "duration": 3356.0
     },
     "ielts-speaking-p1-p2-th": {
       "sha": "4d002a66ede8c7178d3647b47f2de9401d604bcc39f29f82e85445204eee03a5",
@@ -274,11 +266,10 @@
       "origin": "https://525e9913.gmat-prep-app-6af.pages.dev"
     },
     "ielts-speaking-p3-pronunciation-en": {
-      "sha": "2d728e4a07edd33e0dfe373011d830334cab4f2bc2712406e571536242d89c2d",
-      "bytes": 104747892,
-      "chunks": 13,
-      "duration": 3032.375,
-      "origin": "https://525e9913.gmat-prep-app-6af.pages.dev"
+      "sha": "6e7fd54817444311ffd14b0cc0fd0d9af527962321c1b0092944101fdd266901",
+      "bytes": 113968393,
+      "chunks": 14,
+      "duration": 3024.708333
     },
     "ielts-speaking-p3-pronunciation-th": {
       "sha": "69f0e2ae3b5e3b83db9b450234621e01bcadd10b532acc5493c618285212564f",
@@ -342,6 +333,20 @@
       "ielts-writing-lexis-grammar-th": "b477c0cdf6c4dd43a9d57f709800ceeb2f9d0b2dd3ccf15b2edafced2ae35c03",
       "ielts-speaking-p1-p2-th": "a32cf32525e4ef423a1052a00736ab0472cd6f813ff745d372cb136ac9616dc9",
       "ielts-speaking-p3-pronunciation-th": "5eba4f65026f888ca4769486624973d9aaae3346602859b31a52f25fba0989c5"
+    }
+  },
+  "originals": {
+    "origin": "https://1a4ecfd6.gmat-prep-app-6af.pages.dev",
+    "versions": {
+      "ielts-speaking-p3-pronunciation-en": "2d728e4a07edd33e0dfe373011d830334cab4f2bc2712406e571536242d89c2d",
+      "ielts-speaking-p1-p2-en": "6fcd71848061d544083d1d2e14ea40ebc4ede292d271cb92b6eb14d65101cc71",
+      "ielts-writing-lexis-grammar-en": "919413e160693b5b49accc86c9914a5a050e2f51214f59fbc4bccd610bb798bc",
+      "ielts-writing-t1-gt-en": "589cb5187940cde740e6088e40cb2ef5a98d996b28f50d364c3a538464931d23",
+      "ielts-writing-t2-blueprint-en": "40522072e644f8e7017ae1d48644a6bb17ae8aadd5e15a8e1b283bf3e1ba4431",
+      "ielts-writing-t1-academic-en": "3618b64073adda62ee8b5bf88cfc412abfe6dbe2f64055bddb7569190afce8da",
+      "ielts-master-overview-en": "5ead04ad11aae07afee1c2e5f2efa9b5c76d5f9261570a3b58657cf214d91668",
+      "ielts-master-overview-th": "7d9b69c452e01eb263504678acab2cd1990a3ec1d9ca5fafd2498da0dd6faf0a",
+      "ielts-reading-tfng-ynng-en": "6bc3154046e81af9bfd245f14c7fabf54cd4614d6c727e8c2a6c410d336aeb59"
     }
   }
 }

@@ -1,0 +1,65 @@
+{
+  "ielts-speaking-p3-pronunciation-en": {
+    "sha": "a1019d07b10aa51c384088daafabc4d49f50112b2f35be32e5e07523b92c4c88",
+    "bytes": 44304634,
+    "chunks": 6,
+    "duration": 3024.697,
+    "uploadedAt": 1798383000000
+  },
+  "ielts-speaking-p1-p2-en": {
+    "sha": "df1820f1f304c7aafdd6ecbbd6a2516ad74bfdd1984987a155e8d7b0c832bfbf",
+    "bytes": 49290066,
+    "chunks": 6,
+    "duration": 3355.986,
+    "uploadedAt": 1798383000000
+  },
+  "ielts-writing-lexis-grammar-en": {
+    "sha": "d64d297776f70a1c28fb74796562c31be5558737fba8ad7d55efa459c4dfae06",
+    "bytes": 42505000,
+    "chunks": 6,
+    "duration": 2893.132,
+    "uploadedAt": 1798383000000
+  },
+  "ielts-writing-t1-gt-en": {
+    "sha": "56502b06e919d29a6bccac78b0c996d6f708aa903b4f1bfad36168cea88126a5",
+    "bytes": 41969937,
+    "chunks": 6,
+    "duration": 2852.58,
+    "uploadedAt": 1798383000000
+  },
+  "ielts-writing-t2-blueprint-en": {
+    "sha": "f3b52e190fe606edb5fd92c6a59b524e8e6b6f6e67df9147a6eed1364df29e85",
+    "bytes": 39234689,
+    "chunks": 5,
+    "duration": 2670.21,
+    "uploadedAt": 1798383000000
+  },
+  "ielts-writing-t1-academic-en": {
+    "sha": "836784d33c46689c65fd0ed47b5389b2e4fc107592f2ecb153de4c5ffb2cdb19",
+    "bytes": 35245983,
+    "chunks": 5,
+    "duration": 2393.71,
+    "uploadedAt": 1798383000000
+  },
+  "ielts-master-overview-en": {
+    "sha": "a28220f3002ea324e742af13baa8665af7bfe08a16712de5ca76a0da76585850",
+    "bytes": 44125656,
+    "chunks": 6,
+    "duration": 2996.666,
+    "uploadedAt": 1798383000000
+  },
+  "ielts-master-overview": {
+    "sha": "5533b3a65c9c0c0027a90825a3c44c583f39e7935d3a7a51621ce179794cb241",
+    "bytes": 24757216,
+    "chunks": 3,
+    "duration": 1682.1,
+    "uploadedAt": 1798383000000
+  },
+  "ielts-reading-tfng-ynng-en": {
+    "sha": "1e97710cdb166e66fe86cc958fdf849dc2a6c2b922af927ffac0e44ee3e5883f",
+    "bytes": 45183331,
+    "chunks": 6,
+    "duration": 3071.848005,
+    "uploadedAt": 1798383000000
+  }
+}

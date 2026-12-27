@@ -18,7 +18,14 @@ interface KVNamespace {
   list(opts?: { prefix?: string }): Promise<{ keys: { name: string; metadata?: Record<string, unknown> }[] }>;
 }
 
+import edited from '../../shared/ielts-audio-release.json';
+import { serveMedia } from '../media';
+function edition(id: string) {
+  return Object.hasOwn(edited, id) ? edited[id as keyof typeof edited] : undefined;
+}
+
 interface Env {
+  ASSETS: { fetch(req: Request): Promise<Response> };
   GMAT_SYNC?: KVNamespace;
 }
 
@@ -67,6 +74,9 @@ export const onRequestGet = async (context: { request: Request; env: Env }) => {
       const meta = (k.metadata || {}) as Partial<AudioMeta>;
       const lessonId = k.name.slice(PREFIX.length);
       const filename = meta.filename || `${lessonId}.m4a`;
+      const edit = edition(lessonId);
+      if (edit) return { lessonId, filename: lessonId + '.m4a', contentType: 'audio/mp4',
+        sourceLabel: 'Recorded episode', uploadedAt: edit.uploadedAt, sizeBytes: edit.bytes, durationSeconds: edit.duration };
       const measured = archive[lessonId];
       // The archive fills in older recordings only, never a replacement with different metadata.
       const durationSeconds = meta.durationSeconds ?? (
@@ -90,6 +100,12 @@ export const onRequestGet = async (context: { request: Request; env: Env }) => {
   const lessonId = cleanLessonId(url.searchParams.get('lessonId'));
   if (!lessonId) {
     return new Response(JSON.stringify({ error: 'lessonId is required' }), { status: 400 });
+  }
+
+  const edit = edition(lessonId);
+  const version = url.searchParams.get('v');
+  if (edit && (!version || version === String(edit.uploadedAt))) {
+    return serveMedia(request, env, lessonId, edit, 'audio/mp4');
   }
 
   const res = await env.GMAT_SYNC.getWithMetadata<AudioMeta>(`${PREFIX}${lessonId}`, {
@@ -248,4 +264,9 @@ export const onRequestDelete = async (context: { request: Request; env: Env }) =
     status: 200,
     headers: { 'Content-Type': 'application/json' }
   });
+};
+
+export const onRequestHead = async (context: { request: Request; env: Env }) => {
+  const response = await onRequestGet(context);
+  return new Response(null, { status: response.status, headers: response.headers });
 };

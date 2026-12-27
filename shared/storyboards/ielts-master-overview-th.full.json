@@ -8,14 +8,14 @@
   "headerLabel": "IELTS  /  ภาพรวม  •  TH",
   "audioPolicy": "original_notebooklm_only_zero_music_zero_synthetic_tts",
   "clipStartSec": 0,
-  "clipEndSec": 1698.516,
+  "clipEndSec": 1682.0993,
   "slides": [
     {
       "id": "th-s01-opening-trap",
       "kind": "math_board",
       "startSec": 0,
-      "endSec": 27.5,
-      "durationSec": 27.5,
+      "endSec": 30.59,
+      "durationSec": 30.59,
       "eyebrow": "EP 00 · สถานการณ์จริงในห้องสอบ",
       "headline": "สถานการณ์จริงที่ผู้สอบ IELTS เจอบ่อยที่สุด",
       "narrationCue": "0.0s-27.5s: ผู้เข้าสอบมั่นใจเต็มเปี่ยม (7.2s) Writing Task 1 คิดว่า Masterpiece Band 8.0 (19.2s) แต่ผลรวมพาร์ทเขียนดิ่งลงมาเหลือแค่ Band 6.5 (24.8-25.0s)",
@@ -51,30 +51,32 @@
         "ออกมา"
       ],
       "result": {
-        "label": "ผลคะแนนรวมพาร์ทเขียนที่ออกจริง",
-        "value": "Band 6.5",
-        "explanation": "ดิ่งลงอย่างคาดไม่ถึง — เจอได้บ่อยมากในผู้สอบจริง"
+        "label": "ตัวอย่าง",
+        "value": "6.5",
+        "explanation": "Writing"
       },
       "resultTone": "terracotta",
       "resultOffsetSec": 25.5,
-      "resultCuePattern": "6\\.5|6\\s*จุ่ง\\s*5|6\\s*จุด\\s*5"
+      "resultCuePattern": "6\\.5|6\\s*จุ่ง\\s*5|6\\s*จุด\\s*5",
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "th-s02-structural-leak",
       "kind": "statement",
-      "startSec": 27.5,
-      "endSec": 48.5,
-      "durationSec": 21,
+      "startSec": 30.59,
+      "endSec": 51.13,
+      "durationSec": 20.54,
       "eyebrow": "รอยรั่วใหญ่ที่สุดของคนนับหมื่น",
       "headline": "พลาดเพราะโครงสร้างเวลา ไม่ใช่แค่ทักษะภาษา",
       "narrationCue": "28.0s-48.5s: เจอได้บ่อยมาก ไม่ใช่ความผิดพลาดของระบบตรวจข้อสอบ (29.9s) แต่เป็นหนึ่งในรอยรั่วที่ใหญ่ที่สุดที่ทำให้คนนับหมื่นพลาดทุกปี (33.8-40.4s) จากความไม่เข้าใจโครงสร้างเวลา (43.7s)",
       "lines": [
         "ไม่ใช่ความผิดพลาดของระบบตรวจข้อสอบ",
-        "แต่เป็นรอยรั่วจากการไม่เข้าใจโครงสร้างเวลา"
+        "จัดเวลาไม่เหมาะ"
       ],
       "lineOffsetsSec": [
-        3.6,
-        17.4
+        0.51,
+        14.31
       ],
       "lineCuePatterns": [
         "ไม่ใช่ความผิดพลาด",
@@ -87,24 +89,24 @@
           "tone": "terracotta"
         },
         {
-          "label": "ต้นเหตุหลัก",
-          "sub": "ไม่เข้าใจโครงสร้างเวลา",
+          "label": "จุดอ่อน",
+          "sub": "เวลา",
           "tone": "cream"
         }
       ],
       "tileOffsetsSec": [
-        9,
-        17.6
+        5.91,
+        14.51
       ],
-      "takeaway": "เข้าใจกลไกและโครงสร้างเวลาก่อน คือก้าวแรกของการอุดรอยรั่ว",
-      "takeawayOffsetSec": 18.8
+      "takeaway": "ฝึกแบ่งเวลา",
+      "takeawayOffsetSec": 15.71
     },
     {
       "id": "th-s03-master-guide-goal",
       "kind": "hero",
-      "startSec": 48.5,
-      "endSec": 64.5,
-      "durationSec": 16,
+      "startSec": 51.13,
+      "endSec": 66.876,
+      "durationSec": 15.746,
       "eyebrow": "คู่มือ ELOFOCUS IELTS 2026 MASTER GUIDE",
       "headline": "ถอดรหัสกลยุทธ์ข้ามจาก Band 7.5 สู่ Band 8.5",
       "badge": "Band 7.5 → 8.5",
@@ -128,9 +130,9 @@
         }
       ],
       "revealOffsetsSec": [
-        4.4,
-        9.6,
-        12
+        1.77,
+        6.97,
+        9.37
       ],
       "revealCuePatterns": [
         "2026",
@@ -141,9 +143,9 @@
     {
       "id": "th-s04-myth-vs-reality",
       "kind": "comparison",
-      "startSec": 64.5,
-      "endSec": 91.5,
-      "durationSec": 27,
+      "startSec": 66.876,
+      "endSec": 93.61,
+      "durationSec": 26.734,
       "eyebrow": "ล้างความเชื่อเดิมก่อนเริ่มติว",
       "headline": "IELTS ไม่ใช่สนามแข่งท่องศัพท์หรู",
       "narrationCue": "64.2s-91.0s: ความเชื่อเดิม (64.2s) ใครจำศัพท์หรูๆ คนนั้นชนะ ถูกโละทิ้งหมดสิ้น (75.7-80.8s) สนามสอบนี้วัดทักษะการเอาตัวรอด การบริหารวิกฤต และความแม่นยำ (84.0-89.1s)",
@@ -156,33 +158,39 @@
           "right": "ความเชื่อเดิมถูกโละทิ้งไปหมดสิ้นแล้ว"
         },
         {
-          "label": "ทักษะที่วัดจริง",
-          "left": "เน้นอัดคำศัพท์ยากนอกบริบทธรรมชาติ",
-          "right": "วัดทักษะเอาตัวรอดและการบริหารวิกฤต"
+          "label": "ภาษา",
+          "left": "ศัพท์ยาก",
+          "right": "เหมาะกับบริบท"
         },
         {
-          "label": "หัวใจคะแนนสูง",
-          "left": "พึ่งพาแพตเทิร์นสำเร็จรูปที่ท่องจำมา",
-          "right": "วัดความแม่นยำและการสื่อสารตรงประเด็น"
+          "label": "วิธีตอบ",
+          "left": "ท่องจำ",
+          "right": "สื่อความ"
         }
       ],
       "revealOffsetsSec": [
-        12.4,
-        20.9,
-        22.8
+        10.024,
+        18.524,
+        20.424
       ],
       "revealCuePatterns": [
         "สับ|ศัพท์",
         "เอาตัวรอด",
         "แมนยำ|วิกฤษ"
-      ]
+      ],
+      "guide": {
+        "subject": "คำศัพท์กับความหมาย",
+        "question": "คำที่เราจำได้เหมาะกับสถานการณ์นี้ไหม?",
+        "cueSec": 1.164,
+        "untilSec": 10.024
+      }
     },
     {
       "id": "th-s05-examiner-criteria",
       "kind": "diagram",
-      "startSec": 91.5,
-      "endSec": 114.5,
-      "durationSec": 23,
+      "startSec": 93.61,
+      "endSec": 116.63,
+      "durationSec": 23.02,
       "eyebrow": "สิ่งที่ผู้คุมสอบให้คะแนนจริง",
       "headline": "ผู้คุมสอบไม่สนใจคำศัพท์อลังการ แต่ดู 3 แกนหลักนี้",
       "narrationCue": "92.6s-111.3s: แก่นแท้ข้อสอบไม่ได้สนใจความอลังการของคำศัพท์เลย (95.3-101.2s) มองหาความลื่นไหล (101.2s) ความชัดเจนเป็นธรรมชาติ (103.7s) และการแก้ปัญหาเฉพาะหน้าภายใต้แรงกดดันเวลา (108.0s)",
@@ -199,29 +207,35 @@
         },
         {
           "step": "03",
-          "title": "แก้ปัญหาภายใต้แรงกดดัน",
-          "detail": "คุมสติและความแม่นยำภายใต้แรงกดดันของเวลา"
+          "title": "ฝึก",
+          "detail": "คุมสติ"
         }
       ],
       "revealOffsetsSec": [
-        11.9,
-        12.7,
-        19.2
+        9.79,
+        10.59,
+        17.09
       ],
       "revealCuePatterns": [
         "ไหล",
         "ชับเจน|ชัดเจน",
         "เวลา"
       ],
-      "callout": "คำศัพท์อลังการแต่ฝืนธรรมชาติไม่ช่วยเพิ่มคะแนน — ความลื่นไหลและแม่นยำคือหัวใจ",
-      "calloutOffsetSec": 20
+      "callout": "ใช้คำให้เป็นธรรมชาติ",
+      "calloutOffsetSec": 17.89,
+      "guide": {
+        "subject": "มองจากฝั่งผู้ประเมิน",
+        "question": "อะไรทำให้คนฟังตามความคิดของเราได้ทัน?",
+        "cueSec": 1.63,
+        "untilSec": 9.79
+      }
     },
     {
       "id": "th-s06-computer-baseline",
       "kind": "chart",
-      "startSec": 114.5,
-      "endSec": 144.5,
-      "durationSec": 30,
+      "startSec": 116.63,
+      "endSec": 148.3,
+      "durationSec": 31.67,
       "eyebrow": "อัปเดตรูปแบบการสอบปี 2026",
       "headline": "เปลี่ยนโฉมรูปแบบการสอบและระยะเวลารู้ผล",
       "narrationCue": "114.5s-144.5s: ไฮไลต์แรกปี 2026 เปลี่ยนหน้าตา (114.5-121.6s) สอบบนกระดาษ Paper-based เดิมถูกยุติกลางปี 2026 (124.1-130.8s) เปลี่ยนไปใช้ IELTS on computer เป็นหลัก (132.1-133.8s) ผู้สอบไทยรู้ผลไว 1-2 วัน (138.4-140.7s)",
@@ -252,29 +266,37 @@
         }
       ],
       "revealOffsetsSec": [
-        10.7,
-        18.5,
-        25
+        8.57,
+        16.37,
+        22.87
       ],
       "revealCuePatterns": [
         "กระดาษ|Paper-based",
         "computer",
         "1-2 วัน"
       ],
-      "footnote": "ปี 2026 เปลี่ยนสู่มาตรฐาน IELTS on Computer รู้ผลไวใน 1–2 วันในไทย (เทียบ 13 วันในระบบกระดาษเดิม)",
-      "footnoteOffsetSec": 25.2
+      "footnote": "เช็กวันรับผลกับศูนย์สอบ",
+      "footnoteOffsetSec": 23.07,
+      "guide": {
+        "subject": "รูปแบบสอบและวันรับผล",
+        "question": "ต้องตรวจอะไรกับศูนย์สอบก่อนสมัคร?",
+        "cueSec": 3.07,
+        "untilSec": 8.57
+      },
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "th-s07-idp-silom-oct6",
       "kind": "math_board",
-      "startSec": 144.5,
-      "endSec": 172.5,
-      "durationSec": 28,
+      "startSec": 148.3,
+      "endSec": 176.7,
+      "durationSec": 28.4,
       "eyebrow": "ประกาศอัปเดตสำคัญสำหรับผู้สอบในไทย",
       "headline": "ทางเลือกใหม่ที่เพิ่งเปิดตัวในปี 2026",
       "narrationCue": "144.6s-170.9s: ทางเลือกใหม่ (144.6s) ตุลาคม 2026 (148.3s) IDP สีลม (151.8s) IELTS on Computer Writing on Paper (155.1-158.0s) ค่าสอบเท่าเดิม (163.6s) Academic & GT (166.8s) ยกเว้น UKVI (170.1s)",
-      "factNote": "ตรวจสอบทางการจาก IDP Thailand: ใช้ได้กับ Academic และ General Training (ส่วน IELTS for UKVI ยังสอบบนคอมพิวเตอร์ทั้งหมด)",
-      "factNoteOffsetSec": 26,
+      "factNote": "ตรวจสอบตัวเลือกกับศูนย์สอบ โดยเฉพาะ UKVI",
+      "factNoteOffsetSec": 22.2,
       "factNoteCuePattern": "UKV|UKVI",
       "prompt": "รายละเอียดทางการของทางเลือกลูกผสมใหม่ในประเทศไทย",
       "items": [
@@ -298,9 +320,9 @@
         }
       ],
       "itemOffsetsSec": [
-        4,
-        13.7,
-        19.7
+        0.2,
+        9.9,
+        15.9
       ],
       "itemCuePatterns": [
         "ตุลาคม",
@@ -308,20 +330,20 @@
         "เท่าเดิม"
       ],
       "result": {
-        "label": "สายสอบที่รองรับ",
-        "value": "Acad & GT",
-        "explanation": "ใช้ได้กับ Academic & General Training (ส่วน UKVI ยังสอบคอมพิวเตอร์ทั้งหมด)"
+        "label": "ประเภท",
+        "value": "Academic",
+        "explanation": "และ GT"
       },
       "resultTone": "sage",
-      "resultOffsetSec": 25.9,
+      "resultOffsetSec": 22.1,
       "resultCuePattern": "UKV|UKVI"
     },
     {
       "id": "th-s08-hybrid-mechanics",
       "kind": "diagram",
-      "startSec": 172.5,
-      "endSec": 200.5,
-      "durationSec": 28,
+      "startSec": 176.7,
+      "endSec": 202.33,
+      "durationSec": 25.63,
       "eyebrow": "โครงสร้างการสอบแบบลูกผสม (HYBRID)",
       "headline": "แต่ละทักษะสอบอย่างไรในโหมด Writing on Paper?",
       "narrationCue": "173.7s-200.0s: Listening & Reading บนคอมพ์คลิกเลือก (173.7-180.5s) · Writing อ่านโจทย์บนจอแล้วเขียนตอบด้วยลายมือลงกระดาษทางการ (182.0-190.5s) · Speaking สัมภาษณ์สดกับคนจริงต่อหน้าหรือ Video Call (191.5-200.0s)",
@@ -343,24 +365,24 @@
         }
       ],
       "revealOffsetsSec": [
-        4,
-        10.6,
-        19.5
+        0.15,
+        6.4,
+        15.3
       ],
       "revealCuePatterns": [
         "Listening",
         "Writing",
         "ปีกิ่ง|สัมผัสสด|วีโดย"
       ],
-      "callout": "ได้ความไวของคอมพิวเตอร์ใน L+R พร้อมความถนัดของการเขียนมือใน Writing",
-      "calloutOffsetSec": 24.5
+      "callout": "ฟังและอ่านบนจอ เขียนบนกระดาษ",
+      "calloutOffsetSec": 20.3
     },
     {
       "id": "th-s09-typing-barrier",
       "kind": "comparison",
-      "startSec": 200.5,
+      "startSec": 202.33,
       "endSec": 224.5,
-      "durationSec": 24,
+      "durationSec": 22.17,
       "eyebrow": "จุดเปลี่ยนสำคัญสำหรับผู้สอบไทย",
       "headline": "ลดกำแพงการพิมพ์สัมผัสภาษาอังกฤษในพาร์ทเขียน",
       "narrationCue": "200.0s-224.5s: สาเหตุที่ Writing on Paper เป็นจุดเปลี่ยนสำคัญ (200-205s) การสอบคอมพ์ 100% เป็นกำแพงใหญ่สำหรับคนพิมพ์อังกฤษไม่คล่อง (205.5-216.1s) สมองต้องคิดวิเคราะห์ซับซ้อนไปพร้อมกับพิมพ์ (216.4-224s)",
@@ -373,14 +395,14 @@
           "right": "เกิดความเครียดและสะดุดระหว่างเรียบเรียง"
         },
         {
-          "label": "ภาระของสมอง",
-          "left": "ต้องแบ่งสมาธิคิดโครงสร้างกับพิมพ์พร้อมกัน",
-          "right": "ความลึกของเหตุผลและคำศัพท์ลดลง"
+          "label": "สมาธิ",
+          "left": "คิดพร้อมพิมพ์",
+          "right": "แยกวางแผน"
         }
       ],
       "revealOffsetsSec": [
-        6.3,
-        17.4
+        4.47,
+        15.57
       ],
       "revealCuePatterns": [
         "คมพิเตอร์|ไม่คร้อง",
@@ -391,8 +413,8 @@
       "id": "th-s10-unlock-writing-focus",
       "kind": "statement",
       "startSec": 224.5,
-      "endSec": 240,
-      "durationSec": 15.5,
+      "endSec": 242.639,
+      "durationSec": 18.139,
       "eyebrow": "ปลดล็อกศักยภาพการเขียน",
       "headline": "ลด Cognitive Load ให้สมองโฟกัสโครงสร้างเต็มที่",
       "narrationCue": "222.2s-239.3s: ก้มๆ จิ้มพิมพ์ทีละตัว (222.2-226.1s) เอาพลังงานสมอง Cognitive Load ไปมหาศาล (226.1-229.3s) เห็นภาพเลยครับ (230.0s) สรุปข้อดีของการเลือกโหมดที่ถนัด",
@@ -433,7 +455,7 @@
     {
       "id": "th-s11-listening-no-10min",
       "kind": "comparison",
-      "startSec": 240,
+      "startSec": 242.639,
       "endSec": 268,
       "eyebrow": "จุดซุ่มโจมตีของการสอบบนคอมพิวเตอร์",
       "headline": "Listening บนคอมพิวเตอร์: ยกเลิกเวลาโอนคำตอบ 10 นาที",
@@ -446,20 +468,26 @@
           "right": "ไม่มีเวลาโอนคำตอบ 10 นาทีอีกต่อไป"
         },
         {
-          "label": "การพิมพ์คำตอบ",
-          "left": "จดร่างบนกระดาษแล้วค่อยตรวจทวนทีหลัง",
-          "right": "ต้องฟังพร้อมพิมพ์คำตอบสดแบบ Multitask"
+          "label": "วิธีตอบ",
+          "left": "จดก่อนคัดลอก",
+          "right": "ฟังไปพิมพ์ไป"
         }
       ],
       "revealCuePatterns": [
         "10 นาที",
         "เมาตีทาส|คอมพิเตอ"
       ],
-      "durationSec": 28,
+      "durationSec": 25.361,
       "revealOffsetsSec": [
-        11.83,
-        26.8
-      ]
+        9.721,
+        20.361
+      ],
+      "guide": {
+        "subject": "ฟังเสียงและกรอกคำตอบ",
+        "question": "เราจะพิมพ์คำตอบตอนไหน?",
+        "cueSec": 2.321,
+        "untilSec": 9.191
+      }
     },
     {
       "id": "th-s12-listening-2min-concert",
@@ -494,21 +522,27 @@
       ],
       "durationSec": 30,
       "lineOffsetsSec": [
-        13.07,
+        13.48,
         19.55
       ],
       "tileOffsetsSec": [
-        14.51,
+        16.28,
         23.83
-      ]
+      ],
+      "guide": {
+        "subject": "เวลาตรวจคำตอบมีจำกัด",
+        "question": "จะตรวจตัวสะกดและรูปพหูพจน์อย่างไร?",
+        "cueSec": 5.88,
+        "untilSec": 13.07
+      }
     },
     {
       "id": "th-s13-marathon-2h45",
       "kind": "diagram",
       "startSec": 298,
-      "endSec": 338,
+      "endSec": 341.07,
       "speechWarranted": true,
-      "pacingReason": "ครอบคลุมโครงสร้างเวลารวดเดียว 2 ชม. 45 นาที ครบทั้ง 4 ทักษะต่อเนื่องในช่วง 298-338 วินาที",
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps.",
       "eyebrow": "โครงสร้างเวลาสอบจริงทั้ง 4 ทักษะ",
       "headline": "วิ่งมาราธอน 2 ชม. 45 นาที แบบไม่มีพักเบรก",
       "nodes": [
@@ -533,20 +567,26 @@
         "60",
         "writing"
       ],
-      "callout": "L + R + W สอบต่อเนื่องไม่มีพักเบรก ต้องซ้อมความอึดให้ครบเวลาจริง",
+      "callout": "ซ้อมสามทักษะต่อเนื่อง",
       "calloutCuePattern": "11 ถึง 14|speaking",
-      "durationSec": 40,
+      "durationSec": 43.07,
       "revealOffsetsSec": [
         15.25,
         20.03,
         32.77
       ],
-      "calloutOffsetSec": 36.37
+      "calloutOffsetSec": 36.37,
+      "guide": {
+        "subject": "ฟัง → อ่าน → เขียน",
+        "question": "จะรักษาสมาธิระหว่างเปลี่ยนทักษะอย่างไร?",
+        "cueSec": 6.92,
+        "untilSec": 15.25
+      }
     },
     {
       "id": "th-s14-writing-weight-trap",
       "kind": "math_board",
-      "startSec": 338,
+      "startSec": 341.07,
       "endSec": 366,
       "eyebrow": "กับดักน้ำหนักคะแนนพาร์ท WRITING",
       "headline": "Task 2 มีน้ำหนักคะแนนมากกว่า Task 1 ถึง 2 เท่า",
@@ -575,18 +615,18 @@
         "explanation": "Task 2 หนักเป็น 2 เท่าของ Task 1 — ห้ามยอมเสียเวลาให้ Task 1"
       },
       "resultCuePattern": "2 ใน 3|คนนี้ตะสาด",
-      "durationSec": 28,
+      "durationSec": 24.93,
       "itemOffsetsSec": [
-        6.49,
-        13.09
+        3.42,
+        10.02
       ],
-      "resultOffsetSec": 14.91
+      "resultOffsetSec": 12.73
     },
     {
       "id": "th-s15-perfectionism-trap",
       "kind": "statement",
       "startSec": 366,
-      "endSec": 396,
+      "endSec": 398.63,
       "eyebrow": "จิตวิทยาห้องสอบที่ทำให้พลาด",
       "headline": "กับดัก Perfectionism: ยึดติดความเป๊ะใน Task 1",
       "lines": [
@@ -613,21 +653,29 @@
         "perfectionism",
         "บัญญาย|ประโยก"
       ],
-      "durationSec": 30,
+      "durationSec": 32.63,
       "lineOffsetsSec": [
-        11.39,
+        12.36,
         23.21
       ],
       "tileOffsetsSec": [
         11.99,
         27.31
-      ]
+      ],
+      "guide": {
+        "subject": "เวลารวมของงานเขียน",
+        "question": "ถ้าใช้เวลากับงานแรกมากขึ้น งานที่สองจะเหลือเท่าไร?",
+        "cueSec": 5.04,
+        "untilSec": 11.99
+      },
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "th-s16-clock-collapse",
       "kind": "diagram",
-      "startSec": 396,
-      "endSec": 418,
+      "startSec": 398.63,
+      "endSec": 419.067,
       "eyebrow": "ผลลัพธ์ของการลืมมองนาฬิกา",
       "headline": "เกินเวลา Task 1 → Task 2 เหลือน้อย → คะแนนรวมดิ่ง",
       "nodes": [
@@ -643,8 +691,8 @@
         },
         {
           "step": "03",
-          "title": "คะแนนรวมพัง",
-          "detail": "ฉุดคะแนน Writing ที่หนัก 2/3 ดิ่งลงทั้งพาร์ท"
+          "title": "น้ำหนักคะแนน",
+          "detail": "Task 2 คิดเป็น 2/3 ของคะแนน Writing"
         }
       ],
       "revealCuePatterns": [
@@ -654,21 +702,21 @@
       ],
       "callout": "คุมเวลา 20 / 40 นาทีอย่างเคร่งครัด คือหัวใจของการไม่พลาดซ้ำ",
       "calloutCuePattern": "จิตตะวิทยา",
-      "durationSec": 22,
+      "durationSec": 20.437,
       "revealOffsetsSec": [
-        2.25,
-        8.85,
-        11.53
+        0.15,
+        6.22,
+        8.9
       ],
-      "calloutOffsetSec": 16.27
+      "calloutOffsetSec": 13.64
     },
     {
       "id": "th-s17-four-criteria",
       "kind": "math_board",
-      "startSec": 418,
-      "endSec": 452,
+      "startSec": 419.067,
+      "endSec": 454.343,
       "speechWarranted": true,
-      "pacingReason": "ไล่เรียงเกณฑ์ประเมินทางการครบทั้ง 4 แกนหลัก (TA/TR, CC, LR, GRA) ในช่วง 418-452 วินาที",
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps.",
       "eyebrow": "เกณฑ์ประเมินทางการพาร์ท WRITING (ด้านละ 25%)",
       "headline": "รู้จัก 4 แกนหลักที่ผู้คุมสอบใช้ตัดคะแนนงานเขียน",
       "prompt": "ทุกงานเขียน (Writing) ถูกประเมินอย่างสมดุลครบทั้ง 4 เกณฑ์ (ส่วน Speaking ใช้ FC, LR, GRA และ Pronunciation)",
@@ -710,22 +758,22 @@
         "explanation": "เก่งด้านเดียวไม่สามารถกลบจุดอ่อนอีก 3 ด้านได้"
       },
       "resultCuePattern": "ทั้ง 4 ข้อ",
-      "durationSec": 34,
+      "durationSec": 35.276,
       "itemOffsetsSec": [
-        9.73,
-        11.91,
-        16.39,
-        21.11
+        8.663,
+        11.493,
+        15.323,
+        20.043
       ],
-      "resultOffsetSec": 25.41
+      "resultOffsetSec": 25.733
     },
     {
       "id": "th-s18-band6-vs-85-style",
       "kind": "comparison",
-      "startSec": 452,
-      "endSec": 486,
+      "startSec": 454.343,
+      "endSec": 489.8,
       "speechWarranted": true,
-      "pacingReason": "เปรียบเทียบลักษณะงานเขียน Band 6.0 กับ Band 8.5 และคำเชื่อมสูตรสำเร็จใน 452-486 วินาที",
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps.",
       "eyebrow": "เปรียบเทียบงานเขียนจริง",
       "headline": "Band 6.0 ฝืนใส่สูตรสำเร็จ vs. Band 8.5 แม่นยำเป็นธรรมชาติ",
       "leftTitle": "งานเขียนระดับ Band 6.0",
@@ -737,28 +785,34 @@
           "right": "เชื่อมโยงลื่นไหลเป็นธรรมชาติตามบริบท"
         },
         {
-          "label": "การเลือกคำศัพท์",
-          "left": "ฝืนยัดคำศัพท์หรูแปลกประหลาดให้ดูยาก",
-          "right": "ใช้กลุ่มคำ Collocation ที่แม่นยำและเข้ากัน"
+          "label": "ศัพท์",
+          "left": "ฝืนใช้คำยาก",
+          "right": "เลือกคำให้ตรง"
         }
       ],
       "revealCuePatterns": [
         "firstly|force",
         "โคลโคลโคชน์|แปลกประลาด"
       ],
-      "durationSec": 34,
+      "durationSec": 35.457,
       "revealOffsetsSec": [
-        16.41,
-        32.23
-      ]
+        14.067,
+        29.887
+      ],
+      "guide": {
+        "subject": "เปรียบเทียบสองสำนวน",
+        "question": "แบบไหนเหมาะกับบริบทมากกว่า?",
+        "cueSec": 5.377,
+        "untilSec": 14.067
+      }
     },
     {
       "id": "th-s19-collocation-examples",
       "kind": "worked_example",
-      "startSec": 486,
-      "endSec": 518,
+      "startSec": 489.8,
+      "endSec": 519.2,
       "speechWarranted": true,
-      "pacingReason": "ยกตัวอย่าง Collocation ระดับ Band 8.5 (mitigate congestion, stark contrast) จนจบบทสนทนาที่ 518 วินาที",
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps.",
       "eyebrow": "ตัวอย่างจริง · LEXICAL RESOURCE",
       "headline": "อัปเกรดคำศัพท์ด้วย Collocation ที่เจ้าของภาษาใช้จริง",
       "prompt": "โจทย์ตัวอย่าง: การบรรยายปัญหารถติดและความแตกต่างอย่างสิ้นเชิง",
@@ -776,25 +830,25 @@
         "มิติเก็ด",
         "คอนทราส"
       ],
-      "answerReveal": "หัวใจของ Band 8.5 คือเข้าใจบริบทและเลือกคู่คำที่ถูกต้อง",
+      "answerReveal": "เลือกคู่คำให้เข้าบริบท",
       "answerCuePattern": "เป็นธรรมชาติ|บริบอด",
-      "durationSec": 32,
-      "highlightOffsetSec": 9.53,
+      "durationSec": 29.4,
+      "highlightOffsetSec": 5.73,
       "stepOffsetsSec": [
-        18.71,
-        23.53
+        14.91,
+        19.73
       ],
-      "answerOffsetSec": 28.03
+      "answerOffsetSec": 24.23
     },
     {
       "id": "th-s20-task1-overview-cap",
       "kind": "math_board",
-      "startSec": 518,
+      "startSec": 519.2,
       "endSec": 558,
       "speechWarranted": true,
-      "pacingReason": "อธิบายจุดตาย Task 1 การลืมย่อหน้า Overview และเพดาน Band 5.0 จนปิดช่วงที่ 558 วินาที",
-      "eyebrow": "จุดตายอันดับหนึ่งของ WRITING TASK 1",
-      "headline": "ลืมเขียนย่อหน้า Overview = ล็อกเพดาน TA ที่ Band 5.0",
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps.",
+      "eyebrow": "Writing Task 1 · Overview",
+      "headline": "ขาดภาพรวมแล้วมีผลต่อ Task Achievement อย่างไร?",
       "prompt": "ต่อให้บรรยายตัวเลขครบและไวยากรณ์สวยแค่ไหน หากขาดภาพรวม...",
       "items": [
         {
@@ -805,8 +859,8 @@
         },
         {
           "badge": "ผลต่อเกณฑ์ TA",
-          "value": "เพดาน 5.0",
-          "note": "Task Achievement ถูกตัดจบ",
+          "value": "เสี่ยงเสียคะแนน",
+          "note": "ผู้อ่านไม่เห็นแนวโน้มหลัก",
           "tone": "terracotta"
         }
       ],
@@ -816,25 +870,31 @@
       ],
       "resultTone": "terracotta",
       "result": {
-        "label": "กฎเหล็ก Task 1",
-        "value": "ห้ามขาด Overview",
-        "explanation": "สรุปแนวโน้มหลัก 2 ประโยคตั้งแต่ต้น เพื่อปลดล็อก Band 7.0–8.5"
+        "label": "วิธีฝึก",
+        "value": "สรุปภาพรวม",
+        "explanation": "เลือกแนวโน้มเด่นแล้วเขียนให้ชัดก่อนลงรายละเอียด"
       },
       "resultCuePattern": "ตัดจบ|5",
-      "durationSec": 40,
+      "durationSec": 38.8,
       "itemOffsetsSec": [
-        10.99,
-        24.71
+        9.79,
+        23.51
       ],
-      "resultOffsetSec": 25.06
+      "resultOffsetSec": 23.86,
+      "guide": {
+        "subject": "รายละเอียดกับภาพรวม",
+        "question": "คนอ่านรู้แนวโน้มหลักของกราฟหรือยัง?",
+        "cueSec": 2.04,
+        "untilSec": 9.79
+      }
     },
     {
       "id": "th-s21-rounding-up-math",
       "kind": "math_board",
       "startSec": 558,
-      "endSec": 593,
+      "endSec": 596.528,
       "speechWarranted": true,
-      "pacingReason": "อธิบายสูตรค่าเฉลี่ย 4 ทักษะและเกณฑ์ปัดขึ้น .25 -> .5 พร้อมตัวอย่าง 7.25 -> 7.5 ครบถ้วน",
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps.",
       "eyebrow": "คณิตศาสตร์การปัดเศษ (BAND SCORING MATH)",
       "headline": "ค่าเฉลี่ยลงท้าย .25 ปัดขึ้นเป็น .5 ทันที",
       "prompt": "คะแนนรวม Overall Band = ผลรวม 4 ทักษะ หารด้วย 4",
@@ -857,22 +917,28 @@
         "7 จุด 2 5|7\\.25"
       ],
       "result": {
-        "label": "คะแนนทางการที่ได้รับ",
-        "value": "Band 7.5",
-        "explanation": "ได้เปรียบเชิงคณิตศาสตร์เมื่อคำนวณเป้าหมายล่วงหน้า"
+        "label": "ปัดขึ้น",
+        "value": "7.5",
+        "explanation": "จาก 7.25"
       },
       "resultCuePattern": "7 จุด 5|7\\.5",
-      "durationSec": 35,
+      "durationSec": 38.528,
       "itemOffsetsSec": [
         23.47,
-        28.07
+        30.82
       ],
-      "resultOffsetSec": 32.19
+      "resultOffsetSec": 33.6,
+      "guide": {
+        "subject": "รวมคะแนนสี่ทักษะแล้วหารสี่",
+        "question": "ต้องปัดเศษที่ขั้นตอนไหน?",
+        "cueSec": 8.96,
+        "untilSec": 23.47
+      }
     },
     {
       "id": "th-s22-rounding-75-vs-down",
       "kind": "comparison",
-      "startSec": 593,
+      "startSec": 596.528,
       "endSec": 618,
       "eyebrow": "ขอบปัดขึ้น vs. ขอบปัดลง",
       "headline": "ระวังขอบ .125 และ .625 ที่ระบบปัดลงทันที",
@@ -894,22 +960,22 @@
         "75|8 จุด 0",
         "125|ปัดลง"
       ],
-      "durationSec": 25,
+      "durationSec": 21.472,
       "revealOffsetsSec": [
-        7.43,
-        14.55
+        3.902,
+        11.022
       ]
     },
     {
       "id": "th-s23-carry-strategy",
       "kind": "statement",
       "startSec": 618,
-      "endSec": 644,
+      "endSec": 647.79,
       "eyebrow": "กลยุทธ์ “การอุ้มคะแนน” สำหรับผู้สอบไทย",
       "headline": "ปั้น Listening & Reading แตะ 8.0–8.5 เป็นหัวหอกก่อน",
       "lines": [
         "สถิติผู้สอบไทยชี้ว่า L & R ดันคะแนนสู่ 8.0–8.5 ได้เร็วกว่าพาร์ทอื่น",
-        "ช่วยดึงค่าเฉลี่ยรวมให้ทะลุเส้นปัดขึ้น .25 หรือ .75 ได้อย่างมีประสิทธิภาพ"
+        "สังเกตจุดปัดขึ้น"
       ],
       "lineCuePatterns": [
         "listening และ reading",
@@ -922,8 +988,8 @@
           "tone": "sage"
         },
         {
-          "label": "ดึงค่าเฉลี่ยรวม",
-          "sub": "ข้ามเส้น .25 / .75",
+          "label": "เกณฑ์",
+          "sub": ".25 / .75",
           "tone": "cream"
         }
       ],
@@ -931,9 +997,9 @@
         "8\\.0|8\\.5",
         "2 5|75"
       ],
-      "durationSec": 26,
+      "durationSec": 29.79,
       "lineOffsetsSec": [
-        5.79,
+        7.24,
         21.67
       ],
       "tileOffsetsSec": [
@@ -944,10 +1010,10 @@
     {
       "id": "th-s24-raw-band-approx",
       "kind": "chart",
-      "startSec": 644,
-      "endSec": 676,
+      "startSec": 647.79,
+      "endSec": 678.03,
       "speechWarranted": true,
-      "pacingReason": "เปรียบเทียบการแปลงคะแนนดิบ (Raw Score) โดยประมาณระหว่าง Academic และ General Training Reading",
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps.",
       "eyebrow": "เทียบคะแนนดิบโดยประมาณ (APPROXIMATE · IELTS.ORG)",
       "headline": "อยากได้ Band 7.0 Reading: Academic vs. GT ต่างกันชัดเจน",
       "legendLeft": "กรอบล่างโดยประมาณ",
@@ -974,22 +1040,28 @@
         "30",
         "Generals Training"
       ],
-      "footnote": "ตัวเลขเป็นค่าโดยประมาณและผันแปรเล็กน้อยตามชุดข้อสอบแต่ละรอบ (อ้างอิง ielts.org)",
+      "footnote": "เกณฑ์โดยประมาณ ขึ้นกับชุดสอบ",
       "footnoteCuePattern": "Generals Training",
-      "durationSec": 32,
+      "durationSec": 30.24,
       "revealOffsetsSec": [
-        14.69,
-        26.67
+        10.9,
+        22.88
       ],
-      "footnoteOffsetSec": 26.92
+      "footnoteOffsetSec": 23.13,
+      "guide": {
+        "subject": "Academic และ General Training",
+        "question": "ต้องใช้ตารางเดียวกันหรือไม่?",
+        "cueSec": 2.67,
+        "untilSec": 10.9
+      }
     },
     {
       "id": "th-s25-gt-precision-trap",
       "kind": "comparison",
-      "startSec": 676,
-      "endSec": 712,
+      "startSec": 678.03,
+      "endSec": 713.662,
       "speechWarranted": true,
-      "pacingReason": "อธิบายเหตุผลที่ GT Reading เนื้อหาอ่านง่ายกว่าแต่ห้ามสะเพร่าจนปิดประเด็นที่ 712 วินาที",
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps.",
       "eyebrow": "ทำไม GT READING ถึงห้ามพลาด?",
       "headline": "บทความอ่านง่ายกว่า → เกณฑ์ตัดคะแนนจึงเข้มงวดกว่า",
       "leftTitle": "ลักษณะข้อสอบ GT Reading",
@@ -1010,17 +1082,23 @@
         "ชีวิตประจำวัน|คู่มือ",
         "ความผิดพลาด|ห้ามพลาด"
       ],
-      "durationSec": 36,
+      "durationSec": 35.632,
       "revealOffsetsSec": [
-        8.95,
-        25.49
-      ]
+        10.09,
+        23.46
+      ],
+      "guide": {
+        "subject": "ความยากของบทอ่าน",
+        "question": "คะแนนดิบเท่ากันจะแปลงได้เท่ากันไหม?",
+        "cueSec": 3.17,
+        "untilSec": 10.09
+      }
     },
     {
       "id": "th-s26-osr-scenario",
       "kind": "math_board",
-      "startSec": 712,
-      "endSec": 740,
+      "startSec": 713.662,
+      "endSec": 743.8,
       "eyebrow": "ตัวช่วยกู้สถานการณ์เมื่อหลุดพาร์ทเดียว",
       "headline": "One Skill Retake (OSR): สอบซ่อมเฉพาะทักษะที่พลาด",
       "prompt": "กรณีศึกษา: เตรียมตัวมาดีมาก แต่ช็อกพิมพ์ไม่ทันในพาร์ท Writing",
@@ -1051,23 +1129,25 @@
       ],
       "resultTone": "sage",
       "result": {
-        "label": "ทางออก OSR",
-        "value": "ซ่อมแค่ 1 ทักษะ",
-        "explanation": "ไม่ต้องสอบใหม่ครบทั้ง 4 ทักษะหากพลาดเพียงพาร์ทเดียว"
+        "label": "OSR",
+        "value": "สอบซ่อม",
+        "explanation": "หนึ่งทักษะ"
       },
       "resultCuePattern": "ทักษาเดียว|โอสร",
-      "durationSec": 28,
+      "durationSec": 30.138,
       "itemOffsetsSec": [
-        4.99,
-        6.23,
-        7.59
+        3.328,
+        4.568,
+        5.928
       ],
-      "resultOffsetSec": 13.03
+      "resultOffsetSec": 20.818,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "th-s27-osr-60days-fee",
       "kind": "diagram",
-      "startSec": 740,
+      "startSec": 743.8,
       "endSec": 764,
       "eyebrow": "กติกาสำคัญของ ONE SKILL RETAKE",
       "headline": "ยื่นสอบซ่อมภายใน 60 วัน ช่วยลดความกดดันวันสอบจริง",
@@ -1095,13 +1175,13 @@
       ],
       "callout": "OSR ช่วยให้เข้าห้องสอบด้วยใจที่นิ่งขึ้น แต่ต้องตรวจเงื่อนไขปลายทางก่อน",
       "calloutCuePattern": "ภาพใหญ่|ความกดดัน",
-      "durationSec": 24,
+      "durationSec": 20.2,
       "revealOffsetsSec": [
-        0.4,
-        3.29,
-        9.35
+        0.15,
+        0.15,
+        5.55
       ],
-      "calloutOffsetSec": 9.75
+      "calloutOffsetSec": 5.95
     },
     {
       "id": "th-s28-osr-verify-warning",
@@ -1137,7 +1217,7 @@
       "durationSec": 22,
       "lineOffsetsSec": [
         2.83,
-        12.05
+        12.9
       ],
       "tileOffsetsSec": [
         7.33,
@@ -1148,9 +1228,9 @@
       "id": "th-s29-thai-l1-pitfall1",
       "kind": "diagram",
       "startSec": 786,
-      "endSec": 818,
+      "endSec": 823.77,
       "speechWarranted": true,
-      "pacingReason": "ครอบคลุมบทนำ 6 กับดักผู้สอบไทยและข้อ 1 เสียงพยัญชนะท้ายลามหลายพาร์ทถึง 818 วินาที",
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps.",
       "eyebrow": "6 กับดักและจุดอ่อนผู้สอบไทย (THAI L1 PITFALLS)",
       "headline": "จุดตายข้อ 1: ไม่ออกเสียงพยัญชนะท้าย (-s, -ed, -t, -ks)",
       "nodes": [
@@ -1166,8 +1246,8 @@
         },
         {
           "step": "03",
-          "title": "ลามหลายพาร์ท",
-          "detail": "ไม่ได้กระทบแค่ Speaking แต่ส่งผลต่อการเขียนและการฟังด้วย"
+          "title": "ผลกระทบ",
+          "detail": "หลายทักษะ"
         }
       ],
       "revealCuePatterns": [
@@ -1175,21 +1255,21 @@
         "S-E-D|ฟายนอก",
         "ลามไปไกล"
       ],
-      "callout": "ฝึกปล่อยลมเสียงท้ายคำทุกครั้ง เพื่อหยุดคะแนนรั่วพร้อมกันทั้ง 3 พาร์ท",
+      "callout": "เสียงท้ายคำ",
       "calloutCuePattern": "ลามไปไกล",
-      "durationSec": 32,
+      "durationSec": 37.77,
       "revealOffsetsSec": [
         2.67,
         20.37,
         30.17
       ],
-      "calloutOffsetSec": 30.52
+      "calloutOffsetSec": 30.17
     },
     {
       "id": "th-s30-final-consonant-cascade",
       "kind": "comparison",
-      "startSec": 818,
-      "endSec": 840,
+      "startSec": 823.77,
+      "endSec": 842.99,
       "eyebrow": "ผลกระทบลูกโซ่ของเสียงท้ายคำ",
       "headline": "ละเสียงท้ายคำเพียงจุดเดียว แต่โดนหักคะแนนข้ามทักษะ",
       "leftTitle": "ทักษะที่ได้รับผลกระทบ",
@@ -1201,26 +1281,26 @@
           "right": "ผู้คุมสอบแยกไม่ออกระหว่างเอกพจน์/พหูพจน์หรืออดีต"
         },
         {
-          "label": "Listening",
-          "left": "คลิปเสียงพูด \"students\" เติม -s ชัดเจน",
-          "right": "หูที่ชินภาษาไทยมักฟังตกเสียงท้ายไปต่อหน้าต่อตา"
+          "label": "ฟัง",
+          "left": "students",
+          "right": "ระวังตก s"
         }
       ],
       "revealCuePatterns": [
         "พรนันซิ|แกร้มมา",
         "Students"
       ],
-      "durationSec": 22,
+      "durationSec": 19.22,
       "revealOffsetsSec": [
-        1.61,
-        16.07
+        0.15,
+        10.3
       ]
     },
     {
       "id": "th-s31-students-zero-score",
       "kind": "worked_example",
-      "startSec": 840,
-      "endSec": 860,
+      "startSec": 842.99,
+      "endSec": 861.45,
       "eyebrow": "ตัวอย่างความเสียหายจริง · LISTENING",
       "headline": "ได้ยิน \"student\" ขาด -s = 0 คะแนนทันที",
       "prompt": "เสียงพูดในข้อสอบ: \"students\" (พหูพจน์) → ผู้สอบพิมพ์ตอบ \"student\"",
@@ -1238,23 +1318,23 @@
         "student",
         "สูญขนาน|0"
       ],
-      "answerReveal": "เช็กพหูพจน์ -s/-es ทุกข้อใน 2 นาทีสุดท้าย — และเตรียมดูจุดตายข้อ 2 เรื่อง Articles",
+      "answerReveal": "ตรวจ -s และ -es",
       "answerCuePattern": "อติโคลส|A& The",
-      "durationSec": 20,
-      "highlightOffsetSec": 0.85,
+      "durationSec": 18.46,
+      "highlightOffsetSec": 0.15,
       "stepOffsetsSec": [
-        1.1,
-        6.25
+        0.15,
+        3.26
       ],
-      "answerOffsetSec": 16.27
+      "answerOffsetSec": 13.28
     },
     {
       "id": "th-s32-articles-tense-gra",
       "kind": "comparison",
-      "startSec": 860,
+      "startSec": 861.45,
       "endSec": 899,
       "speechWarranted": true,
-      "pacingReason": "ครอบคลุมจุดตาย Articles (a/an/the) และ Verb Tense ที่กดคะแนน GRA อยู่แค่ 6.0 ตลอดช่วง 860-899 วินาที",
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps.",
       "eyebrow": "จุดตายผู้สอบไทย · ข้อ 2 & ข้อ 3",
       "headline": "ตกม้าตายเรื่อง Articles (a/an/the) และสลับ Verb Tense",
       "leftTitle": "โครงสร้างภาษาไทย (L1)",
@@ -1268,24 +1348,24 @@
         {
           "label": "Articles",
           "left": "ไม่มี a / an / the นำหน้าคำนาม",
-          "right": "รอยรั่วสะสมกดคะแนนไวยากรณ์ (GRA) ไว้ที่ 6.0"
+          "right": "ข้อผิดพลาดซ้ำ ๆ อาจลดคะแนนไวยากรณ์"
         }
       ],
       "revealCuePatterns": [
         "เวลา|tense",
         "6\\.0|G\\.I\\.A"
       ],
-      "durationSec": 39,
+      "durationSec": 37.55,
       "revealOffsetsSec": [
-        1.03,
-        19.01
+        0.15,
+        19.63
       ]
     },
     {
       "id": "th-s33-memorized-cliche",
       "kind": "worked_example",
       "startSec": 899,
-      "endSec": 921,
+      "endSec": 922.662,
       "eyebrow": "จุดตายผู้สอบไทย · ข้อ 4 (แพตเทิร์นท่องจำ)",
       "headline": "ประโยคเปิดอลังการแบบท่องจำคือสัญญาณเตือนภัย",
       "prompt": "ตัวอย่างประโยคท่องจำ: \"นับตั้งแต่รุ่งอรุณแห่งกาลเวลา...\" (Since the dawn of time...)",
@@ -1303,61 +1383,38 @@
         "รุ่งอรุ่น",
         "อลังการ|อร่างการ"
       ],
-      "answerReveal": "ผู้คุมสอบมองออกทันทีว่าเป็นการท่องจำ ไม่ใช่การใช้ภาษาจริง",
-      "answerCuePattern": "อร่างการ|ประเด็น",
-      "durationSec": 22,
+      "answerReveal": "ลองดูว่าประโยคเปิดเข้ากับโจทย์จริงไหม",
+      "answerCuePattern": "โจจ|ขยะ",
+      "durationSec": 23.662,
       "highlightOffsetSec": 1.15,
       "stepOffsetsSec": [
         8.63,
         11.33
       ],
-      "answerOffsetSec": 11.68
+      "answerOffsetSec": 18
     },
     {
       "id": "th-s34-memorized-penalty",
-      "kind": "math_board",
-      "startSec": 921,
-      "endSec": 944,
-      "eyebrow": "เกณฑ์ตรวจจับแพตเทิร์นสำเร็จรูป",
-      "headline": "ฝืนใช้แพตเทิร์นท่องจำ → โดนกดคะแนนเหลือ Band 5.0–6.0",
-      "prompt": "กรรมการผ่านการอบรมมาอย่างเข้มข้นเพื่อตรวจจับประโยคท่องจำโดยเฉพาะ",
-      "items": [
-        {
-          "badge": "จุดสังเกต",
-          "value": "ขัดบริบท",
-          "note": "ไม่สอดคล้องกับส่วนอื่นของเรียงความ",
-          "tone": "cream"
-        },
-        {
-          "badge": "บทลงโทษ",
-          "value": "5.0–6.0",
-          "note": "ถูกตัดคะแนนลงทันที",
-          "tone": "terracotta"
-        }
+      "startSec": 922.662,
+      "endSec": 931.3833,
+      "kind": "statement",
+      "headline": "ตอบให้ตรงคำถาม",
+      "eyebrow": "IELTS · ข้อควรรู้",
+      "lines": [
+        "การท่องวลีไม่ได้กำหนดคะแนนตายตัว"
       ],
-      "itemCuePatterns": [
-        "บอลิบส์|ขัดแย้ง|คัดแย้ง",
-        "5\\.0"
+      "lineOffsetsSec": [
+        0.5
       ],
-      "resultTone": "terracotta",
-      "result": {
-        "label": "เหตุผลจากกรรมการ",
-        "value": "ไม่ใช่ภาษาจริง",
-        "explanation": "สะท้อนว่าผู้เขียนไม่สามารถสื่อสารอย่างเป็นธรรมชาติได้ด้วยตนเอง"
-      },
-      "resultCuePattern": "ประสาจ|5\\.0",
-      "durationSec": 23,
-      "itemOffsetsSec": [
-        9.97,
-        15.45
-      ],
-      "resultOffsetSec": 15.8
+      "durationSec": 8.7213,
+      "speechWarranted": true,
+      "pacingReason": "The edited conversation moves on here. Hold the final line through the end of the spoken idea."
     },
     {
       "id": "th-s35-reading-false-ng",
       "kind": "comparison",
-      "startSec": 944,
-      "endSec": 971,
+      "startSec": 931.3833,
+      "endSec": 954.5833,
       "eyebrow": "จุดตายผู้สอบไทย · ข้อ 5 (READING)",
       "headline": "แยกให้ขาดระหว่าง FALSE กับ NOT GIVEN",
       "leftTitle": "FALSE (ขัดแย้งชัดเจน)",
@@ -1378,17 +1435,17 @@
         "False",
         "not given"
       ],
-      "durationSec": 27,
+      "durationSec": 23.2,
       "revealOffsetsSec": [
-        6.13,
-        9.23
+        4.7,
+        5.43
       ]
     },
     {
       "id": "th-s36-speaking-p3-short",
       "kind": "diagram",
-      "startSec": 971,
-      "endSec": 1000,
+      "startSec": 954.5833,
+      "endSec": 984.3413,
       "eyebrow": "จุดตายผู้สอบไทย · ข้อ 6 (SPEAKING PART 3)",
       "headline": "ตอบ Speaking Part 3 สั้นประโยคเดียวจบ = คะแนนไม่ขยับ",
       "nodes": [
@@ -1415,7 +1472,7 @@
       ],
       "callout": "Part 3 ต้องเปิดประเด็น → ให้เหตุผล → ยกตัวอย่าง → สรุปมุมมองให้ครบ",
       "calloutCuePattern": "ขยับ|สูง",
-      "durationSec": 29,
+      "durationSec": 29.758,
       "revealOffsetsSec": [
         5.09,
         14.83,
@@ -1426,24 +1483,24 @@
     {
       "id": "th-s37-thai-accent-myth",
       "kind": "statement",
-      "startSec": 1000,
-      "endSec": 1040,
+      "startSec": 984.3413,
+      "endSec": 1025.6733,
       "speechWarranted": true,
-      "pacingReason": "ล้างความเชื่อเรื่องสำเนียง British/American และยืนยันว่าสำเนียงไทยมีสิทธิ์ได้ Pronunciation 9.0 ครบในช่วง 1000-1040 วินาที",
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps.",
       "eyebrow": "ล้างความเชื่อผิดๆ เรื่องสำเนียง (SPEAKING)",
       "headline": "สำเนียงไทยไม่เคยโดนหักคะแนน — ลุ้น Pronunciation 9.0 ได้!",
       "lines": [
-        "ไม่จำเป็นต้องดัดสำเนียงเป็น British หรือ American เพื่อได้คะแนนสูง",
+        "ต้องมีสำเนียง British หรือ American จริงหรือ?",
         "ออกเสียงคำชัด + ลง Stress ถูกพยางค์ + ออกเสียงท้ายคำครบ = ลุ้นเต็ม 9.0"
       ],
       "lineCuePatterns": [
-        "บริธิช|ไทย",
+        "British",
         "9\\.0"
       ],
       "tiles": [
         {
           "label": "Thai Accent = OK",
-          "sub": "ไม่เคยถูกหักแม้แต่คะแนนเดียว",
+          "sub": "สื่อสารชัดเจน ฟังได้โดยไม่ต้องเดา",
           "tone": "sage"
         },
         {
@@ -1453,26 +1510,26 @@
         }
       ],
       "tileCuePatterns": [
-        "100%|ไทย",
+        "Thai accent",
         "9\\.0"
       ],
-      "durationSec": 40,
+      "durationSec": 41.332,
       "lineOffsetsSec": [
-        3.43,
-        33.15
+        2.672,
+        32.392
       ],
       "tileOffsetsSec": [
-        8.13,
-        33.15
+        9.242,
+        32.392
       ]
     },
     {
       "id": "th-s38-drills-intro",
       "kind": "hero",
-      "startSec": 1040,
-      "endSec": 1076,
+      "startSec": 1025.6733,
+      "endSec": 1059.5833,
       "speechWarranted": true,
-      "pacingReason": "เปิดช่วง Interactive Audio Drills และปูโจทย์ Drill 1 ทั้ง 4 ทักษะในช่วง 1040-1076 วินาที",
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps.",
       "eyebrow": "ช่วงทดสอบสถานการณ์จริง · INTERACTIVE DRILLS",
       "headline": "ท้าทาย 3 สถานการณ์หินจาก Master Guide",
       "badge": "3 Drills",
@@ -1499,20 +1556,20 @@
         "ลิสนิง",
         "โอเวอร์แบน"
       ],
-      "durationSec": 36,
+      "durationSec": 33.91,
       "revealOffsetsSec": [
-        9.73,
-        26.53,
-        34.65
+        3.91,
+        8.91,
+        15.91
       ]
     },
     {
       "id": "th-s39-drill1-math",
       "kind": "math_board",
-      "startSec": 1076,
-      "endSec": 1113,
+      "startSec": 1059.5833,
+      "endSec": 1100.3833,
       "speechWarranted": true,
-      "pacingReason": "คำนวณ Drill 1 ทีละตัวเลข 8.0 + 7.5 + 6.5 + 7.0 = 29.0 / 4 = 7.25 และเฉลยปัดขึ้น Band 7.5 ที่ 1108-1111 วินาที",
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps.",
       "eyebrow": "DRILL 01 · ทดสอบคณิตศาสตร์ปัดเศษ",
       "headline": "Drill 01: รวมคะแนนทั้ง 4 ทักษะ แล้วตรวจเกณฑ์ปัดเศษ",
       "prompt": "นำคะแนนทั้ง 4 พาร์ทมาบวกกัน หารด้วย 4 แล้วดูจุดทศนิยม",
@@ -1550,25 +1607,25 @@
         "7 จุดสูน|29"
       ],
       "result": {
-        "label": "29.0 ÷ 4 = 7.25 (≥ .25)",
-        "value": "Band 7.5",
-        "explanation": "เศษ .25 ปัดขึ้นเป็น .5 ทันที คว้า Band 7.5 ไปครอง"
+        "label": "7.25",
+        "value": "7.5",
+        "explanation": "ปัดขึ้น"
       },
       "resultCuePattern": "คว้าแบน 7\\.5|7\\.5",
-      "durationSec": 37,
+      "durationSec": 40.8,
       "itemOffsetsSec": [
         6.69,
         7.04,
         9.61,
-        9.96
+        12.9
       ],
       "resultOffsetSec": 33.45
     },
     {
       "id": "th-s40-drill2-14b-40d",
       "kind": "worked_example",
-      "startSec": 1113,
-      "endSec": 1143,
+      "startSec": 1100.3833,
+      "endSec": 1127.5783,
       "eyebrow": "DRILL 02 · สถานการณ์จริง LISTENING บนคอมพิวเตอร์",
       "headline": "Drill 02: ฟังให้จบประโยคก่อนพิมพ์คำตอบลงหน้าจอ",
       "prompt": "หน้าจอคอมพิวเตอร์เปิดอยู่ — ตั้งใจฟังคลิปเสียงแจ้งหมายเลขห้องประชุมให้ครบทุกคำ",
@@ -1588,21 +1645,21 @@
       ],
       "answerReveal": "ห้ามหยุดฟังก่อนจบประโยค — รอจนสถานการณ์นิ่งแล้วค่อยล็อกคำตอบ",
       "answerCuePattern": "หยุดฟัง|เสียขนาด",
-      "durationSec": 30,
-      "highlightOffsetSec": 5.63,
+      "durationSec": 27.195,
+      "highlightOffsetSec": 1.83,
       "stepOffsetsSec": [
-        10.29,
-        15.81
+        6.49,
+        12.01
       ],
-      "answerOffsetSec": 23.33
+      "answerOffsetSec": 19.53
     },
     {
       "id": "th-s41-drill2-self-correction",
       "kind": "diagram",
-      "startSec": 1143,
-      "endSec": 1176,
+      "startSec": 1127.5783,
+      "endSec": 1161.7733,
       "speechWarranted": true,
-      "pacingReason": "อธิบายเทคนิค Self-Correction ซ้อนทับกับเสียงลงท้าย -teen (14) กับ -ty (40) ตลอดช่วง 1143-1176 วินาที",
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps.",
       "eyebrow": "DRILL 02 · ถอดรหัสหลุมพราง LISTENING",
       "headline": "รับมือ Self-Correction ซ้อนกับเสียง -teen vs. -ty",
       "nodes": [
@@ -1618,8 +1675,8 @@
         },
         {
           "step": "03",
-          "title": "ตั้งสติฟังให้จบ",
-          "detail": "จับน้ำหนักเสียงพยางค์ท้ายให้ชัวร์ว่าเป็น 14B หรือ 40D"
+          "title": "สังเกต",
+          "detail": "เสียงท้าย"
         }
       ],
       "revealCuePatterns": [
@@ -1627,21 +1684,21 @@
         "14 กับ 4T|ทีน",
         "14B หรือ 40D"
       ],
-      "callout": "ฟังจนจบประโยคทุกครั้งก่อนย้ายสายตาไปข้อต่อไป",
+      "callout": "ฟังให้จบ",
       "calloutCuePattern": "14B หรือ 40D",
-      "durationSec": 33,
+      "durationSec": 34.195,
       "revealOffsetsSec": [
-        3.55,
-        16.35,
-        25.65
+        2.555,
+        15.355,
+        27.825
       ],
-      "calloutOffsetSec": 26
+      "calloutOffsetSec": 27.825
     },
     {
       "id": "th-s42a-drill3-candA",
       "kind": "math_board",
-      "startSec": 1176,
-      "endSec": 1201,
+      "startSec": 1161.7733,
+      "endSec": 1186.9173,
       "eyebrow": "DRILL 03 · ศึกชิงน้ำหนัก WRITING · ผู้สอบ A",
       "headline": "ผู้สอบ A (สายเป๊ะ): ลาก Task 1 ยาว 35 นาที",
       "prompt": "เชี่ยวชาญกราฟมาก ทุ่มเวลาจัดเต็มใน Task 1 จนเหลือเวลาให้ Task 2 น้อยเกินไป",
@@ -1665,23 +1722,31 @@
       ],
       "resultTone": "terracotta",
       "result": {
-        "label": "สัดส่วนเวลาเสียสมดุล",
-        "value": "35 / 25 นาที",
-        "explanation": "ลากงานน้ำหนัก 1/3 ยาวเกินไปจนบีบเวลาของ Task 2"
+        "label": "เวลา",
+        "value": "35 / 25",
+        "explanation": "Task 2 เหลือ 25 นาที"
       },
       "resultCuePattern": "25 นาที|งานเลย",
-      "durationSec": 25,
+      "durationSec": 25.144,
       "itemOffsetsSec": [
-        13.27,
-        18.29
+        11.08,
+        17.81
       ],
-      "resultOffsetSec": 18.64
+      "resultOffsetSec": 19.81,
+      "guide": {
+        "subject": "Task 1 ใช้ไป 35 นาที",
+        "question": "เหลือเวลาให้ Task 2 กี่นาที?",
+        "cueSec": 2.73,
+        "untilSec": 11.08
+      },
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "th-s42b-drill3-candB",
       "kind": "math_board",
-      "startSec": 1201,
-      "endSec": 1222,
+      "startSec": 1186.9173,
+      "endSec": 1208.3833,
       "eyebrow": "DRILL 03 · ศึกชิงน้ำหนัก WRITING · ผู้สอบ B",
       "headline": "ผู้สอบ B (สายวินัย): จบ Task 1 เป๊ะ 20 นาที ลุย Task 2 เต็ม 40 นาที",
       "prompt": "คุมเวลาตามสัดส่วนน้ำหนักจริง 20 / 40 นาทีอย่างเคร่งครัด",
@@ -1705,38 +1770,38 @@
       ],
       "resultTone": "sage",
       "result": {
-        "label": "คำถามชวนคิด",
-        "value": "ใครได้คะแนนสูงกว่า?",
-        "explanation": "มาคำนวณสมการน้ำหนัก (Task 1 + Task 2 + Task 2) ÷ 3 กัน"
+        "label": "ลองคิด",
+        "value": "ใครได้มากกว่า?",
+        "explanation": "ถ่วงน้ำหนัก"
       },
       "resultCuePattern": "Writing|สรุปแล้ว",
-      "durationSec": 21,
+      "durationSec": 21.466,
       "itemOffsetsSec": [
-        7.19,
-        15.17
+        5.286,
+        12.836
       ],
-      "resultOffsetSec": 17.01
+      "resultOffsetSec": 14.676
     },
     {
       "id": "th-s43-drill3-verdict",
       "kind": "math_board",
-      "startSec": 1222,
-      "endSec": 1266,
+      "startSec": 1208.3833,
+      "endSec": 1249.5833,
       "speechWarranted": true,
-      "pacingReason": "คำนวณน้ำหนัก Task 2 สองเท่าและเฉลยผลผู้สอบ A (6.5) vs ผู้สอบ B (7.5) จนจบบทเรียนที่ 1266 วินาที",
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps.",
       "eyebrow": "DRILL 03 · เฉลยสมการน้ำหนัก WRITING",
-      "headline": "เฉลย Drill 03: สมการน้ำหนักคะแนน (Task 2 นับเป็น 2 เท่า)",
+      "headline": "ตัวอย่างการถ่วงน้ำหนัก · Task 2 มีน้ำหนักสองเท่า",
       "prompt": "สูตรคำนวณ: (Task 1 + Task 2 + Task 2) ÷ 3",
       "items": [
         {
           "badge": "ผู้สอบ A",
-          "value": "Band 6.5",
+          "value": "≈ 6.67",
           "note": "(8.0 + 6.0 + 6.0) ÷ 3 = 6.67",
           "tone": "terracotta"
         },
         {
           "badge": "ผู้สอบ B",
-          "value": "Band 7.5",
+          "value": "≈ 7.33",
           "note": "(7.0 + 7.5 + 7.5) ÷ 3 = 7.33",
           "tone": "gold"
         }
@@ -1746,37 +1811,43 @@
         "7\\.5|7\\.3\\.3"
       ],
       "result": {
-        "label": "บทเรียนเปลี่ยนชีวิต",
-        "value": "ห่างกัน +1.0 แบนด์",
-        "explanation": "วินัยคุมเวลา 20 / 40 นาทีสร้างความต่างเต็มๆ 1 แบนด์"
+        "label": "ตัวอย่าง",
+        "value": "7.33 กับ 6.67",
+        "explanation": "ไม่ใช่คะแนนทางการ"
       },
-      "resultCuePattern": "วินาย|ชีวิตเปลี่ยน",
-      "durationSec": 44,
+      "resultCuePattern": "7.33|เวลา",
+      "durationSec": 41.2,
       "itemOffsetsSec": [
-        18.15,
-        25.91
+        15.35,
+        28.2
       ],
-      "resultOffsetSec": 33.71
+      "resultOffsetSec": 31.2,
+      "guide": {
+        "subject": "Task 1 + Task 2 + Task 2",
+        "question": "ลองแทนคะแนนของผู้สอบทีละคน",
+        "cueSec": 3.3,
+        "untilSec": 15.35
+      }
     },
     {
       "id": "th-s44-thailand-fees-2026",
       "kind": "math_board",
-      "startSec": 1266,
-      "endSec": 1295,
+      "startSec": 1249.5833,
+      "endSec": 1282.0333,
       "eyebrow": "อัปเดตข้อมูลค่าสอบในประเทศไทย 2026",
       "headline": "วางงบประมาณก่อนเริ่มแผนเตรียมสอบ 8 สัปดาห์",
-      "prompt": "อัตราค่าสอบมาตรฐานในประเทศไทย (อ้างอิงตามช่วงเวลาในคลิป — ตรวจราคาล่าสุดก่อนสมัคร)",
+      "prompt": "ตัวอย่างราคาในคลิป ตรวจราคาก่อนจอง",
       "items": [
         {
-          "badge": "Academic / GT",
+          "badge": "ปกติ",
           "value": "8,860 บาท",
-          "note": "ค่าสอบ IELTS ปกติในไทย",
+          "note": "ตามคลิป",
           "tone": "cream"
         },
         {
-          "badge": "IELTS for UKVI",
+          "badge": "UKVI",
           "value": "9,750 บาท",
-          "note": "สำหรับยื่นวีซ่าสหราชอาณาจักร",
+          "note": "ตามคลิป",
           "tone": "gold"
         }
       ],
@@ -1785,23 +1856,31 @@
         "9,750|9750|UKVI"
       ],
       "result": {
-        "label": "แผนที่ลงมือทำ",
+        "label": "แผน",
         "value": "8 สัปดาห์",
-        "explanation": "เคลียร์เรื่องงบประมาณและศูนย์สอบให้ลงตัวก่อนเข้าสู่ตารางซ้อม"
+        "explanation": "เตรียมงบ"
       },
       "resultCuePattern": "9,750|UKVI",
-      "durationSec": 29,
+      "durationSec": 32.45,
       "itemOffsetsSec": [
         21.47,
         25.67
       ],
-      "resultOffsetSec": 26.02
+      "resultOffsetSec": 26.02,
+      "guide": {
+        "subject": "ค่าใช้จ่ายก่อนวันสอบ",
+        "question": "ควรเช็กค่าธรรมเนียมล่าสุดจากที่ไหน?",
+        "cueSec": 8.2,
+        "untilSec": 21.47
+      },
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "th-s45-thailand-test-centers",
       "kind": "comparison",
-      "startSec": 1295,
-      "endSec": 1323,
+      "startSec": 1282.0333,
+      "endSec": 1306.5833,
       "eyebrow": "เครือข่ายศูนย์สอบในประเทศไทย",
       "headline": "เลือกศูนย์สอบ IDP หรือ British Council ให้เหมาะกับรูปแบบที่ถนัด",
       "leftTitle": "IDP Thailand",
@@ -1822,17 +1901,17 @@
         "IDP|2200",
         "สีลม|บริทิช"
       ],
-      "durationSec": 28,
+      "durationSec": 24.55,
       "revealOffsetsSec": [
-        2.01,
-        15.37
+        0.15,
+        11.92
       ]
     },
     {
       "id": "th-s46-weeks12-foundation",
       "kind": "diagram",
-      "startSec": 1323,
-      "endSec": 1349,
+      "startSec": 1306.5833,
+      "endSec": 1337.4733,
       "eyebrow": "แผน 8 สัปดาห์ · สัปดาห์ที่ 1–2 (ช่วงตั้งไข่)",
       "headline": "ทำ Computer Mock ตั้งแต่สัปดาห์แรก + ปั้นความเร็วพิมพ์ 40 WPM",
       "nodes": [
@@ -1848,8 +1927,8 @@
         },
         {
           "step": "03",
-          "title": "อุดรอยรั่วพื้นฐาน",
-          "detail": "เก็บกวาดจุดผิดซ้ำเรื่อง Articles และพหูพจน์ตั้งแต่ต้น"
+          "title": "ทบทวน",
+          "detail": "ข้อผิดซ้ำ"
         }
       ],
       "revealCuePatterns": [
@@ -1857,26 +1936,28 @@
         "40",
         "อาติโคลซ์|ผ่าหูโพด"
       ],
-      "callout": "คุ้นชินเครื่องมือก่อน เพื่อไม่เสียคะแนนฟรีจากอาการเกร็งหน้าจอ",
+      "callout": "ซ้อมใช้จอ",
       "calloutCuePattern": "อาติโคลซ์|40",
-      "durationSec": 26,
+      "durationSec": 30.89,
       "revealOffsetsSec": [
         7.17,
         19.33,
         24.07
       ],
-      "calloutOffsetSec": 24.42
+      "calloutOffsetSec": 24.07,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "th-s47-olympic-muscle-memory",
       "kind": "statement",
-      "startSec": 1349,
-      "endSec": 1369,
+      "startSec": 1337.4733,
+      "endSec": 1354.0933,
       "eyebrow": "หลักคิดแบบนักกีฬาอาชีพ",
       "headline": "ซ้อมในสนามจำลองจริงเพื่อสร้าง Muscle Memory",
       "lines": [
         "การลง Mock บนคอมพิวเตอร์ตั้งแต่สัปดาห์แรกเหมือนนักกีฬาซ้อมในสนามโอลิมปิกจริง",
-        "ไม่ได้มีไว้กอดตำราอย่างเดียว แต่เพื่อให้มือและสายตาคุ้นกับเครื่องมือรบจริง"
+        "ฝึกใช้หน้าจอ"
       ],
       "lineCuePatterns": [
         "โอลิมปิก",
@@ -1889,8 +1970,8 @@
           "tone": "cream"
         },
         {
-          "label": "Muscle Memory",
-          "sub": "ลดอาการประหม่าในห้องสอบ",
+          "label": "ซ้อม",
+          "sub": "ลดประหม่า",
           "tone": "sage"
         }
       ],
@@ -1898,21 +1979,21 @@
         "โอลิมปิก",
         "เมมโรย|รบจริง"
       ],
-      "durationSec": 20,
+      "durationSec": 16.62,
       "lineOffsetsSec": [
-        6.43,
-        13.17
+        1.54,
+        11.59
       ],
       "tileOffsetsSec": [
-        6.43,
-        13.17
+        1.54,
+        11.59
       ]
     },
     {
       "id": "th-s48-weeks34-boost-lr",
       "kind": "math_board",
-      "startSec": 1369,
-      "endSec": 1397,
+      "startSec": 1354.0933,
+      "endSec": 1383.7333,
       "eyebrow": "แผน 8 สัปดาห์ · สัปดาห์ที่ 3–4 (BOOST L & R)",
       "headline": "เจาะขยี้โจทย์ที่โดนหลอกซ้ำๆ จนคะแนนดิบนิ่งที่ 34–37 / 40",
       "prompt": "ยกระดับพาร์ทรับสาร (Listening & Reading) ให้เป็นหัวหอกดึงคะแนนรวม",
@@ -1935,23 +2016,25 @@
         "ดีส์ทรักเตอร์|โตลอก"
       ],
       "result": {
-        "label": "เป้าหมายคะแนนดิบนิ่ง",
-        "value": "34–37 / 40",
-        "explanation": "เทียบระดับ ~Band 7.5–8.5 โดยประมาณ (ผันแปรตามชุดสอบ · GT เกณฑ์สูงกว่า Academic · ielts.org)"
+        "label": "เป้าฝึก",
+        "value": "34–37",
+        "explanation": "เต็ม 40"
       },
       "resultCuePattern": "34-37",
-      "durationSec": 28,
+      "durationSec": 29.64,
       "itemOffsetsSec": [
-        0.4,
-        13.23
+        0.15,
+        11.72
       ],
-      "resultOffsetSec": 23.21
+      "resultOffsetSec": 21.7,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "th-s49-weeks56-5305-plan",
       "kind": "diagram",
-      "startSec": 1397,
-      "endSec": 1427,
+      "startSec": 1383.7333,
+      "endSec": 1412.9333,
       "eyebrow": "แผน 8 สัปดาห์ · สัปดาห์ที่ 5–6 (WRITING สูตร 5–30–5)",
       "headline": "สูตร 5–30–5: แยกสมองส่วนคิดไอเดียออกจากสมองส่วนตรวจแกรมมาร์",
       "nodes": [
@@ -1967,8 +2050,8 @@
         },
         {
           "step": "03",
-          "title": "แยกบทบาทสมอง",
-          "detail": "วางโครงให้ชัดก่อนลงมือพิมพ์ เพื่อไม่สะดุดกลางทาง"
+          "title": "วางแผน",
+          "detail": "ก่อนพิมพ์"
         }
       ],
       "revealCuePatterns": [
@@ -1976,21 +2059,21 @@
         "535|5 นาที",
         "ไอดีย|แก่มา"
       ],
-      "callout": "5 นาทีแรกโฟกัสแค่โครงสร้างเหตุผลและตัวอย่าง ห้ามหยุดแก้ไวยากรณ์",
+      "callout": "คิดเหตุผลและตัวอย่าง",
       "calloutCuePattern": "แก่มา|ไอดีย",
-      "durationSec": 30,
+      "durationSec": 29.2,
       "revealOffsetsSec": [
-        1.81,
-        10.75,
-        25.85
+        0.15,
+        7.6,
+        22.7
       ],
-      "calloutOffsetSec": 26.2
+      "calloutOffsetSec": 23.05
     },
     {
       "id": "th-s50-weeks56-5305-execute",
       "kind": "math_board",
-      "startSec": 1427,
-      "endSec": 1446,
+      "startSec": 1412.9333,
+      "endSec": 1431.3333,
       "eyebrow": "สูตร 5–30–5 · ขั้นลงมือเขียนและตรวจทวน",
       "headline": "30 นาทีเขียนตามแผน + 5 นาทีล่าจุดผิด -s และ Tense",
       "prompt": "ตัดอาการจ้องหน้าจอขาวนานๆ ด้วยกรอบเวลาที่ชัดเจน",
@@ -2014,23 +2097,23 @@
         "5 นาที|ไอส"
       ],
       "result": {
-        "label": "ผลลัพธ์ที่ได้",
-        "value": "ไม่ตันหน้าจอ",
-        "explanation": "ลดอาการจ้องจอค้างและเก็บคะแนน Grammar คืนได้ทันที"
+        "label": "วางโครง",
+        "value": "ก่อนเขียน",
+        "explanation": "ลดการติดขัด"
       },
       "resultCuePattern": "หน้าจอ|เท้นส",
-      "durationSec": 19,
+      "durationSec": 18.4,
       "itemOffsetsSec": [
-        0.99,
-        5.39
+        0.15,
+        3.83
       ],
-      "resultOffsetSec": 12.35
+      "resultOffsetSec": 13.13
     },
     {
       "id": "th-s51-weeks56-speaking-monologue",
       "kind": "worked_example",
-      "startSec": 1446,
-      "endSec": 1463,
+      "startSec": 1431.3333,
+      "endSec": 1446.5833,
       "eyebrow": "สัปดาห์ที่ 5–6 · ฝึก SPEAKING ด้วยตัวเอง",
       "headline": "อัดเสียงพูดเดี่ยว (Monologue) วันละ 2 นาที แล้วเปิดฟังซ้ำ",
       "prompt": "ภารกิจประจำวัน: พูดคนเดียวต่อเนื่อง 2 นาทีเต็มในหัวข้อ Part 2 / Part 3",
@@ -2050,19 +2133,19 @@
       ],
       "answerReveal": "การฟังเสียงตัวเองซ้ำทุกวันช่วยแก้จุดบอดการออกเสียงได้เร็วที่สุด",
       "answerCuePattern": "ชนะท้าย|แบแผน",
-      "durationSec": 17,
-      "highlightOffsetSec": 2.79,
+      "durationSec": 15.25,
+      "highlightOffsetSec": 1.04,
       "stepOffsetsSec": [
-        5.01,
-        6.73
+        3.26,
+        4.98
       ],
-      "answerOffsetSec": 8.51
+      "answerOffsetSec": 6.76
     },
     {
       "id": "th-s52-weeks78-full-sim",
       "kind": "statement",
-      "startSec": 1463,
-      "endSec": 1492,
+      "startSec": 1446.5833,
+      "endSec": 1475.5833,
       "eyebrow": "แผน 8 สัปดาห์ · สัปดาห์ที่ 7–8 (โค้งสุดท้าย)",
       "headline": "จำลองสอบรวดเดียว 2 ชม. 45 นาที ให้ครบ 3–4 ครั้ง",
       "lines": [
@@ -2089,7 +2172,7 @@
         "3-4",
         "หมดไฟ|เบินเอา"
       ],
-      "durationSec": 29,
+      "durationSec": 29.0,
       "lineOffsetsSec": [
         2.05,
         14.27
@@ -2102,8 +2185,8 @@
     {
       "id": "th-s53-marathon-brain-fatigue",
       "kind": "comparison",
-      "startSec": 1492,
-      "endSec": 1514,
+      "startSec": 1475.5833,
+      "endSec": 1501.3833,
       "eyebrow": "เหตุผลที่ต้องซ้อมเต็มเวลาจริง",
       "headline": "เหมือนนักวิ่งระยะยาว: ป้องกันสมองล้าในครึ่งชั่วโมงสุดท้าย",
       "leftTitle": "ไม่เคยซ้อมรวดเดียว 2 ชม. 45 นาที",
@@ -2115,28 +2198,28 @@
           "right": "ร่างกายและสมาธิชินกับระยะทางจริง"
         },
         {
-          "label": "ผลต่อ Writing",
-          "left": "พาร์ท Writing ซึ่งอยู่ท้ายสุดพังเพราะหมดแรง",
-          "right": "รักษาความคมของเหตุผลจนครบ 60 นาทีสุดท้าย"
+          "label": "Writing",
+          "left": "หมดแรง",
+          "right": "รักษาสมาธิ"
         }
       ],
       "revealCuePatterns": [
         "นักวิ่ง",
         "writing|หลา"
       ],
-      "durationSec": 22,
+      "durationSec": 25.8,
       "revealOffsetsSec": [
         9.17,
-        15.43
+        19.92
       ]
     },
     {
       "id": "th-s54-root-cause-analysis",
       "kind": "diagram",
-      "startSec": 1514,
-      "endSec": 1546,
+      "startSec": 1501.3833,
+      "endSec": 1533.3833,
       "speechWarranted": true,
-      "pacingReason": "จบประเด็น Root Cause Analysis ครบทั้ง 3 ขั้นถึง 1546 วินาที",
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps.",
       "eyebrow": "หัวใจสำคัญที่สุดของโค้งสุดท้าย",
       "headline": "ไม่ใช่ปริมาณโจทย์ที่ทำ — แต่คือ Root Cause Analysis",
       "nodes": [
@@ -2152,8 +2235,8 @@
         },
         {
           "step": "03",
-          "title": "ระบุต้นตอให้ชัด",
-          "detail": "แยกให้ได้ว่าผิดเพราะโดนหลอก แปลศัพท์ไม่ออก หรือสติหลุด"
+          "title": "หาสาเหตุ",
+          "detail": "ศัพท์หรือสมาธิ?"
         }
       ],
       "revealCuePatterns": [
@@ -2161,21 +2244,21 @@
         "ดาวผิด|อันนาลิซิส",
         "สติลุด|ไม่ออก"
       ],
-      "callout": "วิเคราะห์สาเหตุความผิดพลาดตรงไปตรงมาคือตัวเร่งคะแนนที่ดีที่สุด",
+      "callout": "วิเคราะห์ข้อผิด",
       "calloutCuePattern": "สติลุด|ประเด็น",
-      "durationSec": 32,
+      "durationSec": 32.0,
       "revealOffsetsSec": [
-        3.85,
-        14.95,
-        27.47
+        3.74,
+        11.15,
+        23.67
       ],
-      "calloutOffsetSec": 29.39
+      "calloutOffsetSec": 26.6
     },
     {
       "id": "th-s55-65-vs-80-divide",
       "kind": "comparison",
-      "startSec": 1546,
-      "endSec": 1568,
+      "startSec": 1533.3833,
+      "endSec": 1551.5833,
       "eyebrow": "เส้นแบ่งบางๆ ของคะแนน IELTS",
       "headline": "ความต่างระหว่างคนติด 6.5 ตลอดไป กับคนข้ามกำแพง 8.0+",
       "leftTitle": "สอบกี่รอบก็ได้แค่ 6.5",
@@ -2196,17 +2279,17 @@
         "6\\.5",
         "8\\.0|จุดออน"
       ],
-      "durationSec": 22,
+      "durationSec": 18.2,
       "revealOffsetsSec": [
-        5.53,
-        9.15
+        1.73,
+        5.35
       ]
     },
     {
       "id": "th-s56-2026-system-shift",
       "kind": "diagram",
-      "startSec": 1568,
-      "endSec": 1598,
+      "startSec": 1551.5833,
+      "endSec": 1585.3333,
       "eyebrow": "มองภาพใหญ่ของระบบสอบ IELTS ยุค 2026",
       "headline": "เปลี่ยนจากการท่องจำบนกระดาษ สู่การสื่อสารเรียลไทม์บนหน้าจอ",
       "nodes": [
@@ -2217,13 +2300,13 @@
         },
         {
           "step": "02",
-          "title": "ยุคดิจิทัล 2026",
-          "detail": "วัดศักยภาพการสื่อสารแบบเรียลไทม์บนคอมพิวเตอร์"
+          "title": "บนจอ",
+          "detail": "สื่อสารทันที"
         },
         {
           "step": "03",
-          "title": "นโยบาย OSR",
-          "detail": "เปิดช่องให้รับมือความผิดพลาดเฉพาะหน้าได้อย่างยืดหยุ่น"
+          "title": "OSR",
+          "detail": "แก้จุดอ่อน"
         }
       ],
       "revealCuePatterns": [
@@ -2231,25 +2314,33 @@
         "เบียวทาม|คอมพิวเตอร์",
         "One Skill Retake"
       ],
-      "callout": "โครงสร้างใหม่ทั้งหมดสะท้อนทักษะการทำงานจริงในโลกยุคใหม่",
+      "callout": "ฝึกใช้งานจริง",
       "calloutCuePattern": "One Skill Retake",
-      "durationSec": 30,
+      "durationSec": 33.75,
       "revealOffsetsSec": [
         16.29,
-        24.73,
-        26.99
+        25.9,
+        27.92
       ],
-      "calloutOffsetSec": 27.34
+      "calloutOffsetSec": 27.92,
+      "guide": {
+        "subject": "จากการเตรียมตัวสู่การใช้จริง",
+        "question": "จะลองใช้ภาษาที่ฝึกมาในสถานการณ์ไหน?",
+        "cueSec": 6.96,
+        "untilSec": 16.29
+      },
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "th-s57-strategic-self-management",
       "kind": "statement",
-      "startSec": 1598,
-      "endSec": 1630,
+      "startSec": 1585.3333,
+      "endSec": 1616.4283,
       "speechWarranted": true,
-      "pacingReason": "จบประเด็น Strategic Self-Management ท่ามกลางวิกฤตเวลาถึง 1630 วินาที",
-      "eyebrow": "สิ่งที่มหาวิทยาลัยและองค์กรระดับโลกมองหา",
-      "headline": "มากกว่าความเป๊ะไวยากรณ์: คือ Strategic Self-Management",
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps.",
+      "eyebrow": "ทักษะผู้สมัคร",
+      "headline": "แค่ไวยากรณ์ดีพอไหม?",
       "lines": [
         "มหาวิทยาลัยชั้นนำและองค์กรยุค 2026 ไม่ได้มองหาแค่คนแม่นไวยากรณ์",
         "แต่มองหาคนที่บริหารความกดดันเฉพาะหน้าได้ท่ามกลางวิกฤตเวลา"
@@ -2274,21 +2365,27 @@
         "เซฟเมนดเม้น|ความกดดัน",
         "วิกริดเวลา"
       ],
-      "durationSec": 32,
+      "durationSec": 31.095,
       "lineOffsetsSec": [
-        10.41,
-        25.33
+        6.66,
+        21.58
       ],
       "tileOffsetsSec": [
-        25.33,
-        30.07
-      ]
+        21.58,
+        26.32
+      ],
+      "guide": {
+        "subject": "มหาวิทยาลัยและบริษัท",
+        "question": "มองหาทักษะอะไรอีก?",
+        "cueSec": 1.9,
+        "untilSec": 6.66
+      }
     },
     {
       "id": "th-s58-no-walking-dictionary",
       "kind": "comparison",
-      "startSec": 1630,
-      "endSec": 1655,
+      "startSec": 1616.4283,
+      "endSec": 1638.5833,
       "eyebrow": "เจตนารมณ์ที่แท้จริงของข้อสอบยุคใหม่",
       "headline": "โลกการทำงานไม่ต้องการ “พจนานุกรมเดินได้”",
       "leftTitle": "พจนานุกรมเดินได้ (แบบเดิม)",
@@ -2309,17 +2406,17 @@
         "Digital|Interfate",
         "จนานุกลม|เจตนารม"
       ],
-      "durationSec": 25,
+      "durationSec": 22.155,
       "revealOffsetsSec": [
-        1.97,
-        7.95
+        0.15,
+        5.105
       ]
     },
     {
       "id": "th-s59-arena-of-wit",
       "kind": "diagram",
-      "startSec": 1655,
-      "endSec": 1676,
+      "startSec": 1638.5833,
+      "endSec": 1663.3833,
       "eyebrow": "เปลี่ยนมุมมองก่อนลงสนามจริง",
       "headline": "IELTS ไม่ใช่เครื่องชี้ถูกผิด — แต่คือสนามประลองไหวพริบ",
       "nodes": [
@@ -2335,8 +2432,8 @@
         },
         {
           "step": "03",
-          "title": "ลงมือทำจริง",
-          "detail": "ฝึกอย่างสม่ำเสมอจนชนะแรงกดดันในวันสอบได้"
+          "title": "ฝึกจริง",
+          "detail": "สม่ำเสมอ"
         }
       ],
       "revealCuePatterns": [
@@ -2344,9 +2441,9 @@
         "8 สับดา",
         "ลงมือทำ"
       ],
-      "callout": "เมื่อเห็นกลไกทั้งหมดชัดเจน คุณสามารถวางแผนเอาชนะสนามนี้ได้จริง",
+      "callout": "วางแผนฝึก",
       "calloutCuePattern": "ลงมือทำ",
-      "durationSec": 21,
+      "durationSec": 24.8,
       "revealOffsetsSec": [
         8.47,
         16.01,
@@ -2357,13 +2454,13 @@
     {
       "id": "th-s60-closing-action",
       "kind": "statement",
-      "startSec": 1676,
-      "endSec": 1698.52,
+      "startSec": 1663.3833,
+      "endSec": 1682.1033,
       "eyebrow": "EP 00 · บทสรุปส่งท้าย",
       "headline": "แผนที่สมบูรณ์แบบที่สุด คือแผนที่ถูกนำไปลงมือทำจริง",
       "lines": [
         "เลิกมองข้อสอบ IELTS ด้วยความหวาดกลัว — เปลี่ยนเป็นความท้าทายเพื่อพัฒนาตัวเอง",
-        "แผนที่สมบูรณ์แบบที่สุด คือแผนที่ถูกนำไปลงมือทำอย่างจริงจัง"
+        "ทำตามแผน"
       ],
       "lineCuePatterns": [
         "หวัดกลัว|ถาดท้าย",
@@ -2371,28 +2468,28 @@
       ],
       "tiles": [
         {
-          "label": "เริ่มลงมือทำ",
-          "sub": "ทำตามแผน 8 สัปดาห์ทีละขั้น",
+          "label": "เริ่ม",
+          "sub": "ทีละขั้น",
           "tone": "sage"
         },
         {
-          "label": "สำเร็จตามเป้า",
-          "sub": "เปลี่ยนความกลัวเป็นความท้าทาย",
+          "label": "เป้า",
+          "sub": "ลดความกลัว",
           "tone": "cream"
         }
       ],
       "tileCuePatterns": [
         "ลงมือทำ",
-        "ป่าวไหม|สวัสดี"
+        "ประสบความ"
       ],
-      "durationSec": 22.52,
+      "durationSec": 18.72,
       "lineOffsetsSec": [
-        1.37,
-        15.91
+        0.15,
+        12.11
       ],
       "tileOffsetsSec": [
-        15.91,
-        19.01
+        12.11,
+        15.21
       ]
     }
   ]

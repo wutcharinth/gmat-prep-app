@@ -5,10 +5,10 @@
   "lang": "en",
   "title": "Writing & Speaking · Language",
   "targetBadge": "IELTS",
-  "headerLabel": "EP 08 · Writing & Speaking · Language (EN)",
+  "headerLabel": "IELTS · EP 08 · Writing & Speaking · Language (EN)",
   "audioPolicy": "original_notebooklm_only_zero_music_zero_synthetic_tts",
   "clipStartSec": 0,
-  "clipEndSec": 2903.841,
+  "clipEndSec": 2893.1327,
   "slides": [
     {
       "id": "ep08-en-1",
@@ -481,8 +481,8 @@
       "eyebrow": "Scoring",
       "headline": "Which Reading test did you take?",
       "kind": "comparison",
-      "leftTitle": "Evidence",
-      "rightTitle": "Implication",
+      "leftTitle": "Reading material",
+      "rightTitle": "Conversion guide",
       "rows": [
         {
           "label": "Academic",
@@ -789,8 +789,8 @@
       "eyebrow": "Collocations",
       "headline": "A pattern across the examples",
       "kind": "comparison",
-      "leftTitle": "Evidence",
-      "rightTitle": "Implication",
+      "leftTitle": "First word",
+      "rightTitle": "Partner",
       "rows": [
         {
           "label": "Traffic",
@@ -1007,12 +1007,12 @@
         8.4,
         21.6
       ],
-      "endSec": 1153,
-      "durationSec": 25
+      "endSec": 1153.745,
+      "durationSec": 25.745
     },
     {
       "id": "ep08-en-49",
-      "startSec": 1153,
+      "startSec": 1153.745,
       "eyebrow": "Hedging",
       "headline": "How certain is the cause?",
       "kind": "statement",
@@ -1022,12 +1022,12 @@
         "may inadvertently undermine"
       ],
       "lineOffsetsSec": [
-        2.04,
-        14.04,
-        22.12
+        1.295,
+        13.295,
+        21.375
       ],
       "endSec": 1178,
-      "durationSec": 25
+      "durationSec": 24.255
     },
     {
       "id": "ep08-en-50",
@@ -1104,12 +1104,12 @@
         16,
         21.2
       ],
-      "endSec": 1273,
-      "durationSec": 25
+      "endSec": 1273.37,
+      "durationSec": 25.37
     },
     {
       "id": "ep08-en-54",
-      "startSec": 1273,
+      "startSec": 1273.37,
       "eyebrow": "Grammar",
       "headline": "Why put while first?",
       "kind": "diagram",
@@ -1126,11 +1126,11 @@
         }
       ],
       "revealOffsetsSec": [
-        2.04,
-        12.2
+        1.67,
+        11.83
       ],
       "endSec": 1296,
-      "durationSec": 23
+      "durationSec": 22.63
     },
     {
       "id": "ep08-en-55",
@@ -1182,12 +1182,12 @@
         9.12,
         14.56
       ],
-      "endSec": 1353,
-      "durationSec": 17
+      "endSec": 1354.716,
+      "durationSec": 18.716
     },
     {
       "id": "ep08-en-58",
-      "startSec": 1353,
+      "startSec": 1354.716,
       "eyebrow": "Grammar",
       "headline": "What does which refer to?",
       "kind": "diagram",
@@ -1204,11 +1204,11 @@
         }
       ],
       "revealOffsetsSec": [
-        2.2,
-        12.04
+        0.484,
+        10.324
       ],
       "endSec": 1375,
-      "durationSec": 22
+      "durationSec": 20.284
     },
     {
       "id": "ep08-en-59",
@@ -1243,12 +1243,12 @@
         8.08,
         15.2
       ],
-      "endSec": 1412,
-      "durationSec": 18
+      "endSec": 1413.37,
+      "durationSec": 19.37
     },
     {
       "id": "ep08-en-61",
-      "startSec": 1412,
+      "startSec": 1413.37,
       "eyebrow": "Grammar",
       "headline": "What did the shorter clause replace?",
       "kind": "diagram",
@@ -1265,11 +1265,11 @@
         }
       ],
       "revealOffsetsSec": [
-        2,
-        11.28
+        0.63,
+        9.91
       ],
       "endSec": 1429,
-      "durationSec": 17
+      "durationSec": 15.63
     },
     {
       "id": "ep08-en-62",
@@ -1327,12 +1327,12 @@
         2,
         18.08
       ],
-      "endSec": 1490,
-      "durationSec": 22
+      "endSec": 1490.245,
+      "durationSec": 22.245
     },
     {
       "id": "ep08-en-65",
-      "startSec": 1490,
+      "startSec": 1490.245,
       "eyebrow": "Grammar",
       "headline": "Move the focus to investment",
       "kind": "diagram",
@@ -1349,11 +1349,11 @@
         }
       ],
       "revealOffsetsSec": [
-        2.08,
-        9.12
+        1.835,
+        8.875
       ],
       "endSec": 1512,
-      "durationSec": 22
+      "durationSec": 21.755
     },
     {
       "id": "ep08-en-66",
@@ -1447,12 +1447,12 @@
         12.12,
         24.6
       ],
-      "endSec": 1632,
-      "durationSec": 27
+      "endSec": 1632.245,
+      "durationSec": 27.245
     },
     {
       "id": "ep08-en-71",
-      "startSec": 1632,
+      "startSec": 1632.245,
       "eyebrow": "Writing lab",
       "headline": "How much work is the reader doing?",
       "kind": "diagram",
@@ -1469,11 +1469,11 @@
         }
       ],
       "revealOffsetsSec": [
-        2.08,
-        14.4
+        1.835,
+        14.155
       ],
       "endSec": 1656,
-      "durationSec": 24
+      "durationSec": 23.755
     },
     {
       "id": "ep08-en-72",
@@ -1523,8 +1523,8 @@
       "eyebrow": "Writing lab",
       "headline": "What can you count?",
       "kind": "comparison",
-      "leftTitle": "Evidence",
-      "rightTitle": "Implication",
+      "leftTitle": "Noun type",
+      "rightTitle": "Example",
       "rows": [
         {
           "label": "Equipment",
@@ -1560,12 +1560,12 @@
         11.4,
         18.04
       ],
-      "endSec": 1751,
-      "durationSec": 24
+      "endSec": 1750.0,
+      "durationSec": 23.0
     },
     {
       "id": "ep08-en-76",
-      "startSec": 1751,
+      "startSec": 1750.0,
       "eyebrow": "Writing lab",
       "headline": "Revision · follow the argument",
       "kind": "statement",
@@ -1575,16 +1575,16 @@
         "Flexibility can come with distractions."
       ],
       "lineOffsetsSec": [
-        2.12,
-        16.12,
-        24.2
+        1,
+        12.91,
+        21
       ],
-      "endSec": 1777,
-      "durationSec": 26
+      "endSec": 1775.1617,
+      "durationSec": 25.1617
     },
     {
       "id": "ep08-en-77",
-      "startSec": 1777,
+      "startSec": 1775.1617,
       "eyebrow": "Writing lab",
       "headline": "Who still faces a barrier?",
       "kind": "statement",
@@ -1593,15 +1593,15 @@
         "Unequal access risks widening the achievement gap."
       ],
       "lineOffsetsSec": [
-        2.04,
-        11.32
+        0.15,
+        8.95
       ],
-      "endSec": 1800,
-      "durationSec": 23
+      "endSec": 1795.7917,
+      "durationSec": 20.63
     },
     {
       "id": "ep08-en-78",
-      "startSec": 1800,
+      "startSec": 1795.7917,
       "eyebrow": "Writing lab",
       "headline": "Why is the revision easier to read?",
       "kind": "statement",
@@ -1613,12 +1613,12 @@
         2.08,
         11.04
       ],
-      "endSec": 1824,
-      "durationSec": 24
+      "endSec": 1819.7917,
+      "durationSec": 24.0
     },
     {
       "id": "ep08-en-79",
-      "startSec": 1824,
+      "startSec": 1819.7917,
       "eyebrow": "Writing lab",
       "headline": "Put the contrast up front",
       "kind": "diagram",
@@ -1638,12 +1638,12 @@
         2,
         12.16
       ],
-      "endSec": 1848,
-      "durationSec": 24
+      "endSec": 1843.7917,
+      "durationSec": 24.0
     },
     {
       "id": "ep08-en-80",
-      "startSec": 1848,
+      "startSec": 1843.7917,
       "eyebrow": "Writing lab",
       "headline": "More meaning per sentence",
       "kind": "statement",
@@ -1655,12 +1655,12 @@
         2.16,
         14
       ],
-      "endSec": 1872,
-      "durationSec": 24
+      "endSec": 1867.7917,
+      "durationSec": 24.0
     },
     {
       "id": "ep08-en-81",
-      "startSec": 1872,
+      "startSec": 1867.7917,
       "eyebrow": "Writing lab",
       "headline": "An editing checklist for Thai speakers",
       "kind": "statement",
@@ -1672,12 +1672,12 @@
         2.08,
         13.6
       ],
-      "endSec": 1896,
-      "durationSec": 24
+      "endSec": 1891.7917,
+      "durationSec": 24.0
     },
     {
       "id": "ep08-en-82",
-      "startSec": 1896,
+      "startSec": 1891.7917,
       "eyebrow": "Writing lab",
       "headline": "Where does the grammar live?",
       "kind": "diagram",
@@ -1697,12 +1697,12 @@
         2,
         13.12
       ],
-      "endSec": 1920,
-      "durationSec": 24
+      "endSec": 1915.7917,
+      "durationSec": 24.0
     },
     {
       "id": "ep08-en-83",
-      "startSec": 1920,
+      "startSec": 1915.7917,
       "eyebrow": "Writing lab",
       "headline": "Why direct transfer can mislead",
       "kind": "statement",
@@ -1714,12 +1714,12 @@
         2.32,
         14.08
       ],
-      "endSec": 1944,
-      "durationSec": 24
+      "endSec": 1939.7917,
+      "durationSec": 24.0
     },
     {
       "id": "ep08-en-84",
-      "startSec": 1944,
+      "startSec": 1939.7917,
       "eyebrow": "Writing lab",
       "headline": "1 · Check each singular count noun",
       "kind": "statement",
@@ -1731,12 +1731,12 @@
         2.24,
         15.04
       ],
-      "endSec": 1968,
-      "durationSec": 24
+      "endSec": 1963.7917,
+      "durationSec": 24.0
     },
     {
       "id": "ep08-en-85",
-      "startSec": 1968,
+      "startSec": 1963.7917,
       "eyebrow": "Writing lab",
       "headline": "A new metro line",
       "kind": "statement",
@@ -1750,12 +1750,12 @@
         15.52,
         17.2
       ],
-      "endSec": 1992,
-      "durationSec": 24
+      "endSec": 1987.7917,
+      "durationSec": 24.0
     },
     {
       "id": "ep08-en-86",
-      "startSec": 1992,
+      "startSec": 1987.7917,
       "eyebrow": "Writing lab",
       "headline": "Give the noun a determiner",
       "kind": "diagram",
@@ -1775,12 +1775,12 @@
         2.08,
         12.08
       ],
-      "endSec": 2016,
-      "durationSec": 24
+      "endSec": 2011.7917,
+      "durationSec": 24.0
     },
     {
       "id": "ep08-en-87",
-      "startSec": 2016,
+      "startSec": 2011.7917,
       "eyebrow": "Writing lab",
       "headline": "2 · Does the noun take a plural?",
       "kind": "statement",
@@ -1792,12 +1792,12 @@
         2,
         12.08
       ],
-      "endSec": 2040,
-      "durationSec": 24
+      "endSec": 2035.7917,
+      "durationSec": 24.0
     },
     {
       "id": "ep08-en-88",
-      "startSec": 2040,
+      "startSec": 2035.7917,
       "eyebrow": "Writing lab",
       "headline": "Keep a short watchlist",
       "kind": "statement",
@@ -1809,12 +1809,12 @@
         2.08,
         9.44
       ],
-      "endSec": 2064,
-      "durationSec": 24
+      "endSec": 2059.7917,
+      "durationSec": 24.0
     },
     {
       "id": "ep08-en-89",
-      "startSec": 2064,
+      "startSec": 2059.7917,
       "eyebrow": "Writing lab",
       "headline": "3 · Find the real subject",
       "kind": "statement",
@@ -1828,12 +1828,12 @@
         11.04,
         20.32
       ],
-      "endSec": 2087,
-      "durationSec": 23
+      "endSec": 2084.2867,
+      "durationSec": 24.495
     },
     {
       "id": "ep08-en-90",
-      "startSec": 2087,
+      "startSec": 2084.2867,
       "eyebrow": "Writing lab",
       "headline": "Which word controls has?",
       "kind": "statement",
@@ -1842,20 +1842,20 @@
         "growth is the singular head noun"
       ],
       "lineOffsetsSec": [
-        2.36,
-        12.6
+        0.865,
+        11.105
       ],
-      "endSec": 2112,
-      "durationSec": 25
+      "endSec": 2107.7917,
+      "durationSec": 23.505
     },
     {
       "id": "ep08-en-91",
-      "startSec": 2112,
+      "startSec": 2107.7917,
       "eyebrow": "Writing lab",
       "headline": "4 · Remove duplicated links",
       "kind": "comparison",
-      "leftTitle": "Evidence",
-      "rightTitle": "Implication",
+      "leftTitle": "Opening connector",
+      "rightTitle": "Middle connector",
       "rows": [
         {
           "label": "Contrast",
@@ -1872,12 +1872,12 @@
         2.24,
         14.16
       ],
-      "endSec": 2136,
-      "durationSec": 24
+      "endSec": 2131.7917,
+      "durationSec": 24.0
     },
     {
       "id": "ep08-en-92",
-      "startSec": 2136,
+      "startSec": 2131.7917,
       "eyebrow": "Writing lab",
       "headline": "5 · Is one comma enough?",
       "kind": "statement",
@@ -1889,12 +1889,12 @@
         2.16,
         13.36
       ],
-      "endSec": 2160,
-      "durationSec": 24
+      "endSec": 2155.7917,
+      "durationSec": 24.0
     },
     {
       "id": "ep08-en-93",
-      "startSec": 2160,
+      "startSec": 2155.7917,
       "eyebrow": "Writing lab",
       "headline": "Check transition words",
       "kind": "statement",
@@ -1906,17 +1906,17 @@
         2.56,
         14.16
       ],
-      "endSec": 2184,
-      "durationSec": 24
+      "endSec": 2179.7917,
+      "durationSec": 24.0
     },
     {
       "id": "ep08-en-94",
-      "startSec": 2184,
+      "startSec": 2179.7917,
       "eyebrow": "Writing lab",
       "headline": "Two ways to mark the boundary",
       "kind": "comparison",
-      "leftTitle": "Evidence",
-      "rightTitle": "Implication",
+      "leftTitle": "Punctuation",
+      "rightTitle": "Sentence count",
       "rows": [
         {
           "label": "Semicolon",
@@ -1933,12 +1933,12 @@
         2.08,
         7.28
       ],
-      "endSec": 2200,
-      "durationSec": 16
+      "endSec": 2195.7917,
+      "durationSec": 16.0
     },
     {
       "id": "ep08-en-95",
-      "startSec": 2200,
+      "startSec": 2195.7917,
       "eyebrow": "Writing lab",
       "headline": "6 · Match the word to its job",
       "kind": "statement",
@@ -1952,12 +1952,12 @@
         12,
         25.36
       ],
-      "endSec": 2230,
-      "durationSec": 30
+      "endSec": 2225.7917,
+      "durationSec": 30.0
     },
     {
       "id": "ep08-en-96",
-      "startSec": 2230,
+      "startSec": 2225.7917,
       "eyebrow": "Writing lab",
       "headline": "Proofread by position",
       "kind": "diagram",
@@ -1977,12 +1977,12 @@
         4.08,
         16.24
       ],
-      "endSec": 2256,
-      "durationSec": 26
+      "endSec": 2251.7917,
+      "durationSec": 26.0
     },
     {
       "id": "ep08-en-97",
-      "startSec": 2256,
+      "startSec": 2251.7917,
       "eyebrow": "Live drills",
       "headline": "Listen before you edit",
       "kind": "statement",
@@ -1994,12 +1994,12 @@
         2.32,
         14
       ],
-      "endSec": 2280,
-      "durationSec": 24
+      "endSec": 2275.7917,
+      "durationSec": 24.0
     },
     {
       "id": "ep08-en-98",
-      "startSec": 2280,
+      "startSec": 2275.7917,
       "eyebrow": "Live drills",
       "headline": "A · Find three errors",
       "kind": "statement",
@@ -2013,15 +2013,16 @@
         6.16,
         19.52
       ],
-      "endSec": 2304,
-      "durationSec": 24
+      "endSec": 2299.7917,
+      "durationSec": 24.0
     },
     {
       "id": "ep08-en-99",
-      "startSec": 2304,
-      "eyebrow": "Live drills",
-      "headline": "Check the two count nouns",
+      "startSec": 2299.7917,
+      "endSec": 2319.6197,
       "kind": "statement",
+      "headline": "Check the two count nouns",
+      "eyebrow": "IELTS · Practice",
       "lines": [
         "many commuters",
         "private cars",
@@ -2029,20 +2030,14 @@
       ],
       "lineOffsetsSec": [
         2.75,
-        11.12,
-        22.16
+        10.5,
+        14.8
       ],
-      "endSec": 2329,
-      "durationSec": 25,
-      "lineCuePatterns": [
-        "commuters",
-        "cars",
-        null
-      ]
+      "durationSec": 19.828
     },
     {
       "id": "ep08-en-100",
-      "startSec": 2329,
+      "startSec": 2319.6197,
       "eyebrow": "Live drills",
       "headline": "B · Upgrade the phrasing",
       "kind": "statement",
@@ -2052,16 +2047,16 @@
         "and save health of people."
       ],
       "lineOffsetsSec": [
-        2.44,
-        18.36,
-        21.16
+        1.112,
+        17.032,
+        19.832
       ],
-      "endSec": 2353,
-      "durationSec": 24
+      "endSec": 2343.6197,
+      "durationSec": 24.0
     },
     {
       "id": "ep08-en-101",
-      "startSec": 2353,
+      "startSec": 2343.6197,
       "eyebrow": "Live drills",
       "headline": "Which verbs fit the two goals?",
       "kind": "statement",
@@ -2071,21 +2066,23 @@
         "safeguard public health"
       ],
       "lineOffsetsSec": [
-        2.12,
-        11,
-        19.32
+        0.792,
+        5.472,
+        17.992
       ],
-      "endSec": 2376,
-      "durationSec": 23,
+      "endSec": 2366.4117,
+      "durationSec": 22.792,
       "lineCuePatterns": [
         null,
         null,
         "safeguard"
-      ]
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep08-en-102",
-      "startSec": 2376,
+      "startSec": 2366.4117,
       "eyebrow": "Live drills",
       "headline": "Read the revised policy statement",
       "kind": "statement",
@@ -2094,15 +2091,17 @@
         "curb air pollution and safeguard public health."
       ],
       "lineOffsetsSec": [
-        2.24,
-        9.04
+        1.12,
+        7.92
       ],
-      "endSec": 2392,
-      "durationSec": 16
+      "endSec": 2381.2917,
+      "durationSec": 14.88,
+      "speechWarranted": true,
+      "pacingReason": "Adjacent spoken example takes the opening seconds. Preserve the next narration boundary."
     },
     {
       "id": "ep08-en-103",
-      "startSec": 2392,
+      "startSec": 2381.2917,
       "eyebrow": "Live drills",
       "headline": "C · Repair the punctuation",
       "kind": "statement",
@@ -2116,17 +2115,17 @@
         6,
         14.08
       ],
-      "endSec": 2410,
-      "durationSec": 18
+      "endSec": 2399.5367,
+      "durationSec": 18.245
     },
     {
       "id": "ep08-en-104",
-      "startSec": 2410,
+      "startSec": 2399.5367,
       "eyebrow": "Live drills",
       "headline": "Keep the adverb or switch connectors?",
       "kind": "comparison",
-      "leftTitle": "Evidence",
-      "rightTitle": "Implication",
+      "leftTitle": "Before the subject",
+      "rightTitle": "Continuation",
       "rows": [
         {
           "label": "Adverb",
@@ -2140,15 +2139,15 @@
         }
       ],
       "revealOffsetsSec": [
-        2.56,
-        11.28
+        2.315,
+        11.035
       ],
-      "endSec": 2430,
-      "durationSec": 20
+      "endSec": 2419.2917,
+      "durationSec": 19.755
     },
     {
       "id": "ep08-en-105",
-      "startSec": 2430,
+      "startSec": 2419.2917,
       "eyebrow": "Live drills",
       "headline": "Editing under pressure",
       "kind": "statement",
@@ -2160,12 +2159,12 @@
         2,
         14
       ],
-      "endSec": 2454,
-      "durationSec": 24
+      "endSec": 2443.2917,
+      "durationSec": 24.0
     },
     {
       "id": "ep08-en-106",
-      "startSec": 2454,
+      "startSec": 2443.2917,
       "eyebrow": "Live drills",
       "headline": "A routine for the final five minutes",
       "kind": "statement",
@@ -2177,12 +2176,12 @@
         2.24,
         13.44
       ],
-      "endSec": 2476,
-      "durationSec": 22
+      "endSec": 2465.2917,
+      "durationSec": 22.0
     },
     {
       "id": "ep08-en-107",
-      "startSec": 2476,
+      "startSec": 2465.2917,
       "eyebrow": "Live drills",
       "headline": "Why late rewrites are risky",
       "kind": "diagram",
@@ -2202,12 +2201,12 @@
         2.16,
         15.04
       ],
-      "endSec": 2500,
-      "durationSec": 24
+      "endSec": 2489.2917,
+      "durationSec": 24.0
     },
     {
       "id": "ep08-en-108",
-      "startSec": 2500,
+      "startSec": 2489.2917,
       "eyebrow": "Live drills",
       "headline": "Change the task from writing to checking",
       "kind": "statement",
@@ -2219,12 +2218,12 @@
         2.08,
         15.44
       ],
-      "endSec": 2524,
-      "durationSec": 24
+      "endSec": 2513.2917,
+      "durationSec": 24.0
     },
     {
       "id": "ep08-en-109",
-      "startSec": 2524,
+      "startSec": 2513.2917,
       "eyebrow": "Live drills",
       "headline": "Pass 1 · Scan nouns",
       "kind": "statement",
@@ -2236,12 +2235,12 @@
         2,
         14.08
       ],
-      "endSec": 2544,
-      "durationSec": 20
+      "endSec": 2533.2917,
+      "durationSec": 20.0
     },
     {
       "id": "ep08-en-110",
-      "startSec": 2544,
+      "startSec": 2533.2917,
       "eyebrow": "Live drills",
       "headline": "Look for illegal plurals",
       "kind": "statement",
@@ -2253,12 +2252,12 @@
         2.4,
         13
       ],
-      "endSec": 2564,
-      "durationSec": 20
+      "endSec": 2553.2917,
+      "durationSec": 20.0
     },
     {
       "id": "ep08-en-111",
-      "startSec": 2564,
+      "startSec": 2553.2917,
       "eyebrow": "Live drills",
       "headline": "Pass 2 · Scan verbs",
       "kind": "statement",
@@ -2270,12 +2269,12 @@
         2,
         13.04
       ],
-      "endSec": 2588,
-      "durationSec": 24
+      "endSec": 2577.2917,
+      "durationSec": 24.0
     },
     {
       "id": "ep08-en-112",
-      "startSec": 2588,
+      "startSec": 2577.2917,
       "eyebrow": "Live drills",
       "headline": "Pass 3 · Scan connectors",
       "kind": "statement",
@@ -2287,12 +2286,12 @@
         2,
         13.36
       ],
-      "endSec": 2612,
-      "durationSec": 24
+      "endSec": 2601.2917,
+      "durationSec": 24.0
     },
     {
       "id": "ep08-en-113",
-      "startSec": 2612,
+      "startSec": 2601.2917,
       "eyebrow": "Live drills",
       "headline": "Pass 4 · Scan repeated words",
       "kind": "statement",
@@ -2306,12 +2305,12 @@
         9.12,
         18
       ],
-      "endSec": 2638,
-      "durationSec": 26
+      "endSec": 2627.2917,
+      "durationSec": 26.0
     },
     {
       "id": "ep08-en-114",
-      "startSec": 2638,
+      "startSec": 2627.2917,
       "eyebrow": "Live drills",
       "headline": "Can four passes fit the time?",
       "kind": "statement",
@@ -2323,12 +2322,12 @@
         2.56,
         15.28
       ],
-      "endSec": 2664,
-      "durationSec": 26
+      "endSec": 2653.2917,
+      "durationSec": 26.0
     },
     {
       "id": "ep08-en-115",
-      "startSec": 2664,
+      "startSec": 2653.2917,
       "eyebrow": "Live drills",
       "headline": "Why you miss your own mistakes",
       "kind": "diagram",
@@ -2348,12 +2347,12 @@
         2.08,
         15.12
       ],
-      "endSec": 2688,
-      "durationSec": 24
+      "endSec": 2677.2917,
+      "durationSec": 24.0
     },
     {
       "id": "ep08-en-116",
-      "startSec": 2688,
+      "startSec": 2677.2917,
       "eyebrow": "Live drills",
       "headline": "Narrow your attention",
       "kind": "statement",
@@ -2365,12 +2364,12 @@
         2.08,
         14.16
       ],
-      "endSec": 2712,
-      "durationSec": 24
+      "endSec": 2701.2917,
+      "durationSec": 24.0
     },
     {
       "id": "ep08-en-117",
-      "startSec": 2712,
+      "startSec": 2701.2917,
       "eyebrow": "Live drills",
       "headline": "Practise before test day",
       "kind": "statement",
@@ -2382,12 +2381,12 @@
         2.08,
         13.44
       ],
-      "endSec": 2736,
-      "durationSec": 24
+      "endSec": 2725.2917,
+      "durationSec": 24.0
     },
     {
       "id": "ep08-en-118",
-      "startSec": 2736,
+      "startSec": 2725.2917,
       "eyebrow": "Live drills",
       "headline": "Make each pass automatic",
       "kind": "statement",
@@ -2399,12 +2398,12 @@
         2.24,
         13.52
       ],
-      "endSec": 2760,
-      "durationSec": 24
+      "endSec": 2749.2917,
+      "durationSec": 24.0
     },
     {
       "id": "ep08-en-119",
-      "startSec": 2760,
+      "startSec": 2749.2917,
       "eyebrow": "Live drills",
       "headline": "Takeaway · precision",
       "kind": "diagram",
@@ -2424,12 +2423,12 @@
         2,
         12.32
       ],
-      "endSec": 2784,
-      "durationSec": 24
+      "endSec": 2773.2917,
+      "durationSec": 24.0
     },
     {
       "id": "ep08-en-120",
-      "startSec": 2784,
+      "startSec": 2773.2917,
       "eyebrow": "Live drills",
       "headline": "Takeaway · range",
       "kind": "diagram",
@@ -2449,12 +2448,12 @@
         2.08,
         11.2
       ],
-      "endSec": 2805,
-      "durationSec": 21
+      "endSec": 2794.2917,
+      "durationSec": 21.0
     },
     {
       "id": "ep08-en-121",
-      "startSec": 2805,
+      "startSec": 2794.2917,
       "eyebrow": "Live drills",
       "headline": "Takeaway · repair",
       "kind": "statement",
@@ -2468,12 +2467,12 @@
         10.36,
         19
       ],
-      "endSec": 2832,
-      "durationSec": 27
+      "endSec": 2821.2917,
+      "durationSec": 27.0
     },
     {
       "id": "ep08-en-122",
-      "startSec": 2832,
+      "startSec": 2821.2917,
       "eyebrow": "Live drills",
       "headline": "What if you studied the spaces between words?",
       "kind": "statement",
@@ -2485,12 +2484,12 @@
         2.08,
         15.28
       ],
-      "endSec": 2856,
-      "durationSec": 24
+      "endSec": 2845.2917,
+      "durationSec": 24.0
     },
     {
       "id": "ep08-en-123",
-      "startSec": 2856,
+      "startSec": 2845.2917,
       "eyebrow": "Live drills",
       "headline": "Notice the invisible structure",
       "kind": "statement",
@@ -2502,12 +2501,12 @@
         2.16,
         14.24
       ],
-      "endSec": 2880,
-      "durationSec": 24
+      "endSec": 2869.2917,
+      "durationSec": 24.0
     },
     {
       "id": "ep08-en-124",
-      "startSec": 2880,
+      "startSec": 2869.2917,
       "eyebrow": "Live drills",
       "headline": "Listen for the pattern",
       "kind": "statement",
@@ -2519,7 +2518,7 @@
         2.16,
         14.16
       ],
-      "endSec": 2903.841,
+      "endSec": 2893.1327,
       "durationSec": 23.841
     }
   ]

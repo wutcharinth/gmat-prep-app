@@ -5,10 +5,10 @@
   "lang": "en",
   "title": "Speaking · Part 3 & Pronunciation",
   "targetBadge": "IELTS",
-  "headerLabel": "EP 10 · Speaking · Part 3 & Pronunciation (EN)",
+  "headerLabel": "IELTS · EP 10 · Speaking · Part 3 & Pronunciation (EN)",
   "audioPolicy": "original_notebooklm_only_zero_music_zero_synthetic_tts",
   "clipStartSec": 0,
-  "clipEndSec": 3032.364,
+  "clipEndSec": 3024.6973,
   "slides": [
     {
       "id": "ep10-en-1",
@@ -732,12 +732,12 @@
         16.08,
         21.2
       ],
-      "endSec": 960,
-      "durationSec": 24
+      "endSec": 961.37,
+      "durationSec": 25.37
     },
     {
       "id": "ep10-en-42",
-      "startSec": 960,
+      "startSec": 961.37,
       "eyebrow": "Part 3",
       "headline": "Show that you see both sides",
       "kind": "statement",
@@ -746,11 +746,11 @@
         "Use a contrast to explain your final position"
       ],
       "lineOffsetsSec": [
-        2,
-        14.24
+        0.63,
+        12.87
       ],
       "endSec": 984,
-      "durationSec": 24
+      "durationSec": 22.63
     },
     {
       "id": "ep10-en-43",
@@ -760,7 +760,7 @@
       "kind": "statement",
       "lines": [
         "Recognise what the question asks you to do",
-        "Keep your attention on the argument"
+        "Follow the argument."
       ],
       "lineOffsetsSec": [
         2,
@@ -836,12 +836,12 @@
         8.12,
         14.2
       ],
-      "endSec": 1080,
-      "durationSec": 17
+      "endSec": 1081.37,
+      "durationSec": 18.37
     },
     {
       "id": "ep10-en-48",
-      "startSec": 1080,
+      "startSec": 1081.37,
       "eyebrow": "Question types",
       "headline": "2 · Compare views on job loyalty",
       "kind": "statement",
@@ -850,11 +850,11 @@
         "Avoid making a claim about every worker"
       ],
       "lineOffsetsSec": [
-        2.08,
-        17.12
+        0.71,
+        15.75
       ],
       "endSec": 1104,
-      "durationSec": 24
+      "durationSec": 22.63
     },
     {
       "id": "ep10-en-49",
@@ -1207,18 +1207,20 @@
       ],
       "lineOffsetsSec": [
         2.16,
-        24.32
+        26.64
       ],
-      "endSec": 1505,
-      "durationSec": 25,
+      "endSec": 1511.44,
+      "durationSec": 31.44,
       "lineCuePatterns": [
         null,
         "culture"
-      ]
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep10-en-67",
-      "startSec": 1505,
+      "startSec": 1511.44,
       "eyebrow": "Worked discussion",
       "headline": "Follow the benefit",
       "kind": "statement",
@@ -1228,16 +1230,18 @@
         "Less day-to-day burnout"
       ],
       "lineOffsetsSec": [
-        2.52,
-        11,
-        15.08
+        0.4,
+        4.56,
+        8.64
       ],
-      "endSec": 1523,
-      "durationSec": 18
+      "endSec": 1524.245,
+      "durationSec": 12.805,
+      "speechWarranted": true,
+      "pacingReason": "The edited conversation moves on here. Hold the final line through the end of the spoken idea."
     },
     {
       "id": "ep10-en-68",
-      "startSec": 1523,
+      "startSec": 1524.245,
       "eyebrow": "Worked discussion",
       "headline": "Now test the boundary",
       "kind": "statement",
@@ -1247,12 +1251,12 @@
         "Pair flexibility with clear limits"
       ],
       "lineOffsetsSec": [
-        2.2,
-        9,
-        19.16
+        0.955,
+        7.755,
+        17.915
       ],
       "endSec": 1547,
-      "durationSec": 24
+      "durationSec": 22.755
     },
     {
       "id": "ep10-en-69",
@@ -1268,12 +1272,12 @@
         2.2,
         14.12
       ],
-      "endSec": 1564,
-      "durationSec": 17
+      "endSec": 1565.287,
+      "durationSec": 18.287
     },
     {
       "id": "ep10-en-70",
-      "startSec": 1564,
+      "startSec": 1565.287,
       "eyebrow": "Worked discussion",
       "headline": "Make a social trend concrete",
       "kind": "diagram",
@@ -1290,11 +1294,11 @@
         }
       ],
       "revealOffsetsSec": [
-        2.4,
-        14
+        1.113,
+        12.713
       ],
       "endSec": 1584,
-      "durationSec": 20,
+      "durationSec": 18.713,
       "revealCuePatterns": [
         null,
         "school"
@@ -1806,12 +1810,12 @@
         2,
         14.32
       ],
-      "endSec": 2215,
-      "durationSec": 17
+      "endSec": 2216.495,
+      "durationSec": 18.495
     },
     {
       "id": "ep10-en-98",
-      "startSec": 2215,
+      "startSec": 2216.495,
       "eyebrow": "Pronunciation",
       "headline": "Make the contrast audible",
       "kind": "statement",
@@ -1820,11 +1824,11 @@
         "Group the words into units of meaning"
       ],
       "lineOffsetsSec": [
-        2.28,
-        13.24
+        0.785,
+        11.745
       ],
       "endSec": 2238,
-      "durationSec": 23
+      "durationSec": 21.505
     },
     {
       "id": "ep10-en-99",
@@ -1859,12 +1863,12 @@
         2,
         18.56
       ],
-      "endSec": 2280,
-      "durationSec": 22
+      "endSec": 2281.099,
+      "durationSec": 23.099
     },
     {
       "id": "ep10-en-101",
-      "startSec": 2280,
+      "startSec": 2281.099,
       "eyebrow": "Pronunciation",
       "headline": "Is there more to come?",
       "kind": "statement",
@@ -1873,11 +1877,11 @@
         "fast ↗   affordable ↗   reliable ↘"
       ],
       "lineOffsetsSec": [
-        2.16,
-        12.24
+        1.061,
+        11.141
       ],
       "endSec": 2304,
-      "durationSec": 24
+      "durationSec": 22.901
     },
     {
       "id": "ep10-en-102",
@@ -1995,12 +1999,12 @@
         2.16,
         16
       ],
-      "endSec": 2468,
-      "durationSec": 20
+      "endSec": 2468.181,
+      "durationSec": 20.181
     },
     {
       "id": "ep10-en-109",
-      "startSec": 2468,
+      "startSec": 2468.181,
       "eyebrow": "Practice",
       "headline": "A sentence about rail networks",
       "kind": "statement",
@@ -2010,12 +2014,12 @@
         "planners · believed · expanded · networks"
       ],
       "lineOffsetsSec": [
-        2.4,
-        11.28,
-        19.04
+        2.219,
+        11.099,
+        18.859
       ],
       "endSec": 2490,
-      "durationSec": 22
+      "durationSec": 21.819
     },
     {
       "id": "ep10-en-110",
@@ -2031,12 +2035,12 @@
         2.4,
         15.04
       ],
-      "endSec": 2509,
-      "durationSec": 19
+      "endSec": 2509.203,
+      "durationSec": 19.203
     },
     {
       "id": "ep10-en-111",
-      "startSec": 2509,
+      "startSec": 2509.203,
       "eyebrow": "Practice",
       "headline": "What does the listener hear?",
       "kind": "statement",
@@ -2045,11 +2049,11 @@
         "Next, listen for the strongest syllable"
       ],
       "lineOffsetsSec": [
-        2.36,
-        15.24
+        2.157,
+        15.037
       ],
       "endSec": 2530,
-      "durationSec": 21
+      "durationSec": 20.797
     },
     {
       "id": "ep10-en-112",
@@ -2065,46 +2069,48 @@
       "lineOffsetsSec": [
         2.16,
         14.24,
-        22.32
+        20.0
       ],
-      "endSec": 2553,
-      "durationSec": 23
+      "endSec": 2554.8,
+      "durationSec": 24.8,
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep10-en-113",
-      "startSec": 2553,
+      "startSec": 2554.8,
       "eyebrow": "Practice",
       "headline": "Change the form, change the rhythm",
       "kind": "statement",
       "lines": [
         "Try the adjective first",
         "e-co-NOM-ic",
-        "comfortable → three beats in this example"
+        "comfortable · three beats here"
       ],
       "lineOffsetsSec": [
-        2.28,
-        7.16,
-        15.24
+        0.48,
+        5.36,
+        13.44
       ],
-      "endSec": 2570,
-      "durationSec": 17
+      "endSec": 2571,
+      "durationSec": 16.2
     },
     {
       "id": "ep10-en-114",
-      "startSec": 2570,
+      "startSec": 2571,
       "eyebrow": "Practice",
       "headline": "Word five · infrastructure",
       "kind": "statement",
       "lines": [
         "Listen to the first and third syllables",
-        "Stress varies by speaker. Try both patterns."
+        "Common pronunciation → IN-fra-struc-ture"
       ],
       "lineOffsetsSec": [
-        2.16,
-        11
+        1.16,
+        10
       ],
       "endSec": 2586,
-      "durationSec": 16
+      "durationSec": 15
     },
     {
       "id": "ep10-en-115",
@@ -2120,12 +2126,14 @@
         2.16,
         14.16
       ],
-      "endSec": 2603,
-      "durationSec": 17
+      "endSec": 2604.96,
+      "durationSec": 18.96,
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep10-en-116",
-      "startSec": 2603,
+      "startSec": 2604.96,
       "eyebrow": "Practice",
       "headline": "1 · A qualified prediction",
       "kind": "statement",
@@ -2134,15 +2142,17 @@
         "Their commercial role is changing"
       ],
       "lineOffsetsSec": [
-        2.12,
-        8.6
+        0.4,
+        6.64
       ],
       "endSec": 2618,
-      "durationSec": 15,
+      "durationSec": 13.04,
       "lineCuePatterns": [
         null,
         "commercial"
-      ]
+      ],
+      "speechWarranted": true,
+      "pacingReason": "The edited conversation moves on here. Hold the final line through the end of the spoken idea."
     },
     {
       "id": "ep10-en-117",
@@ -2191,19 +2201,21 @@
       "lines": [
         "Fewer traditional shops",
         "A distinctive experience beyond selling books",
-        "Practice example only. No score is guaranteed."
+        "No guaranteed score."
       ],
       "lineOffsetsSec": [
         2.28,
         7.48,
-        15.16
+        8.8
       ],
-      "endSec": 2670,
-      "durationSec": 21
+      "endSec": 2662.3333,
+      "durationSec": 13.3333,
+      "speechWarranted": true,
+      "pacingReason": "The edited conversation moves on here. Hold the final line through the end of the spoken idea."
     },
     {
       "id": "ep10-en-120",
-      "startSec": 2670,
+      "startSec": 2662.3333,
       "eyebrow": "Practice",
       "headline": "Check the four moves",
       "kind": "statement",
@@ -2215,12 +2227,12 @@
         2.24,
         8.08
       ],
-      "endSec": 2686,
-      "durationSec": 16
+      "endSec": 2678.3333,
+      "durationSec": 16.0
     },
     {
       "id": "ep10-en-121",
-      "startSec": 2686,
+      "startSec": 2678.3333,
       "eyebrow": "Two-week routine",
       "headline": "Turn the method into a habit",
       "kind": "statement",
@@ -2232,12 +2244,12 @@
         2.08,
         15
       ],
-      "endSec": 2712,
-      "durationSec": 26
+      "endSec": 2704.3333,
+      "durationSec": 26.0
     },
     {
       "id": "ep10-en-122",
-      "startSec": 2712,
+      "startSec": 2704.3333,
       "eyebrow": "Two-week routine",
       "headline": "Days 1–5 · shadowing",
       "kind": "statement",
@@ -2249,12 +2261,12 @@
         2.16,
         18
       ],
-      "endSec": 2736,
-      "durationSec": 24
+      "endSec": 2728.3333,
+      "durationSec": 24.0
     },
     {
       "id": "ep10-en-123",
-      "startSec": 2736,
+      "startSec": 2728.3333,
       "eyebrow": "Two-week routine",
       "headline": "Read along with the speaker",
       "kind": "statement",
@@ -2266,12 +2278,12 @@
         2.08,
         16.16
       ],
-      "endSec": 2758,
-      "durationSec": 22
+      "endSec": 2750.3333,
+      "durationSec": 22.0
     },
     {
       "id": "ep10-en-124",
-      "startSec": 2758,
+      "startSec": 2750.3333,
       "eyebrow": "Two-week routine",
       "headline": "From imitation to your own voice",
       "kind": "statement",
@@ -2283,12 +2295,12 @@
         2,
         15.36
       ],
-      "endSec": 2784,
-      "durationSec": 26
+      "endSec": 2776.3333,
+      "durationSec": 26.0
     },
     {
       "id": "ep10-en-125",
-      "startSec": 2784,
+      "startSec": 2776.3333,
       "eyebrow": "Two-week routine",
       "headline": "Why listen to yourself?",
       "kind": "statement",
@@ -2300,12 +2312,12 @@
         2.24,
         14.08
       ],
-      "endSec": 2808,
-      "durationSec": 24
+      "endSec": 2800.3333,
+      "durationSec": 24.0
     },
     {
       "id": "ep10-en-126",
-      "startSec": 2808,
+      "startSec": 2800.3333,
       "eyebrow": "Two-week routine",
       "headline": "Listen as an observer",
       "kind": "statement",
@@ -2317,12 +2329,12 @@
         2.08,
         14.32
       ],
-      "endSec": 2826,
-      "durationSec": 18
+      "endSec": 2818.8473,
+      "durationSec": 18.514
     },
     {
       "id": "ep10-en-127",
-      "startSec": 2826,
+      "startSec": 2818.8473,
       "eyebrow": "Two-week routine",
       "headline": "Three checks on playback",
       "kind": "statement",
@@ -2332,16 +2344,16 @@
         "Do pauses fall between meaningful groups?"
       ],
       "lineOffsetsSec": [
-        2,
-        10,
-        17.44
+        1.486,
+        9.486,
+        16.926
       ],
-      "endSec": 2848,
-      "durationSec": 22
+      "endSec": 2840.3333,
+      "durationSec": 21.486
     },
     {
       "id": "ep10-en-128",
-      "startSec": 2848,
+      "startSec": 2840.3333,
       "eyebrow": "Two-week routine",
       "headline": "Days 11–14 · simulate the interview",
       "kind": "statement",
@@ -2353,12 +2365,12 @@
         2.08,
         11.2
       ],
-      "endSec": 2865,
-      "durationSec": 17
+      "endSec": 2857.3333,
+      "durationSec": 17.0
     },
     {
       "id": "ep10-en-129",
-      "startSec": 2865,
+      "startSec": 2857.3333,
       "eyebrow": "Two-week routine",
       "headline": "Practise your delivery too",
       "kind": "statement",
@@ -2370,12 +2382,12 @@
         2.12,
         11.24
       ],
-      "endSec": 2884,
-      "durationSec": 19
+      "endSec": 2876.3333,
+      "durationSec": 19.0
     },
     {
       "id": "ep10-en-130",
-      "startSec": 2884,
+      "startSec": 2876.3333,
       "eyebrow": "Two-week routine",
       "headline": "A question can take you beyond yourself",
       "kind": "statement",
@@ -2387,12 +2399,12 @@
         2.24,
         15.6
       ],
-      "endSec": 2904,
-      "durationSec": 20
+      "endSec": 2896.4743,
+      "durationSec": 20.141
     },
     {
       "id": "ep10-en-131",
-      "startSec": 2904,
+      "startSec": 2896.4743,
       "eyebrow": "Two-week routine",
       "headline": "Keep the structure within reach",
       "kind": "statement",
@@ -2401,15 +2413,15 @@
         "Final consonants → stress → intonation"
       ],
       "lineOffsetsSec": [
-        2,
-        15
+        1.859,
+        14.859
       ],
-      "endSec": 2928,
-      "durationSec": 24
+      "endSec": 2920.3333,
+      "durationSec": 23.859
     },
     {
       "id": "ep10-en-132",
-      "startSec": 2928,
+      "startSec": 2920.3333,
       "eyebrow": "Two-week routine",
       "headline": "What becomes easier with repetition?",
       "kind": "statement",
@@ -2421,12 +2433,12 @@
         2.4,
         15.28
       ],
-      "endSec": 2952,
-      "durationSec": 24
+      "endSec": 2944.3333,
+      "durationSec": 24.0
     },
     {
       "id": "ep10-en-133",
-      "startSec": 2952,
+      "startSec": 2944.3333,
       "eyebrow": "Two-week routine",
       "headline": "Reason aloud under pressure",
       "kind": "statement",
@@ -2438,12 +2450,12 @@
         2,
         13.44
       ],
-      "endSec": 2976,
-      "durationSec": 24
+      "endSec": 2968.3333,
+      "durationSec": 24.0
     },
     {
       "id": "ep10-en-134",
-      "startSec": 2976,
+      "startSec": 2968.3333,
       "eyebrow": "Two-week routine",
       "headline": "Where else could you use these skills?",
       "kind": "statement",
@@ -2455,42 +2467,42 @@
         2.24,
         14.08
       ],
-      "endSec": 3000,
-      "durationSec": 24
+      "endSec": 2992.3333,
+      "durationSec": 24.0
     },
     {
       "id": "ep10-en-135",
-      "startSec": 3000,
+      "startSec": 2992.3333,
       "eyebrow": "Two-week routine",
       "headline": "After the interview",
       "kind": "statement",
       "lines": [
         "A result captures one performance",
-        "Keep practising the way you explain your ideas"
+        "Practise explaining."
       ],
       "lineOffsetsSec": [
         2.16,
         14.08
       ],
-      "endSec": 3016,
-      "durationSec": 16
+      "endSec": 3009.6973,
+      "durationSec": 17.364
     },
     {
       "id": "ep10-en-136",
-      "startSec": 3016,
+      "startSec": 3009.6973,
       "eyebrow": "Two-week routine",
       "headline": "Your next conversation",
       "kind": "statement",
       "lines": [
         "Choose one idea you care about",
-        "Make it easy for someone else to follow"
+        "Help listeners follow."
       ],
       "lineOffsetsSec": [
-        3.2,
-        12.32
+        1.836,
+        10.956
       ],
-      "endSec": 3032.364,
-      "durationSec": 16.364
+      "endSec": 3024.6973,
+      "durationSec": 15.0
     }
   ]
 }

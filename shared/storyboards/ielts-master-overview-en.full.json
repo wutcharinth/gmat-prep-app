@@ -8,14 +8,14 @@
   "headerLabel": "IELTS  /  OVERVIEW  •  EN",
   "audioPolicy": "original_notebooklm_only_zero_music_zero_synthetic_tts",
   "clipStartSec": 0,
-  "clipEndSec": 3088.416,
+  "clipEndSec": 2996.666,
   "slides": [
     {
       "id": "en-s01-cheat-code-myth",
       "kind": "statement",
       "startSec": 0,
-      "endSec": 19,
-      "durationSec": 19,
+      "endSec": 21.342,
+      "durationSec": 21.342,
       "eyebrow": "EP 00 · OPENING MINDSET",
       "headline": "Why Every Test-Taker Hunts for a Cheat Code",
       "narrationCue": "0.0s-18.8s: universal human instinct to look for the cheat code, treat exams like a video game speedrun",
@@ -44,7 +44,7 @@
         }
       ],
       "tileOffsetsSec": [
-        4,
+        4.84,
         14.9
       ],
       "tileCuePatterns": [
@@ -58,9 +58,9 @@
     {
       "id": "en-s02-words-in-score-out",
       "kind": "diagram",
-      "startSec": 19,
-      "endSec": 44,
-      "durationSec": 25,
+      "startSec": 21.342,
+      "endSec": 47.6,
+      "durationSec": 26.258,
       "eyebrow": "THE OLD TEMPLATE ILLUSION",
       "headline": "The Traditional Memorization Formula",
       "narrationCue": "19.2s-43.5s: memorize obscure vocabulary (20.9s), fancy essay template (29.2s), hand you Band 8.0 (34.3s), words in score out feels predictable (39.5-42.2s)",
@@ -82,9 +82,9 @@
         }
       ],
       "revealOffsetsSec": [
-        2,
-        10.2,
-        15.5
+        0.15,
+        7.858,
+        13.158
       ],
       "revealCuePatterns": [
         "obscure vocabulary",
@@ -92,15 +92,15 @@
         "band 8\\.0"
       ],
       "callout": "'Words in → score out' feels predictable, yet creates a dangerous mindset",
-      "calloutOffsetSec": 21.5,
+      "calloutOffsetSec": 20.938,
       "calloutCuePattern": "score out|predictable"
     },
     {
       "id": "en-s03-2026-hostility",
       "kind": "comparison",
-      "startSec": 44,
-      "endSec": 73,
-      "durationSec": 29,
+      "startSec": 47.6,
+      "endSec": 76.6,
+      "durationSec": 29.0,
       "eyebrow": "2026 REALITY CHECK",
       "headline": "2026 IELTS Shatters the Binary Hack Illusion",
       "narrationCue": "44.0s-72.5s: false sense of security (49.0s), transactional binary system from a decade ago (58.1s), resistant and actively hostile to rote memorization (70.8s)",
@@ -118,15 +118,15 @@
           "right": "2026 exam completely shatters that illusion"
         },
         {
-          "label": "Memorization",
-          "left": "Relies on rote scripts & memorized lists",
-          "right": "Resistant to rote drills — actively hostile"
+          "label": "Approach",
+          "left": "Scripts",
+          "right": "Respond naturally"
         }
       ],
       "revealOffsetsSec": [
-        5,
-        14.2,
-        26.9
+        1.4,
+        10.6,
+        23.3
       ],
       "revealCuePatterns": [
         "false sense of security",
@@ -137,9 +137,9 @@
     {
       "id": "en-s04-guide-stakes",
       "kind": "hero",
-      "startSec": 73,
+      "startSec": 76.6,
       "endSec": 103,
-      "durationSec": 30,
+      "durationSec": 26.4,
       "eyebrow": "ELOFOCUS IELTS 2026 MASTER GUIDE",
       "headline": "High-Stakes Pathways Covered in the Guide",
       "badge": "2026 Guide",
@@ -163,9 +163,9 @@
         }
       ],
       "revealOffsetsSec": [
-        18.8,
-        21.2,
-        25.5
+        15.2,
+        17.6,
+        21.9
       ],
       "revealCuePatterns": [
         "university",
@@ -177,8 +177,8 @@
       "id": "en-s05-rebuild-mental-model",
       "kind": "math_board",
       "startSec": 103,
-      "endSec": 127,
-      "durationSec": 24,
+      "endSec": 130.6,
+      "durationSec": 27.6,
       "eyebrow": "REBUILDING YOUR MENTAL MODEL",
       "headline": "What IELTS 2026 Actually Measures",
       "narrationCue": "103.0s-126.3s: Band 8.0+ life-changing (103.3s), rebuild mental model, unforgiving hyper-precise natural communication (118.7s) under strict time pressure (121.6s), magnitude of shift (123.5s)",
@@ -214,9 +214,9 @@
         "time pressure"
       ],
       "result": {
-        "label": "2026 Shift",
-        "value": "Major Shift",
-        "explanation": "The magnitude of this year's shift cannot be overstated"
+        "label": "Change",
+        "value": "Test format",
+        "explanation": "Check local options"
       },
       "resultOffsetSec": 20.5,
       "resultCuePattern": "magnitude|cannot be overstated"
@@ -224,9 +224,9 @@
     {
       "id": "en-s06-why-rubrics-penalize",
       "kind": "comparison",
-      "startSec": 127,
+      "startSec": 130.6,
       "endSec": 156,
-      "durationSec": 29,
+      "durationSec": 25.4,
       "eyebrow": "WHY INSTITUTIONS DEMANDED CHANGE",
       "headline": "What Universities & Visa Bodies Actually Want",
       "narrationCue": "127.2s-156.0s: 10-year restructuring (132.5s), universities and immigration bodies (137.5s) want proof you survive and thrive, not a thesaurus (147.6s)",
@@ -250,9 +250,9 @@
         }
       ],
       "revealOffsetsSec": [
-        5.6,
-        10.5,
-        20.8
+        2.0,
+        6.9,
+        17.2
       ],
       "revealCuePatterns": [
         "10 years",
@@ -264,8 +264,8 @@
       "id": "en-s07-rehearsed-scripts-penalty",
       "kind": "diagram",
       "startSec": 156,
-      "endSec": 177.5,
-      "durationSec": 21.5,
+      "endSec": 179.936,
+      "durationSec": 23.936,
       "eyebrow": "SCORING RUBRIC ENFORCEMENT",
       "headline": "Rehearsed Scripts Trigger Aggressive Penalties",
       "narrationCue": "156.0s-177.1s: rehearsed scripts caught (156.5s) and penalized aggressively (162.9s); equip real tools (168.0s); rebuild strategy from the ground up (175.0s)",
@@ -278,7 +278,7 @@
         {
           "step": "02",
           "title": "Aggressive Penalty",
-          "detail": "Memorized answers trigger immediate score caps"
+          "detail": "A script can miss the actual question"
         },
         {
           "step": "03",
@@ -287,7 +287,7 @@
         }
       ],
       "revealOffsetsSec": [
-        0.5,
+        1.22,
         7,
         12.2
       ],
@@ -303,9 +303,9 @@
     {
       "id": "en-s08-deep-dive-roadmap",
       "kind": "roadmap",
-      "startSec": 177.5,
-      "endSec": 207.5,
-      "durationSec": 30,
+      "startSec": 179.936,
+      "endSec": 211.1,
+      "durationSec": 31.164,
       "eyebrow": "WHAT THIS DEEP DIVE COVERS",
       "headline": "Four Pillars Inside the IELTS 2026 Master Guide",
       "narrationCue": "177.6s-207.5s: 1) new delivery options (179.7s), 2) confusing rounding math (189.7s), 3) Thai L1 interference traps (197.5s), 4) interactive audio drills (205.6s)",
@@ -326,30 +326,32 @@
           "detail": "High-frequency interferences to diagnose and fix"
         },
         {
-          "phase": "Pillar 04",
-          "title": "Interactive Audio Drills",
-          "detail": "Active practice loops to sharpen exam reflexes"
+          "phase": "04",
+          "title": "Drills",
+          "detail": "Practise listening"
         }
       ],
       "revealOffsetsSec": [
-        2.2,
-        12.3,
-        20,
-        28.2
+        0.15,
+        9.864,
+        17.564,
+        25.764
       ],
       "revealCuePatterns": [
         "delivery options",
         "rounding math",
         "native speakers|interferences",
         "audio drills"
-      ]
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "en-s09-mechanics-over-panic",
       "kind": "statement",
-      "startSec": 207.5,
-      "endSec": 237.5,
-      "durationSec": 30,
+      "startSec": 211.1,
+      "endSec": 239.27,
+      "durationSec": 28.17,
       "eyebrow": "EXAM ARCHITECTURE FIRST",
       "headline": "Remove Mystery — Replace Panic with Mechanics",
       "narrationCue": "207.5s-237.5s: 8-week cognitive endurance plan (210.4s), understanding exam architecture removes mystery, replaces panic with mechanics (220.5s); start with physical logistical reality of 2026 exam room",
@@ -358,8 +360,8 @@
         "Remove mystery — replace panic with mechanics"
       ],
       "lineOffsetsSec": [
-        3,
-        13.5
+        0.15,
+        9.9
       ],
       "lineCuePatterns": [
         "Endurance",
@@ -372,31 +374,31 @@
           "tone": "cream"
         },
         {
-          "label": "2026 Exam Room",
-          "sub": "Physical test-day reality",
+          "label": "Venue",
+          "sub": "Test room",
           "tone": "terracotta"
         }
       ],
       "tileOffsetsSec": [
-        22.5,
-        27
+        18.9,
+        23.4
       ],
-      "takeaway": "Master physical test-day logistics before drilling questions",
-      "takeawayOffsetSec": 28
+      "takeaway": "Know the test format.",
+      "takeawayOffsetSec": 24.4
     },
     {
       "id": "en-s10-mid2026-computer-shift",
       "kind": "comparison",
-      "startSec": 237.5,
-      "endSec": 276.5,
-      "durationSec": 39,
+      "startSec": 239.27,
+      "endSec": 280.1,
+      "durationSec": 40.83,
       "speechWarranted": true,
-      "pacingReason": "Complete contrast from tactile room setup (238.8s) through ballroom paper phase-out (266s) to IELTS on Computer baseline (272.4s) plus 4s readable dwell",
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps.",
       "eyebrow": "TEST-DAY LOGISTICS",
       "headline": "How the Physical Exam Room Changed",
       "narrationCue": "238.8s-276.5s: tactile experience, hotel ballroom (252.5s), erasing graphite paper booklet (258.2s), phased out mid-2026 (266.0s), new global baseline IELTS on Computer (272.4s)",
-      "factNote": "Global baseline shifted to IELTS on Computer in mid-2026; local hybrid Writing options remain in select centres (covered next).",
-      "factNoteOffsetSec": 35.1,
+      "factNote": "Check local test formats before booking.",
+      "factNoteOffsetSec": 33.33,
       "factNoteCuePattern": "on Computer",
       "leftTitle": "Legacy Ballroom Setup",
       "rightTitle": "2026 Exam Reality",
@@ -412,28 +414,34 @@
           "right": "Standard paper-based phased out mid-2026"
         },
         {
-          "label": "New Baseline",
-          "left": "Legacy full-paper era officially ended",
-          "right": "IELTS on Computer is the new global baseline"
+          "label": "Delivery",
+          "left": "Paper",
+          "right": "Computer"
         }
       ],
       "revealOffsetsSec": [
-        15.1,
-        28.6,
-        35
+        13.33,
+        26.83,
+        33.23
       ],
       "revealCuePatterns": [
         "ballroom",
         "mid-2026",
         "on Computer"
-      ]
+      ],
+      "guide": {
+        "subject": "Room setup",
+        "question": "Which parts of the test use a screen?",
+        "cueSec": 3.33,
+        "untilSec": 13.33
+      }
     },
     {
       "id": "en-s11-screen-vs-pdf-practice",
       "kind": "statement",
-      "startSec": 276.5,
-      "endSec": 296.5,
-      "durationSec": 20,
+      "startSec": 280.1,
+      "endSec": 297.95,
+      "durationSec": 17.85,
       "eyebrow": "STUDY HABIT WARNING",
       "headline": "Stop Practicing Exclusively on Printed PDFs",
       "narrationCue": "276.5s-296.5s: drilling printed PDFs at kitchen table (277.3s); reading on a glowing screen changes processing (283.0s); tremendous upside is turnaround speed (293.8s)",
@@ -442,8 +450,8 @@
         "Reading on a screen changes how you process text"
       ],
       "lineOffsetsSec": [
-        0.9,
-        6.6
+        0.15,
+        3.0
       ],
       "lineCuePatterns": [
         "printed PDFs",
@@ -462,19 +470,19 @@
         }
       ],
       "tileOffsetsSec": [
-        2.2,
-        10
+        0.15,
+        6.4
       ],
       "takeaway": "Tremendous candidate upside: unprecedented turnaround speed",
-      "takeawayOffsetSec": 17.4,
+      "takeawayOffsetSec": 13.8,
       "takeawayCuePattern": "turnaround"
     },
     {
       "id": "en-s12-turnaround-speed-chart",
       "kind": "chart",
-      "startSec": 296.5,
-      "endSec": 324.5,
-      "durationSec": 28,
+      "startSec": 297.95,
+      "endSec": 326.954,
+      "durationSec": 29.004,
       "eyebrow": "VERIFIED TURNAROUND SPEED (DAYS)",
       "headline": "Score Turnaround Speed: Computer vs. Legacy Paper",
       "narrationCue": "296.8s-324.6s: 1-5 days globally (300.9s), typically 1-2 days in Thailand (307.7s) vs waiting two full weeks / 14 days in the past (311.3s)",
@@ -505,9 +513,9 @@
         }
       ],
       "revealOffsetsSec": [
-        4.5,
-        11.3,
-        15
+        3.05,
+        9.85,
+        13.55
       ],
       "revealCuePatterns": [
         "one to five",
@@ -515,21 +523,23 @@
         "two full weeks"
       ],
       "footnote": "Faster 1–2 day turnaround in Thailand replaces the agonizing 2-week wait before university or visa deadlines.",
-      "footnoteOffsetSec": 22.5
+      "footnoteOffsetSec": 21.05,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "en-s13-idp-silom-oct6",
       "kind": "math_board",
-      "startSec": 324.5,
-      "endSec": 357.5,
-      "durationSec": 33,
+      "startSec": 326.954,
+      "endSec": 361.1,
+      "durationSec": 34.146,
       "speechWarranted": true,
-      "pacingReason": "Complete Bangkok IDP Silom hybrid announcement from 324.6s (Oct 6) through 355.5s (1-2 day turnaround) with 2.6s readable dwell",
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps.",
       "eyebrow": "THAILAND TEST-CENTRE UPDATE",
       "headline": "A Major New Test-Centre Option",
       "narrationCue": "324.6s-357.5s: Oct 6 2026 Bangkok (325.4s-328.9s), IDP IELTS Silom test centre (335.1s), IELTS on computer writing on paper (343.2s), fee ~8,860 THB (349.7s), 1-2 day turnaround (354.8s)",
-      "factNote": "IDP IELTS Silom, Bangkok · Available for Academic & General Training (IELTS for UKVI remains on computer).",
-      "factNoteOffsetSec": 20,
+      "factNote": "Academic and GT · Check UKVI options separately.",
+      "factNoteOffsetSec": 17.546,
       "factNoteCuePattern": "writing on paper",
       "prompt": "Verified Official Details Announced for Test-Takers",
       "items": [
@@ -553,9 +563,9 @@
         }
       ],
       "itemOffsetsSec": [
-        4.5,
-        19,
-        25.4
+        2.046,
+        16.546,
+        22.946
       ],
       "itemCuePatterns": [
         "Bangkok",
@@ -563,20 +573,20 @@
         "8,860"
       ],
       "result": {
-        "label": "Same Rapid Release",
-        "value": "1–2 Days",
-        "explanation": "Rapid computer turnaround — available for Academic & General Training"
+        "label": "Results",
+        "value": "Check dates",
+        "explanation": "Ask your centre"
       },
-      "resultOffsetSec": 30.4,
+      "resultOffsetSec": 27.946,
       "resultCuePattern": "one-to-two-day|turnaround",
       "resultTone": "sage"
     },
     {
       "id": "en-s14-hybrid-mechanics",
       "kind": "diagram",
-      "startSec": 357.5,
-      "endSec": 376.5,
-      "durationSec": 19,
+      "startSec": 361.1,
+      "endSec": 378.479,
+      "durationSec": 17.379,
       "eyebrow": "HOW WRITING ON PAPER WORKS",
       "headline": "Section-by-Section Hybrid Exam Mechanics",
       "narrationCue": "357.5s-376.3s: Listening and Reading on computer with digital highlighting and split-screen (359.3s); Writing prompts on monitor (368.8s) while handwriting Task 1 and Task 2 on official paper sheets (369.2-373.1s)",
@@ -598,9 +608,9 @@
         }
       ],
       "revealOffsetsSec": [
-        2,
-        11.4,
-        13
+        0.15,
+        7.8,
+        9.4
       ],
       "revealCuePatterns": [
         "listening and reading",
@@ -608,15 +618,15 @@
         "hand-write"
       ],
       "callout": "Computer speed for Listening & Reading, official paper answer sheets for Writing",
-      "calloutOffsetSec": 15.7,
+      "calloutOffsetSec": 12.1,
       "calloutCuePattern": "paper answer sheets"
     },
     {
       "id": "en-s15-cognitive-deceleration",
       "kind": "comparison",
-      "startSec": 376.5,
-      "endSec": 405,
-      "durationSec": 28.5,
+      "startSec": 378.479,
+      "endSec": 407.49,
+      "durationSec": 29.011,
       "eyebrow": "WRITING PSYCHOLOGY",
       "headline": "Why Handwriting Can Improve Essay Structure",
       "narrationCue": "376.3s-405.0s: different neural pathway (382.4s); typing too fast so fingers outpace structural planning (388.1s); pen forces slight deceleration (394.9s) -> better paragraph planning & vocab (400-405s)",
@@ -640,22 +650,28 @@
         }
       ],
       "revealOffsetsSec": [
-        11.6,
-        18.5,
-        24.5
+        9.621,
+        16.521,
+        22.521
       ],
       "revealCuePatterns": [
         "too fast",
         "deceleration",
         "paragraph planning"
-      ]
+      ],
+      "guide": {
+        "subject": "Writing by hand",
+        "question": "What changes when you slow down?",
+        "cueSec": 1.821,
+        "untilSec": 9.621
+      }
     },
     {
       "id": "en-s16-best-of-both-worlds",
       "kind": "statement",
-      "startSec": 405,
-      "endSec": 420,
-      "durationSec": 15,
+      "startSec": 407.49,
+      "endSec": 423.9,
+      "durationSec": 16.41,
       "eyebrow": "DELIVERY TAKEAWAY",
       "headline": "Balancing Speed and Planning Clarity",
       "narrationCue": "405.0s-419.8s: stronger logical cohesion (406.8s), best of both worlds (410.7s), modern digital interface for receptive skills (413.0-415.2s), tactile comfort for productive skills (417.6-419.8s)",
@@ -664,8 +680,8 @@
         "Tactile comfort when composing essays"
       ],
       "lineOffsetsSec": [
-        8,
-        12.7
+        5.51,
+        10.25
       ],
       "lineCuePatterns": [
         "digital interface",
@@ -689,20 +705,22 @@
         }
       ],
       "tileOffsetsSec": [
-        1.8,
-        9.2,
-        14
+        0.15,
+        6.71,
+        11.61
       ],
       "tileCuePatterns": [
         "cohesion",
         "receptive skills",
         "productive"
-      ]
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "en-s17-ukvi-intro",
       "kind": "statement",
-      "startSec": 420,
+      "startSec": 423.9,
       "endSec": 446,
       "eyebrow": "CRITICAL FORMAT EXCEPTION",
       "headline": "Who Cannot Use the Hybrid Writing on Paper Option?",
@@ -730,21 +748,21 @@
         "UKVI",
         "UKVI"
       ],
-      "durationSec": 26,
+      "durationSec": 22.1,
       "lineOffsetsSec": [
-        7.37,
-        14.41
+        3.47,
+        10.51
       ],
       "tileOffsetsSec": [
-        14.41,
-        14.76
+        10.51,
+        10.86
       ]
     },
     {
       "id": "en-s18-ukvi-protocols",
       "kind": "comparison",
       "startSec": 446,
-      "endSec": 472,
+      "endSec": 472.39,
       "eyebrow": "UKVI VS. STANDARD IELTS",
       "headline": "Same Exam Content — Stricter UK Immigration Security",
       "leftTitle": "Standard IELTS",
@@ -771,7 +789,7 @@
         "virtually identical",
         "stringent|mandates"
       ],
-      "durationSec": 26,
+      "durationSec": 26.39,
       "revealOffsetsSec": [
         4.75,
         13.73,
@@ -781,7 +799,7 @@
     {
       "id": "en-s19-chain-of-custody",
       "kind": "diagram",
-      "startSec": 472,
+      "startSec": 472.39,
       "endSec": 499,
       "eyebrow": "FORMAT FOLLOWS SECURITY",
       "headline": "Unbroken Chain of Custody Dictates UKVI Delivery",
@@ -809,19 +827,19 @@
       ],
       "callout": "Security mandates — not test difficulty — determine UKVI format options",
       "calloutCuePattern": "security dictates",
-      "durationSec": 27,
+      "durationSec": 26.61,
       "revealOffsetsSec": [
-        3.29,
-        9.47,
-        12.95
+        2.9,
+        9.08,
+        12.56
       ],
-      "calloutOffsetSec": 17.71
+      "calloutOffsetSec": 17.32
     },
     {
       "id": "en-s20-speaking-human",
       "kind": "math_board",
       "startSec": 499,
-      "endSec": 528,
+      "endSec": 528.868,
       "eyebrow": "THE UNDIGITIZED SKILL",
       "headline": "Speaking Remains a Live Human Interview",
       "prompt": "Every IELTS Format Keeps Human-Led Speaking Assessment",
@@ -856,7 +874,7 @@
         "explanation": "Resists automation so examiners catch memorized scripts live"
       },
       "resultCuePattern": "AI",
-      "durationSec": 29,
+      "durationSec": 29.868,
       "itemOffsetsSec": [
         8.47,
         11.75,
@@ -867,8 +885,8 @@
     {
       "id": "en-s21-osr-bailout",
       "kind": "statement",
-      "startSec": 528,
-      "endSec": 554,
+      "startSec": 528.868,
+      "endSec": 555.431,
       "eyebrow": "TEST-DAY RISK MANAGEMENT",
       "headline": "One Skill Retake (OSR): Redefining Exam Risk",
       "lines": [
@@ -895,21 +913,21 @@
         "risk profile",
         "stress reducer"
       ],
-      "durationSec": 26,
+      "durationSec": 26.563,
       "lineOffsetsSec": [
-        4.67,
-        21.47
+        3.802,
+        20.602
       ],
       "tileOffsetsSec": [
-        14.73,
-        21.47
+        13.862,
+        20.602
       ]
     },
     {
       "id": "en-s22-osr-cutoff-scenario",
       "kind": "math_board",
-      "startSec": 554,
-      "endSec": 576,
+      "startSec": 555.431,
+      "endSec": 578.24,
       "eyebrow": "THE HISTORICAL PAIN POINT",
       "headline": "Missing a 7.0 University Floor by One Skill",
       "prompt": "Three High Bands Undone by a Single Weak Writing Score",
@@ -945,18 +963,18 @@
         "explanation": "Hard minimum across every band blocked entry"
       },
       "resultCuePattern": "7\\.0",
-      "durationSec": 22,
+      "durationSec": 22.809,
       "itemOffsetsSec": [
-        7.85,
-        9.39,
-        14.61
+        6.419,
+        7.959,
+        13.179
       ],
-      "resultOffsetSec": 17.75
+      "resultOffsetSec": 16.319
     },
     {
       "id": "en-s23-osr-regression-fear",
       "kind": "comparison",
-      "startSec": 576,
+      "startSec": 578.24,
       "endSec": 602,
       "eyebrow": "THE OLD RETAKE TRAP",
       "headline": "Why Full Retakes Triggered Regression Anxiety",
@@ -978,17 +996,17 @@
         "full fee|three exhausting",
         "slip|regression"
       ],
-      "durationSec": 26,
+      "durationSec": 23.76,
       "revealOffsetsSec": [
-        5.05,
-        14.47
+        2.81,
+        12.23
       ]
     },
     {
       "id": "en-s24-osr-60day-window",
       "kind": "diagram",
       "startSec": 602,
-      "endSec": 632,
+      "endSec": 635.6,
       "eyebrow": "2026 ONE SKILL RETAKE MECHANICS",
       "headline": "Retake Only One Skill Within 60 Days",
       "nodes": [
@@ -1004,8 +1022,8 @@
         },
         {
           "step": "03",
-          "title": "Zero Dread",
-          "detail": "One off-hour no longer erases months of study"
+          "title": "Retake",
+          "detail": "One skill"
         }
       ],
       "revealCuePatterns": [
@@ -1013,23 +1031,25 @@
         "test report form",
         "dread|torpedo"
       ],
-      "callout": "Your 3 original high bands stay locked while you upgrade the 1 weak skill",
+      "callout": "Keep three scores.",
       "calloutCuePattern": "original high scores",
-      "durationSec": 30,
+      "durationSec": 33.6,
       "revealOffsetsSec": [
         4.37,
         17.23,
         26.75
       ],
-      "calloutOffsetSec": 27.1
+      "calloutOffsetSec": 27.1,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "en-s25-osr-acceptance",
       "kind": "comparison",
-      "startSec": 632,
+      "startSec": 635.6,
       "endSec": 668,
       "speechWarranted": true,
-      "pacingReason": "Wraps OSR relief and introduces the institutional acceptance red flag through 668s",
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps.",
       "eyebrow": "CRITICAL ACCEPTANCE CHECK",
       "headline": "Red Flag: Check Who Accepts One Skill Retake",
       "leftTitle": "Widely Accepted",
@@ -1050,11 +1070,17 @@
         "red flag|Australian",
         "UKVI|clear"
       ],
-      "durationSec": 36,
+      "durationSec": 32.4,
       "revealOffsetsSec": [
-        12.75,
-        17.51
-      ]
+        9.15,
+        13.91
+      ],
+      "guide": {
+        "subject": "One Skill Retake",
+        "question": "Will your institution accept a revised result?",
+        "cueSec": 3.65,
+        "untilSec": 9.15
+      }
     },
     {
       "id": "en-s26-osr-advocate-rule",
@@ -1101,7 +1127,7 @@
       "id": "en-s27-crackdown-intro",
       "kind": "diagram",
       "startSec": 698,
-      "endSec": 728,
+      "endSec": 731.8,
       "eyebrow": "PSYCHOLOGY OF IELTS 2026",
       "headline": "Why 2026 Rubrics Actively Hunt Rehearsed Scripts",
       "nodes": [
@@ -1117,8 +1143,8 @@
         },
         {
           "step": "03",
-          "title": "20-Year Shadow Industry",
-          "detail": "Targets prep centers selling memorized stock blocks"
+          "title": "Advice",
+          "detail": "Avoid scripts"
         }
       ],
       "revealCuePatterns": [
@@ -1126,21 +1152,23 @@
         "crackdown",
         "two decades|shadow industry"
       ],
-      "callout": "Forced templates are now spotted and penalized systematically",
+      "callout": "Answer the question directly.",
       "calloutCuePattern": "rehearsed scripts",
-      "durationSec": 30,
+      "durationSec": 33.8,
       "revealOffsetsSec": [
         6.03,
         21.65,
         26.93
       ],
-      "calloutOffsetSec": 27.28
+      "calloutOffsetSec": 27.28,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "en-s28-forced-blocks",
       "kind": "statement",
-      "startSec": 728,
-      "endSec": 755,
+      "startSec": 731.8,
+      "endSec": 757.037,
       "eyebrow": "THE TEMPLATE FACTORY HABIT",
       "headline": "Wedging Memorized Blocks Into Every Prompt Fails",
       "lines": [
@@ -1167,21 +1195,21 @@
         "memorize",
         "nuance"
       ],
-      "durationSec": 27,
+      "durationSec": 25.237,
       "lineOffsetsSec": [
-        0.33,
-        20.35
+        0.15,
+        16.55
       ],
       "tileOffsetsSec": [
-        18.09,
-        24.85
+        14.29,
+        21.05
       ]
     },
     {
       "id": "en-s29-memory-vs-fluency",
       "kind": "comparison",
-      "startSec": 755,
-      "endSec": 785,
+      "startSec": 757.037,
+      "endSec": 787.659,
       "eyebrow": "LINGUISTIC DEFINITION OF FLUENCY",
       "headline": "Memorizing Big Sentences Is Recall — Not Fluency",
       "leftTitle": "Rote Recall",
@@ -1202,16 +1230,24 @@
         "capacity for memory",
         "True fluency|adaptability"
       ],
-      "durationSec": 30,
+      "durationSec": 30.622,
       "revealOffsetsSec": [
-        17.07,
-        24.69
-      ]
+        15.033,
+        23.763
+      ],
+      "guide": {
+        "subject": "Memorised sentence",
+        "question": "Can you adapt it to a different question?",
+        "cueSec": 3.863,
+        "untilSec": 15.033
+      },
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "en-s30-food-preamble",
       "kind": "worked_example",
-      "startSec": 785,
+      "startSec": 787.659,
       "endSec": 815,
       "eyebrow": "WORKED SPEAKING EXAMPLE · PART 1",
       "headline": "The Rehearsed Preamble Trap in Speaking Part 1",
@@ -1227,108 +1263,53 @@
       ],
       "answerReveal": "Part 1 demands natural everyday tone — never academic preambles",
       "answerCuePattern": "preamble|robotic",
-      "durationSec": 30,
-      "highlightOffsetSec": 12.75,
+      "durationSec": 27.341,
+      "highlightOffsetSec": 10.091,
       "stepOffsetsSec": [
-        13,
-        18.29
+        10.341,
+        15.631
       ],
-      "answerOffsetSec": 18.83
+      "answerOffsetSec": 16.171
     },
     {
       "id": "en-s31-tonal-whiplash",
-      "kind": "statement",
       "startSec": 815,
-      "endSec": 845,
-      "eyebrow": "EXAMINER DETECTION SIGNAL",
-      "headline": "Tonal Whiplash Breaks the Conversational Contract",
+      "endSec": 832.0,
+      "kind": "statement",
+      "headline": "Does the phrase fit?",
+      "eyebrow": "IELTS · Practice",
       "lines": [
-        "Formal memorized phrases clash jars against casual chat",
-        "Trained linguists are explicitly instructed to hunt this shift"
+        "A formal opening can jar in casual speech.",
+        "Choose words that fit the context."
       ],
-      "lineCuePatterns": [
-        "social contract|whiplash",
-        "actively trained to hunt"
-      ],
-      "tiles": [
-        {
-          "label": "Tonal Whiplash",
-          "sub": "Jarring register jump",
-          "tone": "terracotta"
-        },
-        {
-          "label": "Trained Linguists",
-          "sub": "Spot scripts immediately",
-          "tone": "cream"
-        }
-      ],
-      "tileCuePatterns": [
-        "whiplash",
-        "linguists"
-      ],
-      "durationSec": 30,
       "lineOffsetsSec": [
-        6.57,
-        15.41
+        2,
+        11
       ],
-      "tileOffsetsSec": [
-        9.69,
-        12.91
-      ]
+      "durationSec": 17.0
     },
     {
       "id": "en-s32-ghost-prompt-cap",
-      "kind": "math_board",
-      "startSec": 845,
-      "endSec": 874,
-      "eyebrow": "RUBRIC PENALTY MECHANISM",
-      "headline": "The Penalty for Answering a \"Ghost Prompt\"",
-      "prompt": "When Rehearsed Language Clashes with Your Natural Speech",
-      "items": [
-        {
-          "badge": "Signal",
-          "value": "30s Clash",
-          "note": "Register jumps mid-test",
-          "tone": "cream"
-        },
-        {
-          "badge": "Criteria Hit",
-          "value": "TR & Fluency",
-          "note": "Task Response + Coherence",
-          "tone": "gold"
-        },
-        {
-          "badge": "Big Words",
-          "value": "No Rescue",
-          "note": "Complex lexis ignored",
-          "tone": "terracotta"
-        }
+      "startSec": 832.0,
+      "endSec": 842.875,
+      "kind": "statement",
+      "headline": "Answer the actual question",
+      "eyebrow": "IELTS · Practice",
+      "lines": [
+        "A rehearsed phrase has no fixed penalty."
       ],
-      "itemCuePatterns": [
-        "30 seconds|penalize",
-        "task response",
-        "regardless|ghost prompt"
+      "lineOffsetsSec": [
+        1
       ],
-      "resultTone": "terracotta",
-      "result": {
-        "label": "Harsh Rubric Cap",
-        "value": "Band 5.0–6.0",
-        "explanation": "Memorized ghost-prompt answers are strictly capped"
-      },
-      "resultCuePattern": "5\\.0 or 6\\.0",
-      "durationSec": 29,
-      "itemOffsetsSec": [
-        0.3,
-        5.03,
-        9.91
-      ],
-      "resultOffsetSec": 10.26
+      "durationSec": 10.875,
+      "speechWarranted": true,
+      "pacingReason": "The edited conversation moves on here. Hold the final line through the end of the spoken idea."
     },
     {
       "id": "en-s33-human-vs-ai",
       "kind": "comparison",
-      "startSec": 874,
-      "endSec": 893,
+      "startSec": 842.875,
+      "endSec": 861.875,
       "eyebrow": "HUMAN VS. ALGORITHM GRADING",
       "headline": "Why Algorithms Get Fooled — And Humans Do Not",
       "leftTitle": "Automated Algorithm",
@@ -1349,7 +1330,7 @@
         "algorithm|syllables",
         "human"
       ],
-      "durationSec": 19,
+      "durationSec": 19.0,
       "revealOffsetsSec": [
         1.79,
         2.14
@@ -1358,8 +1339,8 @@
     {
       "id": "en-s34-shortcut-dead",
       "kind": "statement",
-      "startSec": 893,
-      "endSec": 923,
+      "startSec": 861.875,
+      "endSec": 891.875,
       "eyebrow": "CHAPTER TAKEAWAY",
       "headline": "The Shortcut Is Dead — Build Real Communication",
       "lines": [
@@ -1373,7 +1354,7 @@
       "tiles": [
         {
           "label": "No Faking 8.0",
-          "sub": "Scripts get capped",
+          "sub": "Scripts can drift off topic",
           "tone": "terracotta"
         },
         {
@@ -1386,7 +1367,7 @@
         "foundational skill",
         "conversation"
       ],
-      "durationSec": 30,
+      "durationSec": 30.0,
       "lineOffsetsSec": [
         3.87,
         10.43
@@ -1399,10 +1380,10 @@
     {
       "id": "en-s35-rounding-intro",
       "kind": "statement",
-      "startSec": 923,
-      "endSec": 958,
+      "startSec": 891.875,
+      "endSec": 928.645,
       "speechWarranted": true,
-      "pacingReason": "Introduces overall band arithmetic mean and four-skill rounding mechanics through 958s",
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps.",
       "eyebrow": "OFFICIAL SCORING ARCHITECTURE",
       "headline": "Overall Band Math Heavily Favors Prepared Candidates",
       "lines": [
@@ -1420,8 +1401,8 @@
           "tone": "cream"
         },
         {
-          "label": "Half-Band Grid",
-          "sub": "Rounded to nearest 0.5",
+          "label": "Bands",
+          "sub": "Half steps",
           "tone": "sage"
         }
       ],
@@ -1429,7 +1410,7 @@
         "four individual",
         "nearest"
       ],
-      "durationSec": 35,
+      "durationSec": 36.77,
       "lineOffsetsSec": [
         26.97,
         27.32
@@ -1437,13 +1418,19 @@
       "tileOffsetsSec": [
         29.59,
         33.21
-      ]
+      ],
+      "guide": {
+        "subject": "Listening + Reading + Writing + Speaking",
+        "question": "What happens between two band scores?",
+        "cueSec": 11.82,
+        "untilSec": 26.97
+      }
     },
     {
       "id": "en-s36-rounding-setup",
       "kind": "math_board",
-      "startSec": 958,
-      "endSec": 985,
+      "startSec": 928.645,
+      "endSec": 957.245,
       "eyebrow": "WORKED SCENARIO SETUP",
       "headline": "Meet a Realistic Morning Test-Day Profile",
       "prompt": "Strong Receptive Morning Followed by Fatigue on Writing",
@@ -1466,25 +1453,31 @@
         "7\\.5 in reading"
       ],
       "result": {
-        "label": "Next Step",
-        "value": "Add W & S",
-        "explanation": "Fatigue sets in on a tricky essay prompt — watch the total"
+        "label": "Next",
+        "value": "W + S",
+        "explanation": "Add both"
       },
       "resultCuePattern": "fatigue|tricky",
-      "durationSec": 27,
+      "durationSec": 28.6,
       "itemOffsetsSec": [
-        19.79,
-        22.37
+        18.02,
+        20.6
       ],
-      "resultOffsetSec": 24.93
+      "resultOffsetSec": 23.16,
+      "guide": {
+        "subject": "Four skills, four results",
+        "question": "Track the scores before taking the mean.",
+        "cueSec": 3.41,
+        "untilSec": 18.02
+      }
     },
     {
       "id": "en-s37-rounding-725-payoff",
       "kind": "math_board",
-      "startSec": 985,
-      "endSec": 1016,
+      "startSec": 957.245,
+      "endSec": 988.675,
       "speechWarranted": true,
-      "pacingReason": "Completes the 4-skill sum 8.0 + 7.5 + 6.5 + 7.0 = 29.0 / 4 = 7.25 -> Band 7.5 worked calculation across 985-1016s",
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps.",
       "eyebrow": "WORKED CALCULATION · .25 THRESHOLD",
       "headline": "Worked Overall Band Calculation: Adding All Four Skills",
       "prompt": "Sum All Four Module Scores, Divide by 4, Then Check the .25 Rule",
@@ -1522,28 +1515,28 @@
         "7\\.0"
       ],
       "result": {
-        "label": "29.0 ÷ 4 = 7.25 (≥ .25)",
-        "value": "Band 7.5",
-        "explanation": "Official rule grabs .25 and pulls the overall score UP to Band 7.5"
+        "label": "29 ÷ 4",
+        "value": "7.5",
+        "explanation": "7.25 rounds up"
       },
       "resultCuePattern": "overall band of 7\\.5|pulls it up",
-      "durationSec": 31,
+      "durationSec": 31.43,
       "itemOffsetsSec": [
-        8.99,
-        10.25,
-        11.21,
-        12.29
+        5.62,
+        6.88,
+        7.84,
+        8.92
       ],
-      "resultOffsetSec": 27.83
+      "resultOffsetSec": 24.46
     },
     {
       "id": "en-s38-rounding-775-up",
       "kind": "math_board",
-      "startSec": 1016,
-      "endSec": 1033,
+      "startSec": 988.675,
+      "endSec": 1004.875,
       "eyebrow": "THE .75 WHOLE-BAND BOOST",
       "headline": "Landing on .75 Rounds UP to the Next Whole Band",
-      "prompt": "How a 7.75 Average Becomes an Official Band 8.0",
+      "prompt": "Which overall band follows from a mean of 7.75?",
       "items": [
         {
           "badge": "Raw Mean",
@@ -1553,8 +1546,8 @@
         },
         {
           "badge": "Rule",
-          "value": ".75 → +1",
-          "note": "Rounds up whole band",
+          "value": "7.75 → 8.0",
+          "note": "Round to the next whole band",
           "tone": "gold"
         }
       ],
@@ -1563,23 +1556,23 @@
         "7\\.75"
       ],
       "result": {
-        "label": "Official Score",
-        "value": "Band 8.0",
-        "explanation": "Pristine Band 8.0 without scoring 8.0 on every single module"
+        "label": "Overall",
+        "value": "8.0",
+        "explanation": "After rounding"
       },
       "resultCuePattern": "8\\.0",
-      "durationSec": 17,
+      "durationSec": 16.2,
       "itemOffsetsSec": [
-        5.23,
-        10.75
+        1.43,
+        6.95
       ],
-      "resultOffsetSec": 13.29
+      "resultOffsetSec": 9.49
     },
     {
       "id": "en-s39-rounding-down-risk",
       "kind": "comparison",
-      "startSec": 1033,
-      "endSec": 1051,
+      "startSec": 1004.875,
+      "endSec": 1023.261,
       "eyebrow": "WATCH THE ROUNDING-DOWN CLIFFS",
       "headline": "Why .125 and .625 Drop Down to the Lower Band",
       "leftTitle": "Rounds UP (Safe)",
@@ -1600,17 +1593,17 @@
         "125|7\\.125",
         "625"
       ],
-      "durationSec": 18,
+      "durationSec": 18.386,
       "revealOffsetsSec": [
-        5.73,
-        13.49
+        3.46,
+        11.14
       ]
     },
     {
       "id": "en-s40-receptive-ceiling",
       "kind": "diagram",
-      "startSec": 1051,
-      "endSec": 1081,
+      "startSec": 1023.261,
+      "endSec": 1053.675,
       "eyebrow": "STRATEGIC APPLICATION",
       "headline": "Push Objective Listening & Reading to 8.5–9.0 First",
       "nodes": [
@@ -1626,8 +1619,8 @@
         },
         {
           "step": "03",
-          "title": "Absolute Ceiling",
-          "detail": "Push objective skills to 8.5–9.0 fastest"
+          "title": "Aim",
+          "detail": "8.5–9"
         }
       ],
       "revealCuePatterns": [
@@ -1635,23 +1628,25 @@
         "machine",
         "8\\.5|ceiling"
       ],
-      "callout": "Objective skills are your fastest lever to raise your 4-skill average",
+      "callout": "Build Listening and Reading.",
       "calloutCuePattern": "8\\.5|ceiling",
-      "durationSec": 30,
+      "durationSec": 30.414,
       "revealOffsetsSec": [
-        9.15,
-        18.37,
-        26.55
+        5.764,
+        14.984,
+        23.164
       ],
-      "calloutOffsetSec": 26.9
+      "calloutOffsetSec": 23.514,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "en-s41-listening-lifts-writing",
       "kind": "statement",
-      "startSec": 1081,
-      "endSec": 1120,
+      "startSec": 1053.675,
+      "endSec": 1088.875,
       "speechWarranted": true,
-      "pacingReason": "Completes receptive-ceiling leverage across 1081-1120s before raw-to-band conversion topic",
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps.",
       "eyebrow": "CROSS-SECTION LEVERAGE",
       "headline": "A Massive Listening Band Can Carry a Lower Writing Band",
       "lines": [
@@ -1678,21 +1673,27 @@
         "listening score",
         "rounding threshold"
       ],
-      "durationSec": 39,
+      "durationSec": 35.2,
       "lineOffsetsSec": [
-        15.65,
-        26.59
+        11.85,
+        22.79
       ],
       "tileOffsetsSec": [
-        14.17,
-        27.23
-      ]
+        10.37,
+        23.43
+      ],
+      "guide": {
+        "subject": "Two different strengths",
+        "question": "What happens to the average if one skill rises?",
+        "cueSec": 0.7,
+        "untilSec": 10.37
+      }
     },
     {
       "id": "en-s42-psychometric-disclaimer",
       "kind": "statement",
-      "startSec": 1120,
-      "endSec": 1148,
+      "startSec": 1088.875,
+      "endSec": 1116.875,
       "eyebrow": "OFFICIAL SCORING DISCLAIMER (IELTS.ORG)",
       "headline": "Before Quoting Raw Numbers: Psychometric Balancing",
       "lines": [
@@ -1719,7 +1720,7 @@
         "40",
         "version"
       ],
-      "durationSec": 28,
+      "durationSec": 28.0,
       "lineOffsetsSec": [
         5.33,
         20.43
@@ -1732,8 +1733,8 @@
     {
       "id": "en-s43-equating-in-practice",
       "kind": "diagram",
-      "startSec": 1148,
-      "endSec": 1173,
+      "startSec": 1116.875,
+      "endSec": 1145.475,
       "eyebrow": "HOW VERSION EQUATING WORKS",
       "headline": "Harder Passages Slightly Lower the Raw Band Cutoff",
       "nodes": [
@@ -1749,8 +1750,8 @@
         },
         {
           "step": "03",
-          "title": "Listening Band 7.0",
-          "detail": "Typically ~30–31 correct out of 40 (approximate)"
+          "title": "Listening",
+          "detail": "≈30/40 for 7"
         }
       ],
       "revealCuePatterns": [
@@ -1758,9 +1759,9 @@
         "drop",
         "31"
       ],
-      "callout": "Always treat raw-to-band cutoffs as approximate benchmarks (ielts.org)",
+      "callout": "Cutoffs vary.",
       "calloutCuePattern": "31|point",
-      "durationSec": 25,
+      "durationSec": 28.6,
       "revealOffsetsSec": [
         0.3,
         4.95,
@@ -1771,8 +1772,8 @@
     {
       "id": "en-s44-acad-vs-gt-intro",
       "kind": "comparison",
-      "startSec": 1173,
-      "endSec": 1200,
+      "startSec": 1145.475,
+      "endSec": 1168.875,
       "eyebrow": "ACADEMIC VS. GENERAL TRAINING READING",
       "headline": "Academic Mirrors Listening — GT Hides a Brutal Trap",
       "leftTitle": "Academic Reading",
@@ -1793,17 +1794,17 @@
         "30 to 32",
         "general training|punishing"
       ],
-      "durationSec": 27,
+      "durationSec": 23.4,
       "revealOffsetsSec": [
-        4.55,
-        17.41
+        0.95,
+        13.81
       ]
     },
     {
       "id": "en-s45-gt-simpler-texts",
       "kind": "statement",
-      "startSec": 1200,
-      "endSec": 1228,
+      "startSec": 1168.875,
+      "endSec": 1198.945,
       "eyebrow": "WHY GT TEXTS FEEL EASIER",
       "headline": "Lower Cognitive Load Triggers a Stricter Curve",
       "lines": [
@@ -1821,8 +1822,8 @@
           "tone": "cream"
         },
         {
-          "label": "Stricter Curve",
-          "sub": "Compensates for ease",
+          "label": "GT",
+          "sub": "Fewer errors",
           "tone": "terracotta"
         }
       ],
@@ -1830,21 +1831,23 @@
         "different",
         "adjust|compensate"
       ],
-      "durationSec": 28,
+      "durationSec": 30.07,
       "lineOffsetsSec": [
-        0.3,
+        5.78,
         19.41
       ],
       "tileOffsetsSec": [
-        0.3,
+        5.78,
         26.35
-      ]
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "en-s46-acad-vs-gt-chart",
       "kind": "chart",
-      "startSec": 1228,
-      "endSec": 1258,
+      "startSec": 1198.945,
+      "endSec": 1226.875,
       "eyebrow": "APPROXIMATE BAND 7.0 RAW BENCHMARKS (OUT OF 40)",
       "headline": "Only 5–6 Mistakes Allowed on General Training Reading",
       "legendLeft": "Approx. Lower Bound",
@@ -1879,19 +1882,19 @@
         "5 or 6"
       ],
       "footnote": "Approximate averages (varies slightly across versions · ielts.org): GT Band 7.0 allows only ~5–6 errors in 60 minutes.",
-      "durationSec": 30,
+      "durationSec": 27.93,
       "revealOffsetsSec": [
-        1.03,
-        5.37,
-        19.13
+        0.15,
+        3.3,
+        17.06
       ],
-      "footnoteOffsetSec": 19.33
+      "footnoteOffsetSec": 17.26
     },
     {
       "id": "en-s47-gt-false-confidence",
       "kind": "comparison",
-      "startSec": 1258,
-      "endSec": 1295,
+      "startSec": 1226.875,
+      "endSec": 1263.875,
       "speechWarranted": true,
       "pacingReason": "Completes the GT false-confidence trap warning and pivots to productive scoring at 1295s",
       "eyebrow": "PRECISION OVER SPEED",
@@ -1914,7 +1917,7 @@
         "misspell|tight",
         "false confidence|precision"
       ],
-      "durationSec": 37,
+      "durationSec": 37.0,
       "revealOffsetsSec": [
         0.3,
         6.97
@@ -1923,10 +1926,10 @@
     {
       "id": "en-s48-four-criteria-25",
       "kind": "math_board",
-      "startSec": 1295,
-      "endSec": 1327,
+      "startSec": 1263.875,
+      "endSec": 1298.745,
       "speechWarranted": true,
-      "pacingReason": "Covers all 4 equal 25% Writing criteria across 1295-1327s",
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps.",
       "eyebrow": "WRITING RUBRICS · 4 × 25% PILLARS",
       "headline": "Four Official Writing Criteria — Each Worth Exactly 25%",
       "prompt": "Every Writing Task Uses 4 Equal Pillars (Speaking: FC, LR, GRA & Pronunciation)",
@@ -1963,25 +1966,31 @@
         "grammatical range"
       ],
       "result": {
-        "label": "Equal Balance",
+        "label": "Weight",
         "value": "4 × 25%",
-        "explanation": "All four pillars are weighted equally — no single pillar hides a weak one"
+        "explanation": "Equal shares"
       },
       "resultCuePattern": "25%",
-      "durationSec": 32,
+      "durationSec": 34.87,
       "itemOffsetsSec": [
         10.11,
         16.85,
         21.13,
         26.07
       ],
-      "resultOffsetSec": 30.8
+      "resultOffsetSec": 29.9,
+      "guide": {
+        "subject": "One essay, four criteria",
+        "question": "Which features will a reader assess?",
+        "cueSec": 3.8,
+        "untilSec": 10.11
+      }
     },
     {
       "id": "en-s49-strong-grammar-bomb",
       "kind": "statement",
-      "startSec": 1327,
-      "endSec": 1352,
+      "startSec": 1298.745,
+      "endSec": 1321.675,
       "eyebrow": "THE WRITING PARADOX",
       "headline": "Why Strong Grammar Students Still Score 6.0 in Writing",
       "lines": [
@@ -2008,21 +2017,29 @@
         "8\\.5",
         "6\\.0"
       ],
-      "durationSec": 25,
+      "durationSec": 22.93,
       "lineOffsetsSec": [
-        14.57,
-        23.8
+        11.7,
+        18.13
       ],
       "tileOffsetsSec": [
-        14.57,
-        16.19
-      ]
+        11.7,
+        13.32
+      ],
+      "guide": {
+        "subject": "Accurate sentences",
+        "question": "Did the writer answer the question?",
+        "cueSec": 3.63,
+        "untilSec": 11.7
+      },
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "en-s50-writing-weight-chart",
       "kind": "math_board",
-      "startSec": 1352,
-      "endSec": 1380,
+      "startSec": 1321.675,
+      "endSec": 1348.875,
       "eyebrow": "WRITING MACRO-WEIGHTING (60 MINUTES)",
       "headline": "Task 2 Carries Double the Weight of Task 1",
       "prompt": "Exact Time Budget and Official Score Share Across Writing",
@@ -2050,20 +2067,26 @@
         "explanation": "Task 2 counts double — guard your 40 minutes fiercely"
       },
       "resultCuePattern": "double|two-thirds",
-      "durationSec": 28,
+      "durationSec": 27.2,
       "itemOffsetsSec": [
-        10.07,
-        16.67
+        9.27,
+        15.87
       ],
-      "resultOffsetSec": 17.02
+      "resultOffsetSec": 16.22,
+      "guide": {
+        "subject": "Task 1 and Task 2",
+        "question": "Which one has more influence on Writing?",
+        "cueSec": 3.77,
+        "untilSec": 9.27
+      }
     },
     {
       "id": "en-s51-35min-self-destruct",
       "kind": "diagram",
-      "startSec": 1380,
-      "endSec": 1412,
+      "startSec": 1348.875,
+      "endSec": 1382.645,
       "speechWarranted": true,
-      "pacingReason": "Completes the 35m Task 1 -> 25m Task 2 -> Band 5.5 on 66.7% collapse chain across 1380-1412s",
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps.",
       "eyebrow": "STRUCTURAL LANDMINE",
       "headline": "Over-Polishing Task 1 Sabotages Your Task 2 Essay",
       "nodes": [
@@ -2088,9 +2111,9 @@
         "25 minutes",
         "5\\.5|fracture"
       ],
-      "callout": "Even a Pulitzer-worthy Task 1 cannot save a rushed 66.7%-weight Task 2",
+      "callout": "Keep time for Task 2.",
       "calloutCuePattern": "66\\.7|5\\.5",
-      "durationSec": 32,
+      "durationSec": 33.77,
       "revealOffsetsSec": [
         0.79,
         11.57,
@@ -2101,13 +2124,13 @@
     {
       "id": "en-s52-guard-40-minutes",
       "kind": "statement",
-      "startSec": 1412,
-      "endSec": 1441,
+      "startSec": 1382.645,
+      "endSec": 1412.675,
       "eyebrow": "NON-NEGOTIABLE TIME RULE",
       "headline": "Fiercely Protect 40 Full Minutes for Writing Task 2",
       "lines": [
         "Without 40 minutes for Task 2, Band 8.0 becomes mathematically blocked",
-        "Next: concrete Band 6.0 → Band 8.5 makeovers on the page"
+        "Compare two drafts."
       ],
       "lineCuePatterns": [
         "40 full minutes",
@@ -2129,21 +2152,23 @@
         "40 full minutes",
         "Guard those 40"
       ],
-      "durationSec": 29,
+      "durationSec": 30.03,
       "lineOffsetsSec": [
-        3.41,
-        26.45
+        1.64,
+        24.68
       ],
       "tileOffsetsSec": [
-        3.41,
-        8.83
-      ]
+        1.64,
+        7.06
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "en-s53-makeover1-draft",
       "kind": "worked_example",
-      "startSec": 1441,
-      "endSec": 1470,
+      "startSec": 1412.675,
+      "endSec": 1442.315,
       "eyebrow": "MAKEOVER 01 · LEXICAL RESOURCE",
       "headline": "How Band 6.0 Candidates Try Too Hard to Sound Intellectual",
       "prompt": "Essay Prompt: Modern urban traffic congestion and transport solutions.",
@@ -2154,23 +2179,25 @@
       ],
       "steps": [
         "Trap: Reaching for inflated textbook phrases instead of topic-specific precision.",
-        "Watch next: the exact Band 6.0 sentence that triggers examiner alarm bells."
+        "Listen to the opening sentence."
       ],
-      "answerReveal": "Examiners evaluate natural accuracy — never theatrical filler",
+      "answerReveal": "On topic?",
       "answerCuePattern": "sweeping|dramatic",
-      "durationSec": 29,
-      "highlightOffsetSec": 23.67,
+      "durationSec": 29.64,
+      "highlightOffsetSec": 20.87,
       "stepOffsetsSec": [
-        23.92,
-        27.8
+        21.12,
+        21.4
       ],
-      "answerOffsetSec": 27.8
+      "answerOffsetSec": 24.84,
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "en-s54-dawn-of-time",
       "kind": "worked_example",
-      "startSec": 1470,
-      "endSec": 1498,
+      "startSec": 1442.315,
+      "endSec": 1467.675,
       "eyebrow": "MAKEOVER 01 · BAND 6.0 DIAGNOSIS",
       "headline": "Why \"Since the Dawn of Time\" Triggers Alarm Bells",
       "prompt": "Band 6.0 Draft: \"Since the dawn of time, human beings have faced the problem of many cars on the road.\"",
@@ -2183,21 +2210,23 @@
         "Alarm 1: Glaringly obvious memorized cliché template.",
         "Alarm 2: Zero authentic academic register despite dramatic wording."
       ],
-      "answerReveal": "Memorized drama immediately lowers Lexical Resource & Coherence",
+      "answerReveal": "Avoid clichés.",
       "answerCuePattern": "cliche",
-      "durationSec": 28,
-      "highlightOffsetSec": 1.43,
+      "durationSec": 25.36,
+      "highlightOffsetSec": 0.4,
       "stepOffsetsSec": [
-        24.35,
-        24.7
+        13.56,
+        17.56
       ],
-      "answerOffsetSec": 26.8
+      "answerOffsetSec": 20.56,
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "en-s55-cavemen-logic",
       "kind": "statement",
-      "startSec": 1498,
-      "endSec": 1524,
+      "startSec": 1467.675,
+      "endSec": 1492.875,
       "eyebrow": "LOGICAL COHESION DAMAGE",
       "headline": "Clichés Break Factual Logic Too",
       "lines": [
@@ -2224,21 +2253,21 @@
         "cavemen",
         "contextual accuracy"
       ],
-      "durationSec": 26,
+      "durationSec": 25.2,
       "lineOffsetsSec": [
-        6.19,
-        16.07
+        5.39,
+        15.27
       ],
       "tileOffsetsSec": [
-        10.13,
-        16.07
+        9.33,
+        15.27
       ]
     },
     {
       "id": "en-s56-band85-collocations",
       "kind": "comparison",
-      "startSec": 1524,
-      "endSec": 1564,
+      "startSec": 1492.875,
+      "endSec": 1532.875,
       "speechWarranted": true,
       "pacingReason": "Walks through Band 8.5 exact collocation upgrades (\"In recent decades\", \"mitigate congestion\")",
       "eyebrow": "MAKEOVER 01 · BAND 8.5 UPGRADE",
@@ -2261,17 +2290,23 @@
         "recent decades",
         "mitigate congestion"
       ],
-      "durationSec": 40,
+      "durationSec": 40.0,
       "revealOffsetsSec": [
         14.33,
         23.89
-      ]
+      ],
+      "guide": {
+        "subject": "A dramatic phrase",
+        "question": "Would it sound natural in an academic report?",
+        "cueSec": 8.52,
+        "untilSec": 14.33
+      }
     },
     {
       "id": "en-s57-stark-contrast",
       "kind": "statement",
-      "startSec": 1564,
-      "endSec": 1592,
+      "startSec": 1532.875,
+      "endSec": 1560.875,
       "eyebrow": "APPROPRIATENESS OVER OBSCURITY",
       "headline": "High-Scoring Lexis Means Precision — Not Rare Words",
       "lines": [
@@ -2298,7 +2333,7 @@
         "stark contrast",
         "appropriateness"
       ],
-      "durationSec": 28,
+      "durationSec": 28.0,
       "lineOffsetsSec": [
         6.93,
         12.53
@@ -2311,8 +2346,8 @@
     {
       "id": "en-s58-mechanical-linkers",
       "kind": "worked_example",
-      "startSec": 1592,
-      "endSec": 1621,
+      "startSec": 1560.875,
+      "endSec": 1593.675,
       "eyebrow": "MAKEOVER 02 · COHERENCE & COHESION",
       "headline": "Escape the Mechanical \"Firstly / Secondly\" Checklist",
       "prompt": "Band 6.0 Draft: \"Firstly, the government should tax cars. Secondly, people should ride bikes. Last but not least, we need more buses.\"",
@@ -2324,25 +2359,27 @@
       ],
       "steps": [
         "Step 1: Mechanical front-loaded linkers act like intrusive road signs.",
-        "Step 2: Rigid stitching shows on the outside instead of organic flow."
+        "Links feel forced."
       ],
-      "answerReveal": "Hide the stitching — next, see how Band 8.5 builds organic flow",
+      "answerReveal": "Connect ideas naturally.",
       "answerCuePattern": "stitching|outside",
-      "durationSec": 29,
+      "durationSec": 32.8,
       "highlightOffsetSec": 2.97,
       "stepOffsetsSec": [
         10.53,
         25.17
       ],
-      "answerOffsetSec": 25.52
+      "answerOffsetSec": 25.52,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "en-s59-seamless-referencing",
       "kind": "diagram",
-      "startSec": 1621,
-      "endSec": 1662,
+      "startSec": 1593.675,
+      "endSec": 1630.875,
       "speechWarranted": true,
-      "pacingReason": "Explains Seamless Referencing using demonstrative pronouns and invisible glue",
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps.",
       "eyebrow": "MAKEOVER 02 · BAND 8.5 COHESION",
       "headline": "How Seamless Referencing Creates Invisible Glue",
       "nodes": [
@@ -2369,19 +2406,19 @@
       ],
       "callout": "Demonstrative referencing creates invisible glue between ideas",
       "calloutCuePattern": "invisible glue",
-      "durationSec": 41,
+      "durationSec": 37.2,
       "revealOffsetsSec": [
-        2.09,
-        11.93,
-        14.23
+        0.15,
+        8.13,
+        12.86
       ],
-      "calloutOffsetSec": 14.58
+      "calloutOffsetSec": 13.0
     },
     {
       "id": "en-s60-organic-flow",
       "kind": "comparison",
-      "startSec": 1662,
-      "endSec": 1692,
+      "startSec": 1630.875,
+      "endSec": 1660.875,
       "eyebrow": "COHESION TEXTURE UPGRADE",
       "headline": "Organic Flow vs. Hard Sentence Resets",
       "leftTitle": "Hard Reset (\"Secondly...\")",
@@ -2402,19 +2439,25 @@
         "hard reset",
         "organically|texture"
       ],
-      "durationSec": 30,
+      "durationSec": 30.0,
       "revealOffsetsSec": [
         12.27,
         12.62
-      ]
+      ],
+      "guide": {
+        "subject": "Two consecutive sentences",
+        "question": "Which words carry the idea forward?",
+        "cueSec": 6.77,
+        "untilSec": 12.27
+      }
     },
     {
       "id": "en-s61-task1-overview-analogy",
       "kind": "diagram",
-      "startSec": 1692,
-      "endSec": 1728,
+      "startSec": 1660.875,
+      "endSec": 1700.475,
       "speechWarranted": true,
-      "pacingReason": "Introduces Makeover 3 (Task 1 Overview) with the street-list vs city-map analogy through macro trends at 1728s",
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps.",
       "eyebrow": "MAKEOVER 03 · TASK 1 ACHIEVEMENT",
       "headline": "Why the Overview Paragraph Is Your Map of the City",
       "nodes": [
@@ -2430,8 +2473,8 @@
         },
         {
           "step": "03",
-          "title": "City Map",
-          "detail": "Overview synthesizes the macro trends in 2 clear sentences"
+          "title": "Overview",
+          "detail": "Main trends"
         }
       ],
       "revealCuePatterns": [
@@ -2439,9 +2482,9 @@
         "street name",
         "macro trends"
       ],
-      "callout": "Always place a clear Overview right after your Task 1 introduction",
+      "callout": "Make the overview clear.",
       "calloutCuePattern": "map of the city|macro trends",
-      "durationSec": 36,
+      "durationSec": 39.6,
       "revealOffsetsSec": [
         0.95,
         12.95,
@@ -2451,87 +2494,43 @@
     },
     {
       "id": "en-s62-overview-model",
-      "kind": "worked_example",
-      "startSec": 1728,
-      "endSec": 1752,
-      "eyebrow": "TASK 1 MODEL OVERVIEW",
-      "headline": "Synthesizing Macro Trends Without Raw Number Clutter",
-      "prompt": "Model Sentence: \"Overall, while mobile phone usage experienced a meteoric rise over the decade, traditional landline adoption steadily declined.\"",
-      "statement": "Focus: Capture the biggest contrast first — save detailed numbers for body paragraphs.",
-      "highlightWords": [
-        "Overall",
-        "meteoric rise",
-        "landl"
+      "startSec": 1700.475,
+      "endSec": 1711.6667,
+      "kind": "statement",
+      "headline": "What is the big picture?",
+      "eyebrow": "IELTS · Practice",
+      "lines": [
+        "Summarise the main trends."
       ],
-      "steps": [
-        "Step 1: Open with \"Overall,\" so the examiner spots the Overview immediately.",
-        "Step 2: Contrast the dominant upward and downward macro trends."
+      "lineOffsetsSec": [
+        1
       ],
-      "answerReveal": "Clear macro synthesis unlocks Band 7.0–8.5 Task Achievement",
-      "answerCuePattern": "penalty|overview",
-      "durationSec": 24,
-      "highlightOffsetSec": 1.65,
-      "stepOffsetsSec": [
-        1.9,
-        4.85
-      ],
-      "answerOffsetSec": 15.99
+      "durationSec": 11.1917,
+      "speechWarranted": true,
+      "pacingReason": "The edited conversation moves on here. Hold the final line through the end of the spoken idea."
     },
     {
       "id": "en-s63-overview-band5-cap",
-      "kind": "math_board",
-      "startSec": 1752,
-      "endSec": 1796,
+      "startSec": 1711.6667,
+      "endSec": 1718.2917,
+      "kind": "statement",
+      "headline": "Next · language transfer",
+      "eyebrow": "IELTS · Practice",
+      "lines": [
+        "How can your first language influence English?"
+      ],
+      "lineOffsetsSec": [
+        0.4
+      ],
+      "durationSec": 6.625,
       "speechWarranted": true,
-      "pacingReason": "Explains the official Band 5.0 hard ceiling on Task Achievement and how it anchors Task 1 to <= 6.0",
-      "eyebrow": "OFFICIAL TASK 1 RUBRIC CEILING",
-      "headline": "Omitting the Overview Hard-Caps Task Achievement at 5.0",
-      "prompt": "What Happens When Time Runs Out and You Skip the Overview?",
-      "items": [
-        {
-          "badge": "Missing Element",
-          "value": "No Overview",
-          "note": "Only raw data listed",
-          "tone": "cream"
-        },
-        {
-          "badge": "TA Ceiling",
-          "value": "Capped 5.0",
-          "note": "Official rubric hard cap",
-          "tone": "terracotta"
-        },
-        {
-          "badge": "Task 1 Total",
-          "value": "≤ Band 6.0",
-          "note": "Drags entire average down",
-          "tone": "gold"
-        }
-      ],
-      "itemCuePatterns": [
-        "lacks a clear overview",
-        "5\\.0",
-        "6\\.0 or lower"
-      ],
-      "resultTone": "terracotta",
-      "result": {
-        "label": "Invisible Ceiling",
-        "value": "Write Early",
-        "explanation": "Write the Overview before body paragraphs so you never run out of time"
-      },
-      "resultCuePattern": "invisible ceiling",
-      "durationSec": 44,
-      "itemOffsetsSec": [
-        2.05,
-        6.45,
-        25.27
-      ],
-      "resultOffsetSec": 27.37
+      "pacingReason": "The edited conversation moves on here. Hold the final line through the end of the spoken idea."
     },
     {
       "id": "en-s64-thai-l1-intro",
       "kind": "statement",
-      "startSec": 1796,
-      "endSec": 1824,
+      "startSec": 1718.2917,
+      "endSec": 1746.7227,
       "eyebrow": "CHAPTER 4 · THAI L1 INTERFERENCE",
       "headline": "Jumping 6.0 → 8.5 Is About Fixing L1 Interference",
       "lines": [
@@ -2558,7 +2557,7 @@
         "effort",
         "interference"
       ],
-      "durationSec": 28,
+      "durationSec": 28.431,
       "lineOffsetsSec": [
         12.19,
         24.27
@@ -2566,13 +2565,19 @@
       "tileOffsetsSec": [
         9.97,
         12.43
-      ]
+      ],
+      "guide": {
+        "subject": "Language transfer",
+        "question": "Which patterns carry over from Thai?",
+        "cueSec": 2,
+        "untilSec": 12.19
+      }
     },
     {
       "id": "en-s65-unreleased-consonants",
       "kind": "diagram",
-      "startSec": 1824,
-      "endSec": 1854,
+      "startSec": 1746.7227,
+      "endSec": 1781.6577,
       "eyebrow": "THAI L1 PITFALL 01 · PHONETICS",
       "headline": "Why Thai Speakers Drop Final -s, -ed, -t, and -ks",
       "nodes": [
@@ -2597,21 +2602,23 @@
         "unreleased",
         "clusters"
       ],
-      "callout": "Dropping endings is a physical muscle habit — fixable through deliberate drills",
+      "callout": "Practise final sounds.",
       "calloutCuePattern": "unreleased|clusters",
-      "durationSec": 30,
+      "durationSec": 34.935,
       "revealOffsetsSec": [
-        2.57,
-        20.65,
-        28.23
+        2.139,
+        20.219,
+        27.799
       ],
-      "calloutOffsetSec": 28.58
+      "calloutOffsetSec": 27.799,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "en-s66-students-worked",
       "kind": "comparison",
-      "startSec": 1854,
-      "endSec": 1886,
+      "startSec": 1781.6577,
+      "endSec": 1808.2917,
       "speechWarranted": true,
       "pacingReason": "Covers physical habit examples (\"students\" -> \"student\", \"worked\" -> \"work\") and introduces the triple-dip cascade",
       "eyebrow": "THE CASCADE EFFECT",
@@ -2634,17 +2641,23 @@
         "students",
         "worked|cascade"
       ],
-      "durationSec": 32,
+      "durationSec": 26.634,
       "revealOffsetsSec": [
-        12.87,
-        15.93
-      ]
+        7.504,
+        10.564
+      ],
+      "guide": {
+        "subject": "A missing final sound",
+        "question": "Can the listener hear the word ending?",
+        "cueSec": 2.004,
+        "untilSec": 7.504
+      }
     },
     {
       "id": "en-s67-speaking-grammar-hit",
       "kind": "statement",
-      "startSec": 1886,
-      "endSec": 1918,
+      "startSec": 1808.2917,
+      "endSec": 1840.2917,
       "speechWarranted": true,
       "pacingReason": "Explains how dropped -ed sounds cost Grammatical Range & Accuracy in Speaking even when you know the rule",
       "eyebrow": "SPEAKING DOUBLE PENALTY",
@@ -2673,7 +2686,7 @@
         "grammatical range",
         "past tense"
       ],
-      "durationSec": 32,
+      "durationSec": 32.0,
       "lineOffsetsSec": [
         0.3,
         14.27
@@ -2686,8 +2699,8 @@
     {
       "id": "en-s68-listening-zero-credit",
       "kind": "math_board",
-      "startSec": 1918,
-      "endSec": 1945,
+      "startSec": 1840.2917,
+      "endSec": 1867.2917,
       "eyebrow": "LISTENING AUTOMATED SCORING",
       "headline": "Zero Partial Credit for Missing a Plural \"-s\"",
       "prompt": "Audio Says: \"The students gathered in the main hall.\"",
@@ -2716,7 +2729,7 @@
         "explanation": "Automated grading marks it 100% wrong — zero partial credit"
       },
       "resultCuePattern": "partial credit",
-      "durationSec": 27,
+      "durationSec": 27.0,
       "itemOffsetsSec": [
         1.57,
         5.09
@@ -2726,8 +2739,8 @@
     {
       "id": "en-s69-missing-articles",
       "kind": "diagram",
-      "startSec": 1945,
-      "endSec": 1974,
+      "startSec": 1867.2917,
+      "endSec": 1899.5617,
       "eyebrow": "THAI L1 PITFALL 02 · ARTICLES",
       "headline": "Why Thai Writers Silently Drop \"a / an / the\"",
       "nodes": [
@@ -2754,23 +2767,25 @@
       ],
       "callout": "Check every singular countable noun for a / an / the before submitting",
       "calloutCuePattern": "native operating system|articles",
-      "durationSec": 29,
+      "durationSec": 32.27,
       "revealOffsetsSec": [
         0.3,
         9.57,
         24.87
       ],
-      "calloutOffsetSec": 27.05
+      "calloutOffsetSec": 27.05,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "en-s70-tense-hopping",
       "kind": "comparison",
-      "startSec": 1974,
-      "endSec": 2010,
+      "startSec": 1899.5617,
+      "endSec": 1934.0097,
       "speechWarranted": true,
-      "pacingReason": "Defines tense hopping and explains why it traps Thai writers at Band 6.0-6.5",
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps.",
       "eyebrow": "THAI L1 PITFALL 03 · TENSE HOPPING",
-      "headline": "Tense Hopping Caps Grammar at Band 6.0–6.5",
+      "headline": "Unnecessary tense changes weaken grammatical accuracy",
       "leftTitle": "Band 6.0–6.5 (Tense Hopping)",
       "rightTitle": "Band 7.0+ Requirement",
       "rows": [
@@ -2789,19 +2804,19 @@
         "tense hopping",
         "error-free"
       ],
-      "durationSec": 36,
+      "durationSec": 34.448,
       "revealOffsetsSec": [
-        1.63,
-        30.49
+        0.15,
+        27.22
       ]
     },
     {
       "id": "en-s71-5min-proofread",
       "kind": "math_board",
-      "startSec": 2010,
-      "endSec": 2045,
+      "startSec": 1934.0097,
+      "endSec": 1967.2917,
       "speechWarranted": true,
-      "pacingReason": "Introduces the mechanical 5-minute surgical proofreading sweep for Thai writers",
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps.",
       "eyebrow": "THE MECHANICAL FIX",
       "headline": "Skip Another Vocab Book — Run a 5-Minute Surgical Sweep",
       "prompt": "Dedicated Final Proofread Checking Only Three L1 Leaks",
@@ -2836,19 +2851,19 @@
         "explanation": "Mechanical proofreading directly lifts Thai Grammar above 6.5"
       },
       "resultCuePattern": "non-negotiable",
-      "durationSec": 35,
+      "durationSec": 33.282,
       "itemOffsetsSec": [
-        9.37,
-        9.95,
-        10.89
+        7.652,
+        8.232,
+        9.172
       ],
-      "resultOffsetSec": 12.37
+      "resultOffsetSec": 10.652
     },
     {
       "id": "en-s72-outside-knowledge-setup",
       "kind": "worked_example",
-      "startSec": 2045,
-      "endSec": 2075,
+      "startSec": 1967.2917,
+      "endSec": 1997.2917,
       "eyebrow": "READING TRAP · OUTSIDE KNOWLEDGE",
       "headline": "Why Educated Candidates Fall for World-Knowledge Traps",
       "prompt": "Passage: \"The tech company launched its revolutionary smartphone in 2007.\" (No location mentioned.)",
@@ -2863,7 +2878,7 @@
       ],
       "answerReveal": "Hold your verdict — check what the passage actually states next",
       "answerCuePattern": "California",
-      "durationSec": 30,
+      "durationSec": 30.0,
       "highlightOffsetSec": 2.47,
       "stepOffsetsSec": [
         12.25,
@@ -2874,8 +2889,8 @@
     {
       "id": "en-s73-cupertino-not-given",
       "kind": "worked_example",
-      "startSec": 2075,
-      "endSec": 2112,
+      "startSec": 1997.2917,
+      "endSec": 2034.2917,
       "speechWarranted": true,
       "pacingReason": "Explains why marking TRUE from Cupertino news knowledge is wrong and reveals NOT GIVEN only when spoken at 2101s",
       "eyebrow": "WORKED VERDICT · TRUE VS. NOT GIVEN",
@@ -2892,7 +2907,7 @@
       ],
       "answerReveal": "Correct Answer: NOT GIVEN (never import outside facts)",
       "answerCuePattern": "strictly not given|not given",
-      "durationSec": 37,
+      "durationSec": 37.0,
       "highlightOffsetSec": 0.3,
       "stepOffsetsSec": [
         0.55,
@@ -2903,8 +2918,8 @@
     {
       "id": "en-s74-tokyo-false-rule",
       "kind": "comparison",
-      "startSec": 2112,
-      "endSec": 2145,
+      "startSec": 2034.2917,
+      "endSec": 2067.2917,
       "speechWarranted": true,
       "pacingReason": "Contrasts NOT GIVEN vs FALSE (Tokyo contradiction) and the \"quarantine your intellect\" rule",
       "eyebrow": "FALSE VS. NOT GIVEN BOUNDARY",
@@ -2927,7 +2942,7 @@
         "Tokyo",
         "quarantine"
       ],
-      "durationSec": 33,
+      "durationSec": 33.0,
       "revealOffsetsSec": [
         8.39,
         14.87
@@ -2936,8 +2951,8 @@
     {
       "id": "en-s75-speaking-p3-intro",
       "kind": "statement",
-      "startSec": 2145,
-      "endSec": 2175,
+      "startSec": 2067.2917,
+      "endSec": 2097.2917,
       "eyebrow": "SPEAKING PART 3 · THE CRUCIBLE",
       "headline": "Part 3 Shifts from Personal Chat to Abstract Analysis",
       "lines": [
@@ -2961,10 +2976,10 @@
         }
       ],
       "tileCuePatterns": [
-        "part one",
+        "personal questions",
         "analytical"
       ],
-      "durationSec": 30,
+      "durationSec": 30.0,
       "lineOffsetsSec": [
         3.71,
         6.43
@@ -2977,10 +2992,10 @@
     {
       "id": "en-s76-speaking-p3-1sentence-cap",
       "kind": "math_board",
-      "startSec": 2175,
-      "endSec": 2202,
+      "startSec": 2097.2917,
+      "endSec": 2127.4127,
       "eyebrow": "UNDERDEVELOPMENT PENALTY",
-      "headline": "1-Sentence Answers Cap Speaking Fluency at Band 6.0",
+      "headline": "Can you develop this short Part 3 answer?",
       "prompt": "Truncated Reply: \"It makes homework faster because kids use iPads.\" (Silence)",
       "items": [
         {
@@ -3002,23 +3017,25 @@
       ],
       "resultTone": "terracotta",
       "result": {
-        "label": "Fluency & Coherence Cap",
-        "value": "Max 6.0",
+        "label": "Fluency and coherence",
+        "value": "Add a reason",
         "explanation": "Short replies signal inability to sustain abstract discussion"
       },
       "resultCuePattern": "6\\.0",
-      "durationSec": 27,
+      "durationSec": 30.121,
       "itemOffsetsSec": [
         0.3,
         4.77
       ],
-      "resultOffsetSec": 22.89
+      "resultOffsetSec": 22.89,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "en-s77-speaking-p3-band8-arc",
       "kind": "diagram",
-      "startSec": 2202,
-      "endSec": 2224,
+      "startSec": 2127.4127,
+      "endSec": 2146.2917,
       "eyebrow": "BAND 8.0+ PART 3 STRUCTURE",
       "headline": "Four Moves of a Band 8.0 Part 3 Answer",
       "nodes": [
@@ -3045,19 +3062,19 @@
       ],
       "callout": "Thesis → Concrete Example → Counter-Argument → Synthesis = Band 8.0+",
       "calloutCuePattern": "conclusion|synthesize",
-      "durationSec": 22,
+      "durationSec": 18.879,
       "revealOffsetsSec": [
-        1.33,
-        3.51,
-        5.07
+        0.15,
+        0.389,
+        3.359
       ],
-      "calloutOffsetSec": 6.17
+      "calloutOffsetSec": 5.879
     },
     {
       "id": "en-s78-drill1-setup",
       "kind": "math_board",
-      "startSec": 2224,
-      "endSec": 2264,
+      "startSec": 2146.2917,
+      "endSec": 2186.2917,
       "speechWarranted": true,
       "pacingReason": "Introduces Chapter 5 Interactive Drills and poses Drill 1 scores (8.5 / 7.5 / 6.0 / 7.5) without spoiling the answer",
       "eyebrow": "CHAPTER 5 · INTERACTIVE DRILL 01",
@@ -3102,20 +3119,26 @@
         "explanation": "Add all four bands and check the rounding threshold"
       },
       "resultCuePattern": "Calculate|total",
-      "durationSec": 40,
+      "durationSec": 40.0,
       "itemOffsetsSec": [
         21.73,
         23.91,
         25.83,
         29.61
       ],
-      "resultOffsetSec": 31.67
+      "resultOffsetSec": 31.67,
+      "guide": {
+        "subject": "Four scores → one overall band",
+        "question": "Add the scores first. When should you round?",
+        "cueSec": 8.4,
+        "untilSec": 21.73
+      }
     },
     {
       "id": "en-s79-drill1-reveal",
       "kind": "math_board",
-      "startSec": 2264,
-      "endSec": 2293,
+      "startSec": 2186.2917,
+      "endSec": 2215.2917,
       "eyebrow": "DRILL 01 · VERIFIED SOLUTION",
       "headline": "Drill 01 Solution: Checking the .25 Rounding Threshold",
       "prompt": "Divide the 4-Skill Total by 4, Then Apply the Official Rounding Rule",
@@ -3143,7 +3166,7 @@
         "explanation": "Your 8.5 Listening dragged the entire profile up to Band 7.5"
       },
       "resultCuePattern": "rounds up to a 7\\.5",
-      "durationSec": 29,
+      "durationSec": 29.0,
       "itemOffsetsSec": [
         1.65,
         6.07
@@ -3153,10 +3176,10 @@
     {
       "id": "en-s80-drill2-setup",
       "kind": "worked_example",
-      "startSec": 2293,
-      "endSec": 2333,
+      "startSec": 2215.2917,
+      "endSec": 2255.4407,
       "speechWarranted": true,
-      "pacingReason": "Sets up Drill 2 hotel conference room booking audio scenario and reveals 14B then 40D only when spoken",
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps.",
       "eyebrow": "CHAPTER 5 · INTERACTIVE DRILL 02",
       "headline": "Computer Listening Trap: Hotel Conference Room Booking",
       "prompt": "You are watching the glowing split screen as a caller books a hotel conference room.",
@@ -3170,7 +3193,7 @@
       ],
       "answerReveal": "Typing 14B and tuning out guarantees a wrong answer",
       "answerCuePattern": "tune out|next question",
-      "durationSec": 40,
+      "durationSec": 40.149,
       "highlightOffsetSec": 10.01,
       "stepOffsetsSec": [
         15.19,
@@ -3181,10 +3204,10 @@
     {
       "id": "en-s81-drill2-distractor-psychology",
       "kind": "diagram",
-      "startSec": 2333,
-      "endSec": 2368,
+      "startSec": 2255.4407,
+      "endSec": 2290.2917,
       "speechWarranted": true,
-      "pacingReason": "Explains intentional self-correction distractor psychology plus 14 vs 40 phonetic trap across 2333-2368s",
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps.",
       "eyebrow": "DRILL 02 · DISTRACTOR PSYCHOLOGY",
       "headline": "Test Designers Engineer Premature Relief on Purpose",
       "nodes": [
@@ -3211,19 +3234,25 @@
       ],
       "callout": "Layered -teen vs. -ty phonetics (14 vs. 40) punish anyone who stops listening early",
       "calloutCuePattern": "14 versus 40|phonetic trap",
-      "durationSec": 35,
+      "durationSec": 34.851,
       "revealOffsetsSec": [
-        10.87,
-        13.99,
-        17.77
+        10.721,
+        13.841,
+        17.621
       ],
-      "calloutOffsetSec": 22.31
+      "calloutOffsetSec": 22.161,
+      "guide": {
+        "subject": "A first answer",
+        "question": "What might change before the speaker finishes?",
+        "cueSec": 3.651,
+        "untilSec": 10.721
+      }
     },
     {
       "id": "en-s82a-paper-10min",
       "kind": "statement",
-      "startSec": 2368,
-      "endSec": 2394,
+      "startSec": 2290.2917,
+      "endSec": 2316.2917,
       "eyebrow": "WHY COMPUTER LISTENING IS MORE LETHAL",
       "headline": "Legacy Paper Tests Gave a 10-Minute Transfer Buffer",
       "lines": [
@@ -3250,7 +3279,7 @@
         "question booklet",
         "context clues|mistakes"
       ],
-      "durationSec": 26,
+      "durationSec": 26.0,
       "lineOffsetsSec": [
         8.07,
         12.99
@@ -3263,8 +3292,8 @@
     {
       "id": "en-s82b-computer-2min",
       "kind": "comparison",
-      "startSec": 2394,
-      "endSec": 2421,
+      "startSec": 2316.2917,
+      "endSec": 2343.2917,
       "eyebrow": "IELTS ON COMPUTER REAL-TIME DISCIPLINE",
       "headline": "10-Minute Window Abolished → Only 2 Short Minutes Left",
       "leftTitle": "What Changed on Computer",
@@ -3285,7 +3314,7 @@
         "real time",
         "two short minutes"
       ],
-      "durationSec": 27,
+      "durationSec": 27.0,
       "revealOffsetsSec": [
         4.81,
         8.05
@@ -3294,8 +3323,8 @@
     {
       "id": "en-s83a-drill3-candA",
       "kind": "math_board",
-      "startSec": 2421,
-      "endSec": 2443,
+      "startSec": 2343.2917,
+      "endSec": 2370.1917,
       "eyebrow": "CHAPTER 5 · DRILL 03 · CANDIDATE A",
       "headline": "The Writing Weight Trap: Meet Candidate A (Perfectionist)",
       "prompt": "Spends 35 Minutes Polishing Task 1 — Leaves Only 25 Minutes for Task 2",
@@ -3307,9 +3336,9 @@
           "tone": "cream"
         },
         {
-          "badge": "Task 2 (25 min)",
-          "value": "Band 6.0",
-          "note": "Rushed, disorganized essay",
+          "badge": "Task 2",
+          "value": "6.0",
+          "note": "25 minutes",
           "tone": "terracotta"
         }
       ],
@@ -3319,12 +3348,12 @@
       ],
       "resultTone": "terracotta",
       "result": {
-        "label": "Time Imbalance",
-        "value": "35m / 25m",
-        "explanation": "Heavy investment in the 1/3 task starved the 2/3 essay"
+        "label": "Timing",
+        "value": "35 / 25",
+        "explanation": "Task 2 rushed"
       },
       "resultCuePattern": "6\\.0|Tragic",
-      "durationSec": 22,
+      "durationSec": 26.9,
       "itemOffsetsSec": [
         8.29,
         20.01
@@ -3334,8 +3363,8 @@
     {
       "id": "en-s83b-drill3-candB",
       "kind": "math_board",
-      "startSec": 2443,
-      "endSec": 2466,
+      "startSec": 2370.1917,
+      "endSec": 2390.1957,
       "eyebrow": "CHAPTER 5 · DRILL 03 · CANDIDATE B",
       "headline": "Now Meet Candidate B (Strategist): Exact 20m / 40m Split",
       "prompt": "Adequate Task 1 in 20 Minutes — Protects All 40 Minutes for Task 2",
@@ -3364,18 +3393,18 @@
         "explanation": "Unpack the exact double-weighted arithmetic next"
       },
       "resultCuePattern": "Candidate B wins",
-      "durationSec": 23,
+      "durationSec": 20.004,
       "itemOffsetsSec": [
-        4.47,
-        12.51
+        0.15,
+        7.61
       ],
-      "resultOffsetSec": 18.79
+      "resultOffsetSec": 13.89
     },
     {
       "id": "en-s84-drill3-candA-math",
       "kind": "math_board",
-      "startSec": 2466,
-      "endSec": 2494,
+      "startSec": 2390.1957,
+      "endSec": 2418.3217,
       "eyebrow": "DRILL 03 · CANDIDATE A ARITHMETIC",
       "headline": "Drill 03 · Candidate A: Counting Double-Weighted Task 2 Twice",
       "prompt": "Formula: (Task 1 + Task 2 + Task 2) ÷ 3",
@@ -3400,23 +3429,29 @@
       ],
       "resultTone": "terracotta",
       "result": {
-        "label": "20.0 ÷ 3 = 6.67",
-        "value": "Band 6.5",
-        "explanation": "Rounds down to 6.5 — rushing Task 2 erased the 8.0 Task 1 advantage"
+        "label": "Example",
+        "value": "6.67",
+        "explanation": "20 ÷ 3"
       },
       "resultCuePattern": "rounds down|final writing score of 6\\.5",
-      "durationSec": 28,
+      "durationSec": 28.126,
       "itemOffsetsSec": [
-        15.25,
-        17.27
+        13.346,
+        15.366
       ],
-      "resultOffsetSec": 24.19
+      "resultOffsetSec": 22.286,
+      "guide": {
+        "subject": "Task 1 + Task 2 + Task 2",
+        "question": "What happens if the longer essay is rushed?",
+        "cueSec": 1.216,
+        "untilSec": 13.346
+      }
     },
     {
       "id": "en-s85-drill3-candB-win",
       "kind": "math_board",
-      "startSec": 2494,
-      "endSec": 2518,
+      "startSec": 2418.3217,
+      "endSec": 2440.4237,
       "eyebrow": "DRILL 03 · CANDIDATE B ARITHMETIC",
       "headline": "Drill 03 · Candidate B: Balanced 20m / 40m Math Payoff",
       "prompt": "Formula: (Task 1 + Task 2 + Task 2) ÷ 3",
@@ -3445,18 +3480,18 @@
         "explanation": "Triggers upward rounding — beats Candidate A by +1.0 full band"
       },
       "resultCuePattern": "pushes them up|final writing score of 7\\.5",
-      "durationSec": 24,
+      "durationSec": 22.102,
       "itemOffsetsSec": [
-        5.03,
-        6.83
+        3.0,
+        4.8
       ],
-      "resultOffsetSec": 15.01
+      "resultOffsetSec": 12.98
     },
     {
       "id": "en-s86-executive-function",
       "kind": "statement",
-      "startSec": 2518,
-      "endSec": 2548,
+      "startSec": 2440.4237,
+      "endSec": 2470.2917,
       "eyebrow": "DRILL 03 LESSON",
       "headline": "IELTS Tests Resource Management as Much as English",
       "lines": [
@@ -3483,64 +3518,40 @@
         "architecture",
         "resource management"
       ],
-      "durationSec": 30,
+      "durationSec": 29.868,
       "lineOffsetsSec": [
-        2.25,
-        8.75
+        2.118,
+        8.618
       ],
       "tileOffsetsSec": [
-        8.75,
-        12.69
+        8.618,
+        12.558
       ]
     },
     {
       "id": "en-s87-marathon-reality",
+      "startSec": 2470.2917,
+      "endSec": 2490.25,
       "kind": "statement",
-      "startSec": 2548,
-      "endSec": 2582,
-      "speechWarranted": true,
-      "pacingReason": "Introduces Chapter 6 reality check and marathon zero-break format across 2548-2582s",
-      "eyebrow": "CHAPTER 6 · EXAM-DAY REALITY CHECK",
-      "headline": "Zero Breaks Across Listening, Reading & Writing",
+      "headline": "No scheduled break",
+      "eyebrow": "IELTS · Practice",
       "lines": [
-        "No bathroom breaks, no stretching — tethered straight to the screen",
-        "Cognitive fatigue is a physical opponent inside the room"
+        "Listening → Reading → Writing",
+        "Follow the invigilator’s instructions.",
+        "Practise sustaining your focus."
       ],
-      "lineCuePatterns": [
-        "bathroom breaks|tethered",
-        "fatigue"
-      ],
-      "tiles": [
-        {
-          "label": "2h 45m Non-Stop",
-          "sub": "Back-to-back sections",
-          "tone": "terracotta"
-        },
-        {
-          "label": "Mental Stamina",
-          "sub": "Must be trained live",
-          "tone": "cream"
-        }
-      ],
-      "tileCuePatterns": [
-        "tethered",
-        "fatigue"
-      ],
-      "durationSec": 34,
       "lineOffsetsSec": [
-        21.69,
-        27.85
+        1,
+        8,
+        13
       ],
-      "tileOffsetsSec": [
-        25.97,
-        27.85
-      ]
+      "durationSec": 19.9583
     },
     {
       "id": "en-s88-endurance-roadmap-intro",
       "kind": "hero",
-      "startSec": 2582,
-      "endSec": 2612,
+      "startSec": 2490.25,
+      "endSec": 2520.25,
       "eyebrow": "ELOFOCUS 8-WEEK ROADMAP",
       "headline": "Build Cognitive Endurance Across Four Phased Blocks",
       "badge": "8 Weeks",
@@ -3567,7 +3578,7 @@
         "eight-week",
         "foundation"
       ],
-      "durationSec": 30,
+      "durationSec": 30.0,
       "revealOffsetsSec": [
         1.73,
         6.49,
@@ -3577,8 +3588,8 @@
     {
       "id": "en-s89-weeks12-typing-audit",
       "kind": "math_board",
-      "startSec": 2612,
-      "endSec": 2642,
+      "startSec": 2520.25,
+      "endSec": 2550.25,
       "eyebrow": "WEEKS 1–2 · FOUNDATION PHASE",
       "headline": "Audit Your Digital Interface & 40 WPM Typing Speed",
       "prompt": "Two Immediate Technical Checks Before Intensive Practice",
@@ -3606,7 +3617,7 @@
         "explanation": "Low typing speed starves Writing output — drill speed or consider Writing on Paper"
       },
       "resultCuePattern": "40 words per minute|output volume",
-      "durationSec": 30,
+      "durationSec": 30.0,
       "itemOffsetsSec": [
         6.99,
         14.99
@@ -3616,8 +3627,8 @@
     {
       "id": "en-s90-weeks12-patch-hull",
       "kind": "diagram",
-      "startSec": 2642,
-      "endSec": 2670,
+      "startSec": 2550.25,
+      "endSec": 2578.25,
       "eyebrow": "WEEKS 1–2 · THAI L1 REPAIRS",
       "headline": "Patch Structural Holes Before Adding Speed",
       "nodes": [
@@ -3644,7 +3655,7 @@
       ],
       "callout": "Fix recurring L1 leaks in Weeks 1–2 so they do not compound later",
       "calloutCuePattern": "boat|analogy",
-      "durationSec": 28,
+      "durationSec": 28.0,
       "revealOffsetsSec": [
         4.99,
         6.67,
@@ -3655,8 +3666,8 @@
     {
       "id": "en-s91-weeks34-pattern-drills",
       "kind": "statement",
-      "startSec": 2670,
-      "endSec": 2696,
+      "startSec": 2578.25,
+      "endSec": 2604.25,
       "eyebrow": "WEEKS 3–4 · RECEPTIVE PRECISION",
       "headline": "Drill Pattern Recognition Until You Hit 34–37 / 40",
       "lines": [
@@ -3683,7 +3694,7 @@
         "34 to 37",
         "pattern recognition"
       ],
-      "durationSec": 26,
+      "durationSec": 26.0,
       "lineOffsetsSec": [
         0.3,
         7.07
@@ -3696,8 +3707,8 @@
     {
       "id": "en-s92-weeks34-152025",
       "kind": "math_board",
-      "startSec": 2696,
-      "endSec": 2722,
+      "startSec": 2604.25,
+      "endSec": 2630.25,
       "eyebrow": "WEEKS 3–4 · READING PACING SPLIT",
       "headline": "Enforce the 15 / 20 / 25 Reading Time Budget",
       "prompt": "Never Split 60 Minutes Equally — Passage 3 Is Universally Hardest",
@@ -3733,7 +3744,7 @@
         "explanation": "Banking 5 minutes early protects Passage 3 accuracy"
       },
       "resultCuePattern": "25 minutes|passage three",
-      "durationSec": 26,
+      "durationSec": 26.0,
       "itemOffsetsSec": [
         2.43,
         4.43,
@@ -3744,10 +3755,10 @@
     {
       "id": "en-s93-weeks56-5305",
       "kind": "math_board",
-      "startSec": 2722,
-      "endSec": 2762,
+      "startSec": 2630.25,
+      "endSec": 2671.5,
       "speechWarranted": true,
-      "pacingReason": "Walks through the complete 5-30-5 Task 2 Writing method (plan / flowing write / proofread) twice weekly across 2722-2762s",
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps.",
       "eyebrow": "WEEKS 5–6 · PRODUCTIVE MASTERY",
       "headline": "The 5–30–5 Writing Method (40 Minutes for Task 2)",
       "prompt": "Execute Strict Timed Boundaries Twice Every Week",
@@ -3783,21 +3794,21 @@
         "explanation": "Execute 5–30–5 twice weekly to turn planning & proofreading into reflexes"
       },
       "resultCuePattern": "twice a week",
-      "durationSec": 40,
+      "durationSec": 41.25,
       "itemOffsetsSec": [
         3.29,
         15.75,
-        23.89
+        27.68
       ],
       "resultOffsetSec": 33.23
     },
     {
       "id": "en-s94-weeks56-speaking-cringe",
       "kind": "diagram",
-      "startSec": 2762,
-      "endSec": 2796,
+      "startSec": 2671.5,
+      "endSec": 2704.25,
       "speechWarranted": true,
-      "pacingReason": "Covers daily 2-minute phone recording and objective voice audit across 2762-2796s",
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps.",
       "eyebrow": "WEEKS 5–6 · SPEAKING SELF-AUDIT",
       "headline": "Endure the Cringe — Record & Audit Your Own Voice",
       "nodes": [
@@ -3824,24 +3835,30 @@
       ],
       "callout": "Objective voice playback reveals habits you never notice while speaking",
       "calloutCuePattern": "hesitating|simulation",
-      "durationSec": 34,
+      "durationSec": 32.75,
       "revealOffsetsSec": [
-        12.37,
-        13.79,
-        16.83
+        11.12,
+        12.54,
+        15.58
       ],
-      "calloutOffsetSec": 17.18
+      "calloutOffsetSec": 15.93,
+      "guide": {
+        "subject": "A recording of your own voice",
+        "question": "Which part is hardest to follow on playback?",
+        "cueSec": 3.67,
+        "untilSec": 11.12
+      }
     },
     {
       "id": "en-s95-weeks78-full-mocks",
       "kind": "statement",
-      "startSec": 2796,
-      "endSec": 2824,
+      "startSec": 2704.25,
+      "endSec": 2736.05,
       "eyebrow": "WEEKS 7–8 · FULL SIMULATION",
       "headline": "Run Full 2h 45m Timed Computer Mocks",
       "lines": [
         "Simulate real Saturday-morning exhaustion under strict exam rules",
-        "Mock tests alone are wasted without rigorous post-test analysis"
+        "Review mock tests."
       ],
       "lineCuePatterns": [
         "Saturday|exam",
@@ -3854,8 +3871,8 @@
           "tone": "cream"
         },
         {
-          "label": "Post-Test Audit",
-          "sub": "Where real gains happen",
+          "label": "Audit",
+          "sub": "Find errors",
           "tone": "sage"
         }
       ],
@@ -3863,7 +3880,7 @@
         "Saturday|exam",
         "post-test"
       ],
-      "durationSec": 28,
+      "durationSec": 31.8,
       "lineOffsetsSec": [
         4.43,
         25.67
@@ -3871,13 +3888,15 @@
       "tileOffsetsSec": [
         4.43,
         26.25
-      ]
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "en-s96a-forensic-q12",
       "kind": "diagram",
-      "startSec": 2824,
-      "endSec": 2854,
+      "startSec": 2736.05,
+      "endSec": 2762.25,
       "eyebrow": "WEEKS 7–8 · FORENSIC ROOT-CAUSE AUDIT",
       "headline": "Drop Ego Scores — Interrogate Every Single Miss",
       "nodes": [
@@ -3904,19 +3923,19 @@
       ],
       "callout": "Interrogate the exact mechanism behind every missed mark",
       "calloutCuePattern": "paraphrase|connect",
-      "durationSec": 30,
+      "durationSec": 26.2,
       "revealOffsetsSec": [
-        1.43,
-        14.45,
-        23.29
+        0.15,
+        10.65,
+        19.49
       ],
-      "calloutOffsetSec": 25.05
+      "calloutOffsetSec": 21.25
     },
     {
       "id": "en-s96b-forensic-mechanic",
       "kind": "diagram",
-      "startSec": 2854,
-      "endSec": 2879,
+      "startSec": 2762.25,
+      "endSec": 2788.744,
       "eyebrow": "WEEKS 7–8 · CLASSIFYING FAILURE MODES",
       "headline": "Become a Forensic Diagnostic Mechanic for Your Brain",
       "nodes": [
@@ -3943,7 +3962,7 @@
       ],
       "callout": "Log every failure mode objectively — the data reveals everything",
       "calloutCuePattern": "mechanic|data reveals",
-      "durationSec": 25,
+      "durationSec": 26.494,
       "revealOffsetsSec": [
         2.09,
         9.45,
@@ -3954,8 +3973,8 @@
     {
       "id": "en-s97a-3mock-spreadsheet",
       "kind": "comparison",
-      "startSec": 2879,
-      "endSec": 2902,
+      "startSec": 2788.744,
+      "endSec": 2811.666,
       "eyebrow": "THE 3-MOCK DIAGNOSTIC SPREADSHEET",
       "headline": "Fix 80% of Lost Points in the Final 48 Hours",
       "leftTitle": "Guessing What to Study",
@@ -3976,17 +3995,17 @@
         "spreadsheet|80%",
         "48 hours|stabilizes"
       ],
-      "durationSec": 23,
+      "durationSec": 22.922,
       "revealOffsetsSec": [
-        2.49,
-        16.45
+        0.996,
+        14.956
       ]
     },
     {
       "id": "en-s97b-osr-parachute",
       "kind": "statement",
-      "startSec": 2902,
-      "endSec": 2923,
+      "startSec": 2811.666,
+      "endSec": 2833.578,
       "eyebrow": "EXAM-DAY PSYCHOLOGICAL EDGE",
       "headline": "Keep One Skill Retake as an Unopened Parachute",
       "lines": [
@@ -4013,26 +4032,26 @@
         "parachute",
         "panic"
       ],
-      "durationSec": 21,
+      "durationSec": 21.912,
       "lineOffsetsSec": [
-        9.37,
-        16.67
+        7.954,
+        15.254
       ],
       "tileOffsetsSec": [
-        10.75,
-        19.17
+        9.334,
+        17.754
       ]
     },
     {
       "id": "en-s98a-paradigm-shift",
       "kind": "statement",
-      "startSec": 2923,
-      "endSec": 2948,
+      "startSec": 2833.578,
+      "endSec": 2859.85,
       "eyebrow": "COMPLETE MASTER SYNTHESIS · PART 1",
       "headline": "Band 8.0+ in 2026 Demands a Complete Paradigm Shift",
       "lines": [
         "Cheap tricks and memorized vocabulary dumps are officially obsolete",
-        "Master unforgiving digital timing mechanics before stepping inside"
+        "Type as you listen."
       ],
       "lineCuePatterns": [
         "paradigm shift",
@@ -4045,8 +4064,8 @@
           "tone": "terracotta"
         },
         {
-          "label": "Digital Clock",
-          "sub": "Zero transfer buffer",
+          "label": "Timing",
+          "sub": "No transfer period",
           "tone": "cream"
         }
       ],
@@ -4054,21 +4073,29 @@
         "cheap tricks",
         "timing mechanics"
       ],
-      "durationSec": 25,
+      "durationSec": 26.272,
       "lineOffsetsSec": [
-        15.25,
-        23.8
+        12.922,
+        21.472
       ],
       "tileOffsetsSec": [
-        18.13,
-        23.8
-      ]
+        15.802,
+        21.472
+      ],
+      "guide": {
+        "subject": "Think back to the opening",
+        "question": "What would you change about your preparation?",
+        "cueSec": 5.652,
+        "untilSec": 12.922
+      },
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "en-s98b-math-and-40m",
       "kind": "diagram",
-      "startSec": 2948,
-      "endSec": 2969,
+      "startSec": 2859.85,
+      "endSec": 2881.524,
       "eyebrow": "COMPLETE MASTER SYNTHESIS · PART 2",
       "headline": "Weaponize Rounding Math & Defend 40 Minutes for Task 2",
       "nodes": [
@@ -4084,8 +4111,8 @@
         },
         {
           "step": "03",
-          "title": "Defend 40m",
-          "detail": "Protect double-weighted Task 2 at all costs"
+          "title": "Task 2",
+          "detail": "40 min"
         }
       ],
       "revealCuePatterns": [
@@ -4093,21 +4120,23 @@
         "rounding math",
         "40 minutes"
       ],
-      "callout": "Mechanics + Math + 40m discipline put you structurally ahead of the field",
+      "callout": "Allow for double weighting.",
       "calloutCuePattern": "40 minutes",
-      "durationSec": 21,
+      "durationSec": 21.674,
       "revealOffsetsSec": [
-        3.29,
-        6.47,
-        19.49
+        0.4,
+        2.87,
+        15.84
       ],
-      "calloutOffsetSec": 19.8
+      "calloutOffsetSec": 15.84,
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "en-s99-closing-thai-l1",
       "kind": "statement",
-      "startSec": 2969,
-      "endSec": 2998,
+      "startSec": 2881.524,
+      "endSec": 2906.25,
       "eyebrow": "COMPLETE MASTER SYNTHESIS · PART 3",
       "headline": "Do the Unglamorous Work to Clear Thai L1 Leaks",
       "lines": [
@@ -4134,21 +4163,21 @@
         "dropped consonants",
         "missing articles"
       ],
-      "durationSec": 29,
+      "durationSec": 24.726,
       "lineOffsetsSec": [
-        6.65,
-        13.49
+        2.376,
+        9.216
       ],
       "tileOffsetsSec": [
-        8.93,
-        10.13
+        4.656,
+        5.856
       ]
     },
     {
       "id": "en-s100-illusion-broken",
       "kind": "comparison",
-      "startSec": 2998,
-      "endSec": 3028,
+      "startSec": 2906.25,
+      "endSec": 2940.05,
       "eyebrow": "THE 2026 DESIGN PHILOSOPHY",
       "headline": "IELTS 2026 Neutralized Templates to Reward Real Thought",
       "leftTitle": "Broken Illusion",
@@ -4160,26 +4189,28 @@
           "right": "Step away from rote memorization completely"
         },
         {
-          "label": "Skill Focus",
-          "left": "Fake fluency that collapses under follow-ups",
-          "right": "Formulate authentic thoughts in real time"
+          "label": "Fluency",
+          "left": "Rehearsed",
+          "right": "Spontaneous"
         }
       ],
       "revealCuePatterns": [
         "neutral",
         "real-time|authentic"
       ],
-      "durationSec": 30,
+      "durationSec": 33.8,
       "revealOffsetsSec": [
         6.11,
-        28.8
-      ]
+        29.0
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "en-s101-lecture-halls",
       "kind": "diagram",
-      "startSec": 3028,
-      "endSec": 3058,
+      "startSec": 2940.05,
+      "endSec": 2970.05,
       "eyebrow": "BEYOND THE TEST REPORT FORM",
       "headline": "Real Prep Equips You for Lecture Halls & Boardrooms",
       "nodes": [
@@ -4195,8 +4226,8 @@
         },
         {
           "step": "03",
-          "title": "Real Arena",
-          "detail": "Thrive in live conversations, lectures & boardrooms"
+          "title": "Apply",
+          "detail": "Real conversations"
         }
       ],
       "revealCuePatterns": [
@@ -4204,21 +4235,21 @@
         "piece of paper",
         "lecture halls"
       ],
-      "callout": "The real reward is owning fluent English after the exam is over",
+      "callout": "Use English beyond IELTS.",
       "calloutCuePattern": "lecture halls|boardrooms",
-      "durationSec": 30,
+      "durationSec": 30.0,
       "revealOffsetsSec": [
-        3.31,
-        18.67,
-        27.75
+        0.4,
+        14.87,
+        23.95
       ],
-      "calloutOffsetSec": 28.1
+      "calloutOffsetSec": 24.94
     },
     {
       "id": "en-s102-life-after-test",
       "kind": "statement",
-      "startSec": 3058,
-      "endSec": 3088.416,
+      "startSec": 2970.05,
+      "endSec": 2996.666,
       "speechWarranted": true,
       "pacingReason": "Final closing synthesis through exact audio tail at 3088.416s",
       "eyebrow": "EP 00 · FINAL TAKEAWAY",
@@ -4247,14 +4278,14 @@
         "life after the test",
         "band 8\\.0"
       ],
-      "durationSec": 30.416,
+      "durationSec": 26.616,
       "lineOffsetsSec": [
-        7.63,
-        17.73
+        3.83,
+        13.93
       ],
       "tileOffsetsSec": [
-        3.23,
-        12.27
+        0.15,
+        8.47
       ]
     }
   ]

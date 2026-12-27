@@ -8,7 +8,7 @@
   "headerLabel": "IELTS  /  EP 03 READING TFNG/YNNG  •  EN",
   "audioPolicy": "original_notebooklm_only_zero_music_zero_synthetic_tts",
   "clipStartSec": 0,
-  "clipEndSec": 3121.807,
+  "clipEndSec": 3071.8486666666663,
   "slides": [
     {
       "id": "ep03-en-s01-bicycle-trap",
@@ -22,13 +22,13 @@
         "inside and out"
       ],
       "steps": [
-        "Step 1: Dense passage discusses the history of urban transportation.",
-        "Step 2: You know bicycles inside and out — then a simple claim appears."
+        "Topic · urban transport",
+        "Use the text, not bicycle knowledge."
       ],
       "answerReveal": "Pause: What Happens When You Confidently Mark TRUE?",
       "answerCuePattern": "simple statement",
-      "endSec": 28,
-      "durationSec": 28,
+      "endSec": 29.75,
+      "durationSec": 29.75,
       "highlightOffsetSec": 21.13,
       "stepOffsetsSec": [
         21.38,
@@ -38,31 +38,39 @@
     },
     {
       "id": "ep03-en-s02-absent-from-record",
-      "startSec": 28,
+      "startSec": 29.75,
       "kind": "statement",
       "eyebrow": "THE ULTIMATE EXAM TRAP",
       "headline": "An Undeniable Fact Still Fails If the Passage Is Silent",
       "lines": [
         "You confidently mark TRUE on a real-world fact — and fail the item",
         "Passage covered frames, handlebars & chains, never wheel count",
-        "If a fact is never stated in the text, it does not exist on the test"
+        "Use only passage evidence."
       ],
       "lineCuePatterns": [
         "fail the question",
         "handlebars",
         "number of wheels"
       ],
-      "endSec": 58,
-      "durationSec": 30,
+      "endSec": 61.2,
+      "durationSec": 31.45,
       "lineOffsetsSec": [
-        11.89,
-        24.17,
-        28.51
-      ]
+        10.14,
+        22.42,
+        26.65
+      ],
+      "guide": {
+        "subject": "A fact you know",
+        "question": "What evidence is in the passage itself?",
+        "cueSec": 4.13,
+        "untilSec": 10.14
+      },
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep03-en-s03-worst-score-killers",
-      "startSec": 58,
+      "startSec": 61.2,
       "kind": "hero",
       "eyebrow": "EPISODE MISSION · ACADEMIC & GENERAL TRAINING",
       "headline": "Tearing Apart TFNG & YNNG — IELTS Reading’s Top Score Killers",
@@ -90,17 +98,17 @@
         "true false",
         "every single test"
       ],
-      "endSec": 86,
-      "durationSec": 28,
+      "endSec": 87.683,
+      "durationSec": 26.483,
       "revealOffsetsSec": [
-        10.73,
-        19.63,
-        25.11
+        7.53,
+        16.43,
+        21.91
       ]
     },
     {
       "id": "ep03-en-s04-six-to-twelve-qs",
-      "startSec": 86,
+      "startSec": 87.683,
       "kind": "math_board",
       "eyebrow": "HIGH-STAKES SCORE WEIGHT",
       "headline": "Why Fluent English Readers Still Bleed 3–5 Marks Here",
@@ -124,23 +132,25 @@
         "three to five"
       ],
       "result": {
-        "label": "Real Root Cause",
-        "value": "Not Vocabulary",
-        "explanation": "Lost marks rarely stem from missing vocab — it is a rules mismatch"
+        "label": "Cause",
+        "value": "Evidence",
+        "explanation": "Check the passage."
       },
       "resultTone": "cream",
       "resultCuePattern": "lack of vocabulary",
-      "endSec": 114,
-      "durationSec": 28,
+      "endSec": 117.77,
+      "durationSec": 30.087,
       "itemOffsetsSec": [
-        1.67,
-        17.83
+        0.15,
+        16.147
       ],
-      "resultOffsetSec": 25.79
+      "resultOffsetSec": 24.107,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep03-en-s05-rules-of-engagement",
-      "startSec": 114,
+      "startSec": 117.77,
       "kind": "comparison",
       "eyebrow": "MISALIGNED READING HABITS",
       "headline": "Everyday Intuitive Reading vs. Strict Exam Rules",
@@ -163,10 +173,10 @@
         "read between the lines"
       ],
       "endSec": 142,
-      "durationSec": 28,
+      "durationSec": 24.23,
       "revealOffsetsSec": [
-        3.39,
-        21.09
+        0.15,
+        17.32
       ]
     },
     {
@@ -221,17 +231,19 @@
         "court of justice",
         "court of law"
       ],
-      "endSec": 198,
-      "durationSec": 28,
+      "endSec": 201.149,
+      "durationSec": 31.149,
       "revealOffsetsSec": [
         6.19,
         18.67,
         25.81
-      ]
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep03-en-s08-thrown-off-bench",
-      "startSec": 198,
+      "startSec": 201.149,
       "kind": "statement",
       "eyebrow": "JUDICIAL DISCIPLINE",
       "headline": "Ignore Evening News & Personal Experience Completely",
@@ -246,11 +258,11 @@
         "evidence"
       ],
       "endSec": 226,
-      "durationSec": 28,
+      "durationSec": 24.851,
       "lineOffsetsSec": [
-        1.01,
-        6.75,
-        10.95
+        0.15,
+        3.601,
+        7.801
       ]
     },
     {
@@ -269,17 +281,25 @@
         "different labels",
         "foundational error"
       ],
-      "endSec": 256,
-      "durationSec": 30,
+      "endSec": 258.021,
+      "durationSec": 32.021,
       "lineOffsetsSec": [
         17.93,
         21.37,
         26.71
-      ]
+      ],
+      "guide": {
+        "subject": "Two types of questions",
+        "question": "Are you judging facts or the writer’s views?",
+        "cueSec": 4.76,
+        "untilSec": 17.93
+      },
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep03-en-s10-tfng-objective-facts",
-      "startSec": 256,
+      "startSec": 258.021,
       "kind": "diagram",
       "eyebrow": "TRUE / FALSE / NOT GIVEN (TFNG)",
       "headline": "TFNG Tests Purely Objective Factual Information",
@@ -305,17 +325,23 @@
         "scientific study",
         "historical events"
       ],
-      "endSec": 284,
-      "durationSec": 28,
+      "endSec": 286.212,
+      "durationSec": 28.191,
       "revealOffsetsSec": [
-        12.67,
-        23.51,
-        25.25
-      ]
+        10.649,
+        21.489,
+        23.229
+      ],
+      "guide": {
+        "subject": "Read the statement",
+        "question": "Which detail could you verify in the text?",
+        "cueSec": 3.059,
+        "untilSec": 10.649
+      }
     },
     {
       "id": "ep03-en-s11-ynng-subjective-views",
-      "startSec": 284,
+      "startSec": 286.212,
       "kind": "comparison",
       "eyebrow": "YES / NO / NOT GIVEN (YNNG)",
       "headline": "Objective Facts (TFNG) vs. Subjective Writer Views (YNNG)",
@@ -338,10 +364,10 @@
         "subjective layer"
       ],
       "endSec": 314,
-      "durationSec": 30,
+      "durationSec": 27.788,
       "revealOffsetsSec": [
-        8.09,
-        14.37
+        5.878,
+        12.158
       ]
     },
     {
@@ -384,15 +410,15 @@
       "lines": [
         "Record vs. perspective errors become fatal on digital screens",
         "2026 computer-delivered platforms enforce unforgiving exact matching",
-        "Never run on autopilot between TRUE/FALSE and YES/NO prompts"
+        "Check the answer format."
       ],
       "lineCuePatterns": [
         "matter of record",
         "2026 delivery",
         "unforgiving"
       ],
-      "endSec": 368,
-      "durationSec": 26,
+      "endSec": 369.55,
+      "durationSec": 27.55,
       "lineOffsetsSec": [
         0.75,
         14.67,
@@ -401,7 +427,7 @@
     },
     {
       "id": "ep03-en-s14-label-mismatch-zero",
-      "startSec": 368,
+      "startSec": 369.55,
       "kind": "worked_example",
       "eyebrow": "AUTOMATIC DATA-ENTRY PENALTY",
       "headline": "Right Comprehension + Wrong Label = Automatic Fail",
@@ -416,18 +442,20 @@
       ],
       "answerReveal": "Always Verify Exact Label Set (T/F/NG vs. Y/N/NG)",
       "answerCuePattern": "string match",
-      "endSec": 396,
-      "durationSec": 28,
-      "highlightOffsetSec": 19.13,
+      "endSec": 399.583,
+      "durationSec": 30.033,
+      "highlightOffsetSec": 17.58,
       "stepOffsetsSec": [
-        19.38,
-        19.73
+        17.83,
+        18.18
       ],
-      "answerOffsetSec": 20.08
+      "answerOffsetSec": 18.53,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep03-en-s15-logistics-shift",
-      "startSec": 396,
+      "startSec": 399.583,
       "kind": "statement",
       "eyebrow": "2026 EXAM ROOM LOGISTICS",
       "headline": "Data Entry Precision + Evolving Southeast Asia Test Formats",
@@ -442,11 +470,11 @@
         "southeast asia"
       ],
       "endSec": 424,
-      "durationSec": 28,
+      "durationSec": 24.417,
       "lineOffsetsSec": [
-        1.59,
-        12.91,
-        16.03
+        0.15,
+        9.327,
+        12.447
       ]
     },
     {
@@ -511,8 +539,8 @@
         "visual saccades",
         "cognitive tax"
       ],
-      "endSec": 478,
-      "durationSec": 26,
+      "endSec": 480.238,
+      "durationSec": 28.238,
       "revealOffsetsSec": [
         2.08,
         22.11
@@ -520,7 +548,7 @@
     },
     {
       "id": "ep03-en-s18-digital-highlight-anchor",
-      "startSec": 478,
+      "startSec": 480.238,
       "kind": "statement",
       "eyebrow": "FIGHTING VISUAL FRAGMENTATION",
       "headline": "Use the On-Screen Digital Highlight Tool to Anchor Your Line",
@@ -534,17 +562,17 @@
         "evaporate",
         "digital highlight"
       ],
-      "endSec": 504,
-      "durationSec": 26,
+      "endSec": 506.106,
+      "durationSec": 25.868,
       "lineOffsetsSec": [
-        2.23,
-        8.87,
-        22.41
+        0.15,
+        6.632,
+        20.172
       ]
     },
     {
       "id": "ep03-en-s19-bridge-golden-rules",
-      "startSec": 504,
+      "startSec": 506.106,
       "kind": "statement",
       "eyebrow": "FROM MEDIUM BACK TO COURTROOM LOGIC",
       "headline": "Anchor Your Eyes — Now Install the Three Golden Rules",
@@ -558,17 +586,17 @@
         "three golden rules",
         "immutable"
       ],
-      "endSec": 530,
-      "durationSec": 26,
+      "endSec": 531.683,
+      "durationSec": 25.577,
       "lineOffsetsSec": [
-        3.71,
-        20.01,
-        23.09
+        1.604,
+        17.904,
+        20.984
       ]
     },
     {
       "id": "ep03-en-s20-rule1-and-2",
-      "startSec": 530,
+      "startSec": 531.683,
       "kind": "comparison",
       "eyebrow": "COURTROOM MATRIX · GOLDEN RULES 1 & 2",
       "headline": "100% Semantic Agreement vs. Direct Logical Contradiction",
@@ -581,25 +609,27 @@
           "right": "Direct mathematical/logical contradiction"
         },
         {
-          "label": "Nuance",
-          "left": "Vocabulary is heavily disguised",
-          "right": "Not merely \"slightly off\" or different focus"
+          "label": "Test",
+          "left": "Paraphrase",
+          "right": "Direct conflict"
         }
       ],
       "revealCuePatterns": [
         "100%",
         "direct contradiction"
       ],
-      "endSec": 560,
-      "durationSec": 30,
+      "endSec": 562.8,
+      "durationSec": 31.117,
       "revealOffsetsSec": [
-        5.73,
-        27.11
-      ]
+        4.047,
+        25.427
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep03-en-s21-rule2-coexist",
-      "startSec": 560,
+      "startSec": 562.8,
       "kind": "statement",
       "eyebrow": "WHY CONTRADICTION IS A HIGH BAR",
       "headline": "FALSE Means Both Claims Literally Cannot Coexist",
@@ -613,17 +643,23 @@
         "cannot coexist",
         "not given"
       ],
-      "endSec": 588,
-      "durationSec": 28,
+      "endSec": 589.229,
+      "durationSec": 26.429,
       "lineOffsetsSec": [
-        10.61,
-        13.13,
-        23.93
-      ]
+        7.81,
+        10.33,
+        21.13
+      ],
+      "guide": {
+        "subject": "One text and one claim",
+        "question": "Can both statements be true at the same time?",
+        "cueSec": 1.28,
+        "untilSec": 7.81
+      }
     },
     {
       "id": "ep03-en-s22-rule3-not-given",
-      "startSec": 588,
+      "startSec": 589.229,
       "kind": "diagram",
       "eyebrow": "COURTROOM MATRIX · GOLDEN RULE 3",
       "headline": "NOT GIVEN Means the Evidentiary Record Is Silent",
@@ -650,11 +686,11 @@
         "text is silent"
       ],
       "endSec": 616,
-      "durationSec": 28,
+      "durationSec": 26.771,
       "revealOffsetsSec": [
-        3.49,
-        6.69,
-        9.49
+        2.261,
+        5.461,
+        8.261
       ]
     },
     {
@@ -672,34 +708,42 @@
           "tone": "terracotta"
         },
         {
-          "badge": "Reality",
-          "value": "Equated",
-          "note": "Approximate averages adjusted per version",
+          "badge": "Guide",
+          "value": "Chart",
+          "note": "Varies",
           "tone": "gold"
         }
       ],
       "itemCuePatterns": [
-        "not static",
-        "statistical equating"
+        "35|fixed number",
+        "misunderstanding"
       ],
       "result": {
-        "label": "Core Reason",
-        "value": "Version Fairness",
-        "explanation": "Not all reading passages carry identical human comprehension load"
+        "label": "Estimate",
+        "value": "35",
+        "explanation": "No guarantee"
       },
       "resultTone": "sage",
-      "resultCuePattern": "statistical equating",
-      "endSec": 646,
-      "durationSec": 30,
+      "resultCuePattern": "misunderstanding",
+      "endSec": 647.61,
+      "durationSec": 31.61,
       "itemOffsetsSec": [
-        23.67,
-        24.02
+        21,
+        26.15
       ],
-      "resultOffsetSec": 24.37
+      "resultOffsetSec": 27,
+      "guide": {
+        "subject": "A raw score out of 40",
+        "question": "Does one count always produce the same band?",
+        "cueSec": 5.86,
+        "untilSec": 21
+      },
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep03-en-s24-not-all-equal",
-      "startSec": 646,
+      "startSec": 647.61,
       "kind": "statement",
       "eyebrow": "WHY PASSAGE DIFFICULTY VARIES",
       "headline": "Pilot Testing Strives for Parity — Equating Finishes the Job",
@@ -713,17 +757,25 @@
         "uniformity",
         "pilot testing"
       ],
-      "endSec": 676,
-      "durationSec": 30,
+      "endSec": 676.519,
+      "durationSec": 28.909,
       "lineOffsetsSec": [
-        16.53,
-        19.91,
-        25.59
-      ]
+        14.92,
+        18.3,
+        23.98
+      ],
+      "guide": {
+        "subject": "Two versions of a test",
+        "question": "How could differences in difficulty affect scoring?",
+        "cueSec": 4.79,
+        "untilSec": 14.92
+      },
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep03-en-s25-quantum-vs-tomatoes",
-      "startSec": 676,
+      "startSec": 676.519,
       "kind": "comparison",
       "eyebrow": "STATISTICAL EQUATING IN PRACTICE",
       "headline": "Dense Quantum Mechanics vs. Accessible History of Tomatoes",
@@ -736,25 +788,25 @@
           "right": "Accessible history of tomatoes"
         },
         {
-          "label": "Equating",
-          "left": "Scoring threshold drops slightly",
-          "right": "Scoring threshold adjusts slightly upward"
+          "label": "Cutoff",
+          "left": "May fall",
+          "right": "May rise"
         }
       ],
       "revealCuePatterns": [
         "tomatoes",
         "threshold just drops"
       ],
-      "endSec": 702,
-      "durationSec": 26,
+      "endSec": 705.6,
+      "durationSec": 29.081,
       "revealOffsetsSec": [
-        8.13,
-        24.29
+        7.611,
+        23.771
       ]
     },
     {
       "id": "ep03-en-s26-control-accuracy",
-      "startSec": 702,
+      "startSec": 705.6,
       "kind": "math_board",
       "eyebrow": "FOCUS ON WHAT YOU CONTROL",
       "headline": "Approximate Band 8.0 Range: ~34 vs. ~36 Out of 40",
@@ -778,19 +830,19 @@
         "36"
       ],
       "result": {
-        "label": "Smart Focus",
-        "value": "Pure Logic",
-        "explanation": "Stop chasing static cutoffs — master strict courtroom accuracy"
+        "label": "Focus",
+        "value": "Logic",
+        "explanation": "Use evidence"
       },
       "resultTone": "sage",
       "resultCuePattern": "strict adherence",
       "endSec": 730,
-      "durationSec": 28,
+      "durationSec": 24.4,
       "itemOffsetsSec": [
-        2.83,
-        8.59
+        0.15,
+        4.99
       ],
-      "resultOffsetSec": 21.79
+      "resultOffsetSec": 18.19
     },
     {
       "id": "ep03-en-s27-camouflage-identical",
@@ -808,17 +860,19 @@
         "identical",
         "astrophysics"
       ],
-      "endSec": 758,
-      "durationSec": 28,
+      "endSec": 758.15,
+      "durationSec": 28.15,
       "lineOffsetsSec": [
         0.3,
         7.45,
         23.35
-      ]
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep03-en-s28-gt-vs-acad-density",
-      "startSec": 758,
+      "startSec": 758.15,
       "kind": "comparison",
       "eyebrow": "TEXT COMPLEXITY SCALING",
       "headline": "Everyday GT Notices vs. Dense Academic Subordinate Clauses",
@@ -841,10 +895,10 @@
         "everyday language"
       ],
       "endSec": 786,
-      "durationSec": 28,
+      "durationSec": 27.85,
       "revealOffsetsSec": [
-        4.07,
-        9.45
+        4.63,
+        9.3
       ]
     },
     {
@@ -856,7 +910,7 @@
       "lines": [
         "Mechanical 4-step decision engine strips away academic camouflage",
         "Step 1: separate the concrete topic noun from the controlling claim",
-        "Human brains naturally fixate on concrete, visualizable nouns"
+        "Concrete nouns attract attention."
       ],
       "lineCuePatterns": [
         "decision engine",
@@ -888,8 +942,8 @@
       ],
       "answerReveal": "Topic Noun = Map Pin Only, Never the Verdict",
       "answerCuePattern": "scan the text",
-      "endSec": 842,
-      "durationSec": 28,
+      "endSec": 843.34,
+      "durationSec": 29.34,
       "highlightOffsetSec": 8.03,
       "stepOffsetsSec": [
         8.28,
@@ -899,7 +953,7 @@
     },
     {
       "id": "ep03-en-s31-isolate-controlling-claims",
-      "startSec": 842,
+      "startSec": 843.34,
       "kind": "worked_example",
       "eyebrow": "STEP 1 · BAND 8.5 ISOLATION",
       "headline": "Logical Weight Rests on \"Primarily\" + \"Commercial\"",
@@ -915,18 +969,18 @@
       ],
       "answerReveal": "Controlling Claims Isolated → Ready for Verification",
       "answerCuePattern": "commercial",
-      "endSec": 870,
-      "durationSec": 28,
-      "highlightOffsetSec": 18.79,
+      "endSec": 871.24,
+      "durationSec": 27.9,
+      "highlightOffsetSec": 17.45,
       "stepOffsetsSec": [
-        19.04,
-        21.89
+        17.7,
+        20.55
       ],
-      "answerOffsetSec": 22.24
+      "answerOffsetSec": 20.9
     },
     {
       "id": "ep03-en-s32-qualifier-destroys-match",
-      "startSec": 870,
+      "startSec": 871.24,
       "kind": "comparison",
       "eyebrow": "WHY QUALIFIERS DECIDE THE RULING",
       "headline": "Nouns Match Perfectly — Yet the Qualifier Flips the Verdict",
@@ -949,10 +1003,10 @@
         "destroys the agreement"
       ],
       "endSec": 896,
-      "durationSec": 26,
+      "durationSec": 24.76,
       "revealOffsetsSec": [
-        9.33,
-        16.17
+        8.09,
+        14.93
       ]
     },
     {
@@ -1005,22 +1059,24 @@
       ],
       "steps": [
         "Step 1: \"Residential\" occupies the same logical space as \"commercial\".",
-        "Step 2: \"Mostly\" aligns with \"primarily\" → active pushback."
+        "Mostly ≈ primarily"
       ],
-      "answerReveal": "Direct Mathematical Contradiction → Verdict: FALSE",
+      "answerReveal": "Numbers conflict → FALSE",
       "answerCuePattern": "pushes back",
-      "endSec": 956,
-      "durationSec": 30,
+      "endSec": 958.8,
+      "durationSec": 32.8,
       "highlightOffsetSec": 13.53,
       "stepOffsetsSec": [
         21.65,
         27.51
       ],
-      "answerOffsetSec": 27.86
+      "answerOffsetSec": 27.86,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep03-en-s35-opposite-test-ng",
-      "startSec": 956,
+      "startSec": 958.8,
       "kind": "worked_example",
       "eyebrow": "STEP 3 · OPPOSITE TEST (SILENT RECORD)",
       "headline": "\"Expensive in the 1970s\" Offers Zero Building-Type Data",
@@ -1036,18 +1092,20 @@
       ],
       "answerReveal": "Fails Opposite Test → Verdict: NOT GIVEN",
       "answerCuePattern": "not given",
-      "endSec": 986,
-      "durationSec": 30,
-      "highlightOffsetSec": 8.45,
+      "endSec": 991.434,
+      "durationSec": 32.634,
+      "highlightOffsetSec": 5.65,
       "stepOffsetsSec": [
-        17.83,
-        27.85
+        15.03,
+        25.05
       ],
-      "answerOffsetSec": 28.2
+      "answerOffsetSec": 25.4,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep03-en-s36-five-traps-intro",
-      "startSec": 986,
+      "startSec": 991.434,
       "kind": "statement",
       "eyebrow": "DECISION ENGINE · STEP 4",
       "headline": "Surviving the Five Classic Engineered Logic Traps",
@@ -1061,17 +1119,17 @@
         "architecture of a trap",
         "extreme quantifiers"
       ],
-      "endSec": 1016,
-      "durationSec": 30,
+      "endSec": 1017.599,
+      "durationSec": 26.165,
       "lineOffsetsSec": [
-        2.45,
-        20.67,
-        27.05
+        0.15,
+        15.236,
+        21.616
       ]
     },
     {
       "id": "ep03-en-s37-trap1-quantifiers-rule",
-      "startSec": 1016,
+      "startSec": 1017.599,
       "kind": "diagram",
       "eyebrow": "LOGIC TRAP 1 OF 5 · EXTREME QUANTIFIERS",
       "headline": "Absolute Boundary Words Quietly Swap Nuanced Claims",
@@ -1098,43 +1156,41 @@
         "some prominent"
       ],
       "endSec": 1044,
-      "durationSec": 28,
+      "durationSec": 26.401,
       "revealOffsetsSec": [
-        2.33,
-        10.53,
-        21.65
+        0.731,
+        8.931,
+        20.051
       ]
     },
     {
       "id": "ep03-en-s38-trap1-some-vs-all",
       "startSec": 1044,
       "kind": "worked_example",
-      "eyebrow": "TRAP 1 IN ACTION · SOME VS. ALL",
-      "headline": "Near-Perfect Vocab Match — Destroyed by One Quantifier",
-      "prompt": "Passage: \"SOME historians argue...\"  |  Statement: \"ALL historians agree...\"",
-      "statement": "Fatigued eyes see historians, empire, and drought — missing the boundary shift.",
+      "eyebrow": "READING · EVIDENCE",
+      "headline": "Do all historians agree?",
+      "prompt": "Claim · All agree that drought caused the collapse.",
+      "statement": "Passage · Some historians blame drought.",
       "highlightWords": [
-        "SOME",
-        "ALL"
+        "Some"
       ],
       "steps": [
-        "Step 1: \"Some\" leaves room for alternative theories.",
-        "Step 2: \"All\" eliminates alternative theories → direct contradiction!"
+        "Do we know what the others think?",
+        "Some alone leaves the others unspecified."
       ],
-      "answerReveal": "Quantifier Swap Shifts Statement to FALSE",
-      "answerCuePattern": "direct contradiction",
-      "endSec": 1072,
-      "durationSec": 28,
+      "answerReveal": "NOT GIVEN · Others unknown.",
+      "endSec": 1067.9583666666667,
+      "durationSec": 23.958366666666667,
       "highlightOffsetSec": 2.43,
       "stepOffsetsSec": [
-        2.68,
-        18.79
+        5,
+        9
       ],
-      "answerOffsetSec": 22.51
+      "answerOffsetSec": 19.25
     },
     {
       "id": "ep03-en-s39-trap2-fake-comparison-setup",
-      "startSec": 1072,
+      "startSec": 1067.9583666666667,
       "kind": "statement",
       "eyebrow": "LOGIC TRAP 2 OF 5 · THE FAKE COMPARISON",
       "headline": "Storytelling Brains Invent Bridges Between Adjacent Facts",
@@ -1148,70 +1204,72 @@
         "model t",
         "mainstream popularity"
       ],
-      "endSec": 1102,
-      "durationSec": 30,
+      "endSec": 1096.3963666666668,
+      "durationSec": 28.438,
       "lineOffsetsSec": [
-        0.87,
-        20.47,
-        25.61
-      ]
+        0.2,
+        17.97,
+        23.11
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep03-en-s40-trap2-fake-comparison-verdict",
-      "startSec": 1102,
+      "startSec": 1096.3963666666668,
       "kind": "worked_example",
       "eyebrow": "TRAP 2 VERDICT · AUDIT THE RECORD",
-      "headline": "Price of Car 1 + Sales Volume of Car 2 ≠ Price Comparison",
+      "headline": "Can we compare the two prices?",
       "prompt": "Evidence on record: Model T ($50 price) · Model A (popular sales volume)",
       "statement": "Cognitive pull whispers \"$50 is cheap\" — strict judge checks what is actually on record.",
       "highlightWords": [
-        "hallucination"
+        "price"
       ],
       "steps": [
-        "Step 1: Text gives price of one car and sales popularity of the other.",
-        "Step 2: Never puts both price tags on a scale → bridge is a hallucination."
+        "Model T · the price is given.",
+        "Model A · popularity is given, but no price."
       ],
       "answerReveal": "Unstated Comparison → Verdict: NOT GIVEN",
-      "answerCuePattern": "hallucination",
-      "endSec": 1132,
-      "durationSec": 30,
-      "highlightOffsetSec": 28.79,
+      "answerCuePattern": "not given",
+      "endSec": 1132.8363666666667,
+      "durationSec": 36.44,
+      "highlightOffsetSec": 5.662,
       "stepOffsetsSec": [
-        28.8,
-        28.8
+        19.412,
+        23.462
       ],
-      "answerOffsetSec": 28.8
+      "answerOffsetSec": 31.462,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep03-en-s41-trap3-cause-effect",
-      "startSec": 1132,
+      "startSec": 1132.8363666666667,
       "kind": "worked_example",
       "eyebrow": "LOGIC TRAP 3 OF 5 · CAUSE & EFFECT INVENTION",
-      "headline": "Chronological Sequence (1990 → 1991) Never Proves Causation",
-      "prompt": "Passage: \"New CEO took over in 1990; profits doubled in 1991.\"",
-      "statement": "Statement claims: \"The new CEO caused profits to double.\" (Post-hoc fallacy)",
+      "headline": "Sequence or cause?",
+      "prompt": "One event follows another. What does the passage prove?",
+      "statement": "Look for an explicit link.",
       "highlightWords": [
-        "1990",
-        "1991"
+        "follows"
       ],
       "steps": [
-        "Step 1: Event B after Event A never proves Event A caused Event B.",
-        "Step 2: Without \"due to / as a direct result of / responsible for\" → no link."
+        "A later event need not be caused by an earlier one.",
+        "New CEO, then higher profits."
       ],
-      "answerReveal": "Event B Following Event A Never Proves Causation",
-      "answerCuePattern": "caused",
-      "endSec": 1156,
-      "durationSec": 24,
-      "highlightOffsetSec": 21.21,
+      "answerReveal": "Does one cause the other?",
+      "endSec": 1153.2583666666667,
+      "durationSec": 20.422,
+      "highlightOffsetSec": 5.522,
       "stepOffsetsSec": [
-        21.46,
-        21.81
+        8.422,
+        13.822
       ],
-      "answerOffsetSec": 22.16
+      "answerOffsetSec": 14.122
     },
     {
       "id": "ep03-en-s41b-explicit-causal-rule",
-      "startSec": 1156,
+      "startSec": 1153.2583666666667,
       "kind": "statement",
       "eyebrow": "TRAP 3 VERDICT · EXPLICIT CAUSAL LANGUAGE",
       "headline": "Without Explicit Causal Connectors, Rule NOT GIVEN",
@@ -1225,32 +1283,32 @@
         "due to",
         "responsible for"
       ],
-      "endSec": 1176,
-      "durationSec": 20,
+      "endSec": 1169.4583666666667,
+      "durationSec": 16.2,
       "lineOffsetsSec": [
-        8.19,
-        12.93,
-        14.59
+        4.39,
+        9.13,
+        10.79
       ]
     },
     {
       "id": "ep03-en-s42-trap4-word-matching-intro",
-      "startSec": 1176,
+      "startSec": 1169.4583666666667,
       "kind": "statement",
       "eyebrow": "LOGIC TRAP 4 OF 5 · WORD-MATCHING ILLUSION",
       "headline": "Why Five Identical Complex Nouns Are the Most Insidious Trap",
       "lines": [
-        "Under intense clock stress, spotting 5 matching nouns feels like victory",
+        "Do matching words prove the whole claim?",
         "Why shouldn’t you mark TRUE immediately on a 5-noun visual match?",
         "The Word-Matching Illusion exploits human neurobiology directly"
       ],
       "lineCuePatterns": [
-        "word matching illusion",
+        "word.matching|matching illusion",
         "five complex nouns",
         "ultimate goal"
       ],
-      "endSec": 1206,
-      "durationSec": 30,
+      "endSec": 1199.4583666666667,
+      "durationSec": 30.0,
       "lineOffsetsSec": [
         7.21,
         18.27,
@@ -1259,7 +1317,7 @@
     },
     {
       "id": "ep03-en-s43-trap4-dopamine-relief",
-      "startSec": 1206,
+      "startSec": 1199.4583666666667,
       "kind": "diagram",
       "eyebrow": "NEUROBIOLOGY OF THE WORD-MATCH TRAP",
       "headline": "Writers Give You 5 Nouns for Dopamine — Then Flip the Core",
@@ -1276,8 +1334,8 @@
         },
         {
           "step": "03",
-          "title": "Hidden Flip",
-          "detail": "Writers quietly alter verbs, modals, or syntax"
+          "title": "Check",
+          "detail": "Verbs and modals"
         }
       ],
       "revealCuePatterns": [
@@ -1285,8 +1343,8 @@
         "dopamine",
         "feel safe"
       ],
-      "endSec": 1234,
-      "durationSec": 28,
+      "endSec": 1228.2583666666667,
+      "durationSec": 28.8,
       "revealOffsetsSec": [
         9.75,
         18.91,
@@ -1295,65 +1353,64 @@
     },
     {
       "id": "ep03-en-s44-trap4-epistemic-modality",
-      "startSec": 1234,
+      "startSec": 1228.2583666666667,
       "kind": "worked_example",
       "eyebrow": "TRAP 4A · EPISTEMIC MODALITY FLIP",
-      "headline": "Identical Nouns — Yet \"May\" vs. \"Must\" Inverts Truth Value",
-      "prompt": "Passage: \"...MAY reduce emissions.\"  |  Statement: \"...MUST reduce emissions.\"",
-      "statement": "Epistemic modality expresses degree of certainty — swapping one modal flips the verdict.",
+      "headline": "How strong is the claim?",
+      "prompt": "Passage · The process MAY reduce emissions.",
+      "statement": "How certain is the writer?",
       "highlightWords": [
-        "MAY",
-        "MUST"
+        "MAY"
       ],
       "steps": [
-        "Step 1: \"May\" signals hypothetical possibility only.",
-        "Step 2: \"Must\" demands guaranteed obligation → truth inverted!"
+        "May means possible.",
+        "Compare the degree of certainty."
       ],
-      "answerReveal": "Modal Verb Shift Changes Hypothetical Into Guaranteed",
+      "answerReveal": "Possible.",
       "answerCuePattern": "may reduce",
-      "endSec": 1262,
-      "durationSec": 28,
-      "highlightOffsetSec": 13.57,
+      "endSec": 1258.5583666666666,
+      "durationSec": 30.3,
+      "highlightOffsetSec": 12.77,
       "stepOffsetsSec": [
-        22.91,
-        26.15
+        20.2,
+        23.2
       ],
-      "answerOffsetSec": 26.65
+      "answerOffsetSec": 25.5,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep03-en-s44b-modality-inversion",
-      "startSec": 1262,
+      "startSec": 1258.5583666666666,
       "kind": "comparison",
       "eyebrow": "TRAP 4A · MAY VS. MUST VERDICT",
-      "headline": "Identical Nouns — Completely Inverted Semantic Reality",
+      "headline": "Does the text rule out the stronger claim?",
       "leftTitle": "\"MAY Reduce\" (Passage)",
       "rightTitle": "\"MUST Reduce\" (Statement)",
       "rows": [
         {
           "label": "Certainty",
-          "left": "Hypothetical possibility only",
-          "right": "Absolute guaranteed obligation"
+          "left": "Possible",
+          "right": "Necessary or required"
         },
         {
-          "label": "Outcome",
-          "left": "5 nouns look identical on screen",
-          "right": "Truth value is totally inverted"
+          "label": "Check",
+          "left": "Only possibility stated",
+          "right": "NOT GIVEN unless decided elsewhere"
         }
       ],
-      "revealCuePatterns": [
-        "must reduce",
-        "totally inverted"
-      ],
-      "endSec": 1290,
-      "durationSec": 28,
+      "endSec": 1279.2083666666667,
+      "durationSec": 20.65,
       "revealOffsetsSec": [
-        4.41,
-        20.73
-      ]
+        1.31,
+        14
+      ],
+      "factNote": "Reading check · “May” gives a possibility. Look for evidence that rules out “must”.",
+      "factNoteOffsetSec": 7.9
     },
     {
       "id": "ep03-en-s45-trap4-subject-object-flip",
-      "startSec": 1290,
+      "startSec": 1279.2083666666667,
       "kind": "worked_example",
       "eyebrow": "TRAP 4B · REVERSED SUBJECT-OBJECT CAUSALITY",
       "headline": "Every Single Word Matches — Yet the Causal Arrow Runs Backward",
@@ -1368,18 +1425,20 @@
       ],
       "answerReveal": "Visual Copy ≠ Structural Truth — Check Subject & Object!",
       "answerCuePattern": "backwards",
-      "endSec": 1320,
-      "durationSec": 30,
+      "endSec": 1312.5593666666668,
+      "durationSec": 33.351,
       "highlightOffsetSec": 4.63,
       "stepOffsetsSec": [
         6.75,
         25.79
       ],
-      "answerOffsetSec": 26.14
+      "answerOffsetSec": 26.14,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep03-en-s46-trap5-outside-knowledge",
-      "startSec": 1320,
+      "startSec": 1312.5593666666668,
       "kind": "worked_example",
       "eyebrow": "LOGIC TRAP 5 OF 5 · OUTSIDE KNOWLEDGE EGO TRAP",
       "headline": "Swallow Your Pride on \"Water Boils at 100°C\" If Unstated",
@@ -1394,18 +1453,18 @@
       ],
       "answerReveal": "Visual Pattern Matching Gets Punished — Check Ego Next",
       "answerCuePattern": "outside knowledge",
-      "endSec": 1344,
-      "durationSec": 24,
-      "highlightOffsetSec": 10.79,
+      "endSec": 1335.6143666666667,
+      "durationSec": 23.055,
+      "highlightOffsetSec": 7.439,
       "stepOffsetsSec": [
-        11.04,
-        17.63
+        7.689,
+        14.279
       ],
-      "answerOffsetSec": 18.72
+      "answerOffsetSec": 15.369
     },
     {
       "id": "ep03-en-s46b-water-boils-ng",
-      "startSec": 1344,
+      "startSec": 1335.6143666666667,
       "kind": "worked_example",
       "eyebrow": "TRAP 5 VERDICT · WATER BOILS AT 100°C",
       "headline": "Swallow Your Pride When Real-World Facts Are Absent",
@@ -1420,18 +1479,18 @@
       ],
       "answerReveal": "Absent From Record → Verdict: NOT GIVEN",
       "answerCuePattern": "not given",
-      "endSec": 1368,
-      "durationSec": 24,
-      "highlightOffsetSec": 15.05,
+      "endSec": 1358.9313666666667,
+      "durationSec": 23.317,
+      "highlightOffsetSec": 12.644,
       "stepOffsetsSec": [
-        15.3,
-        15.65
+        12.894,
+        13.244
       ],
-      "answerOffsetSec": 16
+      "answerOffsetSec": 13.594
     },
     {
       "id": "ep03-en-s47-makeover1-passage",
-      "startSec": 1368,
+      "startSec": 1358.9313666666667,
       "kind": "statement",
       "eyebrow": "WORKED MAKEOVER 1 · QUALIFIER FLIP",
       "headline": "19th-Century Northern England Canals: Read the Passage",
@@ -1445,17 +1504,17 @@
         "makeovers",
         "qualifier flip"
       ],
-      "endSec": 1396,
-      "durationSec": 28,
+      "endSec": 1385.2083666666667,
+      "durationSec": 26.277,
       "lineOffsetsSec": [
-        9.33,
-        13.43,
-        17.51
+        7.607,
+        11.707,
+        15.787
       ]
     },
     {
       "id": "ep03-en-s47b-makeover1-canal-text",
-      "startSec": 1396,
+      "startSec": 1385.2083666666667,
       "kind": "statement",
       "eyebrow": "MAKEOVER 1 · READING THE CANAL PASSAGE",
       "headline": "Urban Canals Carried Coal, Timber — AND Fragile Pottery",
@@ -1469,17 +1528,17 @@
         "fragile pottery",
         "exclusively"
       ],
-      "endSec": 1422,
-      "durationSec": 26,
+      "endSec": 1411.2083666666667,
+      "durationSec": 26.0,
       "lineOffsetsSec": [
-        0.3,
+        1.92,
         7.03,
         19.45
       ]
     },
     {
       "id": "ep03-en-s48-makeover1-band6-trap",
-      "startSec": 1422,
+      "startSec": 1411.2083666666667,
       "kind": "worked_example",
       "eyebrow": "MAKEOVER 1 · BAND 6.0 WORD-SEARCH TRAP",
       "headline": "Three Solid Visual Matches Pull Band 6.0 Into the Illusion",
@@ -1495,8 +1554,8 @@
       ],
       "answerReveal": "Bypass Concrete Nouns — Isolate the Controlling Claim Next",
       "answerCuePattern": "word matching illusion",
-      "endSec": 1450,
-      "durationSec": 28,
+      "endSec": 1439.2083666666667,
+      "durationSec": 28.0,
       "highlightOffsetSec": 3.63,
       "stepOffsetsSec": [
         5.13,
@@ -1506,7 +1565,7 @@
     },
     {
       "id": "ep03-en-s49-makeover1-controlling-claim",
-      "startSec": 1450,
+      "startSec": 1439.2083666666667,
       "kind": "worked_example",
       "eyebrow": "MAKEOVER 1 · BAND 8.5 OPPOSITE TEST",
       "headline": "Isolate \"Exclusively\" & Deploy the Opposite Test",
@@ -1521,17 +1580,19 @@
       ],
       "answerReveal": "Passage Deploys Correlative \"Not Only ... But Also\"",
       "answerOffsetSec": 26.5,
-      "endSec": 1480,
-      "durationSec": 30,
+      "endSec": 1470.6703666666667,
+      "durationSec": 31.462,
       "highlightOffsetSec": 4.53,
       "stepOffsetsSec": [
         8.53,
         17.71
-      ]
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep03-en-s49b-makeover1-antagonist",
-      "startSec": 1480,
+      "startSec": 1470.6703666666667,
       "kind": "worked_example",
       "eyebrow": "MAKEOVER 1 · STRUCTURAL ANTAGONIST & VERDICT",
       "headline": "\"Not Only ... But Also\" Breaks the Absolute \"Exclusively\" Boundary",
@@ -1540,28 +1601,28 @@
       "highlightWords": [
         "fragile pottery"
       ],
-      "highlightOffsetSec": 0.6,
+      "highlightOffsetSec": 0.15,
       "steps": [
         "Step 1: Fragile pottery is a manufactured good, NOT a raw material.",
         "Step 2: Presence of pottery directly contradicts \"exclusively\" → boundary broken."
       ],
       "stepOffsetsSec": [
-        1.8,
-        7.2
+        0.338,
+        5.738
       ],
       "answerReveal": "Direct Contradiction → Makeover 1 Verdict: FALSE",
-      "answerOffsetSec": 10.2,
-      "endSec": 1508,
-      "durationSec": 28
+      "answerOffsetSec": 8.738,
+      "endSec": 1497.2083666666667,
+      "durationSec": 26.538
     },
     {
       "id": "ep03-en-s50-makeover2-setup",
-      "startSec": 1508,
+      "startSec": 1497.2083666666667,
       "kind": "statement",
       "eyebrow": "WORKED MAKEOVER 2 · UNSTATED COMPARISON",
       "headline": "Aarhus Cycling Investment (€40M): Passage vs. Ranking Claim",
       "lines": [
-        "Makeover 2 targets the #1 trap confusing FALSE vs. NOT GIVEN",
+        "Which facts about the city are actually stated?",
         "Passage: In 2021, Aarhus invested €40M in bike bridges & heated lanes",
         "Statement: \"Aarhus spent MORE than ANY OTHER Danish city in 2021\""
       ],
@@ -1570,17 +1631,19 @@
         "40 million",
         "any other danish city"
       ],
-      "endSec": 1538,
-      "durationSec": 30,
+      "endSec": 1529.6393666666668,
+      "durationSec": 32.431,
       "lineOffsetsSec": [
         6.81,
         12.05,
         27.11
-      ]
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep03-en-s51-makeover2-overinference",
-      "startSec": 1538,
+      "startSec": 1529.6393666666668,
       "kind": "comparison",
       "eyebrow": "MAKEOVER 2 · TWO OVER-INFERENCE MONOLOGUES",
       "headline": "Why Both Outside-Logic Guesses Fail in a Closed Courtroom",
@@ -1602,16 +1665,22 @@
         "highest amount",
         "copenhagen"
       ],
-      "endSec": 1568,
-      "durationSec": 30,
+      "endSec": 1557.2083666666667,
+      "durationSec": 27.569,
       "revealOffsetsSec": [
-        10.65,
-        19.01
-      ]
+        8.219,
+        16.579
+      ],
+      "guide": {
+        "subject": "One city’s investment",
+        "question": "What would you need to compare it with other cities?",
+        "cueSec": 2.719,
+        "untilSec": 8.219
+      }
     },
     {
       "id": "ep03-en-s52-makeover2-record-check",
-      "startSec": 1568,
+      "startSec": 1557.2083666666667,
       "kind": "statement",
       "eyebrow": "MAKEOVER 2 · EVIDENTIARY RECORD CHECK",
       "headline": "Check Strictly Whether Other Danish Cities Appear on Record",
@@ -1625,17 +1694,17 @@
         "definitive ranking",
         "copenhagen"
       ],
-      "endSec": 1596,
-      "durationSec": 28,
+      "endSec": 1585.2083666666667,
+      "durationSec": 28.0,
       "lineOffsetsSec": [
         6.55,
-        13.41,
+        14.2,
         22.17
       ]
     },
     {
       "id": "ep03-en-s53-makeover2-verdict",
-      "startSec": 1596,
+      "startSec": 1585.2083666666667,
       "kind": "math_board",
       "eyebrow": "MAKEOVER 2 · COURTROOM VERDICT",
       "headline": "Single Isolated Data Point Suspended in a Vacuum",
@@ -1665,8 +1734,8 @@
       },
       "resultTone": "sage",
       "resultCuePattern": "not given",
-      "endSec": 1624,
-      "durationSec": 28,
+      "endSec": 1613.2083666666667,
+      "durationSec": 28.0,
       "itemOffsetsSec": [
         3.45,
         10.99
@@ -1675,7 +1744,7 @@
     },
     {
       "id": "ep03-en-s54-makeover3-passage",
-      "startSec": 1624,
+      "startSec": 1613.2083666666667,
       "kind": "statement",
       "eyebrow": "WORKED MAKEOVER 3 · C2 PARAPHRASE MATCH",
       "headline": "Retail Automated Checkouts: Fear vs. Reality Passage",
@@ -1689,8 +1758,8 @@
         "automated checkout",
         "reassigned cashiers"
       ],
-      "endSec": 1652,
-      "durationSec": 28,
+      "endSec": 1641.2083666666667,
+      "durationSec": 28.0,
       "lineOffsetsSec": [
         7.41,
         16.21,
@@ -1699,7 +1768,7 @@
     },
     {
       "id": "ep03-en-s55-makeover3-disguise",
-      "startSec": 1652,
+      "startSec": 1641.2083666666667,
       "kind": "worked_example",
       "eyebrow": "MAKEOVER 3 · ZERO SHARED SURFACE WORDS",
       "headline": "Identical Structural Skeleton — Every Major Word Swapped",
@@ -1709,23 +1778,25 @@
         "flawless disguise"
       ],
       "steps": [
-        "Step 1: Not a single original vocabulary word remains visible on screen.",
-        "Step 2: Band 8.5 maps semantic equivalencies beneath the disguise."
+        "Different words",
+        "Same meaning?"
       ],
-      "answerReveal": "Now Trace All Four C2 Paraphrase Pairs One-to-One",
+      "answerReveal": "Match four pairs.",
       "answerCuePattern": "disguise",
-      "endSec": 1680,
-      "durationSec": 28,
+      "endSec": 1672.2383666666667,
+      "durationSec": 31.03,
       "highlightOffsetSec": 23.63,
       "stepOffsetsSec": [
         23.88,
         24.23
       ],
-      "answerOffsetSec": 24.58
+      "answerOffsetSec": 24.58,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep03-en-s56-makeover3-map-1",
-      "startSec": 1680,
+      "startSec": 1672.2383666666667,
       "kind": "comparison",
       "eyebrow": "MAKEOVER 3 · SEMANTIC MAP (PAIRS 1 & 2)",
       "headline": "Longitudinal Audits → Long-Term Data · Automated → Self-Checkout",
@@ -1747,16 +1818,22 @@
         "longitudinal",
         "long-term store data"
       ],
-      "endSec": 1708,
-      "durationSec": 28,
+      "endSec": 1697.2083666666667,
+      "durationSec": 24.97,
       "revealOffsetsSec": [
-        16.97,
-        20.93
-      ]
+        13.94,
+        17.9
+      ],
+      "guide": {
+        "subject": "Match the meaning",
+        "question": "Which phrases refer to the same study?",
+        "cueSec": 3.09,
+        "untilSec": 13.94
+      }
     },
     {
       "id": "ep03-en-s57-makeover3-map-2-verdict",
-      "startSec": 1708,
+      "startSec": 1697.2083666666667,
       "kind": "comparison",
       "eyebrow": "MAKEOVER 3 · SEMANTIC MAP (PAIRS 3 & 4)",
       "headline": "Reassigned → Shifted · Slash Headcount → Mass Layoffs",
@@ -1780,8 +1857,8 @@
       ],
       "callout": "Every single lexical item maps cleanly across the disguise.",
       "calloutCuePattern": "cashiers",
-      "endSec": 1736,
-      "durationSec": 28,
+      "endSec": 1725.2083666666667,
+      "durationSec": 28.0,
       "revealOffsetsSec": [
         6.41,
         14.83
@@ -1790,7 +1867,7 @@
     },
     {
       "id": "ep03-en-s57b-makeover3-verdict",
-      "startSec": 1736,
+      "startSec": 1725.2083666666667,
       "kind": "statement",
       "eyebrow": "MAKEOVER 3 VERDICT → MAKEOVER 4 INTRO",
       "headline": "Airtight Semantic Map · Next: Author vs. Cited Critics",
@@ -1804,17 +1881,19 @@
         "unequivocally true",
         "makeover 4"
       ],
-      "endSec": 1766,
-      "durationSec": 30,
+      "endSec": 1756.0193666666667,
+      "durationSec": 30.811,
       "lineOffsetsSec": [
         3.45,
         10.95,
         25.89
-      ]
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep03-en-s58-makeover4-setup",
-      "startSec": 1766,
+      "startSec": 1756.0193666666667,
       "kind": "statement",
       "eyebrow": "WORKED MAKEOVER 4 · YNNG (TRACKING WHO BELIEVES WHAT)",
       "headline": "Congestion Pricing: Separating Cited Critics From the Author",
@@ -1828,17 +1907,17 @@
         "critics argue",
         "stockholm"
       ],
-      "endSec": 1794,
-      "durationSec": 28,
+      "endSec": 1783.2083666666667,
+      "durationSec": 27.189,
       "lineOffsetsSec": [
-        8.49,
-        16.63,
-        23.13
+        7.679,
+        16.569,
+        22.319
       ]
     },
     {
       "id": "ep03-en-s59-makeover4-attribution",
-      "startSec": 1794,
+      "startSec": 1783.2083666666667,
       "kind": "worked_example",
       "eyebrow": "MAKEOVER 4 · ISOLATE AUTHORIAL INTENT",
       "headline": "Claim Attributes Harm to \"The Writer\" — Check Who Actually Said It",
@@ -1854,8 +1933,8 @@
       ],
       "answerReveal": "Now Inspect the Author’s Own Pivot Word Next",
       "answerCuePattern": "authorial intent",
-      "endSec": 1822,
-      "durationSec": 28,
+      "endSec": 1811.2083666666667,
+      "durationSec": 28.0,
       "highlightOffsetSec": 11.91,
       "stepOffsetsSec": [
         12.16,
@@ -1865,7 +1944,7 @@
     },
     {
       "id": "ep03-en-s60-makeover4-verdict",
-      "startSec": 1822,
+      "startSec": 1811.2083666666667,
       "kind": "worked_example",
       "eyebrow": "MAKEOVER 4 · CONTRAST CONJUNCTION \"YET\"",
       "headline": "Author Uses Empirical Data to Dismantle the Critics’ Claim",
@@ -1876,13 +1955,13 @@
         "save both time and money"
       ],
       "steps": [
-        "Step 1: Author deploys Stockholm/London data to dismantle critics.",
-        "Step 2: Author believes charges can BENEFIT commuters (opposite of harm)."
+        "Stockholm and London data",
+        "Charges can help commuters."
       ],
-      "answerReveal": "Contrastive \"Yet\" Reveals Author’s Empirical Stance",
+      "answerReveal": "“Yet” signals a turn.",
       "answerCuePattern": "save both time",
-      "endSec": 1848,
-      "durationSec": 26,
+      "endSec": 1841.0083666666667,
+      "durationSec": 29.8,
       "highlightOffsetSec": 17.77,
       "stepOffsetsSec": [
         22.71,
@@ -1892,7 +1971,7 @@
     },
     {
       "id": "ep03-en-s60b-makeover4-no-verdict",
-      "startSec": 1848,
+      "startSec": 1841.0083666666667,
       "kind": "worked_example",
       "eyebrow": "MAKEOVER 4 · FINAL YNNG RULING",
       "headline": "Author Sees Commuter Benefit — Mathematical Opposite of Harm",
@@ -1907,18 +1986,18 @@
       ],
       "answerReveal": "Makeover 4 Verdict: NO",
       "answerCuePattern": "verdict is no",
-      "endSec": 1874,
-      "durationSec": 26,
-      "highlightOffsetSec": 6.43,
+      "endSec": 1863.2083666666667,
+      "durationSec": 22.2,
+      "highlightOffsetSec": 2.63,
       "stepOffsetsSec": [
-        6.68,
-        15.23
+        2.88,
+        11.43
       ],
-      "answerOffsetSec": 15.58
+      "answerOffsetSec": 11.78
     },
     {
       "id": "ep03-en-s61-l1-interference-intro",
-      "startSec": 1874,
+      "startSec": 1863.2083666666667,
       "kind": "statement",
       "eyebrow": "SOCIOLINGUISTICS · L1 INTERFERENCE IN READING",
       "headline": "How Direct Translation From Thai Trips Syntactic Wires",
@@ -1932,8 +2011,8 @@
         "sociolinguistics",
         "l1 interference"
       ],
-      "endSec": 1904,
-      "durationSec": 30,
+      "endSec": 1893.2083666666667,
+      "durationSec": 30.0,
       "lineOffsetsSec": [
         9.33,
         19.27,
@@ -1942,189 +2021,179 @@
     },
     {
       "id": "ep03-en-s62-semantic-polarity-intro",
-      "startSec": 1904,
+      "startSec": 1893.2083666666667,
       "kind": "comparison",
-      "eyebrow": "THAI L1 TRIPWIRE 1 · SEMANTIC POLARITY",
-      "headline": "Explicit Thai Negation vs. One Tiny English Letter (\"a\")",
-      "leftTitle": "Thai Negation Structure",
-      "rightTitle": "English Polarity Flip",
+      "eyebrow": "READING · QUANTITY AND TONE",
+      "headline": "Where does the negative emphasis come from?",
+      "leftTitle": "Explicit negation",
+      "rightTitle": "English emphasis",
       "rows": [
         {
           "label": "Risk Zone",
-          "left": "Thai relies on explicit separate \"no\" words",
-          "right": "Minor English articles invert +/- value"
+          "left": "Look for a negative marker",
+          "right": "A small word can shift the emphasis"
         },
         {
           "label": "Flip",
-          "left": "Looks for an obvious negative word",
-          "right": "Presence/absence of \"a\" flips pass to fail"
+          "left": "Example → not many",
+          "right": "Compare few with a few"
         }
       ],
       "revealCuePatterns": [
         "thai speaker",
         "semantic polarity"
       ],
-      "endSec": 1934,
-      "durationSec": 30,
+      "endSec": 1923.2083666666667,
+      "durationSec": 30.0,
       "revealOffsetsSec": [
         11.29,
         23.89
-      ]
+      ],
+      "guide": {
+        "subject": "Grammar and emphasis",
+        "question": "Where is the negative meaning expressed?",
+        "cueSec": 3.8,
+        "untilSec": 11.29
+      }
     },
     {
       "id": "ep03-en-s62b-isolating-language-flip",
-      "startSec": 1934,
+      "startSec": 1923.2083666666667,
       "kind": "comparison",
-      "eyebrow": "WHY ONE LETTER \"A\" TRIPS THAI READERS",
-      "headline": "Explicit Separate Negation vs. Single-Article Polarity Flip",
-      "leftTitle": "Thai (Isolating Language)",
-      "rightTitle": "English Article Polarity",
+      "eyebrow": "READING · QUANTITY AND TONE",
+      "headline": "Look for meaning beyond a negative marker",
+      "leftTitle": "What to check",
+      "rightTitle": "What to listen for",
       "rows": [
         {
           "label": "Mechanism",
-          "left": "Adds an explicit separate \"no\" word",
-          "right": "Adding/dropping \"a\" flips success to fail"
+          "left": "Is a negative word present?",
+          "right": "The article can change the tone"
         },
         {
           "label": "Example",
-          "left": "Expects visible negative marker",
-          "right": "Concrete pair: \"few\" vs. \"a few\""
+          "left": "Does the quantity change?",
+          "right": "few versus a few"
         }
       ],
       "revealCuePatterns": [
         "isolating language",
         "few and a"
       ],
-      "endSec": 1962,
-      "durationSec": 28,
+      "endSec": 1953.3473666666666,
+      "durationSec": 30.139,
       "revealOffsetsSec": [
         6.19,
         24.81
-      ]
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep03-en-s63-few-vs-afew-setup",
-      "startSec": 1962,
+      "startSec": 1953.3473666666666,
       "kind": "comparison",
-      "eyebrow": "POLARITY INVERSION · FEW VS. A FEW",
-      "headline": "Similar Physical Quantity — Totally Inverted Grammatical Polarity",
-      "leftTitle": "Conceptual Translation",
-      "rightTitle": "English Grammatical Polarity",
+      "eyebrow": "READING · QUANTITY AND TONE",
+      "headline": "Both phrases can describe the same quantity",
+      "leftTitle": "Small quantity",
+      "rightTitle": "Speaker’s emphasis",
       "rows": [
         {
           "label": "Quantity",
-          "left": "\"few apples\" & \"a few apples\" both feel small",
-          "right": "Semantic polarities are 100% opposite!"
+          "left": "few apples or a few apples",
+          "right": "The number may be identical"
         },
         {
           "label": "\"few\" (no a)",
-          "left": "No obvious \"no/not\" word present",
-          "right": "Inherently NEGATIVE (almost none / failure)"
+          "left": "few apples",
+          "right": "Stresses how few there are"
         }
       ],
       "revealCuePatterns": [
         "few apples",
         "inherently negative"
       ],
-      "endSec": 1990,
-      "durationSec": 28,
+      "endSec": 1980.6943666666668,
+      "durationSec": 27.347,
       "revealOffsetsSec": [
-        8.07,
-        23.73
+        5.931,
+        21.591
       ]
     },
     {
       "id": "ep03-en-s64-policy-successes",
-      "startSec": 1990,
+      "startSec": 1980.6943666666668,
       "kind": "comparison",
-      "eyebrow": "FEW VS. A FEW IN AN IELTS PASSAGE",
-      "headline": "One Letter \"a\" Turns a Policy Disaster Into Real Achievement",
-      "leftTitle": "\"had FEW successes\"",
-      "rightTitle": "\"had A FEW successes\"",
+      "eyebrow": "READING · QUANTITY AND TONE",
+      "headline": "How does the writer view the successes?",
+      "leftTitle": "Few successes",
+      "rightTitle": "A few successes",
       "rows": [
         {
           "label": "Polarity",
-          "left": "NEGATIVE — localized failure/disaster",
-          "right": "POSITIVE — confirms real gains achieved"
+          "left": "Emphasises scarcity",
+          "right": "Emphasises that some occurred"
         },
         {
           "label": "Tone",
-          "left": "Signals disappointment or inadequacy",
-          "right": "Insists on existence & positive outcomes"
+          "left": "Can suggest disappointment",
+          "right": "Does not establish overall success"
         }
       ],
       "revealCuePatterns": [
         "localized disaster",
         "semantically positive"
       ],
-      "endSec": 2018,
-      "durationSec": 28,
+      "endSec": 2007.2083666666667,
+      "durationSec": 26.514,
       "revealOffsetsSec": [
-        13.33,
-        16.93
-      ]
+        11.844,
+        15.444
+      ],
+      "guide": {
+        "subject": "A policy had some successes",
+        "question": "Does the writer stress scarcity or presence?",
+        "cueSec": 3.554,
+        "untilSec": 11.844
+      }
     },
     {
       "id": "ep03-en-s65-anomalies-little-alittle",
-      "startSec": 2018,
-      "kind": "worked_example",
-      "eyebrow": "EXAM IMPACT · FEW/A FEW & LITTLE/A LITTLE",
-      "headline": "One Missing Letter \"a\" Creates a Direct FALSE Contradiction",
-      "prompt": "Passage: \"found A FEW anomalies\"  |  Statement: \"found FEW anomalies\"",
-      "statement": "Identical polarity law governs uncountable \"little\" (≈0) vs. \"a little\" (foundational engagement).",
-      "highlightWords": [
-        "A FEW",
-        "FEW"
+      "startSec": 2007.2083666666667,
+      "endSec": 2012.3749666666668,
+      "kind": "statement",
+      "headline": "A few successes",
+      "eyebrow": "IELTS · Practice",
+      "lines": [
+        "Some positive results."
       ],
-      "steps": [
-        "Step 1: \"a few anomalies\" proves existence; \"few\" means almost zero → FALSE.",
-        "Step 2: Same polarity flip on \"little interest\" vs. \"a little interest\"."
+      "lineOffsetsSec": [
+        0.2
       ],
-      "answerReveal": "One Missing \"a\" Creates a Direct FALSE Contradiction",
-      "answerCuePattern": "answer is false",
-      "endSec": 2046,
-      "durationSec": 28,
-      "highlightOffsetSec": 11.83,
-      "stepOffsetsSec": [
-        26.17,
-        26.52
-      ],
-      "answerOffsetSec": 26.8
+      "durationSec": 5.1666,
+      "speechWarranted": true,
+      "pacingReason": "The edited conversation moves on here. Hold the final line through the end of the spoken idea."
     },
     {
       "id": "ep03-en-s65b-little-alittle-adverbs",
-      "startSec": 2046,
-      "kind": "comparison",
-      "eyebrow": "UNCOUNTABLE POLARITY + STEALTH ADVERBS",
-      "headline": "Little vs. A Little — Plus Adverbial Stealth Negations",
-      "leftTitle": "Little vs. A Little",
-      "rightTitle": "Stealth Negation Adverbs",
-      "rows": [
-        {
-          "label": "Meaning",
-          "left": "\"little interest\" (≈0) vs. \"a little\" (engaged)",
-          "right": "No obvious \"not\" or \"no\" marker present"
-        },
-        {
-          "label": "Next Trap",
-          "left": "Same single-letter polarity flip",
-          "right": "Adverbial negations: hardly · scarcely · seldom"
-        }
+      "startSec": 2012.3749666666668,
+      "endSec": 2026.2476666666666,
+      "kind": "statement",
+      "headline": "Look for subtle negatives",
+      "eyebrow": "IELTS · Practice",
+      "lines": [
+        "Listen for a limit on frequency."
       ],
-      "revealCuePatterns": [
-        "little interest",
-        "adverbial negations"
+      "lineOffsetsSec": [
+        2
       ],
-      "endSec": 2074,
-      "durationSec": 28,
-      "revealOffsetsSec": [
-        6.05,
-        24.07
-      ]
+      "durationSec": 13.8727,
+      "speechWarranted": true,
+      "pacingReason": "The edited conversation moves on here. Hold the final line through the end of the spoken idea."
     },
     {
       "id": "ep03-en-s66-stealth-adverbs",
-      "startSec": 2074,
+      "startSec": 2026.2476666666666,
       "kind": "worked_example",
       "eyebrow": "THAI L1 TRIPWIRE 2 · STEALTH ADVERBIAL NEGATIONS",
       "headline": "Hardly, Scarcely & Seldom Flip Propositions Negative Without \"Not\"",
@@ -2135,23 +2204,23 @@
         "COMMONLY"
       ],
       "steps": [
-        "Step 1: \"Seldom found outside rainforest\" = functionally NOT found elsewhere.",
-        "Step 2: \"Commonly found in urban gardens\" directly contradicts \"seldom\" → FALSE."
+        "Seldom outside rainforests",
+        "Common in urban gardens?"
       ],
-      "answerReveal": "\"Seldom\" Declares Functional Negation Inside the Clause",
+      "answerReveal": "Seldom means rarely.",
       "answerCuePattern": "rainforest canopy",
-      "endSec": 2100,
-      "durationSec": 26,
-      "highlightOffsetSec": 3.85,
+      "endSec": 2051.5116666666663,
+      "durationSec": 25.264,
+      "highlightOffsetSec": 1.644,
       "stepOffsetsSec": [
-        21.11,
-        21.46
+        18.904,
+        19.254
       ],
-      "answerOffsetSec": 21.81
+      "answerOffsetSec": 19.604
     },
     {
       "id": "ep03-en-s66b-seldom-false-verdict",
-      "startSec": 2100,
+      "startSec": 2051.5116666666663,
       "kind": "worked_example",
       "eyebrow": "STEALTH NEGATION VERDICT",
       "headline": "\"Commonly Found\" Directly Contradicts \"Seldom Found\" → FALSE",
@@ -2166,18 +2235,18 @@
       ],
       "answerReveal": "Direct Contradiction → Verdict: FALSE",
       "answerCuePattern": "negative boundary",
-      "endSec": 2126,
-      "durationSec": 26,
-      "highlightOffsetSec": 12.99,
+      "endSec": 2076.0416666666665,
+      "durationSec": 24.53,
+      "highlightOffsetSec": 11.52,
       "stepOffsetsSec": [
-        13.24,
-        13.59
+        11.77,
+        12.12
       ],
-      "answerOffsetSec": 13.94
+      "answerOffsetSec": 12.47
     },
     {
       "id": "ep03-en-s67-nominalization-concept",
-      "startSec": 2126,
+      "startSec": 2076.0416666666665,
       "kind": "statement",
       "eyebrow": "THAI L1 TRIPWIRE 3 · VERB-TO-NOUN NOMINALIZATION",
       "headline": "C2 Academic Writing Turns Active Verbs Into Static Noun Phrases",
@@ -2191,8 +2260,8 @@
         "static concept",
         "concept-based"
       ],
-      "endSec": 2154,
-      "durationSec": 28,
+      "endSec": 2104.0416666666665,
+      "durationSec": 28.0,
       "lineOffsetsSec": [
         0.3,
         10.73,
@@ -2201,7 +2270,7 @@
     },
     {
       "id": "ep03-en-s68-nominalization-example",
-      "startSec": 2154,
+      "startSec": 2104.0416666666665,
       "kind": "comparison",
       "eyebrow": "NOMINALIZATION IN ACTION",
       "headline": "\"Grew Rapidly\" Morphs Into \"A Sharp Rise in the Expansion\"",
@@ -2223,8 +2292,8 @@
         "grew rapidly",
         "sharp rise"
       ],
-      "endSec": 2184,
-      "durationSec": 30,
+      "endSec": 2134.0416666666665,
+      "durationSec": 30.0,
       "revealOffsetsSec": [
         5.51,
         13.15
@@ -2232,7 +2301,7 @@
     },
     {
       "id": "ep03-en-s69-double-negatives-fatigue",
-      "startSec": 2184,
+      "startSec": 2134.0416666666665,
       "kind": "statement",
       "eyebrow": "THAI L1 TRIPWIRE 4 · DOUBLE NEGATIVES",
       "headline": "How Double Negatives Drain Working Memory in Passage 3",
@@ -2246,8 +2315,8 @@
         "attracts a lot",
         "cognitive fatigue"
       ],
-      "endSec": 2212,
-      "durationSec": 28,
+      "endSec": 2164.0156666666667,
+      "durationSec": 29.974,
       "lineOffsetsSec": [
         2.59,
         7.87,
@@ -2256,7 +2325,7 @@
     },
     {
       "id": "ep03-en-s70-double-negatives-math",
-      "startSec": 2212,
+      "startSec": 2164.0156666666667,
       "kind": "worked_example",
       "eyebrow": "DOUBLE NEGATIVE ALGEBRAIC CANCELLATION",
       "headline": "Cancel Two Negatives Fast: \"Rarely Fails\" & \"Hardly Surprising\"",
@@ -2268,22 +2337,24 @@
       ],
       "steps": [
         "Step 1: \"Rarely fails\" = does not fail = succeeds almost all the time.",
-        "Step 2: \"Hardly surprising\" = NOT unexpected = predictable!"
+        "Rarely = not often."
       ],
-      "answerReveal": "\"Rarely Fails\" = Does Not Fail = Succeeds Almost Always",
+      "answerReveal": "Rarely fails → usually succeeds.",
       "answerCuePattern": "succeeds almost all",
-      "endSec": 2240,
-      "durationSec": 28,
-      "highlightOffsetSec": 9.41,
+      "endSec": 2193.8416666666667,
+      "durationSec": 29.826,
+      "highlightOffsetSec": 7.436,
       "stepOffsetsSec": [
-        10.87,
-        26.69
+        8.896,
+        20.026
       ],
-      "answerOffsetSec": 26.8
+      "answerOffsetSec": 25.026,
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep03-en-s70b-hardly-surprising",
-      "startSec": 2240,
+      "startSec": 2193.8416666666667,
       "kind": "worked_example",
       "eyebrow": "DOUBLE NEGATIVE EXAMPLE 2",
       "headline": "\"Hardly Surprising\" = NOT Unexpected = Predictable",
@@ -2299,18 +2370,18 @@
       ],
       "answerReveal": "\"Hardly Surprising\" Simply Means PREDICTABLE",
       "answerCuePattern": "predictable",
-      "endSec": 2266,
-      "durationSec": 26,
-      "highlightOffsetSec": 6.37,
+      "endSec": 2216.0416666666665,
+      "durationSec": 22.2,
+      "highlightOffsetSec": 2.57,
       "stepOffsetsSec": [
-        11.51,
-        14.43
+        7.71,
+        10.63
       ],
-      "answerOffsetSec": 14.78
+      "answerOffsetSec": 10.98
     },
     {
       "id": "ep03-en-s71-drills-intro",
-      "startSec": 2266,
+      "startSec": 2216.0416666666665,
       "kind": "statement",
       "eyebrow": "INTERACTIVE AUDIO DRILLS · COURTROOM HOT SEAT",
       "headline": "Commit to a Verdict in Your Head Before Every Reveal",
@@ -2324,8 +2395,8 @@
         "emotional regulation",
         "passage excerpt"
       ],
-      "endSec": 2288,
-      "durationSec": 22,
+      "endSec": 2241.6216666666664,
+      "durationSec": 25.58,
       "lineOffsetsSec": [
         9.01,
         13.19,
@@ -2334,7 +2405,7 @@
     },
     {
       "id": "ep03-en-s71b-drill-rules",
-      "startSec": 2288,
+      "startSec": 2241.6216666666664,
       "kind": "statement",
       "eyebrow": "HOW THE AUDIO DRILLS WORK",
       "headline": "Force a Verdict During the 3-Second Mental Pause",
@@ -2348,17 +2419,17 @@
         "make a ruling",
         "band 8.5"
       ],
-      "endSec": 2308,
-      "durationSec": 20,
+      "endSec": 2258.0416666666665,
+      "durationSec": 16.42,
       "lineOffsetsSec": [
-        4.99,
-        12.75,
-        15.61
+        1.41,
+        9.17,
+        12.03
       ]
     },
     {
       "id": "ep03-en-s72-drill-a-prompt",
-      "startSec": 2308,
+      "startSec": 2258.0416666666665,
       "kind": "worked_example",
       "eyebrow": "DRILL A · OUTSIDE KNOWLEDGE TRAP (PAUSE & RULE)",
       "headline": "Dr. Chen’s Solid-State Battery: Lock In Your Verdict",
@@ -2379,12 +2450,14 @@
       ],
       "answerReveal": "Hold Your Ruling — Audit Both Tempting Instincts Next",
       "answerOffsetSec": 28,
-      "endSec": 2338,
-      "durationSec": 30
+      "endSec": 2291.0316666666663,
+      "durationSec": 32.99,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep03-en-s73-drill-a-wrong-instincts",
-      "startSec": 2338,
+      "startSec": 2291.0316666666663,
       "kind": "comparison",
       "eyebrow": "DRILL A · TWO FAILING HUMAN INSTINCTS",
       "headline": "Why Both \"TRUE\" and \"FALSE\" Instincts Fail Here",
@@ -2406,40 +2479,46 @@
         "global standard",
         "superior technology"
       ],
-      "endSec": 2360,
-      "durationSec": 22,
+      "endSec": 2310.9856666666665,
+      "durationSec": 19.954,
       "revealOffsetsSec": [
-        8.29,
-        17.21
+        5.3,
+        14.22
       ]
     },
     {
       "id": "ep03-en-s73b-drill-a-both-fail",
-      "startSec": 2360,
+      "startSec": 2310.9856666666665,
       "kind": "statement",
       "eyebrow": "DRILL A · WHY BOTH INTUITIVE PATHWAYS FAIL",
       "headline": "External Synthesis & Unstated Opposites Both Score Zero",
       "lines": [
         "Sub-zero vs. hot desert looks opposite → tempts a FALSE guess",
         "Both TRUE and FALSE pathways lead straight to a failing mark",
-        "Why? Both rely on external synthesis rather than passage record"
+        "Both rely on outside knowledge."
       ],
       "lineCuePatterns": [
         "maybe it's false",
         "failing score",
         "external synthesis"
       ],
-      "endSec": 2382,
-      "durationSec": 22,
+      "endSec": 2333.8716666666664,
+      "durationSec": 22.886,
       "lineOffsetsSec": [
-        11.35,
-        15.51,
-        19.09
-      ]
+        10.406,
+        14.566,
+        18.146
+      ],
+      "guide": {
+        "subject": "Your first instinct",
+        "question": "Can you point to the supporting sentence?",
+        "cueSec": 2.856,
+        "untilSec": 10.406
+      }
     },
     {
       "id": "ep03-en-s74-drill-a-record-check",
-      "startSec": 2382,
+      "startSec": 2333.8716666666664,
       "kind": "worked_example",
       "eyebrow": "DRILL A · BACK TO THE COURTROOM RECORD",
       "headline": "Isolate Controlling Claims: Neither Variable Exists in the Text",
@@ -2451,22 +2530,22 @@
       ],
       "steps": [
         "Step 1: Explicit record gives sub-zero chambers & 92% retention only.",
-        "Step 2: Neither \"standard lithium cells\" nor \"hot desert\" exists in text."
+        "No data on standard cells in desert heat."
       ],
-      "answerReveal": "Zero Data Exists in Record — Ready for Final Ruling",
+      "answerReveal": "Check for missing evidence.",
       "answerCuePattern": "neither of those variables",
-      "endSec": 2408,
-      "durationSec": 26,
-      "highlightOffsetSec": 16.43,
+      "endSec": 2362.1716666666666,
+      "durationSec": 28.3,
+      "highlightOffsetSec": 14.6,
       "stepOffsetsSec": [
-        16.68,
-        23.55
+        14.85,
+        21.72
       ],
-      "answerOffsetSec": 23.9
+      "answerOffsetSec": 22.07
     },
     {
       "id": "ep03-en-s75-drill-a-verdict",
-      "startSec": 2408,
+      "startSec": 2362.1716666666666,
       "kind": "math_board",
       "eyebrow": "DRILL A · FINAL COURTROOM RULING",
       "headline": "You Cannot Contradict a Metric Never Established",
@@ -2496,17 +2575,17 @@
       },
       "resultTone": "sage",
       "resultCuePattern": "definitively not given",
-      "endSec": 2438,
-      "durationSec": 30,
+      "endSec": 2388.0416666666665,
+      "durationSec": 25.87,
       "itemOffsetsSec": [
-        1.39,
-        5.25
+        0.15,
+        1.12
       ],
-      "resultOffsetSec": 21.87
+      "resultOffsetSec": 17.74
     },
     {
       "id": "ep03-en-s76-drill-b-prompt",
-      "startSec": 2438,
+      "startSec": 2388.0416666666665,
       "kind": "worked_example",
       "eyebrow": "DRILL B · SCOPE & SYNONYM MATCH (PAUSE & RULE)",
       "headline": "March Town Hall Attendance: Lock In Your Verdict",
@@ -2527,12 +2606,14 @@
       ],
       "answerReveal": "Event Aligned — Now Evaluate \"Few Residents\" Next",
       "answerOffsetSec": 27,
-      "endSec": 2468,
-      "durationSec": 30
+      "endSec": 2419.9846666666667,
+      "durationSec": 31.943,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep03-en-s77-drill-b-polarity",
-      "startSec": 2468,
+      "startSec": 2419.9846666666667,
       "kind": "statement",
       "eyebrow": "DRILL B · CONTROLLING QUANTIFIER ANALYSIS",
       "headline": "Evaluate \"Few Residents\" Through L1 Semantic Polarity",
@@ -2546,17 +2627,17 @@
         "few residents",
         "almost nobody"
       ],
-      "endSec": 2492,
-      "durationSec": 24,
+      "endSec": 2442.7036666666663,
+      "durationSec": 22.719,
       "lineOffsetsSec": [
-        0.79,
-        7.43,
-        20.47
+        0.15,
+        6.237,
+        18.527
       ]
     },
     {
       "id": "ep03-en-s78-drill-b-verdict",
-      "startSec": 2492,
+      "startSec": 2442.7036666666663,
       "kind": "worked_example",
       "eyebrow": "DRILL B · FINAL COURTROOM RULING",
       "headline": "Severe Lack of People = Low Attendance (Zero Shared Words)",
@@ -2571,19 +2652,19 @@
         "Step 2: Semantically synonymous with \"low attendance\"."
       ],
       "answerReveal": "Drill B Verdict: TRUE",
-      "answerOffsetSec": 12.67,
+      "answerOffsetSec": 12.008,
       "answerCuePattern": "verdict is true",
-      "endSec": 2510,
-      "durationSec": 18,
-      "highlightOffsetSec": 6.09,
+      "endSec": 2460.0416666666665,
+      "durationSec": 17.338,
+      "highlightOffsetSec": 5.428,
       "stepOffsetsSec": [
-        6.34,
-        6.69
+        5.678,
+        6.028
       ]
     },
     {
       "id": "ep03-en-s79-drill-c-prompt",
-      "startSec": 2510,
+      "startSec": 2460.0416666666665,
       "kind": "worked_example",
       "eyebrow": "DRILL C · ABSOLUTE CONTRADICTION (PAUSE & RULE)",
       "headline": "Coral Samples & Extreme Quantifier: Lock In Your Verdict",
@@ -2601,14 +2682,16 @@
         22.5,
         25.5
       ],
-      "answerReveal": "Statement Grants Access — Now Audit Passage Boundary",
-      "answerOffsetSec": 28,
-      "endSec": 2540,
-      "durationSec": 30
+      "answerReveal": "Check limits.",
+      "answerOffsetSec": 26,
+      "endSec": 2492.1156666666666,
+      "durationSec": 32.074,
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep03-en-s80-drill-c-boundary",
-      "startSec": 2540,
+      "startSec": 2492.1156666666666,
       "kind": "statement",
       "eyebrow": "DRILL C · ANALYZE THE PASSAGE BOUNDARY",
       "headline": "Extreme Quantifier \"ONLY\" Builds an Impenetrable Wall",
@@ -2622,17 +2705,17 @@
         "only",
         "exclusionary boundary"
       ],
-      "endSec": 2564,
-      "durationSec": 24,
+      "endSec": 2515.9306666666666,
+      "durationSec": 23.815,
       "lineOffsetsSec": [
-        6.03,
-        13.95,
-        21.73
+        3.956,
+        11.876,
+        19.656
       ]
     },
     {
       "id": "ep03-en-s81-drill-c-verdict",
-      "startSec": 2564,
+      "startSec": 2515.9306666666666,
       "kind": "worked_example",
       "eyebrow": "DRILL C · FINAL COURTROOM RULING",
       "headline": "Exclusive Restriction Makes Amateur Permission Impossible",
@@ -2646,19 +2729,19 @@
         "Step 2: Absolute boundary directly contradicts the statement’s access."
       ],
       "answerReveal": "Drill C Verdict: FALSE",
-      "answerOffsetSec": 18.65,
+      "answerOffsetSec": 16.761,
       "answerCuePattern": "verdict is false",
-      "endSec": 2588,
-      "durationSec": 24,
-      "highlightOffsetSec": 4.97,
+      "endSec": 2538.0416666666665,
+      "durationSec": 22.111,
+      "highlightOffsetSec": 3.081,
       "stepOffsetsSec": [
-        5.22,
-        14.93
+        3.331,
+        13.041
       ]
     },
     {
       "id": "ep03-en-s82-40-items-fatigue",
-      "startSec": 2588,
+      "startSec": 2538.0416666666665,
       "kind": "statement",
       "eyebrow": "EXAM-DAY OPERATIONAL PHASE",
       "headline": "Executing Courtroom Logic 40 Times Demands Mechanical Pacing",
@@ -2672,8 +2755,8 @@
         "invisible architecture",
         "pacing checklist"
       ],
-      "endSec": 2618,
-      "durationSec": 30,
+      "endSec": 2568.0416666666665,
+      "durationSec": 30.0,
       "lineOffsetsSec": [
         3.25,
         19.97,
@@ -2682,10 +2765,10 @@
     },
     {
       "id": "ep03-en-s83-passage-order-superpower",
-      "startSec": 2618,
+      "startSec": 2568.0416666666665,
       "kind": "statement",
       "eyebrow": "STRUCTURAL ADVANTAGE · PASSAGE ORDER SUPERPOWER",
-      "headline": "TFNG & YNNG Answers ALWAYS Appear in Chronological Order",
+      "headline": "Use question order to narrow your search",
       "lines": [
         "Greatest tactical weapon in Reading: the Passage Order Superpower",
         "Answers for TFNG & YNNG always follow linear chronological order",
@@ -2696,17 +2779,23 @@
         "chronological order",
         "too good to be true"
       ],
-      "endSec": 2648,
-      "durationSec": 30,
+      "endSec": 2598.0416666666665,
+      "durationSec": 30.0,
       "lineOffsetsSec": [
         13.25,
         21.91,
         24.93
-      ]
+      ],
+      "guide": {
+        "subject": "Locate the evidence",
+        "question": "How can neighbouring questions narrow the search?",
+        "cueSec": 3.05,
+        "untilSec": 13.25
+      }
     },
     {
       "id": "ep03-en-s84-linear-progression",
-      "startSec": 2648,
+      "startSec": 2598.0416666666665,
       "kind": "diagram",
       "eyebrow": "UNALTERABLE IELTS DESIGN RULE",
       "headline": "Linear Question Flow Mirrors Linear Text Progression",
@@ -2723,8 +2812,8 @@
         },
         {
           "step": "03",
-          "title": "Anchor Q2",
-          "detail": "Spot Q2 in middle of Paragraph B and answer it"
+          "title": "Q2",
+          "detail": "Paragraph B"
         }
       ],
       "revealCuePatterns": [
@@ -2732,8 +2821,8 @@
         "unalterable",
         "linear progression"
       ],
-      "endSec": 2668,
-      "durationSec": 20,
+      "endSec": 2619.8616666666667,
+      "durationSec": 21.82,
       "revealOffsetsSec": [
         5.81,
         9.87,
@@ -2742,7 +2831,7 @@
     },
     {
       "id": "ep03-en-s84b-anchor-q2-para-b",
-      "startSec": 2668,
+      "startSec": 2619.8616666666667,
       "kind": "statement",
       "eyebrow": "WEAPONIZING PASSAGE ORDER · STEP 1",
       "headline": "Lock Your First Coordinate: Find Q2 in Middle of Paragraph B",
@@ -2756,17 +2845,25 @@
         "paragraph b",
         "answer it"
       ],
-      "endSec": 2690,
-      "durationSec": 22,
+      "endSec": 2643.7096666666666,
+      "durationSec": 23.848,
       "lineOffsetsSec": [
-        10.03,
-        18.17,
-        19.55
-      ]
+        8.21,
+        16.35,
+        17.73
+      ],
+      "guide": {
+        "subject": "Start with the answer you found",
+        "question": "Where would you look for the next one?",
+        "cueSec": 1.98,
+        "untilSec": 8.21
+      },
+      "speechWarranted": true,
+      "pacingReason": "Preserve the final spoken cue and let the learner read it before the next subject."
     },
     {
       "id": "ep03-en-s85-weaponize-skip",
-      "startSec": 2690,
+      "startSec": 2643.7096666666666,
       "kind": "worked_example",
       "eyebrow": "PASSAGE ORDER IN ACTION · GEOGRAPHIC TRAP",
       "headline": "Skip Missing Q3 → Anchor Q4 in Line 1 of Paragraph D",
@@ -2782,21 +2879,21 @@
       ],
       "answerReveal": "Q3 Is Geographically Trapped Between Para B and Para D",
       "answerCuePattern": "geographic coordinates",
-      "endSec": 2716,
-      "durationSec": 26,
-      "highlightOffsetSec": 10.77,
+      "endSec": 2666.0416666666665,
+      "durationSec": 22.332,
+      "highlightOffsetSec": 7.102,
       "stepOffsetsSec": [
-        11.02,
-        11.37
+        7.352,
+        7.702
       ],
-      "answerOffsetSec": 13.17
+      "answerOffsetSec": 9.502
     },
     {
       "id": "ep03-en-s86-missing-from-gap-ng",
-      "startSec": 2716,
+      "startSec": 2666.0416666666665,
       "kind": "diagram",
       "eyebrow": "MATHEMATICAL CERTAINTY FOR NOT GIVEN",
-      "headline": "If Q3 Isn’t Inside the Trapped Window, It Does Not Exist",
+      "headline": "Check the relevant passage before deciding",
       "nodes": [
         {
           "step": "01",
@@ -2805,55 +2902,65 @@
         },
         {
           "step": "02",
-          "title": "Zero Panic",
-          "detail": "Never re-read the entire 2-page article again"
+          "title": "Focus",
+          "detail": "Limit rereading"
         },
         {
           "step": "03",
-          "title": "Certain Ruling",
-          "detail": "Missing from the gap → mark NOT GIVEN cleanly"
+          "title": "Evidence",
+          "detail": "Neither confirmed nor denied"
         }
       ],
       "revealCuePatterns": [
         "bottom half of b",
         "two page article",
-        "mathematical certainty"
+        "rereading"
       ],
-      "endSec": 2746,
-      "durationSec": 30,
+      "endSec": 2699.4216666666666,
+      "durationSec": 33.38,
       "revealOffsetsSec": [
         7.41,
         27.27,
         27.62
-      ]
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep03-en-s87-break-anxiety-loop",
-      "startSec": 2746,
+      "startSec": 2699.4216666666666,
       "kind": "statement",
       "eyebrow": "COMPUTER-TEST ADVANTAGE",
       "headline": "Pair Passage Order With the On-Screen Highlight Function",
       "lines": [
         "Geographic trapping eliminates endless re-scanning & anxiety loops",
-        "On computer tests, pair this logic directly with digital tools",
-        "Your best friend on screen: the bright yellow highlight function"
+        "Mark the evidence on screen.",
+        "Which tool?"
       ],
       "lineCuePatterns": [
         "anxiety loop",
         "digital tools",
-        "highlight tool"
+        "digital tools"
       ],
-      "endSec": 2776,
-      "durationSec": 30,
+      "endSec": 2729.8416666666667,
+      "durationSec": 30.42,
       "lineOffsetsSec": [
-        16.85,
-        27.23,
-        27.87
-      ]
+        13.47,
+        23.85,
+        24.49
+      ],
+      "guide": {
+        "subject": "A passage on screen",
+        "question": "What would help you return to the evidence?",
+        "cueSec": 5.15,
+        "untilSec": 13.47
+      },
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep03-en-s88-crime-scene-tape",
-      "startSec": 2776,
+      "startSec": 2729.8416666666667,
       "kind": "diagram",
       "eyebrow": "BRIGHT YELLOW CRIME-SCENE TAPE",
       "headline": "Visually Fence Off Every Single Paragraph Gap on Screen",
@@ -2879,17 +2986,17 @@
         "crime scene tape",
         "fencing off"
       ],
-      "endSec": 2804,
-      "durationSec": 28,
+      "endSec": 2754.0416666666665,
+      "durationSec": 24.2,
       "revealOffsetsSec": [
-        9.55,
-        17.95,
-        20.67
+        5.75,
+        14.15,
+        16.87
       ]
     },
     {
       "id": "ep03-en-s89-walk-away-sunk-cost",
-      "startSec": 2804,
+      "startSec": 2754.0416666666665,
       "kind": "statement",
       "eyebrow": "STOPPING SUNK-COST FALLACY",
       "headline": "No Evidence Inside the Yellow Tape? Mark NG & Walk Away",
@@ -2903,8 +3010,8 @@
         "walk away",
         "sunk cost"
       ],
-      "endSec": 2830,
-      "durationSec": 26,
+      "endSec": 2780.0416666666665,
+      "durationSec": 26.0,
       "lineOffsetsSec": [
         0.3,
         12.83,
@@ -2913,7 +3020,7 @@
     },
     {
       "id": "ep03-en-s90-90-second-math",
-      "startSec": 2830,
+      "startSec": 2780.0416666666665,
       "kind": "math_board",
       "eyebrow": "UNCOMPROMISING PACING LAW",
       "headline": "The 90-Second Rule: Why Agonizing Breaks the Math",
@@ -2937,47 +3044,57 @@
         "1\\.5 minutes"
       ],
       "result": {
-        "label": "Red Zone",
-        "value": "Never Spend 3 Mins",
-        "explanation": "Spending 3 mins agonizing on 1 statement wrecks your clock"
+        "label": "Pacing",
+        "value": "Move on",
+        "explanation": "Avoid a long stall"
       },
       "resultTone": "terracotta",
       "resultCuePattern": "three minutes",
-      "endSec": 2860,
-      "durationSec": 30,
+      "endSec": 2812.7816666666663,
+      "durationSec": 32.74,
       "itemOffsetsSec": [
         11.93,
         17.05
       ],
-      "resultOffsetSec": 24.87
+      "resultOffsetSec": 24.87,
+      "guide": {
+        "subject": "One difficult item",
+        "question": "When does more searching cost too much time?",
+        "cueSec": 4.39,
+        "untilSec": 11.93
+      },
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep03-en-s91-hitting-the-85s-wall",
-      "startSec": 2860,
+      "startSec": 2812.7816666666663,
       "kind": "statement",
       "eyebrow": "WHEN THE CLOCK HITS 85–90 SECONDS",
       "headline": "Stuck Inside the Window at 90s? Trust the Test Mechanics",
       "lines": [
         "You fenced the exact text, isolated claims & ran the Opposite Test",
         "Clock hits 80s → 85s → 90s with zero clear match or contradiction",
-        "Do not freeze — trust what persistent ambiguity is telling you"
+        "Move on if still uncertain."
       ],
       "lineCuePatterns": [
         "hit a wall",
         "85 seconds",
         "90 seconds"
       ],
-      "endSec": 2890,
-      "durationSec": 30,
+      "endSec": 2843.3916666666664,
+      "durationSec": 30.61,
       "lineOffsetsSec": [
-        0.71,
-        18.31,
-        28.63
-      ]
+        0.15,
+        16.53,
+        25.81
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep03-en-s92-ambiguity-is-answer",
-      "startSec": 2890,
+      "startSec": 2843.3916666666664,
       "kind": "worked_example",
       "eyebrow": "90-SECOND ESCAPE PROTOCOL",
       "headline": "Ambiguity Itself Is the Signal → Mark NG, Flag & Move On",
@@ -2989,22 +3106,22 @@
       ],
       "steps": [
         "Step 1: Recognize persistent ambiguity as a strong NOT GIVEN signal.",
-        "Step 2: Mark NOT GIVEN, flag digitally for end review, move on fast!"
+        "Make your best choice and flag it for review."
       ],
       "answerReveal": "Never Let 1 Ambiguous Item Consume 5 Minutes",
-      "answerCuePattern": "move on",
-      "endSec": 2920,
-      "durationSec": 30,
-      "highlightOffsetSec": 11.05,
+      "answerCuePattern": "return to it",
+      "endSec": 2873.3556666666664,
+      "durationSec": 29.964,
+      "highlightOffsetSec": 7.7,
       "stepOffsetsSec": [
-        21.07,
-        24.83
+        17.72,
+        21.48
       ],
-      "answerOffsetSec": 28.37
+      "answerOffsetSec": 25.02
     },
     {
       "id": "ep03-en-s93-harvest-easy-marks",
-      "startSec": 2920,
+      "startSec": 2873.3556666666664,
       "kind": "statement",
       "eyebrow": "PROTECTING FORWARD MOMENTUM",
       "headline": "Sacrifice 1 Tough Item to Harvest 4 Easy Marks Ahead",
@@ -3018,17 +3135,17 @@
         "four incredibly",
         "forward momentum"
       ],
-      "endSec": 2948,
-      "durationSec": 28,
+      "endSec": 2898.0416666666665,
+      "durationSec": 24.686,
       "lineOffsetsSec": [
-        5.21,
-        13.67,
-        18.89
+        1.896,
+        10.356,
+        15.576
       ]
     },
     {
       "id": "ep03-en-s94-recap-delivery-engine",
-      "startSec": 2948,
+      "startSec": 2898.0416666666665,
       "kind": "roadmap",
       "eyebrow": "EPISODE 03 RECAP · ARCHITECTURE",
       "headline": "2026 Digital Focus, Equating & 4-Step Decision Engine",
@@ -3054,17 +3171,19 @@
         "statistical equating",
         "four-step decision"
       ],
-      "endSec": 2978,
-      "durationSec": 30,
+      "endSec": 2928.7656666666667,
+      "durationSec": 30.724,
       "revealOffsetsSec": [
         3.45,
         17.25,
         26.17
-      ]
+      ],
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep03-en-s95a-recap-5-traps",
-      "startSec": 2978,
+      "startSec": 2928.7656666666667,
       "kind": "diagram",
       "eyebrow": "EPISODE 03 RECAP · FIVE CLASSIC TRAPS",
       "headline": "Quantifiers, Fake Comparisons, Causation, Modality & Ego",
@@ -3090,17 +3209,23 @@
         "cause and effect",
         "outside knowledge"
       ],
-      "endSec": 3006,
-      "durationSec": 28,
+      "endSec": 2958.0226666666667,
+      "durationSec": 29.257,
       "revealOffsetsSec": [
-        10.95,
-        20.49,
-        25.03
-      ]
+        10.226,
+        19.766,
+        24.306
+      ],
+      "guide": {
+        "subject": "Check the scope of the claim",
+        "question": "What changes when a single word changes?",
+        "cueSec": 3.076,
+        "untilSec": 10.226
+      }
     },
     {
       "id": "ep03-en-s95b-recap-l1-pacing",
-      "startSec": 3006,
+      "startSec": 2958.0226666666667,
       "kind": "diagram",
       "eyebrow": "EPISODE 03 RECAP · L1 TRIPWIRES & CLOCK MASTERY",
       "headline": "Semantic Polarity, Double Negatives & 90-Second Control",
@@ -3126,17 +3251,17 @@
         "double negatives",
         "90 second rule"
       ],
-      "endSec": 3032,
-      "durationSec": 26,
+      "endSec": 2982.0416666666665,
+      "durationSec": 24.019,
       "revealOffsetsSec": [
-        5.67,
-        13.89,
-        19.15
+        3.689,
+        11.909,
+        17.169
       ]
     },
     {
       "id": "ep03-en-s96-recap-pacing-shift",
-      "startSec": 3032,
+      "startSec": 2982.0416666666665,
       "kind": "statement",
       "eyebrow": "THE COMPLETE PARADIGM SHIFT",
       "headline": "You No Longer Read to Be Informed — You Adjudicate Evidence",
@@ -3150,8 +3275,8 @@
         "testing center",
         "consume every single day"
       ],
-      "endSec": 3062,
-      "durationSec": 30,
+      "endSec": 3012.0416666666665,
+      "durationSec": 30.0,
       "lineOffsetsSec": [
         1.91,
         9.99,
@@ -3160,7 +3285,7 @@
     },
     {
       "id": "ep03-en-s97-daily-media-courtroom",
-      "startSec": 3062,
+      "startSec": 3012.0416666666665,
       "kind": "comparison",
       "eyebrow": "BEYOND THE EXAM · REAL-WORLD MEDIA LITERACY",
       "headline": "View Daily Feeds & Viral Claims Through the IELTS Justice Court",
@@ -3182,16 +3307,24 @@
         "extreme quantifiers",
         "fake comparisons"
       ],
-      "endSec": 3092,
-      "durationSec": 30,
+      "endSec": 3042.3716666666664,
+      "durationSec": 30.33,
       "revealOffsetsSec": [
         12.65,
         22.69
-      ]
+      ],
+      "guide": {
+        "subject": "A claim in your news feed",
+        "question": "Does its source support the entire statement?",
+        "cueSec": 5.77,
+        "untilSec": 12.65
+      },
+      "speechWarranted": true,
+      "pacingReason": "Allow the preceding spoken point to settle without moving the following example’s timed steps."
     },
     {
       "id": "ep03-en-s98-closing-media-literacy",
-      "startSec": 3092,
+      "startSec": 3042.3716666666664,
       "kind": "hero",
       "eyebrow": "FINAL TAKEAWAY · EP 03 COMPLETE",
       "headline": "The TFNG Matrix Is a Lifelong Tool for Media Literacy",
@@ -3219,12 +3352,12 @@
         "media literacy",
         "band 8\\.5"
       ],
-      "endSec": 3121.807,
-      "durationSec": 29.807,
+      "endSec": 3071.8486666666663,
+      "durationSec": 29.477,
       "revealOffsetsSec": [
-        6.11,
-        15.69,
-        22.75
+        5.78,
+        15.36,
+        22.42
       ]
     }
   ]
