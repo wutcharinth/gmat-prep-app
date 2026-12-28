@@ -1,4 +1,5 @@
-import { VideoTranscript } from './VideoTranscript';
+import captions from '../../shared/captions.json';
+const available: Record<string, string[]> = captions;
 import { IeltsStudyNote } from './IeltsStudyNote';
 import { useEffect, useId, useRef, useState } from 'react';
 import { Share2, Video, X } from 'lucide-react';
@@ -21,6 +22,10 @@ export function OverviewVideo({ lang, isThai, audioPlaying, pauseAudio, mediaKey
   directVideoPath?: string;
   pilotLabel?: string;
 }) {
+  const [cc,setCC] = useState(false);
+  const [failed,setFailed] = useState(false);
+  const [mounted,setMounted] = useState(false);
+  const trackRef = useRef<HTMLTrackElement>(null);
   const [second, setSecond] = useState(0);
   const [open, setOpen] = useState(false);
   const [unavailable, setUnavailable] = useState(false);
@@ -39,6 +44,25 @@ export function OverviewVideo({ lang, isThai, audioPlaying, pauseAudio, mediaKey
   }, [open, audioPlaying, pauseAudio]);
 
   const video = videos[mediaKey];
+  const [releaseSha, file] = available[mediaKey] ?? [];
+  const captioned = !directVideoPath && video && file && releaseSha === video.sha;
+  const captionLang = mediaKey.endsWith('-th') ? 'th' : 'en';
+  const captionName = isThai ? 'คำบรรยาย' : 'Closed captions';
+  useEffect(() => {
+    setCC(false);
+    setMounted(false);
+    setFailed(false);
+  },[open,mediaKey]);
+  useEffect(() => {
+    const track = trackRef.current?.track;
+    const tracks = videoRef.current?.textTracks;
+    if (!mounted || !track || !tracks) return;
+    track.mode = cc ? 'showing' : 'disabled';
+    const sync = () => setCC(track.mode === 'showing');
+    tracks.addEventListener('change',sync);
+    return () => tracks.removeEventListener('change',sync);
+  },[mounted,cc,mediaKey]);
+
   if (!directVideoPath && !video && version === undefined) return null;
   const languageName = lang === 'th' ? (isThai ? 'ไทย' : 'Thai') : (isThai ? 'อังกฤษ' : 'English');
   const title = episodeTitle ?? (isThai ? `วิดีโอภาพรวมฉบับเต็ม · ${languageName}` : `Full overview video · ${languageName}`);
@@ -112,11 +136,20 @@ export function OverviewVideo({ lang, isThai, audioPlaying, pauseAudio, mediaKey
         onTimeUpdate={mediaKey.startsWith('ielts-') ? e => setSecond(Math.floor(e.currentTarget.currentTime)) : undefined}
         onError={() => setUnavailable(true)}
         src={videoPath}
-      />}
+      >
+        {captioned && mounted && <track ref={trackRef} key={file} kind="captions"
+          src={'/captions/'+file+'.vtt'} srcLang={captionLang}
+          label={captionLang === 'th' ? 'ไทย' : 'English'}
+          onError={() => {setCC(false);setMounted(false);setFailed(true)}} />}
+      </video>}
       {open && !unavailable && !directVideoPath && <IeltsStudyNote mediaKey={mediaKey} seconds={second} />}
       {unavailable && <p role="status">{isThai ? 'ไม่สามารถเปิดวิดีโอได้ กรุณาลองอีกครั้ง' : 'The video could not be loaded. Please try again.'}</p>}
       <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '0.5rem', marginTop: '0.75rem' }}>
-        {open && video && !unavailable && !directVideoPath && <VideoTranscript key={mediaKey} mediaKey={mediaKey} sha={video.sha} video={videoRef} thai={isThai} />}
+        {open && captioned && !unavailable && <button type="button" className="btn btn-secondary cc-toggle"
+          aria-label={captionName} aria-pressed={cc}
+          title={isThai ? (cc ? 'ปิดคำบรรยาย' : 'เปิดคำบรรยาย') : (cc ? 'Turn captions off' : 'Turn captions on')}
+          onClick={() => {setFailed(false);setMounted(true);setCC(!cc)}}>CC</button>}
+        {failed && <span role="status">{isThai ? 'โหลดคำบรรยายไม่ได้ กด CC เพื่อลองอีกครั้ง' : 'Captions unavailable. Press CC to retry.'}</span>}
         <button type="button" className="btn btn-secondary" onClick={() => void shareVideo()}>
           <Share2 size={16} aria-hidden="true" />
           {isThai ? 'แชร์วิดีโอ' : 'Share video'}

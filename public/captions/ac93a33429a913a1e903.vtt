@@ -1,0 +1,5819 @@
+WEBVTT
+
+00:00:00.160 --> 00:00:03.388
+So um if you're sitting there
+on test day, right, and you're
+
+00:00:03.388 --> 00:00:06.240
+staring at the hardest math
+section of the GMAT Focus
+
+00:00:06.240 --> 00:00:09.285
+edition and you find yourself
+like reaching for the on
+
+00:00:09.285 --> 00:00:12.500
+screen calculator, I actually
+have some bad news for you.
+
+00:00:12.560 --> 00:00:14.320
+You've already failed the question.
+Exactly.
+
+00:00:14.320 --> 00:00:15.760
+You've completely failed it.
+
+00:00:15.760 --> 00:00:18.944
+And today we're gonna prove to
+you exactly why the elite scores,
+
+00:00:18.944 --> 00:00:21.680
+you know the ones hitting
+that seven oh five plus tier,
+
+00:00:21.680 --> 00:00:23.680
+they don't actually do math.
+Like at all.
+
+00:00:23.680 --> 00:00:26.320
+They do um executive triage.
+
+00:00:26.320 --> 00:00:28.640
+It sounds completely
+counterintuitive, I know.
+
+00:00:28.640 --> 00:00:31.440
+Especially when we're talking
+about a quantitative exam.
+
+00:00:31.440 --> 00:00:33.280
+But it is the absolute truth.
+
+00:00:33.280 --> 00:00:36.103
+I mean the test writers are
+actively trying to bury you
+
+00:00:36.103 --> 00:00:38.720
+in computation just to see
+if you'll take the bait.
+
+00:00:38.720 --> 00:00:40.080
+And most of us do take the bait.
+
+00:00:40.080 --> 00:00:43.233
+I mean we stare at this wall of
+impenetrable text and numbers,
+
+00:00:43.233 --> 00:00:46.080
+and our first instinct is just
+to start grinding through
+
+00:00:46.080 --> 00:00:47.360
+long division.
+Right.
+
+00:00:47.360 --> 00:00:48.960
+But we're gonnaonna fix that today.
+
+00:00:48.960 --> 00:00:51.321
+So welcome to a deep
+dive that is going
+
+00:00:51.321 --> 00:00:53.440
+to fundamentally rewire your brain.
+
+00:00:53.440 --> 00:00:56.367
+Our mission here is
+to unpack a massive,
+
+00:00:56.367 --> 00:00:59.440
+highly curated bilingual
+tie in English, G
+
+00:00:59.440 --> 00:01:01.920
+Mat Focus Edition Master Study Pack.
+
+00:01:01.920 --> 00:01:04.373
+But just to clarify,
+we are extracting the pure
+
+00:01:04.373 --> 00:01:07.140
+concentrated English language
+logic frameworks today.
+
+00:01:07.440 --> 00:01:10.012
+These are the mental models
+designed specifically
+
+00:01:10.012 --> 00:01:12.480
+for achieving a seven oh
+five plus elite score.
+
+00:01:12.480 --> 00:01:15.360
+And you know that score
+distinction really matters.
+
+00:01:15.360 --> 00:01:18.980
+The gap between a six oh five
+and a seven oh five plus
+
+00:01:19.200 --> 00:01:21.200
+isn't about raw intelligence.
+
+00:01:21.200 --> 00:01:24.400
+And it definitely isn't about being
+like a faster human calculator.
+
+00:01:24.400 --> 00:01:24.880
+Yeah.
+
+00:01:24.880 --> 00:01:27.261
+It's entirely about
+the mental models you
+
+00:01:27.261 --> 00:01:29.700
+use to interpret the
+data in front of you.
+
+00:01:29.760 --> 00:01:32.720
+Which is what fascinates me
+about this source material.
+
+00:01:32.720 --> 00:01:35.551
+It doesn't teach you
+math or reading in the
+
+00:01:35.551 --> 00:01:38.580
+traditional sense,
+it teaches you this sort of
+
+00:01:38.720 --> 00:01:39.600
+X-ray vision.
+
+00:01:39.600 --> 00:01:41.040
+Trevor Burrus I love
+that term for it.
+
+00:01:41.040 --> 00:01:41.520
+Right.
+
+00:01:41.520 --> 00:01:44.650
+So my promise to you as you
+listen to this deep dive is that
+
+00:01:44.650 --> 00:01:47.520
+by the time we finish,
+you're going to stop doing brute
+
+00:01:47.520 --> 00:01:49.426
+force math and you're going to start
+
+00:01:49.426 --> 00:01:51.280
+thinking like a ruthless executive.
+
+00:01:51.280 --> 00:01:53.184
+Which is exactly the mindset business
+
+00:01:53.184 --> 00:01:55.140
+schools are screening
+for, by the way.
+
+00:01:55.200 --> 00:01:57.184
+So we're going to
+systematically cover
+
+00:01:57.184 --> 00:01:58.960
+the entire landscape of this exam.
+
+00:01:58.960 --> 00:02:01.463
+We'll examine the core intuition,
+
+00:02:01.463 --> 00:02:04.800
+the inviolable rules,
+literally every single
+
+00:02:04.800 --> 00:02:06.720
+example in our source text.
+
+00:02:06.720 --> 00:02:08.626
+And uh the specific psychological
+
+00:02:08.626 --> 00:02:10.820
+traps the test makers
+lay out for you.
+
+00:02:11.600 --> 00:02:14.000
+Let's um let's not just
+talk about the battles.
+
+00:02:14.000 --> 00:02:16.240
+Let's understand the
+battlefield first.
+
+00:02:16.240 --> 00:02:18.318
+I want to start with the
+overarching intuition
+
+00:02:18.318 --> 00:02:20.080
+for the quantitative
+reasoning section.
+
+00:02:20.080 --> 00:02:21.120
+Okay, let's do it.
+
+00:02:21.120 --> 00:02:25.680
+So the first major concept our
+source tackles is number properties.
+
+00:02:25.680 --> 00:02:28.425
+And I gotta ask, if I'm not
+supposed to be doing tedious
+
+00:02:28.425 --> 00:02:31.120
+multiplication, what exactly
+am I supposed to be doing?
+
+00:02:31.120 --> 00:02:33.360
+You're looking for the
+DNA of the numbers.
+
+00:02:33.360 --> 00:02:35.890
+I mean, if you are doing
+long division on your
+
+00:02:35.890 --> 00:02:38.420
+whiteboard, you've missed
+the structural clue.
+
+00:02:38.560 --> 00:02:39.200
+Okay.
+
+00:02:39.200 --> 00:02:41.248
+The test evaluates
+whether you can break
+
+00:02:41.248 --> 00:02:43.040
+a number down to its core elements.
+
+00:02:43.040 --> 00:02:46.640
+So prime factorization is
+your X-ray vision here.
+
+00:02:46.640 --> 00:02:49.699
+Okay, so um when I see the
+number seventy two, my brain
+
+00:02:49.699 --> 00:02:52.480
+just says, Ooh, a two digit
+integer, slightly less
+
+00:02:52.480 --> 00:02:55.360
+than one hundred.
+What should my brain be doing?
+
+00:02:55.360 --> 00:02:58.320
+It should instantly disassemble it
+into its prime building blocks.
+
+00:02:58.320 --> 00:03:01.040
+Like seventy two isn't
+just seventy two.
+
+00:03:01.040 --> 00:03:03.129
+It's eight times nine, which means
+
+00:03:03.129 --> 00:03:05.680
+it's two cubed times three squared.
+Okay.
+
+00:03:05.680 --> 00:03:06.400
+Wow.
+Right.
+
+00:03:06.400 --> 00:03:09.553
+And the moment you expose
+those prime factors, questions
+
+00:03:09.553 --> 00:03:12.480
+about divisibility, lowest
+common multiple, greatest
+
+00:03:12.480 --> 00:03:13.680
+common divisor.
+
+00:03:13.680 --> 00:03:15.700
+They stop being math problems.
+
+00:03:15.760 --> 00:03:18.320
+What do they become?
+They start being matching games.
+
+00:03:18.320 --> 00:03:20.580
+The structure just
+becomes transparent.
+
+00:03:20.640 --> 00:03:22.876
+It's like looking at the code of the
+
+00:03:22.876 --> 00:03:25.360
+matrix instead of the
+simulated reality.
+
+00:03:25.360 --> 00:03:27.280
+Exactly.
+I can buy that.
+
+00:03:27.280 --> 00:03:29.760
+But uh what about
+ratios and mixtures?
+
+00:03:29.760 --> 00:03:32.482
+Because when I see a problem
+about mixing chemical
+
+00:03:32.482 --> 00:03:35.040
+solutions, my high school
+trauma just kicks in.
+
+00:03:35.040 --> 00:03:37.693
+I immediately want to
+build this massive
+
+00:03:37.693 --> 00:03:40.080
+algebraic equation with X's and Y's.
+
+00:03:40.080 --> 00:03:42.720
+And that's exactly the trap.
+At the
+
+00:03:42.720 --> 00:03:45.523
+705 plus level,
+we abandon the algebra
+
+00:03:45.523 --> 00:03:48.400
+entirely and use uh
+playground analogy.
+
+00:03:48.400 --> 00:03:49.760
+Wait, really?
+Yeah.
+
+00:03:49.760 --> 00:03:51.040
+A playground analogy.
+
+00:03:51.040 --> 00:03:53.360
+Yeah, but just specifically
+uh teeter totter.
+
+00:03:53.360 --> 00:03:56.160
+A teeter totter, like a balance beam?
+Exactly.
+
+00:03:56.160 --> 00:03:58.880
+The source calls this
+the alligation concept.
+
+00:03:58.880 --> 00:04:01.440
+So imagine a literal balance beam.
+
+00:04:01.440 --> 00:04:04.441
+If you're mixing a thirty
+percent alcohol solution with a
+
+00:04:04.441 --> 00:04:07.600
+one hundred percent pure alcohol
+solution, those percentages
+
+00:04:07.600 --> 00:04:10.000
+are the two ends of
+your teeter totter.
+
+00:04:10.000 --> 00:04:11.440
+Okay, I'm picturing it.
+
+00:04:11.440 --> 00:04:13.600
+Thirty on the left,
+a hundred on the right.
+
+00:04:13.600 --> 00:04:14.320
+Right.
+
+00:04:14.320 --> 00:04:17.546
+Now if you add equal amounts
+of both, the balance
+
+00:04:17.546 --> 00:04:20.640
+point, the average,
+is perfectly in the middle.
+
+00:04:20.640 --> 00:04:21.760
+Makes sense.
+
+00:04:21.760 --> 00:04:23.831
+But if you have way
+more of the thirty
+
+00:04:23.831 --> 00:04:25.520
+percent solution, what happens?
+
+00:04:25.520 --> 00:04:27.610
+Well it's like it's
+like a heavier kid
+
+00:04:27.610 --> 00:04:29.920
+sitting on that side
+of the teeter totter.
+
+00:04:29.920 --> 00:04:33.280
+The balance point gets pulled
+closer to the thirty percent side.
+
+00:04:33.280 --> 00:04:34.320
+Precisely.
+
+00:04:34.320 --> 00:04:37.174
+It's a visual physical
+balance based on
+
+00:04:37.174 --> 00:04:40.320
+actual physical distances
+on a number line.
+
+00:04:40.320 --> 00:04:43.221
+That's crazy.
+You just figure out the distances,
+
+00:04:43.221 --> 00:04:45.520
+flip the ratio,
+and you have your volumes.
+
+00:04:45.520 --> 00:04:47.460
+Zero algebra required.
+
+00:04:48.080 --> 00:04:50.880
+so much more sense than setting
+up a system of equations.
+
+00:04:50.880 --> 00:04:53.719
+So um how does this
+visual approach apply to
+
+00:04:53.719 --> 00:04:56.880
+rates and work problems
+like two machines working
+
+00:04:56.880 --> 00:04:59.460
+together or trains leaving
+different stations?
+
+00:04:59.600 --> 00:05:03.680
+Well everything there obeys
+one single inviolable law.
+
+00:05:03.680 --> 00:05:07.280
+Rate multiplied by
+time equals output.
+
+00:05:07.280 --> 00:05:09.680
+Right.
+Classic formula.
+Yeah.
+
+00:05:09.680 --> 00:05:12.000
+But the visual model
+is simply motion.
+
+00:05:12.000 --> 00:05:12.160
+.
+
+00:05:12.160 --> 00:05:14.960
+You're either converging
+or you're chasing.
+
+00:05:14.960 --> 00:05:16.400
+Okay, converging.
+
+00:05:16.400 --> 00:05:17.920
+Like working together.
+
+00:05:17.920 --> 00:05:18.880
+Exactly.
+
+00:05:18.880 --> 00:05:21.865
+If two machines are
+building widgets together,
+
+00:05:21.865 --> 00:05:24.720
+or two trains are driving
+toward each other,
+
+00:05:24.720 --> 00:05:26.640
+their efforts are converging.
+
+00:05:26.640 --> 00:05:29.360
+They're working together to
+close the gap or finish the job.
+
+00:05:29.360 --> 00:05:30.960
+So you add their rates.
+
+00:05:30.960 --> 00:05:33.606
+And if they are working
+against each other,
+
+00:05:33.606 --> 00:05:35.760
+like a train chasing another train.
+
+00:05:35.760 --> 00:05:37.280
+Then it's a chasing model.
+
+00:05:37.280 --> 00:05:40.011
+You just subtract the slower
+rate from the faster rate
+
+00:05:40.011 --> 00:05:42.640
+to find out how quickly the
+gap is actually closing.
+
+00:05:42.640 --> 00:05:44.560
+It's just relative motion.
+
+00:05:44.560 --> 00:05:46.240
+Let me push back a
+little here though.
+
+00:05:46.240 --> 00:05:48.914
+This visual stuff
+sounds great for word
+
+00:05:48.914 --> 00:05:51.520
+problems, but what
+about pure algebra?
+
+00:05:51.520 --> 00:05:54.560
+People hear the word algebra and
+their blood pressure spikes.
+
+00:05:54.560 --> 00:05:57.920
+Oh absolutely it just
+feels inherently abstract.
+
+00:05:57.920 --> 00:06:00.943
+It feels abstract until
+you realize that that at
+
+00:06:00.943 --> 00:06:03.840
+this elite level,
+algebra's really just a hunt
+
+00:06:03.840 --> 00:06:05.520
+for hidden symmetry.
+
+00:06:05.520 --> 00:06:08.320
+Take absolute value, for example.
+Okay.
+
+00:06:08.320 --> 00:06:10.799
+When you see an equation like uh the
+
+00:06:10.799 --> 00:06:13.760
+absolute value of X
+minus C is less than R.
+
+00:06:13.760 --> 00:06:16.547
+See right there,
+you say that, and my brain
+
+00:06:16.547 --> 00:06:19.140
+just hears a scary
+algebraic inequality.
+
+00:06:19.200 --> 00:06:22.240
+But visually, what is absolute value?
+
+00:06:22.240 --> 00:06:23.620
+It's just distance.
+
+00:06:23.840 --> 00:06:26.287
+That terrifying equation
+is literally just
+
+00:06:26.287 --> 00:06:28.560
+a circle or a segment
+on a number line.
+
+00:06:28.560 --> 00:06:32.080
+The C is your center point
+and the R is your radius.
+
+00:06:32.080 --> 00:06:33.360
+Wait, really?
+Yeah.
+
+00:06:33.360 --> 00:06:36.494
+The equation is just asking,
+what are all the numbers that
+
+00:06:36.494 --> 00:06:39.520
+live inside this specific
+radius from this center point?
+
+00:06:39.520 --> 00:06:42.320
+It's a boundary marker,
+not a computation.
+
+00:06:42.320 --> 00:06:45.305
+So the absolute value of
+X minus three is less
+
+00:06:45.305 --> 00:06:48.160
+than five, just means
+stand at the numberber
+
+00:06:48.160 --> 00:06:50.800
+three and walk five steps
+in either direction.
+
+00:06:50.800 --> 00:06:51.760
+Exactly.
+
+00:06:51.760 --> 00:06:54.720
+Ex see, it strips the
+fear away entirely.
+
+00:06:54.720 --> 00:06:55.760
+Wow, okay.
+
+00:06:55.760 --> 00:06:58.450
+The last major quant
+area is combinatorics,
+
+00:06:58.450 --> 00:07:00.640
+you know, probability and counting.
+
+00:07:00.640 --> 00:07:03.760
+And the source calls this
+model the decision switch.
+
+00:07:03.760 --> 00:07:04.880
+What does that mean?
+
+00:07:04.880 --> 00:07:07.587
+So combinatorics overwhelms
+people because they try
+
+00:07:07.587 --> 00:07:10.240
+to memorize twenty different
+permutation formulas.
+
+00:07:10.240 --> 00:07:11.920
+Guilty.
+Right.
+
+00:07:11.920 --> 00:07:15.920
+Instead, just imagine two
+switches on a control board.
+
+00:07:15.920 --> 00:07:17.040
+First switch.
+
+00:07:17.040 --> 00:07:18.560
+Does the order matter?
+
+00:07:18.560 --> 00:07:20.574
+Like are we picking a president and a
+
+00:07:20.574 --> 00:07:22.480
+vice president where titles matter?
+
+00:07:22.480 --> 00:07:25.600
+Or are we just picking a
+committee of three equals?
+
+00:07:25.600 --> 00:07:27.760
+Well if it's a committee,
+order doesn't matter.
+
+00:07:27.760 --> 00:07:28.720
+Right.
+
+00:07:28.720 --> 00:07:31.265
+And the second switch
+is is it faster to
+
+00:07:31.265 --> 00:07:34.320
+calculate what we do want
+or what we don't want?
+
+00:07:34.320 --> 00:07:36.400
+Oh this is the
+compliment rule, right?
+
+00:07:36.400 --> 00:07:36.960
+Exactly.
+
+00:07:36.960 --> 00:07:39.886
+Often calculating the odds
+of an event happening in
+
+00:07:39.886 --> 00:07:42.640
+multiple different ways
+takes like five minutes.
+
+00:07:42.640 --> 00:07:46.800
+But calculating the odds of it
+never happening takes ten seconds.
+
+00:07:46.800 --> 00:07:48.416
+You just find that probability and
+
+00:07:48.416 --> 00:07:50.080
+subtract it from a hundred percent.
+
+00:07:50.080 --> 00:07:51.700
+That is so efficient.
+
+00:07:51.760 --> 00:07:54.230
+Okay, let's pivot away
+from math for a second
+
+00:07:54.230 --> 00:07:56.480
+and look at the verbal
+reasoning section.
+
+00:07:56.480 --> 00:07:58.206
+I have to admit,
+I've always thought of
+
+00:07:58.206 --> 00:08:00.020
+the verbal section as
+essentially a glori
+
+00:08:00.020 --> 00:08:02.520
+a glorified vocabulary
+and grammar test.
+
+00:08:02.520 --> 00:08:03.280
+A lot of people do.
+
+00:08:03.280 --> 00:08:06.960
+Yeah, I figure if you read a lot
+of books, you'll do fine, right?
+
+00:08:06.960 --> 00:08:09.006
+That is probably the most dangerous
+
+00:08:09.006 --> 00:08:11.520
+misconception you can
+carry into the G Met.
+
+00:08:11.520 --> 00:08:13.517
+It is literally what keeps perfectly
+
+00:08:13.517 --> 00:08:15.680
+smart people stuck
+in the six hundreds.
+
+00:08:15.680 --> 00:08:16.400
+Really?
+
+00:08:16.400 --> 00:08:19.200
+Verbal is absolutely
+not a vocabulary test.
+
+00:08:19.200 --> 00:08:21.120
+Let's look at critical reasoning.
+
+00:08:21.120 --> 00:08:22.640
+You shouldn't feel like a reader.
+
+00:08:22.640 --> 00:08:26.160
+You should feel like a defense
+attorney in legal cross examination.
+
+00:08:26.160 --> 00:08:27.920
+A defense attorney.
+How so?
+
+00:08:27.920 --> 00:08:30.369
+How so because every
+single argument in
+
+00:08:30.369 --> 00:08:32.880
+a critical reasoning
+question is flawed.
+
+00:08:32.880 --> 00:08:35.171
+The author provides
+a premise, a fact,
+
+00:08:35.171 --> 00:08:37.680
+and then jumps to a conclusion.
+Okay.
+
+00:08:37.680 --> 00:08:40.545
+In between that fact and
+that conclusion is a hidden
+
+00:08:40.545 --> 00:08:43.520
+logical gap, an assumption
+the author made, but didn't
+
+00:08:43.520 --> 00:08:44.180
+state.
+
+00:08:44.180 --> 00:08:44.460
+and assumption the author
+made but didn't state.
+
+00:08:44.460 --> 00:08:46.129
+Your job isn't to evaluate if the
+
+00:08:46.129 --> 00:08:48.480
+conclusion is true in the real world.
+.
+
+00:08:48.480 --> 00:08:49.520
+Then what is it?
+
+00:08:49.520 --> 00:08:51.880
+Your job is to find that
+invisible five second
+
+00:08:51.880 --> 00:08:54.240
+gap where the author made
+an unwarranted leap.
+
+00:08:54.240 --> 00:08:55.440
+You're poking holes.
+
+00:08:55.440 --> 00:08:57.920
+You're looking for the structural
+weakness in their case.
+
+00:08:57.920 --> 00:08:59.040
+I like that.
+
+00:08:59.040 --> 00:09:01.040
+What about reading comprehension?
+
+00:09:01.040 --> 00:09:04.900
+Our source refers to it
+as an open book map test.
+
+00:09:05.040 --> 00:09:07.440
+Because it is definitely
+not a memory test.
+
+00:09:07.440 --> 00:09:10.786
+Too many test takers try to
+read a dense four hundred-word
+
+00:09:10.786 --> 00:09:13.440
+passage on marine biologyogy
+and like memorize
+
+00:09:13.440 --> 00:09:15.520
+the cellular structures
+being discussed.
+
+00:09:15.520 --> 00:09:16.960
+Yeah, that sounds exhausting.
+
+00:09:16.960 --> 00:09:18.560
+You will fail if you do that.
+
+00:09:18.560 --> 00:09:20.480
+You don't memorize the map.
+
+00:09:20.480 --> 00:09:23.120
+You just need to know
+how the map is laid out.
+
+00:09:23.120 --> 00:09:26.401
+You read for structure,
+for the author's
+
+00:09:26.401 --> 00:09:29.600
+tone, and for pivot
+words like however,
+
+00:09:29.600 --> 00:09:32.080
+yet, or moreover.
+
+00:09:32.080 --> 00:09:35.112
+So you just need to know where
+the information lives so you can
+
+00:09:35.112 --> 00:09:38.240
+quickly navigate back to it when
+a specific question asks for it.
+
+00:09:38.240 --> 00:09:39.120
+Spot on.
+
+00:09:39.120 --> 00:09:41.994
+That brings us to the data
+insights section, which
+
+00:09:41.994 --> 00:09:45.040
+includes data sufficiency
+and multi-source reasoning.
+
+00:09:45.040 --> 00:09:48.580
+You've described this area before
+as executive decision making.
+
+00:09:48.580 --> 00:09:50.598
+making. Right. Think of
+the role of the CEO.
+
+00:09:50.598 --> 00:09:52.800
+If a CEO asks their
+department heads if they can
+
+00:09:52.800 --> 00:09:55.805
+If a CEO asks their department
+heads if they can afford to
+
+00:09:55.805 --> 00:09:59.120
+launch a new product, the CEO
+doesn't sit down with a calculator
+
+00:09:59.120 --> 00:10:01.662
+in a spreadsheet to figure
+out the exact decimal
+
+00:10:01.662 --> 00:10:03.780
+point of next year's
+operational budget.
+
+00:10:04.560 --> 00:10:07.266
+They ask, Do we have
+enough information
+
+00:10:07.266 --> 00:10:10.180
+right now to make a
+firm yes or no choice.
+
+00:10:10.240 --> 00:10:12.746
+So they're evaluating
+the sufficiency of
+
+00:10:12.746 --> 00:10:15.440
+the data, not solving
+for the exact number.
+
+00:10:15.440 --> 00:10:16.000
+Exactly.
+
+00:10:16.000 --> 00:10:18.960
+In data sufficiency,
+you just need to know if the
+
+00:10:18.960 --> 00:10:21.920
+data provided forces a
+single unique mathematical
+
+00:10:21.920 --> 00:10:23.040
+answer.
+
+00:10:24.000 --> 00:10:26.960
+inding what that answer is.
+Wow.
+Yeah.
+
+00:10:26.960 --> 00:10:29.760
+If you calculate the final answer,
+you've wasted precious time.
+
+00:10:29.760 --> 00:10:32.100
+That is a huge mindset shift.
+
+00:10:32.160 --> 00:10:35.460
+Okay, so if those mental
+models are the vision we need,
+
+00:10:35.460 --> 00:10:38.160
+then the next layer down
+would be the physics
+
+00:10:38.160 --> 00:10:39.360
+of this universe.
+
+00:10:39.360 --> 00:10:40.880
+I like that analogy.
+
+00:10:40.880 --> 00:10:42.320
+I like that too.
+Thanks.
+
+00:10:42.320 --> 00:10:45.280
+The fundamental rules derive
+from first principles.
+
+00:10:45.280 --> 00:10:48.408
+Because you know,
+understanding that a rule works
+
+00:10:48.408 --> 00:10:51.280
+is fine, but understanding
+why it works makes
+
+00:10:51.280 --> 00:10:52.720
+it unforgettable.
+
+00:10:52.720 --> 00:10:54.240
+It really does.
+
+00:10:54.240 --> 00:10:57.360
+Let's start with a foundational
+rule in number properties.
+
+00:10:57.360 --> 00:11:00.880
+For any two positive integers,
+let's call them A and B.
+
+00:11:00.880 --> 00:11:03.617
+A multiplied by B is
+exactly equal to their
+
+00:11:03.617 --> 00:11:06.800
+greatest common divisor
+multiplied by their lowest
+
+00:11:06.800 --> 00:11:08.240
+common multiple.
+
+00:11:08.240 --> 00:11:12.340
+Okay, I see that equation in my
+head and my eyes just glaze over
+
+00:11:14.080 --> 00:11:16.320
+Go back to our DNA analogy.
+
+00:11:16.320 --> 00:11:19.700
+Every number is made of prime
+factor building blocks, right
+
+00:11:19.920 --> 00:11:20.320
+?
+
+00:11:20.320 --> 00:11:23.173
+The greatest common
+divisor, the G C D,
+
+00:11:23.173 --> 00:11:25.440
+represents the overlapping DNA.
+
+00:11:25.440 --> 00:11:28.420
+The specific prime blocks
+that both numbers share.
+
+00:11:29.920 --> 00:11:33.129
+The lowest common multiple,
+the L CM, represents the
+
+00:11:33.129 --> 00:11:36.400
+entire combined genetic
+structure of both numbersers,
+
+00:11:36.400 --> 00:11:39.460
+taking the maximum needed
+of each prime block.
+
+00:11:39.680 --> 00:11:40.720
+I'm with you.
+
+00:11:40.720 --> 00:11:43.822
+When you both play the
+overlapping part, the G C D,
+
+00:11:43.822 --> 00:11:46.560
+by the total combined part,
+the L CM, you are
+
+00:11:46.560 --> 00:11:48.559
+perfectly accounting for every single
+
+00:11:48.559 --> 00:11:50.720
+prime factor from both
+original numbers.
+
+00:11:50.720 --> 00:11:52.400
+Oh, that's an accounting trick.
+
+00:11:52.400 --> 00:11:54.368
+You're just making
+sure no prime building
+
+00:11:54.368 --> 00:11:56.000
+blocks get lost or double counted.
+
+00:11:56.000 --> 00:11:57.120
+Exactly.
+
+00:11:57.120 --> 00:12:00.480
+Okay, here's another rule from the
+source that seems like a magic.
+
+00:12:00.480 --> 00:12:03.399
+The product of n consecutive integers
+
+00:12:03.399 --> 00:12:06.560
+is always divisible by n factorial.
+Yep.
+
+00:12:06.560 --> 00:12:07.520
+Always.
+
+00:12:07.520 --> 00:12:10.452
+So any three consecutive
+numbers multiplied together
+
+00:12:10.452 --> 00:12:13.440
+will always be divisible by
+three factorial, which is
+
+00:12:13.440 --> 00:12:15.680
+three times two times one, so six.
+
+00:12:15.680 --> 00:12:16.640
+Why?
+
+00:12:16.640 --> 00:12:19.680
+Think about the natural rhythm
+of numbers on a number line.
+
+00:12:19.680 --> 00:12:22.560
+Multiples of two happen
+every second number.
+
+00:12:22.560 --> 00:12:25.040
+Multiples of three
+happen third number.
+
+00:12:25.040 --> 00:12:25.920
+Sure.
+
+00:12:25.920 --> 00:12:29.356
+If you grab any three numbers
+in a row, say eleven,
+
+00:12:29.356 --> 00:12:32.320
+twelve, and thirteen,
+one of them absolutely
+
+00:12:32.320 --> 00:12:34.400
+must be a multiple of three.
+
+00:12:34.400 --> 00:12:36.800
+Right, because you spanned
+a distance of three.
+
+00:12:36.800 --> 00:12:38.800
+So twelve is the multiple.
+
+00:12:38.800 --> 00:12:41.628
+And because you grab three
+numbers, at least one of
+
+00:12:41.628 --> 00:12:44.400
+them must be even, meaning
+it's a multiple of two.
+
+00:12:44.400 --> 00:12:46.240
+Oh I see where this is going.
+
+00:12:46.240 --> 00:12:48.999
+If your little three number
+set is guaranteed to
+
+00:12:48.999 --> 00:12:52.160
+contain a multiple of three
+and a multiple of two, then
+
+00:12:52.160 --> 00:12:55.010
+the total product of those
+numbers is guaranteed
+
+00:12:55.010 --> 00:12:57.920
+to be divisible by three
+times two, which is six.
+
+00:12:57.920 --> 00:12:59.920
+That is incredibly elegant.
+
+00:12:59.920 --> 00:13:01.973
+Let's look at the
+rule for counting the
+
+00:13:01.973 --> 00:13:03.920
+total number of factors a number has.
+
+00:13:03.920 --> 00:13:06.963
+The textbook rule says do the prime
+
+00:13:06.963 --> 00:13:09.920
+factorization, take the exponents,
+
+00:13:09.920 --> 00:13:11.912
+add plus one to every exponent and
+
+00:13:11.912 --> 00:13:14.080
+then multiply those numbers together.
+
+00:13:14.080 --> 00:13:15.680
+Yep that's the standard formula.
+
+00:13:15.680 --> 00:13:16.800
+But why the plus one?
+
+00:13:16.800 --> 00:13:19.220
+Like why can't I just
+multiply the exponents?
+
+00:13:19.280 --> 00:13:21.781
+This is a a beautiful
+piece of combinatorics
+
+00:13:21.781 --> 00:13:23.600
+hidden inside number properties.
+
+00:13:23.600 --> 00:13:26.482
+When you build a factor of
+a larger number, you are
+
+00:13:26.482 --> 00:13:29.760
+basically walking down a buffet
+line of prime ingredients,
+
+00:13:29.760 --> 00:13:32.180
+making choices about what
+to put on your plate.
+
+00:13:33.600 --> 00:13:36.080
+I like it.
+Let's say your number is twelve.
+
+00:13:36.080 --> 00:13:38.327
+The prime factorization
+is two squared
+
+00:13:38.327 --> 00:13:40.160
+times three to the first power.
+
+00:13:40.160 --> 00:13:44.480
+Okay, so I have two twos and one
+three available at the buffet.
+
+00:13:44.480 --> 00:13:45.120
+Exactly.
+
+00:13:45.120 --> 00:13:48.640
+When building a factor, you have to
+decide how many twos to include.
+
+00:13:48.640 --> 00:13:50.640
+You could choose to
+include both twos.
+
+00:13:50.640 --> 00:13:52.800
+You could choose to include one two.
+
+00:13:52.800 --> 00:13:56.660
+Or crucially, you could
+choose to include zero twos.
+
+00:13:56.800 --> 00:13:57.750
+Ah
+
+00:13:58.480 --> 00:13:59.920
+That's the plus one.
+
+00:13:59.920 --> 00:14:01.680
+It's the choice of
+taking none of them.
+
+00:14:01.680 --> 00:14:03.360
+Yes.
+The zero power choice.
+
+00:14:03.360 --> 00:14:06.660
+You add one to the exponent because
+you must always mathematically
+
+00:14:06.660 --> 00:14:09.760
+account for the option of entirely
+skipping that prime factor.
+
+00:14:09.760 --> 00:14:12.332
+If you don't add the one,
+you aren't counting the
+
+00:14:12.332 --> 00:14:14.800
+factors that don't include
+that specific prime.
+
+00:14:14.800 --> 00:14:17.060
+That makes perfect sense now.
+
+00:14:17.200 --> 00:14:19.440
+Let's shift to rates and percents.
+
+00:14:19.440 --> 00:14:24.160
+Here is a real world trap people
+fall into successive percents.
+
+00:14:24.160 --> 00:14:25.860
+Oh, a classic trap.
+
+00:14:25.920 --> 00:14:28.920
+If a stock portfolio goes
+up twenty percent one year
+
+00:14:28.920 --> 00:14:31.920
+and then drops twenty percent
+the next year, you are
+
+00:14:31.920 --> 00:14:33.920
+not back to where you started.
+
+00:14:33.920 --> 00:14:36.480
+Never add or subtract
+successive percents.
+
+00:14:36.480 --> 00:14:37.760
+It's an illusion.
+
+00:14:37.760 --> 00:14:41.120
+A twenty percent increase means
+your multiplier is one point two.
+
+00:14:41.120 --> 00:14:43.292
+But the following
+year's twenty percent
+
+00:14:43.292 --> 00:14:45.520
+decrease is a multiplier
+of point eight.
+
+00:14:45.520 --> 00:14:46.000
+Right.
+
+00:14:46.000 --> 00:14:49.440
+And you are multiplying point eight
+against a a newly enlarged base.
+
+00:14:49.440 --> 00:14:51.520
+The pie got bigger.
+Exactly.
+
+00:14:51.520 --> 00:14:55.220
+If you multiply one point
+two by point eight, you get.
+
+00:14:56.080 --> 00:14:57.852
+Which means you are at ninety six
+
+00:14:57.852 --> 00:15:00.000
+percent of your original
+starting value.
+
+00:15:00.000 --> 00:15:01.280
+You didn't break even.
+
+00:15:01.280 --> 00:15:03.040
+You took a four percent loss.
+
+00:15:03.040 --> 00:15:05.600
+How about combined work time?
+
+00:15:05.600 --> 00:15:08.646
+The rule for two machines
+working together is machine
+
+00:15:08.646 --> 00:15:11.520
+A's time multiplied by
+machine B's time divided by
+
+00:15:11.520 --> 00:15:11.940
+machine
+
+00:15:11.940 --> 00:15:12.890
+machine A's time multiplied
+by machine B's time
+
+00:15:12.890 --> 00:15:13.880
+divided by machine A's
+time plus machine B's time
+
+00:15:13.880 --> 00:15:14.455
+product over some. Yes.
+But why can't I just average their
+
+00:15:14.455 --> 00:15:15.040
+times? Because you can never
+add or average times directly.
+
+00:15:15.040 --> 00:15:15.520
+Yes.
+
+00:15:15.520 --> 00:15:17.860
+But why can't I just
+average their times?
+
+00:15:17.920 --> 00:15:21.280
+Because you can never add
+or average times directly.
+
+00:15:21.280 --> 00:15:24.213
+If I can paint a fence in
+four hours and you can paint
+
+00:15:24.213 --> 00:15:27.200
+the same fence in six hours,
+working together shouldn't
+
+00:15:27.200 --> 00:15:28.480
+take us five hours.
+
+00:15:28.480 --> 00:15:30.640
+Well no, that would
+mean we slowed down.
+
+00:15:30.640 --> 00:15:32.640
+Exactly.
+We are helping each other.
+
+00:15:32.640 --> 00:15:36.880
+It has to take less time than the
+fastest person working alone.
+
+00:15:36.880 --> 00:15:40.880
+Right, because we're combining
+our speed, not our time.
+
+00:15:40.880 --> 00:15:44.320
+Exactly.
+You can only ever add rates of work.
+
+00:15:44.320 --> 00:15:46.532
+I paint one fourth
+of a fence per hour,
+
+00:15:46.532 --> 00:15:48.800
+you paint one sixth
+of a fence per hour.
+
+00:15:48.800 --> 00:15:51.955
+The product over sum formula is
+just the algebraic shortcut for
+
+00:15:51.955 --> 00:15:54.960
+adding those two fractions
+together and flipping the result.
+
+00:15:54.960 --> 00:15:57.840
+This logic also applies
+to average speed, right?
+
+00:15:57.840 --> 00:16:01.840
+The rule is total distance
+divided by total time.
+
+00:16:01.840 --> 00:16:04.960
+You can never take a simple
+average of two speeds.
+
+00:16:04.960 --> 00:16:05.440
+Never.
+
+00:16:05.440 --> 00:16:07.537
+If you drive to a mountain
+cabin at thirty miles
+
+00:16:07.537 --> 00:16:09.503
+an hour because of traffic,
+and drive home at
+
+00:16:09.503 --> 00:16:11.600
+sixty miles an hour because
+the roads are clear,
+
+00:16:11.600 --> 00:16:14.400
+your average speed for the
+whole trip is not forty five.
+
+00:16:14.400 --> 00:16:17.120
+Why?
+Why?
+45 is perfectly in the middle.
+
+00:16:17.120 --> 00:16:19.320
+Because you spent twice as
+much of your actual time
+
+00:16:19.320 --> 00:16:21.920
+driving at the painfully
+slow speed of 30.
+
+00:16:21.920 --> 00:16:24.640
+You were in the car
+longer going slow.
+
+00:16:24.640 --> 00:16:28.400
+That heavily weights the true average
+down toward the slower speed.
+
+00:16:28.400 --> 00:16:29.520
+Well, of course.
+
+00:16:29.520 --> 00:16:31.670
+Total distance divided
+by total time is the
+
+00:16:31.670 --> 00:16:33.920
+only physically accurate
+way to calculate it.
+
+00:16:33.920 --> 00:16:36.640
+Okay, let's look at some
+strict mathematical rules.
+
+00:16:36.640 --> 00:16:40.160
+In algebra, there's a massive
+warning sign our source highlights.
+
+00:16:40.160 --> 00:16:43.052
+Never multiply or
+divide an inequality
+
+00:16:43.052 --> 00:16:46.020
+by a variable unless
+you know its sign.
+
+00:16:48.080 --> 00:16:49.680
+catches so many people.
+
+00:16:49.680 --> 00:16:52.933
+We all know that if you have
+negative two x is less than ten,
+
+00:16:52.933 --> 00:16:55.760
+when you divide both sides
+by negative two, that less
+
+00:16:55.760 --> 00:16:57.680
+than sign flips to a
+greater than sign.
+
+00:16:57.680 --> 00:16:59.200
+Right, basic algebra.
+
+00:16:59.200 --> 00:17:03.040
+But what if you have the equation
+x times y is less than ten?
+
+00:17:03.040 --> 00:17:06.320
+And you want to isolate x by
+dividing both sides by y.
+
+00:17:06.320 --> 00:17:08.000
+Well I just divide by y.
+
+00:17:08.000 --> 00:17:09.632
+But wait, I don't know if y is a
+
+00:17:09.632 --> 00:17:12.320
+positive number or a negative number.
+Exactly.
+
+00:17:12.320 --> 00:17:15.323
+And because you don't know its
+sign, you literally don't know
+
+00:17:15.323 --> 00:17:18.080
+whether to flip the inequality
+symbol or leave it alone.
+
+00:17:18.080 --> 00:17:20.560
+Wow.
+You are mathematically paralyzed.
+
+00:17:20.560 --> 00:17:22.340
+You cannot make that move.
+
+00:17:22.480 --> 00:17:26.080
+Then we have what the source calls
+the three sacred identities.
+
+00:17:26.080 --> 00:17:29.040
+The most critical one being
+the difference of squares.
+
+00:17:29.040 --> 00:17:35.220
+X squared minus y squared equals
+x minus y times x plus y.
+
+00:17:35.280 --> 00:17:38.160
+You have to train your eyes to
+spot that pattern instantly.
+
+00:17:38.160 --> 00:17:40.240
+It doesn't always
+look like Xs and Ys.
+
+00:17:40.240 --> 00:17:42.880
+Sometimes it looks like a
+massive arithmetic problem.
+
+00:17:42.880 --> 00:17:46.880
+But recognizing it is the key to
+bypassing minutes of calculation.
+
+00:17:46.880 --> 00:17:49.520
+And we touched on the compliment
+rule for probability.
+
+00:17:49.520 --> 00:17:52.661
+If the question asked for
+the probability of getting
+
+00:17:52.661 --> 00:17:55.620
+at least one of something,
+the strict rule is one
+
+00:17:55.680 --> 00:17:58.660
+minus the probability
+of getting none.
+
+00:17:58.880 --> 00:18:01.664
+Because calculating at
+least one in a complex
+
+00:18:01.664 --> 00:18:04.880
+scenario often means
+calculating the odds of getting
+
+00:18:04.880 --> 00:18:07.760
+exactly one, plus exactly
+two, plus exactly three.
+
+00:18:07.760 --> 00:18:08.580
+It takes ages.
+
+00:18:08.580 --> 00:18:09.760
+Exactly one plus exactly two
+plus exactly three it takes
+
+00:18:09.760 --> 00:18:10.940
+ages. Yeah, nobody has time
+for that on the gmat, right?
+
+00:18:11.340 --> 00:18:15.080
+But the only scenario that
+isn't at least one is zero
+
+00:18:16.200 --> 00:18:18.200
+Calculate the zero scenario
+
+00:18:18.240 --> 00:18:20.240
+Subtract from 100% you're done
+
+00:18:20.660 --> 00:18:24.160
+For overlapping sets like Venn
+diagram problems. The formula is
+
+00:18:24.160 --> 00:18:30.480
+ula is total equals group A plus
+Group B minus both plus neither.
+
+00:18:30.480 --> 00:18:32.820
+We're going to put that
+to the test shortly.
+
+00:18:32.960 --> 00:18:36.820
+Now what are the hard and fast
+rules for verbal and data insights?
+
+00:18:38.000 --> 00:18:41.600
+The absolute first rule is
+identify the conclusion.
+
+00:18:41.600 --> 00:18:43.908
+Before you evaluate the
+evidence, you must know
+
+00:18:43.908 --> 00:18:46.020
+exactly what the author
+is trying to prove.
+
+00:18:46.800 --> 00:18:49.520
+Then for necessary
+assumption questions.
+
+00:18:49.520 --> 00:18:52.240
+The golden rule is the negation test.
+
+00:18:52.240 --> 00:18:54.160
+Okay, let's unpack the negation test.
+
+00:18:54.160 --> 00:18:55.440
+I've always found this tricky.
+
+00:18:55.440 --> 00:18:57.200
+How do you actually apply it?
+
+00:18:57.200 --> 00:19:00.364
+You use it when you were stuck
+between two answer choices,
+
+00:19:00.364 --> 00:19:03.200
+and you need to know which
+one the author absolutely
+
+00:19:03.200 --> 00:19:04.880
+needed to be true.
+
+00:19:04.880 --> 00:19:07.760
+You take an answer choice
+and you logically negate it.
+
+00:19:07.760 --> 00:19:09.440
+You state the exact opposite.
+
+00:19:09.440 --> 00:19:10.560
+So you attack it.
+
+00:19:10.560 --> 00:19:11.520
+Yes.
+
+00:19:11.520 --> 00:19:14.496
+If you negate the statement
+and suddenly the author's
+
+00:19:14.496 --> 00:19:17.360
+entire argument falls apart
+and becomes impossible,
+
+00:19:17.360 --> 00:19:21.060
+then congratulations, you've just
+found the necessary assumption.
+
+00:19:21.440 --> 00:19:23.680
+It was acting a load bearing pillar.
+
+00:19:23.680 --> 00:19:26.400
+When you knock it down,
+the roof collapsed.
+
+00:19:26.400 --> 00:19:27.760
+That's the right answer.
+
+00:19:27.760 --> 00:19:29.460
+That's a great visual.
+
+00:19:29.600 --> 00:19:32.340
+And for evaluate the
+argument questions.
+
+00:19:32.480 --> 00:19:34.980
+The rule is the variance test.
+
+00:19:35.040 --> 00:19:38.013
+An evaluate question asks
+you to pick a question
+
+00:19:38.013 --> 00:19:40.800
+that would help judge
+the validity of a plan.
+
+00:19:40.800 --> 00:19:41.780
+Okay.
+Okay.
+
+00:19:41.780 --> 00:19:45.000
+A good evaluating question should
+act like a fork in the road.
+
+00:19:45.000 --> 00:19:47.246
+If you answer yes to
+the proposed question,
+
+00:19:47.246 --> 00:19:49.700
+it should dramatically
+strengthen the argument.
+
+00:19:49.700 --> 00:19:52.540
+If you answer no, it must
+dramatically weaken it.
+
+00:19:52.540 --> 00:19:54.240
+What if it doesn't change anything?
+
+00:19:54.240 --> 00:19:57.027
+If the argument strength
+doesn't change, regardless
+
+00:19:57.027 --> 00:19:59.540
+of whether you say yes
+or no, it's irrelevant.
+
+00:20:00.080 --> 00:20:03.920
+ing comprehension, the rule is
+the five word paragraph map.
+
+00:20:03.920 --> 00:20:05.920
+Just note the structural rule.
+
+00:20:05.920 --> 00:20:09.417
+And for data sufficiency,
+the rule is that a definite
+
+00:20:09.417 --> 00:20:12.320
+always no is one hundred
+percent sufficient.
+
+00:20:12.320 --> 00:20:13.600
+Can you clarify that?
+
+00:20:13.600 --> 00:20:15.360
+People get so confused by this.
+
+00:20:15.360 --> 00:20:19.600
+It's the difference between asking
+a question and evaluating data.
+
+00:20:19.600 --> 00:20:23.280
+If the question asks,
+is X greater than five?
+
+00:20:23.280 --> 00:20:27.600
+And the data provided definitively
+proves that X is exactly two.
+
+00:20:27.600 --> 00:20:31.280
+Then the answer to the question
+is a firm, undeniable no.
+
+00:20:31.280 --> 00:20:33.280
+Right.
+Two is not greater than five.
+
+00:20:33.280 --> 00:20:36.560
+But people feel like no means
+I didn't have enough data.
+
+00:20:36.560 --> 00:20:38.960
+That's wrong.
+You had perfect data.
+
+00:20:38.960 --> 00:20:41.585
+The data was one hundred
+percent sufficient
+
+00:20:41.585 --> 00:20:43.600
+to answer the question with a no.
+
+00:20:43.600 --> 00:20:46.248
+A definite no is
+mathematically identical
+
+00:20:46.248 --> 00:20:48.960
+to a definite yes in
+terms of sufficiency.
+
+00:20:48.960 --> 00:20:51.602
+Okay, knowing the rules
+conceptually is one thing,
+
+00:20:51.602 --> 00:20:54.720
+but applying them under fire
+is where the real test begins.
+
+00:20:54.720 --> 00:20:57.842
+And we are going to look at
+the slow, painful textbook
+
+00:20:57.842 --> 00:21:00.560
+way versus the thirty
+second seven oh five plus
+
+00:21:00.560 --> 00:21:03.040
+shortcut for the examples
+in our source text.
+
+00:21:03.040 --> 00:21:04.480
+I'm ready.
+Let's do it.
+
+00:21:04.480 --> 00:21:06.880
+We aren't going to number
+them or rush through a list.
+
+00:21:06.880 --> 00:21:08.656
+We're going to see how these concepts
+
+00:21:08.656 --> 00:21:10.240
+flow into actual problem solving.
+
+00:21:10.240 --> 00:21:13.360
+Let's start with how number
+properties show up on test day.
+
+00:21:13.360 --> 00:21:14.400
+Example one.
+
+00:21:14.400 --> 00:21:17.701
+Let's say a problem asks if
+n is a positive integer,
+
+00:21:17.701 --> 00:21:20.240
+what is the remainder
+when n cubed minus
+
+00:21:20.240 --> 00:21:22.000
+n is divided by six?
+
+00:21:22.000 --> 00:21:24.459
+The formal algebraic
+method that most prep
+
+00:21:24.459 --> 00:21:26.800
+books teach is to
+factor the expression.
+
+00:21:26.800 --> 00:21:29.120
+You start with n cubed minus n.
+
+00:21:29.120 --> 00:21:31.480
+You factor out the n,
+which gives you n
+
+00:21:31.480 --> 00:21:33.840
+times the quantity n
+squared minus one.
+
+00:21:33.840 --> 00:21:36.665
+Okay, and then my brain
+recognizes n squared
+
+00:21:36.665 --> 00:21:39.520
+minus one as a difference of squares.
+Exactly.
+
+00:21:39.520 --> 00:21:44.800
+So that factors further into n
+minus one times n times n plus one.
+
+00:21:44.800 --> 00:21:46.820
+What does that represent visually?
+
+00:21:46.960 --> 00:21:48.736
+Well that's a number minus one,
+
+00:21:48.736 --> 00:21:51.200
+the number itself,
+and the number plus one.
+
+00:21:51.200 --> 00:21:53.920
+Those are three consecutive
+integers on a number line.
+
+00:21:53.920 --> 00:21:55.760
+And we just established
+the rule for that.
+
+00:21:55.760 --> 00:21:58.017
+Three consecutive integers are always
+
+00:21:58.017 --> 00:22:00.640
+divisible by three
+factorial, which is six.
+
+00:22:00.640 --> 00:22:01.120
+Right.
+
+00:22:01.120 --> 00:22:04.400
+Therefore, if you divide it
+by six, it divides perfectly.
+
+00:22:04.400 --> 00:22:05.920
+The remainder is zero.
+
+00:22:05.920 --> 00:22:08.815
+Okay, that is mathematically
+brilliant, but I would never see
+
+00:22:08.815 --> 00:22:11.520
+that factorization under the
+pressure of a ticking clock.
+
+00:22:11.520 --> 00:22:15.060
+I'd freeze.
+What is the executive shortcut?
+
+00:22:15.120 --> 00:22:17.403
+The shortcut is
+realizing that the test
+
+00:22:17.403 --> 00:22:19.920
+literally told you n
+is a positive integer.
+
+00:22:19.920 --> 00:22:21.920
+They gave you permission
+to pick a number.
+
+00:22:21.920 --> 00:22:24.400
+So pick one.
+Pick two.
+Okay.
+
+00:22:24.400 --> 00:22:26.160
+Two cubed is eight.
+
+00:22:26.160 --> 00:22:28.000
+Minus two is six.
+
+00:22:28.000 --> 00:22:30.160
+Six divided by six has
+a remainder of zero.
+
+00:22:30.160 --> 00:22:31.440
+Verify it with another number.
+
+00:22:31.440 --> 00:22:32.640
+Try three.
+
+00:22:32.640 --> 00:22:34.560
+Three cubed is twenty seven.
+
+00:22:34.560 --> 00:22:36.080
+Minus three is twenty four.
+
+00:22:36.080 --> 00:22:38.240
+Twenty four divided by six is four.
+
+00:22:38.240 --> 00:22:40.400
+With a remainder of zero.
+Wow.
+
+00:22:40.400 --> 00:22:43.440
+I have the answer in fifteen
+seconds without doing any algebra.
+
+00:22:43.440 --> 00:22:45.440
+That's the seven oh
+five plus mindset.
+
+00:22:45.440 --> 00:22:49.520
+Stop trying to prove theorems
+and start testing realities.
+
+00:22:49.520 --> 00:22:52.880
+Okay, so let's look at a
+nightmare units digit problem.
+
+00:22:52.880 --> 00:22:56.051
+Finding the units digit of three
+to the power of forty-three
+
+00:22:56.051 --> 00:22:58.640
+multiplied by seven to the
+power of twenty eight.
+
+00:22:58.640 --> 00:23:01.328
+If I try to do this the
+formal way, the textbook
+
+00:23:01.328 --> 00:23:04.240
+talks about modular residues
+and finding congruence.
+
+00:23:04.240 --> 00:23:05.680
+I don't even know what that means.
+
+00:23:05.680 --> 00:23:08.820
+Modular arithmetic is just the
+mathematics of remainders.
+
+00:23:08.820 --> 00:23:10.340
+Modular arithmetic is just the
+mathematics of remainders.
+
+00:23:10.340 --> 00:23:11.540
+Like how a clock wraps
+around every 12 hours.
+
+00:23:11.540 --> 00:23:11.639
+But it's way too slow for the GMAT.
+
+00:23:11.639 --> 00:23:11.760
+The shortcut relies on
+pattern recognition.
+
+00:23:11.760 --> 00:23:13.860
+But it
+But it's way too slow for the GMAT.
+
+00:23:13.860 --> 00:23:16.120
+The shortcut relies on
+pattern recognition.
+
+00:23:16.780 --> 00:23:19.846
+Units, digits, always
+repeat in a strict cycle.
+
+00:23:19.846 --> 00:23:22.260
+Why do they repeat? Let's map it out.
+
+00:23:22.820 --> 00:23:26.520
+Three to the first is
+three. Three squared is
+
+00:23:26.520 --> 00:23:30.220
+nine. Three cubed is 27,
+which ends in seven.
+
+00:23:30.620 --> 00:23:33.940
+Three to the fourth
+is 81, ends in one.
+
+00:23:34.580 --> 00:23:35.319
+Three to the fifth is 243, and look,
+
+00:23:35.319 --> 00:23:36.160
+we are back to ending
+in three. Oh, well.
+
+00:23:36.160 --> 00:23:39.940
+forty three, and look,
+we are back to ending in three.
+
+00:23:40.640 --> 00:23:43.440
+The cycle is three, nine, seven, one.
+
+00:23:43.440 --> 00:23:45.280
+It repeats every four powers.
+
+00:23:45.280 --> 00:23:47.120
+Okay, so a cycle of four.
+
+00:23:47.120 --> 00:23:48.968
+So I take the massive exponent at
+
+00:23:48.968 --> 00:23:51.040
+forty three, and I divide it by four.
+
+00:23:51.040 --> 00:23:54.260
+The nearest multiple of four is
+forty, so the remainder is three.
+
+00:23:54.260 --> 00:23:54.540
+The nearest multiple of four is
+40, so the remainder is three.
+
+00:23:54.540 --> 00:23:57.057
+Yes. That remainder of
+three tells you exactly
+
+00:23:57.057 --> 00:23:59.300
+where you land in a
+cycle. You are on the
+
+00:23:59.300 --> 00:23:59.765
+third term. The third
+term of the sequence,
+
+00:23:59.765 --> 00:24:00.240
+3971, is the number seven.
+So the first part
+
+00:24:00.240 --> 00:24:02.966
+.
+The third term of the sequence, three
+
+00:24:02.966 --> 00:24:05.520
+nine, seven, one,
+is the number seven.
+
+00:24:05.520 --> 00:24:08.740
+So the first part of our
+problem ends in a seven.
+
+00:24:08.800 --> 00:24:11.440
+Now for the seven to the
+power of twenty-eight part.
+
+00:24:11.440 --> 00:24:14.160
+The powers of seven also
+follow a four-step cycle.
+
+00:24:14.160 --> 00:24:16.320
+Seven, nine, three, one.
+
+00:24:16.320 --> 00:24:18.525
+But when I divide the
+exponent twenty-eight
+
+00:24:18.525 --> 00:24:20.320
+by four, I get a remainder of zero.
+
+00:24:20.320 --> 00:24:21.680
+And here is the trap.
+
+00:24:21.680 --> 00:24:26.340
+A remainder of zero does not
+mean you look for the zeroth
+
+00:24:26.560 --> 00:24:27.360
+term.
+
+00:24:27.360 --> 00:24:29.920
+It means the exponent
+divided perfectly.
+
+00:24:29.920 --> 00:24:31.840
+You completely finished the cycle.
+
+00:24:31.840 --> 00:24:34.640
+So I land on the final
+step of the cycle?
+
+00:24:34.640 --> 00:24:36.080
+Yes.
+The fourth term.
+
+00:24:36.080 --> 00:24:37.040
+Mm-hmm.
+
+00:24:37.040 --> 00:24:39.760
+The fourth term in the
+seventh cycle is one.
+
+00:24:39.760 --> 00:24:42.640
+Now you just multiply the
+two results together.
+
+00:24:42.640 --> 00:24:44.240
+Seven times one is seven.
+
+00:24:44.240 --> 00:24:48.500
+The units digit of that
+massive calculation is seven.
+
+00:24:48.560 --> 00:24:49.840
+Example three.
+
+00:24:49.840 --> 00:24:51.760
+Let's take factorial division.
+
+00:24:51.760 --> 00:24:55.860
+Finding the greatest integer K
+such that ten to the power of K
+
+00:24:56.080 --> 00:24:58.800
+perfectly divides thirty factorial.
+
+00:24:58.800 --> 00:25:01.280
+Thirty factorial is
+a monstrous number.
+
+00:25:01.280 --> 00:25:03.239
+Thirty times twenty nine times twenty
+
+00:25:03.239 --> 00:25:04.880
+eight, all the way down to one.
+
+00:25:04.880 --> 00:25:06.616
+The formal way involves mapping out
+
+00:25:06.616 --> 00:25:08.500
+every single multiple
+of two and five.
+
+00:25:08.500 --> 00:25:08.768
+The formal way involves mapping out
+
+00:25:08.768 --> 00:25:09.060
+every single multiple
+of two and five.
+
+00:25:09.060 --> 00:25:12.080
+Because the ten is created by
+multiplying a two and a five.
+
+00:25:12.080 --> 00:25:14.800
+But mapping both is a waste of time.
+
+00:25:14.800 --> 00:25:17.040
+You need to identify
+the limiting factor.
+
+00:25:17.040 --> 00:25:19.040
+Like a bottleneck in a factory.
+Yeah.
+
+00:25:19.040 --> 00:25:21.065
+If I have one hundred
+car tires but only
+
+00:25:21.065 --> 00:25:23.040
+ten engines, I can
+only build ten cars.
+
+00:25:23.040 --> 00:25:24.400
+The tires are irrelevant.
+
+00:25:24.400 --> 00:25:26.240
+The engines are the bottleneck.
+
+00:25:26.240 --> 00:25:29.400
+Exactly.
+In a massive sequence like thirty
+
+00:25:29.400 --> 00:25:32.000
+factorial, every
+second number is even.
+
+00:25:32.000 --> 00:25:36.160
+You have an absolute mountain
+of two's they are the tires.
+
+00:25:36.160 --> 00:25:36.720
+Okay.
+
+00:25:36.720 --> 00:25:40.400
+But multiples of five only
+happen every fifth number.
+
+00:25:40.400 --> 00:25:42.400
+The fives are the rare engines.
+
+00:25:42.400 --> 00:25:43.920
+They are the bottleneck.
+
+00:25:43.920 --> 00:25:47.600
+You only need to count how many
+fives exist in thirty factorial.
+
+00:25:47.600 --> 00:25:49.760
+But counting them
+still sounds tedious.
+
+00:25:49.760 --> 00:25:51.680
+Five, ten, fifteen.
+
+00:25:51.680 --> 00:25:53.040
+What's the fast way?
+
+00:25:53.040 --> 00:25:54.480
+Continuous division.
+
+00:25:54.480 --> 00:25:56.860
+Take your factorial number thirty,
+
+00:25:56.860 --> 00:25:59.520
+and divide it by the
+bottleneck prime.
+
+00:25:59.520 --> 00:26:02.400
+Five.
+Thirty divided by five is six.
+
+00:26:02.400 --> 00:26:05.440
+That means there are
+six multiples of five.
+
+00:26:05.440 --> 00:26:06.080
+Got it.
+
+00:26:06.080 --> 00:26:09.242
+Now take that result six
+and divide it by five again
+
+00:26:09.242 --> 00:26:12.160
+to find the numbers that
+have extra fives hidden
+
+00:26:12.160 --> 00:26:14.240
+inside them, like twenty five.
+
+00:26:14.240 --> 00:26:17.120
+Six divided by five is
+one with a remainder.
+
+00:26:17.120 --> 00:26:18.400
+Ignore the remainder.
+
+00:26:18.400 --> 00:26:19.920
+Just take the whole numbers.
+
+00:26:19.920 --> 00:26:22.400
+You had six, and then
+you found one more.
+
+00:26:22.400 --> 00:26:24.080
+Six plus one is seven.
+
+00:26:24.080 --> 00:26:28.480
+There are exactly seven fives
+locked inside thirty factorial.
+
+00:26:28.480 --> 00:26:31.600
+Therefore, you can
+only build seven tens.
+
+00:26:31.600 --> 00:26:34.340
+The greatest power is
+ten to the seventh.
+
+00:26:35.360 --> 00:26:37.548
+Let's talk about those dual remainder
+
+00:26:37.548 --> 00:26:39.440
+problems that look like riddles.
+
+00:26:39.440 --> 00:26:42.229
+A positive integer leaves
+a remainder of two when
+
+00:26:42.229 --> 00:26:45.360
+divided by three, and a
+remainder of three when divided
+
+00:26:45.360 --> 00:26:46.080
+by five.
+
+00:26:46.080 --> 00:26:49.120
+What is the remainder when
+it's divided by fifteen?
+
+00:26:49.120 --> 00:26:52.800
+The textbook mentions
+diophantine equations?
+
+00:26:52.800 --> 00:26:55.240
+That's just a fancy
+academic term for an
+
+00:26:55.240 --> 00:26:57.680
+equation with multiple
+unknown integers.
+
+00:26:57.680 --> 00:27:02.160
+You set up three x plus two
+equals five y plus three.
+
+00:27:02.160 --> 00:27:05.120
+It takes forever to
+solve algebraically.
+
+00:27:05.120 --> 00:27:08.240
+The executive shortcut
+is dead simple.
+
+00:27:08.240 --> 00:27:11.700
+List out the candidates for
+the larger divisor first.
+
+00:27:11.760 --> 00:27:12.240
+Okay.
+
+00:27:12.240 --> 00:27:15.840
+The larger divisor is five,
+and it leaves a remainder of three.
+
+00:27:15.840 --> 00:27:18.165
+So the possible numbers are three,
+
+00:27:18.165 --> 00:27:20.900
+eight, thirteen,
+eighteen, twenty three.
+
+00:27:20.900 --> 00:27:21.620
+So the possible numbers
+are 3, 8, 13, 18, 23.
+
+00:27:21.620 --> 00:27:24.320
+Now take that list and just test
+them against the first condition.
+
+00:27:24.320 --> 00:27:27.760
+It has to leave a remainder
+of two when divided by three.
+
+00:27:27.760 --> 00:27:28.800
+Test three.
+
+00:27:28.800 --> 00:27:31.360
+Three divided by three
+has a remainder of zero.
+
+00:27:31.360 --> 00:27:33.360
+No.
+Test eight.
+
+00:27:33.360 --> 00:27:37.040
+Eight divided by three is two
+with a remainder of two, bingo.
+
+00:27:37.040 --> 00:27:38.320
+The number's eight.
+
+00:27:38.320 --> 00:27:40.080
+Now answer the actual question.
+
+00:27:40.080 --> 00:27:43.700
+What's the remainder when
+eight is divided by fifteen?
+
+00:27:43.760 --> 00:27:46.640
+It doesn't divide.
+So the remainder is just eight.
+
+00:27:46.640 --> 00:27:49.454
+That completely bypasses
+all the complex math
+
+00:27:49.454 --> 00:27:52.080
+by just logically
+testing the constraints.
+
+00:27:52.080 --> 00:27:53.280
+Example five.
+
+00:27:53.280 --> 00:27:56.099
+Speaking of bypassing math,
+let's revisit ratios
+
+00:27:56.099 --> 00:27:58.800
+and percents in the
+context of these examples.
+
+00:27:58.800 --> 00:28:02.560
+How do we handle those compounding
+percent changes without algebra?
+
+00:28:02.560 --> 00:28:05.170
+A stock rises twenty
+five percent in month
+
+00:28:05.170 --> 00:28:07.780
+one and drops twenty
+percent in month two.
+
+00:28:07.920 --> 00:28:10.640
+We use the smart number one hundred.
+
+00:28:10.640 --> 00:28:12.800
+Never use X
+.
+
+00:28:12.800 --> 00:28:15.680
+Start your hypothetical stock
+at one hundred dollars.
+
+00:28:15.680 --> 00:28:19.120
+Up twenty five percent takes
+you to one twenty five.
+
+00:28:19.120 --> 00:28:19.840
+Yep.
+
+00:28:19.840 --> 00:28:23.040
+Down twenty percent means
+taking one fifth off.
+
+00:28:23.040 --> 00:28:23.860
+A fifth of one
+
+00:28:23.860 --> 00:28:25.783
+120% means taking 1
+fifth off. A fifth of
+
+00:28:25.783 --> 00:28:27.800
+125 is 25. 125 minus
+25 puts you right back
+
+00:28:27.800 --> 00:28:29.457
+at 100. The net change
+is 0%. Example 6.
+
+00:28:29.457 --> 00:28:31.280
+But what if the numbers
+are uglier? A laptop
+
+00:28:31.280 --> 00:28:32.400
+Example six.
+
+00:28:32.400 --> 00:28:34.320
+But what if the numbers are uglier?
+
+00:28:34.320 --> 00:28:36.701
+A laptop price goes
+up twenty percent and
+
+00:28:36.701 --> 00:28:39.140
+then is discounted by
+twenty five percent.
+
+00:28:39.200 --> 00:28:42.800
+When the smart number gets messy,
+use the fraction shortcut.
+
+00:28:42.800 --> 00:28:46.080
+Translate the percents
+into multiplier fractions.
+
+00:28:46.080 --> 00:28:48.960
+Up twenty percent is
+multiplying by six fifths.
+
+00:28:48.960 --> 00:28:52.080
+Down twenty five percent is
+multiplying by three quarters.
+
+00:28:52.080 --> 00:28:54.160
+Just multiply the fractions together.
+
+00:28:54.160 --> 00:28:57.840
+Let me try.
+Six fifths times three fourths.
+
+00:28:57.840 --> 00:29:00.720
+The numerators,
+six times three is eighteen.
+
+00:29:00.720 --> 00:29:02.880
+The denominators, five
+times four is twenty.
+
+00:29:02.880 --> 00:29:05.280
+So I'm at eighteen twentieths.
+
+00:29:05.280 --> 00:29:08.720
+Reduce it.
+Nine tenths, which is ninety percent.
+
+00:29:08.720 --> 00:29:10.884
+So the final price is
+ninety percent of the
+
+00:29:10.884 --> 00:29:13.200
+original, meaning it's
+a ten percent decrease.
+
+00:29:13.200 --> 00:29:15.360
+That is so much cleaner.
+
+00:29:15.360 --> 00:29:18.080
+Example seven.
+Now how about mixing those solutions?
+
+00:29:18.080 --> 00:29:19.933
+We talked about the
+teeter totter theory
+
+00:29:19.933 --> 00:29:21.600
+earlier, but let's see it in action.
+
+00:29:21.600 --> 00:29:25.440
+A twenty liter tank holds a
+thirty percent alcohol solution.
+
+00:29:25.440 --> 00:29:28.541
+How many liters of pure one
+hundred percent alcohol
+
+00:29:28.541 --> 00:29:31.520
+must be added to raise the
+concentration of fifty
+
+00:29:31.520 --> 00:29:34.720
+percent?
+The algebra for this is brutal.
+
+00:29:34.720 --> 00:29:36.820
+So we draw our teeter totter line.
+
+00:29:36.820 --> 00:29:39.700
+So we draw our teeter-totter
+line on the left end, right 30.
+
+00:29:39.700 --> 00:29:42.180
+On the right end, right 100.
+
+00:29:42.180 --> 00:29:45.100
+Our target balance point
+in the middle is 50.
+
+00:29:45.100 --> 00:29:48.380
+Now just calculate the physical
+distance between those points.
+
+00:29:48.380 --> 00:29:51.853
+From 30 up to 50 is
+the distance of 20 and
+
+00:29:51.853 --> 00:29:55.160
+from 50 up to 100 is
+the distance of 50.
+
+00:29:55.160 --> 00:29:57.960
+Those distances are 20 and 50.
+
+00:29:57.960 --> 00:29:59.032
+The magical shortcut
+here is that the ratio
+
+00:29:59.032 --> 00:30:00.080
+of the volumes needed
+is the exact inverse
+
+00:30:00.080 --> 00:30:05.120
+ratio of the volumes needed is the
+exact inverse of those distances.
+
+00:30:05.120 --> 00:30:06.240
+Flip 'em.
+
+00:30:06.240 --> 00:30:08.000
+Wait, really?
+Just flip 'em.
+
+00:30:08.000 --> 00:30:08.960
+Just flip 'em.
+
+00:30:08.960 --> 00:30:11.661
+The ratio of the thirty
+percent solution to the
+
+00:30:11.661 --> 00:30:14.420
+one hundred percent solution
+is fifty to twenty.
+
+00:30:14.480 --> 00:30:17.680
+Which simplifies to five to two.
+Exactly.
+
+00:30:17.680 --> 00:30:19.756
+You need five parts of the weak stuff
+
+00:30:19.756 --> 00:30:22.000
+for every two parts
+of the strong stuff.
+
+00:30:22.000 --> 00:30:23.760
+No, map that to reality.
+
+00:30:23.760 --> 00:30:26.053
+The problem tells us
+we already have twenty
+
+00:30:26.053 --> 00:30:28.080
+liters of the thirty
+percent solution.
+
+00:30:28.080 --> 00:30:32.160
+That twenty liters represents
+the five parts in our ratio.
+
+00:30:32.160 --> 00:30:34.425
+If five parts equals twenty liters,
+
+00:30:34.425 --> 00:30:36.560
+then one part equals four liters.
+
+00:30:36.560 --> 00:30:39.101
+Therefore the two
+parts of pure alcohol
+
+00:30:39.101 --> 00:30:41.120
+we need must be two times four.
+
+00:30:41.120 --> 00:30:42.560
+Eight liters.
+
+00:30:42.560 --> 00:30:45.140
+We just solved a complex
+mixture problem using
+
+00:30:45.140 --> 00:30:47.440
+nothing but subtraction
+and basic ratios.
+
+00:30:47.440 --> 00:30:49.760
+And we didn't use a single X.
+
+00:30:49.760 --> 00:30:51.920
+Let's look at example eight.
+
+00:30:51.920 --> 00:30:54.800
+A corporate hierarchy ratio problem.
+
+00:30:54.800 --> 00:30:59.440
+In a firm, the ratio of analysts
+to associates is three to four.
+
+00:30:59.440 --> 00:31:02.880
+The ratio of associates to
+managers is six to five.
+
+00:31:02.880 --> 00:31:05.129
+The total headcount
+is somewhere between
+
+00:31:05.129 --> 00:31:07.040
+ninety and one hundred and twenty.
+
+00:31:07.040 --> 00:31:08.960
+How many managers are there?
+
+00:31:08.960 --> 00:31:11.360
+It feels like there isn't enough
+information to solve this.
+
+00:31:11.360 --> 00:31:12.480
+I have two disc
+
+00:31:13.520 --> 00:31:15.200
+You need to build a bridge.
+
+00:31:15.200 --> 00:31:18.400
+The associates are the
+common group in both ratios.
+
+00:31:18.400 --> 00:31:20.400
+In the first ratio, there are four.
+
+00:31:20.400 --> 00:31:22.400
+In the second ratio, there are six.
+
+00:31:22.400 --> 00:31:24.160
+You need to make those numbers match.
+
+00:31:24.160 --> 00:31:26.480
+Find their lowest common multiple.
+
+00:31:26.480 --> 00:31:30.560
+The L CM of four and six is twelve.
+Perfect.
+
+00:31:30.560 --> 00:31:33.840
+Scale both ratios so the
+associates equal twelve.
+
+00:31:33.840 --> 00:31:36.052
+Multiply the first
+ratio, three to four
+
+00:31:36.052 --> 00:31:38.320
+by three, that gives
+you nine to twelve.
+
+00:31:38.320 --> 00:31:40.720
+Multiply the second ratio six to five
+
+00:31:40.720 --> 00:31:43.120
+by two, that gives you twelve to ten.
+
+00:31:43.120 --> 00:31:44.480
+Now they match.
+
+00:31:44.480 --> 00:31:47.710
+So the combined continuous
+ratio is analysts
+
+00:31:47.710 --> 00:31:50.500
+nine, associates twelve,
+managers ten.
+
+00:31:50.720 --> 00:31:52.880
+Here is the executive insight.
+
+00:31:52.880 --> 00:31:54.880
+Add those ratio parts together.
+
+00:31:54.880 --> 00:31:57.840
+Nine plus twelve plus
+ten is thirty-one.
+
+00:31:57.840 --> 00:32:00.880
+Because human beings cannot
+be cut into fractions.
+
+00:32:00.880 --> 00:32:03.120
+The total number of
+employees in the firm
+
+00:32:03.120 --> 00:32:05.360
+must be a perfect
+multiple of thirty one.
+
+00:32:05.360 --> 00:32:06.000
+Ah.
+
+00:32:06.000 --> 00:32:08.323
+And the problem said
+the total headcount
+
+00:32:08.323 --> 00:32:10.240
+is between ninety and one twenty.
+
+00:32:10.240 --> 00:32:12.971
+The only multiple of thirty
+one that fits in that window
+
+00:32:12.971 --> 00:32:15.360
+is thirty one times three,
+which is ninety three.
+
+00:32:15.360 --> 00:32:18.560
+Right.
+Your real world multiplier is three.
+
+00:32:18.560 --> 00:32:20.560
+Now answer this specific question.
+
+00:32:20.560 --> 00:32:21.840
+How many managers?
+
+00:32:21.840 --> 00:32:24.240
+The manager ratio part was ten.
+
+00:32:24.240 --> 00:32:25.600
+Multiply it by three.
+
+00:32:25.600 --> 00:32:27.920
+There are exactly thirty managers.
+
+00:32:27.920 --> 00:32:29.120
+Example nine.
+
+00:32:29.120 --> 00:32:32.800
+Let's apply this visual
+logic to rates and work.
+
+00:32:32.800 --> 00:32:36.000
+If machine A fill the tank
+in six hours and machine B
+
+00:32:36.000 --> 00:32:39.140
+fills it in three hours,
+working together, how long?
+
+00:32:39.200 --> 00:32:41.600
+We use the product over
+sum rule we established.
+
+00:32:41.600 --> 00:32:43.760
+A times B over A plus B.
+
+00:32:43.760 --> 00:32:45.360
+Six times three is eighteen.
+
+00:32:45.360 --> 00:32:46.880
+Six plus three is nine.
+
+00:32:46.880 --> 00:32:48.420
+Eighteen divided by n
+
+00:32:49.520 --> 00:32:50.880
+Okay, that's clean.
+
+00:32:50.880 --> 00:32:52.560
+But what about example ten?
+
+00:32:52.560 --> 00:32:54.320
+What if it's motion?
+
+00:32:54.320 --> 00:32:56.520
+Train A leaves the
+station at eight AM,
+
+00:32:56.520 --> 00:32:58.720
+traveling at sixty
+kilometers per hour.
+
+00:32:58.720 --> 00:33:01.431
+Train B leaves at ten
+AM on a parallel track,
+
+00:33:01.431 --> 00:33:03.840
+traveling at ninety
+kilometers per hour.
+
+00:33:03.840 --> 00:33:06.720
+At what time does B catch A?
+
+00:33:06.720 --> 00:33:08.400
+This is a chasing model.
+
+00:33:08.400 --> 00:33:10.400
+Don't write distance equations.
+
+00:33:10.400 --> 00:33:12.506
+Just look at the reality
+of the situation
+
+00:33:12.506 --> 00:33:14.560
+at the moment the
+chase begins, which is
+
+00:33:14.560 --> 00:33:15.760
+10 AM.
+
+00:33:15.760 --> 00:33:18.800
+Train A has been driving
+for two hours all alone at
+
+00:33:18.800 --> 00:33:20.400
+60 kilometers per hour.
+
+00:33:20.400 --> 00:33:22.800
+So train A has a head start of
+
+00:33:22.800 --> 00:33:24.080
+120 kilometers.
+
+00:33:24.080 --> 00:33:26.000
+That is the physical
+gap between them.
+
+00:33:26.000 --> 00:33:28.240
+Yes.
+Now what is the closing speed?
+
+00:33:28.240 --> 00:33:29.360
+Train B is doing
+
+00:33:29.360 --> 00:33:31.360
+90, but train A is doing
+60.
+
+00:33:31.360 --> 00:33:33.840
+Train B is only shrinking that gap by
+
+00:33:33.840 --> 00:33:35.760
+30 kilometers every hour.
+
+00:33:35.760 --> 00:33:38.891
+So we have a one hundred and
+twenty kilometer gap being
+
+00:33:38.891 --> 00:33:41.680
+eaten up at a rate of
+thirty kilometers per hour.
+
+00:33:41.680 --> 00:33:44.800
+One hundred and twenty divided
+by thirty is four hours.
+
+00:33:44.800 --> 00:33:45.760
+Exactly.
+
+00:33:45.760 --> 00:33:48.560
+The chase takes four hours,
+add that to the ten a.
+
+00:33:48.560 --> 00:33:53.140
+start time, and train B
+catches up at exactly two PM.
+
+00:33:53.200 --> 00:33:54.800
+Example eleven.
+
+00:33:54.800 --> 00:33:58.000
+What if things are working against
+each other in a different way?
+
+00:33:58.000 --> 00:34:01.191
+Like pipe A fills a pool
+in six hours, pipe B
+
+00:34:01.191 --> 00:34:04.240
+fills it in four hours,
+but drain C empties
+
+00:34:04.240 --> 00:34:05.840
+it in twelve hours.
+
+00:34:05.840 --> 00:34:08.900
+If all three are open,
+how long to fill the pool?
+
+00:34:08.960 --> 00:34:11.920
+The textbook will have you adding
+and subtracting fractions.
+
+00:34:11.920 --> 00:34:14.400
+One sixth plus one fourth
+minus one twelfth.
+
+00:34:14.400 --> 00:34:15.360
+It's messy.
+
+00:34:15.360 --> 00:34:19.360
+The shortcut is to invent a
+smart work unit for the pool.
+
+00:34:19.360 --> 00:34:22.500
+Find the lowest common multiple
+of six, four, and twelve.
+
+00:34:22.560 --> 00:34:24.660
+The L CM is twelve.
+
+00:34:24.800 --> 00:34:29.220
+Let's say the pool holds exactly
+twelve imaginary units of water.
+
+00:34:29.680 --> 00:34:32.240
+Now convert everything
+to units per hour.
+
+00:34:32.240 --> 00:34:35.600
+Pi A, which takes six hours,
+fills two units per hour.
+
+00:34:35.600 --> 00:34:38.800
+Pipe B, four hours,
+fills three units per hour.
+
+00:34:38.800 --> 00:34:42.800
+Drain C twelve hours
+removes one unit per hour.
+
+00:34:42.800 --> 00:34:47.760
+So the net rate every hour is
+plus two, plus three, minus one.
+
+00:34:47.760 --> 00:34:49.776
+That equals a net gain of four units
+
+00:34:49.776 --> 00:34:51.680
+of water into the pool every hour.
+
+00:34:51.680 --> 00:34:53.990
+We need to fill a twelve unit pool,
+
+00:34:53.990 --> 00:34:56.960
+so twelve divided by
+four equals three hours.
+
+00:34:56.960 --> 00:35:01.120
+That L CM trick completely
+neutralizes the thread of fractions.
+
+00:35:01.120 --> 00:35:02.400
+Example twelve.
+
+00:35:02.400 --> 00:35:04.640
+Let's see how we neutralize algebra.
+
+00:35:04.640 --> 00:35:07.200
+Let's look at absolute value ranges.
+
+00:35:07.200 --> 00:35:09.704
+How many integer values
+of X satisfy the
+
+00:35:09.704 --> 00:35:12.020
+inequality, the absolute value of two
+
+00:35:12.020 --> 00:35:12.980
+many integer values of x
+satisfy the inequality,
+
+00:35:12.980 --> 00:35:13.880
+the absolute value of
+2x minus 6 is less than
+
+00:35:13.880 --> 00:35:14.800
+10.
+
+00:35:14.800 --> 00:35:17.677
+The first step is to clean
+up the equation so the
+
+00:35:17.677 --> 00:35:20.320
+X is isolated inside the
+absolute value bars.
+
+00:35:20.320 --> 00:35:22.880
+Divide the entire inequality by two.
+
+00:35:22.880 --> 00:35:27.120
+So it becomes the absolute value of
+X minus three is less than five.
+
+00:35:27.120 --> 00:35:29.600
+Stop there.
+Close your eyes.
+
+00:35:29.600 --> 00:35:31.200
+Picture a number line.
+
+00:35:31.200 --> 00:35:32.720
+This is just a circle.
+
+00:35:32.720 --> 00:35:35.200
+The C is your center
+point, which is three.
+
+00:35:35.200 --> 00:35:37.680
+The R is your radius, which is five.
+
+00:35:37.680 --> 00:35:39.775
+So I stand at the
+number three, I walk
+
+00:35:39.775 --> 00:35:41.760
+spaces to the right and I hit eight.
+
+00:35:41.760 --> 00:35:44.880
+I walk spaces to the left
+and I hit negative two.
+
+00:35:44.880 --> 00:35:47.946
+Because the sign is strictly
+less than, you are looking for
+
+00:35:47.946 --> 00:35:50.960
+integers strictly between
+negative two and positive eight.
+
+00:35:50.960 --> 00:35:52.260
+You just count them.
+
+00:35:52.320 --> 00:35:56.240
+Negative one, zero, one, two,
+three, four, five, six, seven.
+
+00:35:56.240 --> 00:35:57.680
+That's nine integers.
+
+00:35:57.680 --> 00:36:00.560
+The visualization makes it foolproof.
+Example
+
+00:36:00.560 --> 00:36:01.040
+13.
+
+00:36:01.040 --> 00:36:03.680
+How about recognizing
+those sacred identities?
+
+00:36:03.680 --> 00:36:05.680
+A problem asks for the value of
+
+00:36:05.680 --> 00:36:07.440
+102 squared minus
+
+00:36:07.440 --> 00:36:10.080
+998 squared, all divided by
+
+00:36:10.080 --> 00:36:12.160
+4000.
+If you try to square
+
+00:36:12.160 --> 00:36:14.470
+1002 on paper, you will
+lose three minutes
+
+00:36:14.470 --> 00:36:16.560
+and probably make an
+arithmetic error.
+
+00:36:16.560 --> 00:36:18.619
+You must recognize the top of that
+
+00:36:18.619 --> 00:36:20.800
+fraction as a difference of squares.
+
+00:36:20.800 --> 00:36:26.480
+A squared minus B squared equals
+A minus B multiplied by A plus B.
+
+00:36:26.480 --> 00:36:27.780
+Okay, let's apply it.
+
+00:36:27.780 --> 00:36:29.727
+Okay, let's apply it.
+1002 minus 998 is just four,
+
+00:36:29.727 --> 00:36:31.440
+and 1002 plus 998 is a
+perfectly round 2000.
+
+00:36:31.440 --> 00:36:33.785
+And one thousand two plus nine ninety
+
+00:36:33.785 --> 00:36:36.320
+eight is a perfectly
+round two thousand.
+
+00:36:36.320 --> 00:36:38.000
+See how beautifully that cleans up?
+
+00:36:38.000 --> 00:36:39.810
+The numerator is just four times two
+
+00:36:39.810 --> 00:36:41.520
+thousand, which is eight thousand.
+
+00:36:41.520 --> 00:36:44.147
+Divide that by the four
+thousand on the bottom,
+
+00:36:44.147 --> 00:36:46.160
+and your final answer is simply two.
+
+00:36:46.160 --> 00:36:47.600
+Example fourteen.
+
+00:36:47.600 --> 00:36:49.680
+What about quadratic ranges?
+
+00:36:49.680 --> 00:36:52.631
+If x squared plus x minus twelve is
+
+00:36:52.631 --> 00:36:55.920
+less than zero,
+what is the range of x?
+
+00:36:55.920 --> 00:36:57.120
+Factor it first.
+
+00:36:57.120 --> 00:36:58.400
+Find the roots.
+
+00:36:58.400 --> 00:37:04.160
+It factors into x plus four times
+x minus three is less than zero.
+
+00:37:04.160 --> 00:37:07.360
+So the roots are negative
+four and positive three.
+
+00:37:07.360 --> 00:37:10.571
+Usually books tell you to draw
+a number line and test numbers
+
+00:37:10.571 --> 00:37:13.360
+in all three zones to see
+which ones yield a negative
+
+00:37:13.360 --> 00:37:16.240
+result.
+Testing zones is inefficient.
+
+00:37:16.240 --> 00:37:18.080
+Visualize the parabola.
+
+00:37:18.080 --> 00:37:21.708
+Because the x squared term
+is positive, this equation
+
+00:37:21.708 --> 00:37:24.720
+forms a U shape,
+a parabola opening upwards.
+
+00:37:24.720 --> 00:37:27.477
+The roots, negative four
+and positive three,
+
+00:37:27.477 --> 00:37:29.920
+are where the curve
+crosses the x axis.
+
+00:37:29.920 --> 00:37:34.240
+The question asks where the
+equation is less than zero.
+
+00:37:34.240 --> 00:37:36.995
+Which physically means where does
+
+00:37:36.995 --> 00:37:40.000
+the parabola dip below ground level?
+
+00:37:40.000 --> 00:37:43.105
+An upward opening
+parabola only dips below
+
+00:37:43.105 --> 00:37:45.840
+ground level strictly between its two
+
+00:37:45.840 --> 00:37:46.960
+roots.
+
+00:37:46.960 --> 00:37:49.440
+So the answer is just immediately.
+
+00:37:49.440 --> 00:37:51.520
+X is between negative four and three.
+
+00:37:51.520 --> 00:37:53.460
+I don't have to test a single number.
+
+00:37:53.520 --> 00:37:54.720
+Exactly.
+
+00:37:54.720 --> 00:37:56.240
+Example fifteen.
+
+00:37:56.240 --> 00:37:58.480
+Let's tackle combinatorics.
+
+00:37:58.480 --> 00:38:00.720
+A coin is flipped four times.
+
+00:38:00.720 --> 00:38:04.340
+What is the probability of
+getting at least one heads?
+
+00:38:04.480 --> 00:38:08.400
+The words at least one
+trigger the compliment rule.
+
+00:38:08.400 --> 00:38:12.640
+I do one minus the
+probability of getting none.
+
+00:38:12.640 --> 00:38:15.680
+Getting no heads means
+getting four tails in a row.
+
+00:38:15.680 --> 00:38:18.080
+The odds of one tail is one half.
+
+00:38:18.080 --> 00:38:19.861
+Four in a row is one half to the
+
+00:38:19.861 --> 00:38:21.920
+fourth power, which is one sixteenth.
+
+00:38:21.920 --> 00:38:26.640
+So one minus one sixteenthh
+gives me fifteen sixteenths.
+
+00:38:26.640 --> 00:38:27.760
+Perfect.
+
+00:38:27.760 --> 00:38:30.560
+Now let's do example
+sixteen, arrangements.
+
+00:38:30.560 --> 00:38:33.595
+In how many ways can
+five executives sit in
+
+00:38:33.595 --> 00:38:36.560
+five chairs in a row
+if Alice and Bob must
+
+00:38:36.560 --> 00:38:38.100
+sit next to each other.
+
+00:38:38.240 --> 00:38:42.320
+The formal textbook method uses
+complex factori subtractions.
+
+00:38:42.320 --> 00:38:44.660
+We use the glue block trick.
+
+00:38:44.720 --> 00:38:47.138
+Take Alice and Bob
+and pretend you glue
+
+00:38:47.138 --> 00:38:49.680
+them together into one
+giant superperson.
+
+00:38:49.680 --> 00:38:52.020
+Now how many objects
+are you arranging?
+
+00:38:52.080 --> 00:38:54.726
+I have the superperson
+plus the three other
+
+00:38:54.726 --> 00:38:57.680
+executives, so I am only
+arranging four objects.
+
+00:38:57.680 --> 00:38:58.320
+Right.
+
+00:38:58.320 --> 00:39:01.600
+You can arrange four objects
+in four factorial ways.
+
+00:39:01.600 --> 00:39:04.800
+Four times three times two
+times one is twenty four ways.
+
+00:39:04.800 --> 00:39:05.680
+But wait.
+
+00:39:05.680 --> 00:39:08.325
+Alice and Bob are glued together,
+but they could swap
+
+00:39:08.325 --> 00:39:10.720
+seats with each other
+inside their little block.
+
+00:39:10.720 --> 00:39:12.340
+Alice on the left or B
+
+00:39:13.040 --> 00:39:15.840
+Exactly.
+You must unglue them at the end.
+
+00:39:15.840 --> 00:39:19.440
+They can arrange themselves in
+two factorial ways, which is two.
+
+00:39:19.440 --> 00:39:21.935
+So you multiply your
+baseline of twenty four
+
+00:39:21.935 --> 00:39:24.260
+by two, there are forty
+eight total ways.
+
+00:39:24.260 --> 00:39:26.180
+There are 48 total ways.
+Example 17.
+
+00:39:26.180 --> 00:39:27.920
+And for overlapping sets.
+
+00:39:27.920 --> 00:39:30.890
+In a class of sixty students,
+thirty eight speak Spanish,
+
+00:39:30.890 --> 00:39:33.600
+thirty speak French,
+and ten speak neither language.
+
+00:39:33.600 --> 00:39:34.980
+How many speak both?
+
+00:39:36.080 --> 00:39:37.600
+ely try to draw a Venn diagram.
+
+00:39:37.600 --> 00:39:38.880
+It's too messy.
+
+00:39:38.880 --> 00:39:41.360
+Just use the linear matrix formula.
+
+00:39:41.360 --> 00:39:46.560
+Total equals group A plus group
+B minus both plus neither.
+
+00:39:46.560 --> 00:39:47.920
+Let's plug it in.
+
+00:39:47.920 --> 00:39:52.080
+Sixty equals thirty eight plus
+thirty minus both plus ten.
+
+00:39:52.080 --> 00:39:55.007
+Thirty eight plus thirty
+plus ten is seventy eight,
+
+00:39:55.007 --> 00:39:57.360
+so sixty equals seventy
+eight minus both.
+
+00:39:57.360 --> 00:40:00.980
+Moving the variables around
+both must be eighteen.
+
+00:40:01.200 --> 00:40:04.480
+You sold it in eight seconds
+without drawing a single circle.
+
+00:40:04.480 --> 00:40:07.520
+Let's move this executive logic
+over to the verbal section.
+
+00:40:07.520 --> 00:40:08.800
+Example eighteen.
+
+00:40:08.800 --> 00:40:10.160
+Critical reasoning.
+
+00:40:10.160 --> 00:40:13.210
+Let's say an argument
+proposes City X installed
+
+00:40:13.210 --> 00:40:16.000
+fifty speed cameras,
+and the following year
+
+00:40:16.000 --> 00:40:18.320
+traffic accidents fell
+eighteen percent.
+
+00:40:18.320 --> 00:40:21.200
+Therefore, speed cameras
+reduce accidents.
+
+00:40:21.200 --> 00:40:23.360
+This is a classic calmal trap.
+
+00:40:23.360 --> 00:40:25.761
+The author assumumes
+that because event
+
+00:40:25.761 --> 00:40:28.100
+B followed event A,
+event A caused it.
+
+00:40:28.100 --> 00:40:28.297
+The author assumes that because event
+
+00:40:28.297 --> 00:40:28.500
+B followed event A,
+event A caused it.
+
+00:40:28.500 --> 00:40:31.100
+Correlation does not equal causation.
+
+00:40:31.100 --> 00:40:33.548
+To weaken this argument,
+you act as the defense
+
+00:40:33.548 --> 00:40:35.580
+attorney and look for
+a third variable.
+
+00:40:35.580 --> 00:40:36.400
+Like what?
+
+00:40:36.400 --> 00:40:39.060
+What else could have
+caused accidents to fall?
+
+00:40:39.060 --> 00:40:39.580
+What else could have
+caused accidents to fall?
+
+00:40:39.580 --> 00:40:41.609
+Maybe the city drastically
+lowered the speed
+
+00:40:41.609 --> 00:40:43.500
+limits, or a major
+highway was closed for
+
+00:40:43.500 --> 00:40:46.500
+construction,
+reducing traffic volume.
+
+00:40:46.500 --> 00:40:47.259
+To strengthen the argument,
+you look for an
+
+00:40:47.259 --> 00:40:48.000
+answer choice that
+rules those alternative
+
+00:40:48.000 --> 00:40:52.160
+look for an answer choice that
+rule those alternative causes out.
+
+00:40:52.160 --> 00:40:53.520
+Example nineteen.
+
+00:40:53.520 --> 00:40:56.660
+Here is a tricky one
+involving numbers in verbal
+
+00:40:56.880 --> 00:40:59.040
+.
+The unit shift trap.
+
+00:40:59.040 --> 00:41:02.293
+Last year the percentage of
+airline complaints involving lost
+
+00:41:02.293 --> 00:41:05.280
+luggage fell from thirty
+percent down to twenty percent.
+
+00:41:05.280 --> 00:41:08.880
+Therefore, the airline successfully
+lost fewer bags last year.
+
+00:41:08.880 --> 00:41:11.060
+What is the necessary assumption?
+
+00:41:11.280 --> 00:41:13.515
+The author is conf
+confusing a relative
+
+00:41:13.515 --> 00:41:15.520
+percentage with an absolute number.
+
+00:41:15.520 --> 00:41:19.520
+Let's use extreme real world
+numbers to break the logic.
+
+00:41:19.520 --> 00:41:23.920
+What if two years ago they had
+exactly one hundred total complaints?
+
+00:41:23.920 --> 00:41:27.140
+Thirty percent of one hundred
+means they lost thirty bags.
+
+00:41:27.200 --> 00:41:30.371
+Okay, but what if last year
+their entire booking system
+
+00:41:30.371 --> 00:41:33.600
+crashed and they received one
+thousand total complaints?
+
+00:41:33.600 --> 00:41:37.520
+Twenty percent of one thousand
+means they lost two hundred bags.
+
+00:41:37.520 --> 00:41:39.839
+The percentage went down, but the
+
+00:41:39.839 --> 00:41:42.720
+absolute number of
+lost bags skyrocketed.
+
+00:41:42.720 --> 00:41:45.452
+So the necessary assumption
+to make the author's
+
+00:41:45.452 --> 00:41:48.240
+argument work must address
+the total denominator.
+
+00:41:48.240 --> 00:41:50.678
+The total base of overall complaints
+
+00:41:50.678 --> 00:41:52.980
+could not have spiked drastically.
+
+00:41:54.080 --> 00:41:56.080
+How about evaluating plans?
+
+00:41:56.080 --> 00:41:58.740
+A gym plans to raise
+its monthly fees by
+
+00:41:58.740 --> 00:42:01.600
+twenty percent to boost
+its overall profit.
+
+00:42:01.600 --> 00:42:03.760
+What is the underlying assumption?
+
+00:42:03.760 --> 00:42:06.160
+This is a plan goal framework.
+
+00:42:06.160 --> 00:42:09.440
+The plan is the fee hike,
+the goal is higher profit.
+
+00:42:09.440 --> 00:42:11.860
+The author assumes there
+won't be a catastroph
+
+00:42:12.240 --> 00:42:12.480
+.
+
+00:42:12.480 --> 00:42:14.815
+Specifically, they must
+assume that customer
+
+00:42:14.815 --> 00:42:17.840
+cancellations won't offset the
+twenty percent price game.
+
+00:42:17.840 --> 00:42:22.180
+If half the gym members quit in
+protest, the plan completely fails.
+
+00:42:23.360 --> 00:42:25.760
+What about using the
+variance test we discussed?
+
+00:42:25.760 --> 00:42:29.018
+Let's say a cafe plans to
+switch to cheaper coffee beans
+
+00:42:29.018 --> 00:42:32.160
+to cut costs by fifteen
+percent without losing profit.
+
+00:42:32.160 --> 00:42:35.600
+Which question is most
+useful to evaluate the plan?
+
+00:42:35.600 --> 00:42:38.880
+Let's test a potential answer
+choice using the variance test.
+
+00:42:38.880 --> 00:42:41.590
+Let's say the choice is
+will customers notice
+
+00:42:41.590 --> 00:42:44.240
+the drop in taste and
+switch to competitors.
+
+00:42:44.240 --> 00:42:46.160
+Now answer it with a yes.
+
+00:42:46.160 --> 00:42:48.015
+If yes, they notice and leave, then
+
+00:42:48.015 --> 00:42:50.240
+revenues crash and the
+plan is a disaster.
+
+00:42:50.240 --> 00:42:51.680
+It weakens the argument.
+
+00:42:51.680 --> 00:42:53.280
+Now answer it with a no.
+
+00:42:53.280 --> 00:42:55.443
+If no, they don't notice,
+then the cafe
+
+00:42:55.443 --> 00:42:57.440
+keeps its customers and saves money.
+
+00:42:57.440 --> 00:42:59.040
+The plan is a massive success.
+
+00:42:59.040 --> 00:43:00.720
+It strengthens the argument.
+
+00:43:00.720 --> 00:43:03.677
+Because the yes and no
+answers swing the outcome in
+
+00:43:03.677 --> 00:43:07.040
+completely opposite directions,
+you have found the perfect
+
+00:43:07.040 --> 00:43:08.740
+evaluating question.
+
+00:43:08.800 --> 00:43:10.240
+Example twenty-two.
+
+00:43:10.240 --> 00:43:12.160
+Let's look at a paradox question.
+
+00:43:12.160 --> 00:43:13.360
+Fact one.
+
+00:43:13.360 --> 00:43:16.640
+New car fuel efficiency
+improved by thirty percent.
+
+00:43:16.640 --> 00:43:19.767
+Fact two, the total amount
+of gasoline consumed
+
+00:43:19.767 --> 00:43:22.960
+by drivers actually
+increased by twelve percent.
+
+00:43:22.960 --> 00:43:24.400
+How do you resolve that?
+
+00:43:24.400 --> 00:43:27.061
+How can cars burn less gas per mile,
+
+00:43:27.061 --> 00:43:30.240
+but the total volume
+of gas burned goes up?
+
+00:43:30.240 --> 00:43:32.360
+You have to build a logical bridge
+
+00:43:32.360 --> 00:43:34.480
+that allows both facts to be true.
+
+00:43:34.480 --> 00:43:37.400
+The only mathematical
+way this happens is if
+
+00:43:37.400 --> 00:43:40.320
+the volume of the activity
+spikes massively.
+
+00:43:40.320 --> 00:43:43.482
+So an answer choice like
+Because gas became cheaper,
+
+00:43:43.482 --> 00:43:46.400
+drivers drove sixty percent
+more miles than last
+
+00:43:46.400 --> 00:43:48.880
+year.
+It perfectly resolves the tension.
+
+00:43:48.880 --> 00:43:52.000
+It allows both surprising
+facts to coexist.
+
+00:43:52.000 --> 00:43:53.360
+Example twenty three.
+
+00:43:53.360 --> 00:43:55.520
+Let's shift to reading comprehension.
+
+00:43:55.520 --> 00:43:57.520
+Say we have a science passage.
+
+00:43:57.520 --> 00:44:00.420
+Paragraph one describes a
+widely accepted model of
+
+00:44:01.360 --> 00:44:04.960
+Paragraph two points out a few
+recent exceptions to the rule.
+
+00:44:04.960 --> 00:44:07.240
+Paragraph three
+suggests modifying but
+
+00:44:07.240 --> 00:44:09.280
+not discarding the original model.
+
+00:44:09.280 --> 00:44:12.660
+A question asks for the primary
+purpose of the passage.
+
+00:44:12.660 --> 00:44:13.540
+A question asks for the primary
+purpose of the passage.
+
+00:44:13.540 --> 00:44:14.900
+Don't reread the passage.
+
+00:44:14.900 --> 00:44:17.120
+Read the opening verbs
+of the answer choices.
+
+00:44:17.120 --> 00:44:21.120
+If a choice starts with to refute
+completely, kill it instantly.
+
+00:44:21.120 --> 00:44:24.880
+Because paragraph three
+specifically says not discarding.
+
+00:44:24.880 --> 00:44:25.360
+Right.
+
+00:44:25.360 --> 00:44:29.600
+If a choice starts with to
+defend unconditionally, kill it.
+
+00:44:29.600 --> 00:44:32.880
+Because paragraph two specifically
+brought up exceptions.
+
+00:44:32.880 --> 00:44:36.080
+You want an answer choice that
+matches the structural nuance.
+
+00:44:36.080 --> 00:44:36.880
+Yes.
+
+00:44:36.880 --> 00:44:42.480
+You want a measured verb like
+to qualify or to refine.
+
+00:44:42.480 --> 00:44:46.660
+The author is refining an
+accepted model based on new data.
+
+00:44:46.720 --> 00:44:47.840
+Example
+2.
+
+00:44:47.840 --> 00:44:50.660
+4 Okay, let's enter the
+data insight section.
+
+00:44:50.660 --> 00:44:52.194
+insight section. Data sufficiency is
+
+00:44:52.194 --> 00:44:53.940
+where the executive
+mindset is tested the
+
+00:44:53.940 --> 00:44:56.020
+hardest. The question
+asks, is x greater
+
+00:44:56.020 --> 00:44:57.840
+than zero? Statement one tells us x
+
+00:44:57.840 --> 00:45:01.220
+Statement one tells X squared
+is greater than four.
+
+00:45:01.220 --> 00:45:02.910
+squared is greater
+than four. Statement
+
+00:45:02.910 --> 00:45:04.340
+two tells us x cubed is less than
+
+00:45:04.340 --> 00:45:07.177
+negative eight.
+Evaluate statement one
+
+00:45:07.177 --> 00:45:09.940
+entirely alone first. If x squared is
+
+00:45:09.940 --> 00:45:12.080
+greater than four, x could be three
+because nine is greater than four and
+
+00:45:12.080 --> 00:45:13.520
+could be three.
+
+00:45:13.520 --> 00:45:16.400
+Because nine is greater than four.
+
+00:45:16.400 --> 00:45:20.420
+And three is indeed greater
+than zero, so that's a yes.
+
+00:45:20.480 --> 00:45:23.280
+But wait, X could also
+be negative three.
+
+00:45:23.280 --> 00:45:25.429
+Negative three squared
+is positive nine,
+
+00:45:25.429 --> 00:45:27.040
+which works for the statement.
+
+00:45:27.040 --> 00:45:29.920
+But negative three is
+not greater than zero.
+
+00:45:29.920 --> 00:45:31.217
+So that's a no.
+statement but negative three is not
+
+00:45:31.217 --> 00:45:31.660
+greater than zero so
+that's a no. A yes
+
+00:45:31.660 --> 00:45:33.847
+and a no means the
+data is insufficient.
+
+00:45:33.847 --> 00:45:35.980
+Now wipe your memory
+completely, forget
+
+00:45:36.080 --> 00:45:38.560
+statement one.
+Look only at statement two.
+
+00:45:38.560 --> 00:45:41.460
+X cubed is less than negative eight.
+
+00:45:41.520 --> 00:45:44.720
+Well because it's an odd power,
+it preserves the negative sign.
+
+00:45:44.720 --> 00:45:47.600
+A positive number cubed
+would be positive, so x
+
+00:45:47.600 --> 00:45:50.480
+must be a negative number,
+like negative three.
+
+00:45:50.480 --> 00:45:52.480
+So answer the core question.
+
+00:45:52.480 --> 00:45:54.480
+Is X greater than zero?
+
+00:45:54.480 --> 00:45:57.280
+If X has to be negative,
+then the answer is
+
+00:45:57.280 --> 00:46:00.080
+a definitive one hundred
+percent always no.
+
+00:46:00.080 --> 00:46:02.432
+And as we established,
+an always know is
+
+00:46:02.432 --> 00:46:04.960
+entirely sufficient to
+answer the question.
+
+00:46:04.960 --> 00:46:06.720
+The data did its job perfectly.
+
+00:46:06.720 --> 00:46:08.880
+Statement two alone is sufficient.
+
+00:46:08.880 --> 00:46:10.400
+Example twenty five.
+
+00:46:10.400 --> 00:46:13.520
+Let's test the frozen
+trick on inequalities.
+
+00:46:13.520 --> 00:46:15.920
+Is X squared greater than X?
+
+00:46:15.920 --> 00:46:19.360
+Statement one says,
+X is less than one.
+
+00:46:19.360 --> 00:46:22.900
+Statement two says,
+X is less than zero.
+
+00:46:22.960 --> 00:46:26.054
+Frozen is an acronym to
+remind you of the weird
+
+00:46:26.054 --> 00:46:29.280
+numbers that G Mat tests
+fractions, repeats, one,
+
+00:46:29.280 --> 00:46:32.080
+zero, extremes, and negatives.
+
+00:46:32.080 --> 00:46:33.840
+Test statement one alone.
+
+00:46:33.840 --> 00:46:35.680
+X is less than one.
+
+00:46:35.680 --> 00:46:38.640
+Let's plug in a fraction,
+like one half.
+
+00:46:38.640 --> 00:46:42.960
+Is one half squared, which is one
+quarter, greater than one half?
+
+00:46:42.960 --> 00:46:43.920
+No.
+
+00:46:43.920 --> 00:46:46.720
+Now let's plug in a negative
+number, like negative two.
+
+00:46:46.720 --> 00:46:48.968
+Is negative two squared, which is
+
+00:46:48.968 --> 00:46:51.760
+positive four, greater
+than negative two?
+
+00:46:51.760 --> 00:46:54.160
+Yes.
+A yes and a no.
+
+00:46:54.160 --> 00:46:55.520
+Insufficient.
+
+00:46:55.520 --> 00:46:57.520
+Move to statement two alone.
+
+00:46:57.520 --> 00:46:59.280
+X is less than zero.
+
+00:46:59.280 --> 00:47:01.860
+This means X is strictly negative.
+
+00:47:01.920 --> 00:47:05.920
+A negative number squared always
+becomes a positive number.
+
+00:47:05.920 --> 00:47:08.880
+Is a positive number greater
+than a negative number?
+
+00:47:08.880 --> 00:47:12.160
+Always.
+So it's an always yes.
+
+00:47:12.160 --> 00:47:14.980
+Statement two alone is sufficient.
+
+00:47:15.040 --> 00:47:17.360
+Now for example twenty six.
+
+00:47:17.360 --> 00:47:20.240
+The most dangerous trap
+in data sufficiency.
+
+00:47:20.240 --> 00:47:21.920
+The C trap.
+
+00:47:21.920 --> 00:47:23.440
+Okay, here's the scenario.
+
+00:47:23.440 --> 00:47:26.311
+Maya buys notebooks for
+seven dollars each and
+
+00:47:26.311 --> 00:47:29.120
+pens for three dollars
+each, spending exactly
+
+00:47:29.120 --> 00:47:30.640
+$25 total.
+
+00:47:30.640 --> 00:47:34.080
+The question asks, How many
+notebooks did she buy?
+
+00:47:34.080 --> 00:47:37.600
+Statement one says she bought
+at least one of each item.
+
+00:47:37.600 --> 00:47:41.760
+Statement two says she bought
+fewer than ten items total.
+
+00:47:41.760 --> 00:47:45.440
+A six hundred level thinker sees
+one equation with two variables.
+
+00:47:45.440 --> 00:47:49.040
+Seven N plus three P
+equals twenty five.
+
+00:47:49.040 --> 00:47:51.755
+Their high school algebra
+brain screams that one
+
+00:47:51.755 --> 00:47:54.640
+equation with two variables
+is impossible to solve.
+
+00:47:54.640 --> 00:47:57.297
+They instantly assume
+they need more data,
+
+00:47:57.297 --> 00:48:00.080
+so they combine both
+statements and guess C.
+
+00:48:00.080 --> 00:48:01.200
+But wait.
+
+00:48:01.200 --> 00:48:02.720
+These are physical items.
+
+00:48:02.720 --> 00:48:05.280
+Maya cannot buy one
+point four notebooks.
+
+00:48:05.280 --> 00:48:08.240
+The variables are restricted
+to positive integers.
+
+00:48:08.240 --> 00:48:10.960
+Exactly.
+So test the math.
+
+00:48:10.960 --> 00:48:13.760
+Always start with the
+larger coefficient, seven.
+
+00:48:13.760 --> 00:48:16.960
+If n is one, seven times
+one is seven dollars.
+
+00:48:16.960 --> 00:48:21.120
+Twenty five total minus seven
+leaves eighteen dollars for pens.
+
+00:48:21.120 --> 00:48:24.640
+Can you buy three dollar pens
+with exactly eighteen dollars?
+
+00:48:24.640 --> 00:48:26.800
+Yes.
+You can buy exactly six pens.
+
+00:48:26.800 --> 00:48:28.720
+What if she bought two notebooks?
+
+00:48:28.720 --> 00:48:31.600
+That's fourteen dollars,
+leaving eleven dollars.
+
+00:48:31.600 --> 00:48:33.680
+Eleven isn't divisible by three.
+
+00:48:33.680 --> 00:48:35.760
+What if N is three?
+
+00:48:35.760 --> 00:48:38.480
+That's twenty-one dollars,
+leaving four dollars.
+
+00:48:38.480 --> 00:48:39.600
+Not divisible.
+
+00:48:39.600 --> 00:48:42.775
+N equals one and P equals
+six is the only integer
+
+00:48:42.775 --> 00:48:46.080
+solution that mathematically
+exists in the universe
+
+00:48:46.080 --> 00:48:47.360
+for that equation.
+
+00:48:47.360 --> 00:48:48.580
+The initial question
+
+00:48:48.800 --> 00:48:50.720
+provided all the
+restrictions you needed.
+
+00:48:50.720 --> 00:48:53.620
+It was already solved before you
+even looked at the statements.
+
+00:48:53.620 --> 00:48:54.225
+was already solved
+before you even looked
+
+00:48:54.225 --> 00:48:54.860
+at the statements.
+Therefore, any statement
+
+00:48:54.860 --> 00:48:57.168
+that simply agrees with this reality
+
+00:48:57.168 --> 00:48:59.540
+is technically sufficient on its own.
+
+00:48:59.540 --> 00:49:00.677
+Statement 1 says at
+least one of each. Well,
+
+00:49:00.677 --> 00:49:01.840
+1 in 6 fits that.
+Statement 2 says fewer than
+
+00:49:01.840 --> 00:49:03.840
+Well, one in six fits that.
+
+00:49:03.840 --> 00:49:06.980
+Statement two says fewer
+than ten items total.
+
+00:49:09.120 --> 00:49:12.160
+So both statements are
+independently sufficient.
+
+00:49:12.160 --> 00:49:14.080
+The answer is D.
+
+00:49:14.080 --> 00:49:16.230
+If you don't test the
+integer restrictions,
+
+00:49:16.230 --> 00:49:19.200
+you walk right into the trap.
+Example
+27.
+
+00:49:19.200 --> 00:49:22.000
+Let's finish with the visual
+data insights questions.
+
+00:49:22.000 --> 00:49:23.360
+Table analysis.
+
+00:49:23.360 --> 00:49:25.403
+You get a spreadsheet of seven stores
+
+00:49:25.403 --> 00:49:27.280
+showing revenue and profit margin.
+
+00:49:27.280 --> 00:49:29.844
+The question asks if the
+store with the median
+
+00:49:29.844 --> 00:49:32.240
+revenue also has the
+highest profit margin.
+
+00:49:32.240 --> 00:49:34.066
+The slow way is to scan the numbers
+
+00:49:34.066 --> 00:49:35.840
+and try to rank them in your head.
+
+00:49:35.840 --> 00:49:37.680
+Do not calculate anything.
+
+00:49:37.680 --> 00:49:39.040
+You are on a computer.
+
+00:49:39.040 --> 00:49:41.920
+Hit the sort button on
+the revenue column.
+
+00:49:41.920 --> 00:49:45.280
+Because there are seven stores,
+the median is exactly in the middle.
+
+00:49:45.280 --> 00:49:46.960
+So it's the fourth row down.
+
+00:49:46.960 --> 00:49:48.720
+I just look at that specific store's
+
+00:49:48.720 --> 00:49:50.480
+margin and compare it to the others.
+
+00:49:50.480 --> 00:49:51.680
+Done in seconds.
+
+00:49:51.680 --> 00:49:53.120
+Example twenty eight.
+
+00:49:53.120 --> 00:49:55.360
+Let's do graphics interpretation.
+
+00:49:55.360 --> 00:49:58.880
+A bar chart shows electric vehicle
+output over four quarters.
+
+00:49:58.880 --> 00:50:00.480
+Q one is twelve units.
+
+00:50:00.480 --> 00:50:02.000
+Q two is fifteen.
+
+00:50:02.000 --> 00:50:04.880
+Q three is eighteen,
+Q four is twenty seven.
+
+00:50:04.880 --> 00:50:08.480
+Which quarter over quarter
+percent jump was the greatest.
+
+00:50:08.480 --> 00:50:10.160
+Use visual ratios.
+
+00:50:10.160 --> 00:50:11.600
+Don't open the calculator.
+
+00:50:11.600 --> 00:50:15.840
+Q one to Q two is an increase of
+three units on a base of twelve.
+
+00:50:15.840 --> 00:50:18.960
+Three twelfth is a quarter,
+so twenty five percent.
+
+00:50:18.960 --> 00:50:19.360
+Right.
+
+00:50:19.360 --> 00:50:23.120
+Q two to Q three is an increase
+of three on a base of fifteen.
+
+00:50:23.120 --> 00:50:24.340
+Three fifteent
+
+00:50:26.480 --> 00:50:31.120
+Q three to Q four is an increase
+of nine on a base of eighteen.
+
+00:50:31.120 --> 00:50:33.520
+Nine eighteenths is exactly one half.
+
+00:50:33.520 --> 00:50:35.840
+That is a massive fifty percent jump.
+
+00:50:35.840 --> 00:50:37.940
+Q four wins easily.
+
+00:50:39.680 --> 00:50:41.360
+Two part analysis.
+
+00:50:41.360 --> 00:50:44.348
+A logistics company uses
+standard containers that hold
+
+00:50:44.348 --> 00:50:47.280
+twelve pallets and express
+containers that hold eight
+
+00:50:47.280 --> 00:50:48.240
+pallets.
+
+00:50:48.240 --> 00:50:50.991
+You are required to ship
+exactly one hundred
+
+00:50:50.991 --> 00:50:53.680
+pallets using exactly
+ten total containers.
+
+00:50:53.680 --> 00:50:56.337
+You must select the number
+of standard containers in
+
+00:50:56.337 --> 00:50:59.300
+column A and the number of
+express containers in column B.
+
+00:50:59.360 --> 00:51:02.020
+So shipping one hundred
+pallets and ten containers.
+
+00:51:02.020 --> 00:51:03.492
+So shipping 100 pallets
+and 10 containers,
+
+00:51:03.492 --> 00:51:05.000
+that averages out to
+exactly 10 pallets per
+
+00:51:05.000 --> 00:51:07.601
+container. Use the
+teeter-totter balance trick
+
+00:51:07.601 --> 00:51:09.920
+again. Your two options
+are 12 and 8. The
+
+00:51:09.920 --> 00:51:12.960
+The mathematical average
+you need is exactly ten.
+
+00:51:12.960 --> 00:51:16.800
+Where is ten on the number
+line between eight and twelve?
+
+00:51:16.800 --> 00:51:19.440
+It is the exact perfect midpoint.
+
+00:51:19.440 --> 00:51:21.985
+Since the balance point is
+perfectly in the middle,
+
+00:51:21.985 --> 00:51:24.480
+the weights on both sides
+must be perfectly equal.
+
+00:51:24.480 --> 00:51:27.120
+You need a fifty fifty
+split of the containers.
+
+00:51:27.120 --> 00:51:30.880
+So I need five standard containers
+and five express containers.
+
+00:51:30.880 --> 00:51:33.746
+But wait, in a two part
+analysis grid, am I allowed
+
+00:51:33.746 --> 00:51:36.500
+to select the exact same
+number for both columns?
+
+00:51:36.560 --> 00:51:39.600
+Yes.
+That is the TPA illusion.
+
+00:51:39.600 --> 00:51:43.360
+Test takers think column A and
+column B must be different answers.
+
+00:51:43.360 --> 00:51:45.300
+They absolutely do not have to be.
+
+00:51:46.560 --> 00:51:48.960
+We've covered a tremendous
+amount of ground.
+
+00:51:48.960 --> 00:51:52.096
+To really solidify these neural
+pathways, let's run through some
+
+00:51:52.096 --> 00:51:55.280
+rapid fire mental drills drawn
+directly from our source material.
+
+00:51:55.280 --> 00:51:56.720
+I'll pose the scenario.
+
+00:51:56.720 --> 00:51:58.893
+I want you listening
+to pause the audio and
+
+00:51:58.893 --> 00:52:01.520
+anticipate the answer,
+and then we'll break it down.
+
+00:52:01.520 --> 00:52:03.840
+Drill one.
+Let's start with factorials.
+
+00:52:03.840 --> 00:52:05.760
+We talked about finding zeros.
+
+00:52:05.760 --> 00:52:08.960
+Let's say I need to find the
+number of trailing zeros in
+
+00:52:08.960 --> 00:52:10.560
+25 factorial.
+
+00:52:10.560 --> 00:52:12.100
+Pause and think.
+
+00:52:12.720 --> 00:52:13.200
+Okay.
+
+00:52:13.200 --> 00:52:17.060
+My instinct is just to divide by
+five and say there are five zeros.
+
+00:52:17.200 --> 00:52:19.360
+But you'd be missing one.
+You do
+
+00:52:19.360 --> 00:52:21.680
+25 divided by five,
+which gives you five.
+
+00:52:21.680 --> 00:52:24.160
+But remember the
+continuous division rule.
+
+00:52:24.160 --> 00:52:26.184
+Because twenty five is five squared,
+
+00:52:26.184 --> 00:52:28.320
+it has an extra five
+hidden inside it.
+
+00:52:28.320 --> 00:52:30.000
+You have to divide your result again.
+
+00:52:30.000 --> 00:52:33.040
+Twenty five divided by twenty
+five gives you one bonus five.
+
+00:52:33.040 --> 00:52:36.340
+Five plus one is six trailing zeros.
+
+00:52:36.800 --> 00:52:38.000
+Drill two.
+
+00:52:38.000 --> 00:52:39.680
+Here is a theory question.
+
+00:52:39.680 --> 00:52:44.240
+A positive integer X has an
+odd number of total factors.
+
+00:52:44.240 --> 00:52:47.680
+What absolutely must be true about X?
+
+00:52:47.680 --> 00:52:49.280
+Pause the audio.
+
+00:52:49.280 --> 00:52:50.640
+Okay, what is it?
+
+00:52:50.640 --> 00:52:52.960
+It must be a perfect square.
+
+00:52:52.960 --> 00:52:54.480
+Think about how factors work.
+
+00:52:54.480 --> 00:52:55.760
+They come in pairs.
+
+00:52:55.760 --> 00:52:58.408
+For the number twelve,
+one pairs with twelve,
+
+00:52:58.408 --> 00:53:00.880
+two pairs with six,
+three pairs with four.
+
+00:53:00.880 --> 00:53:03.120
+That guarantees an even
+number of factors.
+
+00:53:03.120 --> 00:53:06.000
+The only way you get an
+odd number is if one of
+
+00:53:06.000 --> 00:53:08.880
+the factors pairs with
+itself, the square root.
+
+00:53:08.880 --> 00:53:11.360
+Like sixteen, four pairs with four.
+
+00:53:11.360 --> 00:53:13.120
+So it only counts once.
+
+00:53:13.120 --> 00:53:14.160
+Drill three.
+
+00:53:14.160 --> 00:53:16.400
+Let's test the
+successive percent trap.
+
+00:53:16.400 --> 00:53:18.763
+A jacket is discounted
+by twenty percent,
+
+00:53:18.763 --> 00:53:21.760
+and then at the register it
+is taxed at ten percent.
+
+00:53:21.760 --> 00:53:24.240
+Net change?
+Pause and calculate.
+
+00:53:24.240 --> 00:53:27.840
+My brain immediately wants to say
+it's a net ten percent decrease.
+
+00:53:27.840 --> 00:53:29.280
+And your brain would be wrong.
+
+00:53:29.280 --> 00:53:31.040
+Do not add the percents.
+
+00:53:31.040 --> 00:53:34.240
+A twenty percent discount is
+a point eight multiplier.
+
+00:53:34.240 --> 00:53:37.360
+A ten percent tax is a
+one point one multiplier.
+
+00:53:37.360 --> 00:53:40.720
+Point eight times one point
+one is point eighty eight.
+
+00:53:40.720 --> 00:53:43.625
+That means you are paying
+eighty eight percent of the
+
+00:53:43.625 --> 00:53:46.420
+original price, which is a
+twelve percent decrease.
+
+00:53:46.480 --> 00:53:47.600
+Drill four.
+
+00:53:47.600 --> 00:53:49.120
+Let's do a ratio check.
+
+00:53:49.120 --> 00:53:52.560
+The ratio of men to women in
+a room is three to seven.
+
+00:53:52.560 --> 00:53:55.600
+There are exactly forty
+more women than men.
+
+00:53:55.600 --> 00:53:58.160
+What is the total number
+of people in the room?
+
+00:53:58.160 --> 00:53:59.520
+Pause here.
+
+00:53:59.520 --> 00:54:01.300
+All right, let's hear it.
+
+00:54:01.440 --> 00:54:03.760
+Work with the ratio parts first.
+
+00:54:03.760 --> 00:54:06.584
+The difference between
+the men's parts three
+
+00:54:06.584 --> 00:54:09.280
+and the women's parts
+seven is four parts.
+
+00:54:09.280 --> 00:54:12.880
+The problem tells that physical
+difference is forty people.
+
+00:54:12.880 --> 00:54:15.456
+If four ratio parts
+equals forty people,
+
+00:54:15.456 --> 00:54:18.160
+then one ratio part
+must equal ten people.
+
+00:54:19.000 --> 00:54:22.000
+Three plus seven is ten parts.
+
+00:54:22.000 --> 00:54:27.700
+Ten parts times ten people per part
+equals one hundred total people.
+
+00:54:28.240 --> 00:54:29.360
+Work rates.
+
+00:54:29.360 --> 00:54:32.080
+Machine X takes four
+hours to do a job.
+
+00:54:32.080 --> 00:54:34.080
+Machine Y takes twelve hours.
+
+00:54:34.080 --> 00:54:37.200
+Working together, how long?
+Pause.
+
+00:54:37.200 --> 00:54:38.560
+Product over sum.
+
+00:54:38.560 --> 00:54:40.480
+Four times twelve is forty eight.
+
+00:54:40.480 --> 00:54:42.480
+Four plus twelve is sixteen.
+
+00:54:42.480 --> 00:54:45.440
+Forty-eight divided by
+sixteen is three hours.
+
+00:54:45.440 --> 00:54:47.680
+Drill six.
+Algebra definitions.
+
+00:54:47.680 --> 00:54:49.840
+If x equals negative
+five, what is the
+
+00:54:49.840 --> 00:54:52.000
+square root of the
+quantity x squared?
+
+00:54:52.000 --> 00:54:54.400
+Pause.
+It is positive five.
+
+00:54:54.400 --> 00:54:56.473
+The square root of x squared is the
+
+00:54:56.473 --> 00:54:58.960
+mathematical definition
+of absolute value.
+
+00:54:58.960 --> 00:55:02.100
+It forces a positive
+distance outcome.
+
+00:55:02.960 --> 00:55:04.400
+Combinatorics.
+
+00:55:04.400 --> 00:55:06.080
+Aquinas flipped three times.
+
+00:55:06.080 --> 00:55:09.360
+What is the probability of
+getting at least one heads?
+
+00:55:09.360 --> 00:55:10.640
+Pause the audio.
+
+00:55:10.640 --> 00:55:11.840
+Compliment rule.
+
+00:55:11.840 --> 00:55:14.960
+One minus the probability
+of getting no heads.
+
+00:55:14.960 --> 00:55:17.760
+No heads means tails, tails, tails.
+
+00:55:17.760 --> 00:55:20.139
+The odds of that are
+one half times one
+
+00:55:20.139 --> 00:55:22.640
+half times one half,
+which is one eighth.
+
+00:55:22.640 --> 00:55:25.780
+One minus one eighth
+is seven eighths.
+
+00:55:26.960 --> 00:55:28.400
+Verbal logic.
+
+00:55:28.400 --> 00:55:31.760
+What is the strict logical
+negation of the statement?
+
+00:55:31.760 --> 00:55:34.960
+All electric cars require lithium.
+Pause.
+
+00:55:34.960 --> 00:55:38.640
+My instinct is to say none
+of them require lithium.
+
+00:55:38.640 --> 00:55:40.980
+That is going too far.
+
+00:55:41.120 --> 00:55:44.480
+To break the word all,
+you don't need none.
+
+00:55:44.480 --> 00:55:46.480
+You just need a single exception.
+
+00:55:46.480 --> 00:55:50.800
+The proper negation is not all
+electric cars require lithium.
+
+00:55:50.800 --> 00:55:54.560
+Or at least one electric car
+does not require lithium.
+
+00:55:54.560 --> 00:55:55.860
+Drill nine.
+Drill 9.
+
+00:55:55.860 --> 00:55:58.230
+In a critical reasoning
+paradox question,
+
+00:55:58.230 --> 00:56:00.080
+what must the correct answer do?
+
+00:56:00.080 --> 00:56:01.120
+Pause to think.
+
+00:56:01.120 --> 00:56:04.160
+It must bridge the gap without
+destroying the premises.
+
+00:56:04.160 --> 00:56:07.840
+It must allow both surprising
+facts to be true simultaneously.
+
+00:56:07.840 --> 00:56:11.300
+You cannot pick an answer that
+proves one of the facts was a lie.
+
+00:56:12.640 --> 00:56:14.880
+Reading comprehension tone.
+
+00:56:14.880 --> 00:56:19.040
+What is the most likely correct
+author tone on a GMAP passage?
+
+00:56:19.040 --> 00:56:20.080
+Pause.
+
+00:56:20.080 --> 00:56:23.120
+Qualified skepticism
+or measured support.
+
+00:56:23.120 --> 00:56:25.933
+GMAT authors are academics,
+they are analytical,
+
+00:56:25.933 --> 00:56:29.040
+they almost never show extreme
+outrage, unconditional
+
+00:56:29.040 --> 00:56:30.500
+praise, or complete dismissal.
+
+00:56:30.500 --> 00:56:30.773
+They almost never
+show extreme outrage,
+
+00:56:30.773 --> 00:56:31.080
+unconditional praise,
+or complete dismissal.
+
+00:56:31.080 --> 00:56:32.560
+Drill 11.
+
+00:56:32.560 --> 00:56:34.240
+Back to data sufficiency.
+
+00:56:34.240 --> 00:56:37.235
+What does the acronym
+FROZIN remind you
+
+00:56:37.235 --> 00:56:40.000
+to plug in for inequality questions?
+
+00:56:40.000 --> 00:56:41.560
+Pause and list them.
+Pause and list them.
+
+00:56:41.560 --> 00:56:46.920
+Fractions repeats 1, 0,
+extremes, and negatives.
+
+00:56:46.920 --> 00:56:47.580
+If you only test positive
+integers like 2,
+
+00:56:47.580 --> 00:56:48.240
+3, and 4, you are
+blinding yourself to the
+
+00:56:48.240 --> 00:56:50.118
+gers like two, three, and four,
+
+00:56:50.118 --> 00:56:52.480
+you are blinding
+yourself to the traps.
+
+00:56:52.480 --> 00:56:54.400
+And finally drill twelve.
+
+00:56:54.400 --> 00:56:57.222
+On a sorted table
+analysis question with an
+
+00:56:57.222 --> 00:57:00.240
+odd number of rows,
+let's say nine rows, where
+
+00:57:00.240 --> 00:57:01.440
+is the median?
+
+00:57:01.440 --> 00:57:03.920
+Pause.
+It's in row five.
+
+00:57:03.920 --> 00:57:06.920
+The formula for the
+median position of an odd
+
+00:57:06.920 --> 00:57:09.920
+number of items is n
+plus one divided by two.
+
+00:57:09.920 --> 00:57:12.720
+Nine plus one is ten,
+divided by two is five.
+
+00:57:12.720 --> 00:57:13.520
+Excellent.
+
+00:57:13.520 --> 00:57:16.175
+Now knowing the right answer
+and the right framework
+
+00:57:16.175 --> 00:57:18.320
+is crucial, but it's
+only half the battle.
+
+00:57:18.320 --> 00:57:21.452
+The G Mat actively tries
+to lure you into the wrong
+
+00:57:21.452 --> 00:57:24.400
+answer using specific
+psychological distractors.
+
+00:57:24.400 --> 00:57:27.600
+Let's synthesize the high level
+cognitive traps we've touched on.
+
+00:57:27.600 --> 00:57:30.473
+Dodging these traps is what
+separates the six fifty
+
+00:57:30.473 --> 00:57:33.120
+five scores from the seven
+oh five plus scores.
+
+00:57:33.120 --> 00:57:36.800
+In quant the most pervasive
+is the assumption trap.
+
+00:57:36.800 --> 00:57:40.063
+You read a problem about a
+variable X and because it
+
+00:57:40.063 --> 00:57:43.200
+feels natural, you assume
+X is a positive integer.
+
+00:57:43.200 --> 00:57:45.888
+But unless the test
+explicitly restricts
+
+00:57:45.888 --> 00:57:48.240
+it, X could be a negative fraction.
+
+00:57:48.240 --> 00:57:49.520
+It could be zero.
+
+00:57:49.520 --> 00:57:52.566
+And remember, test takers
+constantly forget that zero
+
+00:57:52.566 --> 00:57:55.440
+is an even integer,
+but one is not a plant number.
+
+00:57:55.440 --> 00:57:57.120
+What about the translation trap?
+
+00:57:57.120 --> 00:57:59.520
+We see this in word
+problems all the time.
+
+00:57:59.520 --> 00:58:02.720
+The textxt says A is forty
+percent greater than B.
+
+00:58:02.720 --> 00:58:05.600
+And the stress test taker immediately
+writes down the equation.
+
+00:58:05.600 --> 00:58:07.840
+B equals zero point six times A.
+
+00:58:07.840 --> 00:58:10.160
+That is a fatal translation error.
+
+00:58:10.160 --> 00:58:13.464
+A is forty percent greater
+than B mathematically
+
+00:58:13.464 --> 00:58:16.080
+means A equals one
+point four times B.
+
+00:58:16.080 --> 00:58:18.384
+The trick is to always find a base
+
+00:58:18.384 --> 00:58:20.960
+word right after the
+words than or of.
+
+00:58:20.960 --> 00:58:24.260
+That word represents your one
+hundred percent baseline.
+
+00:58:24.320 --> 00:58:26.210
+We talked about the
+zero of power trap
+
+00:58:26.210 --> 00:58:28.000
+earlier with the units digit cycles.
+
+00:58:28.000 --> 00:58:30.876
+If your exponent divides perfectly
+with the remainder of zero,
+
+00:58:30.876 --> 00:58:33.520
+you don't raise the base to
+the power of zero to get one.
+
+00:58:33.520 --> 00:58:35.440
+It means the cycle
+completed perfectly.
+
+00:58:35.440 --> 00:58:38.160
+So you look at the fourth and
+final item in the sequence.
+
+00:58:38.160 --> 00:58:39.760
+But what about careless errors?
+
+00:58:39.760 --> 00:58:41.060
+What's the most common one?
+
+00:58:42.080 --> 00:58:45.027
+Without a doubt.
+You will spend three intense minutes
+
+00:58:45.027 --> 00:58:47.040
+setting up a flawless
+motion equation.
+
+00:58:47.040 --> 00:58:49.500
+You calculate the answer
+You calculate the answer as 120.
+
+00:58:49.500 --> 00:58:51.660
+You see 120 in the answer choices.
+
+00:58:51.660 --> 00:58:53.680
+You click it, feeling great.
+
+00:58:53.680 --> 00:58:56.793
+But your math was done in
+minutes, and the question
+
+00:58:56.793 --> 00:58:59.600
+stem explicitly asked
+for the answer in hours.
+
+00:58:59.600 --> 00:59:00.800
+Oh, that hurts.
+
+00:59:00.800 --> 00:59:03.200
+The test writers knew you
+would forget to convert.
+
+00:59:03.200 --> 00:59:06.160
+So they put the trap answer
+there waiting for you.
+
+00:59:06.160 --> 00:59:08.869
+Always do a final
+check of the requested
+
+00:59:08.869 --> 00:59:10.900
+units before you click submit.
+
+00:59:12.160 --> 00:59:13.280
+bal traps.
+
+00:59:13.280 --> 00:59:16.880
+In reading comprehension you
+mentioned avoiding extreme tone.
+
+00:59:16.880 --> 00:59:17.680
+Yes.
+
+00:59:17.680 --> 00:59:20.283
+If you see an answer
+choice with forceful
+
+00:59:20.283 --> 00:59:23.520
+definitive verbs like proves
+completely refuters or
+
+00:59:23.520 --> 00:59:25.920
+always be incredibly suspicious.
+
+00:59:25.920 --> 00:59:29.680
+GMAP passages are excerpted
+from academic journals.
+
+00:59:29.680 --> 00:59:32.080
+Real academics hedge their bets.
+
+00:59:32.080 --> 00:59:36.160
+They use words like suggests,
+qualifies, or indicates.
+
+00:59:36.160 --> 00:59:38.160
+What is the word salad trap?
+
+00:59:38.160 --> 00:59:40.480
+I feel like I fall for
+this one when I'm rushing.
+
+00:59:40.480 --> 00:59:41.520
+Everyone does.
+
+00:59:41.520 --> 00:59:44.497
+The test writers will grab
+three or four highly technical,
+
+00:59:44.497 --> 00:59:47.680
+impressive sounding words straight
+from the passage and jumble
+
+00:59:47.680 --> 00:59:49.520
+them together in an answer choice.
+
+00:59:49.520 --> 00:59:52.160
+They twist the relationship
+between the words.
+
+00:59:52.160 --> 00:59:55.253
+If you are just skimming the
+text for keywords rather than
+
+00:59:55.253 --> 00:59:58.080
+reading for structural meaning,
+your brain recognizes
+
+00:59:58.080 --> 01:00:00.160
+the words and you pick the trap.
+
+01:00:00.160 --> 01:00:02.778
+In critical reasoning, what is the ad
+
+01:00:02.778 --> 01:00:05.680
+hominem trap or the
+real world bias trap?
+
+01:00:05.680 --> 01:00:08.097
+In a weakened question,
+you might see an answer
+
+01:00:08.097 --> 01:00:10.720
+choice that attacks the
+speaker's personal motives.
+
+01:00:10.720 --> 01:00:14.420
+The mayor only proposed this
+tax plan to get reelected.
+
+01:00:14.480 --> 01:00:17.106
+That might be true, but it
+doesn't logically weaken
+
+01:00:17.106 --> 01:00:19.680
+the mathematical merit of
+the tax proposal itself.
+
+01:00:19.680 --> 01:00:22.172
+The real world bias trap
+is picking an answer
+
+01:00:22.172 --> 01:00:24.720
+just because it's a true
+statement in reality.
+
+01:00:24.720 --> 01:00:27.875
+If a passage is about
+highway traffic patterns,
+
+01:00:27.875 --> 01:00:30.560
+and a choice says seat
+belts save lives,
+
+01:00:30.560 --> 01:00:32.770
+that is true, but it
+is completely out
+
+01:00:32.770 --> 01:00:34.980
+of scope of the
+argument's core logic.
+
+01:00:35.040 --> 01:00:37.200
+Moving to data insights traps.
+
+01:00:37.200 --> 01:00:39.200
+The C trap in data sufficiency.
+
+01:00:39.200 --> 01:00:40.880
+We saw this with the
+notebooks and pens.
+
+01:00:40.880 --> 01:00:43.782
+You see two variables and one
+equation, and you instantly
+
+01:00:43.782 --> 01:00:46.480
+guess C because you think
+you need a second equation.
+
+01:00:46.480 --> 01:00:49.521
+But if the variables represent
+physical countable items,
+
+01:00:49.521 --> 01:00:52.400
+they are restricted to integers,
+and there might only
+
+01:00:52.400 --> 01:00:54.400
+be one mathematical possibility.
+
+01:00:54.400 --> 01:00:56.720
+Always check the integer constraints.
+
+01:00:56.720 --> 01:00:58.800
+What about the carryover trap?
+
+01:00:58.800 --> 01:01:00.880
+This is a brutal memory failure.
+
+01:01:00.880 --> 01:01:04.640
+You test statement one and you
+deduce that x equals five.
+
+01:01:04.640 --> 01:01:07.120
+Then you move to evaluate
+statement two alone.
+
+01:01:07.120 --> 01:01:09.365
+But without realizing it, your brain
+
+01:01:09.365 --> 01:01:11.360
+is still assuming x equals five.
+
+01:01:11.360 --> 01:01:14.602
+You have to physically cover up
+statement one on your screen
+
+01:01:14.602 --> 01:01:17.520
+and consciously wipe your
+mental RAM before evaluating
+
+01:01:17.520 --> 01:01:18.640
+statement two.
+
+01:01:18.640 --> 01:01:22.320
+And finally the chart access
+trap in graphics interpretation.
+
+01:01:22.320 --> 01:01:24.000
+This plays on visual assumptions.
+
+01:01:24.000 --> 01:01:27.040
+A bar chart might show a
+company's profit growth rate.
+
+01:01:27.040 --> 01:01:30.113
+The bars represent ten
+percent growth year one,
+
+01:01:30.113 --> 01:01:33.120
+five percent year two,
+two percent year three.
+
+01:01:33.120 --> 01:01:35.440
+Visually the bars getting shorter.
+
+01:01:35.440 --> 01:01:38.469
+So when the question
+asks about total profit,
+
+01:01:38.469 --> 01:01:40.960
+test takers assume profit is falling.
+
+01:01:40.960 --> 01:01:42.160
+But it's not.
+
+01:01:42.160 --> 01:01:43.440
+Wait, it's not?
+
+01:01:43.440 --> 01:01:45.360
+The rate of growth is slowing down.
+
+01:01:45.360 --> 01:01:48.764
+But because the growth is
+still positive, the absolute
+
+01:01:48.764 --> 01:01:51.600
+total profit is actually
+hitting record highs
+
+01:01:51.600 --> 01:01:52.960
+every single year.
+
+01:01:52.960 --> 01:01:56.480
+You must read the axes labels.
+Okay.
+
+01:01:56.480 --> 01:01:59.071
+Dodging all these traps
+while applying all
+
+01:01:59.071 --> 01:02:01.600
+these rules requires
+an ironclad process.
+
+01:02:01.600 --> 01:02:04.372
+This brings us to
+our final synthesis,
+
+01:02:04.372 --> 01:02:06.560
+the exam day pacing checklist.
+
+01:02:06.560 --> 01:02:08.850
+How do we take all these
+models and execute
+
+01:02:08.850 --> 01:02:11.140
+them under the pressure
+of a ticking clock?
+
+01:02:11.360 --> 01:02:14.366
+It comes down to trusting
+the shortcuts we've
+
+01:02:14.366 --> 01:02:17.840
+discussed today and refusing
+to do unnecessary work.
+
+01:02:17.840 --> 01:02:20.123
+For quant pacing, the moment you see
+
+01:02:20.123 --> 01:02:23.040
+successive percent,
+don't write out equations.
+
+01:02:23.040 --> 01:02:25.680
+Instantly turn them into
+decimal multipliers.
+
+01:02:25.680 --> 01:02:29.360
+When you see a mixers problem,
+immediately draw the teeter totter.
+
+01:02:29.360 --> 01:02:31.940
+Do not let yourself
+write down an X or a Y.
+
+01:02:32.080 --> 01:02:34.340
+What is the pacing
+strategy for verbal
+
+01:02:34.560 --> 01:02:37.352
+reading comprehension,
+hold yourself to
+
+01:02:37.352 --> 01:02:40.000
+a strict five word map per paragraph.
+
+01:02:40.000 --> 01:02:42.137
+Do not get bogged down
+trying to understand the
+
+01:02:42.137 --> 01:02:44.320
+dense science jargon on
+your first read through.
+
+01:02:44.320 --> 01:02:47.840
+You are mapping the house,
+not inspecting the plumbing.
+
+01:02:47.840 --> 01:02:50.747
+For critical reasoning,
+you must invest five to
+
+01:02:50.747 --> 01:02:53.840
+ten seconds in pre thinking
+the logical gap before
+
+01:02:53.840 --> 01:02:55.760
+you even glance at
+the answer choices.
+
+01:02:55.760 --> 01:02:56.800
+Why before?
+
+01:02:56.800 --> 01:02:59.440
+Because the answer choices
+are designed to confuse you.
+
+01:02:59.440 --> 01:03:02.320
+If you go in blind,
+they will persuade you.
+
+01:03:02.320 --> 01:03:05.367
+If you front load the work
+and identify the gap first,
+
+01:03:05.367 --> 01:03:08.640
+you can scan the choices looking
+for your specific weapon.
+
+01:03:08.640 --> 01:03:12.000
+It saves you forty seconds of
+rereading confusing options.
+
+01:03:12.000 --> 01:03:14.480
+And what about data insights spacing?
+
+01:03:14.480 --> 01:03:16.960
+Multi-source reasoning tabs
+could be overwhelming.
+
+01:03:16.960 --> 01:03:18.320
+You must spend exactly
+
+01:03:18.320 --> 01:03:22.240
+45 seconds mapping the tabs
+before attempting any questions.
+
+01:03:22.240 --> 01:03:24.080
+Which tab has the company policy?
+
+01:03:24.080 --> 01:03:26.080
+Which tab has the raw data table?
+
+01:03:26.080 --> 01:03:29.235
+For table analysis, make an
+immediate click on the sort
+
+01:03:29.235 --> 01:03:32.160
+button to organize the chaos
+based on the questions
+
+01:03:32.160 --> 01:03:33.600
+parameters.
+Right.
+
+01:03:33.600 --> 01:03:36.320
+And crucially, we end where we began.
+
+01:03:36.320 --> 01:03:39.282
+Only open the onscreen
+calculator for ugly unavoidable
+
+01:03:39.282 --> 01:03:42.080
+decimals after you've already
+estimated the answer.
+
+01:03:42.080 --> 01:03:45.760
+If you use it for basic arithmetic,
+you will simply run out of time.
+
+01:03:45.760 --> 01:03:48.709
+So if we tie a bow on this
+entire deep dive, if we
+
+01:03:48.709 --> 01:03:51.600
+synthesize the golden
+thread of the seven oh five
+
+01:03:51.600 --> 01:03:54.674
+plus mindset, it's really
+the realization that you are
+
+01:03:54.674 --> 01:03:57.520
+not a human calculator and
+you are not an academic
+
+01:03:57.520 --> 01:03:59.520
+dictionary.
+Exactly.
+
+01:03:59.520 --> 01:04:01.200
+You are an executive.
+
+01:04:01.200 --> 01:04:04.383
+You are spotting structural
+patterns, you are identifying
+
+01:04:04.383 --> 01:04:07.120
+logical gaps in arguments,
+and you are evaluating
+
+01:04:07.120 --> 01:04:08.640
+the sufficiency of data.
+
+01:04:08.640 --> 01:04:12.980
+You are making high level strategic
+decisions, not doing grunt work.
+
+01:04:12.980 --> 01:04:15.276
+I want to sincerely
+congratulate you the
+
+01:04:15.276 --> 01:04:17.400
+listener for surviving this unhurried
+
+01:04:18.160 --> 01:04:19.800
+exhaustive masterclass
+
+01:04:20.000 --> 01:04:23.540
+We went incredibly deep today,
+and we didn't cut a single corner.
+
+01:04:23.600 --> 01:04:26.300
+And you are are walking
+away with a fundamentally
+
+01:04:26.300 --> 01:04:28.560
+sharper analytical
+toolkit because of it.
+
+01:04:28.560 --> 01:04:32.480
+I want to leave you with one final
+slightly provocative thought.
+
+01:04:32.480 --> 01:04:35.383
+We spent this entire time
+talking about these tools
+
+01:04:35.383 --> 01:04:38.400
+the negation tests,
+the variance tests, the executive
+
+01:04:38.400 --> 01:04:41.437
+decision making framework,
+the bottleneck
+
+01:04:41.437 --> 01:04:44.400
+analysis, specifically
+to beat the GMAT.
+
+01:04:44.400 --> 01:04:47.120
+But what if you applied
+them tomorrow at your job?
+
+01:04:47.120 --> 01:04:49.440
+They translate perfectly.
+Exactly.
+
+01:04:49.440 --> 01:04:51.562
+Next time someone
+pitches a brilliant new
+
+01:04:51.562 --> 01:04:53.840
+strategy in a meeting,
+don't just nod along.
+
+01:04:53.840 --> 01:04:57.280
+Run a quick five second pre th
+think on their logical gap.
+
+01:04:57.280 --> 01:04:59.440
+Run variance tests on their proposal.
+
+01:04:59.440 --> 01:05:02.320
+Look for the limiting bottleneck
+in their operational plan.
+
+01:05:02.320 --> 01:05:02.800
+Yes.
+
+01:05:02.800 --> 01:05:05.769
+You might just find that the
+standardized test isn't just an
+
+01:05:05.769 --> 01:05:08.640
+annoying hurdle you have to
+jump over to get into business
+
+01:05:08.640 --> 01:05:09.280
+school.
+
+01:05:09.280 --> 01:05:12.260
+It might actually be your
+very first management
+
+01:05:13.280 --> 01:05:15.520
+That is a fantastic
+way to look at it.
+
+01:05:15.520 --> 01:05:19.360
+The test is actively training
+your brain for the boardroom.
+
+01:05:19.360 --> 01:05:22.172
+Return to this deep dive anytime
+you need a mental reset,
+
+01:05:22.172 --> 01:05:25.280
+or any time you feel that X-ray
+vision starting to get a little
+
+01:05:25.280 --> 01:05:26.080
+blurry.
+
+01:05:26.080 --> 01:05:29.095
+Keep refining those mental models,
+and we'll see you next time.
+

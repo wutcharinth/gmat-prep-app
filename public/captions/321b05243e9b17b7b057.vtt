@@ -1,0 +1,3659 @@
+WEBVTT
+
+00:00:00.320 --> 00:00:01.440
+So um
+
+00:00:01.680 --> 00:00:04.190
+we generally expect math to function
+
+00:00:04.190 --> 00:00:06.560
+a bit like a medical x ray, right?
+
+00:00:06.560 --> 00:00:08.900
+Like it's supposed to
+provide this crisp binary
+
+00:00:08.900 --> 00:00:11.040
+black and white picture
+of what's going on.
+
+00:00:11.040 --> 00:00:12.000
+Yeah, exactly.
+
+00:00:12.000 --> 00:00:14.727
+You know, you look at an algebraic
+equation, you isolate the
+
+00:00:14.727 --> 00:00:16.455
+variable, you just
+kinda grind through
+
+00:00:16.455 --> 00:00:18.000
+the arithmetic and boom, you point
+
+00:00:18.000 --> 00:00:19.680
+to the result, the bone is broken.
+
+00:00:19.680 --> 00:00:22.960
+Or it isn't.
+The answer is four or it's not four.
+
+00:00:22.960 --> 00:00:23.280
+Right.
+
+00:00:23.280 --> 00:00:25.760
+And we take a lot of comfort
+in that mechanical certainty.
+
+00:00:25.760 --> 00:00:28.000
+I mean, it is incredibly comforting.
+Totally.
+
+00:00:28.000 --> 00:00:30.945
+Because our early education
+really conditions
+
+00:00:30.945 --> 00:00:33.760
+us to view quantitative
+problems as chores.
+
+00:00:33.760 --> 00:00:36.960
+Chores that just require,
+you know, physor.
+
+00:00:36.960 --> 00:00:39.400
+Follow the algorithmic
+steps, carry the one,
+
+00:00:39.400 --> 00:00:41.840
+and you will eventually
+arrive at the truth.
+
+00:00:41.840 --> 00:00:44.970
+But the thing is uh with
+the GMAD Focus edition,
+
+00:00:44.970 --> 00:00:48.100
+specifically the quantitative
+reasoning section,
+
+00:00:48.160 --> 00:00:50.880
+It doesn't actually give
+you an X ray machine.
+
+00:00:50.880 --> 00:00:53.619
+Well, I guess if you
+try to use an X ray,
+
+00:00:53.619 --> 00:00:56.960
+you're gonna completely
+miss the actual diagnosis.
+
+00:00:56.960 --> 00:00:58.080
+Oh, absolutely.
+
+00:00:58.080 --> 00:01:01.220
+And the test really demands
+that you use an MRI
+
+00:01:01.520 --> 00:01:01.840
+.
+
+00:01:01.840 --> 00:01:04.985
+It wants you to look
+past those hard, obvious
+
+00:01:04.985 --> 00:01:07.920
+of the arithmetic and
+see the soft tissue.
+
+00:01:07.920 --> 00:01:08.320
+Right?
+
+00:01:08.320 --> 00:01:10.383
+The structural symmetry,
+like the hidden patterns
+
+00:01:10.383 --> 00:01:12.320
+that are holding the
+entire equation together.
+
+00:01:12.720 --> 00:01:12.960
+Yeah.
+
+00:01:12.960 --> 00:01:15.876
+And that distinction between
+surface level mechanics
+
+00:01:15.876 --> 00:01:18.960
+and underlying architecture,
+that is the entire premise
+
+00:01:18.960 --> 00:01:20.080
+of the exam.
+Right.
+
+00:01:20.080 --> 00:01:23.225
+I mean the psychometricians
+who design the G Mat,
+
+00:01:23.225 --> 00:01:25.920
+they are not interested
+in your ability to
+
+00:01:25.920 --> 00:01:27.040
+perform long division.
+
+00:01:27.040 --> 00:01:28.160
+That's just not what they're testing.
+
+00:01:28.160 --> 00:01:29.752
+Which is wild because that's what we
+
+00:01:29.752 --> 00:01:31.520
+spend like twelve
+years of school doing.
+
+00:01:31.520 --> 00:01:32.480
+Exactly.
+
+00:01:32.480 --> 00:01:36.034
+But on this test, they are
+testing your resource management,
+
+00:01:36.034 --> 00:01:38.640
+your ability to identify
+hidden assumptions,
+
+00:01:38.640 --> 00:01:41.843
+and really your capacity
+to recognize structural
+
+00:01:41.843 --> 00:01:44.980
+shortcuts under immense
+psychological pressure.
+
+00:01:45.040 --> 00:01:48.081
+So our mission today for this
+deep dive is to completely
+
+00:01:48.081 --> 00:01:50.960
+rewire how you, the listeners,
+see that architecture.
+
+00:01:50.960 --> 00:01:54.640
+We are unpacking a highly specific
+bilingual study guide today.
+
+00:01:54.640 --> 00:01:57.596
+It's written in English and
+Thai, and it is focused
+
+00:01:57.596 --> 00:02:00.320
+entirely on this sort of
+quantitative trifecta.
+
+00:02:00.320 --> 00:02:03.680
+Algebra, inequalities,
+and absolute value.
+
+00:02:03.680 --> 00:02:05.680
+It's a brilliant little
+guide, honestly.
+
+00:02:05.680 --> 00:02:06.560
+It really is.
+
+00:02:06.560 --> 00:02:08.993
+And the source actually notes
+that the estimated study
+
+00:02:08.993 --> 00:02:11.200
+time for these pages is
+just thirty five minutes.
+
+00:02:11.200 --> 00:02:12.560
+But you know, we are taking that
+
+00:02:12.560 --> 00:02:17.360
+35 minute skim and slowing it all
+the way down to an absolute crawl.
+
+00:02:17.360 --> 00:02:18.880
+Right, because we have to.
+Yeah.
+
+00:02:18.880 --> 00:02:21.647
+We are extracting what
+the authors call the
+
+00:02:21.647 --> 00:02:24.800
+target mindset for a score
+of six seventy five to
+
+00:02:24.800 --> 00:02:26.240
+seven oh five plus.
+
+00:02:26.240 --> 00:02:28.212
+And we're going to
+unpack it so slowly
+
+00:02:28.212 --> 00:02:30.340
+that you can just
+internalize it forever.
+
+00:02:30.400 --> 00:02:32.225
+Because taking a magnifying glass
+
+00:02:32.225 --> 00:02:34.160
+to this material is just essential.
+
+00:02:34.160 --> 00:02:37.360
+You literally cannot memorize
+your way to a seven oh five.
+
+00:02:37.360 --> 00:02:38.560
+It's impossible.
+No way.
+
+00:02:38.560 --> 00:02:41.430
+If you find yourself multiplying
+four digit numbers on your
+
+00:02:41.430 --> 00:02:44.640
+laminated test center scratch pad,
+you haven't just taken the long
+
+00:02:44.640 --> 00:02:47.440
+route, you have actively
+stepped into a trap.
+
+00:02:47.440 --> 00:02:51.360
+And it's a trap specifically designed
+to drain your cognitive fuel.
+
+00:02:51.360 --> 00:02:53.200
+Right.
+They want you to get tired.
+
+00:02:53.200 --> 00:02:55.070
+So by the end of this
+deep dive, you are
+
+00:02:55.070 --> 00:02:56.800
+going to learn how to turn a grueling
+
+00:02:56.800 --> 00:02:59.200
+14 second algebra problem into a
+
+00:02:59.200 --> 00:03:01.120
+10 second mental observation.
+
+00:03:01.120 --> 00:03:03.520
+Which sounds like magic,
+but it's just structure.
+
+00:03:03.520 --> 00:03:04.160
+Exactly.
+
+00:03:04.160 --> 00:03:06.507
+You'll see the problem,
+you'll recognize the
+
+00:03:06.507 --> 00:03:08.800
+structure, and you'll
+just know the answer.
+
+00:03:08.800 --> 00:03:11.513
+And the bluprint for doing
+that starts with what
+
+00:03:11.513 --> 00:03:14.000
+the source calls the
+intuitive mental model.
+
+00:03:14.000 --> 00:03:16.518
+Right.
+And the foundational philosophy here
+
+00:03:16.518 --> 00:03:18.640
+really rests on three
+distinct pillars.
+
+00:03:18.640 --> 00:03:21.574
+We have the difference of
+squares identity, the sign flip
+
+00:03:21.574 --> 00:03:24.560
+mandate for inequalities,
+and the geometric interpretation
+
+00:03:24.560 --> 00:03:27.460
+of absolute value.
+Okay, let's unpack this.
+
+00:03:27.760 --> 00:03:30.669
+If visual models are the key
+to bypassing these brutal
+
+00:03:30.669 --> 00:03:33.200
+algebra traps, let's start
+with absolute value.
+
+00:03:33.200 --> 00:03:36.400
+Because honestly, for me, that
+requires the most radical unlear.
+
+00:03:36.400 --> 00:03:38.960
+Oh, for sure.
+It's a huge paradigm shift.
+
+00:03:38.960 --> 00:03:41.940
+Yeah, because when most of
+us hear absolute value,
+
+00:03:41.940 --> 00:03:44.800
+we definitely do not think
+of a geometric shape.
+
+00:03:44.800 --> 00:03:48.240
+Like my brain immediately
+goes to a mechanical process.
+
+00:03:48.240 --> 00:03:49.440
+A little factory.
+
+00:03:49.440 --> 00:03:51.120
+The factory metaphor.
+Yes.
+
+00:03:51.120 --> 00:03:53.520
+A factory that just
+deletes negative signs.
+
+00:03:53.520 --> 00:03:56.526
+You know, you put negative five
+on the conveyor belt, the machine
+
+00:03:56.526 --> 00:03:59.440
+strips off the minus sign,
+and it just spits out positive five.
+
+00:03:59.440 --> 00:04:03.940
+But you're saying we should visualize
+it like a tether or a leash.
+
+00:04:04.000 --> 00:04:06.492
+Yeah, that factory
+metaphor is exactly how
+
+00:04:06.492 --> 00:04:09.280
+ninety percent of test
+takers conceptualize it.
+
+00:04:09.280 --> 00:04:12.660
+And I mean it works perfectly
+fine for basic arithmetic.
+
+00:04:12.800 --> 00:04:17.040
+The breakdown when the GMAT
+introduces algebra and inequalities.
+
+00:04:17.040 --> 00:04:20.194
+When you see an expression
+like uh the absolute
+
+00:04:20.194 --> 00:04:23.280
+value of X minus C is
+less than R, the factory
+
+00:04:23.280 --> 00:04:25.120
+metaphor totally fails.
+
+00:04:25.120 --> 00:04:28.260
+It forces you into a highly
+complex algebraic procedure.
+
+00:04:30.320 --> 00:04:30.880
+Exactly.
+
+00:04:30.880 --> 00:04:32.880
+You have to create two
+separate equations.
+
+00:04:32.880 --> 00:04:34.480
+You have to remember to flip the
+
+00:04:34.480 --> 00:04:36.480
+inequality sign for
+the negative branch.
+
+00:04:36.480 --> 00:04:38.050
+Solve both of them independently,
+
+00:04:38.050 --> 00:04:40.000
+and then somehow find
+their intersection.
+
+00:04:40.000 --> 00:04:43.397
+Which basically means juggling
+multiple abstract rules
+
+00:04:43.397 --> 00:04:46.480
+in your working memory
+while this huge terrifying
+
+00:04:46.480 --> 00:04:48.640
+clock is ticking down on your screen.
+
+00:04:48.640 --> 00:04:51.751
+You're sitting there trying to
+remember if you flipped a sign,
+
+00:04:51.751 --> 00:04:54.560
+just hoping you didn't drop
+a negative somewhere in your
+
+00:04:54.560 --> 00:04:55.920
+messy scratch work.
+
+00:04:55.920 --> 00:04:59.440
+And that's exactly what the
+test makers are banking on.
+
+00:04:59.440 --> 00:05:02.560
+Your working memory is a
+very fragile bottleneck.
+
+00:05:02.560 --> 00:05:06.000
+Under the stress of a high stakes
+exam, cortisol floods your brain.
+
+00:05:06.000 --> 00:05:07.200
+Right, the stress hormone.
+
+00:05:07.200 --> 00:05:10.320
+Yeah, and it literally compresses
+your working memory capacity.
+
+00:05:10.320 --> 00:05:13.205
+So every time you hold an
+abstract rule in your head, like
+
+00:05:13.205 --> 00:05:16.240
+flip the sign on the negative
+branch, you are using up mental
+
+00:05:16.240 --> 00:05:16.880
+RAM.
+
+00:05:16.880 --> 00:05:19.360
+And if you run out of RAM,
+your brain basically crashes.
+
+00:05:19.360 --> 00:05:22.080
+Exactly.
+You make a silly arithmetic error.
+
+00:05:22.080 --> 00:05:22.720
+So the
+
+00:05:22.720 --> 00:05:27.200
+705 plus mental model discards
+that algebraic factory entirely.
+
+00:05:27.200 --> 00:05:30.560
+Instead, it defines absolute
+value as a physical tether.
+
+00:05:30.560 --> 00:05:33.040
+A leash, just like you said.
+Okay.
+I love this.
+
+00:05:33.040 --> 00:05:34.800
+Let's build that out
+for the listener.
+
+00:05:34.800 --> 00:05:37.965
+The source suggests we read
+the notation, the absolute
+
+00:05:37.965 --> 00:05:40.720
+value of X minus C,
+not as a math equation, but
+
+00:05:40.720 --> 00:05:42.800
+as a statement of physical distance.
+
+00:05:42.800 --> 00:05:43.760
+Right.
+
+00:05:43.760 --> 00:05:47.520
+Think about the number line
+as this massive open field.
+
+00:05:47.520 --> 00:05:50.615
+The value C, the number
+inside the absolute value
+
+00:05:50.615 --> 00:05:53.520
+bars with the X, that is
+a wooden stake driven
+
+00:05:53.520 --> 00:05:54.820
+firmly into the ground.
+
+00:05:54.820 --> 00:05:56.930
+ground. That is your center
+point. Okay, so c is
+
+00:05:56.930 --> 00:05:59.040
+the stake in the grass,
+and r, the number on the
+
+00:05:59.040 --> 00:06:01.971
+And R the num number on the
+other side of the inequality,
+
+00:06:01.971 --> 00:06:04.800
+that's the length of a dog
+leash attached to the stake.
+
+00:06:04.800 --> 00:06:08.720
+Precisely.
+And the variable X, that is the dog.
+
+00:06:08.720 --> 00:06:12.160
+Okay, so X is the dog running around.
+Yeah.
+
+00:06:12.160 --> 00:06:14.828
+And the absolute value
+bars are simply measuring
+
+00:06:14.828 --> 00:06:17.440
+the raw distance between
+the dog and the stake.
+
+00:06:17.440 --> 00:06:20.960
+It doesn't care if the dog is
+running east or running west.
+
+00:06:20.960 --> 00:06:22.880
+It's just distance.
+Exactly.
+
+00:06:22.880 --> 00:06:25.816
+So when the G Mat gives
+you the absolute value
+
+00:06:25.816 --> 00:06:28.880
+of X minus C is less than R,
+it is asking a very
+
+00:06:28.880 --> 00:06:30.240
+simple physical question.
+
+00:06:30.240 --> 00:06:32.566
+It's asking, the dog is on a leash
+
+00:06:32.566 --> 00:06:34.960
+of length R tied to the stake at C.
+
+00:06:34.960 --> 00:06:37.120
+What is the dog's roaming territory?
+
+00:06:37.120 --> 00:06:38.080
+Oh wow.
+
+00:06:38.080 --> 00:06:42.800
+Okay, so the dog can run to
+the right, up to R units away.
+
+00:06:42.800 --> 00:06:45.496
+Or it can run to the left,
+up to R units away,
+
+00:06:45.496 --> 00:06:48.660
+but it is strictly bounded
+by the length of the leash.
+
+00:06:49.200 --> 00:06:52.089
+So instead of doing all this
+crazy error prone algebra, we're
+
+00:06:52.089 --> 00:06:55.120
+literally just drawing a circle
+around a stake on a number line.
+
+00:06:55.120 --> 00:06:57.840
+We're turning abstract
+into spatiometry.
+
+00:06:57.840 --> 00:06:59.973
+And doing that,
+tapping into your visual
+
+00:06:59.973 --> 00:07:02.000
+cortex is basically
+a biological hack.
+
+00:07:02.000 --> 00:07:04.260
+Human beings evolve to process spati
+
+00:07:04.960 --> 00:07:05.990
+ally.
+
+00:07:07.840 --> 00:07:08.240
+Exactly.
+
+00:07:08.240 --> 00:07:10.960
+We process that instantly
+and intuitively.
+
+00:07:10.960 --> 00:07:14.320
+We did not evolve to to juggle
+abstra algebraic branches.
+
+00:07:14.320 --> 00:07:17.117
+By drawing the stake in the
+leash, you offload all that
+
+00:07:17.117 --> 00:07:20.320
+processing from your easily
+overwhelmed working memory straight
+
+00:07:20.320 --> 00:07:23.200
+to your highly efficient
+visual processing centers.
+
+00:07:23.200 --> 00:07:25.380
+You don't calculate the answer,
+you just look at it.
+
+00:07:25.380 --> 00:07:27.290
+look at it. That is a
+massive structural shift.
+
+00:07:27.290 --> 00:07:29.200
+I mean, we're basically
+tricking our brain into
+
+00:07:29.200 --> 00:07:31.851
+using a faster processor.
+But to use these
+
+00:07:31.851 --> 00:07:34.880
+beautiful visual models,
+we must first establish
+
+00:07:34.880 --> 00:07:35.434
+the uncompromising laws
+of the GMAT universe.
+
+00:07:35.434 --> 00:07:36.000
+Because if we don't know
+the rules, the visual
+
+00:07:36.000 --> 00:07:38.740
+laws of the GMAP universe,
+because if we don't
+
+00:07:38.740 --> 00:07:41.600
+know the rules, the visual
+models will collapse.
+
+00:07:41.600 --> 00:07:42.560
+Absolutely.
+Yeah.
+
+00:07:42.560 --> 00:07:44.660
+The foundation has to
+be indestructible.
+
+00:07:44.720 --> 00:07:48.880
+Our source text refers to these
+laws as the formula vault.
+
+00:07:48.880 --> 00:07:51.280
+Which sounds very dramatic,
+but let's open the vault.
+
+00:07:51.280 --> 00:07:51.920
+We have to.
+
+00:07:51.920 --> 00:07:54.932
+The vault contains the non
+negotiable tools of the trade,
+
+00:07:54.932 --> 00:07:57.680
+starting with the three
+sacred quadratic identities.
+
+00:07:57.680 --> 00:07:59.853
+The study guide
+explicitly warns that the
+
+00:07:59.853 --> 00:08:02.080
+GMAP tests these
+repeatedly and eternally.
+
+00:08:02.080 --> 00:08:04.000
+You must know them
+forwards and backwards.
+
+00:08:04.000 --> 00:08:04.320
+Okay.
+
+00:08:04.320 --> 00:08:06.320
+Let's list them out so you
+have them in your head.
+
+00:08:06.320 --> 00:08:09.387
+First we have x plus y,
+that whole quantity
+
+00:08:09.387 --> 00:08:12.240
+squared, which expands
+to x squared plus
+
+00:08:12.240 --> 00:08:14.000
+two x y plus y squared.
+
+00:08:14.000 --> 00:08:15.920
+Right, the perfect square trinomial.
+
+00:08:15.920 --> 00:08:18.978
+Then we have x minus y,
+the quantity squared,
+
+00:08:18.978 --> 00:08:22.240
+which is x squared minus
+two x y plus y squared.
+
+00:08:22.240 --> 00:08:23.920
+And then there's the
+king of the vault.
+
+00:08:23.920 --> 00:08:26.320
+The king of them all.
+The difference of squares.
+
+00:08:26.320 --> 00:08:31.200
+X squared minus y squared equals
+X minus Y times X plus Y.
+
+00:08:31.200 --> 00:08:32.960
+We really need to pause
+on that third one.
+
+00:08:32.960 --> 00:08:35.504
+The difference of squares,
+because it is
+
+00:08:35.504 --> 00:08:37.920
+the psychometrician's
+favorite weapon.
+
+00:08:37.920 --> 00:08:40.624
+It perfectly separates
+the test takers using
+
+00:08:40.624 --> 00:08:42.960
+the X ray from the
+ones using the MRI.
+
+00:08:42.960 --> 00:08:43.360
+Yeah.
+
+00:08:43.360 --> 00:08:46.536
+The source explicitly
+notes how this specific
+
+00:08:46.536 --> 00:08:49.360
+formula loves to wear
+camouflage, right?
+
+00:08:49.360 --> 00:08:52.155
+It loves to hide inside fractions,
+
+00:08:52.155 --> 00:08:55.360
+or under roots,
+or inside huge numbers.
+
+00:08:55.360 --> 00:08:56.640
+Oh, it hides everywhere.
+
+00:08:56.640 --> 00:08:59.920
+Like, for example, a question
+might ask you to evaluate
+
+00:08:59.920 --> 00:09:02.000
+101 squared minus
+
+00:09:02.000 --> 00:09:03.200
+99 squared.
+
+00:09:03.200 --> 00:09:05.561
+Why does the test
+maker obsess over the
+
+00:09:05.561 --> 00:09:07.680
+difference of squares specifically?
+
+00:09:07.680 --> 00:09:10.540
+Well let's consider the
+test taker who relies on
+
+00:09:10.540 --> 00:09:13.520
+rote mechanics, the person
+usinging the x ray they
+
+00:09:13.520 --> 00:09:16.390
+see one hundred and one
+squared and their deeply
+
+00:09:16.390 --> 00:09:19.440
+ingrained high school
+instinct just screams at them
+
+00:09:19.440 --> 00:09:22.000
+to start multiplying.
+They just start crunching numbers.
+
+00:09:22.000 --> 00:09:22.560
+Exactly.
+
+00:09:22.560 --> 00:09:24.744
+They write one hundred
+and one, put another one
+
+00:09:24.744 --> 00:09:26.882
+hundred and one underneath
+it, draw the little
+
+00:09:26.882 --> 00:09:28.880
+line, and start grinding
+it out on the pad.
+
+00:09:28.880 --> 00:09:31.680
+And they eventually get ten
+thousand two hundred and one.
+
+00:09:31.680 --> 00:09:32.880
+Which takes a while.
+
+00:09:32.880 --> 00:09:36.034
+And then they have to do the
+exact same miserable process
+
+00:09:36.034 --> 00:09:38.800
+for nin99 squared, just
+hoping they don't miscarry
+
+00:09:38.800 --> 00:09:40.240
+a single digit.
+Right.
+
+00:09:40.240 --> 00:09:41.440
+And eventually they get
+
+00:09:41.440 --> 00:09:43.060
+9,801.
+
+00:09:43.120 --> 00:09:45.700
+Then they have to subtract
+the two massive numbers.
+
+00:09:45.760 --> 00:09:49.760
+It is such an agonizing
+waste of what two minutes?
+
+00:09:49.760 --> 00:09:52.880
+And worst of all, the test maker
+completely knew you would do it.
+
+00:09:52.880 --> 00:09:54.820
+They planned on it.
+They did.
+
+00:09:54.960 --> 00:09:57.990
+But the seven oh five plus
+student looks at one hundred
+
+00:09:57.990 --> 00:10:00.800
+and one squared minus
+ninety-nine squared, and they
+
+00:10:00.800 --> 00:10:02.560
+don't see numbers at all.
+
+00:10:02.560 --> 00:10:04.720
+They see structural architecture.
+
+00:10:04.720 --> 00:10:08.000
+They see a squared minus b squared.
+
+00:10:08.000 --> 00:10:10.580
+So they immediately
+apply the identity.
+
+00:10:10.640 --> 00:10:14.000
+Instead of calculating the
+squares, they just take
+
+00:10:14.000 --> 00:10:15.200
+101 minus
+
+00:10:15.200 --> 00:10:17.140
+99, which is
+2.
+
+00:10:17.200 --> 00:10:18.320
+Then they take
+
+00:10:18.320 --> 00:10:21.600
+101 plus
+99, which is a beautifully round
+
+00:10:21.600 --> 00:10:22.640
+200.
+
+00:10:22.640 --> 00:10:24.820
+And the identity says
+you just multiply
+
+00:10:24.820 --> 00:10:26.720
+those two simple results together.
+
+00:10:26.720 --> 00:10:29.120
+Two times two hundred
+is four hundred.
+
+00:10:29.120 --> 00:10:31.840
+You bypass the ten
+thousands entirely.
+
+00:10:31.840 --> 00:10:33.862
+You arrive at the exact same answer
+
+00:10:33.862 --> 00:10:36.000
+in about four seconds of mental math.
+
+00:10:36.000 --> 00:10:41.280
+And that is the elegance of the X
+minus Y times X plus Y structure.
+
+00:10:41.280 --> 00:10:43.694
+It forces the messy,
+complicated middle terms
+
+00:10:43.694 --> 00:10:45.840
+to just perfectly
+cancel each other out.
+
+00:10:45.840 --> 00:10:47.920
+It's like a secret door.
+It is.
+
+00:10:47.920 --> 00:10:50.800
+It's a secret door built into
+the architecture of the problem.
+
+00:10:50.800 --> 00:10:53.787
+If you don't have the structural
+vision to see the door,
+
+00:10:53.787 --> 00:10:57.200
+you are forced to fight the boss
+monster of long multiplication.
+
+00:10:57.200 --> 00:10:57.920
+Okay.
+
+00:10:57.920 --> 00:11:01.200
+So visual models save us
+from absolute value traps.
+
+00:11:01.200 --> 00:11:04.720
+And the difference of square saves
+us from multiplication traps.
+
+00:11:04.720 --> 00:11:08.000
+But what happens when the test
+strips away the numbers entirely?
+
+00:11:08.000 --> 00:11:11.251
+Because the vault has an
+absolute ironclad rule regarding
+
+00:11:11.251 --> 00:11:14.160
+inequalities, and it's
+printed in bold in the study
+
+00:11:14.160 --> 00:11:16.240
+guide.
+With warning symbols.
+
+00:11:16.240 --> 00:11:17.680
+Yeah, literally with warning symbols.
+
+00:11:17.680 --> 00:11:20.808
+It says never multiply
+or divide an inequality
+
+00:11:20.808 --> 00:11:23.460
+by a variable unless
+you know its sign.
+
+00:11:23.600 --> 00:11:26.030
+This is perhaps the
+most lethal landmine
+
+00:11:26.030 --> 00:11:28.400
+in the entire data
+sufficiency section.
+
+00:11:28.400 --> 00:11:30.763
+To understand the danger,
+we really have to look
+
+00:11:30.763 --> 00:11:32.880
+at the first principles
+of the number line.
+
+00:11:32.880 --> 00:11:34.260
+Okay.
+Break it down.
+
+00:11:34.320 --> 00:11:36.560
+Let's establish a baseline truth.
+
+00:11:36.560 --> 00:11:38.400
+Three is less than five.
+
+00:11:38.400 --> 00:11:39.520
+Undeniable.
+
+00:11:39.520 --> 00:11:42.500
+I'd much rather have five
+dollars than three dollars.
+
+00:11:42.560 --> 00:11:43.280
+Exactly.
+
+00:11:43.280 --> 00:11:46.338
+Now if we multiply both sides
+of that relationship by
+
+00:11:46.338 --> 00:11:49.280
+a positive number, let's
+say positive two, the left
+
+00:11:49.280 --> 00:11:52.560
+side becomes six, and the
+right side becomes ten.
+
+00:11:52.560 --> 00:11:54.640
+And six is less than ten.
+Right.
+
+00:11:54.640 --> 00:11:57.200
+The original structural
+relationship holds perfectly.
+
+00:11:57.200 --> 00:11:59.300
+The inequality sign doesn't move.
+
+00:11:59.360 --> 00:12:02.431
+But the moment we cross the
+zero point, the physics
+
+00:12:02.431 --> 00:12:05.200
+of the number line just
+break down and rebuild
+
+00:12:05.200 --> 00:12:06.560
+themselves in reverse.
+
+00:12:06.560 --> 00:12:07.680
+That's a great way to put it.
+
+00:12:07.680 --> 00:12:10.960
+The negative side of the number
+line is a mirror universe.
+
+00:12:10.960 --> 00:12:14.560
+The magnitudes grow larger,
+but their actual values grow smaller.
+
+00:12:14.560 --> 00:12:16.320
+So let's take our true statement.
+
+00:12:16.320 --> 00:12:18.302
+Three is less than five, and let's
+
+00:12:18.302 --> 00:12:20.800
+multiply both sides by negative one.
+Okay.
+
+00:12:20.800 --> 00:12:23.600
+Three times negative
+one is negative three.
+
+00:12:23.600 --> 00:12:25.920
+Five times negative
+one is negative five.
+
+00:12:25.920 --> 00:12:26.400
+Right.
+
+00:12:26.400 --> 00:12:29.457
+And if we leave the less than
+symbol pointing the same
+
+00:12:29.457 --> 00:12:32.400
+direction, our new statement
+reads negative three is
+
+00:12:32.400 --> 00:12:34.000
+less than negative five.
+
+00:12:34.000 --> 00:12:35.680
+Which is objectively false.
+
+00:12:35.680 --> 00:12:37.545
+Owing someone three
+dollars is a better
+
+00:12:37.545 --> 00:12:39.840
+financial position than
+owing them five dollars.
+
+00:12:39.840 --> 00:12:43.280
+So negative three is actually
+greater than negative five.
+
+00:12:43.280 --> 00:12:46.227
+Because of that mirror universe
+reflection, multiplying
+
+00:12:46.227 --> 00:12:49.120
+or dividing by a negative
+number forces the structural
+
+00:12:49.120 --> 00:12:51.600
+relationship to physically reverse.
+
+00:12:51.600 --> 00:12:54.800
+The sign must flip to
+maintain mathematical truth.
+
+00:12:54.800 --> 00:12:57.497
+Three is less than five,
+absolutely must become
+
+00:12:57.497 --> 00:13:00.080
+negative three is greater
+than negative five.
+
+00:13:00.080 --> 00:13:02.880
+So applying that to GMAT algebra.
+
+00:13:02.880 --> 00:13:05.823
+Let's say I'm staring
+at an inequality that
+
+00:13:05.823 --> 00:13:08.560
+says ten divided by
+X is less than five.
+
+00:13:08.560 --> 00:13:10.939
+My first instinct, like my immediate
+
+00:13:10.939 --> 00:13:13.120
+reflex, is to clear the fraction.
+
+00:13:13.120 --> 00:13:15.320
+I want to multiply both sides by X,
+
+00:13:15.320 --> 00:13:17.520
+so it says ten is less than five X.
+
+00:13:17.520 --> 00:13:18.880
+It just looks cleaner.
+
+00:13:18.880 --> 00:13:22.320
+And the moment you do that,
+you have stepped on the landmine.
+
+00:13:22.320 --> 00:13:23.520
+Boom.
+Boom.
+
+00:13:23.520 --> 00:13:26.160
+Because what is the value of X?
+
+00:13:26.160 --> 00:13:29.120
+If X is a positive number,
+your move is perfectly legal.
+
+00:13:29.280 --> 00:13:30.800
+10 is less than
+5x.
+
+00:13:30.800 --> 00:13:33.380
+But what if X is negative?
+
+00:13:33.440 --> 00:13:35.840
+Well if X is negative,
+then by the laws of the mirror
+
+00:13:35.840 --> 00:13:38.240
+universe, I was supposed to
+flip the inequality side.
+
+00:13:38.240 --> 00:13:40.640
+It should be ten is
+greater than five X.
+
+00:13:40.640 --> 00:13:41.840
+Exactly.
+
+00:13:41.840 --> 00:13:44.874
+But because X is an unknown
+variable, you don't
+
+00:13:44.874 --> 00:13:47.520
+know which universe
+you are operating in.
+
+00:13:47.520 --> 00:13:50.320
+You have basically created
+Schrödinger's inequality.
+
+00:13:50.320 --> 00:13:51.120
+Oh I love that.
+
+00:13:51.120 --> 00:13:54.480
+It exists in two mutually
+exclusive states simultaneously.
+
+00:13:54.480 --> 00:13:57.535
+And the GMAT will bait you into
+multiplying across because human
+
+00:13:57.535 --> 00:14:00.400
+brains naturally assume unknown
+variables are posit positive
+
+00:14:00.400 --> 00:14:01.120
+whole numbers.
+
+00:14:01.120 --> 00:14:02.880
+We just assume x is
+like two or three.
+
+00:14:02.880 --> 00:14:03.440
+Right.
+
+00:14:03.440 --> 00:14:06.000
+We don't naturally assume
+x is negative one half.
+
+00:14:06.000 --> 00:14:06.960
+No, we don't.
+
+00:14:06.960 --> 00:14:09.331
+So if you don't
+explicitly know the sign,
+
+00:14:09.331 --> 00:14:11.760
+you cannot multiply
+across the inequality.
+
+00:14:11.760 --> 00:14:12.560
+You just can't.
+
+00:14:12.560 --> 00:14:15.576
+You have to analyze the expression
+using different methods like
+
+00:14:15.576 --> 00:14:18.400
+finding a common denominator,
+or you just have to recognize
+
+00:14:18.400 --> 00:14:20.330
+that in a data sufficiency context,
+
+00:14:20.330 --> 00:14:22.480
+the information is
+simply insufficient.
+
+00:14:22.480 --> 00:14:24.937
+It's fascinating how
+the test actively
+
+00:14:24.937 --> 00:14:27.200
+hunts for our baseline assumptions.
+
+00:14:27.200 --> 00:14:29.680
+It really wants us to assume
+numbers are positive.
+
+00:14:29.680 --> 00:14:32.480
+It wants us to assume
+math is always linear.
+
+00:14:32.480 --> 00:14:35.471
+Which uh brings us to the
+final foundational rule
+
+00:14:35.471 --> 00:14:38.400
+in the vault and it's
+another massive assumption
+
+00:14:38.400 --> 00:14:39.520
+killer.
+
+00:14:41.360 --> 00:14:43.360
+Yes.
+The root trap.
+
+00:14:43.360 --> 00:14:45.562
+The source clearly states
+and I want everyone
+
+00:14:45.562 --> 00:14:47.520
+listening to burn this
+into their brain.
+
+00:14:47.520 --> 00:14:52.080
+The squareare root of X
+squared does not equal X.
+
+00:14:52.080 --> 00:14:55.680
+It really doesn't.
+It equals the absolute value of X.
+
+00:14:55.680 --> 00:14:58.466
+And this trips up so many
+people, because we are
+
+00:14:58.466 --> 00:15:01.600
+taught kind of loosely in
+high school that squares and
+
+00:15:01.600 --> 00:15:03.520
+square roots are perfect opposites.
+
+00:15:03.520 --> 00:15:06.480
+They annihilate each other
+like matter and antimatter.
+
+00:15:06.480 --> 00:15:08.748
+You square something,
+you root it, and you
+
+00:15:08.748 --> 00:15:10.800
+are right back to
+your starting point.
+
+00:15:10.800 --> 00:15:14.740
+But the GMAT exploits the
+imprecision of that definition.
+
+00:15:14.800 --> 00:15:17.280
+Let's run a stress test
+on that right now.
+
+00:15:17.280 --> 00:15:20.640
+Let's say our starting
+variable X is negative four.
+
+00:15:20.640 --> 00:15:24.320
+And we plug it into the expression
+the square root of X squared.
+
+00:15:24.320 --> 00:15:24.880
+Okay.
+
+00:15:24.880 --> 00:15:27.818
+Following the order of
+operations, we have to
+
+00:15:27.818 --> 00:15:30.560
+handle the exponent
+inside the root first.
+
+00:15:30.560 --> 00:15:32.320
+We square the negative four.
+
+00:15:32.320 --> 00:15:35.045
+A negative times a negative
+produces a positive,
+
+00:15:35.045 --> 00:15:37.600
+so negative four squared
+is positive sixteen.
+
+00:15:37.600 --> 00:15:38.320
+Right.
+
+00:15:38.320 --> 00:15:42.080
+And then we take the square
+root of that positive sixteen.
+
+00:15:42.080 --> 00:15:43.689
+And this is where the mathematical
+
+00:15:43.689 --> 00:15:45.920
+convention comes into play, isn't it?
+Yes.
+
+00:15:45.920 --> 00:15:49.045
+The radical symbol, that
+physical check mark drawn
+
+00:15:49.045 --> 00:15:51.920
+over the number, is an
+explicit demand for the
+
+00:15:51.920 --> 00:15:53.120
+principal root.
+
+00:15:53.120 --> 00:15:55.440
+Meaning it demands the
+non negative root.
+
+00:15:55.440 --> 00:15:59.280
+So the square root of sixteen
+is exclusively positive four.
+
+00:15:59.280 --> 00:16:00.720
+Look at the journey of that number.
+
+00:16:00.720 --> 00:16:02.960
+We started with X as negative four.
+
+00:16:02.960 --> 00:16:07.680
+We squared it, we rooted it,
+and the output was positive four.
+
+00:16:07.680 --> 00:16:10.240
+The output did not
+equal our original X.
+
+00:16:10.240 --> 00:16:13.040
+It equal the absolute
+value of our original X.
+
+00:16:13.040 --> 00:16:15.418
+And the test designers
+build devastating
+
+00:16:15.418 --> 00:16:17.440
+traps out of this simple mechanic.
+
+00:16:17.440 --> 00:16:20.212
+They will give you a setup
+where they casually mention,
+
+00:16:20.212 --> 00:16:22.480
+almost as an aside,
+that X is less than zero.
+
+00:16:22.480 --> 00:16:23.520
+Oh, they love doing that.
+
+00:16:23.520 --> 00:16:26.546
+Then they ask you to simplify
+a massive algebraic fraction
+
+00:16:26.546 --> 00:16:29.520
+that just happens to include
+the square root of x squared
+
+00:16:29.520 --> 00:16:30.480
+in the numerator.
+
+00:16:30.480 --> 00:16:33.445
+And an average test taker is just
+going to cross out the square
+
+00:16:33.445 --> 00:16:36.080
+root and the square, replace
+it with x, and continue on.
+
+00:16:36.080 --> 00:16:37.971
+Completely unaware,
+they just ruin the
+
+00:16:37.971 --> 00:16:40.160
+structural integrity of
+the entire equation.
+
+00:16:40.160 --> 00:16:40.880
+Exactly.
+
+00:16:40.880 --> 00:16:43.569
+Because x is a negative
+number, the correct
+
+00:16:43.569 --> 00:16:46.320
+simplification must
+output a positive value.
+
+00:16:46.320 --> 00:16:49.947
+To turn a negative variableble into
+a positive output algebraically,
+
+00:16:49.947 --> 00:16:52.560
+you actually have to
+multiply it by negative one.
+
+00:16:52.560 --> 00:16:55.120
+Wait, really?
+So you write x?
+Yes.
+
+00:16:55.120 --> 00:16:57.805
+So the square root
+of x squared when x
+
+00:16:57.805 --> 00:17:00.420
+is negative simplifies to negative x.
+
+00:17:00.480 --> 00:17:03.120
+That feels profoundly
+counterintuitive.
+
+00:17:03.120 --> 00:17:04.070
+It
+
+00:17:04.400 --> 00:17:06.740
+' writing a negative sign
+to make something positive.
+
+00:17:06.880 --> 00:17:09.774
+It feels wrong, but because
+x itself is negative,
+
+00:17:09.774 --> 00:17:13.200
+negative one times a negative
+number gives you a positive.
+
+00:17:13.200 --> 00:17:17.040
+That is the exact level of structural
+awareness that G Mat demands.
+
+00:17:17.040 --> 00:17:19.460
+This theory is incredibly sharp.
+But
+
+00:17:19.840 --> 00:17:21.485
+You know, rules are useless until
+
+00:17:21.485 --> 00:17:23.280
+they survive contact with the enemy.
+
+00:17:23.280 --> 00:17:26.080
+So I think it's time to take
+these tools into the trenches.
+
+00:17:26.080 --> 00:17:26.800
+Let's do it.
+
+00:17:26.800 --> 00:17:29.036
+The source material
+provides three distinct
+
+00:17:29.036 --> 00:17:30.960
+worked examples tiered by difficulty.
+
+00:17:30.960 --> 00:17:33.989
+We have a core six oh
+five problem, a medium
+
+00:17:33.989 --> 00:17:36.880
+six oh five problem,
+and an elite seven oh
+
+00:17:36.880 --> 00:17:38.080
+five plus problems.
+
+00:17:38.080 --> 00:17:40.800
+And this is where we really see
+the time economics play out.
+
+00:17:40.800 --> 00:17:43.512
+It's the difference between
+understanding the concept
+
+00:17:43.512 --> 00:17:46.480
+intellectually and mastering
+the execution under pressure.
+
+00:17:46.480 --> 00:17:48.040
+Okay, let's tackle the core six oh
+
+00:17:48.040 --> 00:17:49.600
+five absolute value problem first.
+
+00:17:49.600 --> 00:17:52.800
+The text asks if the absolute
+value of two X minus
+
+00:17:52.800 --> 00:17:55.680
+six is less than ten,
+how many integer values
+
+00:17:55.680 --> 00:17:57.840
+of X satisfy the inequality?
+Right.
+
+00:17:57.840 --> 00:18:00.215
+Now the standard textbook method is a
+
+00:18:00.215 --> 00:18:03.040
+reliaiable but totally
+exhausting procedure.
+
+00:18:03.040 --> 00:18:05.369
+You must first drop
+the absolute value
+
+00:18:05.369 --> 00:18:07.760
+bars by creating a
+compound inequality.
+
+00:18:07.760 --> 00:18:10.320
+You basically physically
+trap the expression
+
+00:18:10.320 --> 00:18:15.040
+2x minus six between a negative
+boundary and a positive boundary.
+
+00:18:15.040 --> 00:18:17.280
+So you would write out negative
+
+00:18:17.280 --> 00:18:18.400
+10 is less than
+
+00:18:18.400 --> 00:18:22.160
+2x minus six, which is less than
+10.
+Exactly.
+
+00:18:22.160 --> 00:18:24.334
+Then you perform
+arithmetic across all all
+
+00:18:24.334 --> 00:18:26.560
+three zones to isolate
+the x in the middle.
+
+00:18:26.560 --> 00:18:28.100
+You add six to everything.
+
+00:18:28.100 --> 00:18:30.400
+everything, negative 10
+plus 6 is negative 4,
+
+00:18:30.400 --> 00:18:32.240
+positive 10 plus 6 is 16, so the new
+
+00:18:32.240 --> 00:18:35.262
+So the new boundary is
+negative four is less
+
+00:18:35.262 --> 00:18:37.940
+than two X, which is
+less than sixteen.
+
+00:18:38.000 --> 00:18:40.080
+And then you have to
+divide everything by two.
+
+00:18:40.080 --> 00:18:42.720
+So negative four divided
+by two is negative two.
+
+00:18:42.720 --> 00:18:44.640
+Sixteen divided by two is eight.
+
+00:18:44.640 --> 00:18:48.420
+So your final algebraic range
+is negative two is less than X
+
+00:18:49.600 --> 00:18:52.706
+And finally, because the question
+specifically asks for the
+
+00:18:52.706 --> 00:18:55.760
+number of integer values,
+you must count the whole numbers
+
+00:18:55.760 --> 00:18:57.920
+strictly between
+negative two and eight.
+
+00:18:57.920 --> 00:19:00.892
+So you start at negative one,
+zero, one, and you count
+
+00:19:00.892 --> 00:19:03.920
+all the way up to seven,
+that gives you a total of nine
+
+00:19:03.920 --> 00:19:05.920
+integers.
+It's logical.
+
+00:19:05.920 --> 00:19:07.360
+It works perfectly.
+
+00:19:07.360 --> 00:19:08.400
+It works.
+
+00:19:08.400 --> 00:19:11.920
+But I'm imagining the tactile
+reality of the test center.
+
+00:19:11.920 --> 00:19:14.517
+Like you're hunched over
+the desk, you're using
+
+00:19:14.517 --> 00:19:17.280
+that thick, awkward dry
+race marker they give you.
+
+00:19:17.280 --> 00:19:18.400
+Oh, the worst markers.
+
+00:19:18.400 --> 00:19:19.840
+Literally the worst.
+
+00:19:19.840 --> 00:19:22.282
+And you're rewriting the
+inequality three different times,
+
+00:19:22.282 --> 00:19:24.640
+trying not to smudge the ink
+with the palm of your hand.
+
+00:19:24.640 --> 00:19:26.952
+And every single time you rewrite the
+
+00:19:26.952 --> 00:19:29.520
+equation, you are bleeding seconds.
+The
+
+00:19:29.520 --> 00:19:32.034
+705 plus shortcut
+presented in the guide
+
+00:19:32.034 --> 00:19:34.800
+eliminates the compound
+inequality entirely.
+
+00:19:34.800 --> 00:19:36.800
+Here's where it gets
+really interesting.
+
+00:19:36.800 --> 00:19:38.720
+It looks at the original expression.
+
+00:19:38.720 --> 00:19:42.000
+The absolute value of two X
+minus six is less than ten.
+
+00:19:42.000 --> 00:19:46.160
+And it makes a strategic structural
+move before anything else.
+
+00:19:46.160 --> 00:19:50.480
+Both the two X and the six inside
+the bars share a common factor.
+
+00:19:50.480 --> 00:19:52.080
+They're both divisible by two.
+
+00:19:52.080 --> 00:19:53.040
+Exactly.
+
+00:19:53.040 --> 00:19:55.714
+And because two is a positive
+integer, we can cleanly
+
+00:19:55.714 --> 00:19:58.640
+divide the entire inequality
+by two right out of the gate.
+
+00:19:58.640 --> 00:20:00.480
+Oh wow.
+No, instantly.
+
+00:20:00.480 --> 00:20:02.960
+The absolute value of
+2x minus
+6 is less than
+
+00:20:02.960 --> 00:20:05.680
+10 transforms into the
+absolute value of X minus
+
+00:20:05.680 --> 00:20:07.120
+3 is less than
+5.
+
+00:20:07.120 --> 00:20:08.800
+And the second we have X minus
+
+00:20:08.800 --> 00:20:12.480
+3, we deploy the visual model
+we talked about, the tether.
+
+00:20:12.480 --> 00:20:15.280
+The stake is driven into
+the number line at positive
+
+00:20:15.280 --> 00:20:18.640
+3.
+Yes.
+Your visual cortex just takes over.
+
+00:20:18.640 --> 00:20:20.880
+You are standing at positive three.
+
+00:20:20.880 --> 00:20:23.760
+The dog's leash is
+exactly five units long.
+
+00:20:23.760 --> 00:20:26.198
+You look look to the right,
+three plus the five
+
+00:20:26.198 --> 00:20:28.480
+unit leash puts the
+right boundary at eight.
+
+00:20:28.480 --> 00:20:31.358
+And then you look to the left,
+three minus the five
+
+00:20:31.358 --> 00:20:34.180
+unit leash puts the left
+boundary at negative two.
+
+00:20:34.240 --> 00:20:36.800
+So the boundary is
+negative two to eight.
+
+00:20:36.800 --> 00:20:38.880
+You didn't write a
+single algebraic step.
+
+00:20:38.880 --> 00:20:40.886
+You didn't juggle
+negative signs across
+
+00:20:40.886 --> 00:20:43.200
+compound equations with
+that terrible marker.
+
+00:20:43.200 --> 00:20:45.233
+You saw the center,
+you saw the radius,
+
+00:20:45.233 --> 00:20:47.840
+and you just identify the
+boundaries in your head.
+
+00:20:47.840 --> 00:20:49.831
+And from negative two to eight gives
+
+00:20:49.831 --> 00:20:51.600
+us the exact same nine integers.
+
+00:20:51.600 --> 00:20:53.934
+We turned a multi-step algebraic
+
+00:20:53.934 --> 00:20:56.560
+chore into a geometry visualization.
+
+00:20:56.560 --> 00:20:58.080
+That is just brilliant.
+
+00:20:58.080 --> 00:21:00.640
+Okay, let's escalate the difficulty.
+
+00:21:00.640 --> 00:21:03.340
+The medium six oh five
+example deals with our
+
+00:21:03.340 --> 00:21:05.920
+favorite weapon,
+the difference of squares.
+
+00:21:05.920 --> 00:21:08.160
+This one is a classic trap.
+
+00:21:08.160 --> 00:21:09.120
+It really is.
+
+00:21:09.120 --> 00:21:12.480
+The problem asks for the value
+of a terrifying fraction.
+
+00:21:12.480 --> 00:21:15.595
+The numerator is one
+thousand and two squared
+
+00:21:15.595 --> 00:21:18.640
+minus nine hundred and
+ninety-eight squared.
+
+00:21:18.640 --> 00:21:21.280
+And the denominator is four thousand.
+
+00:21:21.280 --> 00:21:23.268
+And the source notes
+the formal method
+
+00:21:23.268 --> 00:21:25.360
+takes about one hundred
+and ten seconds.
+
+00:21:25.360 --> 00:21:28.200
+That involves squaring one
+thousand and two by hand,
+
+00:21:28.200 --> 00:21:31.040
+then squaring nine hundred
+and ninety-eight by hand.
+
+00:21:31.040 --> 00:21:32.160
+Which is just a nightmare.
+
+00:21:32.160 --> 00:21:34.356
+The mental friction
+of doing that much
+
+00:21:34.356 --> 00:21:36.320
+lung multiplication is staggering.
+
+00:21:36.320 --> 00:21:37.960
+Even if you get it right, you'll be
+
+00:21:37.960 --> 00:21:39.600
+so exhausted for the next question.
+
+00:21:39.600 --> 00:21:41.410
+But the shortcut, however, is logged
+
+00:21:41.410 --> 00:21:43.120
+in the source at just ten seconds.
+
+00:21:43.120 --> 00:21:46.289
+Because the numerator is
+basically a massive flashing
+
+00:21:46.289 --> 00:21:49.040
+neon sign pointing to
+the difference of square
+
+00:21:49.040 --> 00:21:52.400
+structure.
+A squared minus B squared.
+Exactly.
+
+00:21:52.400 --> 00:21:54.960
+Our A is
+1002, our B is
+
+00:21:54.960 --> 00:21:56.160
+998.
+
+00:21:56.160 --> 00:22:00.560
+We immediately factor it into
+A minus B times A plus B.
+
+00:22:00.560 --> 00:22:02.880
+Okay.
+Let's execute the arithmetic.
+Mm-hmm.
+
+00:22:02.880 --> 00:22:04.080
+What is A minus B?
+
+00:22:04.080 --> 00:22:06.400
+One thousand two minus
+nine hundred ninety eight.
+
+00:22:06.400 --> 00:22:07.600
+It's just four.
+
+00:22:07.600 --> 00:22:10.240
+Just four.
+And what is A plus B?
+
+00:22:10.240 --> 00:22:12.640
+One thousand two plus nine
+hundred ninety eight.
+
+00:22:12.640 --> 00:22:15.840
+It perfectly rounds
+out to two thousand.
+
+00:22:15.840 --> 00:22:16.960
+Oh my God.
+
+00:22:16.960 --> 00:22:19.938
+The horrifying numerator
+instantly collapses into four
+
+00:22:19.938 --> 00:22:22.640
+times two thousand, which
+is just eight thousand.
+
+00:22:22.640 --> 00:22:23.200
+Right.
+
+00:22:23.200 --> 00:22:25.592
+And you divide that
+by the denominator of
+
+00:22:25.592 --> 00:22:28.160
+four thousand, and your
+final answer is two.
+
+00:22:28.160 --> 00:22:30.160
+Two.
+It feels almost like cheating.
+
+00:22:30.160 --> 00:22:33.760
+First grade subtraction, first
+grade addition, and basic division.
+
+00:22:33.760 --> 00:22:35.760
+A ten second mental calculation.
+
+00:22:35.760 --> 00:22:39.120
+The complexity of those massive
+numbers was a complete illusion.
+
+00:22:39.120 --> 00:22:41.280
+That's the secret of the G Mat.
+Yeah.
+
+00:22:41.280 --> 00:22:44.294
+It is testing whether you
+react to large numbers
+
+00:22:44.294 --> 00:22:47.120
+with fear and manual
+labor or with structural
+
+00:22:47.120 --> 00:22:49.040
+pattern recognition.
+Okay.
+
+00:22:49.040 --> 00:22:51.999
+We definitely need to look at
+the elite seven fifty plus
+
+00:22:51.999 --> 00:22:54.800
+example because this one
+blew my mind when I read it.
+
+00:22:54.800 --> 00:22:56.960
+It's a quadratic inequality.
+
+00:22:56.960 --> 00:22:58.799
+The formal method is listed at a
+
+00:22:58.799 --> 00:23:01.040
+grueling one hundred
+and forty seconds.
+
+00:23:01.040 --> 00:23:04.080
+The shortcut is twenty five seconds.
+
+00:23:04.080 --> 00:23:05.760
+A huge time saver.
+
+00:23:05.760 --> 00:23:09.013
+The problem is if X squared
+plus X minus twelve
+
+00:23:09.013 --> 00:23:11.920
+is less than zero,
+what is the range of X?
+
+00:23:11.920 --> 00:23:15.040
+Okay Okay, so we begin with
+standard quadratic factoring.
+
+00:23:15.040 --> 00:23:17.231
+We need two integers that multiply to
+
+00:23:17.231 --> 00:23:19.600
+negative twelve and
+add to positive one.
+
+00:23:19.600 --> 00:23:22.280
+Those are positive four
+and negative three.
+
+00:23:22.280 --> 00:23:22.600
+Right.
+
+00:23:22.600 --> 00:23:27.240
+So the factored form is x plus 4
+times x minus 3 is less than 0.
+
+00:23:27.680 --> 00:23:29.458
+This gives us our roots, the points
+
+00:23:29.458 --> 00:23:31.440
+where the equation
+equals exactly zero.
+
+00:23:31.440 --> 00:23:35.200
+So x equals negative four
+and x equals positive three.
+
+00:23:35.200 --> 00:23:37.411
+Those two rootsine
+the infinite number
+
+00:23:37.411 --> 00:23:39.680
+line into three
+distinct testing zones.
+
+00:23:39.680 --> 00:23:42.059
+And the formal textbook
+method requires
+
+00:23:42.059 --> 00:23:44.560
+us to run a sign test
+on all three zones.
+
+00:23:44.560 --> 00:23:47.402
+Like we have to pick a random
+number from the far left zone,
+
+00:23:47.402 --> 00:23:50.480
+plug it back into the equation,
+and see if the result is actually
+
+00:23:50.480 --> 00:23:51.600
+less than zero.
+
+00:23:51.600 --> 00:23:53.309
+Then we repeat that for the middle
+
+00:23:53.309 --> 00:23:55.220
+zone and again for
+the far right zone.
+
+00:23:55.220 --> 00:23:56.497
+zone and again for the
+far right zone. It is
+
+00:23:56.497 --> 00:23:57.920
+incredibly tedious.
+If you test negative five for
+
+00:23:57.920 --> 00:24:00.981
+If you test negative five
+for the left zone, you are
+
+00:24:00.981 --> 00:24:04.160
+mentally juggling negative
+five plus four and negative
+
+00:24:04.160 --> 00:24:05.600
+five minus three.
+
+00:24:05.600 --> 00:24:08.532
+You have to remember that a
+negative times a negative
+
+00:24:08.532 --> 00:24:11.520
+is a positive, which means
+it fails the less than zero
+
+00:24:11.520 --> 00:24:14.161
+test.
+You burn massive amounts of cognitive
+
+00:24:14.161 --> 00:24:16.000
+fuel just checking the arithmetic.
+
+00:24:16.000 --> 00:24:18.798
+And if you drop a single
+negative sign in your head,
+
+00:24:18.798 --> 00:24:22.080
+you select the wrong zone and
+confidently pick a trap answer.
+
+00:24:22.080 --> 00:24:26.000
+But the lead shortcut abandons
+the number testing entirely.
+
+00:24:26.000 --> 00:24:28.560
+It returns to geometry.
+Yes.
+
+00:24:28.560 --> 00:24:31.481
+We have to visualize what
+a quadratic equation
+
+00:24:31.481 --> 00:24:34.720
+actually represents in
+physic An equation with an X
+
+00:24:34.720 --> 00:24:36.960
+squared term graphs as a parabola.
+
+00:24:36.960 --> 00:24:39.480
+Because the coefficient
+of our x squared term
+
+00:24:39.480 --> 00:24:42.000
+is a positive one,
+the parabola opens upward.
+
+00:24:42.000 --> 00:24:43.440
+It looks like a bowl, right?
+
+00:24:43.440 --> 00:24:45.520
+A bowl sitting right
+side up on a table.
+
+00:24:45.520 --> 00:24:48.720
+Exactly.
+The table is the horizontal x axis.
+
+00:24:48.720 --> 00:24:51.745
+The roots we found, negative
+four and positive three, are the
+
+00:24:51.745 --> 00:24:54.720
+exact points where the rim of
+the bowl intersects the table.
+
+00:24:54.720 --> 00:24:57.240
+So we have a bowl crossing the table
+
+00:24:57.240 --> 00:24:59.760
+at negative four and positive three.
+
+00:24:59.760 --> 00:25:02.080
+Now rere the original inequality.
+
+00:25:02.080 --> 00:25:05.520
+It asks, where is this
+expression less than zero?
+
+00:25:05.520 --> 00:25:08.238
+Geometrically translated,
+it is asking, where does
+
+00:25:08.238 --> 00:25:11.120
+the physical bowl dip below
+the surface of the table?
+
+00:25:11.120 --> 00:25:13.732
+Well if it's an upward
+phasing bowl, the only part
+
+00:25:13.732 --> 00:25:16.240
+that dips below the table
+is the rounded bottom.
+
+00:25:16.240 --> 00:25:18.143
+The section that is literally trapped
+
+00:25:18.143 --> 00:25:20.560
+physically between the
+two intersection points.
+
+00:25:20.560 --> 00:25:22.545
+Therefore, the part
+of the graph that is
+
+00:25:22.545 --> 00:25:24.480
+negative is strictly
+between the roots.
+
+00:25:24.480 --> 00:25:26.240
+You don't need to
+test a single number.
+
+00:25:26.240 --> 00:25:28.640
+You find the roots,
+negative four and three.
+
+00:25:28.640 --> 00:25:31.040
+You see the less than zero sign.
+
+00:25:31.040 --> 00:25:32.944
+You visualize the bowl
+and you instantly
+
+00:25:32.944 --> 00:25:34.800
+know the answer lies
+between the roots.
+
+00:25:34.800 --> 00:25:37.840
+Negative four is less than X,
+which is less than three.
+
+00:25:37.840 --> 00:25:39.760
+It's immediate.
+Just Bam.
+
+00:25:39.920 --> 00:25:40.880
+25 seconds.
+
+00:25:40.880 --> 00:25:43.901
+And I guess if the question had
+asked where the equation was
+
+00:25:43.901 --> 00:25:46.720
+greater than zero, we'd want
+the parts of the bowl above
+
+00:25:46.720 --> 00:25:47.600
+the table.
+
+00:25:47.600 --> 00:25:50.480
+Those are the two arms
+extending outward forever.
+
+00:25:50.480 --> 00:25:52.400
+So the answer would
+be the outside zones.
+
+00:25:52.400 --> 00:25:54.800
+Less than negative four
+or greater than three.
+
+00:25:54.800 --> 00:25:58.156
+Exactly.
+But you must perform a vital safety
+
+00:25:58.156 --> 00:26:00.340
+check before using this visual sh
+
+00:26:00.800 --> 00:26:04.080
+You have to verify the X
+squared term is positive.
+
+00:26:04.080 --> 00:26:06.110
+If the equation started
+with a negative X
+
+00:26:06.110 --> 00:26:08.240
+squared, the parabola
+would be upside down.
+
+00:26:08.240 --> 00:26:10.080
+It would be a mountain
+instead of a bowl.
+
+00:26:10.080 --> 00:26:10.880
+Oh interesting.
+
+00:26:10.880 --> 00:26:13.040
+Which means the
+geometric rules reverse.
+
+00:26:13.040 --> 00:26:15.830
+If you're handed a mountain,
+you just multiply the
+
+00:26:15.830 --> 00:26:18.900
+entire equation by negative
+one to flip it into a bowl.
+
+00:26:18.960 --> 00:26:21.520
+But wait, you have to remember
+the rule from the vault.
+
+00:26:21.520 --> 00:26:25.440
+When you multiply by negative one,
+you flip the inequality side.
+
+00:26:25.440 --> 00:26:27.760
+The systems interconnect flawlessly.
+
+00:26:27.760 --> 00:26:30.055
+You fix the sign,
+you flip the inequality,
+
+00:26:30.055 --> 00:26:33.280
+you visualize the bowl, and you
+find the answer in seconds.
+
+00:26:33.280 --> 00:26:34.720
+That is so satisfying.
+
+00:26:34.720 --> 00:26:37.037
+But you know, listening
+to someone else explain
+
+00:26:37.037 --> 00:26:38.960
+these elegant shortcuts
+is comfortable.
+
+00:26:38.960 --> 00:26:40.400
+It feels easy.
+
+00:26:40.400 --> 00:26:43.356
+But true learning,
+the kind that survives the
+
+00:26:43.356 --> 00:26:46.640
+cortisol spike of test day
+requires active recall.
+
+00:26:46.640 --> 00:26:48.800
+You cannot passively absororb this.
+
+00:26:48.800 --> 00:26:50.240
+No, you really can't.
+
+00:26:50.240 --> 00:26:54.000
+So we are going to put you,
+the listener, in the hot seat.
+
+00:26:54.000 --> 00:26:56.561
+We are pulling a specific
+exercise from the
+
+00:26:56.561 --> 00:26:59.360
+mastery quick check section
+of the study guide.
+
+00:26:59.360 --> 00:27:03.120
+It is designed to trigger a very
+specific psychological trap.
+
+00:27:03.120 --> 00:27:05.838
+So I want you to pause
+whatever you were doing,
+
+00:27:05.838 --> 00:27:08.960
+listen to the question,
+review the options, and commit
+
+00:27:08.960 --> 00:27:10.400
+to an answer in your head.
+
+00:27:10.400 --> 00:27:12.240
+Feel the pressure of the clock.
+
+00:27:12.240 --> 00:27:13.280
+Ready.
+
+00:27:13.280 --> 00:27:16.440
+If X equals negative
+five, what is the
+
+00:27:16.440 --> 00:27:19.600
+value of the square
+root of X squared?
+
+00:27:19.600 --> 00:27:21.680
+A
+negative five.
+
+00:27:21.680 --> 00:27:23.680
+B positive five.
+
+00:27:23.680 --> 00:27:26.260
+C plus or minus five.
+D
+
+00:27:26.480 --> 00:27:29.200
+twenty five.
+I'll give you a second to think.
+
+00:27:29.200 --> 00:27:30.640
+Commit to an answer.
+
+00:27:30.640 --> 00:27:31.760
+Brief pause.
+
+00:27:31.760 --> 00:27:33.120
+Kate, time is up.
+
+00:27:33.120 --> 00:27:35.200
+Which answer did you choose?
+
+00:27:35.200 --> 00:27:37.220
+So what does this all mean?
+
+00:27:37.360 --> 00:27:40.280
+Well, if you chose A,
+or if you chose C, you have
+
+00:27:40.280 --> 00:27:43.200
+fallen for the most elegantly
+designed distractor
+
+00:27:43.200 --> 00:27:44.240
+on the exam.
+
+00:27:44.240 --> 00:27:47.940
+The mathematically correct
+answer is B, positive five.
+
+00:27:48.080 --> 00:27:50.470
+Let's dissect exactly
+why A and C are so
+
+00:27:50.470 --> 00:27:53.040
+incredibly tempting and
+why they are wrong.
+
+00:27:53.040 --> 00:27:55.568
+The question asks for
+the square root of
+
+00:27:55.568 --> 00:27:58.160
+X squared, given that
+X is negative five.
+
+00:27:58.160 --> 00:28:00.320
+We execute from the inside out.
+
+00:28:00.320 --> 00:28:02.800
+We replace x with negative five.
+
+00:28:02.800 --> 00:28:05.280
+So we have negative five squared.
+
+00:28:05.280 --> 00:28:07.920
+The negative sign is
+consumed by the exponent.
+
+00:28:07.920 --> 00:28:11.360
+Negative five times negative
+five is positive twenty-five.
+
+00:28:11.360 --> 00:28:11.680
+Okay.
+
+00:28:11.680 --> 00:28:15.620
+So we are now looking at the square
+root of positive twenty-five.
+
+00:28:15.680 --> 00:28:18.000
+And this is the moment
+the trap springs.
+
+00:28:18.000 --> 00:28:19.859
+Many logical thinkers look at the
+
+00:28:19.859 --> 00:28:22.000
+square root of
+twenty-five and reason.
+
+00:28:22.000 --> 00:28:25.272
+Well, five times five is
+twenty- five, but negative
+
+00:28:25.272 --> 00:28:28.160
+five times negative five
+is also twenty five.
+
+00:28:28.160 --> 00:28:30.800
+Therefore the answer should
+acknowledge both possibilities.
+
+00:28:30.800 --> 00:28:33.120
+It must be plus or minus five.
+
+00:28:33.120 --> 00:28:36.180
+That logic leads
+directly to option C.
+
+00:28:36.240 --> 00:28:39.361
+It feels like you're being a
+thorough, rigorous mathematician
+
+00:28:39.361 --> 00:28:41.920
+by including both the
+positive and negative roots.
+
+00:28:41.920 --> 00:28:44.020
+It feels like the smart answer.
+
+00:28:44.240 --> 00:28:47.760
+But you are violating a
+core tenet of mathematics.
+
+00:28:47.760 --> 00:28:50.716
+A function, by definition,
+can only yield
+
+00:28:50.716 --> 00:28:53.600
+one distinct output
+for any given input.
+
+00:28:53.600 --> 00:28:56.643
+If you put a number into a
+function machine and it randomly
+
+00:28:56.643 --> 00:28:59.840
+spits out two different answers,
+the foundation of mathematics
+
+00:28:59.840 --> 00:29:01.360
+crumbles into chaos.
+
+00:29:01.360 --> 00:29:03.929
+To prevent this,
+the mathematical community
+
+00:29:03.929 --> 00:29:06.020
+established a universal convention.
+
+00:29:06.160 --> 00:29:08.000
+The principal root.
+Yes.
+
+00:29:08.000 --> 00:29:10.144
+When a problem uses
+the physical radical
+
+00:29:10.144 --> 00:29:12.020
+symbol, the printed check mark over
+
+00:29:12.020 --> 00:29:13.873
+check mark over the
+number, it is strictly
+
+00:29:13.873 --> 00:29:16.080
+demanding the non-negative
+root. The symbol itself
+
+00:29:16.080 --> 00:29:18.960
+The symbol itself forbids
+a negative answer.
+
+00:29:18.960 --> 00:29:22.108
+Therefore the square root of
+twenty five, when written
+
+00:29:22.108 --> 00:29:25.140
+with the radical sign,
+is exclusively positive five.
+
+00:29:25.280 --> 00:29:28.240
+Which perfectly confirms
+our rule from the vault.
+
+00:29:28.240 --> 00:29:30.800
+We started with an
+X of negative five.
+
+00:29:30.800 --> 00:29:32.960
+The output was positive five.
+
+00:29:32.960 --> 00:29:35.760
+The output is the
+absolute value of X.
+
+00:29:35.760 --> 00:29:39.700
+But wait, when would the answer
+actually be plus or minus five?
+
+00:29:40.320 --> 00:29:43.451
+That happens when you are
+solving an algebraic equation
+
+00:29:43.451 --> 00:29:46.240
+that does not initially
+contain a radical symbol.
+
+00:29:46.240 --> 00:29:48.080
+Like a word problem.
+Exactly.
+
+00:29:48.080 --> 00:29:51.226
+If a word problem sets up
+the equation y squared
+
+00:29:51.226 --> 00:29:54.240
+equals twenty five and
+ask for the value of y,
+
+00:29:54.240 --> 00:29:56.549
+you, the test taker,
+have to introduce
+
+00:29:56.549 --> 00:29:59.040
+the concept of a square
+root to solve it.
+
+00:29:59.040 --> 00:30:01.849
+Because the original equation
+didn't restrict you with a
+
+00:30:01.849 --> 00:30:04.960
+printed radical symbol, why can
+absolutely be positive five or
+
+00:30:04.960 --> 00:30:07.040
+negative five, as both
+make the statement true?
+
+00:30:07.040 --> 00:30:10.640
+That is such a subtle
+but crucial distinction.
+
+00:30:10.640 --> 00:30:12.969
+If the Gnet prints the radical symbol
+
+00:30:12.969 --> 00:30:15.360
+on the screen,
+the answer is positive.
+
+00:30:15.360 --> 00:30:18.405
+If you introduce the square
+root to solve an equation,
+
+00:30:18.405 --> 00:30:21.280
+you must consider both
+positive and negative paths.
+
+00:30:21.280 --> 00:30:24.683
+And selecting option A assumes
+that squares and roots perfectly
+
+00:30:24.683 --> 00:30:27.600
+cancel, ignoring the destruction
+of the negative sign.
+
+00:30:27.600 --> 00:30:31.120
+Selecting option C overcomplicates
+the radical symbol.
+
+00:30:31.120 --> 00:30:34.384
+Both errors reveal a surface
+level reliance on rote
+
+00:30:34.384 --> 00:30:37.520
+memory rather than a real
+mastery of mathematical
+
+00:30:37.520 --> 00:30:38.480
+definitions.
+
+00:30:38.480 --> 00:30:41.120
+This just reveals a larger
+truth about the QAT.
+
+00:30:41.120 --> 00:30:42.800
+It isn't just a math test.
+
+00:30:42.800 --> 00:30:45.920
+It is an audit of your
+intellectual humility.
+
+00:30:45.920 --> 00:30:48.720
+It tests your willingness to
+question your own assumptions.
+
+00:30:48.720 --> 00:30:51.563
+And speaking of assumptions,
+the source material
+
+00:30:51.563 --> 00:30:54.880
+provides this amazing pattern
+and trap comparison table.
+
+00:30:54.880 --> 00:30:57.120
+Laying out the most
+devious distractors.
+
+00:30:57.120 --> 00:31:00.180
+We need to expose the
+remaining traps on this list.
+
+00:31:00.320 --> 00:31:04.320
+The table is essentially a map
+of the psychometric mindfield.
+
+00:31:04.320 --> 00:31:07.396
+It contrasts the true mathematical
+meaning of an expression
+
+00:31:07.396 --> 00:31:10.160
+with the specific cognitive
+assumption the test maker
+
+00:31:10.160 --> 00:31:11.300
+hopes you will make.
+
+00:31:12.160 --> 00:31:13.120
+two.
+
+00:31:13.120 --> 00:31:15.453
+Because when I first
+read this, it genuinely
+
+00:31:15.453 --> 00:31:17.520
+challenged my
+understanding of numbers.
+
+00:31:17.520 --> 00:31:19.300
+The expression is simply
+
+00:31:19.520 --> 00:31:22.480
+X squared is less than X.
+
+00:31:22.480 --> 00:31:24.320
+I have to push back on this.
+
+00:31:24.320 --> 00:31:25.280
+Go for it.
+
+00:31:25.280 --> 00:31:27.727
+We spend our entire lives
+conditioned to believe
+
+00:31:27.727 --> 00:31:29.920
+that compounding something
+makes it larger.
+
+00:31:29.920 --> 00:31:31.280
+You square your money, you get rich.
+
+00:31:31.280 --> 00:31:33.120
+You square three, it becomes a nine.
+
+00:31:33.120 --> 00:31:35.692
+How is it physically
+possible for a square
+
+00:31:35.692 --> 00:31:38.080
+to be smaller than
+the original number.
+
+00:31:38.080 --> 00:31:40.640
+You are experiencing integer bias.
+
+00:31:40.640 --> 00:31:43.560
+When human beings
+conceptualize numbers,
+
+00:31:43.560 --> 00:31:46.480
+our primitive brains
+default to positive
+
+00:31:46.480 --> 00:31:47.840
+whole objects.
+
+00:31:47.840 --> 00:31:49.840
+Rocks, apples, sheep.
+
+00:31:49.840 --> 00:31:52.568
+We naturally understand
+that if you compound
+
+00:31:52.568 --> 00:31:54.800
+whole objects, the pile gets bigger.
+
+00:31:54.800 --> 00:31:57.785
+But there is a hidden
+zone on the number line,
+
+00:31:57.785 --> 00:32:00.640
+a strange quantum realm
+where the physics of
+
+00:32:00.640 --> 00:32:02.180
+growth invert.
+
+00:32:02.320 --> 00:32:05.220
+The space strictly
+between zero and one.
+
+00:32:05.280 --> 00:32:08.240
+The realm of positive
+proper fractions.
+
+00:32:08.240 --> 00:32:10.080
+Let's test it to prove it.
+
+00:32:10.080 --> 00:32:11.840
+Let's take the fraction one half.
+
+00:32:11.840 --> 00:32:13.200
+Now let's square it.
+
+00:32:13.200 --> 00:32:16.000
+To square a fraction,
+you multiply the numerators.
+
+00:32:16.000 --> 00:32:17.680
+One times one is one.
+
+00:32:17.680 --> 00:32:19.520
+You multiply the denominators.
+
+00:32:19.520 --> 00:32:21.120
+Two times two is four.
+
+00:32:21.120 --> 00:32:24.240
+The result of one half
+squared is one quarter.
+
+00:32:24.240 --> 00:32:27.280
+And one quarter is undeniably
+smaller than one half.
+
+00:32:27.280 --> 00:32:28.240
+Exactly.
+
+00:32:28.240 --> 00:32:31.040
+The square is less than
+the original number.
+
+00:32:31.040 --> 00:32:35.040
+This phenomenon only occurs
+when x is trapped between
+
+00:32:35.040 --> 00:32:37.840
+0 and
+1.
+If x is exactly
+1,
+
+00:32:37.840 --> 00:32:40.080
+1 squared is
+1, they are equal.
+
+00:32:40.080 --> 00:32:42.240
+If x is negative, say negative
+
+00:32:42.240 --> 00:32:43.920
+2, the square is positive
+
+00:32:43.920 --> 00:32:46.080
+4, which is wildly
+larger than negative
+
+00:32:46.080 --> 00:32:46.800
+2.
+
+00:32:46.800 --> 00:32:50.640
+So when the GMAC gives you the
+inequality X squared is less than X.
+
+00:32:50.640 --> 00:32:52.320
+They are using a secret code.
+
+00:32:52.320 --> 00:32:54.640
+They're silently screaming at you.
+
+00:32:54.640 --> 00:32:58.180
+The variable X is a
+positive proper fraction.
+
+00:32:58.240 --> 00:33:00.640
+But the test designers
+go even deeper.
+
+00:33:00.640 --> 00:33:02.656
+They contrast this with an even more
+
+00:33:02.656 --> 00:33:04.560
+dangerous expression in trap four.
+
+00:33:04.560 --> 00:33:07.120
+X cubed is less than X.
+
+00:33:07.120 --> 00:33:09.860
+A cube being smaller than
+the original number.
+
+00:33:09.920 --> 00:33:11.686
+Why did changing the exponent from a
+
+00:33:11.686 --> 00:33:13.600
+two to a three change
+the trap so much?
+
+00:33:13.600 --> 00:33:15.520
+Because an odd exponent preserves the
+
+00:33:15.520 --> 00:33:17.440
+negative sign of the original number.
+
+00:33:17.440 --> 00:33:20.720
+A negative times a negative times
+a negative remains negative.
+
+00:33:20.720 --> 00:33:22.708
+This reactivates the mirror universe
+
+00:33:22.708 --> 00:33:24.640
+on the left side of the zero point.
+
+00:33:24.640 --> 00:33:27.192
+To understand the cube trap,
+we have to conceptualize
+
+00:33:27.192 --> 00:33:29.600
+what it means to be smaller
+in the negative realm.
+
+00:33:29.600 --> 00:33:31.220
+We have to think about debt.
+
+00:33:31.280 --> 00:33:32.160
+Exactly.
+
+00:33:32.160 --> 00:33:34.720
+Let's test a negative
+proper fraction first.
+
+00:33:34.720 --> 00:33:36.240
+Let's use negative one half.
+
+00:33:36.240 --> 00:33:39.517
+If we cube it, negative one
+half times negative one half
+
+00:33:39.517 --> 00:33:42.560
+times negative one half,
+we get negative one eighth.
+
+00:33:42.560 --> 00:33:44.160
+Now we have to compare them.
+
+00:33:44.160 --> 00:33:47.760
+Is negative one eighth less
+than negative one half?
+
+00:33:47.760 --> 00:33:50.883
+Well in terms of debt,
+is owing one eighth
+
+00:33:50.883 --> 00:33:54.080
+of a dollar worse than
+owing half a dollar?
+
+00:33:54.080 --> 00:33:54.720
+No.
+
+00:33:54.720 --> 00:33:56.880
+Negative one eighth
+is closer to zero.
+
+00:33:56.880 --> 00:33:58.400
+It represents more wealth.
+
+00:33:58.400 --> 00:34:02.340
+So negative one eighth is actually
+greater than negative one half.
+
+00:34:02.480 --> 00:34:06.100
+Therefore, the negative
+fraction zone fails the test.
+
+00:34:06.160 --> 00:34:08.400
+Now let's test a large
+negative integer.
+
+00:34:08.400 --> 00:34:09.680
+Let's use negative two.
+
+00:34:09.680 --> 00:34:12.080
+Negative two cubed is negative eight.
+
+00:34:12.080 --> 00:34:14.640
+Is negative eight less
+than negative two?
+
+00:34:14.640 --> 00:34:15.520
+Yes.
+
+00:34:15.520 --> 00:34:18.800
+Owing eight dollars is way
+worse than owing two dollars.
+
+00:34:18.800 --> 00:34:22.740
+Negative eight sits much further
+to the left on the number line.
+
+00:34:22.800 --> 00:34:24.880
+So large negative numbbers work.
+
+00:34:24.880 --> 00:34:28.035
+The expression X cubed
+is less than X is true
+
+00:34:28.035 --> 00:34:31.120
+in two completely
+disconnected hidden zones.
+
+00:34:31.120 --> 00:34:33.868
+It is true when X is a
+positive proper fraction,
+
+00:34:33.868 --> 00:34:36.960
+and it is true when X is an
+integer less than negative
+
+00:34:36.960 --> 00:34:37.520
+one.
+
+00:34:37.520 --> 00:34:42.080
+Oh man, the data sufficiency section
+will exploit this mercilessly.
+
+00:34:42.080 --> 00:34:43.840
+It will give you statement one.
+
+00:34:43.840 --> 00:34:46.000
+X cubed is less than X.
+
+00:34:46.000 --> 00:34:48.640
+And ask, is X positive?
+
+00:34:48.640 --> 00:34:51.771
+And because the statement
+is true in both a positive
+
+00:34:51.771 --> 00:34:54.480
+zone and a negative zone,
+statement one alone
+
+00:34:54.480 --> 00:34:56.160
+is totally insufficient.
+
+00:34:56.160 --> 00:34:58.398
+If you only checked
+fractions and forgot about
+
+00:34:58.398 --> 00:35:00.880
+negative integers, you will
+get the question wrong.
+
+00:35:00.880 --> 00:35:03.252
+The unify theme across
+all these high level
+
+00:35:03.252 --> 00:35:05.680
+traps is the punishment
+of lazy assumptions.
+
+00:35:05.680 --> 00:35:08.251
+The tie summary section
+of the guide specifically
+
+00:35:08.251 --> 00:35:10.560
+notes this as highly
+lethal for test takers.
+
+00:35:10.560 --> 00:35:13.569
+The G Mat quantitative section
+is a stress test to see if you
+
+00:35:13.569 --> 00:35:16.480
+can suppress your evolutionary
+instinct to only think about
+
+00:35:16.480 --> 00:35:20.320
+positive whole numbers and force
+yourself to analyze the edge cases.
+
+00:35:20.320 --> 00:35:23.300
+Zero, fractions, and negatives.
+Wow.
+
+00:35:23.360 --> 00:35:26.643
+It sounds like every single one
+of these seven hundred plus
+
+00:35:26.643 --> 00:35:29.760
+traps relies on the test taker
+making a lazy assumption,
+
+00:35:29.760 --> 00:35:32.800
+assuming all numbers behave
+like positive integers.
+
+00:35:32.800 --> 00:35:35.300
+Exactly.
+That is the crucial insight.
+
+00:35:35.440 --> 00:35:37.586
+So with all these traps exposed,
+
+00:35:37.586 --> 00:35:40.000
+we need to transition into strategy.
+
+00:35:40.000 --> 00:35:42.668
+And we spend a lot of time
+deconstructing the theory,
+
+00:35:42.668 --> 00:35:45.840
+tearing down the bad habits,
+and explaining why the math works.
+
+00:35:45.840 --> 00:35:48.268
+Now we need to build a
+final battle plan to
+
+00:35:48.268 --> 00:35:50.640
+ensure you walk into
+exam day fully armed.
+
+00:35:50.640 --> 00:35:54.720
+The true value of this deep dive
+is mastering time economics.
+
+00:35:54.720 --> 00:35:57.760
+You can get the right answer
+using the formal textbook method.
+
+00:35:57.760 --> 00:36:00.880
+But the GMAT Focus edition
+is an endurance event.
+
+00:36:00.880 --> 00:36:04.320
+It is designed to exhaust
+your prefrontal cortex.
+
+00:36:04.320 --> 00:36:06.480
+The difference of squares
+shortcut saves you
+
+00:36:06.480 --> 00:36:07.280
+100 seconds.
+
+00:36:07.280 --> 00:36:10.580
+The quadratic geometry shortcut
+saves you over a minute.
+
+00:36:10.720 --> 00:36:13.296
+You are banking minutes,
+but more importantly,
+
+00:36:13.296 --> 00:36:15.200
+you are conserving cognitive fuel.
+
+00:36:15.200 --> 00:36:17.213
+If you spend two minutes grinding out
+
+00:36:17.213 --> 00:36:19.280
+a brutal calculation
+that had a hidden
+
+00:36:19.280 --> 00:36:22.296
+10 second shortcut, you aren't
+just losing time, you are burning
+
+00:36:22.296 --> 00:36:25.360
+the mental energy you will
+desperately need for
+a massive reading
+
+00:36:25.360 --> 00:36:27.722
+comprehension passage,
+or a complex data
+
+00:36:27.722 --> 00:36:30.320
+insights logic puzzle,
+thirty minutes later.
+
+00:36:30.320 --> 00:36:34.020
+You cannot afford to sprint the
+first mile off a marathon uphill.
+
+00:36:34.080 --> 00:36:36.880
+So we need an automated
+mental protocol.
+
+00:36:36.880 --> 00:36:39.268
+A pacing checklist to
+run every single time
+
+00:36:39.268 --> 00:36:41.600
+an algebra question
+appears on the screen.
+
+00:36:41.600 --> 00:36:43.120
+Let's finalize it.
+
+00:36:43.120 --> 00:36:45.440
+Item one.
+The sign check.
+
+00:36:45.440 --> 00:36:48.720
+The absolute instant you see an
+inequality containing a variable.
+
+00:36:48.720 --> 00:36:51.321
+Before your marker even
+touches the scratch pad,
+
+00:36:51.321 --> 00:36:53.760
+you ask, Do I know the
+sign of this variable?
+
+00:36:53.760 --> 00:36:56.160
+If the answer is no, freeze.
+
+00:36:56.160 --> 00:36:59.040
+You cannot multiply or divide
+it across the inequality.
+
+00:36:59.040 --> 00:37:01.440
+You must assume it could
+be positive or negative.
+
+00:37:01.440 --> 00:37:02.880
+Okay, check the sign.
+
+00:37:02.880 --> 00:37:05.600
+Item two, the symmetry scan.
+
+00:37:05.600 --> 00:37:08.911
+Whenever you see large numbers
+being squared or any structure
+
+00:37:08.911 --> 00:37:11.680
+resembling a squared minus
+b squared, your physical
+
+00:37:11.680 --> 00:37:14.504
+reflexlex must be to immediately
+
+00:37:14.504 --> 00:37:17.680
+write down A minus B times A plus B.
+
+00:37:17.680 --> 00:37:20.800
+Do not let your brain attempt
+to calculate the squares.
+
+00:37:20.800 --> 00:37:23.540
+Force the structure to reveal itself.
+
+00:37:23.900 --> 00:37:25.860
+Item 3, the geometry pivot.
+
+00:37:26.400 --> 00:37:29.563
+When confronted with an
+absolute value inequality,
+
+00:37:29.563 --> 00:37:31.840
+do not write out algebraic branches.
+
+00:37:31.840 --> 00:37:33.420
+Draw the number line.
+
+00:37:33.420 --> 00:37:34.540
+Plot the center stake.
+
+00:37:34.840 --> 00:37:35.960
+Draw the leash.
+
+00:37:36.000 --> 00:37:37.920
+Visualize the boundaries.
+
+00:37:37.920 --> 00:37:41.620
+Turn the abstract algebra
+into a physical picture.
+
+00:37:41.760 --> 00:37:44.800
+And item four, the root reality.
+
+00:37:44.800 --> 00:37:48.012
+Anytime you take the square
+root of a squared variable,
+
+00:37:48.012 --> 00:37:50.640
+force yourself to write
+the absolute value of
+
+00:37:50.640 --> 00:37:51.440
+X.
+
+00:37:51.440 --> 00:37:54.467
+Acknowledge the potential for
+a negative origin, respect
+
+00:37:54.467 --> 00:37:57.440
+the principal root convention,
+and you will step safely
+
+00:37:57.440 --> 00:37:58.560
+over the trap.
+
+00:37:58.560 --> 00:38:01.078
+If you internalize that four step
+checklist, you are no longer
+
+00:38:01.078 --> 00:38:02.580
+taking the test the way the designers
+
+00:38:02.580 --> 00:38:03.920
+expect you to be able to do that.
+
+00:38:03.920 --> 00:38:05.383
+the way the designers
+expect you to. You are
+
+00:38:05.383 --> 00:38:06.880
+playing their game,
+but you are reading their
+
+00:38:06.880 --> 00:38:10.095
+underlying code. We started
+this deep dive with the
+
+00:38:10.095 --> 00:38:13.120
+concept of a medical x-ray.
+The expectation that
+
+00:38:13.120 --> 00:38:15.258
+math should be
+straightforward, binary,
+
+00:38:15.258 --> 00:38:18.000
+and mechanical. But we've
+discovered that the GMAT
+
+00:38:18.000 --> 00:38:20.911
+doesn't reward the x-ray.
+It demands the MRI.
+
+00:38:20.911 --> 00:38:24.080
+It requires you to look
+past the arithmetic bones
+
+00:38:24.080 --> 00:38:26.405
+bones and find the
+structural symmetry
+
+00:38:26.405 --> 00:38:28.240
+holding the equation together.
+
+00:38:28.240 --> 00:38:30.157
+You move from being a blindfolded
+
+00:38:30.157 --> 00:38:32.480
+calculator to an
+enlightened strategist.
+
+00:38:32.480 --> 00:38:34.160
+You see the architecture.
+
+00:38:34.160 --> 00:38:37.120
+Before we wrap up, I want to leave
+you with a provocative thought.
+
+00:38:37.120 --> 00:38:39.503
+It's something that has
+been lingering in my mind
+
+00:38:39.503 --> 00:38:42.080
+since we discussed the X
+squared is less than X trap.
+
+00:38:42.080 --> 00:38:44.080
+Oh the fraction zone.
+Yeah.
+
+00:38:44.080 --> 00:38:47.056
+We spend our entire lives
+heavily conditioned by society,
+
+00:38:47.056 --> 00:38:50.240
+biology, and economics to believe
+that compounding something,
+
+00:38:50.240 --> 00:38:52.419
+multiplying effort by effort, capital
+
+00:38:52.419 --> 00:38:54.480
+by capital, always makes it bigger.
+
+00:38:54.480 --> 00:38:57.360
+It is our fundamental
+assumption of outgrowth.
+
+00:38:57.360 --> 00:38:57.760
+Right.
+
+00:38:57.760 --> 00:39:00.160
+Squaring means getting
+bigger and stronger.
+
+00:39:00.160 --> 00:39:00.880
+Exactly.
+
+00:39:00.880 --> 00:39:03.689
+But this deep dive showed
+us that there is a
+
+00:39:03.689 --> 00:39:06.880
+hidden zone, a strange
+inverted space between zero
+
+00:39:06.880 --> 00:39:09.680
+and one where the exact
+opposite is true.
+
+00:39:09.680 --> 00:39:11.780
+A space where multiply
+something by its
+
+00:39:11.780 --> 00:39:13.280
+a space where multiplying
+something by itself diminishes it,
+
+00:39:13.400 --> 00:39:16.480
+where the act of compounding
+actually causes shrinkage.
+
+00:39:16.880 --> 00:39:19.600
+It's a completely
+counterintuitive reality.
+
+00:39:19.600 --> 00:39:23.360
+So as you go about your week and
+step away from your G Map prep.
+
+00:39:23.360 --> 00:39:26.880
+I want you to think about that
+concept outside of mathematics.
+
+00:39:26.880 --> 00:39:29.497
+What other systems in
+business, in logic,
+
+00:39:29.497 --> 00:39:32.880
+in relationships, or in your
+career behave completely
+
+00:39:32.880 --> 00:39:37.680
+counter to our intuition when we
+look closely at the hidden zones.
+
+00:39:37.680 --> 00:39:40.750
+Where are you assuming that
+more is more when in reality
+
+00:39:40.750 --> 00:39:43.600
+the structure dictates that
+compounding your current
+
+00:39:43.600 --> 00:39:46.560
+efforts is actually making
+your returns smaller?
+
+00:39:46.560 --> 00:39:49.280
+That is a profound
+philosophical question.
+
+00:39:49.280 --> 00:39:52.413
+It forces us to challenge the
+assumption of linear progress
+
+00:39:52.413 --> 00:39:55.280
+in the exact same way the G
+Mat forces us to challenge
+
+00:39:55.280 --> 00:39:56.960
+the assumption of linear math.
+
+00:39:56.960 --> 00:40:00.260
+It is not easy to sit with
+these dense concepts to slow
+
+00:40:00.260 --> 00:40:03.440
+down and truly pick them
+apart from first principles.
+
+00:40:03.440 --> 00:40:06.286
+But remember, as you
+return to your practice
+
+00:40:06.286 --> 00:40:09.520
+questions, run the checklist,
+draw the leash, find
+
+00:40:09.520 --> 00:40:10.640
+the symmetry.
+
+00:40:10.640 --> 00:40:14.160
+Tru mastery of this exam is
+about vision, not calculation.
+
+00:40:14.160 --> 00:40:16.240
+Keep looking for the
+hidden architecture.
+
+00:40:16.240 --> 00:40:18.781
+Thank you so much for joining
+us on this rigorous master
+
+00:40:18.781 --> 00:40:21.005
+class, and we'll catch you
+on the next deep dive.
+

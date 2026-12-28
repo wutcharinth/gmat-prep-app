@@ -1,0 +1,4309 @@
+WEBVTT
+
+00:00:00.160 --> 00:00:01.280
+Picture this.
+
+00:00:01.280 --> 00:00:02.820
+You're sitting in
+
+00:00:03.120 --> 00:00:05.920
+uh a perfectly sterile
+testing center.
+
+00:00:05.920 --> 00:00:07.360
+Oh I know the exact environment.
+
+00:00:07.360 --> 00:00:08.880
+Right, it's so quiet.
+
+00:00:08.880 --> 00:00:10.706
+And you're on, let's say, question
+
+00:00:10.706 --> 00:00:12.640
+fifteen of the quantitative section.
+
+00:00:12.640 --> 00:00:14.640
+The pressure's really
+mounting at that point.
+
+00:00:14.640 --> 00:00:16.640
+Exactly.
+You have exactly
+
+00:00:16.640 --> 00:00:20.320
+90 seconds left on the clock,
+and this prompt
+appears on the screen.
+
+00:00:20.320 --> 00:00:23.280
+It says you know, train A
+is hurtling east at sixty
+
+00:00:23.280 --> 00:00:26.240
+kilometers an hour, and uh
+train B is hurtling west
+
+00:00:26.240 --> 00:00:27.760
+at eighty kilometers an hour.
+
+00:00:27.760 --> 00:00:29.120
+It's a two hour delay.
+
+00:00:29.120 --> 00:00:31.760
+And suddenly your mind just
+completely goes blank.
+
+00:00:31.760 --> 00:00:33.440
+Completely, utterly blank.
+
+00:00:33.440 --> 00:00:36.387
+You just stare at that dry
+erase board, and I mean this
+
+00:00:36.387 --> 00:00:39.280
+is a brain that makes complex,
+nuanced decisions every
+
+00:00:39.280 --> 00:00:41.440
+single day at work, right?
+Absolutely.
+
+00:00:41.440 --> 00:00:43.667
+But it just suddenly shuts down over
+
+00:00:43.667 --> 00:00:46.080
+essentially a ninth
+grade math problem.
+
+00:00:46.080 --> 00:00:47.440
+It happens to the best of us.
+
+00:00:47.440 --> 00:00:48.400
+So why does that h happen?
+
+00:00:48.400 --> 00:00:52.000
+Well today we are hacking
+that exact moment of panic.
+
+00:00:52.000 --> 00:00:54.268
+So welcome to this deep dive into the
+
+00:00:54.268 --> 00:00:56.720
+GMAT Focus Editions
+quantitative module.
+
+00:00:56.720 --> 00:01:01.360
+Specifically, we're looking at uh
+rates, work, and relative speed.
+
+00:01:01.360 --> 00:01:01.680
+Right.
+
+00:01:01.680 --> 00:01:04.744
+So if you're gearing up for the
+exam or you know if you just want
+
+00:01:04.744 --> 00:01:07.760
+to understand how to optimize your
+mental models under pressure,
+
+00:01:07.760 --> 00:01:10.880
+we are basically going to dismantle
+that cognitive trap today.
+
+00:01:10.880 --> 00:01:13.120
+Yeah, because that
+moment of paralysis you
+
+00:01:13.120 --> 00:01:15.200
+just described,
+it's incredibly common.
+
+00:01:15.200 --> 00:01:17.737
+And the goal of our
+analysis today isn't
+
+00:01:17.737 --> 00:01:20.400
+just to like review a
+few algebraic rules.
+
+00:01:20.400 --> 00:01:20.720
+No.
+
+00:01:20.720 --> 00:01:22.732
+We want to completely
+elevate how your
+
+00:01:22.732 --> 00:01:25.280
+quantitative reasoning functions.
+Exactly.
+
+00:01:25.280 --> 00:01:28.272
+The typical test taker
+approaches these problems in
+
+00:01:28.272 --> 00:01:31.440
+what we'll call the uh the
+six hundred level algebraic
+
+00:01:31.440 --> 00:01:33.680
+slog.
+The slog.
+Right.
+Yeah.
+Right.
+
+00:01:33.680 --> 00:01:36.572
+Where you're just frantically
+writing out variables,
+
+00:01:36.572 --> 00:01:39.520
+you know, trying to isolate X,
+and basically drowning
+
+00:01:39.520 --> 00:01:41.469
+in common denominators
+while the clock
+
+00:01:41.469 --> 00:01:43.520
+is just draining your
+cognitive battery.
+
+00:01:43.520 --> 00:01:45.360
+It's exhausting.
+It really is.
+
+00:01:45.360 --> 00:01:48.475
+So we are aiming to
+shift you to a seven
+
+00:01:48.475 --> 00:01:51.840
+oh five plus intuitive master class
+level.
+
+00:01:51.840 --> 00:01:54.203
+Right, because at that
+seven oh five plus level,
+
+00:01:54.203 --> 00:01:56.960
+you aren't just doing algebra
+faster than everyone else.
+
+00:01:56.960 --> 00:01:59.520
+I mean you are bypassing
+the algebra entirely.
+
+00:01:59.520 --> 00:02:01.440
+You're sidestepping it completely.
+Yeah.
+
+00:02:01.440 --> 00:02:03.311
+We're talking about
+transforming those
+
+00:02:03.311 --> 00:02:05.280
+agonizing two-minute
+struggles into like
+
+00:02:05.280 --> 00:02:07.120
+30 second reflex solves.
+
+00:02:07.120 --> 00:02:08.400
+Which is huge.
+
+00:02:08.400 --> 00:02:11.044
+It is.
+And we got our hands on a really
+
+00:02:11.044 --> 00:02:13.200
+fascinating bilingual
+source text for this.
+
+00:02:13.200 --> 00:02:15.523
+It's written in both
+English and Thai that
+
+00:02:15.523 --> 00:02:17.680
+breaks down these
+exact T Mac concepts.
+
+00:02:17.680 --> 00:02:19.985
+And what's really striking
+about these notes
+
+00:02:19.985 --> 00:02:22.080
+is seeing how math
+anxiety is universal.
+
+00:02:22.080 --> 00:02:23.040
+Oh, completely.
+
+00:02:23.040 --> 00:02:25.133
+The specific mistakes
+we make under pressure,
+
+00:02:25.133 --> 00:02:27.040
+they have absolutely
+no language barrier.
+
+00:02:27.040 --> 00:02:29.280
+It's a really profound
+realization, honestly.
+
+00:02:29.280 --> 00:02:31.440
+Because whether you are
+reading the notes in
+
+00:02:31.440 --> 00:02:33.600
+English or Thai,
+the warnings are identical.
+
+00:02:33.600 --> 00:02:34.160
+Right.
+
+00:02:34.160 --> 00:02:36.408
+You know, the tendency
+to misread units,
+
+00:02:36.408 --> 00:02:38.880
+the urge to add things
+that should be added.
+
+00:02:38.880 --> 00:02:41.200
+These aren't flaws in
+your education, you know?
+
+00:02:41.200 --> 00:02:43.760
+No, they're universal
+quirks of human cognition.
+
+00:02:43.760 --> 00:02:44.640
+Exactly.
+
+00:02:44.640 --> 00:02:47.017
+The test designers,
+they are psychologists
+
+00:02:47.017 --> 00:02:49.280
+just as much as they
+are mathematicians.
+
+00:02:49.280 --> 00:02:52.720
+They know exactly how a stressed
+human brain processes information.
+
+00:02:52.720 --> 00:02:55.120
+And they lay traps accordingly.
+They really do.
+
+00:02:55.120 --> 00:02:58.170
+But as the source text proves,
+the mental shortcuts
+
+00:02:58.170 --> 00:03:01.040
+to overcome those traps,
+well, those are just as
+
+00:03:01.040 --> 00:03:02.160
+universal.
+Right.
+
+00:03:02.160 --> 00:03:05.280
+The math translation doesn't care
+what language you speak, you know.
+
+00:03:05.280 --> 00:03:08.720
+It just cares how efficiently
+you can organize your thoughts.
+
+00:03:08.720 --> 00:03:09.940
+Absolutely.
+
+00:03:10.080 --> 00:03:12.973
+So to you listening
+right now, get ready to
+
+00:03:12.973 --> 00:03:16.000
+completely rewire how
+you visualize movement,
+
+00:03:16.000 --> 00:03:17.920
+work, and speed.
+
+00:03:17.920 --> 00:03:20.000
+Because I mean, before
+we even touch a formula,
+
+00:03:20.000 --> 00:03:22.080
+we have to look at the
+underlying architecture.
+
+00:03:22.080 --> 00:03:24.720
+Yeah, you have to build the
+foundational intuition first.
+
+00:03:24.720 --> 00:03:25.120
+Right.
+
+00:03:25.120 --> 00:03:28.172
+Because if you just memorize a
+formula, the second the GMAC
+
+00:03:28.172 --> 00:03:31.120
+gives you a scenario that looks
+slightly unfamiliar, like
+
+00:03:31.120 --> 00:03:33.620
+say three workers instead of two.
+
+00:03:33.840 --> 00:03:36.960
+Or um a machine that breaks
+down halfway through.
+
+00:03:36.960 --> 00:03:40.320
+Exactly.
+That formula just shatters.
+It does.
+
+00:03:40.320 --> 00:03:42.960
+And that intuition,
+it starts with the absolute
+
+00:03:42.960 --> 00:03:45.600
+bedrock of this entire
+category of mathematics.
+
+00:03:45.600 --> 00:03:47.120
+The core concept.
+Right.
+
+00:03:47.120 --> 00:03:50.293
+Every single rate, orc,
+or distance question, no matter
+
+00:03:50.293 --> 00:03:53.120
+how convoluted the test
+makers try to make it, it
+
+00:03:53.120 --> 00:03:56.320
+obeys one absolute unbreakable law.
+
+00:03:56.320 --> 00:03:58.320
+We call it the one law.
+
+00:03:58.320 --> 00:03:59.360
+The one law.
+
+00:03:59.360 --> 00:04:02.640
+Right multiplied by
+time equals output.
+
+00:04:02.640 --> 00:04:04.640
+Rate times time equals output.
+
+00:04:04.640 --> 00:04:06.960
+I mean that covers
+literally everything.
+
+00:04:06.960 --> 00:04:10.160
+Everything now output, it's
+a flexible variable, right?
+
+00:04:10.160 --> 00:04:11.280
+Okay, how so?
+
+00:04:11.280 --> 00:04:14.455
+Well if the problem is about
+cars or trains or runners,
+
+00:04:14.455 --> 00:04:16.880
+the output is the total
+distance traveled.
+
+00:04:16.880 --> 00:04:17.760
+Oh sure.
+
+00:04:17.760 --> 00:04:20.765
+But if the problem is about,
+you know, water pumps or
+
+00:04:20.765 --> 00:04:23.600
+construction crews, uh the
+output is the amount of
+
+00:04:23.600 --> 00:04:25.585
+work completed,
+like how many pools are
+
+00:04:25.585 --> 00:04:27.520
+filled or how many
+houses are painted.
+
+00:04:27.520 --> 00:04:30.720
+Makes sense.
+But the mechanism is identical.
+
+00:04:30.720 --> 00:04:33.280
+Rate times time equals output.
+
+00:04:33.280 --> 00:04:39.360
+So whether it's RTD, rate time
+distance, or RTW, rate time work,
+
+00:04:39.360 --> 00:04:41.440
+we are dealing with
+the exact same lever.
+
+00:04:41.440 --> 00:04:43.380
+You just pull it the exact same way.
+
+00:04:44.240 --> 00:04:46.080
+But knowing the
+equation isn't enough.
+
+00:04:46.080 --> 00:04:48.160
+You know, you have to be
+able to visualize it.
+
+00:04:48.160 --> 00:04:49.680
+Right.
+The mental models.
+Yeah.
+
+00:04:49.680 --> 00:04:52.540
+And the source text provides
+a phenomenal framework
+
+00:04:52.540 --> 00:04:55.120
+for picturing how different
+entities interact.
+
+00:04:55.120 --> 00:04:58.400
+So when you have two objects
+moving toward each other.
+
+00:04:58.400 --> 00:05:00.960
+Like two cars driving to meet up.
+Exactly.
+
+00:05:00.960 --> 00:05:04.009
+Or you know, two machines
+working together on the
+
+00:05:04.009 --> 00:05:07.120
+same job, their rates
+mathematically add together.
+
+00:05:07.120 --> 00:05:08.640
+That makes intuitive sense.
+
+00:05:08.640 --> 00:05:11.177
+I mean if we were painting a
+house together, and you're
+
+00:05:11.177 --> 00:05:13.760
+painting the north wall and
+I'm painting the south wall.
+
+00:05:13.760 --> 00:05:16.720
+We are chewing through the
+total work from opposite ends.
+
+00:05:16.720 --> 00:05:17.120
+Right.
+
+00:05:17.120 --> 00:05:21.200
+Our combined speed is obviously
+the sum of our individual speeds.
+
+00:05:21.200 --> 00:05:23.920
+That's the collaborating scenario.
+Right.
+
+00:05:23.920 --> 00:05:26.230
+But the mental model
+flips completely when
+
+00:05:26.230 --> 00:05:28.320
+forces are working
+against each other.
+
+00:05:28.320 --> 00:05:30.000
+The Conflicting Forces.
+
+00:05:30.000 --> 00:05:30.880
+Exactly.
+
+00:05:30.880 --> 00:05:33.824
+When one object is chasing
+another in the same
+
+00:05:33.824 --> 00:05:36.960
+direction, or um when a
+draining pipe is fighting
+
+00:05:36.960 --> 00:05:38.980
+a filling pipe in a water tank.
+
+00:05:39.120 --> 00:05:41.220
+Their rates subtract.
+
+00:05:41.360 --> 00:05:44.160
+You take the fast rate and
+you subtract the slower rate.
+
+00:05:44.160 --> 00:05:44.480
+Okay.
+
+00:05:44.480 --> 00:05:47.611
+Let's unpack this and ground
+it in a really visceral
+
+00:05:47.611 --> 00:05:50.320
+scenario because I think
+subtracting rates is
+
+00:05:50.320 --> 00:05:51.927
+where people really start to lose the
+
+00:05:51.927 --> 00:05:53.360
+thread when the clock is ticking.
+
+00:05:53.360 --> 00:05:55.920
+It's a common stumbling block, yeah.
+
+00:05:55.920 --> 00:05:58.560
+So imagine you're
+eating a pizza, right?
+
+00:05:58.560 --> 00:06:00.480
+You're eating at a steady rate.
+
+00:06:00.480 --> 00:06:03.276
+But while you are eating,
+someone else at the
+
+00:06:03.276 --> 00:06:06.320
+table is secretly stealing
+slices off your plate.
+
+00:06:06.320 --> 00:06:08.400
+That's a great way to picture it.
+Right?
+
+00:06:08.400 --> 00:06:11.651
+Your progress, the rate at
+which that pizza disappears
+
+00:06:11.651 --> 00:06:14.240
+into your stomach,
+is being directly fought
+
+00:06:14.240 --> 00:06:16.580
+by the person taking slices away.
+
+00:06:16.640 --> 00:06:19.582
+So your net rate of actually
+eating the pizza is
+
+00:06:19.582 --> 00:06:22.340
+your eating speed minus
+their stealing speed.
+
+00:06:24.000 --> 00:06:24.880
+other one.
+
+00:06:24.880 --> 00:06:28.240
+Imagine you are in a small
+rowboat in the middle of a lake.
+
+00:06:28.240 --> 00:06:29.680
+Okay, I'm picturing it.
+
+00:06:29.680 --> 00:06:31.920
+Suddenly the boat springs a leak.
+
+00:06:31.920 --> 00:06:33.949
+Water is rushing into the boat at a
+
+00:06:33.949 --> 00:06:35.920
+rate of say five gallons a minute.
+
+00:06:35.920 --> 00:06:37.040
+You panic.
+
+00:06:37.040 --> 00:06:39.745
+Obviously, you grab a bucket
+and you start baling water
+
+00:06:39.745 --> 00:06:42.400
+out over the side at a rate
+of three gallons a minute.
+
+00:06:42.400 --> 00:06:44.240
+A very high stakes situation.
+
+00:06:44.240 --> 00:06:47.037
+Very but mathematically,
+the leak rate
+
+00:06:47.037 --> 00:06:49.760
+is positiveive five gallons a minute.
+
+00:06:49.760 --> 00:06:51.280
+It's filling the boat.
+
+00:06:51.280 --> 00:06:54.400
+And your bailing rate is
+negative three gallons a minute.
+
+00:06:54.400 --> 00:06:55.920
+You're emptying it.
+Right.
+
+00:06:55.920 --> 00:06:58.840
+So the net rate, the actual
+speed at which your boat
+
+00:06:58.840 --> 00:07:01.760
+is filling up with water
+and sinking, is two gallons
+
+00:07:01.760 --> 00:07:02.560
+a minute.
+
+00:07:02.560 --> 00:07:05.360
+You are constantly fighting
+the opposing force.
+
+00:07:05.360 --> 00:07:07.518
+And in this scenario,
+the leak is winning
+
+00:07:07.518 --> 00:07:09.360
+by two gallons every sixty seconds.
+
+00:07:09.360 --> 00:07:10.960
+Unfortunately, yes.
+
+00:07:10.960 --> 00:07:14.380
+But if the overarching rule
+is this incredibly simple,
+
+00:07:14.380 --> 00:07:17.040
+I mean just determined
+if they are helping
+
+00:07:17.040 --> 00:07:19.928
+or hurting each other,
+and either add or
+
+00:07:19.928 --> 00:07:22.960
+subtract, why is this
+the exact topic that
+
+00:07:22.960 --> 00:07:25.600
+causes a massive
+bottleneck in scores?
+
+00:07:25.600 --> 00:07:27.680
+Why do smart people freeze?
+
+00:07:27.680 --> 00:07:29.760
+Yeah, why do they panic
+when the clock starts?
+
+00:07:29.760 --> 00:07:30.800
+That's a great question.
+
+00:07:30.800 --> 00:07:33.790
+And it's because human
+beings have a terrible time
+
+00:07:33.790 --> 00:07:36.720
+intuitively separating the
+concept of a rate from
+
+00:07:36.720 --> 00:07:39.200
+the concept of time.
+Oh, interesting.
+Yeah.
+
+00:07:39.200 --> 00:07:41.120
+Under pressure,
+we just conflate the two.
+
+00:07:41.120 --> 00:07:42.400
+Let's say you read a prompt.
+
+00:07:42.400 --> 00:07:45.120
+Machine A takes three
+hours to finish a job.
+
+00:07:45.120 --> 00:07:48.240
+Machine B takes six hours
+to finish the same job.
+
+00:07:48.240 --> 00:07:48.800
+Okay.
+
+00:07:48.800 --> 00:07:52.056
+A stressed brain sees the
+numbers three and six, knows the
+
+00:07:52.056 --> 00:07:55.200
+machines are collaborating,
+and feels this overwhelming,
+
+00:07:55.200 --> 00:07:59.840
+almost gravitational urge to
+just add the numbers together.
+
+00:07:59.840 --> 00:08:00.240
+Wow.
+
+00:08:00.240 --> 00:08:02.614
+Yeah, you see the numbers,
+you know they're working together,
+
+00:08:02.614 --> 00:08:04.560
+so your brain just screams
+three plus six is nine.
+
+00:08:04.560 --> 00:08:05.680
+The answer is nine.
+
+00:08:05.680 --> 00:08:08.240
+Which is logically absurd if
+you stop to think about it.
+
+00:08:08.240 --> 00:08:09.600
+Completely absurd.
+
+00:08:09.600 --> 00:08:12.552
+If the fast machine can do the
+whole job alone in three hours,
+
+00:08:12.552 --> 00:08:15.600
+bringing in a second machine to
+help can't possibly make it take
+
+00:08:15.600 --> 00:08:18.000
+nine hours.
+It has to take less than three.
+
+00:08:18.000 --> 00:08:18.880
+Exactly.
+
+00:08:18.880 --> 00:08:21.686
+It is logically absurd,
+but in the heat of the moment,
+
+00:08:21.686 --> 00:08:24.960
+the human brain defaults to the
+simplest mathematical operation
+
+00:08:24.960 --> 00:08:27.360
+available.
+And the test makers know this.
+
+00:08:27.360 --> 00:08:30.020
+Oh, they exploit it relentlessly.
+
+00:08:30.160 --> 00:08:32.658
+Which brings us to the
+most critical first
+
+00:08:32.658 --> 00:08:34.800
+principle in the entire source text.
+
+00:08:34.800 --> 00:08:39.760
+Rule number one, you must
+never ever add times together.
+
+00:08:39.760 --> 00:08:42.080
+Never add times.
+Okay.
+
+00:08:42.080 --> 00:08:44.660
+We need to derive this slowly
+from first principles.
+
+00:08:44.880 --> 00:08:48.560
+Because if we just tell you,
+the listener, here's the formula.
+
+00:08:48.560 --> 00:08:50.480
+You'll just forget it
+when the pressure's on.
+
+00:08:50.480 --> 00:08:52.560
+Let's walk through the
+math from the ground up.
+
+00:08:52.560 --> 00:08:52.800
+Okay.
+
+00:08:52.800 --> 00:08:54.800
+Let's stick to your
+house painting analogy.
+
+00:08:54.800 --> 00:08:56.720
+We have two painters, right?
+Alice and Bob.
+
+00:08:56.720 --> 00:08:58.880
+Let's do it.
+Alice is incredibly fast.
+
+00:08:58.880 --> 00:09:02.560
+She can paint the entire house
+by herself in exactly two days.
+
+00:09:02.560 --> 00:09:04.400
+Okay.
+Alice takes two days.
+
+00:09:04.400 --> 00:09:06.541
+If Alice takes two days to paint one
+
+00:09:06.541 --> 00:09:08.800
+whole house, we need
+to find her rate.
+
+00:09:08.800 --> 00:09:10.801
+And her rate is how much of the house
+
+00:09:10.801 --> 00:09:13.040
+she paints in just one single day.
+Right.
+
+00:09:13.040 --> 00:09:15.702
+So if the whole job takes two days,
+
+00:09:15.702 --> 00:09:18.820
+she paints one half
+of the house per day.
+
+00:09:18.960 --> 00:09:21.840
+Exactly.
+Her rate is one over two.
+
+00:09:21.840 --> 00:09:22.880
+That's right.
+
+00:09:22.880 --> 00:09:25.305
+And let's say Bob is
+slower, Bob takes three
+
+00:09:25.305 --> 00:09:27.840
+days to paint the exact
+same house by himself.
+
+00:09:27.840 --> 00:09:30.406
+So if he takes three
+days for the whole job,
+
+00:09:30.406 --> 00:09:33.380
+he finishes one third of
+the house in a single day.
+
+00:09:33.760 --> 00:09:36.240
+So Bob's rate is one over three.
+
+00:09:36.240 --> 00:09:37.380
+Perfect.
+
+00:09:37.440 --> 00:09:39.360
+Now they decide to collaborate.
+
+00:09:39.360 --> 00:09:41.760
+They are working on the same
+house at the same time.
+
+00:09:41.760 --> 00:09:45.040
+What did our rule say we do
+with collaborating forces?
+
+00:09:45.040 --> 00:09:46.240
+We add their rates.
+
+00:09:46.240 --> 00:09:47.840
+Never their times.
+
+00:09:47.840 --> 00:09:50.127
+So we are adding Alice's rate of one
+
+00:09:50.127 --> 00:09:52.160
+half to Bob's rate of one third.
+
+00:09:52.160 --> 00:09:53.200
+Exactly.
+
+00:09:53.200 --> 00:09:56.640
+So let's generalize this so we
+can build the universal formula.
+
+00:09:56.640 --> 00:10:00.560
+Let's say Alice's time
+is simply variable A.
+
+00:10:00.560 --> 00:10:03.140
+Okay.
+Her rate is one over A.
+
+00:10:03.360 --> 00:10:05.600
+And Bob's time is variable B.
+
+00:10:05.600 --> 00:10:06.880
+His rate is one over B.
+
+00:10:06.880 --> 00:10:11.840
+So to find their combined speed,
+we add one over A plus one over B.
+
+00:10:11.840 --> 00:10:13.864
+And here is where the
+middle school fraction
+
+00:10:13.864 --> 00:10:16.240
+trauma kicks in for a lot of people.
+Oh yeah.
+
+00:10:16.240 --> 00:10:17.966
+Because to add one
+over A and one over B,
+
+00:10:17.966 --> 00:10:19.440
+we can't just smooth them together.
+
+00:10:19.440 --> 00:10:21.940
+We need a common denominator.
+Right.
+Wh
+
+00:10:23.440 --> 00:10:23.840
+.
+
+00:10:23.840 --> 00:10:26.851
+So we multiply the top
+and bottom of the first
+
+00:10:26.851 --> 00:10:29.600
+fraction by B, making
+it B over A times B.
+
+00:10:29.600 --> 00:10:30.080
+Yeah.
+
+00:10:30.080 --> 00:10:33.323
+And we multiply the top
+and bottom of the second
+
+00:10:33.323 --> 00:10:36.160
+fraction by A, making
+it A over A times B.
+
+00:10:36.160 --> 00:10:39.120
+Now that the denominators match,
+we can have the numerators.
+
+00:10:39.120 --> 00:10:43.360
+So the combined rate is A plus
+B all divided by A times B.
+
+00:10:43.360 --> 00:10:44.000
+Exactly.
+
+00:10:44.000 --> 00:10:47.259
+So that expression,
+A plus B over A times B,
+
+00:10:47.259 --> 00:10:50.000
+that represents their combined speed.
+
+00:10:50.000 --> 00:10:53.620
+That's how much of the house they
+paint in one hour or one day.
+
+00:10:53.760 --> 00:10:57.680
+But the G Mat rarely asks
+for the combined speed.
+
+00:10:57.680 --> 00:10:59.914
+The question is almost
+always, how long
+
+00:10:59.914 --> 00:11:02.320
+will it take them to
+finish the whole job?
+
+00:11:02.320 --> 00:11:04.580
+And this is where the
+magic happens, right?
+
+00:11:04.640 --> 00:11:06.000
+It is.
+
+00:11:06.000 --> 00:11:09.160
+Since rate and time are
+mathematical inverses of
+
+00:11:09.160 --> 00:11:12.320
+each other, when the total
+work is just one job,
+
+00:11:12.320 --> 00:11:15.174
+all we have to do is take
+that combined rate fraction
+
+00:11:15.174 --> 00:11:17.920
+and flip it completely
+upside down to get the time.
+
+00:11:17.920 --> 00:11:20.080
+We just take the reciprocal.
+Yes.
+
+00:11:20.080 --> 00:11:24.320
+The fraction was A
+plus B over A times B.
+
+00:11:24.320 --> 00:11:29.040
+We flip it, and it becomes A
+times B divided by A plus B.
+
+00:11:29.040 --> 00:11:29.920
+Oh wow.
+
+00:11:29.920 --> 00:11:32.582
+And there is your ultimate
+seven oh five plus
+
+00:11:32.582 --> 00:11:35.600
+shortcut formula for two
+entities working together.
+
+00:11:35.600 --> 00:11:38.553
+The combined time equals
+the product of their
+
+00:11:38.553 --> 00:11:41.440
+individual times divided
+by the sum of their
+
+00:11:41.440 --> 00:11:42.720
+individual times.
+
+00:11:42.720 --> 00:11:43.840
+Product over sum.
+
+00:11:43.840 --> 00:11:44.880
+Product over sum.
+
+00:11:44.880 --> 00:11:47.283
+So by understanding that derivation,
+you realize you never
+
+00:11:47.283 --> 00:11:49.520
+have to actually add fractions
+on the test ever again.
+
+00:11:49.520 --> 00:11:50.160
+Never again.
+
+00:11:50.160 --> 00:11:52.960
+You don't write down one
+over A plus one over B.
+
+00:11:52.960 --> 00:11:55.280
+You don't hunt for
+common denominators.
+
+00:11:55.280 --> 00:11:57.078
+If Alice takes two days and Bob takes
+
+00:11:57.078 --> 00:11:59.120
+three days, you just
+multiply the numbers.
+
+00:11:59.120 --> 00:12:00.400
+Two times three is six.
+
+00:12:00.400 --> 00:12:01.680
+Then you add the numbers.
+
+00:12:01.680 --> 00:12:02.880
+Two plus three is five.
+
+00:12:02.880 --> 00:12:04.400
+You divide the product by the sum.
+
+00:12:04.400 --> 00:12:06.400
+The answer is six fifth of a day.
+
+00:12:06.400 --> 00:12:08.480
+You are done in ten seconds.
+
+00:12:08.480 --> 00:12:10.320
+It's a massive efficiency game.
+
+00:12:10.320 --> 00:12:12.659
+You've outsourced all
+that heavy algebraic
+
+00:12:12.659 --> 00:12:14.720
+lifting to a prepackaged logic model.
+
+00:12:14.720 --> 00:12:16.000
+It's beautiful.
+
+00:12:16.000 --> 00:12:19.158
+But we have to tackle the second
+golden rule from the source
+
+00:12:19.158 --> 00:12:22.000
+text, because this one involves
+an even more insidious
+
+00:12:22.000 --> 00:12:23.520
+trap.
+Okay.
+What is it?
+
+00:12:23.520 --> 00:12:25.940
+It's call the average speed trap.
+
+00:12:26.000 --> 00:12:27.280
+This one is brutal.
+
+00:12:27.280 --> 00:12:29.320
+It violates everything
+our brain wants
+
+00:12:29.320 --> 00:12:31.360
+to believe about
+fairness and balance.
+
+00:12:31.360 --> 00:12:32.580
+The rule's absolute
+
+00:12:32.800 --> 00:12:34.880
+average speed is strictly the total
+
+00:12:34.880 --> 00:12:36.960
+distance divided by the total time.
+
+00:12:36.960 --> 00:12:38.900
+Total distance over total time.
+
+00:12:39.280 --> 00:12:43.040
+You can never, ever just take a
+simple average of two speeds.
+
+00:12:43.040 --> 00:12:45.783
+Unless the exact amount
+of time spent traveling
+
+00:12:45.783 --> 00:12:48.000
+at each speed is
+absolutely identical.
+
+00:12:48.000 --> 00:12:48.480
+.
+
+00:12:48.480 --> 00:12:51.447
+So if I drive up to a cabin in
+the mountains at twenty miles an
+
+00:12:51.447 --> 00:12:54.320
+hour because it's super steep,
+and then I drive back down the
+
+00:12:54.320 --> 00:12:56.720
+exact same road at
+sixty miles an hour.
+
+00:12:56.720 --> 00:12:59.509
+Your brain is screaming
+that your average speed for
+
+00:12:59.509 --> 00:13:02.080
+the entire weekend trip
+is forty miles an hour.
+
+00:13:02.080 --> 00:13:03.680
+It is.
+It's right in the middle.
+
+00:13:03.680 --> 00:13:05.440
+Twenty, forty, sixty.
+
+00:13:05.440 --> 00:13:08.320
+Why is my intuition
+completely lying to me there?
+
+00:13:08.320 --> 00:13:12.080
+Because your intuition is completely
+ignoring the variable of time.
+
+00:13:12.080 --> 00:13:12.880
+Okay.
+
+00:13:12.880 --> 00:13:15.280
+Think about the physical
+reality of that trip.
+
+00:13:15.280 --> 00:13:17.360
+Let's say the cabin
+is sixty miles away.
+
+00:13:17.360 --> 00:13:19.760
+On the way up, you are driving
+at twenty miles an hour.
+
+00:13:19.760 --> 00:13:20.960
+How long does that take you?
+
+00:13:20.960 --> 00:13:21.840
+Let's see.
+
+00:13:21.840 --> 00:13:24.720
+Sixty miles divided by
+twenty miles an hour.
+
+00:13:24.720 --> 00:13:27.040
+That takes me three
+full hours of driving.
+
+00:13:27.040 --> 00:13:28.320
+Okay.
+Three hours.
+
+00:13:28.320 --> 00:13:29.840
+Now you drive back down.
+
+00:13:29.840 --> 00:13:32.360
+The distance is still
+sixty miles, but now
+
+00:13:32.360 --> 00:13:34.640
+you are flying at
+sixty miles an hour.
+
+00:13:34.640 --> 00:13:36.580
+How long does the return trip take?
+
+00:13:36.640 --> 00:13:39.040
+Sixty miles divided by
+sixty miles an hour.
+
+00:13:39.040 --> 00:13:40.640
+That takes exactly one hour.
+
+00:13:40.640 --> 00:13:42.000
+So look at the total trip.
+
+00:13:42.000 --> 00:13:44.548
+You spent three agonizing
+hours driving at the
+
+00:13:44.548 --> 00:13:47.040
+painfully slow speed of
+twenty miles an hour.
+
+00:13:47.040 --> 00:13:47.520
+Right.
+
+00:13:47.520 --> 00:13:50.880
+And you only spent one single
+hour driving at sixty.
+
+00:13:50.880 --> 00:13:51.840
+Oh, I see it.
+
+00:13:51.840 --> 00:13:54.877
+Because you spent drastically
+more time operating at the
+
+00:13:54.877 --> 00:13:58.240
+slower speed, that slower speed
+exerts a massive gravitational
+
+00:13:58.240 --> 00:13:59.440
+pull on your true average.
+
+00:13:59.440 --> 00:14:01.200
+It pulls it down.
+Exactly.
+
+00:14:01.200 --> 00:14:04.000
+Your true average speed
+isn't the middle number,
+
+00:14:04.000 --> 00:14:04.480
+40.
+
+00:14:04.480 --> 00:14:07.040
+It is dragged down
+significantly closer to
+
+00:14:07.040 --> 00:14:08.320
+2 because you spent
+
+00:14:08.320 --> 00:14:10.720
+75% of your driving
+time at that speed.
+
+00:14:10.720 --> 00:14:12.720
+That is such a vivid
+way to look at it.
+
+00:14:12.720 --> 00:14:17.200
+The simple average is a lie
+because the times aren't weighted.
+
+00:14:17.200 --> 00:14:18.000
+Right.
+
+00:14:18.000 --> 00:14:20.000
+The slow speed always
+eats up more time.
+
+00:14:20.000 --> 00:14:23.680
+So the slow speed always
+dominates the true average.
+
+00:14:23.680 --> 00:14:24.800
+Always.
+
+00:14:24.800 --> 00:14:28.400
+So what was our total distance
+and total time for that trip?
+
+00:14:28.400 --> 00:14:29.760
+Well total distance is
+
+00:14:29.760 --> 00:14:31.680
+60 miles up,
+60 miles down, that's
+
+00:14:31.680 --> 00:14:32.960
+120 miles.
+
+00:14:32.960 --> 00:14:34.240
+And total time?
+
+00:14:34.240 --> 00:14:38.320
+Total time is three hours up,
+one hour down, that's four hours.
+
+00:14:38.320 --> 00:14:41.215
+So one hundred and twenty
+miles divided by four hours
+
+00:14:41.215 --> 00:14:44.000
+gives a true average speed
+of thirty miles an hour.
+
+00:14:44.000 --> 00:14:45.840
+Not forty.
+Not forty.
+
+00:14:45.840 --> 00:14:48.172
+Okay, so total distance
+over total time works
+
+00:14:48.172 --> 00:14:50.400
+perfectly if we actually
+have the distance.
+
+00:14:50.400 --> 00:14:53.940
+But on the G Mat, they often
+won't give you the distance.
+
+00:14:54.080 --> 00:14:55.520
+They hide the distance.
+
+00:14:55.520 --> 00:14:58.895
+They'll just say a car
+travels from City X to City
+
+00:14:58.895 --> 00:15:02.000
+Y at velocity one and
+returns at velocity two.
+
+00:15:02.000 --> 00:15:04.051
+How do we solve that
+without making up
+
+00:15:04.051 --> 00:15:06.480
+distances and doing three
+minutes of algebra?
+
+00:15:06.480 --> 00:15:09.267
+Well the source material
+provides another brilliant
+
+00:15:09.267 --> 00:15:11.780
+shortcut derivation for
+exactly this scenario.
+
+00:15:12.320 --> 00:15:15.310
+For a round trip where the
+distance there and back
+
+00:15:15.310 --> 00:15:18.240
+is exactly the same,
+the formula for true average
+
+00:15:18.240 --> 00:15:19.380
+speed is
+
+00:15:19.680 --> 00:15:22.640
+two times velocity one times velocity
+
+00:15:22.640 --> 00:15:25.600
+two, all divided by velocity one plus
+
+00:15:25.600 --> 00:15:26.720
+velocity two.
+
+00:15:26.800 --> 00:15:29.220
+Hold on, let me look at
+the structure of that.
+
+00:15:29.360 --> 00:15:32.569
+The formula is two times v one times
+
+00:15:32.569 --> 00:15:36.340
+v two divided by v one plus v two.
+Yeah.
+
+00:15:37.520 --> 00:15:38.480
+What does this all mean?
+
+00:15:38.480 --> 00:15:40.490
+That looks suspiciously
+identical to the
+
+00:15:40.490 --> 00:15:42.400
+combined work formula
+we just derived.
+
+00:15:42.400 --> 00:15:43.680
+It does, doesn't it?
+
+00:15:43.680 --> 00:15:46.480
+I mean that one was A
+times B over A plus B.
+
+00:15:46.480 --> 00:15:49.290
+This is V one times V
+two over V one plus V
+
+00:15:49.290 --> 00:15:52.100
+two, just with a two
+multiplied on the top.
+
+00:15:52.160 --> 00:15:54.619
+You've just spotted the
+underlying mathematical
+
+00:15:54.619 --> 00:15:56.660
+architecture of the
+universe, honestly.
+
+00:15:56.800 --> 00:15:58.080
+It's the same thing.
+
+00:15:58.080 --> 00:16:01.079
+Both of these scenarios,
+two machines working together to
+
+00:16:01.079 --> 00:16:03.920
+complete a job and a car
+traveling back and forth over
+
+00:16:03.920 --> 00:16:06.446
+equal distances, they are governed by
+
+00:16:06.446 --> 00:16:09.040
+the exact same
+mathematical principle.
+
+00:16:09.040 --> 00:16:12.260
+Which
+is called the harmonic mean.
+
+00:16:13.680 --> 00:16:14.640
+Wow.
+
+00:16:14.640 --> 00:16:17.052
+So by learning these two
+rules, we aren't just
+
+00:16:17.052 --> 00:16:19.360
+memorizing isolated
+party tricks for a test.
+
+00:16:19.360 --> 00:16:22.320
+We are tapping into a beautifully
+consistent framework.
+
+00:16:22.320 --> 00:16:23.040
+Exactly.
+
+00:16:23.040 --> 00:16:26.120
+Whether you're dealing with
+painters or race cars, if you're
+
+00:16:26.120 --> 00:16:29.200
+averaging rates over a constant
+output, you use the harmonic
+
+00:16:29.200 --> 00:16:31.600
+structure.
+That's the paradigm shift.
+
+00:16:31.600 --> 00:16:34.570
+When you understand the
+harmonic mean intuitively,
+
+00:16:34.570 --> 00:16:37.600
+you wield the math instead
+of suffering through it.
+
+00:16:37.600 --> 00:16:39.920
+You start to see the
+matrix of the test.
+
+00:16:39.920 --> 00:16:41.620
+I love that.
+So
+
+00:16:41.840 --> 00:16:43.995
+to our listener,
+let's consolidate the
+
+00:16:43.995 --> 00:16:46.320
+architectural blueprint
+we've just built.
+
+00:16:46.320 --> 00:16:50.000
+You know the one law, rate
+times time equals output.
+
+00:16:50.000 --> 00:16:50.560
+Right.
+
+00:16:50.560 --> 00:16:54.320
+You know to always add or
+subtract rates, never times.
+
+00:16:54.320 --> 00:16:57.600
+And you have the two ultimate
+shortcut structures.
+
+00:16:57.600 --> 00:16:59.952
+Product over sum for
+combined work and
+
+00:16:59.952 --> 00:17:02.180
+the harmonic mean for average speed.
+
+00:17:02.180 --> 00:17:03.326
+combined work and the
+harmonic mean for average
+
+00:17:03.326 --> 00:17:04.520
+speed. You've got the tools.
+Now that we have the
+
+00:17:04.520 --> 00:17:07.296
+theory, it's time to see
+these blueprints demolish
+
+00:17:07.296 --> 00:17:09.960
+actual GMAT problems.
+The source text provides a
+
+00:17:09.960 --> 00:17:11.015
+series of step-by-step
+walkthroughs. And what
+
+00:17:11.015 --> 00:17:12.000
+I really appreciate is
+how it deliberately
+
+00:17:12.000 --> 00:17:12.480
+ughs.
+
+00:17:12.480 --> 00:17:15.814
+And what I really appreciate
+is how it deliberately
+
+00:17:15.814 --> 00:17:18.560
+juxtaposes the formal
+slow textbook method
+
+00:17:18.560 --> 00:17:21.840
+with the
+705 plus intuitive shortcut.
+Right.
+
+00:17:21.840 --> 00:17:23.840
+It shows you the pain
+you are avoiding.
+
+00:17:23.840 --> 00:17:24.880
+Exactly.
+
+00:17:24.880 --> 00:17:26.880
+Let's dive into walk
+through number one.
+
+00:17:26.880 --> 00:17:28.720
+This is categorized as a core
+
+00:17:28.720 --> 00:17:30.640
+605 level example.
+
+00:17:30.640 --> 00:17:32.720
+It's your classic
+combined work problem.
+
+00:17:32.720 --> 00:17:35.807
+Okay, lay it up here's
+the setup Machine A
+
+00:17:35.807 --> 00:17:39.040
+fill a massive industrial
+tank in six hours.
+
+00:17:39.040 --> 00:17:42.800
+Machine B fills the exact
+same tank in three hours.
+
+00:17:42.800 --> 00:17:45.123
+If they are turned on
+at the exact same time,
+
+00:17:45.123 --> 00:17:47.860
+how long will it take them
+to fill the tank together?
+
+00:17:47.920 --> 00:17:50.882
+Okay, so if we act like an
+average test taker and apply
+
+00:17:50.882 --> 00:17:53.520
+the formal method,
+we start setting up fractions.
+
+00:17:53.520 --> 00:17:57.300
+We determine rate A is one
+sixth of a tank per hour.
+
+00:17:57.440 --> 00:18:00.320
+Rate B is one third
+of a tank per hour.
+
+00:18:00.320 --> 00:18:04.400
+To find the combined rate,
+we add one sixth plus one third.
+
+00:18:04.400 --> 00:18:06.320
+And immediately we had a speed bump.
+
+00:18:06.320 --> 00:18:09.120
+We have to find a common
+denominator which is six.
+
+00:18:09.120 --> 00:18:09.760
+Right.
+
+00:18:09.760 --> 00:18:12.720
+So one third has to be
+converted to two sixths.
+
+00:18:12.720 --> 00:18:16.720
+Then we add one sixth plus two
+sixth, which equals three sixth.
+
+00:18:16.720 --> 00:18:17.440
+Uh-huh.
+
+00:18:17.440 --> 00:18:20.880
+Then we have to reduce three
+sixths down to one half.
+
+00:18:20.880 --> 00:18:23.840
+So their combined rate is
+one half of a tank per hour.
+
+00:18:23.840 --> 00:18:26.800
+Alost there.
+Finally to find the time, we take the
+
+00:18:26.800 --> 00:18:28.880
+reciprocal of one half, which is two.
+
+00:18:28.880 --> 00:18:31.440
+The answer is two hours.
+Okay.
+
+00:18:31.440 --> 00:18:32.400
+It works.
+
+00:18:32.400 --> 00:18:35.496
+But under the pressure of a
+ticking clock, every single
+
+00:18:35.496 --> 00:18:38.480
+step in that process,
+finding the common denominator,
+
+00:18:38.480 --> 00:18:41.196
+converting the numerator,
+reducing the fraction,
+
+00:18:41.196 --> 00:18:43.120
+remembering to flip it at the end.
+
+00:18:43.120 --> 00:18:44.180
+It's a vulnerability.
+
+00:18:44.180 --> 00:18:45.121
+remembering to flip
+it at the end. It's a
+
+00:18:45.121 --> 00:18:46.040
+vulnerability. It's
+dangerously prone to
+
+00:18:46.040 --> 00:18:46.920
+careless arithmetic
+errors. It really is.
+
+00:18:46.920 --> 00:18:48.080
+Now let's rewind and apply
+the fast 705 plus shortcut.
+
+00:18:48.080 --> 00:18:50.000
+It really is.
+
+00:18:50.000 --> 00:18:54.560
+Now let's rewind and apply the
+fast seven oh five plus shortcut.
+
+00:18:54.560 --> 00:18:56.480
+We use our golden formula.
+
+00:18:56.480 --> 00:18:58.880
+Time equals the product over the sum.
+
+00:18:58.880 --> 00:19:01.920
+A times P over A plus B.
+
+00:19:01.920 --> 00:19:04.400
+The execution is instantaneous.
+It is.
+
+00:19:04.400 --> 00:19:06.240
+The times are six and three.
+
+00:19:06.240 --> 00:19:08.480
+You multiply them,
+six times three is eighteen.
+
+00:19:08.480 --> 00:19:11.360
+Yep.
+You add them.
+Six plus three is nine.
+
+00:19:11.360 --> 00:19:13.440
+You divide the product by the sum.
+
+00:19:13.440 --> 00:19:15.280
+Eighteen divided by nine is two.
+
+00:19:15.280 --> 00:19:16.980
+The answer is two hours.
+
+00:19:17.040 --> 00:19:19.840
+You literally don't even need to
+pick up your dry erase marker.
+
+00:19:19.840 --> 00:19:21.840
+Eighteen divided by nine is two.
+
+00:19:21.840 --> 00:19:24.828
+You just solved a six
+oh five level question
+
+00:19:24.828 --> 00:19:27.680
+in about five seconds
+of pure mental math.
+
+00:19:27.680 --> 00:19:30.400
+And the real victory isn't
+just getting the right answer.
+
+00:19:30.400 --> 00:19:30.960
+What is it?
+
+00:19:30.960 --> 00:19:33.936
+It's that you banked an extra
+minute and fifty seconds for the
+
+00:19:33.936 --> 00:19:36.720
+brutally hard logic puzzles at
+the end of the sec section.
+
+00:19:36.720 --> 00:19:39.700
+Efficiency is endurance on this exam.
+
+00:19:40.880 --> 00:19:43.840
+Let's turn the dial up and look
+at walk through number two.
+
+00:19:43.840 --> 00:19:46.562
+This is a medium six
+oh five level example,
+
+00:19:46.562 --> 00:19:49.600
+and it deals with what we
+call the catch up gap.
+
+00:19:49.600 --> 00:19:50.960
+Oh, this is a classic.
+
+00:19:50.960 --> 00:19:52.720
+Here is the setup.
+
+00:19:52.720 --> 00:19:55.252
+A slow freight train leaves
+the station at eight
+
+00:19:55.252 --> 00:19:57.520
+AM, traveling at sixty
+kilometers per hour.
+
+00:19:57.520 --> 00:20:00.562
+A high speed passenger
+train leaves the exact same
+
+00:20:00.562 --> 00:20:03.360
+station on a parallel
+track two hours later at
+
+00:20:03.360 --> 00:20:06.720
+ten AM, traveling at ninety
+kilometers per hour.
+
+00:20:06.720 --> 00:20:07.060
+Okay.
+
+00:20:07.060 --> 00:20:09.424
+per hour. Okay. At what
+exact time of day does
+
+00:20:09.424 --> 00:20:11.840
+the passenger train
+overtake the freight train?
+
+00:20:12.160 --> 00:20:15.158
+So connecting this to our
+rowboat and painting mental
+
+00:20:15.158 --> 00:20:18.100
+models from earlier, this
+is a conflicting scenario.
+
+00:20:18.720 --> 00:20:21.120
+The passenger train is
+chasing the freight train.
+
+00:20:21.120 --> 00:20:22.880
+They are moving in
+the same direction.
+
+00:20:22.880 --> 00:20:25.230
+So we know we will
+be subtracting their
+
+00:20:25.230 --> 00:20:27.460
+rates to find the net relative speed.
+
+00:20:27.600 --> 00:20:31.280
+But before we use our intuition,
+walk us through the formal algebra.
+
+00:20:31.280 --> 00:20:34.400
+Let's look at the trap the G
+Mant wants us to fall into.
+
+00:20:34.400 --> 00:20:36.100
+Oh, the messy algebra.
+
+00:20:36.480 --> 00:20:36.960
+Okay.
+
+00:20:36.960 --> 00:20:39.463
+So to solve this
+algebraically, you have
+
+00:20:39.463 --> 00:20:41.840
+to create a complex
+distance equation.
+
+00:20:41.840 --> 00:20:44.680
+Since they eventually meet
+at the exact same point on
+
+00:20:44.680 --> 00:20:47.680
+the tracks, their total distance
+traveled will be equal.
+
+00:20:47.680 --> 00:20:48.240
+Right.
+
+00:20:48.240 --> 00:20:51.204
+So distance A equals
+distance B we know
+
+00:20:51.204 --> 00:20:53.940
+distance is rate multiplied by time.
+
+00:20:54.000 --> 00:20:57.040
+So for the slow freight
+train, the rate is sixty.
+
+00:20:57.040 --> 00:21:00.080
+But how do we represent the
+time since it left earlier?
+
+00:21:00.080 --> 00:21:02.080
+And this is where people freeze.
+Yeah.
+
+00:21:02.080 --> 00:21:05.104
+The slow train has been traveling
+for the same amount of time as
+
+00:21:05.104 --> 00:21:08.080
+the fast train plus the two extra
+hours it had as a head start.
+
+00:21:08.080 --> 00:21:09.280
+Right.
+The head start.
+
+00:21:09.280 --> 00:21:12.260
+So you have to represent
+its time as the var
+
+00:21:13.680 --> 00:21:16.966
+The full equation for
+the slow trains distance
+
+00:21:16.966 --> 00:21:19.680
+becomes sixty times
+open parentheses t
+
+00:21:19.680 --> 00:21:21.360
+plus two close parentheses.
+
+00:21:21.360 --> 00:21:23.929
+And we set that equal to
+the fast trains distance,
+
+00:21:23.929 --> 00:21:26.960
+which is just its rate of ninety
+multiplied by its time, T.
+
+00:21:26.960 --> 00:21:32.800
+So the master equation is sixty
+times the quantity t plus two equals
+
+00:21:32.800 --> 00:21:34.080
+ninety t.
+
+00:21:34.080 --> 00:21:36.080
+Now you have to execute the algebra.
+
+00:21:36.080 --> 00:21:37.360
+Distribute the sixty.
+
+00:21:37.360 --> 00:21:40.960
+That gives you sixty T plus one
+hundred and twenty equals ninety T.
+
+00:21:40.960 --> 00:21:41.760
+Keep going.
+
+00:21:41.760 --> 00:21:45.600
+Subtract sixty T from both
+sides to isolate the variable.
+
+00:21:45.600 --> 00:21:48.400
+Now you have one hundred
+and twenty equals thirty T.
+
+00:21:48.400 --> 00:21:51.931
+Almost there.
+Divide both sides by thirty, and you
+
+00:21:51.931 --> 00:21:54.560
+finally find that T
+equals four hours.
+
+00:21:54.560 --> 00:21:56.480
+That is exhausting.
+It is.
+
+00:21:56.480 --> 00:21:59.172
+And mathematically,
+I mean it's logically sound,
+
+00:21:59.172 --> 00:22:02.480
+but setting up that initial
+equation is a massive cognitive
+
+00:22:02.480 --> 00:22:03.280
+stumbling block.
+
+00:22:03.280 --> 00:22:06.252
+I cannot tell you how many
+people I've seen get stressed,
+
+00:22:06.252 --> 00:22:09.120
+confuse the variables,
+and accidentally attach the plus
+
+00:22:09.120 --> 00:22:10.480
+two to the wrong train.
+
+00:22:10.480 --> 00:22:12.080
+Oh, it happens all the time.
+
+00:22:12.080 --> 00:22:14.263
+They write ninety
+times T plus two and
+
+00:22:14.263 --> 00:22:16.560
+completely derail the
+entire test score.
+
+00:22:16.560 --> 00:22:19.529
+Well the source text notes that
+this formal algebraic method
+
+00:22:19.529 --> 00:22:22.400
+takes the average test taker
+about a hundred and twenty to
+
+00:22:22.400 --> 00:22:23.680
+one hundred and fifty seconds.
+
+00:22:23.680 --> 00:22:26.320
+And that's assuming they
+executed flawlessly.
+
+00:22:26.320 --> 00:22:27.200
+Right.
+
+00:22:27.200 --> 00:22:30.096
+So let's throw the algebra
+in the garbage and
+
+00:22:30.096 --> 00:22:33.120
+execute the eighteen
+second intuitive shortcut.
+
+00:22:33.120 --> 00:22:34.240
+Let's do it.
+
+00:22:34.240 --> 00:22:37.360
+It is a simple three step
+visualization process.
+
+00:22:37.360 --> 00:22:38.240
+Step one.
+
+00:22:38.240 --> 00:22:41.268
+Ignore the variables and just
+find the phys between the
+
+00:22:41.268 --> 00:22:44.240
+trains before the fast train
+even turns its engine on.
+
+00:22:44.240 --> 00:22:46.560
+Okay.
+The slow train left at eight AM.
+
+00:22:46.560 --> 00:22:48.720
+The fast train doesn't leave until
+10 AM.
+
+00:22:48.720 --> 00:22:50.782
+That means the slow
+train has been driving
+
+00:22:50.782 --> 00:22:53.040
+completely alone unopposed
+for two full hours.
+
+00:22:53.040 --> 00:22:53.680
+Right.
+
+00:22:53.680 --> 00:22:56.400
+At sixty kilometers an hour,
+after two hours, it is
+
+00:22:56.400 --> 00:22:59.440
+exactly one hundred and twenty
+kilometers down the track.
+
+00:22:59.440 --> 00:23:01.868
+So at ten AM, there is
+a physical gap of one
+
+00:23:01.868 --> 00:23:04.240
+hundred and twenty
+kilometers between them.
+
+00:23:04.240 --> 00:23:06.160
+Exactly.
+Step two.
+
+00:23:06.160 --> 00:23:09.280
+Compute the closing speed,
+or the relative speed.
+
+00:23:09.280 --> 00:23:10.640
+Okay.
+How do we do that?
+
+00:23:10.640 --> 00:23:12.880
+Well the fast train
+is moving at ninety.
+
+00:23:12.880 --> 00:23:15.680
+The slow train is still
+moving ahead at sixty.
+
+00:23:15.680 --> 00:23:17.840
+Because it's a chase, we subtract.
+
+00:23:17.840 --> 00:23:19.840
+Conflicting forces.
+Right.
+
+00:23:19.840 --> 00:23:22.880
+Ninety minus sixty is
+thirty kilometers per hour.
+
+00:23:22.880 --> 00:23:24.800
+This is the net closing speed.
+
+00:23:24.800 --> 00:23:27.695
+It means that for every single
+hour that passes, the fast
+
+00:23:27.695 --> 00:23:30.640
+train is eating into that one
+hundred and twenty kilometer
+
+00:23:30.640 --> 00:23:33.120
+gap by exactly thirty kilometers.
+
+00:23:33.120 --> 00:23:34.720
+Which brings us to step three.
+
+00:23:34.720 --> 00:23:36.080
+The final blow.
+
+00:23:36.080 --> 00:23:38.480
+You have a gap of
+120 kilometers.
+
+00:23:38.480 --> 00:23:42.080
+You're closing that gap at a net
+speed of thirty kilometers an hour.
+
+00:23:42.080 --> 00:23:44.240
+Distance divided by rate equals time.
+
+00:23:44.240 --> 00:23:47.760
+One hundred and twenty divided
+by thirty equals four hours.
+
+00:23:47.760 --> 00:23:50.160
+The catch up takes
+exactly four hours.
+
+00:23:50.160 --> 00:23:52.080
+The actual math you performed was one
+
+00:23:52.080 --> 00:23:54.000
+hundred and twenty divided by thirty.
+
+00:23:54.000 --> 00:23:56.240
+I mean a third grader
+could do the calculation.
+
+00:23:56.240 --> 00:23:58.000
+The brilliance is in
+the visualization.
+
+00:23:58.000 --> 00:23:59.120
+It really is.
+
+00:23:59.120 --> 00:24:01.427
+But there is a critical,
+devastating detail
+
+00:24:01.427 --> 00:24:03.520
+hidden at the very
+end of this problem.
+
+00:24:03.520 --> 00:24:04.800
+The trap.
+Yes.
+
+00:24:04.800 --> 00:24:07.989
+You have correctly determined
+that it takes four hours
+
+00:24:07.989 --> 00:24:11.060
+for the catch up to happen,
+but four hours from when
+
+00:24:11.600 --> 00:24:13.920
+it's where dreams are crushed.
+
+00:24:13.920 --> 00:24:15.665
+You have to add those four hours to
+
+00:24:15.665 --> 00:24:18.080
+the second train's departure time.
+Exactly.
+
+00:24:18.080 --> 00:24:19.841
+The actual catching up process didn't
+
+00:24:19.841 --> 00:24:21.840
+begin until the fast
+train started moving.
+
+00:24:21.840 --> 00:24:25.120
+The fast train started at ten
+AM, so you you take ten A.
+
+00:24:25.120 --> 00:24:26.995
+Add the four hours of catching up,
+
+00:24:26.995 --> 00:24:29.200
+and your final correct
+answer is two PM.
+
+00:24:29.200 --> 00:24:32.173
+If you are rushing, you find
+the number four, you feel a
+
+00:24:32.173 --> 00:24:35.040
+massive rush of adrenaline,
+and you immediately add it
+
+00:24:35.040 --> 00:24:37.680
+to the first time you see in
+the prompt, which is eight A.
+
+00:24:37.680 --> 00:24:39.060
+M.
+And eight A.
+
+00:24:40.400 --> 00:24:43.630
+And I guarantee you twelve
+PM will be answer choice A,
+
+00:24:43.630 --> 00:24:46.800
+waiting there with a smile
+to destroy your percentile
+
+00:24:46.800 --> 00:24:48.080
+ranking.
+It's sinister.
+
+00:24:48.080 --> 00:24:50.334
+The test makers know
+exactly what your brain
+
+00:24:50.334 --> 00:24:52.640
+wants to do when it feels
+like absolutely do.
+
+00:24:52.640 --> 00:24:55.305
+But the shortcut itself,
+finding the gap,
+
+00:24:55.305 --> 00:24:57.840
+finding the closing
+speed and dividing.
+
+00:24:57.840 --> 00:24:59.520
+It's so elegant.
+
+00:24:59.520 --> 00:25:02.600
+You went from setting up a
+precarious variable equation
+
+00:25:02.600 --> 00:25:05.680
+to just saying, Oh, uh one
+hundred and twenty kilometer
+
+00:25:05.680 --> 00:25:08.720
+gap shrinking by thirty
+an hour takes four hours.
+
+00:25:08.720 --> 00:25:10.820
+It's beautiful.
+It really is
+
+00:25:11.280 --> 00:25:15.440
+but now it is time for the final
+boss of the walk throughs.
+
+00:25:15.440 --> 00:25:16.960
+Walk through three.
+
+00:25:16.960 --> 00:25:20.560
+The Elite
+705 Plus example.
+Oh boy.
+
+00:25:20.560 --> 00:25:23.151
+This is the problem
+that separates the good
+
+00:25:23.151 --> 00:25:25.440
+test takers from the
+truly great ones.
+
+00:25:25.440 --> 00:25:26.480
+The setup.
+
+00:25:26.480 --> 00:25:31.040
+Pipe A can fill a massive
+municipal pool in six hours.
+
+00:25:31.040 --> 00:25:34.880
+Type B can fill the exact
+same pool in four hours.
+
+00:25:34.880 --> 00:25:37.809
+But at the bottom of
+the pool, there's an
+
+00:25:37.809 --> 00:25:40.880
+industrial drain,
+drain C, and he can empty
+
+00:25:40.880 --> 00:25:43.200
+the entire pool in twelve hours.
+
+00:25:43.200 --> 00:25:45.600
+Okay, filling and draining.
+Right.
+
+00:25:45.600 --> 00:25:48.551
+If pipe A, Pi B, and drain
+C are all open to the
+
+00:25:48.551 --> 00:25:51.440
+exact same time, how many
+hours will it take to
+
+00:25:51.440 --> 00:25:53.280
+fill the pool completely?
+
+00:25:53.280 --> 00:25:56.360
+Okay, if you attempt the
+formal textbook method here,
+
+00:25:56.360 --> 00:25:59.440
+you are stepping willingly
+into a swamp of fractions.
+
+00:25:59.440 --> 00:26:00.400
+A total swamp.
+
+00:26:00.400 --> 00:26:02.960
+You have to establish the
+net rate of the entire
+
+00:26:02.960 --> 00:26:05.520
+system by setting up a
+master fraction equation.
+
+00:26:05.680 --> 00:26:08.800
+16 plus
+14
+minus
+
+00:26:08.800 --> 00:26:10.100
+1 twelfth.
+
+00:26:10.240 --> 00:26:12.400
+Because it's draining,
+so it's a negative output.
+
+00:26:12.400 --> 00:26:15.120
+Just like bailing the water
+out of the sinking rowboat.
+
+00:26:15.120 --> 00:26:15.840
+Exactly.
+
+00:26:15.840 --> 00:26:18.923
+So to evaluate one sixth
+plus one fourth minus one
+
+00:26:18.923 --> 00:26:21.760
+twelfth, you need to find
+a common denominator
+
+00:26:21.760 --> 00:26:24.000
+for six, four, and twelve.
+Which is twelve.
+
+00:26:24.000 --> 00:26:24.240
+.
+
+00:26:24.240 --> 00:26:26.560
+The least common
+denominator is twelve.
+
+00:26:26.560 --> 00:26:29.520
+So you convert one
+sixth to two twelfths.
+
+00:26:29.520 --> 00:26:32.080
+You convert one fourth
+to three twelfths.
+
+00:26:32.080 --> 00:26:34.400
+I am already losing track of
+these numbers in my head.
+
+00:26:34.400 --> 00:26:36.160
+It's a massive cognitive load.
+
+00:26:36.160 --> 00:26:38.439
+Then you add the filling
+pipes two twelfths
+
+00:26:38.439 --> 00:26:40.960
+plus three twelfths is five twelfths.
+Okay.
+
+00:26:40.960 --> 00:26:42.320
+Then you subtract the drain.
+
+00:26:42.320 --> 00:26:44.880
+Five twelfths minus one
+twelfth is four twelfths.
+
+00:26:44.880 --> 00:26:45.360
+Right.
+
+00:26:45.360 --> 00:26:48.400
+Finally you reduce four
+twelfths down to one third.
+
+00:26:48.400 --> 00:26:51.200
+The net rate is one third
+of a pool per hour.
+
+00:26:51.200 --> 00:26:53.173
+You take the reciprocal, and you find
+
+00:26:53.173 --> 00:26:55.360
+the time to fill is three hours.
+Okay.
+
+00:26:55.360 --> 00:26:58.160
+You can absolutely get
+there using that method.
+
+00:26:58.160 --> 00:27:01.169
+But finding common denominators
+for three different fractions,
+
+00:27:01.169 --> 00:27:04.080
+carefully carrying negative signs,
+reducing fractions at the
+
+00:27:04.080 --> 00:27:04.720
+very end.
+
+00:27:04.720 --> 00:27:06.960
+It takes the average person
+two and a half minutes.
+
+00:27:06.960 --> 00:27:10.020
+And the risk of a simple arithmetic
+mistake is just enormous.
+
+00:27:10.640 --> 00:27:12.560
+But here is the revelvelation.
+
+00:27:12.560 --> 00:27:15.360
+The expert shortcut
+completely changes the game.
+
+00:27:15.360 --> 00:27:18.000
+It allows you to sidestep
+fractions entirely.
+
+00:27:18.000 --> 00:27:18.800
+Let's hear it.
+
+00:27:18.800 --> 00:27:21.040
+It's called the smart
+work unit method, right?
+
+00:27:21.040 --> 00:27:22.960
+Or the LCM method.
+Exactly.
+
+00:27:22.960 --> 00:27:26.209
+The reason the formal method
+is so painful is because
+
+00:27:26.209 --> 00:27:29.520
+you are dealing with the
+abstract concept of one pool.
+
+00:27:29.520 --> 00:27:31.522
+Because the output is one, your rates
+
+00:27:31.522 --> 00:27:33.200
+are forced to become fractions.
+
+00:27:33.200 --> 00:27:35.120
+One over six, one over four.
+Right.
+
+00:27:35.120 --> 00:27:37.040
+You're stuck in fraction land.
+
+00:27:37.040 --> 00:27:40.640
+The shortcut says don't use one pool.
+
+00:27:40.640 --> 00:27:44.320
+A sign the pool a concrete
+physical capacity.
+
+00:27:44.320 --> 00:27:45.920
+Just make up a number.
+
+00:27:45.920 --> 00:27:48.840
+And the mathematically
+perfect number to make
+
+00:27:48.840 --> 00:27:51.760
+up is the least common
+multiple, the L CM, of
+
+00:27:51.760 --> 00:27:53.760
+the times given in the prompt.
+
+00:27:53.760 --> 00:27:57.760
+Okay, so our times are six hours,
+four hours, and twelve hours.
+
+00:27:57.760 --> 00:28:01.760
+The least common multiple of six,
+four, and twelve is twelve.
+
+00:28:01.760 --> 00:28:02.400
+Right.
+
+00:28:02.400 --> 00:28:05.400
+So we just decide right here
+and now that the pool holds
+
+00:28:05.400 --> 00:28:08.240
+exactly twelve gallons of
+water, or twelve liters, or
+
+00:28:08.240 --> 00:28:09.360
+twelve units.
+
+00:28:09.360 --> 00:28:11.520
+It literally doesn't
+matter what the unit is.
+
+00:28:11.520 --> 00:28:13.760
+The pool is twelve units big.
+
+00:28:13.760 --> 00:28:16.446
+By giving the abstract
+pool a concrete number,
+
+00:28:16.446 --> 00:28:19.600
+we completely neutralize the
+GMATs attempt to drown us
+
+00:28:19.600 --> 00:28:20.820
+in fractions.
+
+00:28:22.720 --> 00:28:25.680
+It's like using poker chips
+instead of percentages.
+
+00:28:25.680 --> 00:28:27.760
+You know?
+It makes it real.
+Yeah.
+
+00:28:27.760 --> 00:28:30.202
+And the reason this
+works algebraically
+
+00:28:30.202 --> 00:28:32.080
+is because of proportionality.
+
+00:28:32.080 --> 00:28:34.756
+The physics doesn't matter
+because the speeds of
+
+00:28:34.756 --> 00:28:37.600
+the pipes are relative to
+whatever size you choose.
+
+00:28:37.600 --> 00:28:37.920
+Right.
+
+00:28:37.920 --> 00:28:41.760
+If you say the pool is twelve units,
+the math works out flawlessly.
+
+00:28:41.760 --> 00:28:44.560
+Let's look at the pipes
+under this new reality.
+
+00:28:44.560 --> 00:28:46.880
+Pipe A fills the pool in six hours.
+
+00:28:46.880 --> 00:28:50.040
+If the pool is twelve units
+total, pipe A is pumping
+
+00:28:50.040 --> 00:28:53.200
+at a rate of twelve divided
+by six, which is exactly
+
+00:28:53.200 --> 00:28:55.300
+positive two units per hour.
+
+00:28:55.360 --> 00:28:57.760
+Pipe B fills it in four hours.
+
+00:28:57.760 --> 00:29:00.213
+Twelve units divided by
+four hours means pipe
+
+00:29:00.213 --> 00:29:02.720
+B is pumping at positive
+three units per hour.
+
+00:29:02.720 --> 00:29:05.040
+And drain C empties
+it in twelve hours.
+
+00:29:05.040 --> 00:29:07.958
+Twelve units divided by
+twelve hours means the drain
+
+00:29:07.958 --> 00:29:10.820
+is pulling water out at
+negative one unit per hour.
+
+00:29:10.880 --> 00:29:14.960
+So now finding the net rate isn't
+a complex fractional equation.
+
+00:29:14.960 --> 00:29:17.280
+It is literally first
+grade arithmetic.
+
+00:29:17.280 --> 00:29:17.760
+Yeah.
+
+00:29:17.760 --> 00:29:20.560
+Positive two plus
+positive three is five.
+
+00:29:20.560 --> 00:29:22.240
+Minus one is four.
+
+00:29:22.240 --> 00:29:24.531
+The net fill rate of
+the entire system
+
+00:29:24.531 --> 00:29:26.400
+is exactly four units per hour.
+
+00:29:26.400 --> 00:29:29.575
+And if the pool holds twelve
+units total, and your
+
+00:29:29.575 --> 00:29:32.560
+net rate is four units
+per hour, twelve divided
+
+00:29:32.560 --> 00:29:35.040
+by four is exactly three hours.
+
+00:29:35.040 --> 00:29:35.920
+You are done.
+
+00:29:35.920 --> 00:29:39.040
+You You took a one hundred fifty
+second fractional nightmare
+
+00:29:39.040 --> 00:29:42.160
+and turned it into a twenty five
+second integer calculation.
+
+00:29:42.160 --> 00:29:45.120
+It feels like a magic trick
+the first time you do it.
+
+00:29:45.120 --> 00:29:46.160
+It really does.
+
+00:29:46.160 --> 00:29:48.720
+Let me just rerun that
+audio tape in my head.
+
+00:29:48.720 --> 00:29:50.400
+Twelve over six is two.
+
+00:29:50.400 --> 00:29:52.080
+Twelve over four is three.
+
+00:29:52.080 --> 00:29:53.840
+Twelve over twelve is one.
+
+00:29:53.840 --> 00:29:56.560
+Two plus three minus one is four.
+
+00:29:56.560 --> 00:29:58.720
+Twelve divided by four is three.
+
+00:29:58.720 --> 00:30:01.725
+I mean you can do that entire
+calculation in your head while
+
+00:30:01.725 --> 00:30:04.480
+you were still reading the
+last sentence of the prompt.
+
+00:30:04.480 --> 00:30:05.360
+You really can.
+
+00:30:05.360 --> 00:30:09.920
+And that is the hallmark of a true
+seven oh five plus test taker.
+
+00:30:09.920 --> 00:30:12.100
+They aren't superhuman calculators.
+
+00:30:12.160 --> 00:30:15.080
+They're manipulating the
+rules of the game to ensure
+
+00:30:15.080 --> 00:30:18.000
+they only ever deal with clean,
+manageable integers.
+
+00:30:18.000 --> 00:30:21.840
+They construct a reality where
+fractions simply don't exist.
+
+00:30:21.840 --> 00:30:25.200
+I love that So to you, the listener.
+
+00:30:25.200 --> 00:30:26.960
+You have heard the theory.
+
+00:30:26.960 --> 00:30:30.074
+You have anchored the formulas
+in reality, and you've
+
+00:30:30.074 --> 00:30:33.600
+witnessed three demonstrations
+of these intuitive shortcuts.
+
+00:30:33.600 --> 00:30:36.080
+Now it is time to put
+you in the hot seat.
+
+00:30:36.080 --> 00:30:36.720
+Exactly.
+
+00:30:36.720 --> 00:30:40.000
+Because nodding while we
+solve problems is one thing.
+
+00:30:40.000 --> 00:30:43.248
+Forcing your own brain to recall
+and apply the model under
+
+00:30:43.248 --> 00:30:46.720
+simulated pressure is how you
+actually build neural retention.
+
+00:30:46.720 --> 00:30:48.954
+This brings us to the
+interactive audio
+
+00:30:48.954 --> 00:30:51.360
+mental drills outlined
+in the source text.
+
+00:30:51.360 --> 00:30:54.520
+We are going to pose a question
+and we want you to actively
+
+00:30:54.520 --> 00:30:57.520
+solve it in your head using
+the shortcuts we just built.
+
+00:30:57.520 --> 00:31:00.080
+Alright.
+I'm talking directly to you now.
+
+00:31:00.080 --> 00:31:02.080
+This is your mastery quick check.
+
+00:31:02.080 --> 00:31:03.440
+Put down the pencil.
+
+00:31:03.440 --> 00:31:07.440
+No scratch paper, just your brain
+and the product over some model.
+
+00:31:07.440 --> 00:31:09.700
+Here is the scenario.
+
+00:31:09.760 --> 00:31:13.760
+Machine X takes four hours
+to to finish a specific job.
+
+00:31:13.760 --> 00:31:16.336
+Machine Y is older,
+slower, and it takes
+
+00:31:16.336 --> 00:31:19.040
+twelve hours to finish
+the exact same job.
+
+00:31:19.040 --> 00:31:22.418
+If they are turned on at the
+same time and work together,
+
+00:31:22.418 --> 00:31:25.440
+how many hours does it take
+them to finish the job?
+
+00:31:25.440 --> 00:31:27.600
+I'm going to give you
+the options clearly.
+
+00:31:27.600 --> 00:31:30.100
+A three hours.
+B
+
+00:31:30.400 --> 00:31:32.260
+four hours.
+C
+
+00:31:32.560 --> 00:31:34.420
+six hours.
+D
+
+00:31:34.800 --> 00:31:36.160
+eight hours.
+
+00:31:36.160 --> 00:31:39.040
+Apply the formula product over sum.
+
+00:31:39.040 --> 00:31:40.960
+I'm going to pause
+for a beat right now.
+
+00:31:40.960 --> 00:31:42.080
+Go.
+
+00:31:42.240 --> 00:31:44.960
+Okay, let's unpack the calculation.
+
+00:31:44.960 --> 00:31:47.342
+If you reached for
+the intuitive model,
+
+00:31:47.342 --> 00:31:50.640
+you recognize this as a
+collaborating workers problem.
+
+00:31:50.640 --> 00:31:53.460
+The shortcut to bypass
+fractions is the product
+
+00:31:53.460 --> 00:31:56.400
+of their times divided by
+the sum of their times.
+
+00:31:56.400 --> 00:31:59.760
+A times B over A plus B.
+Right.
+
+00:31:59.760 --> 00:32:02.080
+So our variables are four and twelve.
+
+00:32:02.080 --> 00:32:03.940
+First we find the product.
+
+00:32:05.760 --> 00:32:06.240
+Yep.
+
+00:32:06.240 --> 00:32:09.600
+Next we find the sum,
+four plus twelve is sixteen.
+
+00:32:09.600 --> 00:32:11.830
+Finally, we divide the product by the
+
+00:32:11.830 --> 00:32:14.000
+sum, forty eight divided by sixteen.
+
+00:32:14.000 --> 00:32:17.760
+And forty eight divided by sixteen
+simplifies perfectly to three.
+
+00:32:17.760 --> 00:32:20.400
+The answer is A, three hours.
+
+00:32:20.400 --> 00:32:22.400
+If you got that, excellent work.
+Yep.
+
+00:32:22.400 --> 00:32:24.498
+You bypassed the common denominators
+
+00:32:24.498 --> 00:32:26.480
+entirely and solved it in seconds.
+
+00:32:26.480 --> 00:32:28.731
+But to truly master the psychology of
+
+00:32:28.731 --> 00:32:30.800
+this exam, we have to look deeper.
+
+00:32:30.800 --> 00:32:33.840
+We have to analyze the
+wrong answer choices.
+
+00:32:33.840 --> 00:32:37.140
+Why are four, six,
+and eight sitting there?
+
+00:32:37.280 --> 00:32:40.800
+This is honestly my favorite part
+of analyzing standardized tests.
+
+00:32:40.800 --> 00:32:41.360
+Right.
+
+00:32:41.360 --> 00:32:44.240
+The wrong answers are never
+randomly generated numbers.
+
+00:32:44.240 --> 00:32:47.840
+They are meticulously calculated
+psychological profiles.
+
+00:32:47.840 --> 00:32:51.120
+Exactly.
+Look at option D, eight hours.
+
+00:32:51.120 --> 00:32:53.120
+Why is eight an option?
+
+00:32:53.120 --> 00:32:56.104
+Because if you panic, forget the
+rule about not adding times,
+
+00:32:56.104 --> 00:32:59.040
+and blindly take the simple
+average of four hours and twelve
+
+00:32:59.040 --> 00:33:00.400
+hours, what do you get?
+
+00:33:00.400 --> 00:33:04.080
+Four plus twelve is sixteen,
+divided by two is eight.
+
+00:33:04.080 --> 00:33:06.254
+The test authors built
+a trap specifically
+
+00:33:06.254 --> 00:33:08.480
+for the instinct to
+find the middle ground.
+
+00:33:08.480 --> 00:33:12.080
+They absolutely did.
+And what about option C, six hours.
+
+00:33:12.080 --> 00:33:15.129
+Well, if a test taker forgets
+the product over some formula
+
+00:33:15.129 --> 00:33:17.920
+and just vaguely remembers
+something about subtracting
+
+00:33:17.920 --> 00:33:20.871
+from their prep, they might
+say twelve minus four
+
+00:33:20.871 --> 00:33:23.520
+is eight, but that
+doesn't feel quite right.
+
+00:33:23.520 --> 00:33:24.000
+Right.
+
+00:33:24.000 --> 00:33:27.160
+But what if they look at the
+numbers and think, well, the faster
+
+00:33:27.160 --> 00:33:30.320
+machine takes four, the slower
+takes twelve, so working together
+
+00:33:30.320 --> 00:33:32.080
+must be somewhere in between.
+
+00:33:32.080 --> 00:33:36.260
+Six feels intuitively plausible
+to an untrained stress
+
+00:33:36.800 --> 00:33:39.520
+It feels like a safe
+conservative estimate.
+
+00:33:39.520 --> 00:33:40.080
+It does.
+
+00:33:40.080 --> 00:33:42.800
+It feels like a very
+reasonable compromise.
+
+00:33:42.800 --> 00:33:45.859
+But this realization
+that the test designers
+
+00:33:45.859 --> 00:33:48.640
+are actively,
+maliciously trying to bait
+
+00:33:48.640 --> 00:33:51.172
+you with psychologically
+appealing numbers is the
+
+00:33:51.172 --> 00:33:53.860
+perfect bridge into the next
+phase of our deep dive.
+
+00:33:53.920 --> 00:33:57.045
+We need a comprehensive
+breakdown of the G Mat's
+
+00:33:57.045 --> 00:33:59.780
+most lethal traps and
+distractor patterns.
+
+00:34:00.000 --> 00:34:02.035
+.
+Because knowing the right formula is
+
+00:34:02.035 --> 00:34:03.680
+only fifty percent of the battle.
+
+00:34:03.680 --> 00:34:07.120
+The other fifty percent is
+recognizing the camouflage.
+
+00:34:07.120 --> 00:34:10.218
+Let's start with trap number
+one, which the bilingual
+
+00:34:10.218 --> 00:34:13.200
+text identifies as the
+absolute number one careless
+
+00:34:13.200 --> 00:34:16.800
+mistake made on timed
+quantitative sections globally.
+
+00:34:16.800 --> 00:34:18.980
+Lethal unit conversions.
+
+00:34:18.980 --> 00:34:21.439
+conversions. The silent
+killer. This is when you
+
+00:34:21.439 --> 00:34:24.000
+do all the math perfectly.
+Your algebraic logic is
+
+00:34:24.000 --> 00:34:27.126
+ic logic is utterly flawless,
+your product over
+
+00:34:27.126 --> 00:34:29.920
+some calculation is
+correct, and you still
+
+00:34:29.920 --> 00:34:31.760
+get the question wrong.
+Precisely.
+
+00:34:31.760 --> 00:34:34.000
+It happens because of test fatigue.
+
+00:34:34.000 --> 00:34:36.500
+The prompt will give you
+a rate in minutes, say
+
+00:34:36.720 --> 00:34:39.440
+a machine produces five
+widgets per minute.
+
+00:34:39.440 --> 00:34:42.035
+But the actual question
+at the very end of the
+
+00:34:42.035 --> 00:34:44.800
+paragraph will ask for the
+total output in hours.
+
+00:34:44.800 --> 00:34:46.080
+No, it's brutal.
+
+00:34:46.080 --> 00:34:48.950
+Or in a relative speed train
+question, they will give you
+
+00:34:48.950 --> 00:34:51.920
+the velocities in meters per
+second, but the answer choices
+
+00:34:51.920 --> 00:34:53.680
+are all in kilometers per hour.
+
+00:34:53.680 --> 00:34:56.736
+The text specifically notes
+that test takers constantly
+
+00:34:56.736 --> 00:34:59.680
+fail to check the final unit
+asked for in the prompt.
+
+00:34:59.680 --> 00:35:02.504
+We read the numbers,
+we compute the math, we see our
+
+00:35:02.504 --> 00:35:05.600
+resulting number shining bright
+in the answer choices, we
+
+00:35:05.600 --> 00:35:08.480
+get a hit of dopamine,
+and we click it.
+
+00:35:08.480 --> 00:35:10.000
+You never stop to confirm.
+
+00:35:10.000 --> 00:35:12.960
+Did they ask for minutes or hours?
+Right.
+
+00:35:12.960 --> 00:35:14.900
+So what's the defense against this?
+
+00:35:14.960 --> 00:35:17.351
+The only reliable
+defense against this
+
+00:35:17.351 --> 00:35:19.680
+isn't trying to just remember better.
+
+00:35:19.680 --> 00:35:22.446
+It is meticulously
+structuring your scratch pad,
+
+00:35:22.446 --> 00:35:25.040
+which we will detail in
+our pacing checklist.
+
+00:35:25.040 --> 00:35:28.085
+But fundamentally, every
+single time you see a rate in
+
+00:35:28.085 --> 00:35:30.960
+a word problem, you must
+physically circle the unit
+
+00:35:30.960 --> 00:35:34.340
+attached to it on the screen
+or aggressively write it down.
+
+00:35:35.360 --> 00:35:37.200
+Moving to trap number two.
+
+00:35:37.200 --> 00:35:40.000
+Uh this is something we touched
+on during the train example.
+
+00:35:40.000 --> 00:35:42.560
+The catch up starting point trap.
+Right.
+
+00:35:42.560 --> 00:35:45.020
+The catch up trap preys
+on the exhaustion
+
+00:35:45.020 --> 00:35:47.360
+of completing a
+multi-step calculation.
+
+00:35:47.360 --> 00:35:49.490
+You calculate the catch
+up time perfectly
+
+00:35:49.490 --> 00:35:51.360
+using the gap and the closing speed.
+
+00:35:51.360 --> 00:35:54.660
+It takes four hours for the fast
+train to catch the slow train.
+
+00:35:54.800 --> 00:35:57.406
+But the trap is the urge
+to add that four hours
+
+00:35:57.406 --> 00:35:59.680
+to the departure time
+of the first train.
+
+00:35:59.680 --> 00:36:01.440
+The slow train left at
+8 a.
+m.
+
+00:36:01.440 --> 00:36:03.360
+The fast train left at
+10 A.
+M.
+
+00:36:03.360 --> 00:36:06.320
+The actual catching up
+process doesn't begin until
+
+00:36:06.320 --> 00:36:09.280
+the fast train puts its
+foot on the gas at ten AM.
+
+00:36:09.280 --> 00:36:09.920
+Exactly.
+
+00:36:09.920 --> 00:36:12.320
+So those four hours of
+catching up must be added to
+
+00:36:12.320 --> 00:36:14.240
+10 A.
+Making the correct answer
+
+00:36:14.240 --> 00:36:15.200
+2 PM.
+
+00:36:15.200 --> 00:36:18.820
+The trap is lazily adding it to
+the first number you read eight A.
+
+00:36:19.840 --> 00:36:23.152
+Which brings us to trap
+number three, a vulnerability
+
+00:36:23.152 --> 00:36:25.840
+specific to our L CM
+smart work unit trick.
+
+00:36:25.840 --> 00:36:29.040
+It is simply forgetting the drain.
+
+00:36:29.040 --> 00:36:30.080
+Oh yes.
+
+00:36:30.080 --> 00:36:32.962
+When you are rapidly assigning
+unit rates to pipes,
+
+00:36:32.962 --> 00:36:36.240
+pipe A is plus two, pipe B is
+plus three, it is incredibly
+
+00:36:36.240 --> 00:36:38.692
+easy to just keep the
+momentum going and
+
+00:36:38.692 --> 00:36:40.960
+assign a positive value to the drain.
+
+00:36:40.960 --> 00:36:43.534
+You read that drain C
+takes twelve hours,
+
+00:36:43.534 --> 00:36:45.920
+and you just write
+down plus one unit.
+
+00:36:45.920 --> 00:36:48.660
+You forget to attach
+the negative sign.
+
+00:36:48.800 --> 00:36:51.634
+Going back to your thinking
+rowboat analogy, that's like
+
+00:36:51.634 --> 00:36:54.720
+assuming the bucket you're using
+to bail water out is somehow
+
+00:36:54.720 --> 00:36:57.200
+magically pumping more
+water into the boat.
+
+00:36:57.200 --> 00:36:57.840
+Right.
+
+00:36:57.840 --> 00:37:00.836
+You have to aggressively
+label any draining,
+
+00:37:00.836 --> 00:37:04.240
+emptying, or opposing force
+with a massive circled
+
+00:37:04.240 --> 00:37:06.240
+negative sign on your scratch pad.
+
+00:37:06.240 --> 00:37:08.102
+If it's working against the ultimate
+
+00:37:08.102 --> 00:37:09.860
+goal of the system, it's negative.
+
+00:37:12.000 --> 00:37:12.880
+ive strategy.
+
+00:37:12.880 --> 00:37:17.120
+But the source material also provides
+a profoundly offensive weapon.
+
+00:37:17.120 --> 00:37:19.120
+It's called the sanity check table.
+
+00:37:19.120 --> 00:37:20.340
+I love this concept.
+
+00:37:21.120 --> 00:37:24.301
+This is how you use raw,
+uncompromising logic
+
+00:37:24.301 --> 00:37:27.200
+to instantly eliminate
+distractor options
+
+00:37:27.200 --> 00:37:29.280
+without doing a single piece of math.
+
+00:37:29.280 --> 00:37:32.400
+Let's break down Sanity
+Check One combined work.
+
+00:37:32.400 --> 00:37:33.040
+Okay.
+
+00:37:33.040 --> 00:37:37.600
+If machine A takes four hours and
+machine B takes twelve hours.
+
+00:37:37.600 --> 00:37:40.520
+What do we know for an
+absolute undeniable fact
+
+00:37:40.520 --> 00:37:43.440
+about their combined time
+before we calculate a
+
+00:37:43.440 --> 00:37:44.480
+single number?
+
+00:37:44.480 --> 00:37:47.428
+We know that the combined
+time must be strictly less
+
+00:37:47.428 --> 00:37:50.320
+than the time of the fastest
+single machine working
+
+00:37:50.320 --> 00:37:51.680
+alone.
+Exactly.
+
+00:37:51.680 --> 00:37:55.520
+The fastest machine in this scenario
+is machine A at four hours.
+
+00:37:55.520 --> 00:37:58.694
+Even if machine B is a rusted
+piece of junk that takes a hundred
+
+00:37:58.694 --> 00:38:01.520
+hours, the fact that it is
+providing any forward momentum
+
+00:38:01.520 --> 00:38:05.920
+at all means the total job must
+get done in less than four hours.
+
+00:38:05.920 --> 00:38:06.720
+Right.
+
+00:38:06.720 --> 00:38:11.620
+The combined time must always be
+less than the minimum of A and B.
+
+00:38:11.680 --> 00:38:14.240
+So look back at our mental
+drill answer choices.
+
+00:38:14.240 --> 00:38:17.540
+The options were three,
+four, six, and eight.
+
+00:38:18.080 --> 00:38:20.077
+Using just this one sanity check,
+
+00:38:20.077 --> 00:38:22.800
+you instantly eliminate
+four, six, and eight.
+
+00:38:22.800 --> 00:38:24.420
+They are logically impossible
+
+00:38:24.720 --> 00:38:27.200
+You didn't even need the
+product over some formula.
+
+00:38:27.200 --> 00:38:27.680
+Nope.
+
+00:38:27.680 --> 00:38:30.400
+The only logically possible
+answer remaining is three.
+
+00:38:30.400 --> 00:38:32.480
+That is absurdly powerful.
+
+00:38:32.480 --> 00:38:35.613
+If you are rushing at the end
+of the quantitative section,
+
+00:38:35.613 --> 00:38:38.800
+and you only have ten seconds
+left, you can use that sanity
+
+00:38:38.800 --> 00:38:41.007
+check to guess with
+one hundred percent
+
+00:38:41.007 --> 00:38:43.440
+accuracy in certain
+multiple choice setups.
+
+00:38:43.440 --> 00:38:45.200
+What is sanity check two?
+
+00:38:45.200 --> 00:38:47.556
+Sanity check two
+applies specifically to
+
+00:38:47.556 --> 00:38:50.560
+conflicting forces like
+filling and draining pipes.
+
+00:38:50.560 --> 00:38:51.040
+Okay.
+
+00:38:51.040 --> 00:38:53.928
+If you have a pipe filling
+a tank and a drain
+
+00:38:53.928 --> 00:38:56.880
+simultaneously emptying
+it, the tank will only
+
+00:38:56.880 --> 00:38:59.715
+ever reach capacity if
+the draining time is
+
+00:38:59.715 --> 00:39:02.880
+greater than the filling
+time, meaning the drain
+
+00:39:02.880 --> 00:39:04.240
+has to be a slower mechanism.
+
+00:39:04.240 --> 00:39:05.120
+That makes sense.
+
+00:39:05.120 --> 00:39:08.115
+If pipe A fills the
+tank in three hours and
+
+00:39:08.115 --> 00:39:11.040
+drain B empties the
+tank in two hours, the
+
+00:39:11.040 --> 00:39:12.720
+tank will never ever fill.
+
+00:39:12.720 --> 00:39:14.160
+The drain is too powerful.
+
+00:39:14.160 --> 00:39:15.280
+Right.
+
+00:39:15.280 --> 00:39:18.280
+But going back to the rowboat,
+if the leak is ringing in
+
+00:39:18.280 --> 00:39:21.120
+five gallons a minute,
+and my bucket is only throwing
+
+00:39:21.120 --> 00:39:24.320
+out three gallons a minute,
+the boat is going to sink.
+
+00:39:24.320 --> 00:39:27.840
+Does the GMAT actually test
+that logic as an answer choice?
+
+00:39:27.840 --> 00:39:29.360
+They absolutely do.
+
+00:39:29.360 --> 00:39:32.441
+The test will occasionally
+present a highly complex
+
+00:39:32.441 --> 00:39:35.280
+scenario where if you do
+the math, the draining
+
+00:39:35.280 --> 00:39:38.320
+rate is actually faster than
+the combined filling rates.
+
+00:39:38.320 --> 00:39:40.240
+And people just miss it.
+Yes.
+
+00:39:40.240 --> 00:39:43.520
+The question will ask, how many
+hours does it take to fill the tank?
+
+00:39:43.520 --> 00:39:46.640
+One of the answer choices
+will be it will never fill.
+
+00:39:46.640 --> 00:39:49.174
+The mathematically untrained
+student will try to
+
+00:39:49.174 --> 00:39:51.760
+calculate negative hours
+and get completely lost.
+
+00:39:51.760 --> 00:39:52.160
+Okay.
+
+00:39:52.160 --> 00:39:55.252
+But the trained student runs
+the sanity check, realizes
+
+00:39:55.252 --> 00:39:58.400
+the net rate is negative,
+and selects it will never fill
+
+00:39:58.400 --> 00:40:00.560
+instantly.
+Exactlyly.
+
+00:40:00.560 --> 00:40:03.046
+And sanity check three brings us full
+
+00:40:03.046 --> 00:40:05.600
+circle back to the
+average speed trap.
+
+00:40:05.600 --> 00:40:05.840
+Right.
+
+00:40:05.840 --> 00:40:08.588
+For any round trip
+over equal distances,
+
+00:40:08.588 --> 00:40:11.680
+the true average speed
+will always, always be
+
+00:40:11.680 --> 00:40:13.840
+less than the simple
+average of the two speeds.
+
+00:40:13.840 --> 00:40:14.800
+Always.
+
+00:40:14.800 --> 00:40:17.840
+Going back to our mountain
+driving example, driving up at
+
+00:40:17.840 --> 00:40:20.880
+twenty miles an hour, returning
+down at sixty, the simple
+
+00:40:20.880 --> 00:40:22.260
+average is forty.
+
+00:40:24.000 --> 00:40:26.160
+average must be less than forty.
+
+00:40:26.160 --> 00:40:29.220
+Because we spent way more time
+suffering at the slower speed.
+
+00:40:29.600 --> 00:40:32.608
+So if a GMAT question asks
+for the average speed of
+
+00:40:32.608 --> 00:40:35.440
+a twenty and sixty mile
+per hour round trip, and
+
+00:40:35.440 --> 00:40:38.508
+the answer choices are thirty,
+thirty five, forty,
+
+00:40:38.508 --> 00:40:41.760
+forty five, and fifty,
+you instantly cross out forty,
+
+00:40:41.760 --> 00:40:42.740
+forty five, and fifty.
+
+00:40:42.740 --> 00:40:44.373
+cross out 40, 45, and 50.
+You've narrowed it down
+
+00:40:44.373 --> 00:40:45.840
+to two choices without
+writing down a single
+
+00:40:46.800 --> 00:40:50.141
+And mathematically, using
+our harmonic mean shortcut,
+
+00:40:50.141 --> 00:40:53.040
+two times twenty times
+sixty divided by eighty
+
+00:40:53.040 --> 00:40:56.720
+is twenty four hundred over eighty,
+which is exactly thirty.
+
+00:40:56.720 --> 00:41:00.000
+These sanity checks are like
+having a cheat code for the exam.
+
+00:41:00.000 --> 00:41:02.845
+But it's a cheat code
+you earn through deep
+
+00:41:02.845 --> 00:41:05.360
+structural understanding
+of the logic.
+
+00:41:05.360 --> 00:41:08.160
+Which brings us to the final
+phase of our deep dive.
+
+00:41:08.160 --> 00:41:10.160
+The execution plan.
+Exactly.
+
+00:41:10.160 --> 00:41:13.121
+We have the foundational intuition,
+we have the shortcuts,
+
+00:41:13.121 --> 00:41:15.520
+and we know exactly where
+the traps are hidden.
+
+00:41:15.520 --> 00:41:18.280
+Now we need to consolidate
+all of this into
+
+00:41:18.280 --> 00:41:20.720
+an execution plan
+for actual exam day.
+
+00:41:20.720 --> 00:41:24.240
+This is where we discuss the
+physical mechanics of test taking.
+
+00:41:24.240 --> 00:41:28.000
+The source heavily emphasizes
+structuring your scratch pad.
+
+00:41:28.000 --> 00:41:30.507
+You simply cannot do these
+problems with messy,
+
+00:41:30.507 --> 00:41:33.760
+unorganized scratch work scattered
+across the laminated page.
+
+00:41:33.760 --> 00:41:36.804
+No, because messy scratch
+work is exactly how you
+
+00:41:36.804 --> 00:41:39.600
+fall victim to the lethal
+unit conversions we
+
+00:41:39.600 --> 00:41:40.400
+discussed.
+
+00:41:40.400 --> 00:41:43.309
+If you just scribble the number
+five in the corner of the
+
+00:41:43.309 --> 00:41:46.320
+board, by the time you finish
+the algebra, you have no idea
+
+00:41:46.320 --> 00:41:49.165
+if that five represents five minutes,
+
+00:41:49.165 --> 00:41:52.240
+five hours, five miles,
+or five widgets.
+
+00:41:52.240 --> 00:41:53.120
+Exactly.
+
+00:41:53.120 --> 00:41:55.973
+The text explicitly
+advises setting up a
+
+00:41:55.973 --> 00:41:59.040
+clean R T W table,
+rate time work, or R T D
+
+00:41:59.040 --> 00:42:01.440
+table, rate time distance.
+A grid.
+
+00:42:01.440 --> 00:42:02.800
+You physically draw a grid.
+
+00:42:02.800 --> 00:42:05.600
+You label the units at the top
+of the columns immediately.
+
+00:42:05.600 --> 00:42:10.080
+Rate in kilometers per hour, time
+in hours, distance in kilometers.
+
+00:42:10.080 --> 00:42:11.120
+That anchors it.
+
+00:42:11.120 --> 00:42:13.349
+When you physic the
+unit at the top of
+
+00:42:13.349 --> 00:42:15.520
+the column, your brain anchors to it.
+
+00:42:15.520 --> 00:42:18.427
+If the prompt later tries to
+trick you by introducing a
+
+00:42:18.427 --> 00:42:21.440
+delay of thirty minutes,
+your brain will immediately flag
+
+00:42:21.440 --> 00:42:24.495
+that minutes doesn't match
+your hours column and
+
+00:42:24.495 --> 00:42:27.360
+you will proactively
+convert it to point five
+
+00:42:27.360 --> 00:42:29.760
+hours before you ever
+touch a calculation.
+
+00:42:29.760 --> 00:42:33.280
+A clean grid is a defensive
+shield against your own panic.
+
+00:42:33.280 --> 00:42:35.692
+I also want to highlight
+the audio overview
+
+00:42:35.692 --> 00:42:38.160
+briefing script provided
+in the source text.
+
+00:42:38.160 --> 00:42:41.200
+It acts as a perfect final
+preflight checklist.
+
+00:42:41.200 --> 00:42:44.240
+It really does the English
+script distills everything down.
+
+00:42:44.240 --> 00:42:47.840
+Two rules save minutes,
+never average speeds directly.
+
+00:42:47.840 --> 00:42:50.320
+Always divide total
+distance by total time.
+
+00:42:50.320 --> 00:42:52.869
+And for two workers
+together, multiply their
+
+00:42:52.869 --> 00:42:55.360
+times and divide by the
+sum of their times.
+
+00:42:55.360 --> 00:42:57.540
+It's a flawless synthesis.
+
+00:42:57.600 --> 00:43:00.440
+And what's interesting is
+that the tie script mirrors
+
+00:43:00.440 --> 00:43:03.440
+this exact phrasing,
+emphasizing that you must never add
+
+00:43:03.440 --> 00:43:05.520
+speeds and divide by
+two straight away.
+
+00:43:05.520 --> 00:43:08.362
+It reinforces that the
+total distance over total
+
+00:43:08.362 --> 00:43:11.440
+time roll and the product
+over some shortcut are the
+
+00:43:11.440 --> 00:43:13.120
+two pillars of efficiency.
+
+00:43:13.120 --> 00:43:16.240
+So as we reflect on this
+entire overarching journey.
+
+00:43:16.240 --> 00:43:18.181
+What we've really mapped out today
+
+00:43:18.181 --> 00:43:20.180
+is a fundamental shift in identity.
+
+00:43:21.520 --> 00:43:24.560
+The shift from a six hundred
+level test taker to a
+
+00:43:24.560 --> 00:43:27.600
+seven oh five plus test
+taker isn't about learning
+
+00:43:27.600 --> 00:43:29.440
+to do the same old algebra faster.
+
+00:43:29.440 --> 00:43:31.883
+It's not about writing frantically or
+
+00:43:31.883 --> 00:43:34.260
+thinking linearly at a higher speed.
+
+00:43:34.320 --> 00:43:38.480
+No, it's about sidestepping the
+conventional algebra completely.
+
+00:43:38.480 --> 00:43:40.700
+It's about recognizing the structural
+
+00:43:40.700 --> 00:43:42.560
+repeating patterns of the test.
+
+00:43:42.560 --> 00:43:45.440
+When you see three pipes,
+you don't panic about fractions.
+
+00:43:45.440 --> 00:43:48.109
+You instantly deploy
+the LCM method and turn
+
+00:43:48.109 --> 00:43:50.900
+the problem into first
+grade integer addition.
+
+00:43:51.040 --> 00:43:52.971
+When you see two trains,
+you don't set
+
+00:43:52.971 --> 00:43:54.800
+up complex equal distance variables.
+
+00:43:54.800 --> 00:43:57.220
+You intuitively visualize the phys
+
+00:43:57.440 --> 00:43:59.440
+and calculate the closing speed.
+
+00:43:59.440 --> 00:44:02.494
+When you see two workers,
+you abandon common denominators
+
+00:44:02.494 --> 00:44:05.440
+and immediately execute the
+product over some shortcut.
+
+00:44:05.840 --> 00:44:07.280
+The total paradigm shift.
+
+00:44:07.280 --> 00:44:10.640
+You stop fighting the mathematics
+and you start orchestrating them.
+
+00:44:10.640 --> 00:44:13.200
+And this final point is
+vital to internalize.
+
+00:44:13.200 --> 00:44:14.953
+These tools we've explored don't just
+
+00:44:14.953 --> 00:44:16.800
+save you precious
+seconds on the clock.
+
+00:44:16.800 --> 00:44:19.520
+More importantly, they
+save your mental energy.
+
+00:44:19.520 --> 00:44:20.980
+Which is everything.
+
+00:44:21.040 --> 00:44:24.020
+Cognitive capacity is a
+strictly finite resource
+
+00:44:24.020 --> 00:44:25.238
+Cognitive capacity is a
+strictly finite resource
+
+00:44:25.238 --> 00:44:26.380
+on a brutal exam like
+the GMAT Focus Edition.
+
+00:44:26.800 --> 00:44:29.624
+If you burn all your cognitive
+fuel setting up messy
+
+00:44:29.624 --> 00:44:32.720
+algebraic equations on a medium
+level problem, you simply
+
+00:44:32.720 --> 00:44:35.257
+won't have the clarity required
+to parse the ultra hard
+
+00:44:35.257 --> 00:44:37.840
+logic puzzles waiting for you
+at the end of the section.
+
+00:44:37.840 --> 00:44:39.540
+Efficiency is endurance.
+
+00:44:39.540 --> 00:44:41.978
+By using the LCM method,
+you are actively
+
+00:44:41.978 --> 00:44:44.000
+conserving your cognitive battery.
+
+00:44:44.000 --> 00:44:44.223
+By using the sanity checks
+to instantly eliminate
+
+00:44:44.223 --> 00:44:44.400
+three wrong answers
+without doing math,
+
+00:44:44.400 --> 00:44:46.519
+By using the sanity
+checks to instantly
+
+00:44:46.519 --> 00:44:48.420
+eliminate three wrong answers witho
+
+00:44:48.960 --> 00:44:49.200
+.
+
+00:44:49.200 --> 00:44:52.240
+You are preserving your willpower
+for when you really need it.
+
+00:44:52.240 --> 00:44:54.990
+You are building an optimized
+test taking machine,
+
+00:44:54.990 --> 00:44:57.520
+one that operates
+relentlessly on the one law.
+
+00:44:57.520 --> 00:44:59.860
+Rate times time equals output.
+
+00:44:59.860 --> 00:45:01.800
+We have covered immense ground today.
+
+00:45:02.260 --> 00:45:04.068
+From the foundational
+visual models of
+
+00:45:04.068 --> 00:45:05.780
+collaborating and conflicting rates,
+
+00:45:06.240 --> 00:45:08.620
+slowly deriving the harmonic
+mean from first principles,
+
+00:45:09.200 --> 00:45:10.840
+walking step by step
+through the catch-up
+
+00:45:10.840 --> 00:45:12.160
+gap and the elite LCM strategies,
+
+00:45:12.160 --> 00:45:15.033
+CM strategies all the way
+to mapping the most lethal
+
+00:45:15.033 --> 00:45:17.520
+psychological traps that
+test makers can lay.
+
+00:45:17.520 --> 00:45:19.781
+You are now structurally
+armed to handle
+
+00:45:19.781 --> 00:45:21.760
+anything this module throws at you.
+
+00:45:21.760 --> 00:45:23.941
+But you know, true mastery isn't just
+
+00:45:23.941 --> 00:45:26.240
+retaining the formulas
+we've discussed.
+
+00:45:26.240 --> 00:45:28.400
+It's anticipating what comes next.
+
+00:45:28.400 --> 00:45:32.000
+It's testing the boundaries of the
+metal models you've just built.
+
+00:45:32.000 --> 00:45:34.240
+Right.
+Seeing how far they stretch.
+
+00:45:34.240 --> 00:45:35.120
+Exactly.
+
+00:45:35.120 --> 00:45:37.912
+Which brings me to a final
+provocative thought for
+
+00:45:37.912 --> 00:45:40.480
+you to mull over
+independently as we sign off.
+
+00:45:40.480 --> 00:45:43.610
+We've spent this entire time
+talking about what happens when
+
+00:45:43.610 --> 00:45:46.480
+machines work at constant speeds,
+or when trains travel
+
+00:45:46.480 --> 00:45:48.080
+at constant velocities.
+
+00:45:48.080 --> 00:45:49.916
+But I want you to think about what
+
+00:45:49.916 --> 00:45:51.860
+happens when speeds aren't constant.
+
+00:45:53.760 --> 00:45:56.474
+What if a factory worker gets
+ten percent faster every
+
+00:45:56.474 --> 00:45:59.440
+single hour they work because
+they are learning on the job?
+
+00:45:59.440 --> 00:46:02.322
+Or what if if a drain
+empties slower as the water
+
+00:46:02.322 --> 00:46:05.380
+level drops because the
+physical pressure decreases?
+
+00:46:07.040 --> 00:46:08.160
+It does.
+
+00:46:08.160 --> 00:46:11.188
+How would you adapt the
+fundamental rate times
+
+00:46:11.188 --> 00:46:14.480
+time model to handle
+acceleration or deceleration?
+
+00:46:14.480 --> 00:46:17.804
+The real world rarely operates at
+a perfectly constant velocity,
+
+00:46:17.804 --> 00:46:20.400
+and eventually, the very
+hardest problems on these
+
+00:46:20.400 --> 00:46:23.460
+exams try to mimic the
+chaos of the real world.
+
+00:46:24.080 --> 00:46:27.377
+harmonic mean might shatter,
+or how it might need to
+
+00:46:27.377 --> 00:46:30.800
+evolve when the rate itself
+becomes a moving variable.
+
+00:46:30.800 --> 00:46:32.868
+That is exactly the kind of critical
+
+00:46:32.868 --> 00:46:35.280
+extrapolation that
+pushes a score from the
+
+00:46:35.280 --> 00:46:38.260
+95th percentile into the
+absolute stratosphere.
+
+00:46:38.260 --> 00:46:39.605
+absolute stratosphere.
+So keep applying these
+
+00:46:39.605 --> 00:46:41.040
+mental models. Look at
+your commute. Look at the
+
+00:46:41.040 --> 00:46:43.162
+Look at your commute,
+look at the projects
+
+00:46:43.162 --> 00:46:44.880
+you collaborated on at the office.
+
+00:46:44.880 --> 00:46:47.627
+The world around you is
+just one massive rate, work
+
+00:46:47.627 --> 00:46:50.320
+and distanceance equation
+waiting to be optimized.
+
+00:46:50.320 --> 00:46:53.357
+And as you head into your
+exam or your next high stakes
+
+00:46:53.357 --> 00:46:56.560
+challenge, remember, you don't
+need to rely on that rusty,
+
+00:46:56.560 --> 00:46:58.960
+slow algebraic crank anymore.
+
+00:46:58.960 --> 00:47:01.272
+You have the
+architectural blueprints,
+
+00:47:01.272 --> 00:47:03.280
+you have the intuitive shortcuts.
+
+00:47:03.280 --> 00:47:06.061
+Trust the model,
+aggressively check your units,
+
+00:47:06.061 --> 00:47:09.374
+and don't ever let a ticking
+clock dictate your clarity.
+

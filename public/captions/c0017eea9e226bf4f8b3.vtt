@@ -1,0 +1,4136 @@
+WEBVTT
+
+00:00:00.160 --> 00:00:02.690
+You know, usually when we talk about
+
+00:00:02.690 --> 00:00:05.220
+a medical diagnosis, there's this uh
+
+00:00:05.440 --> 00:00:07.920
+this underlying
+expectation of precision.
+
+00:00:07.920 --> 00:00:09.760
+Right, like it feels
+like engineering.
+
+00:00:09.760 --> 00:00:10.640
+Yeah, exactly.
+
+00:00:10.640 --> 00:00:13.535
+You break your arm, the X ray
+shows that jagged white line
+
+00:00:13.535 --> 00:00:16.480
+against the black background,
+and the doctor just points at
+
+00:00:16.480 --> 00:00:18.640
+it.
+Right.
+They just say, There it is.
+
+00:00:18.640 --> 00:00:20.080
+Broken or not broken.
+Right.
+
+00:00:20.080 --> 00:00:21.680
+It's clean, it's visible.
+
+00:00:21.680 --> 00:00:23.600
+And honestly, it's
+kind of comforting.
+
+00:00:23.600 --> 00:00:26.240
+I mean we like our problems
+to be categorized neatly.
+
+00:00:26.240 --> 00:00:27.380
+We really do.
+
+00:00:27.520 --> 00:00:30.400
+But then you step into the
+world of advanced logic.
+
+00:00:30.400 --> 00:00:31.120
+Oh boy.
+
+00:00:31.120 --> 00:00:34.000
+Specifically the kind of
+logic tested at the absolute
+
+00:00:34.000 --> 00:00:36.500
+highest percentiles of
+the GMAT focus edition.
+
+00:00:36.720 --> 00:00:39.840
+And that X-ray machine
+essentially just shatters.
+
+00:00:39.840 --> 00:00:41.280
+It completely breaks down.
+
+00:00:41.280 --> 00:00:44.387
+You're presented with a
+dense paragraph, a complex
+
+00:00:44.387 --> 00:00:47.680
+business argument, and you
+have to find the fracture.
+
+00:00:47.680 --> 00:00:51.120
+But the fracture is completely
+invisible to the naked eye.
+
+00:00:51.120 --> 00:00:53.440
+So welcome to the deep dive.
+
+00:00:53.440 --> 00:00:54.320
+Glad to be here.
+
+00:00:54.320 --> 00:00:58.480
+Today we are cracking the
+architecture of elite
+critical reasoning.
+
+00:00:58.480 --> 00:01:01.740
+We are targeting you,
+the listener, right in that
+
+00:01:01.740 --> 00:01:05.200
+six seventy five to seven
+oh five plus stratosphere.
+
+00:01:05.200 --> 00:01:09.360
+And I mean at that level, the margin
+for error essentially vanishes.
+
+00:01:09.360 --> 00:01:12.029
+It really does, because
+you're no longer just trying
+
+00:01:12.029 --> 00:01:14.800
+to get a passing grade or,
+you know, beat the average.
+
+00:01:14.800 --> 00:01:17.456
+Right.
+You are competing against the most
+
+00:01:17.456 --> 00:01:19.760
+rigorous analytical minds out there.
+
+00:01:19.760 --> 00:01:22.635
+And the tools that get you
+to an average score will
+
+00:01:22.635 --> 00:01:25.680
+actually actively sabotage
+you when you push for those
+
+00:01:25.680 --> 00:01:27.280
+elite percentiles.
+Yeah.
+
+00:01:27.280 --> 00:01:29.769
+Because we are looking
+at the four most
+
+00:01:29.769 --> 00:01:32.640
+notoriously unforgiving
+question types today.
+
+00:01:32.640 --> 00:01:36.400
+Weaken, strengthen,
+evaluate, and bold face.
+
+00:01:36.400 --> 00:01:38.080
+The big four.
+The big four.
+
+00:01:38.080 --> 00:01:41.232
+And our sources today are
+these highly specialized
+
+00:01:41.232 --> 00:01:44.320
+GMAP prep materials detailing
+advanced strategies
+
+00:01:44.320 --> 00:01:46.160
+for these exact types.
+
+00:01:46.160 --> 00:01:49.141
+But if you read standard
+prep material for these,
+
+00:01:49.141 --> 00:01:52.000
+it's just a nightmare of
+formal logic trees and
+
+00:01:52.000 --> 00:01:53.120
+academic jargon.
+
+00:01:53.120 --> 00:01:54.720
+It's exhausting just to look at.
+
+00:01:54.720 --> 00:01:55.600
+It is.
+
+00:01:55.600 --> 00:01:58.540
+So our mission for you,
+listening right now,
+
+00:01:58.540 --> 00:02:01.680
+is to take these dense
+strategies and dismantle
+
+00:02:01.680 --> 00:02:02.160
+them.
+
+00:02:02.160 --> 00:02:05.394
+We need to build intuitive
+lightning fast mental
+
+00:02:05.394 --> 00:02:08.560
+models that you can apply
+directly on exam day.
+
+00:02:08.560 --> 00:02:11.040
+Because let's be real,
+analyzing a logic puzzle is
+
+00:02:11.040 --> 00:02:13.520
+one thing when you're on
+your couch with a coffee.
+
+00:02:13.520 --> 00:02:15.040
+Oh, totally different beast.
+
+00:02:15.040 --> 00:02:18.290
+It is an entirely different beast
+when you have like a hundred
+
+00:02:18.290 --> 00:02:21.120
+and ten seconds on the clock
+and your brain is already
+
+00:02:21.120 --> 00:02:24.580
+completely fried from an
+hour of high sticks testing.
+
+00:02:24.640 --> 00:02:26.160
+Okay, let's unpack this.
+
+00:02:26.160 --> 00:02:28.507
+We're going step by step, unhurried,
+
+00:02:28.507 --> 00:02:31.440
+really getting into the
+why behind the rules.
+
+00:02:31.440 --> 00:02:33.600
+So where do we even begin?
+
+00:02:33.600 --> 00:02:35.949
+Well, that time pressure
+we just mentioned,
+
+00:02:35.949 --> 00:02:38.080
+it changes the biology
+of how you read.
+
+00:02:38.080 --> 00:02:40.640
+And that brings us to
+the first major hurdle.
+
+00:02:40.640 --> 00:02:41.200
+Okay.
+
+00:02:41.200 --> 00:02:43.886
+Before we even touch a
+specific question type,
+
+00:02:43.886 --> 00:02:47.040
+we have to talk about the
+fundamental shift in how you
+
+00:02:47.040 --> 00:02:48.160
+process text.
+
+00:02:48.160 --> 00:02:51.760
+We call it moving from passive
+reading to precision thinking.
+
+00:02:51.760 --> 00:02:54.800
+I mean I know exactly what
+you mean by passive reading.
+
+00:02:54.800 --> 00:02:57.200
+If I'm reading a
+business memo at work or
+
+00:02:57.200 --> 00:02:59.600
+a news article,
+I'm reading for the gist.
+
+00:02:59.600 --> 00:03:01.040
+Right.
+You want the narrative.
+Yeah.
+
+00:03:01.040 --> 00:03:04.077
+I'm nodding along, I'm absorbing
+the information, and I'm
+
+00:03:04.077 --> 00:03:06.900
+generally giving the author
+the benefit of the doubt.
+
+00:03:07.040 --> 00:03:10.480
+Which is exactly how we are all
+taught to read from childhood.
+
+00:03:10.480 --> 00:03:13.448
+But at the seven oh five
+plus level, if you are
+
+00:03:13.448 --> 00:03:16.480
+reading an argument just
+to understand the story
+
+00:03:16.480 --> 00:03:19.040
+the author is telling,
+you have already lost.
+
+00:03:19.040 --> 00:03:19.540
+Well.
+
+00:03:19.540 --> 00:03:20.992
+the author is telling,
+you have already lost.
+
+00:03:20.992 --> 00:03:22.540
+Wow. Already lost.
+Completely. The author is not
+
+00:03:22.540 --> 00:03:25.240
+your friend sharing a
+story. The author is an
+
+00:03:25.240 --> 00:03:27.880
+adversary trying to slip
+a faulty assumption
+
+00:03:29.400 --> 00:03:33.360
+So precision thinking means you
+actively, almost aggressively,
+
+00:03:33.720 --> 00:03:36.080
+anticipate the structural flaws
+as the words hit your eyes.
+
+00:03:36.080 --> 00:03:36.640
+hit your eyes.
+
+00:03:36.640 --> 00:03:38.908
+So it's like you're
+reading with a scalpel
+
+00:03:38.908 --> 00:03:40.960
+in your hand instead
+of a highlighter.
+
+00:03:40.960 --> 00:03:42.080
+I love that.
+
+00:03:42.080 --> 00:03:44.160
+But I'd actually take
+it a step further.
+
+00:03:44.160 --> 00:03:47.273
+You aren't just looking for where
+to cut, you are visualizing
+
+00:03:47.273 --> 00:03:50.080
+the invisible scaffolding
+holding the argument together
+
+00:03:50.080 --> 00:03:52.560
+and instantly scanning
+for the missing bolts.
+
+00:03:52.560 --> 00:03:54.000
+Okay, let's make this concrete.
+
+00:03:54.000 --> 00:03:57.300
+Yeah Think about how you
+process a causal argument.
+
+00:03:57.360 --> 00:04:01.360
+Okay, so an author claims that
+event A causedused event B.
+
+00:04:01.360 --> 00:04:04.560
+The passive reader just says,
+All right, A caused B.
+
+00:04:04.560 --> 00:04:06.160
+Makes sense.
+Moving on.
+Right.
+
+00:04:06.160 --> 00:04:08.320
+The author makes a massive
+leap of faith there.
+
+00:04:08.320 --> 00:04:10.827
+They assume that just
+because two things happen
+
+00:04:10.827 --> 00:04:13.600
+concurrently or sequentially,
+one birthed the other.
+
+00:04:13.600 --> 00:04:14.000
+Uh-huh.
+
+00:04:14.000 --> 00:04:16.906
+To hit that elite score,
+you have to instantly project
+
+00:04:16.906 --> 00:04:19.920
+two specific structural attacks
+over the text before you
+
+00:04:19.920 --> 00:04:22.400
+even look at the question.
+Okay.
+What are they?
+
+00:04:22.400 --> 00:04:24.800
+The first one is reverse causation.
+
+00:04:24.800 --> 00:04:27.717
+So if the author says
+A cause B, I stop
+
+00:04:27.717 --> 00:04:30.560
+and ask, Wait,
+did B actually cause A?
+
+00:04:30.560 --> 00:04:31.280
+Exactly.
+
+00:04:31.280 --> 00:04:33.760
+I think that's like
+investigating a crime scene.
+
+00:04:33.760 --> 00:04:36.299
+So you walk into a room,
+you see a broken window,
+
+00:04:36.299 --> 00:04:39.200
+and you see a guy standing
+there holding a baseball bat.
+
+00:04:39.200 --> 00:04:42.200
+The rookie detective, you know,
+our passive reader says,
+
+00:04:42.200 --> 00:04:45.200
+Well, clear swinging the bat
+caused the window to break.
+
+00:04:45.200 --> 00:04:47.280
+Right.
+It's chronological bias.
+
+00:04:47.280 --> 00:04:50.080
+Our brains just really
+like linear timelines.
+
+00:04:50.080 --> 00:04:53.077
+But the elite detective has
+to ask, what if the window
+
+00:04:53.077 --> 00:04:56.240
+breaking startled the guy,
+causing him to pick up the bat
+
+00:04:56.240 --> 00:05:00.160
+for defense?
+So event B actually caused event A.
+
+00:05:00.160 --> 00:05:01.965
+It's a solid analogy, and it reveals
+
+00:05:01.965 --> 00:05:03.920
+how hard our brains
+fight against this.
+
+00:05:03.920 --> 00:05:05.600
+We want the narrative to be simple.
+
+00:05:05.600 --> 00:05:08.250
+The author feeds us A,
+then feeds us B,
+
+00:05:08.250 --> 00:05:11.040
+so we assume A is the parent of B.
+Right.
+
+00:05:11.040 --> 00:05:13.698
+Visualizing reverse causation
+forces you to flip the
+
+00:05:13.698 --> 00:05:16.560
+timeline, which breaks the
+author's hypnotic suggestion.
+
+00:05:16.560 --> 00:05:19.534
+But your crime scene scenario
+perfectly sets up the
+
+00:05:19.534 --> 00:05:22.800
+second and frankly more common
+weapon, the third factor.
+
+00:05:22.800 --> 00:05:24.900
+Ah, the hidden puppet master.
+
+00:05:24.960 --> 00:05:25.920
+Exactly.
+
+00:05:25.920 --> 00:05:29.156
+The third factor asks,
+did some completely
+
+00:05:29.156 --> 00:05:32.160
+unmentioned event C
+cause both A and B?
+
+00:05:32.160 --> 00:05:34.160
+Okay, let's test this
+on my crime scene.
+
+00:05:34.160 --> 00:05:35.520
+The bad is A.
+
+00:05:35.520 --> 00:05:37.760
+The broken window is B.
+
+00:05:37.760 --> 00:05:38.880
+What's C
+
+00:05:39.920 --> 00:05:42.420
+Uh an earthquake.
+Sure.
+
+00:05:44.600 --> 00:05:46.084
+simultaneously knocks
+the bat off a shelf into
+
+00:05:46.084 --> 00:05:47.600
+the guy's hands i mean
+it's a bit cinematic but
+
+00:05:47.600 --> 00:05:50.320
+I mean it's a bit cinematic,
+but mechanically, yes.
+
+00:05:50.320 --> 00:05:53.120
+Neither A caused V nor B caused A.
+
+00:05:53.120 --> 00:05:55.680
+They are both symptoms of C.
+Right.
+
+00:05:55.680 --> 00:05:59.360
+Let's use a more classic
+G Mat style premise.
+
+00:05:59.360 --> 00:06:02.000
+People who eat kale
+frequently live longer.
+
+00:06:02.000 --> 00:06:04.880
+Okay, so the passive reader
+accepts the causal link.
+
+00:06:04.880 --> 00:06:07.380
+Kale causes longevity.
+Yes.
+
+00:06:07.440 --> 00:06:09.700
+But if I apply reverse causation.
+
+00:06:09.700 --> 00:06:10.964
+But if I apply reverse
+causation, I guess that
+
+00:06:10.964 --> 00:06:12.283
+would mean living longer
+causes you to eat kale,
+
+00:06:12.283 --> 00:06:13.520
+which doesn't really
+make sense biologically.
+
+00:06:13.520 --> 00:06:16.420
+Wh doesn't really make
+sense biologically.
+
+00:06:16.480 --> 00:06:17.440
+It doesn't.
+
+00:06:17.440 --> 00:06:19.440
+And that's a great
+realization to have.
+
+00:06:19.440 --> 00:06:22.560
+Reverse causation isn't
+always logically possible.
+
+00:06:22.560 --> 00:06:25.360
+So you immediately pivot
+to the third factor.
+
+00:06:25.360 --> 00:06:28.364
+What is event C that
+causes someone to eat a
+
+00:06:28.364 --> 00:06:31.300
+lot of kale and causes
+them to live longer?
+
+00:06:31.360 --> 00:06:32.880
+Oh wealth.
+
+00:06:32.880 --> 00:06:35.040
+High socioeconomic status.
+
+00:06:35.040 --> 00:06:37.704
+Bingo.
+If you have disposable income,
+
+00:06:37.704 --> 00:06:39.760
+you can afford
+expensive organic kale.
+
+00:06:39.760 --> 00:06:42.640
+And you also have access
+to top tier healthcare.
+
+00:06:42.640 --> 00:06:46.240
+Less daily financial stress,
+safer neighborhoods.
+
+00:06:46.240 --> 00:06:49.920
+So wealth causes the kale
+consumption and the longevity.
+
+00:06:49.920 --> 00:06:51.680
+Notice what just
+happened right there.
+
+00:06:51.680 --> 00:06:54.318
+You haven't even looked at a set
+of answer choices yet, but you
+
+00:06:54.318 --> 00:06:57.040
+already know exactly what the right
+answer is going to look like.
+
+00:06:57.040 --> 00:06:58.080
+Oh wow, yeah.
+
+00:06:58.080 --> 00:07:01.216
+When you hit a causal argument,
+you don't read and ponder,
+
+00:07:01.216 --> 00:07:03.920
+you project these holograms,
+reverse causation and
+
+00:07:03.920 --> 00:07:04.880
+third factor.
+
+00:07:04.880 --> 00:07:07.920
+And you go into the answer choices
+actively hunting for them.
+
+00:07:07.920 --> 00:07:10.760
+That saves a massive
+amount of cognitive load.
+
+00:07:11.360 --> 00:07:14.100
+But let's look at another structure
+that shows up constantly,
+
+00:07:14.100 --> 00:07:16.480
+especially since this is an
+exam for business school.
+
+00:07:16.480 --> 00:07:18.880
+Plan goal arguments.
+Oh yes.
+
+00:07:18.880 --> 00:07:21.740
+A company has a current problem,
+they propose a shiny new
+
+00:07:21.740 --> 00:07:24.400
+plan, and they state the
+goal they expect to achieve.
+
+00:07:24.400 --> 00:07:26.580
+It's the quintessential
+boardroom pitch.
+
+00:07:27.240 --> 00:07:29.880
+The passive reader evaluates
+the plan on its face value.
+
+00:07:30.320 --> 00:07:32.800
+Like does the plan
+sound like a good idea?
+
+00:07:32.800 --> 00:07:33.360
+Right.
+
+00:07:33.360 --> 00:07:36.310
+But the elite middle model
+dictates that when you
+
+00:07:36.310 --> 00:07:39.200
+see a plan to achieve a
+goal, you instantly scan
+
+00:07:39.200 --> 00:07:41.440
+the horizon for two specific threats.
+
+00:07:41.440 --> 00:07:45.360
+Unintended side effects
+or missing prerequisites.
+
+00:07:45.360 --> 00:07:48.880
+So you essentially have to play the
+role of the ultimate pessimist.
+
+00:07:48.880 --> 00:07:51.520
+Yes.
+Let's say I pitch a plan.
+
+00:07:51.520 --> 00:07:54.250
+We are going to automate
+our factory assembly
+
+00:07:54.250 --> 00:07:57.040
+line with robots to save
+money on labor costs.
+
+00:07:57.040 --> 00:07:58.960
+The goal is saving money.
+
+00:07:58.960 --> 00:08:02.240
+A passive reader sees that and
+thinks robots don't take salaries.
+
+00:08:02.240 --> 00:08:04.480
+Labor costs go down, goal achieved.
+
+00:08:04.480 --> 00:08:06.310
+But as the precision thinker,
+
+00:08:06.310 --> 00:08:08.960
+you search for the
+unintended side effect.
+
+00:08:08.960 --> 00:08:10.400
+What blows this plan up?
+
+00:08:10.400 --> 00:08:13.371
+Well the robots might not
+take salaries, but what if
+
+00:08:13.371 --> 00:08:16.400
+they require highly specialized,
+incredibly expensive
+
+00:08:16.400 --> 00:08:18.080
+technicians to maintain them?
+
+00:08:18.080 --> 00:08:19.917
+What if the maintenance contracts
+
+00:08:19.917 --> 00:08:22.560
+wipe out the labor savings entirely?
+Exactly.
+
+00:08:22.560 --> 00:08:25.320
+The plan works mechanically
+on the assembly line, but it
+
+00:08:25.320 --> 00:08:28.080
+fails holistically because of
+the financial side effect.
+
+00:08:28.080 --> 00:08:30.580
+Now what about a
+missing prerequisite?
+
+00:08:30.640 --> 00:08:30.960
+Okay.
+
+00:08:30.960 --> 00:08:34.146
+Let's say my plan is to open
+a food truck on the beach to
+
+00:08:34.146 --> 00:08:37.220
+capture the summer tourist
+market and increase revenue.
+
+00:08:37.280 --> 00:08:39.060
+Structurally sound idea.
+
+00:08:39.360 --> 00:08:42.138
+People on beaches buy
+food, but what is the
+
+00:08:42.138 --> 00:08:44.980
+foundational condition
+that hasn't been met?
+
+00:08:45.040 --> 00:08:48.340
+Uh I need a city permit to
+park a commercial vehicle on
+
+00:08:49.040 --> 00:08:51.120
+And the city stopped
+those five years ago.
+
+00:08:51.440 --> 00:08:53.120
+The plan cannot even launch.
+
+00:08:53.120 --> 00:08:56.095
+This mindset shift
+from absorbing text to
+
+00:08:56.095 --> 00:08:59.360
+interrogating it is what
+sets the foundation.
+
+00:08:59.360 --> 00:09:01.330
+You are demanding that the text prove
+
+00:09:01.330 --> 00:09:03.140
+it doesn't have these fatal flaws.
+
+00:09:03.140 --> 00:09:04.862
+these fatal flaws. Right.
+But visualizing the flaw
+
+00:09:04.862 --> 00:09:06.480
+is only step one. How do
+we actually prove that
+
+00:09:06.480 --> 00:09:09.760
+How do we actually prove that
+flaw exists mathematically?
+
+00:09:09.760 --> 00:09:12.640
+Because intuition won't
+hold up when you're staring
+
+00:09:12.640 --> 00:09:15.520
+at five incredibly wordy,
+confusing answer choices.
+
+00:09:15.520 --> 00:09:17.600
+We need a formula.
+We do.
+
+00:09:17.600 --> 00:09:21.160
+And that brings us to what
+I consider the absolute
+
+00:09:21.160 --> 00:09:24.080
+crown jewel of advanced
+logic strategies,
+
+00:09:24.080 --> 00:09:26.340
+the evaluate golden rule.
+
+00:09:26.400 --> 00:09:28.400
+Also known as the variance test.
+
+00:09:28.400 --> 00:09:30.521
+Let's spend some real time here
+
+00:09:30.521 --> 00:09:33.120
+because evaluate
+questions are brutal.
+
+00:09:33.120 --> 00:09:35.716
+They don't just give you
+a fact, they give you a
+
+00:09:35.716 --> 00:09:38.960
+hypothetical question, and you
+have to decide if asking that
+
+00:09:38.960 --> 00:09:41.060
+question is the best way
+to test the argument.
+
+00:09:41.120 --> 00:09:43.080
+They are notoriously
+tricky because you
+
+00:09:43.080 --> 00:09:45.040
+aren't looking for a
+piece of evidence.
+
+00:09:45.040 --> 00:09:47.920
+You are trying to find the
+ultimate diagnostic tool.
+
+00:09:47.920 --> 00:09:50.511
+And the variance test
+is the mathematical
+
+00:09:50.511 --> 00:09:52.660
+formula for identifying that tool.
+
+00:09:52.800 --> 00:09:55.360
+So let's derive this
+from first principles.
+
+00:09:55.360 --> 00:09:58.480
+Why does the variance
+test work mechanically?
+
+00:09:58.480 --> 00:10:01.920
+Think about evaluating a load
+bearing pillar in a building.
+
+00:10:01.920 --> 00:10:04.240
+You don't just stare at
+it to see if it's strong.
+
+00:10:04.240 --> 00:10:07.840
+You apply pressure to it from
+opposite angles to see if it holds.
+
+00:10:07.840 --> 00:10:08.320
+Okay.
+
+00:10:08.320 --> 00:10:11.120
+An argument has a load
+bearing assumption.
+
+00:10:11.120 --> 00:10:13.419
+A correct answer
+choice in an evaluate
+
+00:10:13.419 --> 00:10:16.080
+question points directly
+at that assumption.
+
+00:10:16.080 --> 00:10:19.040
+The variance test is how
+you apply the pressure.
+
+00:10:19.040 --> 00:10:20.400
+Here's the mechanism.
+
+00:10:20.400 --> 00:10:23.200
+You take the question
+posed in the answer choice
+
+00:10:23.200 --> 00:10:26.000
+and you answer it with a
+definitive extreme yes.
+
+00:10:26.000 --> 00:10:26.400
+Right.
+
+00:10:26.400 --> 00:10:29.344
+If that yes radically
+strengthens the author's
+
+00:10:29.344 --> 00:10:32.160
+conclusion, you might
+have the right answer.
+
+00:10:32.160 --> 00:10:33.360
+But I'm not done there, right?
+
+00:10:33.360 --> 00:10:34.720
+No, absolutely not.
+
+00:10:34.720 --> 00:10:37.360
+You must then take that
+exact same question
+
+00:10:37.360 --> 00:10:40.000
+and answer it with a
+definitive extreme no.
+
+00:10:40.000 --> 00:10:43.278
+If that no radically weakens
+the author's conclusion,
+
+00:10:43.278 --> 00:10:46.000
+then you have definitively
+found the winner.
+
+00:10:46.000 --> 00:10:48.000
+I love thinking about
+this like a light switch.
+
+00:10:48.000 --> 00:10:51.200
+The answer choice has to act like
+a master switch for the argument.
+
+00:10:51.200 --> 00:10:53.000
+If I flip the switch all the way up,
+
+00:10:53.000 --> 00:10:55.600
+the argument gets blindingly bright.
+It's proven.
+
+00:10:55.600 --> 00:10:56.160
+Yes.
+
+00:10:56.160 --> 00:10:57.948
+If I flip the switch
+all the way down,
+
+00:10:57.948 --> 00:10:59.360
+the argument goes pitch black.
+
+00:10:59.360 --> 00:11:00.640
+It's destroyed.
+
+00:11:00.640 --> 00:11:02.640
+The polarity is what makes it work.
+
+00:11:02.640 --> 00:11:05.562
+A valid evaluation metric
+must have the capacity
+
+00:11:05.562 --> 00:11:08.240
+to swing the outcome in
+opposite directions.
+
+00:11:08.240 --> 00:11:09.680
+Let's use an everyday example.
+
+00:11:09.680 --> 00:11:11.848
+Okay I want to evaluate whether it is
+
+00:11:11.848 --> 00:11:13.840
+safe to walk across a frozen lake.
+
+00:11:13.840 --> 00:11:18.000
+Is the question how thick is the
+ice a good evaluation metric?
+
+00:11:18.000 --> 00:11:19.920
+Let's run the variance test.
+
+00:11:19.920 --> 00:11:21.600
+Answer it with one extreme.
+
+00:11:21.600 --> 00:11:24.480
+The ice is incredibly thick,
+like ten feet deep.
+
+00:11:24.480 --> 00:11:26.640
+Does that strengthen the
+conclusion that it's safe?
+
+00:11:26.640 --> 00:11:28.000
+Yes, absolutely.
+
+00:11:28.000 --> 00:11:30.400
+Now answer it with
+the opposite extreme.
+
+00:11:30.400 --> 00:11:31.920
+The ice is paper thin.
+
+00:11:31.920 --> 00:11:34.080
+Does that weaken the
+conclusion that it's safe?
+
+00:11:34.080 --> 00:11:36.080
+Yes, it completely destroys it.
+
+00:11:36.080 --> 00:11:39.110
+Because the extreme answers
+swing the safety conclusion
+
+00:11:39.110 --> 00:11:41.920
+in opposite directions,
+how thick is the ice is the
+
+00:11:41.920 --> 00:11:44.240
+objectively correct evaluate answer.
+
+00:11:44.240 --> 00:11:47.360
+Okay, but what happens when I
+apply this test to a trap answer?
+
+00:11:47.360 --> 00:11:50.720
+Well let's say one of the options
+is what color is the ice?
+
+00:11:50.720 --> 00:11:51.920
+Run the test.
+
+00:11:51.920 --> 00:11:53.280
+Flip the switch up.
+
+00:11:53.280 --> 00:11:54.880
+The ice is bright blue.
+
+00:11:54.880 --> 00:11:56.720
+Does that mean it's safe?
+
+00:11:56.720 --> 00:11:58.320
+I mean I have no idea.
+
+00:11:58.320 --> 00:12:00.480
+Maybe.
+Flip the swit down.
+
+00:12:00.480 --> 00:12:01.840
+The ice is not blue at all.
+
+00:12:01.840 --> 00:12:03.200
+Does that mean it's dangerous?
+
+00:12:03.200 --> 00:12:04.400
+Still no idea.
+
+00:12:04.400 --> 00:12:06.286
+This is the elimination corollary,
+
+00:12:06.286 --> 00:12:08.560
+and it saves you massive
+amounts of time.
+
+00:12:08.560 --> 00:12:11.585
+If answering the question
+with opposite extremes leaves
+
+00:12:11.585 --> 00:12:14.720
+the core conclusion entirely
+unchanged, if the light bulb
+
+00:12:14.720 --> 00:12:18.500
+doesn't turn on or off, that answer
+choice is logically useless.
+
+00:12:18.720 --> 00:12:20.160
+You eliminate it instantly.
+
+00:12:20.160 --> 00:12:23.051
+You do not sit there and
+ponder if maybe somehow
+
+00:12:23.051 --> 00:12:25.520
+blue ice is colder and
+therefore thicker.
+
+00:12:25.520 --> 00:12:28.640
+If it doesn't dramatically
+swing the pendulum, it is out.
+
+00:12:28.640 --> 00:12:30.560
+That completely
+removes the guesswork.
+
+00:12:30.560 --> 00:12:33.040
+You're just running a
+binary code on the options.
+
+00:12:33.040 --> 00:12:33.760
+Exactly.
+
+00:12:33.760 --> 00:12:36.249
+Let's pivot to the next
+major hurdle, which I
+
+00:12:36.249 --> 00:12:38.960
+think causes the most
+visceral panic on the exam.
+
+00:12:38.960 --> 00:12:40.320
+Boldface questions.
+
+00:12:40.320 --> 00:12:42.160
+Uh the dreaded bold face.
+
+00:12:42.160 --> 00:12:43.840
+You get a massive block of text.
+
+00:12:43.840 --> 00:12:46.160
+Usually some dense economic theory
+
+00:12:46.160 --> 00:12:48.480
+or a convoluted scientific debate.
+
+00:12:48.480 --> 00:12:51.840
+And two random sentences are in bold.
+
+00:12:51.840 --> 00:12:54.880
+The question asks what
+role these sentences play.
+
+00:12:54.880 --> 00:12:57.680
+And the answer choices
+are pure alphabet soup.
+
+00:12:57.680 --> 00:12:59.474
+The first is an
+intermediate conclusion
+
+00:12:59.474 --> 00:13:01.360
+that serves to qualify
+a counter premise.
+
+00:13:01.360 --> 00:13:03.040
+I mean why does this break people?
+
+00:13:03.040 --> 00:13:05.444
+It breaks people because
+they try to process
+
+00:13:05.444 --> 00:13:07.520
+too much abstract
+data simultaneously.
+
+00:13:07.520 --> 00:13:10.240
+The human working memory has
+a very strict RAM limit.
+
+00:13:10.240 --> 00:13:12.197
+We can only hold a
+few discrete pieces
+
+00:13:12.197 --> 00:13:14.000
+of complex information at one time.
+
+00:13:14.000 --> 00:13:17.120
+When test takers read that dense
+bold face paragraph, their
+
+00:13:17.120 --> 00:13:20.240
+RAM is near capacity just trying
+to understand the baseline
+
+00:13:20.240 --> 00:13:22.824
+argument.
+Right.
+And then I immediately look down at
+
+00:13:22.824 --> 00:13:24.480
+choice A to see if it makes sense.
+
+00:13:24.480 --> 00:13:26.320
+And that is the fatal error.
+
+00:13:26.320 --> 00:13:29.105
+If you dive into choice A
+while still trying to hold the
+
+00:13:29.105 --> 00:13:31.940
+paragraph in your head, your
+brain has to hold the abstra
+
+00:13:32.160 --> 00:13:33.680
+ct of the answer choice.
+
+00:13:33.680 --> 00:13:36.736
+Translate words like intermediate
+conclusion into plain
+
+00:13:36.736 --> 00:13:39.680
+English and simultaneously
+cross-reference it against
+
+00:13:39.680 --> 00:13:41.120
+the memory of the paragraph.
+
+00:13:41.120 --> 00:13:43.840
+It's just too much.
+It is a biological bottleneck.
+
+00:13:43.840 --> 00:13:45.600
+You experience cognitive overload.
+
+00:13:45.600 --> 00:13:48.468
+Panic sets in, you reread
+the paragraph three times,
+
+00:13:48.468 --> 00:13:51.280
+and you burn three minutes
+only to end up guessing.
+
+00:13:51.280 --> 00:13:52.400
+So what is the framework?
+
+00:13:52.400 --> 00:13:53.840
+How do I bypass that bottleneck?
+
+00:13:53.840 --> 00:13:56.080
+Trevor Burrus, you you have to
+institute absolute discipline.
+
+00:13:56.080 --> 00:13:56.560
+Okay.
+
+00:13:56.560 --> 00:13:58.720
+You must refuse to look
+at the answer choices
+
+00:13:58.720 --> 00:14:01.120
+until you have done your
+own independent analysis.
+
+00:14:01.120 --> 00:14:04.160
+We use a framework called the
+five roll tagging system.
+
+00:14:04.160 --> 00:14:04.640
+Okay.
+
+00:14:04.640 --> 00:14:07.100
+Before your eyes even
+glance at option A,
+
+00:14:07.100 --> 00:14:08.720
+you act as your own editor.
+
+00:14:08.720 --> 00:14:12.800
+You mentally slap a specific sticky
+note onto every bolded sentence.
+
+00:14:12.800 --> 00:14:15.460
+Okay, let's define the five
+sticky notes I'm allowed to use.
+
+00:14:15.520 --> 00:14:17.600
+The first is fact or evidence.
+
+00:14:17.600 --> 00:14:21.079
+This is raw data, indisputable
+in the context of the prompt,
+
+00:14:21.079 --> 00:14:23.920
+like sales increased by
+ten percent last quarter.
+
+00:14:23.920 --> 00:14:25.760
+Got it.
+The second is background.
+
+00:14:25.760 --> 00:14:29.200
+This is context setting,
+usually historical and undisputed.
+
+00:14:29.200 --> 00:14:31.600
+The company was founded in
+1990.
+Okay.
+
+00:14:31.600 --> 00:14:33.440
+The third is counterclaim.
+
+00:14:33.440 --> 00:14:36.040
+This is an argument or
+position that actively goes
+
+00:14:36.040 --> 00:14:38.640
+against what the author
+ultimately wants to prove.
+
+00:14:38.640 --> 00:14:40.640
+Critics argue this
+new policy will fail.
+
+00:14:40.640 --> 00:14:41.040
+Right.
+
+00:14:41.040 --> 00:14:42.960
+The fourth is
+intermediate conclusion.
+
+00:14:42.960 --> 00:14:45.920
+This is a deduction made along the
+way to support the final point.
+
+00:14:45.920 --> 00:14:47.120
+It's a stepping stone.
+
+00:14:47.120 --> 00:14:49.600
+Therefore the current
+marketing strategy is flawed.
+
+00:14:49.600 --> 00:14:52.080
+Uh-huh.
+And the fifth is the main conclusion.
+
+00:14:52.080 --> 00:14:54.167
+This is the author's
+ultimate destination,
+
+00:14:54.167 --> 00:14:56.800
+the primary point they are
+trying to convince you of.
+
+00:14:56.800 --> 00:15:00.400
+Thus, we must adopt the new
+digital strategy immediately.
+
+00:15:00.400 --> 00:15:02.240
+Okay.
+Let's say I read a paragraph.
+
+00:15:02.240 --> 00:15:05.440
+The author is arguing we need to
+switch to a four-day work week.
+
+00:15:05.440 --> 00:15:08.541
+One of the bolded sentences
+says, Opponents claim a
+
+00:15:08.541 --> 00:15:11.520
+four-day week will decrease
+overall productivity.
+
+00:15:11.520 --> 00:15:15.200
+I slap the counterclaim
+sticky note on that sentence.
+
+00:15:15.200 --> 00:15:17.200
+Am I ready for the
+answer choices now?
+
+00:15:17.200 --> 00:15:18.880
+Not only half the battle.
+
+00:15:18.880 --> 00:15:21.760
+And this is where the elite
+scores separate themselves.
+
+00:15:21.760 --> 00:15:23.902
+Once you know what the
+bolded sentence is,
+
+00:15:23.902 --> 00:15:26.400
+you must determine how the
+author feels about it.
+
+00:15:26.400 --> 00:15:29.200
+This is the author alignment step.
+Right.
+
+00:15:29.200 --> 00:15:31.263
+Does the author agree
+with this bolded
+
+00:15:31.263 --> 00:15:33.380
+statement, or do they
+disagree with it?
+
+00:15:33.440 --> 00:15:35.840
+Well if the author wants
+the four-day work week, and
+
+00:15:35.840 --> 00:15:37.677
+If the author wants the
+four-day work week and the
+
+00:15:37.677 --> 00:15:39.513
+bolded sentence is an
+opponent saying it will ruin
+
+00:15:39.513 --> 00:15:41.460
+productivity, the author
+obviously disagrees with it.
+
+00:15:41.680 --> 00:15:42.320
+Precisely.
+
+00:15:42.320 --> 00:15:45.280
+So your mental tag isn't
+just counterclaim.
+
+00:15:45.280 --> 00:15:46.880
+It is a two part tag.
+
+00:15:46.880 --> 00:15:49.700
+Counterclaim, author disagrees.
+
+00:15:49.760 --> 00:15:52.151
+You build this hyper
+specific profile of the bold
+
+00:15:52.151 --> 00:15:54.640
+sentences in your mind
+before you read the choices.
+
+00:15:54.640 --> 00:15:56.617
+You are externalizing the analysis,
+
+00:15:56.617 --> 00:15:58.820
+offloading it from
+your working memory.
+
+00:16:00.160 --> 00:16:01.861
+When you finally look
+down at the choices,
+
+00:16:01.861 --> 00:16:03.360
+you aren't trying to comprehend them.
+
+00:16:03.360 --> 00:16:05.614
+You are just scanning
+them to see which one
+
+00:16:05.614 --> 00:16:07.920
+matches the exact profile
+you already built.
+
+00:16:07.920 --> 00:16:10.406
+It turns a nightmare of
+reading comprehension
+
+00:16:10.406 --> 00:16:12.560
+into a simple game
+of pattern matching.
+
+00:16:12.560 --> 00:16:13.680
+Exactly.
+
+00:16:13.840 --> 00:16:16.824
+We are going to put that exact
+framework to the test later when
+
+00:16:16.824 --> 00:16:19.760
+we talk about pacing, because
+there's a trick to it that saves
+
+00:16:19.760 --> 00:16:21.120
+a shocking amount of time.
+
+00:16:21.120 --> 00:16:23.591
+But before we get to
+the walkthroughs we
+
+00:16:23.591 --> 00:16:26.000
+need to lock down one
+more golden rule.
+
+00:16:26.000 --> 00:16:30.180
+The paradox questions,
+or explain the discrepancy.
+
+00:16:30.320 --> 00:16:32.295
+These are fascinating because they
+
+00:16:32.295 --> 00:16:34.560
+weaponize human
+psychology against you.
+
+00:16:34.560 --> 00:16:37.490
+In a paradox question,
+you are presented with two
+
+00:16:37.490 --> 00:16:40.480
+facts that seem to contradict
+each other entirely.
+
+00:16:40.480 --> 00:16:43.731
+Fact one says X,
+fact two says the exact
+
+00:16:43.731 --> 00:16:46.820
+opposite of what
+you'd expect given X.
+
+00:16:46.880 --> 00:16:50.052
+Like the new diet pill was
+clinically proven to burn fat,
+
+00:16:50.052 --> 00:16:53.280
+but the people who took the
+dipill actually gained weight.
+
+00:16:53.280 --> 00:16:53.920
+Right.
+
+00:16:53.920 --> 00:16:56.640
+And our brains hate
+cognitive dissonance.
+
+00:16:56.640 --> 00:16:59.064
+When presented with two
+conflicting realities,
+
+00:16:59.064 --> 00:17:01.120
+our deepest instinct
+is to pick a side.
+
+00:17:01.120 --> 00:17:04.137
+We want to justify one fact
+and secretly invalidate
+
+00:17:04.137 --> 00:17:06.740
+the other to restore
+order to our worldview.
+
+00:17:08.080 --> 00:17:10.003
+My instinct is to say,
+well, the clinical
+
+00:17:10.003 --> 00:17:12.020
+trial must have been
+rigged, or fact one is
+
+00:17:12.020 --> 00:17:12.750
+is to say, well, the clinical
+trial must have been
+
+00:17:12.750 --> 00:17:13.480
+rigged or fact one is just
+a typo because fact two
+
+00:17:13.480 --> 00:17:14.235
+is the reality. And the
+test makers know you want
+
+00:17:14.235 --> 00:17:14.960
+to do that. So they will
+deliberately offer you
+
+00:17:14.960 --> 00:17:17.120
+And the test makers know
+you want to do that.
+
+00:17:17.120 --> 00:17:20.170
+So they will deliberately
+offer you trap answer
+
+00:17:20.170 --> 00:17:22.960
+choices that smoothly
+explain fact one, but
+
+00:17:22.960 --> 00:17:25.709
+subtly require you to assume fact two
+
+00:17:25.709 --> 00:17:28.160
+is slightly false or exaggerated.
+
+00:17:28.160 --> 00:17:31.120
+The golden rule here
+is called the bridge.
+
+00:17:31.120 --> 00:17:34.568
+You must recognize that on the
+GMAT, you are never allowed
+
+00:17:34.568 --> 00:17:37.600
+to contradict, weaken,
+or dismiss a stated premise.
+
+00:17:37.600 --> 00:17:41.060
+Both facts are absolute
+unimpeachable truth.
+
+00:17:41.200 --> 00:17:44.002
+So fact one and fact two must coexist
+
+00:17:44.002 --> 00:17:46.880
+peacefully in the
+exact same universe.
+
+00:17:46.880 --> 00:17:47.680
+Yes.
+
+00:17:47.680 --> 00:17:49.887
+Your job is to find
+the hidden piece of
+
+00:17:49.887 --> 00:17:52.320
+information, the bridge
+that connects them.
+
+00:17:52.320 --> 00:17:54.794
+If we look at this mathematically,
+you are looking
+
+00:17:54.794 --> 00:17:57.120
+for the missing variable
+in a complex equation.
+
+00:17:57.120 --> 00:18:00.880
+Right now, fact one plus
+fact two equals nonsense.
+
+00:18:00.880 --> 00:18:03.213
+You need to find the
+variable that, when
+
+00:18:03.213 --> 00:18:05.780
+plugged in, balances
+the equation perfectly.
+
+00:18:05.840 --> 00:18:09.040
+Okay, let's see these rules
+actually operate under pressure.
+
+00:18:09.040 --> 00:18:12.110
+We need to walk through
+some worked examples, and I
+
+00:18:12.110 --> 00:18:15.120
+want to contrast the slow
+textbook method with the
+
+00:18:15.200 --> 00:18:18.160
+30 second seven oh
+five plus shortcut.
+
+00:18:18.160 --> 00:18:19.120
+Let's do it.
+
+00:18:19.120 --> 00:18:22.640
+Let's start with a classic plan
+goal argument from our sources.
+
+00:18:22.640 --> 00:18:24.240
+Let's call this the Core
+
+00:18:24.240 --> 00:18:25.920
+605 Cafe Plan.
+
+00:18:25.920 --> 00:18:27.200
+Set the scene for us.
+
+00:18:27.200 --> 00:18:30.320
+A local cafe is experiencing
+tight profit margins.
+
+00:18:30.320 --> 00:18:32.320
+The management formulates a plan.
+
+00:18:32.320 --> 00:18:35.243
+They are going to cut costs
+by switching from premium
+
+00:18:35.243 --> 00:18:38.000
+coffee beans to a cheaper,
+lower quality supplier.
+
+00:18:38.000 --> 00:18:40.219
+The stated goal of this
+plan is to save money
+
+00:18:40.219 --> 00:18:42.340
+without losing their
+current customer base.
+
+00:18:42.340 --> 00:18:44.157
+current customer base.
+If I open a standard
+
+00:18:44.157 --> 00:18:46.100
+prep book, how does it
+tell me to attack this?
+
+00:18:46.540 --> 00:18:46.669
+The formal method asks
+you to trace the entire
+
+00:18:46.669 --> 00:18:46.800
+causal chain of the business.
+You sit there and
+
+00:18:46.800 --> 00:18:48.922
+The formal method
+asks you to trace the
+
+00:18:48.922 --> 00:18:50.880
+entire causal chain of the business.
+
+00:18:50.880 --> 00:18:52.400
+You sit there and logic it out.
+
+00:18:52.400 --> 00:18:54.160
+Okay, they switch to cheap beans.
+
+00:18:54.160 --> 00:18:56.400
+If the beans are cheap,
+the taste will probably change.
+
+00:18:56.400 --> 00:18:59.440
+If the taste changes,
+regular customers might notice.
+
+00:18:59.440 --> 00:19:01.760
+If they notice, they might
+become dissatisfied.
+
+00:19:01.760 --> 00:19:03.657
+If they are dissatisfied,
+they might leave
+
+00:19:03.657 --> 00:19:05.600
+and go to the competitor
+across the street.
+
+00:19:05.600 --> 00:19:08.000
+If they leave, overall revenue drops.
+
+00:19:08.000 --> 00:19:11.088
+If revenue drops enough, the cost
+savings from the cheaper beans
+
+00:19:11.088 --> 00:19:14.080
+might be completelyely negated,
+meaning profits don't actually
+
+00:19:14.080 --> 00:19:16.660
+increase.
+I mean that is exhaustive.
+
+00:19:16.720 --> 00:19:18.240
+And it's totally logical.
+
+00:19:18.240 --> 00:19:20.740
+It is perfectly logically sound.
+
+00:19:20.960 --> 00:19:24.820
+But it is computationally
+heavy and it is incredibly.
+
+00:19:24.820 --> 00:19:26.456
+and it is incredibly slow.
+By the time you trace
+
+00:19:26.456 --> 00:19:28.160
+that entire multi-step
+causal chain, you've burned
+
+00:19:30.240 --> 00:19:32.552
+So how does the elite
+scorer view this
+
+00:19:32.552 --> 00:19:34.560
+exact same prompt in ten seconds?
+
+00:19:34.560 --> 00:19:37.706
+The Elite Scorer sees the
+prompt, recognizes the
+
+00:19:37.706 --> 00:19:40.720
+structural fingerprint ah,
+this is a plan goal
+
+00:19:40.720 --> 00:19:44.320
+argument, and instantly retrieves
+the visual mental model.
+
+00:19:44.320 --> 00:19:46.159
+They do not trace the causal chain,
+
+00:19:46.159 --> 00:19:48.260
+they jump straight to
+the vulnerability.
+
+00:19:49.600 --> 00:19:52.959
+They know that in this exam's
+universe, plan goal arguments
+
+00:19:52.959 --> 00:19:55.920
+almost always fail due to
+an unintended side effect.
+
+00:19:55.920 --> 00:19:58.293
+So their brain immediately
+scans for the most
+
+00:19:58.293 --> 00:20:00.560
+likely side effect of
+buying cheaper beans.
+
+00:20:00.560 --> 00:20:03.520
+Cheaper beans equal
+angry loyal customers.
+
+00:20:03.520 --> 00:20:04.320
+Plan fails.
+
+00:20:04.320 --> 00:20:07.220
+They formulate this counterattack
+in about three seconds.
+
+00:20:07.280 --> 00:20:09.680
+They aren't reading the
+argument on its own terms.
+
+00:20:09.680 --> 00:20:13.280
+They are projecting the unintended
+side effect template onto it.
+
+00:20:13.280 --> 00:20:15.200
+Now, let's escalate this.
+
+00:20:15.200 --> 00:20:18.080
+Same cafe, but a much
+harder question.
+
+00:20:18.080 --> 00:20:19.280
+Let's call it the
+
+00:20:19.280 --> 00:20:22.160
+655 Hard Cafe Plan.
+Okay.
+
+00:20:22.160 --> 00:20:23.920
+The prompt is more specific.
+
+00:20:23.920 --> 00:20:26.893
+The Cafe plans to switch to
+cheaper coffee beans to cut
+
+00:20:26.893 --> 00:20:29.920
+costs by fifteen percent,
+specifically aiming to do this
+
+00:20:29.920 --> 00:20:31.520
+without losing profit.
+
+00:20:31.520 --> 00:20:34.320
+And the question is
+an evaluate question.
+
+00:20:34.320 --> 00:20:36.654
+Which of the following
+would be most useful to
+
+00:20:36.654 --> 00:20:39.140
+know in evaluating whether
+the plan will succeed.
+
+00:20:39.200 --> 00:20:41.440
+Now we are in deep waters.
+
+00:20:41.440 --> 00:20:44.880
+And this is where the variance test
+becomes your absolute lifeline.
+
+00:20:44.880 --> 00:20:46.880
+Let's execute this step by step.
+
+00:20:46.880 --> 00:20:50.560
+Step one is to spot the plan
+goal risk, just like before.
+
+00:20:50.560 --> 00:20:53.556
+The load bearing pillar of this
+plan is the assumption that
+
+00:20:53.556 --> 00:20:56.400
+cheaper beans won't drive away
+enough revenue to destroy
+
+00:20:56.400 --> 00:20:58.480
+the fifteen percent cost savings.
+
+00:20:58.480 --> 00:21:02.080
+We need an answer choice that
+tests that specific pillar.
+
+00:21:02.080 --> 00:21:05.680
+Let's invent some answer choices
+and run the variance test live.
+
+00:21:05.680 --> 00:21:08.139
+What if choice A says Did the cafe
+
+00:21:08.139 --> 00:21:10.960
+recently increase its
+marketing budget?
+
+00:21:10.960 --> 00:21:12.240
+Run the polarity.
+
+00:21:12.240 --> 00:21:13.200
+Extreme yes.
+
+00:21:13.200 --> 00:21:15.520
+Yes, they quadruple
+the marketing budget.
+
+00:21:15.520 --> 00:21:19.520
+Does the plan to use cheaper beans
+succeed in maintaining profit?
+
+00:21:19.520 --> 00:21:20.320
+We don't know.
+
+00:21:20.320 --> 00:21:22.960
+Maybe the marketing brings in
+new people, maybe it doesn't.
+
+00:21:22.960 --> 00:21:25.040
+Right.
+Extreme no.
+
+00:21:25.040 --> 00:21:26.800
+No, they have zero marketing.
+
+00:21:26.800 --> 00:21:28.080
+Does the plan succeed?
+
+00:21:28.080 --> 00:21:29.280
+Still no idea.
+
+00:21:29.280 --> 00:21:30.560
+The switch doesn't flip.
+
+00:21:30.560 --> 00:21:32.080
+Eliminate choice A.
+
+00:21:32.080 --> 00:21:34.521
+Okay, let's look at
+the target correct
+
+00:21:34.521 --> 00:21:36.640
+answer from the source, choice C.
+
+00:21:36.640 --> 00:21:39.611
+Will a significant portion of
+current customers notice the
+
+00:21:39.611 --> 00:21:42.480
+drop in taste quality and take
+their business elsewhere?
+
+00:21:42.480 --> 00:21:43.920
+Let's apply the test.
+
+00:21:43.920 --> 00:21:45.280
+Extreme yes.
+
+00:21:45.280 --> 00:21:46.720
+Yes, absolutely.
+
+00:21:46.720 --> 00:21:49.813
+Every single customer will
+violently notice the taste drop
+
+00:21:49.813 --> 00:21:52.640
+and immediately switch to
+the cafe across the street.
+
+00:21:52.640 --> 00:21:56.560
+If I plug that reality into the
+argument, the plan completely fails.
+
+00:21:56.560 --> 00:21:58.720
+Profits plummet,
+they don't stay steady.
+
+00:21:58.720 --> 00:22:02.880
+So yes eququals fails
+or weakens the plan.
+
+00:22:02.880 --> 00:22:05.760
+Exactly.
+Now extreme no.
+No.
+
+00:22:05.760 --> 00:22:08.640
+Literally zero customers
+will notice any difference.
+
+00:22:08.640 --> 00:22:11.360
+They will all keep buying
+exactly as they did before.
+
+00:22:11.360 --> 00:22:13.992
+If I plug that in,
+the cafe saves fifteen
+
+00:22:13.992 --> 00:22:16.560
+percent on costs and
+loses zero revenue.
+
+00:22:16.560 --> 00:22:18.720
+The plan is a massive success.
+
+00:22:18.720 --> 00:22:22.400
+No equals succeeds or
+strengthens the plan.
+
+00:22:22.400 --> 00:22:25.363
+Because opposite answing
+the conclusion in opposite
+
+00:22:25.363 --> 00:22:27.920
+directions, choice C is
+the absolute winner.
+
+00:22:27.920 --> 00:22:29.784
+choice C is the absolute
+winner. Perfect execution.
+
+00:22:29.784 --> 00:22:31.100
+Now look at the time saved analysis.
+
+00:22:31.720 --> 00:22:34.113
+The textbook method
+requires you to identify
+
+00:22:34.113 --> 00:22:36.560
+unstated revenue assumptions
+and map abstract
+
+00:22:36.560 --> 00:22:38.696
+economic concepts against
+the choices. That
+
+00:22:38.696 --> 00:22:40.980
+takes the average test
+taker over two minutes.
+
+00:22:41.500 --> 00:22:44.254
+With the variance test
+shortcut, you identify the
+
+00:22:44.254 --> 00:22:46.840
+core risk, run the yes
+and no polarity test on
+
+00:22:46.840 --> 00:22:48.000
+the choices, and lock it in in
+25 seconds. Wow. You save a...
+
+00:22:48.000 --> 00:22:49.520
+in twenty five seconds.
+Wow.
+
+00:22:49.520 --> 00:22:52.275
+You save a minute and a half,
+and your accuracy is
+
+00:22:52.275 --> 00:22:55.360
+objectively higher because
+you used a mathematical proof
+
+00:22:55.360 --> 00:22:56.640
+rather than a gut feeling.
+
+00:22:56.640 --> 00:22:59.427
+But wait, I want to push back here
+because there's a trap in this
+
+00:22:59.427 --> 00:23:02.000
+specific scenario that I know
+catches a lot of smart people.
+
+00:23:02.000 --> 00:23:04.660
+Let's hear it.
+What if choice B
+
+00:23:05.040 --> 00:23:07.930
+says have the wholesale
+prices of premium coffee
+
+00:23:07.930 --> 00:23:10.880
+beans fluctuated significantly
+over the past five
+
+00:23:10.880 --> 00:23:11.680
+years?
+
+00:23:11.680 --> 00:23:14.240
+I look at that, and it
+feels highly relevant.
+
+00:23:14.240 --> 00:23:16.089
+It's about bean prices,
+it's about the
+
+00:23:16.089 --> 00:23:17.840
+financial pressure the cafe's under.
+
+00:23:17.840 --> 00:23:20.320
+Why isn't that a valid
+evaluation metric?
+
+00:23:20.320 --> 00:23:22.160
+I completely see why you think that.
+
+00:23:22.160 --> 00:23:24.320
+It provides incredible context.
+
+00:23:24.320 --> 00:23:26.411
+But this is where precision thinking
+
+00:23:26.411 --> 00:23:28.560
+is required over contextual thinking.
+
+00:23:28.560 --> 00:23:31.676
+The argument is about
+whether a future operational
+
+00:23:31.676 --> 00:23:34.480
+switch to cheaper beans
+will maintain profit.
+
+00:23:34.480 --> 00:23:37.595
+The historical fluctuation of
+premium bean prices has absolutely
+
+00:23:37.595 --> 00:23:40.320
+no mechanical bearing on how
+customers will react to the
+
+00:23:40.320 --> 00:23:42.720
+taste of a different
+cheaper bean tomorrow.
+
+00:23:42.720 --> 00:23:43.520
+Right.
+
+00:23:43.520 --> 00:23:46.471
+So if premium beans used
+to be ten dollars and now
+
+00:23:46.471 --> 00:23:49.600
+they are twenty, that perfectly
+explains why the cafe
+
+00:23:49.600 --> 00:23:51.200
+wants to cut costs.
+
+00:23:51.200 --> 00:23:53.250
+But it doesn't evaluate
+whether the plan
+
+00:23:53.250 --> 00:23:55.300
+to use cheaper beans
+will actually work.
+
+00:23:56.000 --> 00:23:59.360
+Let's run the variance test on
+your trap choice to prove it.
+
+00:23:59.360 --> 00:24:02.560
+Yes, prices fluctuated
+wildly in the past.
+
+00:24:02.560 --> 00:24:05.440
+Does the new plan to switch
+to cheap beans work?
+
+00:24:05.440 --> 00:24:07.760
+We have no idea.
+Right.
+No.
+
+00:24:07.760 --> 00:24:10.720
+Prices were perfectly
+stable in the past.
+
+00:24:10.720 --> 00:24:12.560
+Does the new plan work?
+
+00:24:12.560 --> 00:24:14.800
+We still have no idea.
+
+00:24:14.800 --> 00:24:18.160
+It fails the elimination
+corollary instantly.
+
+00:24:18.160 --> 00:24:21.332
+Historical data is almost
+always logically irrelevant to
+
+00:24:21.332 --> 00:24:24.560
+evaluating the mechanical
+success of a future operational
+
+00:24:24.560 --> 00:24:27.300
+plan.
+That is such a crucial distinction.
+
+00:24:27.360 --> 00:24:29.200
+Okay, let's move to the summit.
+
+00:24:29.200 --> 00:24:30.320
+Example three.
+
+00:24:30.320 --> 00:24:33.040
+This is a paradox question.
+The
+
+00:24:33.040 --> 00:24:36.320
+705 plus elite car
+efficiency problem.
+
+00:24:36.320 --> 00:24:39.411
+This is honestly my favorite
+example because the logic
+
+00:24:39.411 --> 00:24:42.560
+feels so inescapable once you
+see it, but so impossible
+
+00:24:42.560 --> 00:24:43.680
+before you do.
+
+00:24:43.680 --> 00:24:44.960
+That's a classic.
+
+00:24:44.960 --> 00:24:47.280
+Set up the two
+surprising facts for us.
+
+00:24:47.280 --> 00:24:48.320
+Fact one.
+
+00:24:48.320 --> 00:24:51.236
+Over the last decade,
+the average fuel efficiency of
+
+00:24:51.236 --> 00:24:54.320
+cars improved by a massive
+thirty percent, meaning cars
+
+00:24:54.320 --> 00:24:58.160
+now use thirty percent less fuel
+to travel the exact same distance.
+
+00:24:58.160 --> 00:25:00.800
+They are much greener,
+much more efficient per mile.
+
+00:25:00.800 --> 00:25:02.240
+Okay.
+Fact two.
+
+00:25:02.240 --> 00:25:04.978
+Over that exact same decade,
+the total annual
+
+00:25:04.978 --> 00:25:08.080
+amount of gasoline consumed
+by all drivers actually
+
+00:25:08.080 --> 00:25:10.240
+increased by twelve percent.
+
+00:25:10.240 --> 00:25:12.951
+The prompt asks, which of
+the following, if true,
+
+00:25:12.951 --> 00:25:15.220
+best reconciles the
+apparent discrepancy.
+
+00:25:15.220 --> 00:25:16.612
+if true, best reconciles
+the apparent discrepancy?
+
+00:25:16.612 --> 00:25:17.920
+On the surface, that is
+pure nonsense. Cars got
+
+00:25:17.920 --> 00:25:20.256
+Cars got thirty percent
+better at saving gas,
+
+00:25:20.256 --> 00:25:23.060
+but overall we somehow burned
+twelve percent more gas?
+
+00:25:23.060 --> 00:25:23.725
+30% better at saving gas,
+but overall we somehow
+
+00:25:23.725 --> 00:25:24.320
+burned 12% more gas.
+If I try to solve this
+
+00:25:24.320 --> 00:25:26.321
+logically, my brain just
+starts short-circuiting.
+
+00:25:26.321 --> 00:25:28.240
+Let's sit there and think,
+well, okay, the rate
+
+00:25:28.240 --> 00:25:31.305
+Well, okay, if the rate of
+gas per mile dropped, but the
+
+00:25:31.305 --> 00:25:34.480
+absolute total volume of gas
+went up, then the total miles
+
+00:25:34.480 --> 00:25:37.840
+driven must have vastly out
+outpaced the efficiency game.
+
+00:25:37.840 --> 00:25:40.553
+But building that conceptual
+model from scratch
+
+00:25:40.553 --> 00:25:43.440
+while a timer is ticking
+in my face is terrifying.
+
+00:25:43.440 --> 00:25:47.040
+And under that terror, most people
+panic and break the golden rule.
+
+00:25:47.040 --> 00:25:49.680
+They look for an answer
+that attacks fact one.
+
+00:25:49.680 --> 00:25:52.765
+They look for a choice that says,
+Well the tests measuring the
+
+00:25:52.765 --> 00:25:56.000
+thirty percent efficiency were
+actually flawed in lab conditions.
+
+00:25:56.000 --> 00:25:58.640
+But remember, you cannot
+contradict a fact.
+
+00:25:58.640 --> 00:26:01.200
+Fact one is true, fact two is true.
+
+00:26:01.200 --> 00:26:04.113
+So how does the seven oh
+five plus shortcut turn a
+
+00:26:04.113 --> 00:26:07.200
+two-minute panic attack into
+a thirty-second surgical
+
+00:26:07.200 --> 00:26:09.751
+strike?
+What's fascinating here is the elite
+
+00:26:09.751 --> 00:26:11.600
+score doesn't use
+words to solve this.
+
+00:26:11.600 --> 00:26:13.840
+They use a hidden math equation.
+
+00:26:13.840 --> 00:26:16.560
+Wait, really?
+A math equation for verbal.
+
+00:26:16.560 --> 00:26:17.360
+Yes.
+
+00:26:17.360 --> 00:26:20.309
+The instant they see a rate,
+like fuel efficiency,
+
+00:26:20.309 --> 00:26:23.200
+and a total, like total
+fuel consumed, they write
+
+00:26:23.200 --> 00:26:25.760
+down the basic formula
+that connects them.
+
+00:26:25.760 --> 00:26:28.821
+Total fuel consumed
+equals fuel consumed per
+
+00:26:28.821 --> 00:26:32.160
+kilometer multiplied by
+total kilometers driven.
+
+00:26:32.160 --> 00:26:35.200
+Okay, let's plug the facts we
+have directly into that equation.
+
+00:26:35.200 --> 00:26:38.017
+Fact two tells the left
+side of the equation,
+
+00:26:38.017 --> 00:26:40.960
+total fuel consumed,
+went up by twelve percent.
+
+00:26:40.960 --> 00:26:44.190
+Fact one tells the first
+part of the right side, fuel
+
+00:26:44.190 --> 00:26:47.360
+consumed per kilometer,
+went down by thirty percent.
+
+00:26:47.360 --> 00:26:48.480
+Look at the math.
+
+00:26:48.480 --> 00:26:51.811
+For the final result to go
+up, while the multiplier
+
+00:26:51.811 --> 00:26:54.880
+went down, the other variable,
+total kilometers
+
+00:26:54.880 --> 00:26:58.320
+driven, must have gone up
+astronomically to compensate.
+
+00:26:58.320 --> 00:27:00.260
+Oh well.
+It's inescapable.
+
+00:27:00.720 --> 00:27:03.680
+Like if my total bill at a
+restaurant went up, but the
+
+00:27:03.680 --> 00:27:06.640
+price of each individual
+hamburger went down, the only
+
+00:27:06.640 --> 00:27:08.629
+mathematical explanation
+is that I ordered
+
+00:27:08.629 --> 00:27:10.240
+a ridiculous amount of hamburgers.
+
+00:27:10.240 --> 00:27:12.080
+That is the exact mechanism.
+
+00:27:12.080 --> 00:27:14.720
+So the seven oh five plus
+rule is crystallized.
+
+00:27:14.720 --> 00:27:17.920
+When you see a paradox
+with a rate going
+
+00:27:17.920 --> 00:27:20.720
+down and a total going up, you must
+
+00:27:20.720 --> 00:27:23.174
+immediately hunt for
+an answer choice that
+
+00:27:23.174 --> 00:27:25.920
+shows the volume or count
+going drastically up.
+
+00:27:25.920 --> 00:27:28.400
+You don't read the choices
+to see what sounds nice.
+
+00:27:28.400 --> 00:27:32.320
+You scan them specifically looking
+for a massive increase in volume.
+
+00:27:32.320 --> 00:27:35.260
+And the target correct
+answer from the source for
+
+00:27:35.260 --> 00:27:38.320
+this question is lower fuel
+costs per kilometer led
+
+00:27:38.320 --> 00:27:41.089
+drivers to commute
+further from the suburbs
+
+00:27:41.089 --> 00:27:43.600
+and take sixty percent
+more road trips.
+
+00:27:43.600 --> 00:27:45.200
+There's the volume increase.
+
+00:27:45.200 --> 00:27:47.120
+It bridges the facts perfectly.
+
+00:27:47.120 --> 00:27:50.278
+Because driving became
+cheaper per mile, fact one,
+
+00:27:50.278 --> 00:27:53.120
+people decided to drive
+radically more miles,
+
+00:27:53.120 --> 00:27:55.600
+resulting in more total
+gas burned overall.
+
+00:27:55.600 --> 00:27:56.800
+Fact two.
+
+00:27:56.800 --> 00:28:00.049
+Both facts are absolutely
+true, and ironically,
+
+00:28:00.049 --> 00:28:02.400
+fact one actually caused fact two.
+
+00:28:02.400 --> 00:28:04.880
+It is an incredibly elegant solution.
+
+00:28:04.880 --> 00:28:07.853
+The textbook method forces
+you to wander through
+
+00:28:07.853 --> 00:28:10.640
+the logic maze, hoping
+to bump into the exit.
+
+00:28:10.640 --> 00:28:13.272
+The math equation provides
+you with GPS coordinates
+
+00:28:13.272 --> 00:28:15.440
+to the exit before you
+even start walking.
+
+00:28:15.440 --> 00:28:17.680
+You save easily over
+
+00:28:17.680 --> 00:28:19.700
+10 seconds on this question alone.
+
+00:28:19.760 --> 00:28:22.584
+That mechanical breakdown
+actually leads perfectly into the
+
+00:28:22.584 --> 00:28:25.600
+biggest hurdle people face,
+retaining these frameworks when the
+
+00:28:25.600 --> 00:28:26.640
+pressure hits.
+
+00:28:26.640 --> 00:28:29.920
+It's one thing to hear us explain
+it, it's another to execute it.
+
+00:28:29.920 --> 00:28:33.920
+So we are going to do an
+interactive audio mental drill.
+
+00:28:33.920 --> 00:28:35.360
+Oh, I like this.
+
+00:28:35.360 --> 00:28:38.240
+I want you, listening
+right now, to get ready.
+
+00:28:38.240 --> 00:28:41.680
+We are putting you in the hot
+seat for a mastery quick check.
+
+00:28:41.680 --> 00:28:43.746
+I am going to pose
+a question directly
+
+00:28:43.746 --> 00:28:45.920
+to you based on what
+we've just covered.
+
+00:28:45.920 --> 00:28:47.760
+I will read four options.
+
+00:28:47.760 --> 00:28:50.879
+Then I am going to pause briefly
+and want you to explicitly
+
+00:28:50.879 --> 00:28:53.680
+lock in your answer in your
+head before we unpack it.
+
+00:28:53.680 --> 00:28:55.200
+Are you ready?
+Here we go.
+
+00:28:55.200 --> 00:28:56.400
+Here is the question.
+
+00:28:56.400 --> 00:28:59.132
+In an advanced critical
+reasoning paradox question,
+
+00:28:59.132 --> 00:29:02.240
+where you have to resolve a
+discrepancy between two highly
+
+00:29:02.240 --> 00:29:05.920
+surprising facts, what must
+the correct answer do?
+
+00:29:05.920 --> 00:29:07.860
+Here are your options.
+A
+
+00:29:08.160 --> 00:29:12.320
+It must prove that fact one is
+actually false or exaggerated.
+
+00:29:12.320 --> 00:29:13.120
+B.
+
+00:29:13.120 --> 00:29:17.200
+It must allow both surprising
+facts to be true simultaneously.
+
+00:29:17.200 --> 00:29:17.920
+C.
+
+00:29:17.920 --> 00:29:21.360
+It must predict future trends
+based on the facts provided.
+
+00:29:21.360 --> 00:29:22.080
+D.
+
+00:29:22.080 --> 00:29:25.680
+It must attack the original
+author's bias or methodology.
+
+00:29:25.680 --> 00:29:27.680
+Lock in your answer right now.
+
+00:29:27.680 --> 00:29:29.600
+Okay, let's unpack this.
+
+00:29:29.600 --> 00:29:31.120
+So what does this all mean?
+
+00:29:31.120 --> 00:29:34.160
+Honestly, if I'm rushing option
+A looks really tempting.
+
+00:29:34.160 --> 00:29:38.320
+Proving fact one is false just
+makes the whole problem go away.
+
+00:29:38.320 --> 00:29:39.920
+Why is A wrong?
+
+00:29:39.920 --> 00:29:41.892
+That mechanical
+breakdown actually leads
+
+00:29:41.892 --> 00:29:44.160
+perfectly into the biggest
+hurdle people face.
+
+00:29:44.160 --> 00:29:46.880
+Retaining these frameworks
+when the pressure hits.
+
+00:29:46.880 --> 00:29:50.480
+It's one thing to hear us explain
+it, it's another to execute it.
+
+00:29:50.480 --> 00:29:54.080
+So we are going to do an
+interactive audio mental drill.
+
+00:29:54.080 --> 00:29:55.280
+Oh I like this.
+
+00:29:55.280 --> 00:29:58.240
+I want you listening
+right now to get ready.
+
+00:29:58.240 --> 00:30:01.680
+We are putting you in the hot
+seat for a mastery quick check.
+
+00:30:01.680 --> 00:30:03.551
+I am going to pose
+a question directly
+
+00:30:03.551 --> 00:30:05.520
+to you based on what
+we've just covered.
+
+00:30:05.520 --> 00:30:09.040
+I will read four options,
+then I'm going to pause briefly.
+
+00:30:09.040 --> 00:30:11.346
+I want you to explicitly lock in your
+
+00:30:11.346 --> 00:30:13.840
+answer in your head
+before we unpack it.
+
+00:30:13.840 --> 00:30:15.120
+Are you ready?
+
+00:30:15.120 --> 00:30:17.360
+Here we go.
+Here's the question.
+
+00:30:17.360 --> 00:30:20.092
+In an advanced critical
+reasoning paradox question,
+
+00:30:20.092 --> 00:30:23.200
+where you have to resolve a
+discrepancy between two highly
+
+00:30:23.200 --> 00:30:24.560
+surprising facts.
+
+00:30:24.560 --> 00:30:26.880
+What must the correct answer do?
+
+00:30:26.880 --> 00:30:28.480
+Here are your options.
+
+00:30:28.480 --> 00:30:29.360
+A.
+
+00:30:29.360 --> 00:30:33.520
+It must prove that fact one is
+actually false or exaggerated.
+
+00:30:33.520 --> 00:30:34.320
+B.
+
+00:30:34.320 --> 00:30:38.320
+It must allow both surprising
+to be true simultaneously.
+
+00:30:38.320 --> 00:30:39.040
+C.
+
+00:30:39.040 --> 00:30:42.480
+It must predict future trends
+based on the facts provided.
+
+00:30:42.480 --> 00:30:43.200
+D.
+
+00:30:43.200 --> 00:30:46.880
+It must attack the original
+author's bias or methodology.
+
+00:30:46.880 --> 00:30:48.880
+Lock in your answer right now.
+
+00:30:48.880 --> 00:30:50.800
+Okay, let's unpack this.
+
+00:30:50.800 --> 00:30:52.320
+So what does this all mean?
+
+00:30:52.320 --> 00:30:55.360
+Honestly, if I'm rushing option
+A looks really tempting.
+
+00:30:55.360 --> 00:30:59.520
+Proving fact one is false just
+makes the whole problem go away.
+
+00:30:59.520 --> 00:31:01.140
+Why is A wrong?
+
+00:31:01.280 --> 00:31:04.141
+Because it is the path
+of least resistance,
+
+00:31:04.141 --> 00:31:07.600
+and the G map punishes the
+path of least resistance.
+
+00:31:07.600 --> 00:31:09.680
+We talked about cognitive dissonance.
+
+00:31:09.680 --> 00:31:12.740
+If the paradox is
+the pill burnsns fat
+
+00:31:13.120 --> 00:31:17.600
+and people gained weight, your
+brain desperately wants option A.
+
+00:31:17.600 --> 00:31:20.240
+It wants to say,
+The pill study was a lie.
+
+00:31:20.240 --> 00:31:22.320
+It offers you a comfortable out.
+
+00:31:22.320 --> 00:31:26.720
+But in formal logic, the premises
+in the prompt are absolute truth.
+
+00:31:26.720 --> 00:31:29.725
+If you pick an answer that
+contradicts a stated fact,
+
+00:31:29.725 --> 00:31:32.560
+you are fighting the premise
+and you will lose one
+
+00:31:32.560 --> 00:31:33.920
+hundred percent of the time.
+
+00:31:33.920 --> 00:31:36.420
+You cannot rewrite the
+reality of the prompt just
+
+00:31:38.080 --> 00:31:40.820
+Okay.
+What about option C predict
+
+00:31:41.200 --> 00:31:43.840
+s?
+This is what we call a scope trap.
+
+00:31:43.840 --> 00:31:46.158
+The question asks you
+to explain the current
+
+00:31:46.158 --> 00:31:48.160
+discrepancy between
+the current facts.
+
+00:31:48.160 --> 00:31:51.155
+Predicting what will happen
+next year does absolutely
+
+00:31:51.155 --> 00:31:54.320
+nothing to bridge the logical
+gap that exists right now.
+
+00:31:54.320 --> 00:31:55.840
+It's extraneous.
+
+00:31:55.840 --> 00:31:58.713
+If the ice on a lake is melting,
+but the temperature
+
+00:31:58.713 --> 00:32:01.200
+outside is below freezing,
+that''s a paradox.
+
+00:32:01.200 --> 00:32:03.298
+And answer choice predicting
+that it will snow
+
+00:32:03.298 --> 00:32:05.760
+tomorrow doesn't explain why
+the ice is melting today.
+
+00:32:05.760 --> 00:32:07.680
+It's totally out of scope.
+Right.
+
+00:32:07.680 --> 00:32:08.800
+Right, exactly.
+
+00:32:08.800 --> 00:32:12.400
+And finally, option D,
+attacking the author's bias.
+
+00:32:12.400 --> 00:32:15.600
+We are taught in university
+to analyze author bias.
+
+00:32:15.600 --> 00:32:17.120
+Why doesn't that work here?
+
+00:32:17.120 --> 00:32:19.223
+Because critical reasoning paradox
+
+00:32:19.223 --> 00:32:21.760
+questions are mechanical,
+not subjective.
+
+00:32:21.760 --> 00:32:24.913
+You aren't evaluating an
+editorial in a newspaper,
+
+00:32:24.913 --> 00:32:27.120
+you are repairing a broken machine.
+
+00:32:27.120 --> 00:32:30.400
+Attacking the author's bias
+is an ad hominem fallacy.
+
+00:32:30.400 --> 00:32:32.195
+It attacks the messenger instead of
+
+00:32:32.195 --> 00:32:34.400
+addressing the mathematics
+of the argument.
+
+00:32:34.400 --> 00:32:37.470
+Even if the author is
+incredibly biased or corrupt,
+
+00:32:37.470 --> 00:32:40.480
+it doesn't change the
+mechanical reality that fact
+
+00:32:40.480 --> 00:32:43.440
+one and fact two exist and
+contradict each other.
+
+00:32:43.440 --> 00:32:45.609
+You must build the bridge the facts,
+
+00:32:45.609 --> 00:32:48.080
+not tear down the
+person presenting them.
+
+00:32:48.080 --> 00:32:50.240
+Which means the correct answer is B.
+
+00:32:50.240 --> 00:32:54.000
+It must allow both surprising
+facts to be true simultaneously.
+
+00:32:54.000 --> 00:32:56.720
+It has to act as the bridge.
+
+00:32:56.720 --> 00:33:00.800
+That drill highlights exactly how
+sneaky these questions can be.
+
+00:33:00.800 --> 00:33:03.541
+They use your natural,
+educated instincts
+
+00:33:03.541 --> 00:33:05.680
+like analyzing bias against you.
+
+00:33:05.680 --> 00:33:07.280
+Let's dig deeper into that.
+
+00:33:07.280 --> 00:33:10.080
+Because the source material
+has a whole arsenal of high
+
+00:33:10.080 --> 00:33:12.880
+level distractor patterns
+designed specifically for the
+
+00:33:12.880 --> 00:33:15.440
+655 to
+705 plus range.
+
+00:33:15.440 --> 00:33:18.160
+Let's put these traps on the table.
+Good idea.
+
+00:33:18.160 --> 00:33:21.282
+I want to start with a concept
+that completely blew my mind when
+
+00:33:21.282 --> 00:33:24.160
+I first learned it, because it
+flips conventional test prep
+
+00:33:24.160 --> 00:33:26.080
+wisdom totally on its head.
+
+00:33:26.080 --> 00:33:29.280
+Let's talk about the
+extreme word reversal.
+
+00:33:29.280 --> 00:33:34.880
+We are talking about words like
+always, only, must, never, entirely.
+
+00:33:34.880 --> 00:33:37.841
+This is perhaps the most
+elegant trap on the entire exam
+
+00:33:37.841 --> 00:33:40.960
+because it directly punishes
+test takers who memorize rules
+
+00:33:40.960 --> 00:33:44.080
+without understanding
+the why behind them.
+
+00:33:44.080 --> 00:33:46.751
+Most beginner prep courses
+teach you early on
+
+00:33:46.751 --> 00:33:49.600
+beware of extreme words,
+they are usually traps.
+
+00:33:49.600 --> 00:33:51.280
+And that is good advice.
+
+00:33:51.280 --> 00:33:52.560
+Half the time.
+
+00:33:52.560 --> 00:33:56.051
+The nuance, which the elite
+scorer understands deeply,
+
+00:33:56.051 --> 00:33:58.960
+is that the value of an
+extreme word reverses
+
+00:33:58.960 --> 00:34:02.080
+completely depending on the type
+of question you are answering.
+
+00:34:02.080 --> 00:34:03.760
+Let's break down the dichotomy.
+
+00:34:03.760 --> 00:34:06.824
+Why are words like
+always or must massive
+
+00:34:06.824 --> 00:34:09.440
+red flags in an inference question?
+
+00:34:09.440 --> 00:34:12.411
+In an inference question,
+your role is essentially a
+
+00:34:12.411 --> 00:34:15.440
+judge ruling on what can be
+absolutely mathematically
+
+00:34:15.440 --> 00:34:18.400
+proven strictly from the
+evidence provided in the text.
+
+00:34:18.400 --> 00:34:22.240
+You cannot step one millimeter
+outside the bounds of those facts.
+
+00:34:22.240 --> 00:34:25.059
+So if the text says
+most swans in the city
+
+00:34:25.059 --> 00:34:28.080
+park are white, and an
+answer choice says all
+
+00:34:28.080 --> 00:34:30.618
+swans in the city park
+are always white,
+
+00:34:30.618 --> 00:34:33.600
+that extreme word always
+violates the evidence.
+
+00:34:33.600 --> 00:34:36.640
+You cannot logically
+prove always for most.
+
+00:34:36.640 --> 00:34:39.718
+Therefore, in inference questions,
+extreme words are almost
+
+00:34:39.718 --> 00:34:42.640
+universally traps because they
+claim a level of absolute
+
+00:34:42.640 --> 00:34:45.680
+certainty that a short
+text rarely supports.
+
+00:34:45.680 --> 00:34:47.300
+Okay.
+That makes perfect sense.
+
+00:34:48.160 --> 00:34:49.520
+is incredibly high.
+
+00:34:49.520 --> 00:34:52.000
+So extreme words fail that burden.
+
+00:34:52.000 --> 00:34:54.720
+But and here's the
+mind bending reversal.
+
+00:34:54.720 --> 00:34:57.684
+In strengthened or
+weakened questions,
+
+00:34:57.684 --> 00:35:00.960
+strong impact words
+like never or entirely
+
+00:35:00.960 --> 00:35:03.200
+are actually incredibly helpful.
+
+00:35:03.200 --> 00:35:05.120
+Why the total contradiction?
+
+00:35:05.120 --> 00:35:07.360
+Think about the mechanical
+goal of the task.
+
+00:35:07.360 --> 00:35:09.820
+In a weakened question,
+you aren't trying
+
+00:35:09.820 --> 00:35:12.160
+to cautiously deduce
+some modest truth.
+
+00:35:12.160 --> 00:35:15.600
+You are trying to take a wrecking
+ball to the author's argument.
+
+00:35:15.600 --> 00:35:19.200
+The author has built a house,
+and your job is to knock it down.
+
+00:35:19.200 --> 00:35:22.188
+If you want to destroy the
+argument that switching to
+
+00:35:22.188 --> 00:35:25.120
+cheaper beans will save the
+cafe money, which weapon
+
+00:35:25.120 --> 00:35:26.480
+would you rather swing?
+
+00:35:26.480 --> 00:35:29.462
+A modest statement like
+some people occasionally
+
+00:35:29.462 --> 00:35:32.320
+dislike cheaper beans,
+or an extreme statement
+
+00:35:32.320 --> 00:35:35.267
+like loyal customers
+will always permanently
+
+00:35:35.267 --> 00:35:38.080
+boycott any cafe that
+lowers bean quality.
+
+00:35:38.080 --> 00:35:39.840
+Oh, why want the wrecking ball?
+
+00:35:39.840 --> 00:35:43.280
+The extreme statement obliterates
+the argument entirely.
+
+00:35:43.280 --> 00:35:46.616
+Exactly.
+In strengthen and weakened questions,
+
+00:35:46.616 --> 00:35:48.800
+you want maximum structural force.
+
+00:35:48.800 --> 00:35:50.640
+You want maximum impact.
+
+00:35:50.640 --> 00:35:52.240
+So the trap works like this.
+
+00:35:52.240 --> 00:35:55.451
+A six hundred-level test
+taker sees the word never in
+
+00:35:55.451 --> 00:35:58.480
+a weakened answer choice,
+remembers their beginner
+
+00:35:58.480 --> 00:36:00.608
+rule that extreme words are bad and
+
+00:36:00.608 --> 00:36:03.040
+incorrectly eliminates
+the right answer.
+
+00:36:03.040 --> 00:36:06.195
+The seven oh five plus
+scorer sees never in a
+
+00:36:06.195 --> 00:36:09.280
+weakened choice, smiles,
+and says Excellent.
+
+00:36:09.280 --> 00:36:12.640
+This has the power to destroy
+the conclusion and selects it.
+
+00:36:12.640 --> 00:36:14.020
+That is profound.
+
+00:36:14.080 --> 00:36:17.680
+It's not about the word itself
+being inherently good or bad.
+
+00:36:17.680 --> 00:36:21.040
+It's about the physics of
+the specific question type.
+
+00:36:21.040 --> 00:36:24.160
+Let's keep pattern match
+these traps from the source.
+
+00:36:24.160 --> 00:36:27.760
+What is the classic trap
+for a causal argument?
+
+00:36:27.760 --> 00:36:30.668
+We touched on ad hominem
+earlier with the paradox
+
+00:36:30.668 --> 00:36:33.280
+drill, but let's see it
+in a causal setting.
+
+00:36:33.280 --> 00:36:36.400
+The causal ad hominem trap
+is incredibly seductive.
+
+00:36:36.400 --> 00:36:39.416
+Let's say a CEO argues we
+must shift our manufacturing
+
+00:36:39.416 --> 00:36:42.320
+to solar power, because my
+data shows it will reduce
+
+00:36:42.320 --> 00:36:43.840
+our energy costs by
+
+00:36:43.840 --> 00:36:44.800
+2%.
+
+00:36:44.800 --> 00:36:47.881
+A classic trap answer choice
+to weaken the argument
+
+00:36:47.881 --> 00:36:50.720
+will say the CEO owns a
+massive amount of stock
+
+00:36:50.720 --> 00:36:52.536
+in the solar panel manufacturing
+
+00:36:52.536 --> 00:36:54.580
+company that would get the contract.
+
+00:36:54.640 --> 00:36:57.680
+Oh man, that is so tempting.
+
+00:36:57.680 --> 00:36:59.840
+It feels like a massive
+conflict of interest.
+
+00:36:59.840 --> 00:37:02.880
+It feels like I just uncovered
+a corporate conspiracy.
+
+00:37:02.880 --> 00:37:06.960
+It feels great to spot, but it
+is structurally irrelevant.
+
+00:37:06.960 --> 00:37:09.934
+The CEO's corrupt motive does
+not change the mathematical
+
+00:37:09.934 --> 00:37:12.960
+reality of whether solar power
+will actually reduce energy
+
+00:37:12.960 --> 00:37:14.400
+costs by
+2%.
+
+00:37:14.400 --> 00:37:17.600
+The causal claim is solar causes
+
+00:37:17.600 --> 00:37:19.120
+20% savings.
+
+00:37:19.120 --> 00:37:23.040
+To weaken that you need a third
+factor or reverse causation.
+
+00:37:23.040 --> 00:37:26.313
+Maybe an answer choice says
+solar panels require specialized
+
+00:37:26.313 --> 00:37:29.040
+daily maintenance that
+entirely offsets the energy
+
+00:37:29.040 --> 00:37:29.920
+savings.
+
+00:37:29.920 --> 00:37:32.877
+That attacks the logic
+attacking the CEO's stock
+
+00:37:32.877 --> 00:37:36.080
+portfolio attacks the person,
+which is an ad hominem
+
+00:37:36.080 --> 00:37:37.760
+fallacy.
+I see it.
+
+00:37:37.760 --> 00:37:40.320
+You have to separate the
+messenger from the math.
+
+00:37:40.320 --> 00:37:43.520
+Okay.
+What about the classic evaluate trap?
+
+00:37:43.520 --> 00:37:45.168
+We drilled the variance test,
+
+00:37:45.168 --> 00:37:47.440
+but what did the wrong
+answer look like?
+
+00:37:47.440 --> 00:37:49.640
+The evaluate trap is
+usually a question
+
+00:37:49.640 --> 00:37:51.840
+that is highly specific,
+but one sided.
+
+00:37:51.840 --> 00:37:54.080
+It fails the elimination corollary.
+
+00:37:54.080 --> 00:37:55.840
+Let's go back to our frozen lake.
+
+00:37:55.840 --> 00:37:58.340
+The target answer was
+how thick is the ice
+
+00:37:58.340 --> 00:38:00.720
+because it swung the
+pendulum both ways.
+
+00:38:00.720 --> 00:38:03.860
+A trap answer might be,
+is the ice exact
+
+00:38:04.320 --> 00:38:06.946
+thick?
+Wait, but if I answer yes, it is ten
+
+00:38:06.946 --> 00:38:08.640
+feet thick, that proves it safe.
+
+00:38:08.640 --> 00:38:10.160
+Doesn't that evaluate the safety?
+
+00:38:10.160 --> 00:38:11.760
+It does on the yes side.
+
+00:38:11.760 --> 00:38:13.200
+But we're on the no side.
+
+00:38:13.200 --> 00:38:15.360
+No, the ice is not ten feet thick.
+
+00:38:15.360 --> 00:38:16.800
+It is nine feet thick.
+
+00:38:16.800 --> 00:38:18.340
+Is it safe?
+Oh
+
+00:38:20.560 --> 00:38:21.520
+, exactly.
+
+00:38:21.520 --> 00:38:23.840
+The no answer doesn't
+weaken the conclusion.
+
+00:38:23.840 --> 00:38:25.440
+It only works in one direction.
+
+00:38:25.440 --> 00:38:27.518
+The correct evaluate question must
+
+00:38:27.518 --> 00:38:29.840
+swing the pendulum
+in both directions.
+
+00:38:29.840 --> 00:38:31.920
+If it's one sided, it's a trap.
+
+00:38:31.920 --> 00:38:33.520
+That is surgical.
+
+00:38:33.520 --> 00:38:35.360
+Next trap, bold face.
+
+00:38:35.360 --> 00:38:38.537
+The trap is diving into
+wordy A through E choices
+
+00:38:38.537 --> 00:38:41.520
+without pre-tagging,
+causing massive cognitive
+
+00:38:41.520 --> 00:38:42.320
+overload.
+
+00:38:42.320 --> 00:38:44.934
+We talked about the RAM
+bottleneck, but what is the
+
+00:38:44.934 --> 00:38:47.600
+actual physiological experience
+of falling for this?
+
+00:38:47.600 --> 00:38:49.680
+It is pure panic.
+
+00:38:49.680 --> 00:38:52.478
+You read choice A, which
+says The first is a premise
+
+00:38:52.478 --> 00:38:55.760
+introduced to support an
+intermediate conclusion that opposes
+
+00:38:55.760 --> 00:38:57.040
+the main thesis.
+
+00:38:57.040 --> 00:38:58.160
+Your brain stalls.
+
+00:38:58.160 --> 00:39:00.038
+thesis. Your brain stalls.
+You look back up at the
+
+00:39:00.038 --> 00:39:01.840
+paragraph, lose your place.
+Look back down at B.
+
+00:39:02.260 --> 00:39:04.785
+You realize you have no
+idea what intermediate
+
+00:39:04.785 --> 00:39:07.420
+conclusion refers to in
+this context. Your heart
+
+00:39:07.420 --> 00:39:09.638
+rate spikes. You have
+now invested two minutes
+
+00:39:09.638 --> 00:39:12.000
+and you are no closer to
+the answer than when you
+
+00:39:12.000 --> 00:39:14.891
+when you started.
+Which is why the five roll tagging
+
+00:39:14.891 --> 00:39:16.960
+system acts as an
+external hard drive.
+
+00:39:16.960 --> 00:39:19.988
+You offload the analysis under
+those mental sticky notes
+
+00:39:19.988 --> 00:39:22.800
+before you read the choices,
+freeing up your working
+
+00:39:22.800 --> 00:39:25.200
+memory to just play a
+simple game of matching.
+
+00:39:25.200 --> 00:39:25.760
+Yes.
+
+00:39:25.760 --> 00:39:28.231
+You are managing your
+cognitive resources
+
+00:39:28.231 --> 00:39:30.400
+as strictly as you manage the clock.
+
+00:39:30.400 --> 00:39:33.200
+And finally, the paradox trap.
+
+00:39:33.200 --> 00:39:34.900
+The half bridge.
+
+00:39:35.120 --> 00:39:37.160
+The half bridge is the most common
+
+00:39:37.160 --> 00:39:39.200
+wrong answer in paradox questions.
+
+00:39:39.200 --> 00:39:42.224
+Returning to the car
+efficiency example, a trap
+
+00:39:42.224 --> 00:39:45.120
+answer might be engineers
+recently discovered
+
+00:39:45.120 --> 00:39:47.282
+a new lightweight material that makes
+
+00:39:47.282 --> 00:39:49.620
+car engines use
+significantly less fuel.
+
+00:39:50.960 --> 00:39:52.720
+It brilliantly explains fact one,
+
+00:39:52.720 --> 00:39:54.960
+why efficiency improved
+by thirty percent.
+
+00:39:54.960 --> 00:39:55.680
+It does.
+
+00:39:55.680 --> 00:39:56.948
+But it completely ignores
+fact two. It offers
+
+00:39:56.948 --> 00:39:58.160
+absolutely no explanation
+for why total gas
+
+00:39:58.160 --> 00:40:00.623
+It offers absolutely
+no explanation for why
+
+00:40:00.623 --> 00:40:03.200
+total gas consumption
+went up twelve percent.
+
+00:40:03.200 --> 00:40:05.360
+It is a half bridge
+that leads to nowhere.
+
+00:40:05.360 --> 00:40:07.935
+The elite score instantly
+rejects it because it
+
+00:40:07.935 --> 00:40:10.400
+doesn't reconcile both
+sides of the equation.
+
+00:40:10.400 --> 00:40:14.000
+Okay, we have built some incredibly
+powerful mental models today.
+
+00:40:14.000 --> 00:40:16.597
+But as we said at the
+very beginning, executing
+
+00:40:16.597 --> 00:40:19.360
+them under the ticking
+clock is the ultimate test.
+
+00:40:19.360 --> 00:40:22.320
+So let's talk pacing and execution.
+
+00:40:22.320 --> 00:40:24.737
+There is a trick from the
+source materi material for
+
+00:40:24.737 --> 00:40:27.200
+bold face questions that is
+an absolute game changer.
+
+00:40:27.200 --> 00:40:29.840
+It's called the
+10 second bold face trick.
+
+00:40:29.840 --> 00:40:32.191
+I want everyone listening
+to pay close attention
+
+00:40:32.191 --> 00:40:34.640
+because this is how you
+buy back time on the exam.
+
+00:40:34.640 --> 00:40:38.080
+This trick is the ultimate payoff
+for the pre-taging strategy.
+
+00:40:38.080 --> 00:40:40.193
+Let's say you have
+a massive bold face
+
+00:40:40.193 --> 00:40:42.640
+question with two separate
+bolded sentences.
+
+00:40:42.640 --> 00:40:44.160
+You have disciplined yourself.
+
+00:40:44.160 --> 00:40:45.760
+You haven't looked at the choices.
+
+00:40:45.760 --> 00:40:48.945
+You read the paragraph,
+you analyze bold face sentence
+
+00:40:48.945 --> 00:40:51.600
+number one, and you tag
+it as a counterclaim,
+
+00:40:51.600 --> 00:40:53.520
+author disagrees.
+Here is the
+
+00:40:53.520 --> 00:40:54.800
+10 second trick.
+
+00:40:54.800 --> 00:40:58.160
+Do not even bother analyzing bold
+face sentence number two yet.
+
+00:40:58.160 --> 00:40:59.600
+Ignore it completely.
+
+00:40:59.600 --> 00:41:02.520
+Go straight to the answer
+choices and scan only the
+
+00:41:02.520 --> 00:41:05.440
+first half of every choice,
+the part that describes
+
+00:41:05.440 --> 00:41:07.060
+bold face number one.
+
+00:41:07.120 --> 00:41:10.223
+So I'm completely ignoring the
+second half of the paragraph,
+
+00:41:10.223 --> 00:41:13.120
+and I'm ignoring the second
+half of every answer choice?
+
+00:41:13.120 --> 00:41:15.360
+Exactly.
+Let's simulate it.
+
+00:41:15.360 --> 00:41:16.960
+You scan A through E.
+
+00:41:16.960 --> 00:41:19.120
+You read the first half of choice A.
+
+00:41:19.120 --> 00:41:22.080
+The first is a premise
+supporting the main conclusion.
+
+00:41:22.080 --> 00:41:23.120
+Stop.
+
+00:41:23.120 --> 00:41:26.480
+Wait, a counterclaim isn't a
+premise supporting the conclusion.
+
+00:41:26.480 --> 00:41:28.800
+It's the opposite.
+So A is dead.
+
+00:41:28.800 --> 00:41:30.880
+I don't even read the
+rest of the sentence.
+
+00:41:30.880 --> 00:41:32.960
+Exactly.
+Eliminate A.
+
+00:41:32.960 --> 00:41:34.240
+Move to B.
+
+00:41:34.240 --> 00:41:36.191
+The first is a consideration that
+
+00:41:36.191 --> 00:41:38.320
+weigh against the author's position.
+
+00:41:38.320 --> 00:41:40.160
+That perfectly matches counterclaim.
+
+00:41:40.160 --> 00:41:42.160
+Author disagrees.
+Keep it.
+
+00:41:42.160 --> 00:41:43.520
+Move to C.
+
+00:41:43.520 --> 00:41:46.080
+The first is the main
+conclusion of the argument.
+
+00:41:46.080 --> 00:41:47.760
+No.
+It's not the main conclusion.
+
+00:41:47.760 --> 00:41:48.960
+Eliminate C.
+
+00:41:48.960 --> 00:41:50.240
+Move to D.
+
+00:41:50.240 --> 00:41:53.200
+The first provides historical
+background information.
+
+00:41:53.200 --> 00:41:54.560
+Nope, not background.
+
+00:41:54.560 --> 00:41:56.260
+Eliminate D.
+
+00:41:56.400 --> 00:41:57.520
+Move to E.
+
+00:41:57.520 --> 00:42:00.720
+The first is an objection to the
+plan the author pro proposes.
+
+00:42:00.720 --> 00:42:02.720
+That also matches counterclaim.
+
+00:42:02.720 --> 00:42:03.840
+Key B
+
+00:42:04.560 --> 00:42:06.160
+Look at what you just did.
+
+00:42:06.160 --> 00:42:09.840
+In ten seconds flat, you killed
+three incorrect choices.
+
+00:42:09.840 --> 00:42:13.638
+You are down to a
+5050 shot, choices B and E, without
+
+00:42:13.638 --> 00:42:16.800
+ever having read,
+analyzed, or stressed
+
+00:42:16.800 --> 00:42:18.480
+about the second bold sentence.
+
+00:42:18.480 --> 00:42:19.600
+That is staggering.
+
+00:42:19.600 --> 00:42:23.280
+The amount of mental energy and
+time that saves is almost unfair.
+
+00:42:23.280 --> 00:42:25.248
+You are essentially
+taking a sledgehammer
+
+00:42:25.248 --> 00:42:26.640
+to the question's complexity.
+
+00:42:26.640 --> 00:42:29.806
+And now with only two choices
+remaining, you have abundant
+
+00:42:29.806 --> 00:42:32.480
+time and mental clarity
+to carefully evaluate how
+
+00:42:32.480 --> 00:42:36.020
+B and E describe the
+second bolded sentence.
+
+00:42:36.160 --> 00:42:39.228
+This is how seven oh five
+plus scores finish the verbal
+
+00:42:39.228 --> 00:42:42.240
+section with minutes to spare
+while others are blindly
+
+00:42:42.240 --> 00:42:44.160
+guessing on the last five questions.
+
+00:42:44.160 --> 00:42:47.264
+Let's do a final rapid fire
+synthesis of these models,
+
+00:42:47.264 --> 00:42:50.080
+because the time saved is
+the real currency here.
+
+00:42:50.080 --> 00:42:53.049
+When you see a causal argument,
+you don't passively read the
+
+00:42:53.049 --> 00:42:55.920
+narrative, you instantly apply
+reverse causation and third
+
+00:42:55.920 --> 00:42:57.200
+factor.
+Yes.
+
+00:42:57.200 --> 00:43:00.063
+When you see an evaluate question,
+you don't guess based on
+
+00:43:00.063 --> 00:43:03.120
+what sounds relevant, you apply
+the variance test, swinging the
+
+00:43:03.120 --> 00:43:04.560
+yes and no extremes.
+
+00:43:04.560 --> 00:43:08.080
+That shortcut takes a two minute
+agonizing process down to
+
+00:43:08.080 --> 00:43:10.080
+25 seconds of clear math.
+Over
+
+00:43:10.080 --> 00:43:11.600
+90 seconds saved, right there.
+
+00:43:11.600 --> 00:43:14.749
+When you see bold face,
+you pre tag the five roles and
+
+00:43:14.749 --> 00:43:17.840
+use the ten second trick,
+avoiding cognitive overload
+
+00:43:17.840 --> 00:43:19.920
+entirely.
+A huge lifesaver.
+
+00:43:19.920 --> 00:43:22.720
+And when you see a paradox,
+you don't pick size.
+
+00:43:22.720 --> 00:43:25.760
+You find the bridge that
+validates both facts.
+
+00:43:25.760 --> 00:43:28.691
+If it's a rate versus a total,
+use the hidden math
+
+00:43:28.691 --> 00:43:31.680
+equation to find the volume
+increase, saving easily
+
+00:43:31.680 --> 00:43:32.800
+over a minute.
+
+00:43:32.800 --> 00:43:35.134
+When you add all of
+that up over the course
+
+00:43:35.134 --> 00:43:37.360
+of the exam, you aren't
+just saving time.
+
+00:43:37.360 --> 00:43:39.360
+You are preserving your sanity.
+
+00:43:39.360 --> 00:43:41.804
+You are maintaining a
+state of flow rather
+
+00:43:41.804 --> 00:43:43.840
+than falling into a state of panic.
+
+00:43:43.840 --> 00:43:46.800
+But the exam day mindset
+is crucial here.
+
+00:43:46.800 --> 00:43:50.080
+Knowledge is most valuable
+when applied under pressure.
+
+00:43:50.080 --> 00:43:53.184
+When that clock is ticking down
+and you feel the adrenaline
+
+00:43:53.184 --> 00:43:55.920
+spike, your biological
+instinct will be to revert to
+
+00:43:55.920 --> 00:43:57.120
+what is comfortable.
+
+00:43:57.120 --> 00:43:59.840
+Slow, formal, passive reading.
+
+00:43:59.840 --> 00:44:02.720
+You have to actively
+fight that instinct.
+
+00:44:02.720 --> 00:44:04.720
+You must trust the shortcuts.
+
+00:44:04.720 --> 00:44:06.960
+Trust the mental
+models we built today.
+
+00:44:06.960 --> 00:44:08.720
+You have to commit to the system.
+
+00:44:08.720 --> 00:44:11.690
+You have to walk into that
+testing center, not as a passive
+
+00:44:11.690 --> 00:44:14.560
+reader hoping to understand
+nice business stories, but as
+
+00:44:14.560 --> 00:44:17.920
+a precision thinker hunting
+for structural flaws.
+
+00:44:17.920 --> 00:44:20.100
+Well that brings us to the
+end of this deep dive.
+
+00:44:20.100 --> 00:44:20.328
+thinker hunting for
+structural flaws. Well, that
+
+00:44:20.328 --> 00:44:20.560
+brings us to the end of
+this deep dive. I want to
+
+00:44:20.560 --> 00:44:22.320
+thank you, the listener,
+for sticking with us
+
+00:44:22.320 --> 00:44:24.080
+through this. We didn't
+just skim the surface
+
+00:44:24.080 --> 00:44:26.587
+im the surface today,
+we went all the way down
+
+00:44:26.587 --> 00:44:29.040
+into the bedrock
+architecture of elite logic.
+
+00:44:29.040 --> 00:44:31.565
+You are now armed with
+the exact same mental
+
+00:44:31.565 --> 00:44:34.320
+models used by the top
+percentiles in the world.
+
+00:44:34.320 --> 00:44:35.810
+by the top percentiles in
+the world. You know how
+
+00:44:35.810 --> 00:44:37.240
+to swing the variance
+pendulum, you know how to
+
+00:44:37.240 --> 00:44:39.551
+build the paradox bridge,
+and you know how to wield
+
+00:44:39.551 --> 00:44:41.680
+extreme words as a wrecking
+ball. But I want to
+
+00:44:41.680 --> 00:44:44.640
+But I want to leave you with
+a final provocative thought.
+
+00:44:44.640 --> 00:44:46.904
+These skills this precision thinking,
+
+00:44:46.904 --> 00:44:49.840
+it doesn't stop when you
+hit submit on the exam.
+
+00:44:49.840 --> 00:44:52.839
+Next time you were sitting in
+a boardroom and a colleague
+
+00:44:52.839 --> 00:44:55.680
+a shiny new business plan,
+don't just nod along like a
+
+00:44:55.680 --> 00:44:56.640
+passive reader.
+
+00:44:56.640 --> 00:44:59.120
+Secretly run the variance
+test in your head.
+
+00:44:59.120 --> 00:45:01.916
+Ask yourself, what is
+the one single question
+
+00:45:01.916 --> 00:45:04.960
+where a yes means we make
+a million dollars and a
+
+00:45:04.960 --> 00:45:06.720
+no means we go bankrupt?
+
+00:45:06.720 --> 00:45:09.523
+You might just realize that the
+GMAT isn't just testing your
+
+00:45:09.523 --> 00:45:12.560
+ability to get into business school,
+it's testing your ability to
+
+00:45:12.560 --> 00:45:14.320
+survive once you're there.
+
+00:45:14.320 --> 00:45:16.734
+Until next time, keep diving deep.
+

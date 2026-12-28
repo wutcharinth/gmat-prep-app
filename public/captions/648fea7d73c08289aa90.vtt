@@ -1,0 +1,3736 @@
+WEBVTT
+
+00:00:00.160 --> 00:00:01.120
+So picture this.
+
+00:00:01.120 --> 00:00:03.541
+Uh five corporate
+executives need to sit
+
+00:00:03.541 --> 00:00:05.840
+in five chairs for
+a panel discussion.
+
+00:00:05.840 --> 00:00:06.240
+Okay.
+
+00:00:06.240 --> 00:00:08.931
+But two of them, let's
+say the CEO and the CFO,
+
+00:00:08.931 --> 00:00:12.080
+are currently locked in this
+really bitter dispute, and
+
+00:00:12.080 --> 00:00:15.116
+they absolutely must sit next
+to each other to project,
+
+00:00:15.116 --> 00:00:17.600
+you know, a united front
+to the shareholders.
+
+00:00:17.600 --> 00:00:18.640
+Oh boy.
+Right.
+
+00:00:18.640 --> 00:00:21.384
+And you have exactly
+fifteen seconds to tell me
+
+00:00:21.384 --> 00:00:24.420
+exactly how many possible
+seating arrangements exist
+
+00:00:24.960 --> 00:00:25.120
+Yeah.
+
+00:00:25.120 --> 00:00:27.968
+I mean that ticking clock is
+literally the sound of a panic
+
+00:00:27.968 --> 00:00:30.960
+attack for most people facing a
+high stakes quantitative exam.
+
+00:00:30.960 --> 00:00:33.016
+I can feel my heart rate spiking just
+
+00:00:33.016 --> 00:00:35.680
+reading that scenario aloud to you.
+Well yeah, because
+
+00:00:35.680 --> 00:00:37.587
+15 seconds isn't even
+enough time to like
+
+00:00:37.587 --> 00:00:39.680
+draw five little chairs
+on your scratch page.
+
+00:00:39.680 --> 00:00:40.640
+No, it really isn't.
+
+00:00:40.640 --> 00:00:43.920
+And my immediate instinct is
+to start brute forcing it.
+
+00:00:43.920 --> 00:00:46.825
+Like okay, if the CEO is
+in chair one, the CFO
+
+00:00:46.825 --> 00:00:49.920
+has to be in chair two,
+which leaves three chairs
+
+00:00:49.920 --> 00:00:51.440
+for the other three executives.
+
+00:00:51.440 --> 00:00:55.280
+But then I'm like, Wait,
+what if the CFO is in chair one?
+
+00:00:55.280 --> 00:00:57.363
+And see, the moment you
+start tracing individual
+
+00:00:57.363 --> 00:00:59.620
+timelines like that, you've
+already lost the ballot.
+
+00:00:59.840 --> 00:01:02.222
+Oh yeah.
+The test makers have successfully
+
+00:01:02.222 --> 00:01:04.320
+lured you right into
+a cognitive trap.
+
+00:01:04.320 --> 00:01:07.367
+Man, that is the perfect setup
+for today's deep dive because
+
+00:01:07.367 --> 00:01:10.160
+we are tackling what is
+universally considered the most
+
+00:01:10.160 --> 00:01:13.760
+brutal trap laden territoryory
+of the GMAT Focus Edition.
+
+00:01:13.760 --> 00:01:15.200
+It really is the hardest part.
+Yeah.
+
+00:01:15.200 --> 00:01:16.960
+We're talking about combinatorics,
+
+00:01:16.960 --> 00:01:18.720
+probability, and overlapping sets.
+
+00:01:18.720 --> 00:01:20.400
+The big three.
+Exactly.
+
+00:01:20.400 --> 00:01:23.120
+And our source material
+today is this really highly
+
+00:01:23.120 --> 00:01:25.520
+specialized bilingual
+GMAT masterclass guide.
+
+00:01:25.520 --> 00:01:27.760
+It was originally written
+in English and Thai.
+
+00:01:27.760 --> 00:01:29.040
+Which is fascinating on its own.
+
+00:01:29.040 --> 00:01:31.346
+It is, yeah, but it's
+engineered exclusively
+
+00:01:31.346 --> 00:01:33.600
+for test takers aiming
+for that super early
+
+00:01:33.600 --> 00:01:35.120
+705 plus score.
+
+00:01:35.120 --> 00:01:36.400
+The top of the top.
+Right.
+
+00:01:36.400 --> 00:01:39.360
+So we're stripping away the
+bilingual formatting today to
+
+00:01:39.360 --> 00:01:42.320
+just extract the pure underlying
+mathematical frameworks.
+
+00:01:42.320 --> 00:01:43.920
+Just getting right to the core of it.
+
+00:01:43.920 --> 00:01:46.526
+Exactly.
+Because our goal here isn't to hand
+
+00:01:46.526 --> 00:01:48.400
+you a stack of
+flashcards to memorize.
+
+00:01:48.400 --> 00:01:50.560
+We are going to fundamentally rewire
+
+00:01:50.560 --> 00:01:52.480
+how you perceive these problems.
+
+00:01:52.480 --> 00:01:54.560
+That's the only way to beat
+the test at that level.
+
+00:01:54.560 --> 00:01:54.880
+Yeah.
+
+00:01:54.880 --> 00:01:57.813
+So that a two minute
+nightmare of you know drawing
+
+00:01:57.813 --> 00:02:01.040
+little chairs turns into a
+twenty second mental reflex.
+
+00:02:01.040 --> 00:02:04.094
+And to achieve that twenty
+second reflex, we really have to
+
+00:02:04.094 --> 00:02:07.200
+talk about how the human brain
+processes complex information
+
+00:02:07.200 --> 00:02:09.520
+under stress.
+Okay, let's get into it.
+
+00:02:09.520 --> 00:02:12.261
+So behavioral economists
+like Daniel Kahneman,
+
+00:02:12.261 --> 00:02:15.300
+they talk about system one
+and system two thinking.
+
+00:02:15.520 --> 00:02:16.720
+I've read a bit about that.
+
+00:02:16.720 --> 00:02:19.600
+Thinking fast and slow, right?
+Exactly.
+
+00:02:19.600 --> 00:02:21.840
+Okay.
+So system one is fast.
+
+00:02:21.840 --> 00:02:26.240
+It's instinctual and honestly
+it's often mathematically flawed.
+
+00:02:26.240 --> 00:02:28.880
+It's just jumping to conclusions.
+Yeah.
+
+00:02:28.880 --> 00:02:33.220
+And then system two is slow,
+deliberate, analytical.
+
+00:02:33.280 --> 00:02:35.760
+The careful math part of your brain.
+Right.
+
+00:02:35.760 --> 00:02:38.810
+But on a test like the G Mat,
+you simply don't have
+
+00:02:38.810 --> 00:02:41.680
+the luxury of slow system
+two thinking for every
+
+00:02:41.680 --> 00:02:42.820
+single step.
+
+00:02:43.040 --> 00:02:44.480
+Because you'd run out of time.
+
+00:02:44.480 --> 00:02:46.480
+You'd run out of time instantly.
+
+00:02:46.480 --> 00:02:47.760
+But here's the catch.
+
+00:02:47.760 --> 00:02:52.000
+Your system one instincts and
+probability are almost always wrong.
+
+00:02:52.000 --> 00:02:55.120
+Because our instincts tell us to
+just count everything, right?
+
+00:02:55.120 --> 00:02:57.300
+Like we want to add
+things up one by one.
+
+00:02:57.360 --> 00:03:00.080
+We are totally additive
+thinkers by nature.
+
+00:03:00.080 --> 00:03:03.200
+We try to construct reality brick.
+
+00:03:03.200 --> 00:03:04.560
+Which is so slow.
+
+00:03:04.560 --> 00:03:07.859
+Very slow.
+And the master class guide we're
+
+00:03:07.859 --> 00:03:10.400
+analyzing today, it recognized flaw.
+
+00:03:10.400 --> 00:03:11.840
+So how does it fix it?
+
+00:03:11.840 --> 00:03:14.565
+Well it demands that you
+install a sort of mental
+
+00:03:14.565 --> 00:03:17.680
+dashboard before you even read
+the numbers in a problem.
+
+00:03:17.680 --> 00:03:20.400
+Like a checklist in your head?
+Sort of.
+
+00:03:20.400 --> 00:03:23.519
+The second you see a
+combinatorics or probability
+
+00:03:23.519 --> 00:03:26.320
+question, you do not
+start doing arithmetic.
+
+00:03:26.320 --> 00:03:28.680
+You check your dashboard and you flip
+
+00:03:28.680 --> 00:03:31.440
+two very specific cognitive switches.
+Okay.
+
+00:03:31.440 --> 00:03:34.000
+Let's get into the mechanics
+of this dashboard then.
+
+00:03:34.000 --> 00:03:37.194
+Because I'm looking at the first
+switch from the source material,
+
+00:03:37.194 --> 00:03:40.240
+and it boils it down to a single
+surprisingly simple question.
+
+00:03:40.240 --> 00:03:41.520
+Just one question.
+Yeah.
+
+00:03:41.520 --> 00:03:43.040
+Does order matter?
+
+00:03:43.040 --> 00:03:45.200
+It seems like such a
+basic question, right?
+
+00:03:45.200 --> 00:03:46.951
+But it fundamentally splits the
+
+00:03:46.951 --> 00:03:49.040
+entire mathematical universe in half.
+
+00:03:49.040 --> 00:03:49.920
+How so?
+
+00:03:49.920 --> 00:03:52.852
+Well, if you are assigning
+people to specific unique
+
+00:03:52.852 --> 00:03:55.840
+roles like, say, a president,
+a vice president, and a
+
+00:03:55.840 --> 00:03:58.373
+treasurer, then the order
+in which you pick them
+
+00:03:58.373 --> 00:04:00.800
+completely changes the
+reality of the outcome.
+
+00:04:00.800 --> 00:04:03.360
+Oh, because being picked
+first means you're president.
+
+00:04:03.360 --> 00:04:06.480
+Exactly.
+That scenario requires a permutation.
+
+00:04:06.480 --> 00:04:08.120
+Wait, let me try to
+map this to something
+
+00:04:08.120 --> 00:04:10.320
+I use every day to see if I get it.
+Go for it.
+
+00:04:10.320 --> 00:04:13.440
+So if I'm using a combination
+lock on my gym locker, right?
+
+00:04:13.440 --> 00:04:16.136
+And the code is one, two,
+three, if I spin it to
+
+00:04:16.136 --> 00:04:18.720
+three, two, one, the lock
+isn't going to open.
+
+00:04:18.720 --> 00:04:21.380
+Not at all.
+So the order absolutely matters.
+
+00:04:21.440 --> 00:04:24.381
+Which means calling it a
+combination lock is basically one
+
+00:04:24.381 --> 00:04:27.120
+of the greatest linguistic
+failures in modern society.
+
+00:04:27.120 --> 00:04:28.000
+Wait, really?
+
+00:04:28.000 --> 00:04:31.520
+Because we use that phrase
+interchangeably all
+the time in English.
+
+00:04:31.520 --> 00:04:32.240
+We do.
+
+00:04:32.240 --> 00:04:34.699
+But conversational English
+is just incredibly
+
+00:04:34.699 --> 00:04:36.720
+sloppy with mathematical terminology.
+
+00:04:36.720 --> 00:04:38.400
+I guess that's true.
+Yeah.
+
+00:04:38.400 --> 00:04:41.520
+Your gym lock is actually
+a permutation lock.
+
+00:04:41.520 --> 00:04:43.920
+The sequence is completely rigid.
+
+00:04:43.920 --> 00:04:46.880
+If the order matters,
+it is a permutation.
+
+00:04:46.880 --> 00:04:50.720
+Okay, so then a true combination
+is something entirely different.
+
+00:04:50.720 --> 00:04:51.840
+Let me guess.
+
+00:04:51.840 --> 00:04:52.980
+Tell me.
+
+00:04:53.120 --> 00:04:55.432
+A true combination is when the order
+
+00:04:55.432 --> 00:04:58.000
+doesn't change the
+final outcome at all.
+
+00:04:58.000 --> 00:04:59.120
+Yes.
+
+00:04:59.120 --> 00:05:02.000
+Think about uh making a
+smoothie in a blender.
+
+00:05:02.000 --> 00:05:03.200
+Okay, a smoothie.
+
+00:05:03.200 --> 00:05:06.880
+You throw in strawberries, bananas,
+and a huge handful of spinach.
+
+00:05:06.880 --> 00:05:08.400
+Sounds healthy.
+Right.
+
+00:05:08.400 --> 00:05:12.007
+But does the smoothie taste any
+different if you put the spinach
+
+00:05:12.007 --> 00:05:15.220
+in first, followed by the bananas,
+then the strawberries.
+
+00:05:15.280 --> 00:05:17.440
+Assuming the blender
+actually works, no.
+
+00:05:17.440 --> 00:05:19.840
+It all just gets
+pulverized into the same
+
+00:05:19.840 --> 00:05:22.240
+green sludge,
+regardless of the sequence.
+
+00:05:22.240 --> 00:05:24.880
+That is a true
+mathematical combination.
+
+00:05:24.880 --> 00:05:26.879
+The components matter, obviously,
+
+00:05:26.879 --> 00:05:29.120
+but their sequence of entry does not.
+
+00:05:29.120 --> 00:05:30.720
+That makes a lot of sense.
+
+00:05:30.720 --> 00:05:33.473
+So if a GMAC question asks
+you to form a generic
+
+00:05:33.473 --> 00:05:36.340
+committee of three people
+from a department of ten
+
+00:05:36.800 --> 00:05:38.880
+That is a blunder scenario.
+
+00:05:38.880 --> 00:05:41.600
+Because they're all
+just committee members.
+
+00:05:41.600 --> 00:05:42.240
+Exactly.
+
+00:05:42.240 --> 00:05:44.567
+Being chosen first for a
+generic committee doesn't
+
+00:05:44.567 --> 00:05:46.800
+give you any more power
+than being chosen third.
+
+00:05:46.800 --> 00:05:48.960
+The final group is totally identical.
+
+00:05:48.960 --> 00:05:50.800
+Okay, I can definitely visualize the
+
+00:05:50.800 --> 00:05:52.640
+blender versus the permutation lock.
+
+00:05:52.640 --> 00:05:53.920
+That's a great model.
+
+00:05:53.920 --> 00:05:57.680
+But what if the wording in the
+prompt is deliberately ambiguous?
+
+00:05:57.680 --> 00:05:59.200
+Like they're trying to trick you.
+Yeah.
+
+00:05:59.200 --> 00:06:02.080
+What if they don't explicitly
+say, hey, order matters here?
+
+00:06:02.080 --> 00:06:04.856
+Well, you really have to
+look for contextual clues,
+
+00:06:04.856 --> 00:06:07.360
+and test makers are
+notorious for hiding them.
+
+00:06:07.360 --> 00:06:08.820
+What kind of clues?
+
+00:06:08.880 --> 00:06:13.200
+Like they might ask you to schedule
+three speakers for a conference.
+
+00:06:13.200 --> 00:06:14.320
+Schedule.
+Okay.
+
+00:06:14.320 --> 00:06:17.200
+The word schedule inherently
+implies time slots.
+
+00:06:17.200 --> 00:06:18.320
+Nine A.
+
+00:06:19.040 --> 00:06:20.720
+Oh, I see.
+Therefore order matters.
+
+00:06:20.720 --> 00:06:22.000
+It's a permutation.
+
+00:06:22.000 --> 00:06:24.872
+But if they ask you to
+select a delegation to
+
+00:06:24.872 --> 00:06:28.000
+attend a conference,
+a delegation has no internal
+
+00:06:28.000 --> 00:06:30.400
+hierarchy.
+So that's the blender.
+Exactly.
+
+00:06:30.400 --> 00:06:31.120
+Combination.
+
+00:06:31.120 --> 00:06:33.830
+So switch one on our
+dashboard is essentially
+
+00:06:33.830 --> 00:06:36.480
+lock or blunder,
+permutation or combination.
+
+00:06:36.480 --> 00:06:37.600
+Yep, that's switch one.
+
+00:06:37.600 --> 00:06:39.948
+Okay, once I've flipped
+that switch, what is the
+
+00:06:39.948 --> 00:06:42.100
+second cognitive mechanism
+I need to engage?
+
+00:06:42.160 --> 00:06:45.389
+The source material calls this
+the compliment rule, and I'd
+
+00:06:45.389 --> 00:06:48.400
+say it is arguably the most
+powerful tool in the entire
+
+00:06:48.400 --> 00:06:50.960
+seven hundred and five plus arsenal.
+Oh, okay.
+
+00:06:50.960 --> 00:06:54.297
+The question you ask yourself
+is this is calculating
+
+00:06:54.297 --> 00:06:57.120
+what does not happen
+faster than calculating
+
+00:06:57.120 --> 00:06:58.640
+what does happen?
+
+00:06:58.640 --> 00:07:01.520
+Honestly, that feels deeply
+counterintuitive to me.
+
+00:07:01.520 --> 00:07:03.120
+Most people feel that way at first.
+
+00:07:03.120 --> 00:07:06.246
+Yeah, because if someone asks me
+to find the probability of an
+
+00:07:06.246 --> 00:07:09.220
+event, my instinct is to look
+directly at the event itself.
+
+00:07:09.280 --> 00:07:12.160
+Which is exactly why test
+takers run out of time.
+
+00:07:12.160 --> 00:07:14.443
+Let's pull a concept
+from our quality control
+
+00:07:14.443 --> 00:07:16.320
+and manufacturing to illustrate this.
+
+00:07:16.320 --> 00:07:17.600
+Okay, let's hear it.
+
+00:07:17.600 --> 00:07:21.040
+Imagine you manage a factory
+floor producing microchips.
+
+00:07:21.040 --> 00:07:23.360
+A batch of a thousand
+chips is produced.
+
+00:07:23.360 --> 00:07:25.705
+You want to know the
+probability that there
+
+00:07:25.705 --> 00:07:27.940
+are defective chips
+in this entire batch.
+
+00:07:28.000 --> 00:07:31.192
+So I need to calculate the
+probability of there being one
+
+00:07:31.192 --> 00:07:34.160
+defective chip, then the
+probability of two defective
+
+00:07:34.160 --> 00:07:36.020
+chips, then three, then four.
+
+00:07:36.080 --> 00:07:37.360
+All the way up to a thousand.
+
+00:07:37.360 --> 00:07:38.720
+Yeah, that's insane.
+
+00:07:38.720 --> 00:07:41.707
+If you try to calculate the
+probability of every single
+
+00:07:41.707 --> 00:07:44.640
+failure state, one defect,
+two defects, three defects,
+
+00:07:44.640 --> 00:07:46.360
+up to a thousand, you will literally
+
+00:07:46.360 --> 00:07:48.080
+be doing math until the end of time.
+
+00:07:48.080 --> 00:07:52.080
+It's a massive sprawling calculation.
+But wait.
+
+00:07:52.080 --> 00:07:55.004
+In probability, the sum of
+all possible outcomes has
+
+00:07:55.004 --> 00:07:57.760
+to equal exactly one or a
+hundred percent, right?
+
+00:07:57.760 --> 00:07:59.220
+It's a closed universe.
+
+00:08:00.000 --> 00:08:02.560
+rough realization.
+It is a closed universe.
+
+00:08:02.560 --> 00:08:05.661
+So instead of counting the
+hundreds of ways a batch
+
+00:08:05.661 --> 00:08:08.640
+can have defects, what is
+the one single scenario
+
+00:08:08.640 --> 00:08:10.240
+you haven't accounted for?
+
+00:08:10.240 --> 00:08:12.771
+Uh the scenario where
+there are absolutely
+
+00:08:12.771 --> 00:08:15.600
+zero defects, like a perfect batch.
+Exactly.
+
+00:08:15.600 --> 00:08:18.451
+Finding the probability of
+zero defects is usually
+
+00:08:18.451 --> 00:08:20.960
+a single clean,
+straightforward calculation.
+
+00:08:20.960 --> 00:08:23.120
+Because it's just one scenario.
+Right.
+
+00:08:23.120 --> 00:08:26.080
+And once you have that number,
+you simply subtract it from one.
+
+00:08:26.080 --> 00:08:27.300
+Oh wow.
+
+00:08:27.360 --> 00:08:30.206
+If there is a five percent
+chance of the batch having zero
+
+00:08:30.206 --> 00:08:33.200
+defects, then it is mathematically
+guaranteed that there is a
+
+00:08:33.200 --> 00:08:37.200
+ninety five percent chance the
+batch has at least one defect.
+
+00:08:37.200 --> 00:08:39.680
+One minus the probability of none.
+
+00:08:39.680 --> 00:08:40.560
+Precisely.
+
+00:08:40.560 --> 00:08:43.280
+I totally see why this
+is a mental switch now.
+
+00:08:43.280 --> 00:08:45.680
+It's this fundamental
+shift in orientation.
+
+00:08:45.680 --> 00:08:46.800
+It really is.
+
+00:08:48.080 --> 00:08:50.000
+get, you're looking at
+the shadow it casts.
+
+00:08:50.000 --> 00:08:51.840
+You just find the negative space.
+
+00:08:51.840 --> 00:08:53.360
+That's a beautiful way to put it.
+
+00:08:53.360 --> 00:08:55.689
+And the master class
+guide provides a very
+
+00:08:55.689 --> 00:08:58.240
+specific trigger warning
+for this on the exam.
+
+00:08:58.240 --> 00:08:59.360
+What's the trigger?
+
+00:08:59.360 --> 00:09:02.332
+The moment your eyes read
+the phrase at least one in a
+
+00:09:02.332 --> 00:09:05.360
+quantitative problem, your
+brain must immediately short
+
+00:09:05.360 --> 00:09:07.120
+circuit your natural instincts.
+
+00:09:07.120 --> 00:09:10.400
+So no adding up one, two, or three.
+Exactly.
+
+00:09:10.400 --> 00:09:12.960
+You do not calculate
+one, two, or three.
+
+00:09:12.960 --> 00:09:15.360
+You instantly default
+to the compliment rule.
+
+00:09:15.360 --> 00:09:16.800
+One minus none.
+
+00:09:16.800 --> 00:09:19.120
+Okay, that makes perfect
+sense for probability.
+
+00:09:19.120 --> 00:09:21.902
+But the source material also
+dives really heavily into
+
+00:09:21.902 --> 00:09:25.200
+overlapping sets, which feels like
+a completely different animal
+
+00:09:25.200 --> 00:09:27.200
+to me.
+I can definitely feel that way.
+
+00:09:27.200 --> 00:09:29.431
+Let me be honest here,
+and I know I'm probably
+
+00:09:29.431 --> 00:09:31.760
+exposing my own system
+one flaws by saying this.
+
+00:09:31.760 --> 00:09:32.640
+We all have them.
+
+00:09:32.640 --> 00:09:35.335
+But whenever I see a problem
+that says, you know, group
+
+00:09:35.335 --> 00:09:38.080
+A likes this, group B likes
+that, some people like both.
+
+00:09:38.080 --> 00:09:41.040
+My brain immediately
+screams, Venn diagram.
+
+00:09:41.040 --> 00:09:42.960
+Oh, the Venn diagram.
+Yeah.
+
+00:09:42.960 --> 00:09:46.000
+I just want to draw two big
+overlapping circles on my paper.
+
+00:09:46.000 --> 00:09:48.451
+Look, the urge to draw a
+Venn diagram is deeply,
+
+00:09:48.451 --> 00:09:50.800
+deeply ingrained in us
+from elementary school.
+
+00:09:50.800 --> 00:09:51.600
+It really is.
+
+00:09:51.600 --> 00:09:54.245
+It's a great tool for
+illustrating basic
+
+00:09:54.245 --> 00:09:56.560
+set theory to like a fourth grader.
+
+00:09:56.560 --> 00:10:01.280
+But for a seven oh five Oval exam
+question, it is a death trap.
+
+00:10:01.280 --> 00:10:02.880
+A death trap.
+Why?
+
+00:10:02.880 --> 00:10:04.936
+I mean, I've solved plenty of basic
+
+00:10:04.936 --> 00:10:07.520
+overlapping set problems
+with those circles.
+
+00:10:07.520 --> 00:10:08.960
+Sure, for basic problems.
+
+00:10:08.960 --> 00:10:10.694
+You put the overlap in the middle,
+
+00:10:10.694 --> 00:10:13.040
+you subtract it from the
+sides, it just works.
+
+00:10:13.040 --> 00:10:15.828
+It works beautifully when
+the test gives you neat
+
+00:10:15.828 --> 00:10:18.900
+whole numbers and provides
+all the variables up front.
+
+00:10:18.960 --> 00:10:21.120
+Which they don't do on
+the hard questions.
+
+00:10:21.120 --> 00:10:23.920
+Exactly.
+Elite level questions don't do that.
+
+00:10:23.920 --> 00:10:26.560
+They deal in abstractions.
+Like what?
+
+00:10:26.560 --> 00:10:28.560
+Give me an example.
+Okay.
+
+00:10:28.560 --> 00:10:31.293
+What if I tell you that forty percent
+
+00:10:31.293 --> 00:10:34.100
+of a company's
+customers buy software?
+
+00:10:34.240 --> 00:10:36.240
+Seventy percent buy hardware.
+
+00:10:36.240 --> 00:10:38.910
+And the number of
+people who buy both is
+
+00:10:38.910 --> 00:10:41.780
+twice the number of
+people who buy neither.
+
+00:10:42.080 --> 00:10:42.720
+Oh man.
+
+00:10:42.720 --> 00:10:45.520
+Okay, I'm trying to visualize
+that in circles right now.
+
+00:10:45.520 --> 00:10:46.160
+Good luck.
+
+00:10:46.160 --> 00:10:49.380
+The middle overlapping
+sliver is two X
+
+00:10:49.920 --> 00:10:52.460
+and the neither group
+Wait, where does the
+
+00:10:52.460 --> 00:10:54.880
+neither group even go
+in a Venn diagram?
+
+00:10:54.880 --> 00:10:58.080
+It just floats out there in the
+empty space outside the circles.
+
+00:10:58.080 --> 00:10:58.400
+Right.
+
+00:10:58.400 --> 00:11:01.286
+So I have a float X
+outside, a two X inside
+
+00:11:01.286 --> 00:11:04.240
+the little sliver,
+and then the main circles
+
+00:11:04.240 --> 00:11:07.200
+are what, forty percent minus two X?
+
+00:11:07.200 --> 00:11:08.640
+It gets messy fast.
+
+00:11:08.640 --> 00:11:10.320
+This is getting incredibly messy.
+
+00:11:10.320 --> 00:11:13.415
+My scratch paper is literally
+just g to be a scribble of
+
+00:11:13.415 --> 00:11:16.400
+algebraic expressions crammed
+into tiny curved spaces.
+
+00:11:16.400 --> 00:11:19.520
+And that is exactly when test
+takers drop a negative sign.
+
+00:11:19.520 --> 00:11:23.040
+Or they forget about the floating
+neither variable entirely.
+
+00:11:23.040 --> 00:11:25.840
+Because it's not actually in a box.
+Right.
+
+00:11:25.840 --> 00:11:29.840
+The visual structure of a Venn
+diagram is conceptually loose.
+
+00:11:29.840 --> 00:11:33.254
+So the masterclass guide
+introduces a replacement
+
+00:11:33.254 --> 00:11:36.180
+framework that is
+mathematically rigorous.
+
+00:11:36.240 --> 00:11:37.840
+Okay, I'm ready.
+What is it?
+
+00:11:37.840 --> 00:11:41.280
+It's called the two by
+two double set matrix.
+
+00:11:41.280 --> 00:11:43.360
+A matrix.
+Like a spreadsheet.
+
+00:11:43.360 --> 00:11:46.240
+It operates exactly like
+an accounting spreadsheet.
+
+00:11:46.240 --> 00:11:49.300
+Data scientists actually
+use a very similar concept
+
+00:11:49.300 --> 00:11:52.240
+called a confusion matrix
+when evaluating machine
+
+00:11:52.240 --> 00:11:53.860
+learning algorithms.
+
+00:11:53.920 --> 00:11:55.757
+Oh, like tracking true positives,
+
+00:11:55.757 --> 00:11:58.240
+false positives, that kind of thing?
+Exactly.
+
+00:11:58.240 --> 00:12:00.320
+Tru negatives and false negatives.
+.
+
+00:12:00.320 --> 00:12:02.375
+We are going to apply that same
+
+00:12:02.375 --> 00:12:04.960
+rigorous structure
+to overlapping sets.
+
+00:12:04.960 --> 00:12:05.360
+Okay.
+
+00:12:05.360 --> 00:12:08.948
+Walk me through building this matrix,
+because if I'm abandoning
+
+00:12:08.948 --> 00:12:12.080
+my circles today, I need a
+tool I can trust implicitly.
+
+00:12:12.080 --> 00:12:13.200
+Fair enough.
+
+00:12:13.200 --> 00:12:16.960
+Draw a simple grid on your paper,
+like a tic tac toe board.
+
+00:12:16.960 --> 00:12:18.820
+Okay.
+Drawing it.
+
+00:12:19.040 --> 00:12:22.240
+Let's use your example
+of a customer base.
+
+00:12:22.240 --> 00:12:25.920
+We have two distinct categories,
+software and hardware.
+
+00:12:25.920 --> 00:12:26.560
+Right.
+
+00:12:26.560 --> 00:12:29.840
+The rows will represent our
+first category, software.
+
+00:12:29.840 --> 00:12:32.640
+Label the top row buys software.
+
+00:12:32.640 --> 00:12:33.600
+Got it.
+
+00:12:33.600 --> 00:12:36.640
+Label the second row,
+does not buy software.
+
+00:12:36.640 --> 00:12:38.080
+Simple enough.
+
+00:12:38.080 --> 00:12:39.760
+Software, not software.
+
+00:12:39.760 --> 00:12:41.200
+Now for the columns.
+
+00:12:41.200 --> 00:12:43.680
+The columns represent
+the second category.
+
+00:12:43.680 --> 00:12:47.040
+Label the first column buys hardware.
+Okay.
+
+00:12:47.040 --> 00:12:50.160
+Label the second column
+does not buy hardware.
+
+00:12:50.160 --> 00:12:53.680
+So the columns are
+hardware, not hardware.
+
+00:12:53.680 --> 00:12:55.991
+This creates basically
+four intersecting
+
+00:12:55.991 --> 00:12:58.480
+boxes in the middle of our grid.
+Yes.
+
+00:12:58.480 --> 00:13:00.563
+And those four inner boxes represent
+
+00:13:00.563 --> 00:13:02.820
+every possible
+combination of customer.
+
+00:13:02.880 --> 00:13:04.800
+Let me see if I can map them.
+Go ahead.
+
+00:13:04.800 --> 00:13:07.779
+The top left box where the
+software row meets the
+
+00:13:07.779 --> 00:13:10.880
+hardware column, that's for
+customers who buy both.
+
+00:13:10.880 --> 00:13:11.680
+Exactly.
+
+00:13:11.680 --> 00:13:13.883
+And below that would
+be customers who do
+
+00:13:13.883 --> 00:13:16.560
+not buy software but do buy hardware.
+Correct.
+
+00:13:16.560 --> 00:13:18.176
+And the top right
+box is for customers
+
+00:13:18.176 --> 00:13:19.920
+who buy software but
+do not buy hardware.
+
+00:13:19.920 --> 00:13:21.040
+Okay, I see the pattern.
+
+00:13:21.040 --> 00:13:23.440
+And crucially, look at
+the bottom right box.
+
+00:13:23.440 --> 00:13:24.960
+What is the intersection there?
+
+00:13:24.960 --> 00:13:26.991
+That's the intersection of the not
+
+00:13:26.991 --> 00:13:29.440
+software row and the
+not hardware column.
+
+00:13:29.440 --> 00:13:32.740
+So that box is strictly for
+the customers who buy neither.
+
+00:13:32.800 --> 00:13:33.440
+Boom.
+
+00:13:33.440 --> 00:13:35.693
+Notice how the neither
+group is no longer
+
+00:13:35.693 --> 00:13:38.000
+just f floating in
+space outside a circle.
+
+00:13:38.000 --> 00:13:38.480
+Yeah.
+
+00:13:38.480 --> 00:13:42.080
+It has a dedicated structural
+home inside the matrix.
+
+00:13:42.080 --> 00:13:44.560
+It forces you to acknowledge
+that demographic.
+
+00:13:44.560 --> 00:13:45.700
+I see that.
+
+00:13:45.760 --> 00:13:47.592
+But how does this actually help me
+
+00:13:47.592 --> 00:13:49.640
+solve the algebraic
+mess from earlier?
+
+00:13:49.640 --> 00:13:51.820
+Because we add one
+final column on the far
+
+00:13:51.820 --> 00:13:54.000
+right for totals,
+and one final row at the
+
+00:13:54.000 --> 00:13:56.880
+very bottom for totals.
+Okay.
+Totals.
+
+00:13:56.880 --> 00:14:00.180
+The absolute bottom right corner
+of the entire grid is the grand
+
+00:14:01.600 --> 00:14:03.760
+Like the one hundred percent box.
+Right.
+
+00:14:03.760 --> 00:14:06.400
+And here's the absolute
+magic of the matrix.
+
+00:14:06.400 --> 00:14:10.800
+Every single row must add up
+horizontally to equal its total.
+
+00:14:10.800 --> 00:14:11.760
+Oh wow.
+
+00:14:11.760 --> 00:14:16.560
+And every single column must add
+up vertically to equal its total.
+
+00:14:16.560 --> 00:14:18.400
+That's a self balancing equation.
+
+00:14:18.400 --> 00:14:20.960
+It completely removes
+the conceptual fog.
+
+00:14:20.960 --> 00:14:23.880
+If you have missing data,
+the matrix practically highlights
+
+00:14:23.880 --> 00:14:26.800
+the empty box for you, showing
+you exactly what you need to
+
+00:14:26.800 --> 00:14:29.840
+solve for using just simple
+addition or subtraction.
+
+00:14:29.840 --> 00:14:30.880
+That is amazing.
+
+00:14:30.880 --> 00:14:32.960
+You aren't guessing where
+a variable belongs.
+
+00:14:32.960 --> 00:14:35.840
+The structure literally
+dictates its location.
+
+00:14:35.840 --> 00:14:36.800
+Exactly.
+
+00:14:36.800 --> 00:14:39.268
+So we've established
+the mental switches,
+
+00:14:39.268 --> 00:14:42.640
+permutation versus combination,
+and the complement rule.
+
+00:14:42.640 --> 00:14:44.942
+And we've upgraded
+our visual model from
+
+00:14:44.942 --> 00:14:47.360
+the Venn diagram to
+the two by two matrix.
+
+00:14:47.360 --> 00:14:48.960
+Those are the foundations, yes.
+
+00:14:48.960 --> 00:14:50.999
+Now the source material
+moves into the
+
+00:14:50.999 --> 00:14:53.360
+underlying formulas that
+power these models.
+
+00:14:53.360 --> 00:14:56.000
+And I want to push back a
+little here, if that's okay.
+
+00:14:56.000 --> 00:14:56.800
+Please do.
+
+00:14:56.800 --> 00:14:58.983
+Because earlier you
+mentioned that combinations
+
+00:14:58.983 --> 00:15:01.120
+are like a blender where
+order doesn't matter.
+
+00:15:01.120 --> 00:15:02.240
+Right.
+The smoothie.
+
+00:15:02.240 --> 00:15:05.230
+But the formula for
+combinations, what they
+
+00:15:05.230 --> 00:15:08.080
+call NCR, it seems
+incredibly complex for
+
+00:15:08.080 --> 00:15:09.540
+just a blender.
+
+00:15:09.600 --> 00:15:11.440
+Let's unpack the formula then.
+
+00:15:11.440 --> 00:15:15.136
+The standard equation
+for NCR is n factorial,
+
+00:15:15.136 --> 00:15:17.600
+which is an exclamation point,
+
+00:15:17.600 --> 00:15:21.700
+divided by the product of R
+and the quantity n minus R.
+
+00:15:21.760 --> 00:15:23.360
+See, that's exactly what I mean.
+
+00:15:23.360 --> 00:15:26.720
+If I just want a generic committee
+of three people from a group
+
+00:15:26.720 --> 00:15:29.760
+of ten, why am I dealing with
+factorials in the numerator
+
+00:15:29.760 --> 00:15:31.040
+and the denominator?
+
+00:15:31.040 --> 00:15:34.020
+It looks scary,
+but it's very logical.
+
+00:15:34.160 --> 00:15:36.080
+Let's slow down and break it down.
+
+00:15:36.080 --> 00:15:39.151
+A factorial mathematically
+just means multiplying
+
+00:15:39.151 --> 00:15:42.160
+a number by every whole
+integer below it, right?
+
+00:15:42.160 --> 00:15:42.880
+That's right.
+
+00:15:42.880 --> 00:15:45.651
+So five factorial is five
+times four times three
+
+00:15:45.651 --> 00:15:48.480
+times two times one,
+which is one hundred twenty.
+
+00:15:48.480 --> 00:15:49.440
+Spot on.
+
+00:15:49.440 --> 00:15:54.160
+So in our committee example,
+n is the total pool of people.
+
+00:15:54.160 --> 00:15:56.880
+Ten people.
+So the numerator is ten.
+
+00:15:56.880 --> 00:15:57.920
+Yes.
+
+00:15:57.920 --> 00:16:01.680
+And R is the number of people we
+are selecting for the committee.
+
+00:16:01.680 --> 00:16:02.640
+Three people.
+
+00:16:02.640 --> 00:16:05.813
+So the denominator involves
+three factorial and ten
+
+00:16:05.813 --> 00:16:08.800
+minus three factorial,
+which is seven factorial.
+
+00:16:08.800 --> 00:16:09.600
+Perfect.
+
+00:16:09.600 --> 00:16:12.618
+So your full equation is
+ten factorial divided by
+
+00:16:12.618 --> 00:16:15.760
+the product of three factorial
+and seven factorial.
+
+00:16:15.760 --> 00:16:17.760
+Okay, here is where I
+get confused, though.
+
+00:16:17.760 --> 00:16:20.960
+If I calculate just ten
+factorial divided by seven
+
+00:16:20.960 --> 00:16:23.840
+factorial, that gives
+me ten times nine times
+
+00:16:23.840 --> 00:16:25.680
+eight, which is seven hundred twenty.
+
+00:16:25.680 --> 00:16:27.140
+Which is correct, math.
+
+00:16:27.200 --> 00:16:29.920
+But that's the formula for
+a permutation, isn't it?
+
+00:16:29.920 --> 00:16:32.080
+That's calculating how
+many ways I can pick a
+
+00:16:32.080 --> 00:16:34.240
+president, a vice president,
+and a treasurer.
+
+00:16:34.240 --> 00:16:36.180
+You're exactly halfway there.
+
+00:16:36.400 --> 00:16:39.012
+10 factorial divided by
+7 factorial calculates
+
+00:16:39.012 --> 00:16:41.680
+the permutations.
+It assumes the order matters.
+
+00:16:42.000 --> 00:16:42.560
+Okay.
+
+00:16:42.560 --> 00:16:45.597
+It assumes that a committee
+of Alice, Bob, and Charlie is
+
+00:16:45.597 --> 00:16:49.060
+completely different from a committee
+of Charlie, Alice, and Bob.
+
+00:16:49.200 --> 00:16:53.040
+But for a generic committee,
+they are the exact same group.
+
+00:16:53.040 --> 00:16:55.787
+So by using the permutation
+formula, I'm massively
+
+00:16:55.787 --> 00:16:58.260
+overcounting the number
+of unique committees.
+
+00:16:58.320 --> 00:16:59.200
+Exactly.
+
+00:16:59.200 --> 00:17:02.800
+So my question to you is by
+how much are you overcounting?
+
+00:17:02.800 --> 00:17:04.640
+Let's see.
+
+00:17:04.640 --> 00:17:08.960
+How many ways can Alice, Bob,
+and Charlie arrange themselves?
+
+00:17:08.960 --> 00:17:12.660
+They have three slots,
+so that's three factorial.
+
+00:17:12.720 --> 00:17:15.600
+Which is three times two times one.
+
+00:17:15.600 --> 00:17:18.640
+They can arrange themselves
+in six different ways.
+
+00:17:18.640 --> 00:17:20.720
+This right here is
+the critical insight.
+
+00:17:20.720 --> 00:17:23.729
+Every single unique committee
+of three people was
+
+00:17:23.729 --> 00:17:26.800
+counted six times in your
+permutation calculation.
+
+00:17:26.800 --> 00:17:27.680
+Wow.
+Yeah.
+
+00:17:27.680 --> 00:17:30.206
+You counted Alice,
+Bob, Charlie, Alice,
+
+00:17:30.206 --> 00:17:33.120
+Charlie, Bob, Bob, Alice,
+Charlie, and so on.
+
+00:17:33.120 --> 00:17:35.944
+To find the true number
+of unique unordered
+
+00:17:35.944 --> 00:17:38.900
+combinations, what must
+you do to your total?
+
+00:17:38.960 --> 00:17:40.640
+I have to divide it by six.
+
+00:17:40.640 --> 00:17:43.620
+I have to divide out all those
+internal rearrangements.
+
+00:17:43.680 --> 00:17:45.877
+And what is six mathematically
+
+00:17:45.877 --> 00:17:48.660
+represented as in
+this exact scenario?
+
+00:17:48.800 --> 00:17:53.700
+It's three factorial,
+which is wait, which is R.
+
+00:17:54.320 --> 00:17:56.649
+Ah, that's why the
+R is sitting in the
+
+00:17:56.649 --> 00:17:59.040
+denominator of the
+combination formula.
+
+00:17:59.040 --> 00:18:00.880
+It is literally an unscrambler.
+
+00:18:00.880 --> 00:18:03.680
+It just divides out the
+overcounted permutations.
+
+00:18:03.680 --> 00:18:04.640
+You nailed it.
+
+00:18:04.640 --> 00:18:08.400
+Without that R in the denominator,
+you are building a lock.
+
+00:18:08.400 --> 00:18:12.640
+By dividing by R, you turn
+the lock into a blender.
+
+00:18:12.640 --> 00:18:14.180
+That is so cool.
+
+00:18:14.240 --> 00:18:17.940
+It mathematically erases the
+concept of order from the equation.
+
+00:18:18.000 --> 00:18:19.940
+That is genuinely brilliant.
+
+00:18:20.000 --> 00:18:22.547
+When you actually understand
+why the R is there,
+
+00:18:22.547 --> 00:18:25.040
+you don't have to blindly
+memorize the formula.
+
+00:18:25.040 --> 00:18:27.840
+You can just logic your
+way into it on test day.
+
+00:18:27.840 --> 00:18:29.140
+And that's the goal.
+
+00:18:29.200 --> 00:18:32.415
+The master class guide
+also provides an algebraic
+
+00:18:32.415 --> 00:18:35.040
+master formula for
+overlapping sets that
+
+00:18:35.040 --> 00:18:38.080
+serves as an alternative to
+drawing the two by two matrix.
+
+00:18:38.080 --> 00:18:40.160
+Oh, an alternative.
+It is.
+Okay.
+
+00:18:40.160 --> 00:18:44.400
+Total equals A plus B
+plus both plus neither.
+
+00:18:44.400 --> 00:18:47.680
+Let's put that formula through the
+exact same logical stress test.
+
+00:18:47.680 --> 00:18:50.564
+Let's do it If I want to find
+the total population of our
+
+00:18:50.564 --> 00:18:53.600
+tech customers from earlier,
+why can't I just add the people
+
+00:18:53.600 --> 00:18:58.020
+who buy software, group A, to the
+people who buy hardware, group B?
+
+00:18:58.080 --> 00:18:59.680
+Think about the actual data.
+
+00:18:59.680 --> 00:19:02.435
+If you pull a list of all
+software buyers and a
+
+00:19:02.435 --> 00:19:05.600
+separate list of all hardware
+buyers, and just add the
+
+00:19:05.600 --> 00:19:08.364
+two lists together, what
+happens to the customer
+
+00:19:08.364 --> 00:19:11.300
+who buys both a laptop and
+a software subscription?
+
+00:19:11.440 --> 00:19:13.280
+Well they are on both lists.
+
+00:19:13.280 --> 00:19:15.346
+So when I add the
+lists together, I just
+
+00:19:15.346 --> 00:19:17.360
+counted that exact
+same customer twice.
+
+00:19:17.360 --> 00:19:18.960
+You've created a double count.
+
+00:19:18.960 --> 00:19:21.120
+How do you mathematically
+correct a double count?
+
+00:19:21.120 --> 00:19:22.880
+You subtract the overlap once.
+
+00:19:22.880 --> 00:19:27.840
+So total equals A plus
+B minus the both group.
+
+00:19:27.840 --> 00:19:29.520
+That brings the count
+back to reality.
+
+00:19:29.520 --> 00:19:30.240
+Exactly.
+
+00:19:30.240 --> 00:19:31.760
+But wait, what about
+the neither group?
+
+00:19:31.760 --> 00:19:33.128
+Like the people who just walked into
+
+00:19:33.128 --> 00:19:34.420
+the store and bought a coffee mug.
+
+00:19:34.480 --> 00:19:35.899
+They aren't on the software list and
+
+00:19:35.899 --> 00:19:37.200
+they aren't on the hardware list.
+
+00:19:37.200 --> 00:19:40.160
+So right now your equation
+completely ignores them.
+
+00:19:40.160 --> 00:19:41.120
+Oh I see.
+
+00:19:41.120 --> 00:19:42.659
+But there is still
+a part of the total
+
+00:19:42.659 --> 00:19:44.320
+customer base walking
+through your doors.
+
+00:19:44.320 --> 00:19:46.880
+So I have to add them
+back in at the very end.
+
+00:19:46.880 --> 00:19:50.880
+Total equals A plus B
+minus both plus neither.
+
+00:19:50.880 --> 00:19:51.840
+There it is.
+
+00:19:51.840 --> 00:19:54.681
+It's not just a random
+string of variables, it's a
+
+00:19:54.681 --> 00:19:57.920
+logical narrative of correcting
+double counts and finding
+
+00:19:57.920 --> 00:19:59.360
+missing populations.
+
+00:19:59.360 --> 00:20:01.680
+The theory makes perfect
+sense in a vacuum.
+
+00:20:01.680 --> 00:20:03.902
+Right.
+But understanding the theory isn't
+
+00:20:03.902 --> 00:20:05.760
+what earns a seven
+oh five plus score.
+
+00:20:05.760 --> 00:20:06.880
+Right.
+You have to apply it.
+
+00:20:06.880 --> 00:20:09.927
+The true test is how these
+frameworks hold up when a complex
+
+00:20:09.927 --> 00:20:12.720
+question is staring you down
+and that clock is ticking.
+
+00:20:12.720 --> 00:20:14.080
+Let's put them to the test, then.
+
+00:20:14.080 --> 00:20:16.907
+The master class guide
+provides three specific worked
+
+00:20:16.907 --> 00:20:20.160
+examples ranging from six oh
+five level foundational problems
+
+00:20:20.160 --> 00:20:22.640
+to seven oh five plus
+elite challenges.
+
+00:20:22.640 --> 00:20:23.840
+Let's look at the first one.
+Yeah.
+
+00:20:23.840 --> 00:20:26.320
+They call it the core
+605 coin flip.
+
+00:20:26.320 --> 00:20:28.560
+The total staple of
+probability testing.
+
+00:20:28.560 --> 00:20:28.800
+Right.
+
+00:20:28.800 --> 00:20:32.080
+So the setup is a fair coin
+is flipped four times.
+
+00:20:32.080 --> 00:20:34.880
+What is the probability of
+getting at least one heads?
+
+00:20:34.880 --> 00:20:35.360
+Okay.
+
+00:20:35.360 --> 00:20:38.563
+If I'm approaching this with my
+flawed system one additive thinking,
+
+00:20:38.563 --> 00:20:41.200
+I'm going to start by figuring
+out the total universe of
+
+00:20:41.200 --> 00:20:42.000
+outcomes.
+
+00:20:42.000 --> 00:20:46.160
+Two possibilities per flip, four
+flips, so two to the power of four.
+
+00:20:46.160 --> 00:20:48.000
+That's sixteen total timelines.
+
+00:20:48.000 --> 00:20:48.880
+And you are already
+
+00:20:48.880 --> 00:20:52.720
+10 seconds and you haven't
+calculated a single probability yet.
+
+00:20:52.720 --> 00:20:53.280
+Yep.
+
+00:20:53.280 --> 00:20:55.606
+Then because I want at
+least one heads, I might
+
+00:20:55.606 --> 00:20:58.080
+actually try to list them
+out on my scratch paper.
+
+00:21:00.560 --> 00:21:01.520
+Just burning time.
+
+00:21:01.520 --> 00:21:04.240
+I'd realize pretty quickly
+that almost all of these
+
+00:21:04.240 --> 00:21:06.640
+sixteen timelines contain
+at least one heads.
+
+00:21:06.640 --> 00:21:09.600
+The only one that doesn't is
+tails, tails, tails, tails.
+
+00:21:09.600 --> 00:21:13.280
+So out of sixteen timelines,
+one fails the condition, leaving
+
+00:21:13.280 --> 00:21:14.080
+15 to pass.
+
+00:21:14.080 --> 00:21:16.160
+Your probability is
+fifteen sixteenths.
+
+00:21:16.160 --> 00:21:16.880
+Exactly.
+
+00:21:16.880 --> 00:21:19.976
+You arrived at the correct answer,
+but the cognitive load
+
+00:21:19.976 --> 00:21:22.800
+required to map that out is
+completely unsustainable
+
+00:21:22.800 --> 00:21:24.320
+for a two hour exam.
+
+00:21:24.320 --> 00:21:26.880
+What is the seven oh
+five plus reflex?
+
+00:21:26.880 --> 00:21:28.701
+Okay, the reflex kicks in the moment
+
+00:21:28.701 --> 00:21:30.320
+my eyes read the trigger phrase.
+
+00:21:30.320 --> 00:21:32.320
+At least one.
+Yes.
+
+00:21:32.320 --> 00:21:34.560
+Immediately stop trying
+to map out sixteen lines.
+
+00:21:34.560 --> 00:21:37.200
+I flip switch number two,
+the compliment rule.
+
+00:21:37.200 --> 00:21:39.940
+One minus the probability of none.
+
+00:21:40.080 --> 00:21:41.860
+Execute the math for me.
+
+00:21:41.920 --> 00:21:45.440
+None means getting zero heads,
+which means getting all tails.
+
+00:21:45.440 --> 00:21:46.000
+Right.
+
+00:21:46.000 --> 00:21:49.360
+The probability of getting a
+tail on one flip is one half.
+
+00:21:49.360 --> 00:21:52.000
+Because the flips are independent,
+I just multiply them.
+
+00:21:52.000 --> 00:21:54.400
+One half times one half times
+one half times one half.
+
+00:21:54.400 --> 00:21:55.040
+Which is?
+
+00:21:55.040 --> 00:21:58.400
+That's one half to the power of
+four, which is one sixteenth.
+
+00:21:58.400 --> 00:22:00.560
+I subtract that from one.
+One1 minus
+
+00:22:00.560 --> 00:22:01.760
+1 sixteenth equals
+
+00:22:01.760 --> 00:22:02.880
+15 sixteenths.
+
+00:22:02.880 --> 00:22:04.480
+And how long did that take?
+
+00:22:04.480 --> 00:22:06.800
+I don't need to know there
+are sixteen total timelines.
+
+00:22:06.800 --> 00:22:08.640
+I just calculate the
+single failure state.
+
+00:22:08.640 --> 00:22:10.980
+That literally takes five seconds.
+
+00:22:11.120 --> 00:22:13.920
+That is the power of the
+framework right there.
+
+00:22:13.920 --> 00:22:16.000
+But let's escalate the difficulty.
+
+00:22:16.000 --> 00:22:18.796
+The guide presents
+example two as a six
+
+00:22:18.796 --> 00:22:21.520
+fifty-five hard
+combinatorics problem.
+
+00:22:21.520 --> 00:22:24.800
+Oh, this is the executive seating
+scenario we open the show with.
+
+00:22:24.800 --> 00:22:25.280
+It is.
+
+00:22:25.280 --> 00:22:28.523
+Five executives, five chairs,
+but Alice and Bob,
+
+00:22:28.523 --> 00:22:31.360
+or the CEO and CFO in
+our earlier example,
+
+00:22:31.360 --> 00:22:33.360
+must sit next to each other.
+Right.
+
+00:22:33.360 --> 00:22:35.907
+The guide notes that drawing
+out all the little chairs and
+
+00:22:35.907 --> 00:22:37.619
+calculating every
+possible position for
+
+00:22:37.619 --> 00:22:39.920
+Alice and Bob takes the average test
+taker about
+
+00:22:39.920 --> 00:22:41.220
+120 seconds.
+
+00:22:41.280 --> 00:22:45.280
+And honestly, it leaves
+room for arithmetic error.
+
+00:22:45.280 --> 00:22:48.400
+The guide introduces an
+eighteen second shortcut for
+
+00:22:48.400 --> 00:22:51.520
+this exact constraint known
+as the glue block trick.
+
+00:22:51.520 --> 00:22:54.320
+How does the glue block
+actually function mechanically?
+
+00:22:54.320 --> 00:22:55.920
+Like what am I doing on the page?
+
+00:22:55.920 --> 00:22:59.252
+When a problem mandates
+the two separate entities
+
+00:22:59.252 --> 00:23:02.720
+remain adjacent, you just
+remove their independent.
+
+00:23:02.720 --> 00:23:07.680
+You mentally glue them together
+to form a single super block.
+
+00:23:07.680 --> 00:23:09.571
+Okay, so I take Alice and Bob and
+
+00:23:09.571 --> 00:23:11.920
+literally glue them
+into a single entity.
+
+00:23:11.920 --> 00:23:15.520
+Let's call this new entity Alibob.
+Alibob.
+
+00:23:15.520 --> 00:23:18.160
+I love it.
+Let's recount our inventory.
+
+00:23:18.160 --> 00:23:20.640
+We originally had five
+distinct executives.
+
+00:23:20.640 --> 00:23:21.120
+Right.
+
+00:23:21.120 --> 00:23:24.160
+We fused Alice and Bob
+into one super block.
+
+00:23:24.160 --> 00:23:26.160
+We still have executives C, D, and E
+
+00:23:26.160 --> 00:23:28.160
+standing around waiting for a chair.
+
+00:23:28.160 --> 00:23:31.620
+How many distinct objects
+are you arranging right now?
+
+00:23:31.760 --> 00:23:36.160
+I have the Alibob super
+block plus C plus D plus E.
+
+00:23:36.160 --> 00:23:37.840
+That's four objects total.
+
+00:23:37.840 --> 00:23:41.200
+And how many ways can you arrange
+four distinct objects in a row?
+
+00:23:41.200 --> 00:23:43.920
+Order matters here,
+so it's a basic permutation.
+
+00:23:43.920 --> 00:23:45.520
+That's just four factorial.
+
+00:23:45.520 --> 00:23:48.800
+Four times three times two times
+one, which is twenty four ways.
+
+00:23:48.800 --> 00:23:50.640
+Stop right there.
+Uh oh.
+
+00:23:50.640 --> 00:23:52.708
+This is where eighty percent of test
+
+00:23:52.708 --> 00:23:55.120
+takers who know the
+glue block trick fail.
+
+00:23:55.120 --> 00:23:56.800
+They calculate twenty four.
+
+00:23:56.800 --> 00:23:58.706
+They see twenty four in the multiple
+
+00:23:58.706 --> 00:24:00.560
+choice options, and they select it.
+
+00:24:00.560 --> 00:24:03.600
+Why is twenty four wrong?
+Wait.
+Let me think.
+
+00:24:03.600 --> 00:24:06.576
+If I have the Ali Bob
+Superblock sitting in the first
+
+00:24:06.576 --> 00:24:09.440
+two chairs, the prompt just
+said Alice and Bob have
+
+00:24:09.440 --> 00:24:11.120
+to sit next to each other.
+Right.
+
+00:24:11.120 --> 00:24:12.737
+It never actually said Alice had to
+
+00:24:12.737 --> 00:24:15.120
+be on the left and Bob on the right.
+Exactly.
+
+00:24:15.120 --> 00:24:17.970
+You built the super block as bracket
+
+00:24:17.970 --> 00:24:20.900
+Alice Bob, but Bracket Bob dash Alice
+
+00:24:20.960 --> 00:24:23.600
+perfectly satisfies the
+conditions of the prompt as well.
+
+00:24:23.600 --> 00:24:25.200
+It's like a three legged race.
+
+00:24:25.200 --> 00:24:27.280
+You tie Alice and
+Bob's ankles together.
+
+00:24:27.280 --> 00:24:29.458
+For the whole race,
+they are one entity,
+
+00:24:29.458 --> 00:24:31.200
+taking up one lane on the track.
+
+00:24:31.200 --> 00:24:32.560
+That's the macro arrangement.
+
+00:24:32.560 --> 00:24:34.420
+But when the race is over,
+you have to look at
+
+00:24:34.420 --> 00:24:36.240
+who was on the left and
+who was on the right.
+
+00:24:36.240 --> 00:24:36.880
+Exactly.
+
+00:24:36.880 --> 00:24:40.960
+The guy calls this vital
+final step the unglue.
+
+00:24:40.960 --> 00:24:42.957
+You must account for
+the internal micro
+
+00:24:42.957 --> 00:24:44.800
+arrangements within the super block.
+
+00:24:44.800 --> 00:24:47.920
+So how many ways can Alice
+and Bob arrange themselves?
+
+00:24:47.920 --> 00:24:49.520
+Two people, two spots.
+
+00:24:49.520 --> 00:24:53.600
+That's two factorial, which is
+just two times one, so two ways.
+
+00:24:53.600 --> 00:24:54.080
+Right.
+
+00:24:54.080 --> 00:24:56.615
+I take my macro arrangement
+of twenty four and
+
+00:24:56.615 --> 00:24:59.040
+multiply it by the micro
+arrangement of two.
+
+00:24:59.040 --> 00:25:00.960
+Twenty four times two is forty-eight.
+
+00:25:00.960 --> 00:25:03.280
+There are forty-eight possible
+seating arrangements.
+
+00:25:03.280 --> 00:25:06.075
+If you internalize
+the glue block trick,
+
+00:25:06.075 --> 00:25:09.360
+glue them, arrange the
+macro, unglue the micro.
+
+00:25:09.360 --> 00:25:12.560
+You bypass the entire process
+of drawing ch chairs.
+
+00:25:12.560 --> 00:25:13.840
+It is a foolproof
+
+00:25:13.840 --> 00:25:15.520
+18 second algorithm.
+
+00:25:15.520 --> 00:25:17.600
+Okay, let's tackle the final example.
+
+00:25:17.600 --> 00:25:21.760
+The seven oh five plus elite
+overlapping sets problem.
+
+00:25:21.760 --> 00:25:24.200
+This one is tricky.
+This one always scrambles my brain
+
+00:25:24.200 --> 00:25:25.680
+because of the cognitive overload.
+
+00:25:25.680 --> 00:25:26.960
+Okay, here it is.
+
+00:25:26.960 --> 00:25:30.002
+In a class of sixty
+MBA students, thirty
+
+00:25:30.002 --> 00:25:33.120
+eight speak Spanish,
+thirty speak French,
+
+00:25:33.120 --> 00:25:35.280
+and ten speak neither language.
+
+00:25:35.280 --> 00:25:37.540
+How many students speak both?
+
+00:25:37.600 --> 00:25:40.561
+If you try to logic your way
+through this using conceptual
+
+00:25:40.561 --> 00:25:42.960
+reasoning, it's a massive
+multi-step nightmare.
+
+00:25:42.960 --> 00:25:43.760
+It really is.
+
+00:25:43.760 --> 00:25:46.141
+You have to subtract the
+neither group from the
+
+00:25:46.141 --> 00:25:48.320
+total to find the active
+language speakers.
+
+00:25:48.320 --> 00:25:51.680
+Then you have to add the Spanish
+and French speakers together.
+
+00:25:51.680 --> 00:25:53.782
+Then you have to subtract
+your first number
+
+00:25:53.782 --> 00:25:56.080
+from your second number
+to isolate the overlap.
+
+00:25:56.080 --> 00:25:57.936
+I can literally feel
+my working memory
+
+00:25:57.936 --> 00:25:59.840
+crashing just listening
+to those steps.
+
+00:25:59.840 --> 00:26:02.204
+By the time I get to the
+third calculation, I'll have
+
+00:26:02.204 --> 00:26:04.880
+completely forgotten what the
+first number even represented.
+
+00:26:04.880 --> 00:26:07.360
+Which is exactly why we
+use the master formula.
+
+00:26:07.360 --> 00:26:10.560
+We don't reason through it,
+we just execute the structure.
+
+00:26:10.560 --> 00:26:14.240
+Total equals A plus B
+minus both plus neither.
+
+00:26:14.240 --> 00:26:17.280
+Plug the variables directly into
+the equation from the prompt.
+
+00:26:17.280 --> 00:26:18.560
+What is the total?
+
+00:26:18.560 --> 00:26:20.560
+The class has sixty students.
+
+00:26:20.560 --> 00:26:22.880
+So total is sixty.
+Group A?
+
+00:26:22.880 --> 00:26:24.320
+Thirty eight Spanish speakers.
+
+00:26:24.320 --> 00:26:26.640
+Group B.
+Thirty French speakers.
+
+00:26:26.640 --> 00:26:29.131
+Both is our unknown
+variable, so we'll
+
+00:26:29.131 --> 00:26:31.360
+just leave it as both and neither.
+
+00:26:31.360 --> 00:26:32.560
+Ten speak neither.
+
+00:26:32.560 --> 00:26:34.240
+Read the raw equation back to me.
+
+00:26:34.240 --> 00:26:37.220
+60 equals 38 plus 30
+minus both plus 10.
+
+00:26:37.600 --> 00:26:40.120
+Now, it is no longer a
+complex logical puzzle.
+
+00:26:40.560 --> 00:26:42.960
+It is basic middle school algebra.
+
+00:26:42.960 --> 00:26:45.360
+Combine the terms on the right side.
+Okay.
+
+00:26:45.360 --> 00:26:48.240
+Thirty eight plus
+thirty is sixty eight.
+
+00:26:48.240 --> 00:26:50.766
+Plus ten is seventy eight, so we have
+
+00:26:50.766 --> 00:26:53.360
+sixty equals seventy
+eight minus both.
+
+00:26:53.360 --> 00:26:56.480
+I move both to the left
+side to make it positive.
+
+00:26:56.480 --> 00:26:59.120
+And subtract sixty
+from seventy eight.
+
+00:26:59.120 --> 00:27:00.880
+Both equals eighteen.
+
+00:27:00.880 --> 00:27:03.440
+Eighteen students
+speak both languages.
+
+00:27:03.440 --> 00:27:04.560
+And done.
+
+00:27:04.560 --> 00:27:06.800
+That took me what, twenty seconds.
+
+00:27:06.800 --> 00:27:11.280
+And more importantly, it required
+almost zero cognitive strain.
+
+00:27:11.280 --> 00:27:13.680
+You didn't have to hold
+intermediate concepts in your head.
+
+00:27:13.680 --> 00:27:16.980
+You just trusted the framework
+to do the heavy lifting.
+
+00:27:17.040 --> 00:27:19.942
+Theory is great,
+and watching you dismantle these
+
+00:27:19.942 --> 00:27:23.200
+examples is honestly inspiring,
+but I know that passive
+
+00:27:23.200 --> 00:27:26.320
+listening creates a completely
+false sense of mastery.
+
+00:27:26.320 --> 00:27:27.360
+Oh absolutely.
+
+00:27:27.360 --> 00:27:30.200
+If you listening to this right
+now on a seven oh five plus,
+
+00:27:30.200 --> 00:27:33.280
+you need to be able to retrieve
+these frameworks under pressure.
+
+00:27:33.280 --> 00:27:36.080
+So I want to run an
+interactive audio drill.
+
+00:27:36.080 --> 00:27:38.631
+.
+Active recall is the only way these
+
+00:27:38.631 --> 00:27:40.720
+neural pathways actually solidify.
+
+00:27:40.720 --> 00:27:41.680
+Let's do it.
+
+00:27:41.680 --> 00:27:44.036
+I am going to read the
+mastery quick check
+
+00:27:44.036 --> 00:27:46.560
+question directly from
+the master class text.
+
+00:27:46.560 --> 00:27:47.840
+I will read it slowly.
+
+00:27:47.840 --> 00:27:50.061
+I will give you the four
+multiple choice options,
+
+00:27:50.061 --> 00:27:51.920
+and then we are gonna
+take a brief pause.
+
+00:27:51.920 --> 00:27:52.580
+Pure silence.
+
+00:27:52.580 --> 00:27:55.215
+pause pure silence you're
+ready I want you listening
+
+00:27:55.215 --> 00:27:57.800
+to literally lock in your
+answer mentally using the
+
+00:27:57.800 --> 00:27:58.977
+triggers we've discussed
+before we break it down
+
+00:27:58.977 --> 00:28:00.080
+ready listen for the
+trigger words trust your
+
+00:28:00.080 --> 00:28:02.160
+.
+Ready?
+This is for the trigger words.
+
+00:28:02.160 --> 00:28:03.440
+Trust your dashboard.
+
+00:28:03.440 --> 00:28:05.360
+Here is the question.
+
+00:28:05.360 --> 00:28:08.400
+A fair coin is flipped three times.
+
+00:28:08.400 --> 00:28:12.800
+What is the probability of
+getting at least one heads?
+
+00:28:12.800 --> 00:28:14.160
+I'll repeat it.
+
+00:28:14.160 --> 00:28:16.960
+A fair coin is flipped three times.
+
+00:28:16.960 --> 00:28:20.160
+What is the probability of
+getting at least one heads?
+
+00:28:20.160 --> 00:28:21.440
+Here are your options.
+
+00:28:21.440 --> 00:28:23.520
+Option A is three eighths.
+
+00:28:23.520 --> 00:28:26.163
+Option B is one half,
+option C is seven
+
+00:28:26.163 --> 00:28:28.400
+eighths, option D is five eighth.
+
+00:28:28.400 --> 00:28:29.600
+Lock it in.
+
+00:28:29.600 --> 00:28:31.460
+Take your time.
+Okay
+
+00:28:31.920 --> 00:28:34.020
+.
+Let's dissect this.
+
+00:28:34.400 --> 00:28:36.729
+If you apply the framework correctly,
+
+00:28:36.729 --> 00:28:39.120
+the answer is option C,
+seven eighths.
+
+00:28:39.120 --> 00:28:41.153
+Walk the exact cognitive pathway
+
+00:28:41.153 --> 00:28:43.440
+that leads to seven eighths in under
+
+00:28:43.440 --> 00:28:44.320
+10 seconds.
+
+00:28:44.320 --> 00:28:48.000
+The pathway begins with recognizing
+the tripwire, at least one.
+
+00:28:48.000 --> 00:28:48.960
+There it is.
+
+00:28:48.960 --> 00:28:52.640
+The moment you hear that phrase,
+you deploy the compliment rule.
+
+00:28:52.640 --> 00:28:55.534
+You do not try to figure out
+the probability of getting
+
+00:28:55.534 --> 00:28:58.480
+exactly one head, or exactly
+two heads, or exactly three
+
+00:28:58.480 --> 00:29:01.218
+heads.
+You pivot immediately to finding the
+
+00:29:01.218 --> 00:29:03.200
+probability of getting zero heads.
+
+00:29:03.200 --> 00:29:05.780
+And then you subtract
+that number from one.
+
+00:29:05.920 --> 00:29:07.200
+Okay, so step one.
+
+00:29:07.200 --> 00:29:10.000
+What is the probability
+of getting zero heads?
+
+00:29:10.000 --> 00:29:12.560
+Zero heads simply means
+getting all tails.
+
+00:29:12.560 --> 00:29:17.120
+Tails on flies, and tails on flip
+two, and tails on flip three.
+
+00:29:17.120 --> 00:29:19.452
+And because coin flips
+are independent events,
+
+00:29:19.452 --> 00:29:22.240
+the coin doesn't remember
+what it landed on previously.
+
+00:29:22.240 --> 00:29:22.880
+Right.
+
+00:29:22.880 --> 00:29:26.400
+We just multiply the probabilities
+of each individual event.
+
+00:29:26.400 --> 00:29:28.720
+The probability of tails is one half.
+
+00:29:28.720 --> 00:29:30.160
+We need it three times.
+
+00:29:30.160 --> 00:29:33.040
+So one half times one
+half times one half.
+
+00:29:33.040 --> 00:29:35.680
+Or one half to the third,
+which equals one eighth.
+
+00:29:35.680 --> 00:29:38.800
+One eighth is the probability
+of our single failure state.
+
+00:29:38.800 --> 00:29:41.680
+Step two is executing the complement.
+
+00:29:41.680 --> 00:29:43.780
+One minus one eighth.
+
+00:29:43.920 --> 00:29:46.824
+One can be expressed as
+eight eighths, so eight
+
+00:29:46.824 --> 00:29:50.160
+eighths minus one eighth
+leaves us with seven eighths.
+
+00:29:50.160 --> 00:29:51.040
+Option C.
+
+00:29:51.040 --> 00:29:53.600
+It is a completely
+frictionless calculation.
+
+00:29:53.600 --> 00:29:55.141
+But we need to look
+at the darker side
+
+00:29:55.141 --> 00:29:56.480
+of this multiple choice question.
+
+00:29:56.480 --> 00:29:57.680
+Oh, I know where you're
+going with this.
+
+00:29:57.680 --> 00:29:59.760
+What if a test taker
+didn't pick option C?
+
+00:29:59.760 --> 00:30:01.840
+What if they picked A or D?
+
+00:30:01.840 --> 00:30:03.544
+The G Mat doesn't just populate its
+
+00:30:03.544 --> 00:30:05.920
+wrong answers with random numbers.
+No, they don't.
+
+00:30:05.920 --> 00:30:08.679
+The test makers employ
+psychometricians who
+
+00:30:08.679 --> 00:30:12.080
+specifically design those
+distractor options to match
+
+00:30:12.080 --> 00:30:13.527
+the exact mathematical errors a
+
+00:30:13.527 --> 00:30:15.300
+stressed brain is
+most likely to make.
+
+00:30:15.300 --> 00:30:15.698
+to match the exact
+mathematical errors a stressed
+
+00:30:15.698 --> 00:30:16.080
+brain is most likely to
+make. That feels almost
+
+00:30:16.080 --> 00:30:17.742
+predatory to me. That
+feels almost predatory to
+
+00:30:17.742 --> 00:30:19.440
+me too. They aren't just
+testing if you know the
+
+00:30:19.440 --> 00:30:22.616
+They aren't just testing if you
+know the right path, they are
+
+00:30:22.616 --> 00:30:26.000
+actively paving the wrong path to
+make them look super appealing.
+
+00:30:26.000 --> 00:30:27.600
+It is psychological warfare.
+
+00:30:27.600 --> 00:30:28.960
+Let's expose these patterns, then.
+
+00:30:28.960 --> 00:30:31.352
+The master class guide
+dedicates a significant
+
+00:30:31.352 --> 00:30:33.120
+section to these high level traps.
+
+00:30:33.120 --> 00:30:34.782
+Trap number one goes back to the very
+
+00:30:34.782 --> 00:30:36.400
+first mental switch we talked about.
+
+00:30:36.400 --> 00:30:38.960
+Order matters versus
+order doesn't matter.
+
+00:30:38.960 --> 00:30:41.682
+The test makers will
+construct scenarios that use
+
+00:30:41.682 --> 00:30:44.960
+incredibly ambiguous language,
+attempting to trick you into
+
+00:30:44.960 --> 00:30:46.978
+using a permutation when you should
+
+00:30:46.978 --> 00:30:48.880
+use a combination, or vice versa.
+
+00:30:48.880 --> 00:30:52.400
+Give me a real world example of how
+they disguise that on the test.
+
+00:30:52.400 --> 00:30:54.935
+The classic disguise
+relies on the concepts of
+
+00:30:54.935 --> 00:30:57.360
+with replacement versus
+without replacement.
+
+00:30:57.360 --> 00:30:58.240
+Oh okay.
+
+00:30:58.240 --> 00:31:00.665
+Let's say a problem asks
+you to calculate the
+
+00:31:00.665 --> 00:31:03.360
+probability of drawing two
+red marbles from a bag.
+
+00:31:03.360 --> 00:31:06.470
+If you draw a marble, look
+at it, and put it back in
+
+00:31:06.470 --> 00:31:09.520
+the bag with replacement,
+the total pool of marbles
+
+00:31:09.520 --> 00:31:11.920
+remains the exact same
+for your second draw.
+
+00:31:11.920 --> 00:31:13.540
+The events are independent.
+
+00:31:13.600 --> 00:31:16.833
+But if you draw a marble, put it
+in your pocket, and then reach in
+
+00:31:16.833 --> 00:31:19.920
+for a second marble without
+replacement, the entire denominator
+
+00:31:19.920 --> 00:31:21.120
+has changed.
+Exactly.
+
+00:31:21.120 --> 00:31:22.800
+You have one less marble in the back.
+
+00:31:22.800 --> 00:31:24.580
+The events are now dependent.
+
+00:31:24.640 --> 00:31:27.717
+The trap is that they will
+bury the phrase without
+
+00:31:27.717 --> 00:31:31.040
+replacement in the middle of
+a really dense paragraph.
+
+00:31:31.040 --> 00:31:33.491
+If your system one
+brain skims over it,
+
+00:31:33.491 --> 00:31:36.320
+you will calculate
+independent probabilities.
+
+00:31:36.320 --> 00:31:38.738
+And that mathematically
+flawed answer will
+
+00:31:38.738 --> 00:31:41.040
+absolutely be sitting
+there as option A.
+
+00:31:41.040 --> 00:31:43.860
+Man, the psychological
+warfare is real.
+
+00:31:44.080 --> 00:31:46.949
+That actually brings us
+to trap number two, which
+
+00:31:46.949 --> 00:31:49.760
+the guide calls the glue
+block half answer trap.
+
+00:31:49.760 --> 00:31:52.812
+And I have to admit, I basically
+fell face first into this
+
+00:31:52.812 --> 00:31:55.600
+trap earlier when we were
+doing the executive seating
+
+00:31:55.600 --> 00:31:56.710
+problem.
+
+00:31:56.880 --> 00:31:59.107
+It is the most common
+point of failure for
+
+00:31:59.107 --> 00:32:01.600
+people who actually know
+the advanced formulas.
+
+00:32:01.600 --> 00:32:03.600
+Let's re examine your failure.
+
+00:32:03.600 --> 00:32:04.560
+Let's do it.
+
+00:32:04.560 --> 00:32:08.400
+You correctly recognize that Alice
+and Bob needed to sit together.
+
+00:32:08.400 --> 00:32:10.508
+You brilliantly applied the glue
+
+00:32:10.508 --> 00:32:12.880
+block trick, creating a super block.
+
+00:32:12.880 --> 00:32:17.120
+You correctly identified that you
+now had four objects to arrange.
+
+00:32:17.120 --> 00:32:19.760
+You calculated four
+factorial, which gave you
+
+00:32:19.760 --> 00:32:20.400
+24.
+
+00:32:20.400 --> 00:32:22.480
+And if that was a
+real test, and I saw
+
+00:32:22.480 --> 00:32:25.576
+24 as option B, the sheer
+relief of finding a number that
+
+00:32:25.576 --> 00:32:28.400
+matched my math would have
+been so overwhelming that
+
+00:32:28.400 --> 00:32:30.000
+I would have clicked it immediately.
+
+00:32:30.000 --> 00:32:33.920
+That relief is exactly what the
+test makers are weaponizing.
+
+00:32:33.920 --> 00:32:37.760
+They know that calculating four
+factorial taxes your working memory.
+
+00:32:37.760 --> 00:32:40.008
+They know your brain
+desperately wants a
+
+00:32:40.008 --> 00:32:42.480
+reward for completing
+a complex calculation.
+
+00:32:42.480 --> 00:32:43.760
+So they give it to me.
+
+00:32:43.760 --> 00:32:47.200
+They place the half answer, 24,
+as a pressure relief valve.
+
+00:32:47.680 --> 00:32:50.416
+They are betting that you
+will take the easy exit
+
+00:32:50.416 --> 00:32:53.040
+before you remember to
+execute the unglue step.
+
+00:32:53.040 --> 00:32:54.885
+Because I forgot that the super block
+
+00:32:54.885 --> 00:32:56.480
+could be Alice Bob or Bob Alice.
+
+00:32:56.480 --> 00:32:58.160
+I forgot to multiply by two.
+
+00:32:58.160 --> 00:33:00.320
+The true answer was forty eight.
+Right.
+
+00:33:00.320 --> 00:33:03.298
+It's devastating because you did
+ninety percent of the hard logical
+
+00:33:03.298 --> 00:33:06.320
+work, but you get zero percent of
+the points because you just lacked
+
+00:33:06.320 --> 00:33:08.160
+the discipline to
+finish the algorithm.
+
+00:33:08.160 --> 00:33:11.254
+This is exactly why the seven
+of five plus mindset requires
+
+00:33:11.254 --> 00:33:14.400
+treating these strategies not
+as loose concepts but as rigid
+
+00:33:14.400 --> 00:33:16.480
+non-negotiable algorithms.
+
+00:33:16.480 --> 00:33:18.080
+Step one, glue.
+
+00:33:18.080 --> 00:33:20.000
+Step two, macro arrange.
+
+00:33:20.000 --> 00:33:22.320
+Step three, unglue, micro arrange.
+
+00:33:22.320 --> 00:33:24.080
+You cannot skip a step.
+
+00:33:24.080 --> 00:33:26.340
+Okay, what about trap number three?
+
+00:33:26.400 --> 00:33:29.520
+The guide relates this one
+to the overlapping sets.
+
+00:33:29.520 --> 00:33:32.000
+It's called the neither trap.
+
+00:33:32.000 --> 00:33:34.160
+Let's look at the
+master formula again.
+
+00:33:34.160 --> 00:33:38.720
+Total equals A plus B
+minus both plus neither.
+
+00:33:38.720 --> 00:33:39.360
+Okay.
+
+00:33:39.360 --> 00:33:42.511
+When a test taker is rushing,
+their tunnel vision focuses entirely
+
+00:33:42.511 --> 00:33:45.280
+on the overlapping groups,
+the people who buy software and
+
+00:33:45.280 --> 00:33:46.880
+the people who buy hardware.
+
+00:33:46.880 --> 00:33:49.694
+They become completely
+blind to the existence
+
+00:33:49.694 --> 00:33:52.320
+of a population outside
+those two circles.
+
+00:33:52.320 --> 00:33:54.775
+Let's run the MBA language
+problem again, but this
+
+00:33:54.775 --> 00:33:57.280
+time I'm going to intentionally
+fall into the trap.
+
+00:33:57.280 --> 00:33:58.160
+Let's say it.
+
+00:33:58.160 --> 00:34:01.061
+We had sixty total students,
+thirty-eight Spanish
+
+00:34:01.061 --> 00:34:04.080
+speakers, thirty French
+speakers, and ten who spoke
+
+00:34:04.080 --> 00:34:04.880
+neither.
+
+00:34:04.880 --> 00:34:07.632
+If my tunnel vision kicks
+in, I might set up my
+
+00:34:07.632 --> 00:34:10.560
+equation as just total
+equals A plus B minus both.
+
+00:34:10.560 --> 00:34:13.680
+I completely ignore the ten students
+who speak neither language.
+
+00:34:13.680 --> 00:34:15.920
+Execute that flawed equation for me.
+
+00:34:15.920 --> 00:34:19.280
+Sixty equals thirty eight
+plus thirty minus both.
+
+00:34:19.280 --> 00:34:21.600
+Sixty equals sixty eight minus both.
+
+00:34:21.600 --> 00:34:23.680
+I solve for both, and I get eight.
+
+00:34:23.680 --> 00:34:26.400
+And what do you think option
+A is gonna be on the exam?
+
+00:34:26.400 --> 00:34:27.840
+It's gonna be eight.
+
+00:34:27.840 --> 00:34:30.000
+And I would click it with
+absolute confidence.
+
+00:34:30.000 --> 00:34:32.240
+Because the math worked out
+perfectly in your head.
+
+00:34:32.240 --> 00:34:35.166
+But the correct answer was
+eighteen, because I failed
+
+00:34:35.166 --> 00:34:37.760
+to add the plus ten at
+the end of the equation.
+
+00:34:37.760 --> 00:34:41.125
+By dropping that one variable,
+I shifted the mathematical
+
+00:34:41.125 --> 00:34:43.840
+universe and arrived at
+a perfectly engineered
+
+00:34:43.840 --> 00:34:44.960
+wrong answer.
+
+00:34:44.960 --> 00:34:47.748
+This is precisely why
+abandoning the Venn diagram
+
+00:34:47.748 --> 00:34:50.480
+in favor of the two by
+two matrix is so crucial.
+
+00:34:50.480 --> 00:34:53.840
+A conceptual sketch allows
+you to forget a variable.
+
+00:34:53.840 --> 00:34:54.640
+Easily.
+
+00:34:54.640 --> 00:34:57.947
+But the matrix has a physical
+empty box in the bottom
+
+00:34:57.947 --> 00:35:00.880
+right corner explicitly
+labeled for the neither
+
+00:35:00.880 --> 00:35:01.520
+group.
+
+00:35:01.520 --> 00:35:04.800
+If that box is empty,
+the matrix cannot be solved.
+
+00:35:04.800 --> 00:35:07.920
+The framework itself
+protects you from the trap.
+
+00:35:07.920 --> 00:35:10.340
+It acts as a cognitive guardrail.
+
+00:35:10.480 --> 00:35:13.280
+So we've dissected the
+big picture intuition.
+
+00:35:13.280 --> 00:35:16.875
+We've derived the core formulas,
+we've executed the shortcuts,
+
+00:35:16.875 --> 00:35:19.600
+and we've mapped the
+entire minefield of traps.
+
+00:35:19.600 --> 00:35:21.040
+We've covered a lot of ground.
+
+00:35:21.040 --> 00:35:22.240
+We really have.
+
+00:35:22.240 --> 00:35:25.110
+But how do we synthesize
+all of this into
+
+00:35:25.110 --> 00:35:27.840
+a tangible execution
+plan for exam day?
+
+00:35:27.840 --> 00:35:31.840
+Like when the clock is ticking,
+how do you actually deploy this?
+
+00:35:31.840 --> 00:35:33.792
+The guide offers a brilliant final
+
+00:35:33.792 --> 00:35:36.260
+synthesis call the
+trigger to method transl
+
+00:35:37.040 --> 00:35:38.640
+I love checklists.
+
+00:35:38.640 --> 00:35:42.880
+It is designed panic with
+a Pavlovian response.
+
+00:35:42.880 --> 00:35:44.627
+You see a specific trigger,
+
+00:35:44.627 --> 00:35:47.280
+you execute a specific
+mechanical method.
+
+00:35:47.280 --> 00:35:49.680
+No hesitation,
+no reasoning from scratch.
+
+00:35:49.680 --> 00:35:51.360
+Let's drill this checklist.
+
+00:35:51.360 --> 00:35:52.320
+Trigger one.
+
+00:35:52.320 --> 00:35:56.560
+Your eyes scan the prompt and lock
+under the phrase at least one.
+
+00:35:56.560 --> 00:35:58.400
+Action.
+Immediate pivot.
+
+00:35:58.400 --> 00:36:00.260
+Deploy the compliment ru
+
+00:36:00.620 --> 00:36:03.197
+Calculate the probability
+of the failure state,
+
+00:36:03.197 --> 00:36:05.720
+like zero occurrences,
+and subtract it from 1.
+
+00:36:06.280 --> 00:36:06.860
+Trigger 2.
+
+00:36:06.860 --> 00:36:09.977
+The constraint states item
+A and item B must sit
+
+00:36:09.977 --> 00:36:12.900
+together, or these
+elements must be adjacent.
+
+00:36:13.440 --> 00:36:14.230
+Action.
+
+00:36:14.320 --> 00:36:15.440
+The glue block trick.
+
+00:36:16.000 --> 00:36:19.139
+Fuse them into a superblock,
+calculate the macro permutation,
+
+00:36:19.139 --> 00:36:21.610
+and violently enforce the
+rule to unglue them by
+
+00:36:21.610 --> 00:36:24.080
+multiplying by their
+internal micro permutation.
+
+00:36:24.080 --> 00:36:26.240
+internal micropermutation.
+
+00:36:26.240 --> 00:36:27.360
+Trigger three.
+
+00:36:27.360 --> 00:36:30.185
+The question asks you
+to form a committee,
+
+00:36:30.185 --> 00:36:33.280
+select a delegation,
+or choose a generic team.
+
+00:36:33.280 --> 00:36:36.160
+Action.
+Recognize that this is the blender.
+
+00:36:36.160 --> 00:36:38.080
+Order does not matter.
+
+00:36:38.080 --> 00:36:41.001
+Deploy the combinations formula, NCR,
+
+00:36:41.001 --> 00:36:44.000
+making absolutely
+sure you divide by R
+
+00:36:44.000 --> 00:36:48.080
+factorial to mathematically erase
+the permutations you overcounted.
+
+00:36:48.080 --> 00:36:49.040
+Trigger four.
+
+00:36:49.040 --> 00:36:52.439
+The problem introduces two distinct
+but overlapping populations,
+
+00:36:52.439 --> 00:36:55.200
+especially when dealing with
+percentages, ratios, or
+
+00:36:55.200 --> 00:36:58.080
+a neither category.
+Action.
+
+00:36:58.080 --> 00:36:59.920
+Refuse the urge to draw circles.
+
+00:36:59.920 --> 00:37:02.960
+Immediately construct the two
+by two double set matrix to
+
+00:37:02.960 --> 00:37:05.840
+organize the data, or plug
+the variables directly into
+
+00:37:05.840 --> 00:37:07.280
+the master equation.
+
+00:37:07.280 --> 00:37:11.380
+Total equals A plus B
+minus both plus neither.
+
+00:37:12.000 --> 00:37:15.175
+mit that translation checklist
+to memory, you fundamentally
+
+00:37:15.175 --> 00:37:18.080
+alter your relationship with
+the quantitative section.
+
+00:37:18.080 --> 00:37:19.040
+You really do.
+
+00:37:19.040 --> 00:37:21.520
+You aren't solving novel
+math puzzles anymore.
+
+00:37:21.520 --> 00:37:23.519
+You are recognizing patterns and
+
+00:37:23.519 --> 00:37:26.080
+basically running pre
+installed software.
+
+00:37:26.080 --> 00:37:27.982
+And the true value of
+running that software
+
+00:37:27.982 --> 00:37:29.840
+isn't just about getting
+the right answer.
+
+00:37:29.840 --> 00:37:33.060
+It's about the true currency
+of the exam, which is time.
+
+00:37:33.060 --> 00:37:35.340
+Time is the ultimate
+resource on the GMAT.
+
+00:37:35.920 --> 00:37:39.067
+We We demonstrated how the glue
+block trick turns a hundred
+
+00:37:39.067 --> 00:37:42.320
+and twenty second struggle into
+an eighteen second execution.
+
+00:37:42.320 --> 00:37:43.440
+It's incredible.
+
+00:37:43.440 --> 00:37:46.308
+The overlapping sets formula
+turns a hundred and thirty
+
+00:37:46.308 --> 00:37:49.280
+five second conceptual nightmare
+into a twenty-two second
+
+00:37:49.280 --> 00:37:50.580
+algebra equation.
+
+00:37:50.640 --> 00:37:52.737
+If you hit four of these
+problems on the exam,
+
+00:37:52.737 --> 00:37:54.560
+you haven't just
+secured maximum points.
+
+00:37:54.560 --> 00:37:56.746
+You have effectively
+generated an extra
+
+00:37:56.746 --> 00:37:58.820
+six to eight minutes out of thin air.
+
+00:38:00.000 --> 00:38:00.640
+minutes?
+
+00:38:00.640 --> 00:38:03.862
+You deploy them when you hit
+a brutally dense reading
+
+00:38:03.862 --> 00:38:06.720
+comprehension passage on
+medieval economics, or
+
+00:38:06.720 --> 00:38:09.063
+a deeply analytical
+data insights problem
+
+00:38:09.063 --> 00:38:11.840
+where there simply are no shortcuts.
+So true.
+
+00:38:11.840 --> 00:38:13.766
+Mastering combinatorics
+and probability
+
+00:38:13.766 --> 00:38:15.840
+isn't just about winning
+the math section.
+
+00:38:15.840 --> 00:38:19.280
+It's about subsidizing your
+success across the entire exam.
+
+00:38:19.280 --> 00:38:22.480
+That is such a holistic
+way to view test strategy.
+
+00:38:22.480 --> 00:38:24.720
+It's not about raw
+computational horsepower.
+
+00:38:24.720 --> 00:38:25.520
+The people scoring
+
+00:38:25.520 --> 00:38:27.957
+705 plus aren't human
+calculators performing
+
+00:38:27.957 --> 00:38:30.640
+factorial division in their heads.
+Not at all.
+
+00:38:30.640 --> 00:38:32.320
+They are systematizers.
+
+00:38:32.320 --> 00:38:35.290
+They recognize the structural
+pattern of a problem, and they use
+
+00:38:35.290 --> 00:38:38.400
+the most efficient tool, the matrix,
+the glue block, the complement
+
+00:38:38.400 --> 00:38:39.940
+rule, to dismantle it.
+
+00:38:40.000 --> 00:38:42.260
+They trust the system
+over the struggle.
+
+00:38:42.320 --> 00:38:45.313
+Before we wrap up this
+massive deep dive,
+
+00:38:45.313 --> 00:38:48.160
+there is one final
+almost philosophical
+
+00:38:48.160 --> 00:38:49.963
+takeaway that struck me while we were
+
+00:38:49.963 --> 00:38:51.620
+breaking down the compliment rule.
+
+00:38:51.840 --> 00:38:53.600
+The rule of finding
+what doesn't happen.
+
+00:38:53.600 --> 00:38:54.720
+Exactly.
+
+00:38:54.720 --> 00:38:56.622
+We live in a society that suffers
+
+00:38:56.622 --> 00:38:58.640
+from absolute information overload.
+
+00:38:58.640 --> 00:39:01.998
+When we are confronted with a
+complex, multivariable problem,
+
+00:39:01.998 --> 00:39:04.640
+whether it's predicting
+market trends, assessing
+
+00:39:04.640 --> 00:39:07.175
+business risk, or just
+staring at a terrifying
+
+00:39:07.175 --> 00:39:09.600
+probability question on
+a standardized test.
+
+00:39:09.600 --> 00:39:13.120
+Our deepest human instinct is
+to try and capture everything.
+
+00:39:13.120 --> 00:39:15.200
+We want to see all the moving parts.
+Right.
+
+00:39:15.200 --> 00:39:17.559
+We want to map every
+variable, predict every
+
+00:39:17.559 --> 00:39:20.240
+positive outcome, and count
+every single timeline.
+
+00:39:20.240 --> 00:39:22.080
+We want to build the
+whole house at once.
+
+00:39:22.080 --> 00:39:25.105
+And as we've proven mathematically
+today, attempting to
+
+00:39:25.105 --> 00:39:28.020
+calculate every possible
+timeline of a complex system
+
+00:39:28.080 --> 00:39:30.880
+is a fast track to
+cognitive collapse.
+
+00:39:30.880 --> 00:39:32.880
+It is inherently inefficient.
+
+00:39:32.880 --> 00:39:35.800
+What the strict mathematics of
+the complement rule teaches us is
+
+00:39:35.800 --> 00:39:38.720
+that sometimes the most elegant
+and powerful way to understand a
+
+00:39:38.720 --> 00:39:41.024
+complex reality isn't by desperately
+
+00:39:41.024 --> 00:39:43.200
+trying everything that can happen.
+
+00:39:43.200 --> 00:39:44.560
+It's quite the opposite.
+
+00:39:44.560 --> 00:39:47.440
+It is by shifting your gaze
+to the negative space.
+
+00:39:47.440 --> 00:39:49.280
+It is by defining the void.
+
+00:39:49.280 --> 00:39:52.314
+If you can clearly identify
+the one specific state of
+
+00:39:52.314 --> 00:39:55.520
+absolute failure, the exact
+scenario where the condition
+
+00:39:55.520 --> 00:39:58.689
+is not met, and measure that,
+the rest of the chaotic
+
+00:39:58.689 --> 00:40:01.440
+universe falls perfectly
+and effortlessly into
+
+00:40:01.440 --> 00:40:02.080
+place.
+
+00:40:02.080 --> 00:40:05.040
+True clarity often doesn't
+come from adding more data.
+
+00:40:05.040 --> 00:40:08.080
+It comes from isolating
+exactly what is missing.
+
+00:40:08.080 --> 00:40:11.120
+Thank you for joining us on this
+incredibly thorough deep dive.
+
+00:40:11.120 --> 00:40:14.159
+Remember, when you sit down in
+that testing center and the clock
+
+00:40:14.159 --> 00:40:16.960
+starts counting down, trust
+your mental dashboard, flip the
+
+00:40:16.960 --> 00:40:18.880
+switches, build the matrix.
+
+00:40:18.880 --> 00:40:21.084
+You don't have to brute
+force your way through the
+
+00:40:21.084 --> 00:40:23.200
+labyrinth if you know how
+to spot the trapdoors.
+
+00:40:23.200 --> 00:40:25.467
+Carry this
+7705 Plus framework into your
+
+00:40:25.467 --> 00:40:27.600
+preparation and we'll
+see you next time.
+

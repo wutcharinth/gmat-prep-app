@@ -1,0 +1,4814 @@
+WEBVTT
+
+00:00:00.240 --> 00:00:03.268
+You know, it's wild to think
+about, but the exact same
+
+00:00:03.268 --> 00:00:06.240
+math problem that is going
+to get you a seven oh five
+
+00:00:06.240 --> 00:00:07.780
+plus on the GMAT
+
+00:00:08.000 --> 00:00:10.598
+is like currently guarding
+billions of dollars
+
+00:00:10.598 --> 00:00:12.800
+in the global banking
+system right now.
+
+00:00:12.800 --> 00:00:13.760
+Yeah, it really is.
+
+00:00:13.760 --> 00:00:16.613
+Like if you log into your bank
+account or you know send a secure
+
+00:00:16.613 --> 00:00:19.600
+email or buy something online,
+you are being protected by something
+
+00:00:19.600 --> 00:00:22.080
+called RSA encryption.
+Right.
+
+00:00:22.080 --> 00:00:25.700
+And the entire premise of that
+world class security relies on one
+
+00:00:26.000 --> 00:00:29.360
+um
+just one simple mathematical truth.
+
+00:00:29.360 --> 00:00:31.427
+It is incredibly easy
+for a computer to
+
+00:00:31.427 --> 00:00:33.760
+multiply two massive
+prime numbers together.
+
+00:00:33.760 --> 00:00:34.880
+Oh yeah, super easy.
+
+00:00:34.880 --> 00:00:38.015
+But it is practically impossible
+for a computer to take a
+
+00:00:38.015 --> 00:00:41.040
+giant, like, six hundred digit
+number and work backward
+
+00:00:41.040 --> 00:00:43.760
+to figure out what those two
+original prime numbers were.
+
+00:00:43.760 --> 00:00:46.580
+I mean it's the ultimate one
+way street in mathematics.
+
+00:00:46.960 --> 00:00:50.207
+If I give a supercomputer a
+massive number and ask it to break
+
+00:00:50.207 --> 00:00:53.140
+it down into its prime building
+blocks, a a process call
+
+00:00:53.200 --> 00:00:55.704
+prime factorization,
+it could take that
+
+00:00:55.704 --> 00:00:58.880
+computer literally millions of years.
+Millions of years.
+
+00:00:58.880 --> 00:00:59.280
+Yeah.
+
+00:00:59.280 --> 00:01:02.414
+The security of the modern
+digital Internet relies
+
+00:01:02.414 --> 00:01:05.360
+completely on the fact
+that prime factorization
+
+00:01:05.360 --> 00:01:07.460
+is just agonizingly slow.
+
+00:01:07.520 --> 00:01:10.180
+Which brings us to the
+GMAT Focus edition.
+
+00:01:10.880 --> 00:01:14.026
+We are doing an exhaustive,
+unhurried master class
+
+00:01:14.026 --> 00:01:17.360
+deep dive today into number
+properties, divisibility,
+
+00:01:17.360 --> 00:01:18.480
+and remainders.
+
+00:01:18.480 --> 00:01:21.480
+Because to hit that elite
+six seventy five to seven
+
+00:01:21.480 --> 00:01:24.480
+oh five plus target score
+on the quant section, the
+
+00:01:24.480 --> 00:01:27.381
+test makers, well, they
+want to see if you can do
+
+00:01:27.381 --> 00:01:30.400
+on a small scale what
+supercomputers struggle to do
+
+00:01:30.400 --> 00:01:32.400
+on a massive scale.
+Exactly.
+
+00:01:32.400 --> 00:01:34.547
+So our mission for you today is to
+
+00:01:34.547 --> 00:01:37.200
+fundamentally change
+how you view numbers.
+
+00:01:37.200 --> 00:01:39.440
+We are not doing like
+rapid fire summaries.
+
+00:01:39.440 --> 00:01:40.400
+No, definitely not.
+
+00:01:40.400 --> 00:01:43.248
+We are going to slowly
+pit the tedious textbook
+
+00:01:43.248 --> 00:01:46.400
+methods head to head against
+the thirty second elite
+
+00:01:46.400 --> 00:01:48.240
+shortcuts.
+The ones you actually need.
+
+00:01:48.240 --> 00:01:49.040
+Right.
+
+00:01:49.040 --> 00:01:51.478
+But before we touch a
+single formula, we really
+
+00:01:51.478 --> 00:01:53.760
+need to completely rewire
+your mental model.
+
+00:01:53.760 --> 00:01:56.560
+We need to talk about
+giving you X ray vision.
+
+00:01:56.560 --> 00:01:59.557
+That's honestly the perfect
+place to start because you
+
+00:01:59.557 --> 00:02:02.720
+know GMAT quant is rarely
+testing your ability to execute
+
+00:02:02.720 --> 00:02:04.960
+tedious long form multiplication.
+Right.
+
+00:02:04.960 --> 00:02:05.920
+They don't care about that.
+
+00:02:05.920 --> 00:02:09.076
+They do not care if you can
+multiply four thousand two hundred
+
+00:02:09.076 --> 00:02:12.080
+eighty-six by three hundred
+ninety two using a scratch pad.
+
+00:02:12.080 --> 00:02:13.930
+What they actually want to know is
+
+00:02:13.930 --> 00:02:15.780
+whether you can see a numbers DNA.
+
+00:02:16.960 --> 00:02:20.109
+When you say a numbers DNA,
+I'm imagining like breaking
+
+00:02:20.109 --> 00:02:22.800
+a finished product down
+into its raw materials.
+
+00:02:22.800 --> 00:02:23.680
+Yes, exactly.
+
+00:02:23.680 --> 00:02:26.240
+Like taking a massive
+complex Lego castle.
+
+00:02:26.240 --> 00:02:29.220
+And just shattering it down
+to just the foundational
+
+00:02:29.440 --> 00:02:31.780
+two dot, three dot,
+and five dot bricks.
+
+00:02:31.840 --> 00:02:34.640
+That is precisely the
+mental model you need.
+
+00:02:34.640 --> 00:02:36.765
+The underlying genetic code of any
+
+00:02:36.765 --> 00:02:39.140
+integer consists of
+its prime factors.
+
+00:02:39.200 --> 00:02:40.880
+Those unbreakable Lego bricks.
+
+00:02:40.880 --> 00:02:42.560
+Right, the unbreakable bricks.
+
+00:02:42.560 --> 00:02:46.320
+And of course it's parity,
+meaning whether it is even or odd.
+
+00:02:46.320 --> 00:02:48.610
+If you look at a GMAC
+question and you
+
+00:02:48.610 --> 00:02:50.960
+just see numbers as
+flat, solid values.
+
+00:02:50.960 --> 00:02:52.560
+You're kind of driving blind.
+You are.
+
+00:02:52.560 --> 00:02:54.080
+You're completely driving blind.
+
+00:02:54.080 --> 00:02:57.040
+You gotta use that X ray vision
+to see the structure beneath.
+
+00:02:57.040 --> 00:02:58.815
+Okay.
+Let's put that to the test with the
+
+00:02:58.815 --> 00:03:00.560
+example from the notes
+you shared with us.
+
+00:03:00.560 --> 00:03:03.040
+Let's take the number seventy two.
+Okay.
+
+00:03:03.040 --> 00:03:05.624
+the number 72. Okay.
+A casual test taker, like
+
+00:03:05.624 --> 00:03:08.320
+someone scoring in the 500s,
+sees 72 and thinks,
+
+00:03:08.580 --> 00:03:10.232
+okay, that's a two-digit
+even number. Maybe
+
+00:03:10.232 --> 00:03:12.000
+it's eight times nine.
+Right. They stop there.
+
+00:03:12.000 --> 00:03:14.020
+es nine.
+Right, they stop there.
+
+00:03:14.080 --> 00:03:18.320
+But if we apply this X ray
+vision, we don't stop there.
+
+00:03:18.320 --> 00:03:20.960
+We shatter the eight,
+and we shatter the nine.
+
+00:03:20.960 --> 00:03:23.040
+Because eight and nine are not prime.
+
+00:03:23.040 --> 00:03:25.200
+They aren't the
+foundational Lego bricks.
+
+00:03:25.200 --> 00:03:27.106
+You have to keep breaking them down
+
+00:03:27.106 --> 00:03:29.440
+until you hit the unbreakable primes.
+Right.
+
+00:03:29.440 --> 00:03:31.680
+So eight is two times two times two.
+
+00:03:31.680 --> 00:03:33.120
+That's two cubed.
+Yep.
+
+00:03:33.120 --> 00:03:34.640
+And nine is three times three.
+
+00:03:34.640 --> 00:03:36.340
+That's three squ
+
+00:03:36.640 --> 00:03:39.728
+So suddenly with this X
+ray vision, the number
+
+00:03:39.728 --> 00:03:42.480
+seventy two vanishes,
+and in its place we
+
+00:03:42.480 --> 00:03:45.920
+instantly see two cubed
+multiplied by three squared.
+
+00:03:45.920 --> 00:03:48.340
+Which is a huge shift in perspective.
+
+00:03:48.340 --> 00:03:49.548
+three squared. Which is a
+huge shift in perspective.
+
+00:03:49.548 --> 00:03:50.668
+Let me try another one
+just to lock this in for
+
+00:03:51.840 --> 00:03:54.560
+What if the test gives me
+the number one hundred?
+
+00:03:54.560 --> 00:03:56.720
+I immediately see ten times ten.
+
+00:03:56.720 --> 00:03:58.640
+Good, but keep going.
+Right.
+
+00:03:58.640 --> 00:04:03.040
+But ten is two times five,
+so I have two twos and two fives.
+
+00:04:03.040 --> 00:04:06.080
+One hundred is really just two
+squared times five squared.
+
+00:04:06.080 --> 00:04:07.360
+Spot on.
+
+00:04:07.360 --> 00:04:09.440
+Let's do a slightly
+harder one, actually.
+
+00:04:09.440 --> 00:04:11.860
+How about one thousand twenty four?
+
+00:04:13.360 --> 00:04:15.382
+Well, um I know my
+computer memory sizes,
+
+00:04:15.382 --> 00:04:17.600
+so I know that's a power of two.
+Exactly.
+
+00:04:17.600 --> 00:04:18.960
+It's two to the power of ten.
+
+00:04:18.960 --> 00:04:21.261
+There are no threes, no fives, just
+
+00:04:21.261 --> 00:04:23.760
+ten two dot Lego
+bricks snap together.
+
+00:04:23.760 --> 00:04:25.060
+Perfect.
+
+00:04:25.120 --> 00:04:28.015
+So why is this specific
+skill, this like
+
+00:04:28.015 --> 00:04:31.200
+rapid translation into
+prime DNA, the single
+
+00:04:31.200 --> 00:04:34.180
+most crucial skill when
+the clock is ticking?
+
+00:04:34.240 --> 00:04:37.182
+Because the moment you see
+seventy-two as two cubed
+
+00:04:37.182 --> 00:04:40.240
+times three squared,
+everything about how that number
+
+00:04:40.240 --> 00:04:43.760
+behaves in the mathematical universe
+becomes totally transparent.
+
+00:04:43.760 --> 00:04:46.480
+How so?
+Well is it divisible by eight?
+
+00:04:46.480 --> 00:04:48.726
+You don't have to do long
+division, you just look
+
+00:04:48.726 --> 00:04:50.880
+at the DNA and see a two
+cubed, which is eight.
+
+00:04:50.880 --> 00:04:52.560
+So yes, it is.
+Right.
+
+00:04:52.560 --> 00:04:54.400
+Is it divisible by twenty seven?
+
+00:04:54.400 --> 00:04:56.535
+Well twenty seven is three cubed,
+
+00:04:56.535 --> 00:04:58.800
+but our DNA only has three squared.
+
+00:04:58.800 --> 00:05:00.640
+We are missing a three brick.
+
+00:05:00.640 --> 00:05:03.040
+So no, it's not divisible
+by twenty seven.
+
+00:05:03.040 --> 00:05:04.240
+Oh wow.
+
+00:05:04.240 --> 00:05:06.530
+It basically turns
+a heavy calculation
+
+00:05:06.530 --> 00:05:08.640
+into a simple visual matching game.
+
+00:05:08.640 --> 00:05:10.880
+I'm just looking for the
+right bricks on my desk.
+
+00:05:10.880 --> 00:05:11.840
+Exactly.
+
+00:05:11.840 --> 00:05:14.560
+And furthermore,
+is it a perfect square?
+
+00:05:14.560 --> 00:05:16.320
+You can just look at the exponents.
+
+00:05:16.320 --> 00:05:19.360
+The exponent on the two is a
+three, which is an odd number.
+
+00:05:19.360 --> 00:05:21.631
+Right.
+Perfect squares must have even
+
+00:05:21.631 --> 00:05:24.000
+exponents for all
+their prime factors.
+
+00:05:24.000 --> 00:05:27.200
+So instantly you know seventy-two
+is not a perfect square.
+
+00:05:27.200 --> 00:05:29.040
+That's incredibly fast.
+It is.
+
+00:05:29.040 --> 00:05:32.168
+You can find its least common
+multiple or greatest common divisor
+
+00:05:32.168 --> 00:05:34.960
+with another number just by
+comparing their prime DNA side
+
+00:05:34.960 --> 00:05:36.240
+by side.
+Okay.
+
+00:05:36.240 --> 00:05:38.080
+I really see the power of this.
+
+00:05:38.080 --> 00:05:40.357
+We've moved from seeing
+the brick wall to
+
+00:05:40.357 --> 00:05:42.800
+seeing the individual
+bricks and the mortar.
+
+00:05:42.800 --> 00:05:43.600
+Yes.
+
+00:05:43.600 --> 00:05:45.860
+Let's transition into
+chapter two, then
+
+00:05:46.320 --> 00:05:46.480
+.
+
+00:05:46.480 --> 00:05:49.499
+Now that we have this X
+ray vision, what are the
+
+00:05:49.499 --> 00:05:52.580
+fundamental laws governing
+these building blocks?
+
+00:05:52.640 --> 00:05:55.200
+There are a few core rules.
+Right.
+
+00:05:55.200 --> 00:05:57.760
+The notes lay out five golden rules.
+
+00:05:57.760 --> 00:06:01.040
+And I want to drive them slowly
+from first principles today.
+
+00:06:01.040 --> 00:06:03.481
+Because I mean if you
+just memorize a formula,
+
+00:06:03.481 --> 00:06:06.400
+it vanishes the second you
+feel test anxiety, you know?
+
+00:06:06.400 --> 00:06:07.680
+Oh, absolutely.
+
+00:06:07.680 --> 00:06:10.400
+First principles never
+fail under stress.
+
+00:06:10.400 --> 00:06:13.920
+But if you understand why it
+works, it's yours forever.
+
+00:06:13.920 --> 00:06:16.640
+So let's begin with rule one.
+Okay.
+
+00:06:16.640 --> 00:06:19.468
+Rule one is about the
+relationship between the
+
+00:06:19.468 --> 00:06:22.480
+greatest common divisor,
+the G C D, and the least
+
+00:06:22.480 --> 00:06:24.880
+common multiple, the L CM.
+Okay.
+
+00:06:24.880 --> 00:06:27.470
+The textbook rule
+for any two positive
+
+00:06:27.470 --> 00:06:30.400
+integers, let's call
+them A and B, is this.
+
+00:06:30.400 --> 00:06:33.608
+If you multiply A
+times B, that product
+
+00:06:33.608 --> 00:06:36.240
+is exactly equal to the G C D of
+
+00:06:36.240 --> 00:06:40.320
+those two numbers multiplied by
+the L C M of those two numbers.
+
+00:06:40.320 --> 00:06:41.540
+Wait, hold on.
+
+00:06:41.680 --> 00:06:45.280
+Let me test that because that
+seems wildly convenient.
+
+00:06:45.280 --> 00:06:46.560
+Let's pick two numbers.
+
+00:06:46.560 --> 00:06:48.800
+Um I'll use six and eight.
+
+00:06:48.800 --> 00:06:52.960
+Good choices.
+So my A is six and my B is eight.
+
+00:06:52.960 --> 00:06:56.340
+If I multiply A and B,
+six times eight is forty-eight.
+
+00:06:56.400 --> 00:06:59.680
+Right.
+Now find the G C D and the L CM.
+
+00:06:59.680 --> 00:07:00.160
+Okay.
+
+00:07:00.160 --> 00:07:03.231
+The greatest common divisor,
+like the biggest number
+
+00:07:03.231 --> 00:07:06.480
+that divides perfectly into
+both six and eight, is two.
+
+00:07:06.480 --> 00:07:07.360
+Correct.
+
+00:07:07.360 --> 00:07:09.822
+And the least common multiple,
+the smallest number that
+
+00:07:09.822 --> 00:07:12.240
+both six and eight can multiply
+into is twenty-fourur.
+
+00:07:12.240 --> 00:07:12.720
+Yep.
+
+00:07:12.720 --> 00:07:16.800
+So my G C D is two and
+my L C M is twenty four.
+
+00:07:16.800 --> 00:07:19.842
+If I multiply the G C D
+and the L C M together,
+
+00:07:19.842 --> 00:07:22.560
+well two times twenty
+four is forty eight.
+
+00:07:22.560 --> 00:07:24.820
+It perfectly matches A times B
+
+00:07:25.120 --> 00:07:27.120
+.
+Why does that actually happen?
+
+00:07:27.120 --> 00:07:29.120
+Let's go back to your Lego bricks.
+
+00:07:29.120 --> 00:07:30.580
+What is six?
+
+00:07:30.800 --> 00:07:34.400
+It's a two brick and a three
+brick and what is eight?
+
+00:07:34.400 --> 00:07:35.600
+It's three two bricks.
+
+00:07:35.600 --> 00:07:37.200
+Two cubed.
+Right.
+
+00:07:37.200 --> 00:07:40.240
+Now the greatest common divisor
+is found by looking at both
+
+00:07:40.240 --> 00:07:43.280
+piles and pulling out only the
+bricks they share in common.
+
+00:07:43.280 --> 00:07:45.360
+The minimum overlap.
+Okay.
+
+00:07:45.360 --> 00:07:48.880
+They both share
+exactly one two brick.
+
+00:07:48.880 --> 00:07:51.520
+So the G C D is two.
+Exactly.
+
+00:07:51.520 --> 00:07:54.452
+Now the least common multiple
+is found by taking the
+
+00:07:54.452 --> 00:07:57.440
+maximum requirement from
+either pile for every single
+
+00:07:57.440 --> 00:07:58.800
+prime.
+Okay.
+
+00:07:58.800 --> 00:08:00.000
+Let me think about that.
+
+00:08:00.000 --> 00:08:03.280
+For the two's, the number
+eight requires three of them.
+
+00:08:03.280 --> 00:08:05.200
+So we need two cubed.
+
+00:08:05.200 --> 00:08:08.218
+For the threes, the number
+six requires one of
+
+00:08:08.218 --> 00:08:11.040
+them, so we need three
+to the power of one.
+
+00:08:11.040 --> 00:08:11.840
+Right.
+
+00:08:11.840 --> 00:08:14.546
+So the L CM is two
+cubed times a three to
+
+00:08:14.546 --> 00:08:17.120
+the power of one,
+which is twenty four.
+
+00:08:17.120 --> 00:08:20.080
+Okay, I am totally
+visualizing this right now.
+
+00:08:20.080 --> 00:08:22.537
+When we find the G C D,
+we are sweeping the
+
+00:08:22.537 --> 00:08:25.280
+overlapping bricks to the
+left side of the desk.
+
+00:08:25.280 --> 00:08:26.000
+Yes.
+
+00:08:26.000 --> 00:08:29.154
+And when we find the L CM,
+we are sweeping the maximum
+
+00:08:29.154 --> 00:08:31.840
+required bricks to the
+right side of the desk.
+
+00:08:31.840 --> 00:08:34.589
+If we then multiply the G
+C D and the L CM together,
+
+00:08:34.589 --> 00:08:37.760
+we are just shoving all the
+bricks on the desk back into one
+
+00:08:37.760 --> 00:08:39.840
+giant pile.
+Exactly.
+
+00:08:39.840 --> 00:08:42.681
+And that giant pile of bricks
+is exactly the same pile
+
+00:08:42.681 --> 00:08:45.680
+you would get if you just
+smashed the original number six
+
+00:08:45.680 --> 00:08:48.260
+and the original number eight
+together in the first place
+
+00:08:49.200 --> 00:08:53.120
+You aren't creating or destroying
+any prime factors here.
+
+00:08:53.120 --> 00:08:55.800
+You are merely sorting
+them into shared
+
+00:08:55.800 --> 00:08:58.480
+and maximums and then
+recombining them.
+
+00:08:58.480 --> 00:09:00.560
+That is incredibly elegant.
+
+00:09:00.560 --> 00:09:03.354
+Like once you visualize
+the sorting of the
+
+00:09:03.354 --> 00:09:06.480
+prime factors, the formula
+A times B equals G C
+
+00:09:06.480 --> 00:09:08.538
+D times L C M isn't something you
+
+00:09:08.538 --> 00:09:10.720
+have to force yourself to memorize.
+
+00:09:10.720 --> 00:09:13.280
+It's just a physical
+reality of the numbers.
+
+00:09:13.280 --> 00:09:15.520
+It's just how the
+bricks fit together.
+
+00:09:15.520 --> 00:09:18.500
+Alright, let's tackle rule two,
+which is factor counting.
+
+00:09:19.840 --> 00:09:20.240
+Right.
+
+00:09:20.240 --> 00:09:23.025
+If you want to find the total
+number of factors a number
+
+00:09:23.025 --> 00:09:25.760
+has, meaning how many numbers
+divide into it perfectly.
+
+00:09:25.760 --> 00:09:28.460
+The formula from the notes
+says to find the prime
+
+00:09:28.460 --> 00:09:31.600
+factorization, take all the
+exponents, add one to each of
+
+00:09:31.600 --> 00:09:34.180
+them, and multiply those
+new numbers together.
+
+00:09:36.240 --> 00:09:39.199
+So if a number is
+prime P to the power
+
+00:09:39.199 --> 00:09:42.080
+of A times prime Q to the power of B,
+
+00:09:42.080 --> 00:09:46.240
+the total factors would be A plus
+one multiplied by B plus one?
+
+00:09:46.240 --> 00:09:48.240
+Right.
+That is the mechanical formula.
+
+00:09:48.240 --> 00:09:51.760
+But the more interesting
+question is why we add the one.
+
+00:09:51.760 --> 00:09:54.092
+Exactly.
+Because what does that plus one
+
+00:09:54.092 --> 00:09:55.920
+actually represent in the real world?
+
+00:09:55.920 --> 00:09:58.080
+Why isn't it just A times B?
+
+00:09:58.080 --> 00:09:59.947
+To understand the actual mechanism,
+
+00:09:59.947 --> 00:10:02.080
+let's use the number
+one hundred eighty.
+
+00:10:02.080 --> 00:10:05.520
+Okay, let's do it.
+First we apply our X ray vision.
+
+00:10:05.520 --> 00:10:08.160
+One hundred eighty is
+eighteen times ten.
+
+00:10:08.160 --> 00:10:11.840
+Eighteen is two times nine,
+or two times three squared.
+
+00:10:11.840 --> 00:10:13.600
+Ten is two times five.
+
+00:10:13.600 --> 00:10:16.620
+Combine all that, and the
+prime DNA of one hundred
+
+00:10:16.620 --> 00:10:19.760
+eighty is two squared times
+three squared times five
+
+00:10:19.760 --> 00:10:21.680
+to the power of one.
+Okay.
+
+00:10:21.680 --> 00:10:23.360
+I have my raw materials.
+
+00:10:23.360 --> 00:10:27.280
+Two two bricks, two three
+bricks, and one five brick.
+
+00:10:27.280 --> 00:10:30.331
+Now building a fact of one
+eighty is kind of like walking
+
+00:10:30.331 --> 00:10:33.060
+down a buffet line of those
+specific prime numbers.
+
+00:10:34.160 --> 00:10:36.320
+You get to make a
+choice at each station.
+
+00:10:36.320 --> 00:10:38.197
+When you arrive at the station for
+
+00:10:38.197 --> 00:10:40.240
+the number two, you look at your DNA.
+
+00:10:40.240 --> 00:10:42.720
+You have two two bricks available.
+
+00:10:42.720 --> 00:10:46.160
+How many choices do you have for
+how many to put on your plate?
+
+00:10:46.160 --> 00:10:48.800
+Well intuitively I'd say two choices.
+
+00:10:48.800 --> 00:10:52.080
+I can take one two brick or
+I could take two two bricks.
+
+00:10:52.080 --> 00:10:54.320
+But you have a third choice.
+Oh.
+
+00:10:54.320 --> 00:10:56.560
+You can choose to
+take zero two bricks.
+
+00:10:56.560 --> 00:10:57.040
+Oh.
+
+00:10:57.040 --> 00:10:58.800
+You can just walk right
+past the station.
+
+00:10:58.800 --> 00:11:02.880
+Mathematically, that is your two
+to the power of zero choice.
+
+00:11:02.880 --> 00:11:03.520
+Right.
+
+00:11:03.520 --> 00:11:06.406
+So your actual choices
+are take zero, which
+
+00:11:06.406 --> 00:11:09.360
+is two to the power of
+zero, take one, which
+
+00:11:09.360 --> 00:11:13.520
+is two to the power of one,
+or take two, which is two squared.
+
+00:11:13.520 --> 00:11:15.780
+That is three distinct choices.
+
+00:11:15.840 --> 00:11:17.360
+Oh, I see it.
+
+00:11:17.360 --> 00:11:20.291
+The plus one in the formula
+is literally just accounting
+
+00:11:20.291 --> 00:11:22.960
+for the choice of taking
+zero copies of that prime.
+
+00:11:22.960 --> 00:11:25.520
+It's the skip this brick option.
+
+00:11:25.520 --> 00:11:29.040
+Precisely.
+It represents the zero power.
+
+00:11:29.040 --> 00:11:32.400
+So let's walk the rest of the
+buffet line for one hundred eighty.
+
+00:11:32.400 --> 00:11:32.800
+Okay.
+
+00:11:32.800 --> 00:11:35.814
+For the threes, the exponent
+is two, so you have
+
+00:11:35.814 --> 00:11:38.640
+two plus one choices,
+which is three choices.
+
+00:11:38.640 --> 00:11:40.880
+You can take zero,
+one, or two threes.
+
+00:11:40.880 --> 00:11:43.440
+For the fives, the exponent is one.
+
+00:11:43.440 --> 00:11:46.560
+So you have one plus one choices,
+which is two choices.
+
+00:11:46.560 --> 00:11:49.680
+You can either skip the
+five or take the one five.
+
+00:11:49.680 --> 00:11:50.400
+Exactly.
+
+00:11:50.400 --> 00:11:53.305
+And to find the total number
+of unique combinations you can
+
+00:11:53.305 --> 00:11:56.160
+make, you just multiply your
+independent choices together.
+
+00:11:56.160 --> 00:11:59.284
+So three choices for the twos,
+multiply by three choices
+
+00:11:59.284 --> 00:12:02.240
+for the threes, multiply by
+two choices for the five.
+
+00:12:02.240 --> 00:12:04.560
+Three times three is nine,
+times two is eighteen.
+
+00:12:04.560 --> 00:12:04.960
+Yep.
+
+00:12:04.960 --> 00:12:08.000
+There are exactly eighteen unique
+factors for the number one eighty.
+
+00:12:08.000 --> 00:12:10.000
+Man, that makes total sense
+when you put it like that.
+
+00:12:10.000 --> 00:12:13.600
+It's just basic combinatorics
+applied to prime factors.
+
+00:12:13.600 --> 00:12:16.627
+But let me take this a step further,
+because this is where the notes
+
+00:12:16.627 --> 00:12:19.520
+point out a really beautiful hidden
+translation regarding perfect
+
+00:12:19.520 --> 00:12:22.560
+squares.
+Let's look at the number thirty six.
+
+00:12:22.560 --> 00:12:24.960
+Okay.
+Thirty six is six squared.
+
+00:12:24.960 --> 00:12:26.320
+So it's a perfect square.
+
+00:12:26.320 --> 00:12:28.800
+Let's do the factor counting
+rule in thirty six.
+
+00:12:28.800 --> 00:12:30.400
+X ray vision first.
+
+00:12:30.400 --> 00:12:32.550
+Thirty-six is four times nine, which
+
+00:12:32.550 --> 00:12:35.200
+is two squared times three squared.
+Right.
+
+00:12:35.200 --> 00:12:37.680
+So the exponents are two and two.
+
+00:12:37.680 --> 00:12:40.160
+We add one to each,
+getting three and three.
+
+00:12:40.160 --> 00:12:42.240
+Multiply them together,
+three times three is nine.
+
+00:12:42.240 --> 00:12:45.120
+Thirty-six has exactly nine factors.
+
+00:12:45.120 --> 00:12:47.680
+Notice anything strange
+about the number nine.
+
+00:12:47.680 --> 00:12:49.680
+Well, it is an odd number.
+
+00:12:49.680 --> 00:12:52.400
+And most numbers have an
+even number of factors.
+
+00:12:52.400 --> 00:12:53.360
+Exactly.
+
+00:12:53.360 --> 00:12:56.020
+If you list the
+factors of thirty six,
+
+00:12:56.020 --> 00:12:58.960
+they naturally pair up
+to form thirty-six.
+
+00:12:58.960 --> 00:13:01.603
+You have one pairing with thirty-six,
+
+00:13:01.603 --> 00:13:04.960
+you have two pairing with
+eighteen, three pairs
+
+00:13:04.960 --> 00:13:08.560
+with twelve, four pairs with nine.
+Right.
+
+00:13:08.560 --> 00:13:11.920
+If we stop there, we'd have
+eight factors, an even number.
+
+00:13:11.920 --> 00:13:14.240
+But But then we hit the square root.
+
+00:13:14.240 --> 00:13:16.160
+Six times six.
+
+00:13:16.160 --> 00:13:19.120
+The number six pairs with itself.
+
+00:13:19.120 --> 00:13:21.380
+It does not have a distinct partner.
+
+00:13:21.440 --> 00:13:24.900
+It stands completely alone
+in the middle of the list.
+
+00:13:25.040 --> 00:13:27.720
+Which guarantees that
+a perfect square will
+
+00:13:27.720 --> 00:13:30.400
+always have an odd
+number of total factors.
+
+00:13:30.400 --> 00:13:34.000
+Because every other factor pair up
+nicely, giving you an even count.
+
+00:13:34.000 --> 00:13:37.204
+And that lone square
+root in the dead center
+
+00:13:37.204 --> 00:13:40.480
+adds exactly one to the
+total, making it odd.
+
+00:13:40.480 --> 00:13:43.040
+This is a critical
+translation for the GMAT.
+
+00:13:43.040 --> 00:13:46.034
+If a question stem ever says,
+you know, if integer x
+
+00:13:46.034 --> 00:13:49.200
+has an odd number of positive
+factors, it is not making
+
+00:13:49.200 --> 00:13:51.040
+some vague statement.
+
+00:13:51.040 --> 00:13:52.480
+No, it's a huge clue.
+
+00:13:52.480 --> 00:13:56.640
+It is basically screaming at you,
+integer X is a perfect square.
+
+00:13:56.640 --> 00:14:00.640
+You can immediately write X equals
+Y squared on your scratch pad.
+
+00:14:00.640 --> 00:14:02.640
+That's such a good shortcut.
+
+00:14:02.640 --> 00:14:05.472
+Let's move to rule
+three, the remainder
+
+00:14:05.472 --> 00:14:07.940
+equation and consecutive integers.
+
+00:14:08.080 --> 00:14:12.880
+The notes show the formal remainder
+equation is n equals kq plus r.
+
+00:14:12.880 --> 00:14:13.520
+Yes.
+
+00:14:13.520 --> 00:14:16.783
+N is the number you are
+dividing, k is your divisor,
+
+00:14:16.783 --> 00:14:19.920
+q is the integer quotient,
+and r is the remainder.
+
+00:14:19.920 --> 00:14:20.400
+Okay.
+
+00:14:20.400 --> 00:14:22.964
+The most important
+constraint in this entire
+
+00:14:22.964 --> 00:14:25.120
+equation is the boundary placed on R.
+
+00:14:25.120 --> 00:14:28.013
+The remainder must always
+be greater than or equal to
+
+00:14:28.013 --> 00:14:30.960
+zero, and it must be strictly
+less than the divisor K.
+
+00:14:30.960 --> 00:14:31.360
+Okay.
+
+00:14:31.360 --> 00:14:34.560
+If I am driving right now,
+let me visualize that.
+
+00:14:34.560 --> 00:14:38.240
+If I divide a number by five,
+my divisor K is five.
+
+00:14:38.240 --> 00:14:41.280
+So my remainder R must
+be less than five.
+
+00:14:41.280 --> 00:14:43.760
+It could be four, three,
+two, one, or zero.
+
+00:14:43.760 --> 00:14:44.160
+Right.
+
+00:14:44.160 --> 00:14:46.560
+It cannot be five, and it
+certainly cannot be six.
+
+00:14:46.560 --> 00:14:47.680
+Exactly.
+
+00:14:47.840 --> 00:14:49.666
+If you have six left over, you can
+
+00:14:49.666 --> 00:14:51.600
+pull out another full group of five.
+
+00:14:51.600 --> 00:14:54.560
+And notice that zero is in
+that list you just made.
+
+00:14:54.560 --> 00:14:56.160
+Yeah, zero is definitely in there.
+
+00:14:56.160 --> 00:14:59.200
+A massive mistake test takers
+make is forgetting that
+
+00:14:59.200 --> 00:15:02.240
+a remainder of zero is a
+perfectly valid mathematical
+
+00:15:02.240 --> 00:15:02.880
+state.
+
+00:15:02.880 --> 00:15:05.600
+It just means the number
+is perfectly divisible.
+
+00:15:05.600 --> 00:15:08.505
+If a question gives you
+a range of possible
+
+00:15:08.505 --> 00:15:11.680
+remainders, always
+explicitly test the R equals
+
+00:15:11.680 --> 00:15:14.080
+zero case.
+Always test zero.
+Got it.
+
+00:15:14.080 --> 00:15:16.480
+Now what about the
+second half rule three?
+
+00:15:16.480 --> 00:15:20.480
+The notes mention a shortcut
+involving consecutive integers.
+
+00:15:20.480 --> 00:15:24.480
+Oh, this is a really powerful
+tool to bypass heavy algebra.
+
+00:15:24.480 --> 00:15:27.978
+The rule states that the
+product of n consecutive
+
+00:15:27.978 --> 00:15:31.120
+integers is always
+divisible by n factorial.
+
+00:15:31.120 --> 00:15:33.360
+Wait, let me review
+factorials for a second.
+
+00:15:33.360 --> 00:15:33.760
+Sure.
+
+00:15:33.760 --> 00:15:36.873
+As a quick refresher,
+n factorial, which is written
+
+00:15:36.873 --> 00:15:39.680
+as an n followed by an
+exclamation point, just
+
+00:15:39.680 --> 00:15:41.880
+means multiplying
+that number by every
+
+00:15:41.880 --> 00:15:44.080
+positive integer
+below it down to one.
+
+00:15:44.080 --> 00:15:48.320
+So three factorial is three times
+two times one, which is six.
+
+00:15:48.320 --> 00:15:50.500
+Okay.
+Let's test the rule then.
+
+00:15:50.560 --> 00:15:53.440
+If I take any three
+consecutive integers.
+
+00:15:53.440 --> 00:15:56.240
+Let's go with nine, ten, and eleven.
+
+00:15:56.240 --> 00:15:57.680
+You multiply them together.
+
+00:15:57.680 --> 00:15:59.460
+Nine times ten is ninety.
+
+00:16:00.000 --> 00:16:02.160
+ven is nine hundred and ninety.
+Right.
+
+00:16:02.160 --> 00:16:05.107
+The rule says that because
+you chose three consecutive
+
+00:16:05.107 --> 00:16:08.000
+integers, their product,
+nine hundred ninety, must be
+
+00:16:08.000 --> 00:16:11.380
+perfectly divisible by three
+factorial, which is six.
+
+00:16:11.440 --> 00:16:12.800
+Let's do the division.
+
+00:16:12.800 --> 00:16:14.880
+Nine hundred ninety divided by six.
+
+00:16:14.880 --> 00:16:18.000
+Well, six hundred divided
+by six is a hundred.
+
+00:16:18.000 --> 00:16:19.600
+That leaves three ninety.
+
+00:16:19.600 --> 00:16:21.920
+Three sixty divided by six is sixty.
+
+00:16:21.920 --> 00:16:23.040
+That leaves thirty.
+
+00:16:23.040 --> 00:16:24.640
+Thirty divided by six is five.
+
+00:16:24.640 --> 00:16:26.240
+So one hundred sixty five.
+
+00:16:26.240 --> 00:16:28.400
+Exactly.
+It divides perfectly.
+
+00:16:28.400 --> 00:16:30.080
+The remainder is zero.
+
+00:16:30.080 --> 00:16:32.160
+But why does it work?
+
+00:16:32.160 --> 00:16:34.602
+Like why is a block
+of three consecutive
+
+00:16:34.602 --> 00:16:36.800
+integers magically divisible by six?
+
+00:16:36.800 --> 00:16:39.920
+It goes right back to our X ray
+vision of parity in primes.
+
+00:16:39.920 --> 00:16:42.560
+And any block of three
+consecutive integers.
+
+00:16:42.560 --> 00:16:44.640
+Think about how numbers behave.
+Okay.
+
+00:16:44.640 --> 00:16:48.420
+Every second number on the
+number line is even, meaning it'
+
+00:16:49.280 --> 00:16:51.774
+So if you grab three
+numbers in a row, you are
+
+00:16:51.774 --> 00:16:54.160
+guaranteed to grab at
+least one even number.
+
+00:16:54.160 --> 00:16:55.840
+You have secured a two brick.
+
+00:16:55.840 --> 00:16:57.040
+Right, definitely.
+
+00:16:57.040 --> 00:16:59.039
+Furthermore, every
+third number on the
+
+00:16:59.039 --> 00:17:00.880
+number line is a multiple of three.
+
+00:17:00.880 --> 00:17:03.282
+So if you grab three
+numbers in a row, you are
+
+00:17:03.282 --> 00:17:05.840
+guaranteed to grab exactly
+one multiple of three.
+
+00:17:05.840 --> 00:17:07.860
+You have secured a three brick.
+
+00:17:08.240 --> 00:17:11.287
+So embedded inside those three
+numbers, no matter where they
+
+00:17:11.287 --> 00:17:14.080
+are on the number line There
+is always at least one two
+
+00:17:14.080 --> 00:17:16.480
+brick and at least one three brick.
+Always.
+
+00:17:16.480 --> 00:17:18.905
+If you multiply them all
+together, that giant
+
+00:17:18.905 --> 00:17:21.600
+product must contain a two
+and a three in its DNA.
+
+00:17:21.600 --> 00:17:23.680
+And two times three is six.
+
+00:17:23.680 --> 00:17:25.600
+It is completely inescapable.
+
+00:17:25.600 --> 00:17:27.140
+Inescapable logic.
+
+00:17:27.360 --> 00:17:29.920
+The same applies to four
+consecutive integers.
+
+00:17:29.920 --> 00:17:32.880
+They will always be divisible
+by four factorial, which is
+
+00:17:32.880 --> 00:17:35.840
+twenty four, because you'll
+guarantee a multiple of four,
+
+00:17:35.840 --> 00:17:38.560
+a multiple of three,
+and another multiple of two.
+
+00:17:38.560 --> 00:17:41.360
+I just love seeing the
+machinery behind it.
+
+00:17:41.360 --> 00:17:43.040
+Okay, rule four.
+
+00:17:43.040 --> 00:17:45.280
+Units digit cyclicity.
+
+00:17:45.280 --> 00:17:46.400
+People hate these questions.
+
+00:17:46.400 --> 00:17:49.197
+I know the G Mat loves to throw
+these terrifying exponent
+
+00:17:49.197 --> 00:17:52.240
+questions at you, asking for the
+final digit of something like
+
+00:17:52.240 --> 00:17:54.560
+seven to the power of
+two thousand twenty six.
+
+00:17:54.560 --> 00:17:56.000
+They want you to panic.
+
+00:17:56.000 --> 00:17:58.560
+But math is fundamentally
+the study of patterns.
+
+00:17:58.560 --> 00:18:01.679
+When you multiply numbers,
+the units digit, the final digit
+
+00:18:01.679 --> 00:18:04.640
+on the right, only cares about
+the previous units digit.
+
+00:18:04.640 --> 00:18:05.200
+Right.
+
+00:18:05.200 --> 00:18:08.027
+It operates in a completely
+closed loop, and those
+
+00:18:08.027 --> 00:18:10.740
+loops only come in lengths
+of one, two, or four.
+
+00:18:12.160 --> 00:18:12.560
+Okay.
+
+00:18:12.560 --> 00:18:16.400
+The numbers zero, one, five,
+and six have a cyclen of one.
+
+00:18:16.400 --> 00:18:17.920
+They are completely static.
+
+00:18:17.920 --> 00:18:19.940
+Five to the power of
+one ends in five.
+
+00:18:19.940 --> 00:18:21.276
+they are completely static
+five to the power of
+
+00:18:21.276 --> 00:18:22.640
+one ends in five five
+squared is 25 ends in five
+
+00:18:22.640 --> 00:18:23.313
+five cubed is 125 ends
+in five now i see if a
+
+00:18:23.313 --> 00:18:24.000
+number ends in five or
+six you can raise it to
+
+00:18:24.000 --> 00:18:25.840
+five ends in five.
+No.
+
+00:18:25.840 --> 00:18:28.560
+If a number ends in five or six,
+you can raise it to the
+
+00:18:28.560 --> 00:18:31.280
+power of a million and it will
+still end in five or six.
+
+00:18:31.280 --> 00:18:33.200
+That's definitely the
+easiest category.
+
+00:18:33.200 --> 00:18:34.960
+Cycle length of one.
+What's next?
+
+00:18:34.960 --> 00:18:38.240
+The numbers four and nine
+have a cycle length of two.
+
+00:18:38.240 --> 00:18:41.120
+They operate like a pendulum
+swinging back and forth.
+
+00:18:41.120 --> 00:18:42.480
+Let's look at nine.
+
+00:18:42.480 --> 00:18:44.960
+Nine to the power of one is nine.
+
+00:18:44.960 --> 00:18:48.320
+Nine squared is eighty one,
+so it ends in one.
+
+00:18:48.320 --> 00:18:52.260
+Nine cubed is seven hundred
+twenty nine, which ends in nine.
+
+00:18:52.320 --> 00:18:54.000
+Nine to the fourth will end in one.
+
+00:18:54.000 --> 00:18:57.120
+It just goes nine one nine
+one nine one forever.
+
+00:18:57.120 --> 00:18:59.680
+Because once you hit that one on
+the nine squared, you're just
+
+00:18:59.680 --> 00:19:02.240
+multiplying by nine again,
+which takes you right back to nine.
+
+00:19:02.240 --> 00:19:04.160
+It just resets.
+Exactly.
+
+00:19:04.160 --> 00:19:06.038
+So for a base of four or nine,
+
+00:19:06.038 --> 00:19:08.480
+you don't even need
+to do any division.
+
+00:19:08.480 --> 00:19:12.020
+You literally just look at the
+exponent and ask, is this odd or even
+
+00:19:12.320 --> 00:19:14.480
+If it's nine to an
+odd power, it's nine.
+
+00:19:14.480 --> 00:19:16.960
+If it's nine to an
+even power, it's one.
+
+00:19:16.960 --> 00:19:18.080
+Spot on
+
+00:19:18.320 --> 00:19:20.927
+the final category
+contains the remaining
+
+00:19:20.927 --> 00:19:23.280
+numbers two, three, seven, and eight.
+
+00:19:23.280 --> 00:19:25.360
+These have a cycle length of four.
+
+00:19:25.360 --> 00:19:27.426
+Let's trace the
+mechanism for two so we
+
+00:19:27.426 --> 00:19:29.440
+can see that four
+step loop in action.
+
+00:19:29.440 --> 00:19:32.240
+Okay.
+Two to the power of one is two.
+
+00:19:32.240 --> 00:19:33.680
+Two squared is four.
+
+00:19:33.680 --> 00:19:35.200
+Two cubed is eight.
+
+00:19:35.200 --> 00:19:38.320
+Two to the fourth is sixteen,
+which ends in six.
+
+00:19:38.320 --> 00:19:40.640
+Got it.
+Now what happens on the next step?
+
+00:19:40.640 --> 00:19:41.920
+Two to the fifth.
+
+00:19:41.920 --> 00:19:45.680
+You are taking a number that ends
+in six and multiplying it by two.
+
+00:19:45.680 --> 00:19:47.280
+Six times two is twelve.
+
+00:19:47.280 --> 00:19:48.480
+That ends in two.
+
+00:19:48.480 --> 00:19:51.920
+You have perfectly reset the machine
+back to the start of the cycle.
+
+00:19:51.920 --> 00:19:54.909
+Oh wow.
+The cycle is two four eight six,
+
+00:19:54.909 --> 00:19:57.920
+and then it just repeats
+two four eight six.
+
+00:19:57.920 --> 00:20:00.294
+Because the cycle is
+exactly four steps long,
+
+00:20:00.294 --> 00:20:02.880
+we really don't care how
+massive the exponent is.
+
+00:20:02.880 --> 00:20:05.040
+No.
+The size doesn't matter at all.
+
+00:20:05.040 --> 00:20:07.360
+We just want to know how many
+full loops it completes.
+
+00:20:07.360 --> 00:20:09.760
+And where it stops in the
+final incomplete loop.
+
+00:20:09.760 --> 00:20:12.387
+And we find that by taking
+the exponent, dividing
+
+00:20:12.387 --> 00:20:14.960
+it by four, and looking
+purely at the remainder.
+
+00:20:14.960 --> 00:20:15.600
+Exactly.
+
+00:20:15.600 --> 00:20:18.468
+And we will practice exactly
+how to apply that division
+
+00:20:18.468 --> 00:20:21.440
+when we get to the walk throughs,
+because there is a very
+
+00:20:21.440 --> 00:20:23.840
+dangerous trap hidden
+in those remainders.
+
+00:20:23.840 --> 00:20:27.280
+Noted.
+Let's hit the final rule, rule five.
+
+00:20:27.280 --> 00:20:29.620
+Trailing zeroes.
+
+00:20:29.920 --> 00:20:32.920
+The classic question is
+asking how many zeros are at
+
+00:20:32.920 --> 00:20:35.920
+the end of a massive factorial
+like fifty factorial.
+
+00:20:36.000 --> 00:20:37.280
+50 times
+49 times
+
+00:20:37.280 --> 00:20:38.960
+48, all the way down to one.
+
+00:20:38.960 --> 00:20:41.840
+To figure this out,
+we have to ask ourselves,
+
+00:20:41.840 --> 00:20:44.400
+how is a trailing zero
+actually created?
+
+00:20:44.400 --> 00:20:45.520
+Good question.
+
+00:20:45.520 --> 00:20:48.800
+Mathematically, a trailing
+zero is just the num ten.
+
+00:20:48.800 --> 00:20:50.442
+Every time you multiply by ten,
+
+00:20:50.442 --> 00:20:52.560
+you add a zero to the
+end of the number.
+
+00:20:52.560 --> 00:20:56.960
+And going back to our X ray vision,
+what is the prime DNA of ten?
+
+00:20:56.960 --> 00:20:58.960
+It's a two brick and a five brick.
+
+00:20:58.960 --> 00:21:01.920
+You need one of each to snap
+together to build a ten.
+
+00:21:01.920 --> 00:21:03.040
+Correct.
+
+00:21:03.040 --> 00:21:05.074
+So we are looking at
+this massive assembly
+
+00:21:05.074 --> 00:21:06.720
+line of numbers from one to fifty.
+
+00:21:06.720 --> 00:21:09.200
+We want to build as
+many tens as possible.
+
+00:21:09.200 --> 00:21:09.680
+Right.
+
+00:21:09.680 --> 00:21:12.960
+The assembly line is absolutely
+overflowing with two bricks.
+
+00:21:12.960 --> 00:21:15.040
+Every even number
+provides at least one.
+
+00:21:15.040 --> 00:21:16.720
+Two, four, six, eight, ten.
+
+00:21:16.720 --> 00:21:18.560
+There are just so many twos.
+
+00:21:18.560 --> 00:21:20.640
+We have a massive surplus of twos.
+
+00:21:20.640 --> 00:21:22.400
+But the five bricks are rare.
+
+00:21:22.400 --> 00:21:25.360
+They only appear at five,
+ten, fifteen, twenty.
+
+00:21:25.360 --> 00:21:28.000
+The fives are the
+bottleneck in our factory.
+
+00:21:28.000 --> 00:21:31.520
+We will run out of five bricks long
+before we run out of two bricks.
+
+00:21:31.520 --> 00:21:32.640
+That makes sense.
+
+00:21:32.640 --> 00:21:35.584
+Therefore, to know how
+many tens we can build,
+
+00:21:35.584 --> 00:21:38.080
+we really only need
+to count the fives.
+
+00:21:38.080 --> 00:21:42.240
+The formula in the notes says
+we do this by taking the floor.
+
+00:21:42.240 --> 00:21:44.456
+Meaning we do the
+division and completely
+
+00:21:44.456 --> 00:21:46.240
+throw away any decimal remainder.
+
+00:21:46.240 --> 00:21:49.760
+Of our number N divided by five.
+Yes.
+
+00:21:49.760 --> 00:21:51.943
+Then we add the floor of N divided by
+
+00:21:51.943 --> 00:21:54.480
+twenty five, then the
+floor of N divided by
+
+00:21:54.480 --> 00:21:56.240
+125, and so on.
+But wait.
+
+00:21:56.240 --> 00:21:59.700
+Why are we dividing by twenty five
+and one hundred and twenty five?
+
+00:21:59.760 --> 00:22:03.040
+Becausecause of hidden
+bonus five bricks.
+
+00:22:03.040 --> 00:22:06.160
+If you divide fifty
+by five, you get ten.
+
+00:22:06.160 --> 00:22:09.760
+That means there are ten multiples
+of five on that assembly line.
+
+00:22:09.760 --> 00:22:12.480
+Five, ten, fifteen, twenty,
+all the way to fifty.
+
+00:22:12.480 --> 00:22:13.040
+Right.
+
+00:22:13.040 --> 00:22:16.080
+Each of those gives
+you one five brick.
+
+00:22:16.080 --> 00:22:18.640
+Okay, so that's ten five bricks.
+But wait.
+
+00:22:18.640 --> 00:22:20.560
+Look at the number twenty-five.
+
+00:22:20.560 --> 00:22:23.200
+What is the DNA of twenty five?
+
+00:22:23.200 --> 00:22:24.880
+It's five squared.
+
+00:22:24.880 --> 00:22:27.780
+It's two five bricks snap together.
+
+00:22:28.160 --> 00:22:30.375
+When we divided by five initially,
+
+00:22:30.375 --> 00:22:32.720
+we only counted one of those bricks.
+
+00:22:32.720 --> 00:22:36.240
+The number fifty is
+two times twenty five.
+
+00:22:36.240 --> 00:22:40.640
+It also contains two five bricks,
+and we only counted one.
+
+00:22:40.640 --> 00:22:42.728
+To capture those
+hidden second bricks,
+
+00:22:42.728 --> 00:22:45.200
+we divide the original
+number by twenty five.
+
+00:22:45.200 --> 00:22:48.100
+Fifty divided by twenty five is two.
+
+00:22:48.960 --> 00:22:52.480
+So the formula is
+like a layered sweep.
+
+00:22:52.480 --> 00:22:53.200
+Exactly.
+
+00:22:53.200 --> 00:22:55.564
+The first sweep
+dividing by five picks
+
+00:22:55.564 --> 00:22:57.680
+up the first layer of five bricks.
+
+00:22:57.680 --> 00:23:00.640
+The second sweep dividing by
+twenty five picks up the second
+
+00:23:00.640 --> 00:23:03.600
+layer of five bricks that are
+hidden inside powers of twenty
+
+00:23:03.600 --> 00:23:04.640
+five.
+You've got it.
+
+00:23:04.640 --> 00:23:07.038
+If our number was big enough,
+dividing by one hundred and
+
+00:23:07.038 --> 00:23:09.520
+twenty five would pick up the
+third layer of hidden bricks.
+
+00:23:09.520 --> 00:23:10.560
+Exactly.
+
+00:23:10.560 --> 00:23:12.880
+You just add the results
+of those sweeps together.
+
+00:23:12.880 --> 00:23:14.560
+Ten plus two is twelve.
+
+00:23:14.560 --> 00:23:18.160
+So fifty factorial has
+exactly twelve five bricks.
+
+00:23:18.160 --> 00:23:20.539
+Since we have infinite
+two bricks to pair them
+
+00:23:20.539 --> 00:23:22.660
+with, we can build
+exactly twelve tenths.
+
+00:23:22.660 --> 00:23:23.445
+we have infinite 2 bricks
+to pair them with,
+
+00:23:23.445 --> 00:23:24.565
+we can build exactly 12 10s.
+Meaning 50 factorial
+
+00:23:26.880 --> 00:23:29.760
+That is a phenomenal
+way to visualize it.
+
+00:23:29.760 --> 00:23:32.000
+Layered sweeps of the factory floor.
+
+00:23:32.000 --> 00:23:33.280
+It really works.
+
+00:23:33.280 --> 00:23:35.280
+So we've got the X ray vision.
+
+00:23:35.280 --> 00:23:37.832
+We've dismantled the
+Lego bricks, and we've
+
+00:23:37.832 --> 00:23:40.800
+derived the five gold rules
+from first principles.
+
+00:23:40.800 --> 00:23:43.200
+But knowing the theory and
+executing it under test
+
+00:23:43.200 --> 00:23:45.360
+pressure are two completely
+different things.
+
+00:23:45.360 --> 00:23:46.500
+Entirely different.
+
+00:23:46.560 --> 00:23:48.720
+Let's transition into chapter three.
+
+00:23:48.720 --> 00:23:51.322
+We are going to do step
+by step walk throughs
+
+00:23:51.322 --> 00:23:53.520
+of every worked
+example in your notes.
+
+00:23:53.520 --> 00:23:56.800
+We'll explicitly contrast
+the slow textbook formal
+
+00:23:56.800 --> 00:24:00.080
+method with the rapid fire
+thirty second shortcut.
+
+00:24:00.080 --> 00:24:01.580
+This is the difference between
+
+00:24:01.580 --> 00:24:03.680
+understanding math and
+mastering the GMAT.
+
+00:24:03.680 --> 00:24:06.740
+The exam rewards
+efficiency above all else.
+
+00:24:06.800 --> 00:24:10.160
+Let's start with the core
+six oh five example.
+
+00:24:10.160 --> 00:24:13.271
+The prompt reads If n
+is a positive integer,
+
+00:24:13.271 --> 00:24:16.240
+what is the remainder
+when n cubed minus n
+
+00:24:16.240 --> 00:24:17.600
+is divided by six?
+
+00:24:17.600 --> 00:24:19.771
+Okay, walk me through the slow formal
+
+00:24:19.771 --> 00:24:22.000
+high school algebra
+way to solve this.
+
+00:24:22.000 --> 00:24:24.811
+Okay, so a mathematician
+looks at n cubed
+
+00:24:24.811 --> 00:24:27.760
+minus n and immediately
+wants to factor it.
+
+00:24:27.760 --> 00:24:31.620
+The formal method starts by
+recognizing that both
+terms share an n.
+
+00:24:31.680 --> 00:24:35.200
+So you factor out the n, placing
+it outs a set of parentheses.
+
+00:24:35.200 --> 00:24:39.600
+This leaves you with n times in
+parentheses n squared minus one.
+
+00:24:39.600 --> 00:24:41.949
+Okay, my mental
+whiteboard has n on the
+
+00:24:41.949 --> 00:24:44.720
+outside and n squared
+minus one on the inside.
+
+00:24:44.720 --> 00:24:47.920
+Next you have to recognize the
+pattern inside the parentheses.
+
+00:24:47.920 --> 00:24:51.280
+N squared minus one is a
+classic difference of squares.
+
+00:24:51.280 --> 00:24:53.200
+Oh I remember that from school.
+Right.
+
+00:24:53.200 --> 00:24:56.043
+In algebra, a squared minus b squared
+
+00:24:56.043 --> 00:24:59.040
+always factors out
+to a minus b times a
+
+00:24:59.040 --> 00:24:59.920
+plus b.
+
+00:24:59.920 --> 00:25:03.013
+Since one is just one
+squared, n squared minus
+
+00:25:03.013 --> 00:25:06.240
+one factors out to n minus
+one times n plus one.
+
+00:25:06.240 --> 00:25:09.440
+So if we replace the
+parentheses, our expression
+
+00:25:09.440 --> 00:25:12.240
+fully unpacks into n
+times n minus one one
+
+00:25:12.240 --> 00:25:13.600
+times n plus one.
+
+00:25:13.600 --> 00:25:16.480
+Now arrange those three
+terms in ascending order.
+
+00:25:16.480 --> 00:25:19.213
+You start with n minus
+one, then you have n,
+
+00:25:19.213 --> 00:25:21.200
+and finally you have n plus one.
+
+00:25:21.200 --> 00:25:22.320
+Wait a second.
+
+00:25:22.320 --> 00:25:25.600
+N minus one, n, and plus one.
+
+00:25:25.600 --> 00:25:28.880
+Those are three consecutive integers.
+Yep.
+
+00:25:28.880 --> 00:25:31.920
+If n is ten, then that's
+nine, ten, eleven.
+
+00:25:31.920 --> 00:25:32.480
+Exactly.
+
+00:25:32.480 --> 00:25:35.400
+And we just proved in rule
+three that the product of any
+
+00:25:35.400 --> 00:25:38.320
+three consecutive integers is
+guaranteed to be perfectly
+
+00:25:38.320 --> 00:25:41.040
+divisible by three
+factorial, which is six.
+
+00:25:41.040 --> 00:25:41.600
+Right.
+
+00:25:41.600 --> 00:25:44.421
+Therefore, the expression
+is always perfectly
+
+00:25:44.421 --> 00:25:47.680
+divisible by six, and the
+remainder is unequivocally
+
+00:25:47.680 --> 00:25:48.400
+zero.
+
+00:25:48.400 --> 00:25:51.520
+I totally see why textbook
+authors love that method.
+
+00:25:51.520 --> 00:25:54.240
+It's an elegant, airtight,
+algebraic proof.
+
+00:25:54.240 --> 00:25:57.060
+It's beautiful.
+It is beautiful.
+But
+
+00:25:57.440 --> 00:26:00.356
+if I am on question
+fifteen, my heart is
+
+00:26:00.356 --> 00:26:03.200
+pounding and the timer
+is flashing red.
+
+00:26:03.200 --> 00:26:05.751
+Factoring a difference
+of squares and applying
+
+00:26:05.751 --> 00:26:08.080
+a factorial might take
+me a minute or two.
+
+00:26:08.080 --> 00:26:10.480
+Let me show you the seven
+oh five plus shortcut.
+
+00:26:10.480 --> 00:26:14.400
+Go for it.
+It requires literally zero algebra.
+
+00:26:14.400 --> 00:26:18.240
+The problem starts with the phrase
+if n is a positive integer.
+
+00:26:18.240 --> 00:26:19.920
+That is a massive clue.
+
+00:26:19.920 --> 00:26:24.180
+A huge clue It means this rule must
+hold true for any positive inte
+
+00:26:26.000 --> 00:26:28.000
+So I'm not gonna do algebra.
+
+00:26:28.000 --> 00:26:30.400
+I'm just gonna pick a
+number and plug it in.
+
+00:26:30.400 --> 00:26:32.160
+Let's try n equals two.
+
+00:26:32.160 --> 00:26:35.280
+That's an intelligent approach
+to a generalized constraint.
+
+00:26:35.280 --> 00:26:38.960
+So I plug in two into the
+expression n cubed minus n.
+
+00:26:38.960 --> 00:26:40.720
+Two cubed is eight.
+
+00:26:40.720 --> 00:26:42.560
+Minus two is six.
+
+00:26:42.560 --> 00:26:46.160
+The question asks what's the
+remainder when that's divided by six.
+
+00:26:46.160 --> 00:26:50.240
+Well six divided by six is
+one with a remainder of zero.
+
+00:26:50.240 --> 00:26:52.340
+Boom.
+The answer is zero.
+
+00:26:52.480 --> 00:26:53.760
+Very fast.
+
+00:26:53.760 --> 00:26:56.800
+But just to be absolutely
+paranoid and safe.
+
+00:26:56.800 --> 00:26:58.720
+Well I'll try one more number.
+
+00:26:58.720 --> 00:27:00.880
+Let's try n equals three.
+
+00:27:00.880 --> 00:27:02.960
+Run the calculation.
+Okay.
+
+00:27:02.960 --> 00:27:04.720
+So three cubed.
+
+00:27:04.720 --> 00:27:07.300
+That means three times
+three times three.
+
+00:27:08.240 --> 00:27:09.840
+Minus three is twenty four.
+
+00:27:09.840 --> 00:27:12.480
+Twenty four divided by
+six is exactly fourur.
+
+00:27:12.480 --> 00:27:13.840
+With a remainder of what?
+
+00:27:13.840 --> 00:27:15.600
+Zero.
+Done.
+
+00:27:15.600 --> 00:27:17.120
+I've proven it twice.
+
+00:27:17.120 --> 00:27:20.720
+That entire process it it took
+me like maybe fifteen seconds.
+
+00:27:20.720 --> 00:27:22.100
+It's so much faster.
+
+00:27:22.160 --> 00:27:25.520
+No factoring, no difference of
+squares, no factorial rules.
+
+00:27:25.520 --> 00:27:28.960
+Just plugging in simple numbers
+and doing basic arithmetic.
+
+00:27:28.960 --> 00:27:30.979
+It is a brute force method, yes,
+
+00:27:30.979 --> 00:27:33.440
+but it is highly
+strategic brute force.
+
+00:27:33.440 --> 00:27:36.356
+When the test makers write
+for any positive integer,
+
+00:27:36.356 --> 00:27:39.440
+they are basically handing
+you the permission to bypass
+
+00:27:39.440 --> 00:27:41.220
+their algebraic traps.
+
+00:27:41.360 --> 00:27:43.600
+Next up, example two.
+
+00:27:43.600 --> 00:27:46.960
+This is a six forty five
+medium difficulty question.
+
+00:27:46.960 --> 00:27:49.856
+What is the units digit
+of three to the power
+
+00:27:49.856 --> 00:27:52.880
+of forty-three multiplied
+by seven to the power
+
+00:27:52.880 --> 00:27:54.020
+of twenty eight?
+
+00:27:54.160 --> 00:27:58.020
+This is a classic units
+digit cyclicity problem.
+
+00:27:58.160 --> 00:28:00.168
+The formal academic method for this,
+
+00:28:00.168 --> 00:28:02.400
+which would take an
+astute student about
+
+00:28:02.400 --> 00:28:07.060
+11 seconds, involves computing
+modular residues modulo ten.
+
+00:28:07.520 --> 00:28:09.360
+Modular residues.
+
+00:28:09.360 --> 00:28:11.270
+I think if you drop
+that term in a normal
+
+00:28:11.270 --> 00:28:13.600
+conversation, most people
+would run for the hills.
+
+00:28:13.600 --> 00:28:17.760
+What actually is a modular
+residue modulo ten?
+
+00:28:17.760 --> 00:28:21.920
+It sounds intimidating, but it
+is really just clock arithmetic.
+
+00:28:21.920 --> 00:28:24.959
+If it is ten AM right now,
+and I ask you what time it will
+
+00:28:24.959 --> 00:28:27.840
+be in five hours, you don't
+say fifteen o'clock, unless
+
+00:28:27.840 --> 00:28:29.280
+you are in the military.
+
+00:28:29.280 --> 00:28:31.520
+You naturally say three PM.
+True.
+
+00:28:31.520 --> 00:28:34.684
+What you did mathematically was
+add ten and five to get fifteen,
+
+00:28:34.684 --> 00:28:37.600
+and then you divided by twelve
+and just kept the remainder,
+
+00:28:37.600 --> 00:28:41.060
+which is three.
+That is modulo twelve arithmetic.
+
+00:28:41.120 --> 00:28:43.815
+You're just working within
+the boundary of a clock
+
+00:28:43.815 --> 00:28:46.240
+phase Once you hit twelve,
+you reset to zero.
+
+00:28:46.240 --> 00:28:46.880
+Exactly.
+
+00:28:46.880 --> 00:28:49.976
+Modulo ten arithmetic is just
+a clock with ten hours on
+
+00:28:49.976 --> 00:28:52.960
+it, marked zero through nine,
+which perfectly matches
+
+00:28:52.960 --> 00:28:54.560
+our base ten number system.
+
+00:28:54.560 --> 00:28:55.760
+Oh that makes sense.
+
+00:28:55.760 --> 00:28:58.704
+Any time you want to find
+the final digit of a number,
+
+00:28:58.704 --> 00:29:01.920
+you are just asking for its
+position on a modulo ten clock.
+
+00:29:01.920 --> 00:29:05.840
+So the formal method establishes
+congruence relations on this clock.
+
+00:29:05.840 --> 00:29:09.440
+You'd prove that three to the
+fourth power is eighty one.
+
+00:29:09.440 --> 00:29:12.020
+Eighty one divided by ten
+leaves a remainder of
+
+00:29:12.020 --> 00:29:14.723
+remainder of 1. So 3 to the fourth is
+
+00:29:14.723 --> 00:29:17.280
+congruent to 1 modulo 10. Okay, I'm
+
+00:29:17.280 --> 00:29:18.720
+Okay, I'm following.
+
+00:29:18.720 --> 00:29:21.794
+You then break three to
+the forty third into three
+
+00:29:21.794 --> 00:29:24.560
+to the fourth to the
+power of ten times three
+
+00:29:24.560 --> 00:29:25.360
+cubed.
+
+00:29:25.360 --> 00:29:27.782
+Since three to the
+fourth is basically one
+
+00:29:27.782 --> 00:29:30.320
+on our clock, one to
+the tenth is still one.
+
+00:29:30.320 --> 00:29:33.760
+So you're left with one times three
+cubed, which is twenty seven.
+
+00:29:33.760 --> 00:29:36.960
+Twenty seven on a ten hour clock
+leaves a remainder of seven.
+
+00:29:36.960 --> 00:29:39.200
+So the units digit is seven.
+
+00:29:39.200 --> 00:29:40.800
+Okay, I follow that.
+
+00:29:40.800 --> 00:29:43.716
+But mapping out congruencies
+and breaking down exponents
+
+00:29:43.716 --> 00:29:46.320
+algebraically is a heavy
+lifting for a timed exam.
+
+00:29:46.320 --> 00:29:48.498
+Here is the fifteen second shortcut
+
+00:29:48.498 --> 00:29:50.800
+using the cyclicity rules we derived.
+
+00:29:50.800 --> 00:29:51.680
+Let's hear it.
+
+00:29:51.680 --> 00:29:54.054
+We need the units digit
+of three to the forty
+
+00:29:54.054 --> 00:29:56.480
+three multiplied by seven
+to the twenty eight.
+
+00:29:56.480 --> 00:29:58.320
+Let's attack them one at a time.
+
+00:29:58.320 --> 00:30:00.560
+First, three to the forty-ththree.
+
+00:30:00.560 --> 00:30:02.000
+The base is three.
+
+00:30:02.000 --> 00:30:03.968
+I know from my memorized rules that
+
+00:30:03.968 --> 00:30:06.160
+three has a cycle
+length of four steps.
+
+00:30:06.160 --> 00:30:09.200
+It goes three, nine, seven, one.
+Right.
+
+00:30:09.200 --> 00:30:11.520
+So I don't care about
+the number forty-three.
+
+00:30:11.520 --> 00:30:12.960
+I just care about how many times
+
+00:30:12.960 --> 00:30:16.800
+43 goes around that four step
+track, and where it stops.
+
+00:30:16.800 --> 00:30:20.000
+I divide the exponent,
+forty-three, by four.
+
+00:30:20.000 --> 00:30:23.280
+Forty-three divided by four is ten,
+with a remainder of three.
+
+00:30:23.280 --> 00:30:25.520
+That remainder of three
+is all I care about.
+
+00:30:25.520 --> 00:30:28.130
+It means after spinning
+around the track ten
+
+00:30:28.130 --> 00:30:30.800
+times, I stop in the
+third step of the cycle.
+
+00:30:30.800 --> 00:30:34.480
+Looking at my cycle for three,
+which is three nine seven one.
+
+00:30:34.480 --> 00:30:36.320
+The third step is seven.
+
+00:30:36.320 --> 00:30:40.640
+So three to the forty third
+resolves to a final digit of seven.
+
+00:30:40.640 --> 00:30:42.480
+Perfect.
+Halfway done.
+
+00:30:42.480 --> 00:30:43.760
+Now for the second part.
+
+00:30:43.760 --> 00:30:45.120
+Seven to the twenty eight.
+
+00:30:45.120 --> 00:30:46.560
+The base is seven.
+
+00:30:46.560 --> 00:30:48.960
+Seven also has a cycle
+len length of four.
+
+00:30:48.960 --> 00:30:51.920
+Its pattern is seven nine three one.
+
+00:30:51.920 --> 00:30:54.052
+I take the exponent, twenty eight,
+
+00:30:54.052 --> 00:30:56.560
+and divide it by the
+cycle length, four.
+
+00:30:56.560 --> 00:30:59.021
+Twenty eight divided
+by four is exactly
+
+00:30:59.021 --> 00:31:01.040
+seven, with a remainder of zero.
+
+00:31:01.040 --> 00:31:04.160
+And this is where the test makers
+are waiting for you with a net.
+
+00:31:04.160 --> 00:31:05.520
+The remainder is zero.
+
+00:31:05.520 --> 00:31:07.360
+Do I pick the zero term?
+
+00:31:07.360 --> 00:31:09.520
+I mean cycles don't really
+have a zeroth term.
+
+00:31:09.520 --> 00:31:10.240
+No, they don't.
+
+00:31:10.240 --> 00:31:12.720
+Do I go back to the beginning
+and pick the first term?
+
+00:31:12.720 --> 00:31:14.783
+Do I just see the
+answer is one because
+
+00:31:14.783 --> 00:31:16.740
+anything to the power of zero is one.
+
+00:31:16.960 --> 00:31:18.865
+This is perhaps the most common
+
+00:31:18.865 --> 00:31:21.200
+unforced error on
+cyclicity questions.
+
+00:31:21.200 --> 00:31:23.120
+You have to visualize
+the track again.
+
+00:31:23.120 --> 00:31:23.520
+Okay.
+
+00:31:23.520 --> 00:31:27.200
+You divided the exponent, twenty
+eight, by the cycle length of four.
+
+00:31:27.200 --> 00:31:30.320
+The result was exactly seven,
+with no remainder.
+
+00:31:30.320 --> 00:31:33.264
+That means you ran around
+the four step track exactly
+
+00:31:33.264 --> 00:31:36.320
+seven times, and you landed
+perfectly on the fin finish
+
+00:31:36.320 --> 00:31:38.400
+line.
+Right.
+You didn't stop early.
+
+00:31:38.400 --> 00:31:39.920
+You didn't start a new lap.
+
+00:31:39.920 --> 00:31:43.380
+You are standing exactly
+at the end of the loop.
+
+00:31:44.000 --> 00:31:47.840
+A remainder of zero means a
+perfectly completed cycle.
+
+00:31:47.840 --> 00:31:49.764
+Therefore it always
+corresponds to the
+
+00:31:49.764 --> 00:31:51.840
+final step of the cycle,
+the fourth term.
+
+00:31:51.840 --> 00:31:53.360
+It is an absolute rule.
+
+00:31:53.360 --> 00:31:56.800
+Remainder zero means you pick
+the fourth item in the pattern.
+
+00:31:56.800 --> 00:31:58.400
+Do not pick the first item.
+
+00:31:58.400 --> 00:32:00.587
+Do not introduce the
+number one unless it
+
+00:32:00.587 --> 00:32:02.880
+is actually the fourth
+item in the pattern.
+
+00:32:02.880 --> 00:32:04.640
+Okay, that is burned into my brain.
+
+00:32:04.640 --> 00:32:09.440
+So for our base of seven,
+the cycle is seven, nine, three, one.
+
+00:32:09.440 --> 00:32:11.920
+The fourth and final term is one.
+
+00:32:11.920 --> 00:32:15.680
+That means seven to the
+twenty-eight ends in a one.
+
+00:32:15.680 --> 00:32:18.000
+Now execute the final operation.
+
+00:32:18.000 --> 00:32:20.640
+The original problem
+was a multiplication.
+
+00:32:20.640 --> 00:32:23.840
+I take the final digit from the
+first part, which was seven.
+
+00:32:23.840 --> 00:32:25.271
+I the first part which
+was seven, I take the
+
+00:32:25.271 --> 00:32:26.800
+final digit from the
+second part which was one,
+
+00:32:26.800 --> 00:32:29.772
+I multiply only those
+units digits together.
+
+00:32:29.772 --> 00:32:32.880
+Seven times one equals
+seven. And there it is.
+
+00:32:32.880 --> 00:32:35.568
+The units digit of that
+massive terrifying
+
+00:32:35.568 --> 00:32:38.320
+calculation is simply
+seven. Past, precise,
+
+00:32:38.320 --> 00:32:40.335
+and completely avoids
+setting up modular
+
+00:32:40.335 --> 00:32:42.400
+equivalence equations.
+Let's crank up the
+
+00:32:42.400 --> 00:32:45.468
+difficulty. Example three
+is a 655 hard question.
+
+00:32:45.468 --> 00:32:48.160
+What is the greatest
+integer k such that 10
+
+00:32:48.160 --> 00:32:49.120
+ger K?
+
+00:32:49.120 --> 00:32:54.400
+Such that ten to the power of K
+divides thirty factorial perfectly.
+
+00:32:54.400 --> 00:32:56.960
+This is a disguised
+trailing zeros question.
+
+00:32:56.960 --> 00:32:58.400
+Oh really?
+Yes.
+
+00:32:58.400 --> 00:33:01.370
+Ten to the power of K is
+just asking how many tens
+
+00:33:01.370 --> 00:33:04.400
+you can build, which is
+exactly what trailing zeros
+
+00:33:04.400 --> 00:33:04.960
+are.
+
+00:33:04.960 --> 00:33:07.974
+The formal method, which clocks
+in at about a hundred and thirty
+
+00:33:07.974 --> 00:33:10.800
+seconds, is the manual counting
+method we discussed earlier.
+
+00:33:10.800 --> 00:33:11.280
+Right.
+
+00:33:11.280 --> 00:33:13.287
+You know you have
+enough too, so you just
+
+00:33:13.287 --> 00:33:15.440
+need to count the fives
+in thirty factorial.
+
+00:33:15.440 --> 00:33:18.026
+You write out the multiples
+of five up to thirty,
+
+00:33:18.026 --> 00:33:20.560
+five, ten, fifteen, twenty,
+twenty five, thirty.
+
+00:33:20.560 --> 00:33:21.920
+That's six numbers.
+
+00:33:21.920 --> 00:33:24.880
+You count six five bricks.
+Correct.
+
+00:33:24.880 --> 00:33:27.360
+But then you have to catch the trap.
+
+00:33:27.360 --> 00:33:30.000
+The number twenty
+five is five squared.
+
+00:33:30.000 --> 00:33:32.480
+It has an extra five
+brick hidden inside.
+
+00:33:32.480 --> 00:33:35.649
+So you manually add that
+bonus brick to your count,
+
+00:33:35.649 --> 00:33:38.320
+bringing your totalal
+to seven five bricks.
+
+00:33:38.320 --> 00:33:41.040
+Therefore you can build seven tenths.
+
+00:33:41.040 --> 00:33:43.940
+The greatest integer K is seven.
+
+00:33:44.000 --> 00:33:47.118
+Now that manual method works
+fine for thirty factorial,
+
+00:33:47.118 --> 00:33:49.840
+but what if the question
+asked for three hundred
+
+00:33:49.840 --> 00:33:51.760
+factorial?
+Oh man.
+
+00:33:51.760 --> 00:33:54.947
+Are you going to write out a list
+of sixty multiples and manually
+
+00:33:54.947 --> 00:33:57.840
+search for the powers of twenty
+five and one hundred twenty
+
+00:33:57.840 --> 00:34:00.980
+five?
+You will absolutely run out of time.
+
+00:34:01.040 --> 00:34:03.460
+Enter the twelve second shortcut.
+
+00:34:03.600 --> 00:34:05.840
+The repeated division trick.
+
+00:34:05.840 --> 00:34:08.980
+This takes the layered sweep
+concept we discussed in
+
+00:34:08.980 --> 00:34:12.240
+rule five and condenses it
+into rapid fire arithmetic.
+
+00:34:12.240 --> 00:34:13.760
+No less required.
+
+00:34:13.760 --> 00:34:15.520
+We only care about the fives.
+
+00:34:15.520 --> 00:34:17.760
+We start by taking
+our factorial number,
+
+00:34:17.760 --> 00:34:19.440
+30, and dividing it by five.
+
+00:34:19.440 --> 00:34:21.440
+Thirty divided by five is six.
+
+00:34:21.440 --> 00:34:22.720
+That is your first sweep.
+
+00:34:22.720 --> 00:34:24.960
+It found six five bricks.
+
+00:34:24.960 --> 00:34:28.008
+Now, instead of dividing the
+original thirty by twenty five for
+
+00:34:28.008 --> 00:34:30.960
+the second sweep, I just take
+my result from the first sweep,
+
+00:34:30.960 --> 00:34:33.520
+the number six,
+and divide that by five.
+
+00:34:33.520 --> 00:34:34.160
+Exactly.
+
+00:34:34.160 --> 00:34:37.520
+Six divided by five is one,
+with a remainder of one.
+
+00:34:37.520 --> 00:34:40.320
+But as per the formula,
+we take the floor.
+
+00:34:40.320 --> 00:34:42.000
+We drop the remainder entirely.
+
+00:34:42.000 --> 00:34:44.640
+We only keep the whole
+integer, which is one.
+
+00:34:44.640 --> 00:34:46.880
+Right.
+That is your second sweep.
+
+00:34:46.880 --> 00:34:50.800
+It found the one hidden bonus five
+brick inside the twenty five.
+
+00:34:50.800 --> 00:34:52.160
+Now what do I keep going?
+
+00:34:52.160 --> 00:34:53.200
+You attempt to.
+
+00:34:53.200 --> 00:34:56.400
+You take your new result,
+one, and divide it by five.
+
+00:34:56.400 --> 00:34:59.920
+One divided by five is zero
+with a remainder of one.
+
+00:34:59.920 --> 00:35:01.920
+You take the floor, which is zero.
+
+00:35:01.920 --> 00:35:04.080
+Once you hit zero,
+the process terminates.
+
+00:35:04.080 --> 00:35:06.260
+You have find all the
+fives out of the number.
+
+00:35:06.360 --> 00:35:08.080
+Now I just add the results
+of my sweeps together.
+
+00:35:08.400 --> 00:35:09.715
+The six from the first division plus
+
+00:35:09.715 --> 00:35:10.920
+the one from the second division.
+
+00:35:11.080 --> 00:35:12.200
+Six plus one equals seven.
+
+00:35:12.720 --> 00:35:13.410
+Done.
+
+00:35:13.440 --> 00:35:16.000
+The greatest integer K is seven.
+
+00:35:16.000 --> 00:35:18.080
+That is ridiculously fast.
+
+00:35:18.080 --> 00:35:20.000
+It scales incredibly well.
+
+00:35:20.000 --> 00:35:23.249
+If I had three hundred factorial,
+I would just do three hundred
+
+00:35:23.249 --> 00:35:26.240
+divided by five is sixty,
+sixty divided by five is twelve,
+
+00:35:26.240 --> 00:35:28.420
+twelve divided by five is two.
+
+00:35:30.480 --> 00:35:33.680
+I just solved a nightmare
+problem in ten seconds.
+
+00:35:33.680 --> 00:35:36.340
+It is an algorithm that
+scales perfectly to
+
+00:35:36.800 --> 00:35:39.890
+And it mathematically guarantees
+you never miss a hidden power
+
+00:35:39.890 --> 00:35:42.880
+of twenty five, one twenty five,
+or six hundred twenty-five.
+
+00:35:42.880 --> 00:35:44.320
+Alright, brace yourself.
+
+00:35:44.320 --> 00:35:47.840
+We are looking at the final example
+from the notes, example four.
+
+00:35:47.840 --> 00:35:50.960
+This is a seven oh five
+plus elite question.
+
+00:35:50.960 --> 00:35:53.680
+They call this the
+dual remainder bridge.
+
+00:35:53.680 --> 00:35:54.900
+These are tough.
+
+00:35:54.960 --> 00:35:57.827
+The problem reads
+positive integer n leaves
+
+00:35:57.827 --> 00:36:00.560
+a remainder of two
+when divided by three.
+
+00:36:00.560 --> 00:36:03.680
+And leaves a remainder of
+three when divided by five.
+
+00:36:03.680 --> 00:36:06.960
+What is the remainder when
+n is divided by fifteen?
+
+00:36:06.960 --> 00:36:08.649
+This is the kind of
+problem that makes
+
+00:36:08.649 --> 00:36:10.560
+people cancel their
+GMET score on the spot.
+
+00:36:10.560 --> 00:36:11.700
+I believe it.
+
+00:36:11.760 --> 00:36:14.531
+The formal algebraic method
+for this requires setting
+
+00:36:14.531 --> 00:36:17.040
+up what are called linear
+diophantine equations.
+
+00:36:17.040 --> 00:36:18.480
+Diophantine.
+
+00:36:18.480 --> 00:36:21.440
+Yes, named after
+Diophantus of Alexandria.
+
+00:36:21.440 --> 00:36:24.160
+You translate the word
+problem into two equations.
+
+00:36:24.160 --> 00:36:28.640
+n equals three a plus two,
+and n equals five b plus three.
+
+00:36:28.640 --> 00:36:29.120
+Okay.
+
+00:36:29.120 --> 00:36:32.320
+Since they both equal n,
+you set them equal to each other.
+
+00:36:32.320 --> 00:36:35.360
+Three a plus two equals
+five b plus three.
+
+00:36:35.360 --> 00:36:39.700
+You simplify that to five b minus
+three a equals negative one.
+
+00:36:39.840 --> 00:36:41.899
+Okay, I have one equation, but I have
+
+00:36:41.899 --> 00:36:43.680
+two different variables a and b.
+
+00:36:43.680 --> 00:36:46.500
+I always solve for two variables
+with only one equation.
+
+00:36:46.560 --> 00:36:49.341
+Analytically, you can't
+unless you apply Euclidean
+
+00:36:49.341 --> 00:36:52.400
+algorithms or start guessing
+and checking integer pairs
+
+00:36:52.400 --> 00:36:53.760
+that make the equation true.
+
+00:36:53.760 --> 00:36:58.000
+It is a slow error pro nightmare
+under extreme time pressure.
+
+00:36:58.000 --> 00:37:00.119
+I strongly advise against attempting
+
+00:37:00.119 --> 00:37:02.180
+diaphantine equations on this exam.
+
+00:37:02.240 --> 00:37:04.160
+Consider them officially banned.
+
+00:37:04.160 --> 00:37:06.880
+Here is the elite
+twenty two second trip.
+
+00:37:06.880 --> 00:37:10.000
+We have two rules that this
+mystery number n has to follow.
+
+00:37:10.000 --> 00:37:13.600
+Rule A, when you divide it by
+three, the remainder is two.
+
+00:37:13.600 --> 00:37:17.680
+Rule B when you divide it by
+five, the remainder is three.
+
+00:37:17.680 --> 00:37:18.160
+Right.
+
+00:37:18.160 --> 00:37:21.163
+The trick is to generate a
+list of candidates, but you
+
+00:37:21.163 --> 00:37:24.000
+must start by writing out
+a list of numbers for the
+
+00:37:24.000 --> 00:37:25.840
+larger division.
+
+00:37:25.840 --> 00:37:28.080
+This is a critical efficiency choice.
+
+00:37:28.080 --> 00:37:30.240
+Why do we start with
+the larger divisor?
+
+00:37:30.240 --> 00:37:34.000
+Because the larger divisor
+grows much faster.
+
+00:37:34.000 --> 00:37:36.999
+If I list numbers that have a
+remainder of two and divide
+
+00:37:36.999 --> 00:37:39.840
+it by three, I have to check
+two, five, eight, eleven,
+
+00:37:39.840 --> 00:37:40.880
+fourteen, seventeen.
+
+00:37:40.880 --> 00:37:45.120
+The list grows slowly, meaning I
+have to check a lot of numbers.
+
+00:37:45.120 --> 00:37:47.723
+Exactly.
+But if I start with the rule for
+
+00:37:47.723 --> 00:37:49.920
+dividing by five,
+the steps are bigger.
+
+00:37:49.920 --> 00:37:51.840
+I check far fewer candidates.
+
+00:37:51.840 --> 00:37:53.840
+Let's execute the strategy.
+
+00:37:53.840 --> 00:37:56.490
+What is the first
+number that leaves a
+
+00:37:56.490 --> 00:37:59.280
+remainder of three
+when divided by five?
+
+00:37:59.280 --> 00:38:02.720
+Well the first number is just
+the remainder itself, three.
+
+00:38:02.720 --> 00:38:06.640
+Because three divided by five is
+zero with a remainder of three.
+
+00:38:06.640 --> 00:38:08.080
+So three is our starting point.
+
+00:38:08.080 --> 00:38:09.458
+three. So three is
+our starting point.
+
+00:38:09.458 --> 00:38:10.800
+Correct. From there to keep getting a
+
+00:38:10.800 --> 00:38:12.440
+remainder of three I
+just add the divisor
+
+00:38:12.440 --> 00:38:14.160
+which is five. So three
+plus five is eight.
+
+00:38:14.160 --> 00:38:15.940
+So three plus five is eight.
+
+00:38:15.940 --> 00:38:17.200
+I just add the divisor,
+which is five. So three
+
+00:38:17.200 --> 00:38:18.540
+plus five is eight. Eight
+plus five is 13. 13 plus
+
+00:38:18.540 --> 00:38:21.350
+five is 18. Let's pause
+there. Our candidate pool
+
+00:38:21.350 --> 00:38:24.160
+is three, eight, 13, and 18.
+All of these numbers
+
+00:38:24.160 --> 00:38:24.880
+eighteen.
+
+00:38:24.880 --> 00:38:27.920
+All of these numbers
+perfectly satisfy rule B.
+
+00:38:27.920 --> 00:38:29.520
+Now we cross reference.
+
+00:38:29.520 --> 00:38:32.160
+You test those candidates
+against rule A.
+
+00:38:32.160 --> 00:38:35.600
+Dividing the number by three
+must leave a remainder of two.
+
+00:38:35.600 --> 00:38:37.520
+I am going to test them live.
+
+00:38:37.520 --> 00:38:40.560
+If you are listening, try to do
+the math in your head with me.
+
+00:38:40.560 --> 00:38:42.240
+Let's test the first candidate.
+
+00:38:42.240 --> 00:38:43.120
+Three.
+
+00:38:43.120 --> 00:38:46.240
+Does three divided by three
+leave a remainder of two?
+
+00:38:46.240 --> 00:38:46.720
+No.
+
+00:38:46.720 --> 00:38:48.640
+Three divides perfectly
+into into three.
+
+00:38:48.640 --> 00:38:50.000
+The remainder is zero.
+
+00:38:50.000 --> 00:38:52.000
+Candidate three is eliminated.
+
+00:38:52.000 --> 00:38:53.840
+Move to the next
+candidate on your list.
+
+00:38:53.840 --> 00:38:54.640
+Candidate eight.
+
+00:38:54.640 --> 00:38:57.760
+Does eight divided by three
+leave a remainder of two?
+
+00:38:57.760 --> 00:39:00.546
+Well three goes into
+six twice, and to get
+
+00:39:00.546 --> 00:39:03.200
+from six to eight,
+I have two left over.
+
+00:39:03.200 --> 00:39:05.440
+Yes.
+The remainder is two.
+
+00:39:05.440 --> 00:39:06.880
+Eight is our first match.
+
+00:39:06.880 --> 00:39:10.240
+It satisfies rule B,
+and it satisfies rule A.
+
+00:39:10.240 --> 00:39:13.440
+You found the first
+overlapping match in seconds.
+
+00:39:13.440 --> 00:39:16.640
+Now we use the general formula
+for combined remainders.
+
+00:39:16.640 --> 00:39:18.000
+What's the formula?
+
+00:39:18.000 --> 00:39:21.360
+Once you find that first match,
+the general rule is this.
+
+00:39:21.360 --> 00:39:24.455
+The number n will always
+equal a multiple of
+
+00:39:24.455 --> 00:39:27.760
+the least common multiple
+of your two divisors,
+
+00:39:27.760 --> 00:39:29.440
+plus that first match.
+
+00:39:29.440 --> 00:39:31.520
+Let me make sure I
+have that locked in.
+
+00:39:31.520 --> 00:39:37.440
+The formula is N equals the L Cm
+of divisors times M plus first
+
+00:39:37.440 --> 00:39:40.240
+match.
+Okay, let's plug in our numbers.
+
+00:39:40.240 --> 00:39:40.960
+Go ahead.
+
+00:39:40.960 --> 00:39:43.360
+Our original two divisors
+were three and five.
+
+00:39:43.360 --> 00:39:46.240
+The L CM of three
+and five is fifteen.
+
+00:39:46.240 --> 00:39:48.880
+Our first match that we
+just found was eight.
+
+00:39:48.880 --> 00:39:52.138
+So the formula for our mystery number
+
+00:39:52.138 --> 00:39:55.220
+N is N equals fifteen M plus eight.
+
+00:39:55.280 --> 00:39:56.240
+Exactly.
+
+00:39:56.240 --> 00:39:59.230
+Any number in the universe that
+satisfies those two original
+
+00:39:59.230 --> 00:40:02.320
+conditions will fit the the
+blueprint of fifteen M plus eight.
+
+00:40:02.320 --> 00:40:05.520
+It will be a multiple
+of fifteen plus eight.
+
+00:40:05.520 --> 00:40:06.240
+Okay.
+
+00:40:06.240 --> 00:40:09.360
+So returning to the actual
+question the G MAT asked,
+
+00:40:09.360 --> 00:40:12.420
+what is the remainder when
+n is divided by fifteen?
+
+00:40:12.560 --> 00:40:15.371
+Well if the number is
+literally built by taking
+
+00:40:15.371 --> 00:40:18.480
+multiples of fifteen and
+then adding eight on at the
+
+00:40:18.480 --> 00:40:19.040
+end.
+
+00:40:19.040 --> 00:40:21.457
+If I divide that entire
+thing by fifteen,
+
+00:40:21.457 --> 00:40:23.520
+the multiples part divides cleanly.
+
+00:40:23.520 --> 00:40:25.600
+And I am left with exactly eight.
+
+00:40:25.600 --> 00:40:27.360
+The remainder is always eight.
+
+00:40:27.360 --> 00:40:30.537
+You just bypassed three
+minutes of agonizing
+
+00:40:30.537 --> 00:40:33.280
+diophantine algebra
+by making a simple
+
+00:40:33.280 --> 00:40:36.320
+list of four numbers and finding
+the first one that worked.
+
+00:40:36.320 --> 00:40:38.640
+It is a stunning shortcut.
+
+00:40:38.640 --> 00:40:41.220
+This is what it means to be
+well informed on this test.
+
+00:40:41.220 --> 00:40:42.294
+This is what it means
+to be well informed on
+
+00:40:42.294 --> 00:40:43.414
+this test. Alright,
+you've heard us do it,
+
+00:40:45.180 --> 00:40:46.940
+We are transitioning
+into chapter four.
+
+00:40:47.480 --> 00:40:48.080
+Let's run an interactive
+audio-mental drill.
+
+00:40:48.080 --> 00:40:50.500
+interactive audio mental drill.
+
+00:40:50.560 --> 00:40:52.480
+I will act as the examiner.
+
+00:40:52.480 --> 00:40:53.840
+I will pose the question.
+
+00:40:53.840 --> 00:40:57.107
+I will pause to give you,
+the listener, a moment to formulate
+
+00:40:57.107 --> 00:41:00.160
+an approach, and then we will
+unpack the answer together.
+
+00:41:00.160 --> 00:41:03.280
+Please try to execute the
+shortcut in your mind.
+
+00:41:03.280 --> 00:41:04.800
+No scratch paper allowed.
+
+00:41:04.800 --> 00:41:06.880
+Let's do it.
+Drill one.
+
+00:41:06.880 --> 00:41:08.480
+Trailing zeros.
+
+00:41:08.480 --> 00:41:10.160
+Here is the question.
+
+00:41:10.160 --> 00:41:13.920
+How many trailing zeros does
+twenty-five factorial have?
+
+00:41:13.920 --> 00:41:19.220
+Your options are five,
+six, seven, or ten.
+
+00:41:19.280 --> 00:41:22.900
+Think about the repeated division
+shortcut we just walked through.
+
+00:41:23.040 --> 00:41:25.280
+So uh just take a second
+to think about that.
+
+00:41:25.280 --> 00:41:27.140
+Don't write anything down.
+
+00:41:27.200 --> 00:41:28.900
+Okay, got an answer.
+
+00:41:28.960 --> 00:41:31.520
+The correct answer is six.
+Okay.
+
+00:41:31.520 --> 00:41:34.000
+Let me step in and play
+the confused test taker.
+
+00:41:34.000 --> 00:41:37.120
+Because I guarantee someone
+listening just fell into a trap.
+
+00:41:37.120 --> 00:41:40.800
+Twenty five divided by
+five is exactly five.
+
+00:41:40.800 --> 00:41:44.240
+I did the division,
+I found five five bricks.
+
+00:41:44.240 --> 00:41:46.240
+Where on earth does
+the six come from?
+
+00:41:46.240 --> 00:41:47.920
+Why isn't the answer five?
+
+00:41:47.920 --> 00:41:50.609
+If you stopped at five,
+you forgot the core
+
+00:41:50.609 --> 00:41:53.360
+mechanism of the repeated
+division shortcut.
+
+00:41:53.360 --> 00:41:54.720
+Oh right.
+
+00:41:54.720 --> 00:41:57.440
+You completed the first
+sweep of the factory floor.
+
+00:41:57.440 --> 00:41:59.367
+You found the five bricks at five,
+
+00:41:59.367 --> 00:42:01.520
+ten, fifteen, twenty,
+and twenty five.
+
+00:42:01.520 --> 00:42:03.040
+That is five bricks.
+
+00:42:03.040 --> 00:42:04.320
+But what is the rule?
+
+00:42:04.320 --> 00:42:08.020
+You must take the result of your
+sweep and divide it by five again.
+
+00:42:09.440 --> 00:42:12.560
+I have to take that result, which
+is five, and divide it by five.
+
+00:42:12.560 --> 00:42:14.900
+Five divided by five is one.
+
+00:42:14.960 --> 00:42:16.560
+You add the swee together.
+
+00:42:16.560 --> 00:42:20.720
+Five from the first sweep plus one
+from the second sweep equals six.
+
+00:42:20.720 --> 00:42:23.140
+Conceptually what this
+means is that the
+
+00:42:23.140 --> 00:42:25.680
+number twenty five
+itself is five squared.
+
+00:42:25.680 --> 00:42:28.640
+It is made of two five bricks.
+Got it.
+
+00:42:28.640 --> 00:42:30.720
+Your first sweep counted
+the first brick.
+
+00:42:30.720 --> 00:42:32.800
+The second sweep mathematically mine
+
+00:42:32.800 --> 00:42:34.880
+out that deeply buried second brick.
+
+00:42:34.880 --> 00:42:38.000
+You must always run the division
+until your result is zero.
+
+00:42:38.000 --> 00:42:40.786
+The second brick is so sneaky,
+but the repeated division
+
+00:42:40.786 --> 00:42:43.920
+algorithm catches it automatically
+every single time as long as
+
+00:42:43.920 --> 00:42:45.120
+you don't stop early.
+
+00:42:45.120 --> 00:42:47.140
+Let's do drill two.
+Drill two
+
+00:42:47.360 --> 00:42:49.120
+odd number of factors.
+
+00:42:49.120 --> 00:42:51.200
+Here's the conceptual question.
+
+00:42:51.200 --> 00:42:54.212
+If a positive integer
+X has an odd number of
+
+00:42:54.212 --> 00:42:57.360
+total positive factors,
+which of the following
+
+00:42:57.360 --> 00:42:59.440
+must be true?
+Okay.
+
+00:42:59.440 --> 00:43:01.440
+A X is prime.
+
+00:43:01.440 --> 00:43:03.760
+B X is an odd number.
+
+00:43:03.760 --> 00:43:06.080
+C X is a perfect square.
+
+00:43:06.080 --> 00:43:08.880
+Or D X is divisible by three.
+
+00:43:08.880 --> 00:43:10.547
+Think back to the translation
+rule we talked about
+
+00:43:10.547 --> 00:43:12.080
+earlier. Just take a moment.
+Okay. The correct
+
+00:43:12.080 --> 00:43:14.640
+.
+Okay.
+The correct answer is C.
+
+00:43:14.640 --> 00:43:17.520
+X must be a perfect square.
+Yes.
+
+00:43:17.520 --> 00:43:20.880
+If you got this right, your X
+ray vision is working perfectly.
+
+00:43:20.880 --> 00:43:23.040
+This goes right back to our
+breakdown of the number
+
+00:43:23.040 --> 00:43:23.840
+36.
+
+00:43:23.840 --> 00:43:26.560
+If you list out factors,
+they want to pair up.
+
+00:43:26.560 --> 00:43:29.120
+Big numbers pair with small
+numbers to equal the target.
+
+00:43:29.200 --> 00:43:31.120
+1 and
+36,
+2 and
+18.
+
+00:43:31.120 --> 00:43:32.080
+Exactly.
+
+00:43:32.080 --> 00:43:34.746
+Because they come in
+pairs, the total count
+
+00:43:34.746 --> 00:43:37.040
+naturally defaults to an even number.
+
+00:43:37.040 --> 00:43:39.898
+The only mechanical way
+you end up with an odd
+
+00:43:39.898 --> 00:43:42.880
+total count is if one
+factor in the middle pairs
+
+00:43:42.880 --> 00:43:44.000
+with itself.
+
+00:43:44.000 --> 00:43:46.750
+And a number pairing with
+itself to equal x is the
+
+00:43:46.750 --> 00:43:49.280
+literal geometric definition
+of a square root.
+
+00:43:49.280 --> 00:43:53.120
+If the square root is an integer,
+the number x is a perfect square.
+
+00:43:53.120 --> 00:43:55.600
+You don't need to test numbers
+to answer this question.
+
+00:43:55.600 --> 00:43:58.180
+You just need to recognize
+the translation.
+
+00:43:58.400 --> 00:44:02.000
+If you stumbled on either of
+those drills, do not worry.
+
+00:44:02.000 --> 00:44:05.440
+You just fell into one of the
+classic test maker traps.
+
+00:44:05.440 --> 00:44:08.240
+The GMET writers are
+brilliant psychologists.
+
+00:44:08.240 --> 00:44:10.480
+They don't just write
+hard math problems.
+
+00:44:10.480 --> 00:44:12.708
+They write wrong answers
+that perfectly match the
+
+00:44:12.708 --> 00:44:15.300
+mistakes they know you are
+going to make out of pressure.
+
+00:44:16.000 --> 00:44:18.880
+We need to map out exactly
+where the landmines are hidden.
+
+00:44:18.880 --> 00:44:20.640
+Let's pivot to chapter five.
+
+00:44:20.640 --> 00:44:24.340
+Every high level six fifty five
+to seven oh five plus trap and
+
+00:44:25.200 --> 00:44:26.480
+I cannot emphasize this enough.
+
+00:44:26.480 --> 00:44:28.466
+Memorizing the traps is arguably more
+
+00:44:28.466 --> 00:44:30.560
+important than
+memorizing the formulas.
+
+00:44:30.560 --> 00:44:31.360
+Oh, for sure.
+
+00:44:31.360 --> 00:44:33.360
+A formula helps you
+find the right answer.
+
+00:44:33.360 --> 00:44:35.304
+Knowing the traps prevents you from
+
+00:44:35.304 --> 00:44:37.360
+aggressively selecting the wrong one.
+
+00:44:37.360 --> 00:44:40.320
+Trap one is what I call
+the assumption trap.
+
+00:44:40.320 --> 00:44:42.425
+This is the number one
+reason high scoring
+
+00:44:42.425 --> 00:44:44.480
+students miss data
+sufficiency questions.
+
+00:44:44.480 --> 00:44:46.960
+What's the trap?
+The trap is this.
+
+00:44:46.960 --> 00:44:49.460
+Never assume a variable x
+
+00:44:49.680 --> 00:44:51.200
+is an integer.
+
+00:44:51.200 --> 00:44:53.904
+And never assume it is
+positive unless the
+
+00:44:53.904 --> 00:44:56.480
+problem explicitly
+states it in writing.
+
+00:44:56.480 --> 00:44:58.080
+I have done this so many times.
+
+00:44:58.080 --> 00:45:01.098
+The prompt says if x is
+greater than y, and my
+
+00:45:01.098 --> 00:45:03.920
+brain immediately plugs
+in x equals two and
+
+00:45:03.920 --> 00:45:05.200
+y equals one.
+
+00:45:05.200 --> 00:45:07.416
+And by doing that,
+you have blinded yourself
+
+00:45:07.416 --> 00:45:09.280
+to ninety percent of the number line.
+
+00:45:09.280 --> 00:45:12.271
+If the prompt just says x
+is a number, x could be
+
+00:45:12.271 --> 00:45:15.200
+one half, it could be
+negative four, it could be
+
+00:45:15.200 --> 00:45:17.920
+the square root of seven,
+it could be zero.
+
+00:45:17.920 --> 00:45:19.700
+Oh, let's talk about zero.
+
+00:45:19.840 --> 00:45:22.690
+Even when the prompt does
+explicitly say x is an integer,
+
+00:45:22.690 --> 00:45:25.840
+I still mess it up because I only
+test numbers like two, three,
+
+00:45:25.840 --> 00:45:26.720
+or four.
+
+00:45:26.720 --> 00:45:29.360
+Which brings us to the golden
+rule of number testing.
+
+00:45:29.360 --> 00:45:31.769
+If constraints allow
+for it, there are two
+
+00:45:31.769 --> 00:45:34.580
+specific integers you must
+always explicitly test
+
+00:45:34.800 --> 00:45:36.240
+zero and one.
+
+00:45:36.240 --> 00:45:39.120
+They behave completely differently
+than any other numbers.
+
+00:45:39.120 --> 00:45:42.080
+Zero is the great
+destroyer of assumptions.
+
+00:45:42.080 --> 00:45:44.240
+What is the parity of zero?
+
+00:45:44.240 --> 00:45:45.860
+Is it even or odd?
+
+00:45:46.000 --> 00:45:48.080
+Zero is an even integer.
+
+00:45:48.080 --> 00:45:52.080
+It is perfectly divisible by two,
+leaving a remainder of zero.
+
+00:45:52.080 --> 00:45:54.060
+Furthermore, zero is divisible by
+
+00:45:54.060 --> 00:45:56.480
+every single integer except itself.
+Right.
+
+00:45:56.480 --> 00:45:58.320
+Zero divided by seventeen is zero.
+
+00:45:58.320 --> 00:46:00.640
+Zero divided by a million is zero.
+
+00:46:00.640 --> 00:46:03.712
+If a question asks is X
+divisible by four, and X
+
+00:46:03.712 --> 00:46:06.720
+happens to be zero,
+the answer is unequivocally
+
+00:46:06.720 --> 00:46:08.960
+yes.
+And what about the number one?
+
+00:46:08.960 --> 00:46:11.840
+People love to assume
+one is a prime number.
+
+00:46:11.840 --> 00:46:13.680
+That is a fatal error.
+
+00:46:13.680 --> 00:46:15.799
+By definition, a prime number has
+
+00:46:15.799 --> 00:46:18.240
+exactly two distinct
+positive factors.
+
+00:46:18.240 --> 00:46:19.520
+One and itself.
+
+00:46:19.520 --> 00:46:21.600
+The number one only has one factor.
+
+00:46:21.600 --> 00:46:23.040
+It is not prime.
+
+00:46:23.040 --> 00:46:24.640
+The first prime number is two.
+
+00:46:24.640 --> 00:46:28.800
+If you are testing a theory involving
+primes, you must start at two.
+
+00:46:28.800 --> 00:46:29.120
+Right?
+
+00:46:29.120 --> 00:46:31.612
+Zero is even, one is
+not prime at the top of
+
+00:46:31.612 --> 00:46:34.160
+your scratch pad before
+the test even starts.
+
+00:46:34.160 --> 00:46:34.800
+Okay.
+
+00:46:34.800 --> 00:46:38.960
+Trap two from the notes is
+the single prime omission.
+
+00:46:38.960 --> 00:46:41.840
+This happens when we use the
+factor counting formula.
+
+00:46:41.840 --> 00:46:44.580
+The plus one rule we
+did in chapter two.
+
+00:46:44.640 --> 00:46:47.698
+Let's say you apply your X
+ray vision to a number and
+
+00:46:47.698 --> 00:46:50.640
+you find its prime factorization
+is two cubed times
+
+00:46:50.640 --> 00:46:52.960
+five.
+You want to count the total factors.
+
+00:46:52.960 --> 00:46:53.520
+Okay.
+
+00:46:53.520 --> 00:46:56.557
+Stud at the two cubed,
+see the exponent
+
+00:46:56.557 --> 00:46:59.360
+three, add one, and write down four.
+
+00:46:59.360 --> 00:47:00.480
+That is correct.
+
+00:47:00.480 --> 00:47:02.160
+But then they look at the five.
+
+00:47:02.160 --> 00:47:05.049
+Because there is no
+exponent explicitly written
+
+00:47:05.049 --> 00:47:08.000
+next to the five, their
+brain visually registers
+
+00:47:08.000 --> 00:47:10.240
+a zero, or they just
+skip it entirely.
+
+00:47:10.240 --> 00:47:12.560
+They conclude the number
+has four factors.
+
+00:47:12.560 --> 00:47:14.452
+But a five sitting there by itself
+
+00:47:14.452 --> 00:47:16.400
+is really five to the power of one.
+
+00:47:16.400 --> 00:47:17.840
+It is a five brick.
+
+00:47:17.840 --> 00:47:19.760
+It exists.
+Exactly.
+
+00:47:19.760 --> 00:47:22.290
+You have to physically
+write the invisible
+
+00:47:22.290 --> 00:47:24.880
+one on your page,
+five to the power of one.
+
+00:47:24.880 --> 00:47:27.840
+The exponent is one,
+so you must apply the rule.
+
+00:47:27.840 --> 00:47:29.600
+One plus one is two.
+
+00:47:29.600 --> 00:47:31.680
+You then multiply your
+results together.
+
+00:47:31.680 --> 00:47:34.447
+Four choices for the
+twos multiplied by two
+
+00:47:34.447 --> 00:47:37.600
+choices for the fives
+equals eight total factors.
+
+00:47:37.600 --> 00:47:40.664
+Well so missing that
+invisible one exponent cuts
+
+00:47:40.664 --> 00:47:43.600
+your answer in half and
+ruins the calculation.
+
+00:47:43.600 --> 00:47:45.860
+It is a purely visual trap.
+
+00:47:46.640 --> 00:47:50.240
+Trap three is the consecutive
+integer blind spot.
+
+00:47:50.240 --> 00:47:51.360
+We learn the rule.
+
+00:47:51.360 --> 00:47:56.080
+The product of n consecutive integers
+is divisible by n factorial.
+
+00:47:56.080 --> 00:47:58.147
+So three consecutive integers are
+
+00:47:58.147 --> 00:48:01.200
+divisible by three factorial, which
+Right.
+
+00:48:01.200 --> 00:48:04.560
+But what if the consecutive
+integers span across zero?
+
+00:48:04.560 --> 00:48:07.540
+What if they are negative
+one, zero, and one?
+
+00:48:07.680 --> 00:48:10.375
+This merges our
+consecutive integer rule
+
+00:48:10.375 --> 00:48:12.800
+with the assumption trap about zero.
+
+00:48:12.800 --> 00:48:16.720
+The student multiplies negative
+one, zero, and one together.
+
+00:48:16.720 --> 00:48:18.960
+The product is zero.
+
+00:48:18.960 --> 00:48:22.960
+The student then asks, Wait,
+is zero divisible by six?
+
+00:48:22.960 --> 00:48:24.080
+They panic.
+
+00:48:24.080 --> 00:48:27.012
+They think the rule is
+broken because zero isn't
+
+00:48:27.012 --> 00:48:29.760
+a multiple of six like
+twelve or eighteen is.
+
+00:48:29.760 --> 00:48:30.800
+But we just said it.
+
+00:48:30.800 --> 00:48:34.320
+Zero divided by six is zero,
+with a remainder of zero.
+
+00:48:34.320 --> 00:48:36.960
+Zero is perfectly divisible by six.
+
+00:48:36.960 --> 00:48:38.800
+The rule holds absolutely true.
+
+00:48:38.800 --> 00:48:40.560
+Even when the product is zero.
+
+00:48:40.560 --> 00:48:43.540
+Don't abandon the rule just
+because the math looks weird.
+
+00:48:44.480 --> 00:48:47.446
+Trap four is the units
+digit zero term trap,
+
+00:48:47.446 --> 00:48:50.480
+which we covered heavily
+in the walk through,
+
+00:48:50.480 --> 00:48:53.520
+but it is so destructive it
+warrants a second mention.
+
+00:48:53.520 --> 00:48:56.148
+When you are finding
+cycles for units digits,
+
+00:48:56.148 --> 00:48:59.360
+if you divide the exponent
+by the cycle length and your
+
+00:48:59.360 --> 00:49:03.680
+remainder is zero, do not pick
+the first term in the sequence.
+
+00:49:03.680 --> 00:49:06.873
+And do not raise the base
+to the power of zero to
+
+00:49:06.873 --> 00:49:10.000
+get one, unless the fourth
+term actually is one.
+
+00:49:10.000 --> 00:49:12.856
+Exactly.
+Remainder zero means the cycle
+
+00:49:12.856 --> 00:49:15.360
+completed a full
+revolution perfectly.
+
+00:49:15.360 --> 00:49:17.040
+You are at the finish line.
+
+00:49:17.040 --> 00:49:21.360
+You must always pick the fourth or
+final item in the cycle pattern.
+
+00:49:21.360 --> 00:49:26.400
+And finally, trap five is the twenty
+five blind spot in factorials.
+
+00:49:26.400 --> 00:49:29.120
+This is the error we highlighted
+in the mental drill.
+
+00:49:29.120 --> 00:49:32.273
+When counting trailing zeros
+by looking for five bricks,
+
+00:49:32.273 --> 00:49:35.200
+people do the first division
+by five, find a number,
+
+00:49:35.200 --> 00:49:37.060
+and immediately circle that answer.
+
+00:49:37.120 --> 00:49:40.002
+They forget that numbers
+like twenty five, fifty,
+
+00:49:40.002 --> 00:49:43.120
+seventy five, and one twenty
+five carry multiple five
+
+00:49:43.120 --> 00:49:45.040
+bricks within their DNA.
+
+00:49:45.040 --> 00:49:47.400
+Twenty five is five squared.
+
+00:49:47.400 --> 00:49:49.440
+125 is 5 cubed.
+
+00:49:49.980 --> 00:49:53.280
+That is why the repeated division
+algorithm is non-negotiable.
+
+00:49:53.760 --> 00:49:56.688
+You divide by five,
+and then you divide the result
+
+00:49:56.688 --> 00:49:59.440
+by five, and you keep
+going until you hit zero.
+
+00:49:59.440 --> 00:50:00.080
+It is the only
+
+00:50:00.080 --> 00:50:02.456
+way to automatically mine
+out those deeply buried
+
+00:50:02.456 --> 00:50:04.880
+extra fives without missing
+any. We have covered a
+
+00:50:04.880 --> 00:50:07.920
+We have covered a massive
+amount of ground today.
+
+00:50:07.920 --> 00:50:12.880
+We've gone from X ray vision
+to modular clock arithmetic.
+
+00:50:12.880 --> 00:50:15.712
+So how do we synthesize
+all of this when you are
+
+00:50:15.712 --> 00:50:18.720
+sitting in the testing center,
+staring at a glaring
+
+00:50:18.720 --> 00:50:19.680
+monitor?
+
+00:50:19.680 --> 00:50:22.980
+Let's move into our final
+chapter, chapter six.
+
+00:50:24.080 --> 00:50:26.160
+checklist and final synthesis.
+
+00:50:26.160 --> 00:50:28.392
+On test day, adrenaline is high and
+
+00:50:28.392 --> 00:50:30.560
+your working memory is compressed.
+
+00:50:30.560 --> 00:50:32.800
+You cannot rely on vague intuition.
+
+00:50:32.800 --> 00:50:35.249
+You need a calm,
+systematic checklist to run
+
+00:50:35.249 --> 00:50:37.920
+through your mind before
+you finalize an answer.
+
+00:50:37.920 --> 00:50:39.440
+Okay.
+What's the checklist?
+
+00:50:39.440 --> 00:50:41.347
+Here's the four point audio briefing
+
+00:50:41.347 --> 00:50:43.360
+checklist for quant
+number properties.
+
+00:50:43.360 --> 00:50:44.480
+Number one.
+
+00:50:44.480 --> 00:50:48.080
+Before you pick any numbers to test,
+check the variable constraints.
+
+00:50:48.080 --> 00:50:51.120
+Did the prompt
+explicitly say integer?
+
+00:50:51.120 --> 00:50:52.560
+Did it say positive?
+
+00:50:52.560 --> 00:50:55.098
+If the prompt is silent
+on those constraints,
+
+00:50:55.098 --> 00:50:56.960
+you must broaden your test cases.
+
+00:50:56.960 --> 00:50:58.720
+Don't just test two and three.
+
+00:50:58.720 --> 00:50:59.920
+Test fractions.
+
+00:50:59.920 --> 00:51:01.360
+Test negative numbers.
+
+00:51:01.360 --> 00:51:02.800
+See if the rule breaks.
+
+00:51:02.800 --> 00:51:03.760
+Number two.
+
+00:51:03.760 --> 00:51:06.640
+Remember the golden
+rules of zero and one.
+
+00:51:06.640 --> 00:51:09.040
+Zero is an even integer.
+
+00:51:09.040 --> 00:51:11.680
+It is perfectly
+divisible by everything.
+
+00:51:11.680 --> 00:51:14.420
+One is not a prime number.
+
+00:51:14.480 --> 00:51:17.236
+I highly recommend
+physically writing zero
+
+00:51:17.236 --> 00:51:20.320
+equals even, one is not
+prime on your laminated
+
+00:51:20.320 --> 00:51:22.260
+scratch pad the minute you sit down.
+
+00:51:22.320 --> 00:51:23.280
+Number three.
+
+00:51:23.280 --> 00:51:26.800
+Use the n factorial rule
+for consecutive integers.
+
+00:51:26.800 --> 00:51:29.817
+If you see variables like n
+minus one times n times n
+
+00:51:29.817 --> 00:51:32.720
+plus one multiplied together,
+stop trying to factor
+
+00:51:32.720 --> 00:51:33.840
+them algebraically.
+
+00:51:33.840 --> 00:51:37.040
+Stop immediately apply the
+factorial divisibility rule.
+
+00:51:37.040 --> 00:51:38.960
+It is a mathematical guarantee.
+
+00:51:38.960 --> 00:51:40.824
+It changes a two
+minute algebra problem
+
+00:51:40.824 --> 00:51:42.640
+into a ten second
+recognition problem.
+
+00:51:42.640 --> 00:51:45.782
+And number four, for dual
+remainder questions,
+
+00:51:45.782 --> 00:51:48.720
+absolutely do not attempt
+to write or solve
+
+00:51:48.720 --> 00:51:50.980
+linear diophantine equations.
+
+00:51:51.600 --> 00:51:53.950
+Always, always start
+by listing out the
+
+00:51:53.950 --> 00:51:56.240
+multiples of the
+larger divisor first.
+
+00:51:56.240 --> 00:51:59.090
+You will cut your candidate
+pool by seventy five percent,
+
+00:51:59.090 --> 00:52:02.240
+find your first mat match in seconds,
+and save precious minutes
+
+00:52:02.240 --> 00:52:03.360
+for harder questions.
+
+00:52:03.360 --> 00:52:05.425
+That dual remainder
+trick listing the big
+
+00:52:05.425 --> 00:52:07.440
+numbers first is a
+literal game changer.
+
+00:52:07.440 --> 00:52:10.346
+It is the exact kind of
+shortcut that separates
+
+00:52:10.346 --> 00:52:12.820
+the six hundreds from
+the seven oh five.
+
+00:52:13.040 --> 00:52:15.120
+As we wrap up this deep dive, I want
+
+00:52:15.120 --> 00:52:17.200
+to take us back to where we started.
+
+00:52:17.200 --> 00:52:18.800
+The RSA encryption.
+
+00:52:18.800 --> 00:52:21.120
+The global standard
+for digital security.
+
+00:52:21.120 --> 00:52:23.840
+We've spent this entire
+session talking about X raying
+
+00:52:23.840 --> 00:52:25.230
+entire session talking
+about x-raying numbers,
+
+00:52:25.230 --> 00:52:26.680
+breaking them down into
+their prime Lego bricks,
+
+00:52:27.140 --> 00:52:30.049
+finding remainders and
+counting factors. And it is
+
+00:52:30.049 --> 00:52:32.900
+very easy to view all of
+this. It's just a series
+
+00:52:32.900 --> 00:52:34.930
+of arbitrary hoops you have
+to jump through to beat
+
+00:52:34.930 --> 00:52:36.880
+a standardized test and
+get into business school.
+
+00:52:37.000 --> 00:52:37.800
+It can definitely feel
+that way. But the
+
+00:52:37.800 --> 00:52:38.640
+math you were doing
+right here, right now.
+
+00:52:38.640 --> 00:52:41.135
+But the math you were doing
+right here, right now,
+
+00:52:41.135 --> 00:52:43.780
+is the foundational architecture
+of the modern world.
+
+00:52:43.780 --> 00:52:46.001
+world. The mechanics of
+prime factorization and
+
+00:52:46.001 --> 00:52:48.080
+modular arithmetic,
+the exact things we just
+
+00:52:48.080 --> 00:52:50.755
+act things we just practiced,
+are what prevent
+
+00:52:50.755 --> 00:52:53.140
+hackers from accessing
+your digital life.
+
+00:52:53.200 --> 00:52:54.000
+So
+
+00:52:54.000 --> 00:52:56.894
+the next time you are frustrated
+by factoring a number,
+
+00:52:56.894 --> 00:52:59.840
+or you are tired of looking
+for remainders, realize that
+
+00:52:59.840 --> 00:53:01.760
+you are not just studying
+.
+
+00:53:01.760 --> 00:53:04.400
+You are learning the
+language of cryptography.
+
+00:53:04.400 --> 00:53:08.160
+You are doing the math that
+holds the internet together.
+
+00:53:08.160 --> 00:53:10.990
+So when you look at a
+number on the screen,
+
+00:53:10.990 --> 00:53:13.360
+don't just see the solid brick wall.
+
+00:53:13.360 --> 00:53:14.960
+Look for the mortar.
+
+00:53:14.960 --> 00:53:18.000
+Look for the prime Lego
+bricks beneath the surface.
+
+00:53:18.000 --> 00:53:19.440
+Shatter the numbers.
+
+00:53:19.440 --> 00:53:21.360
+Use that X ray vision.
+
+00:53:21.360 --> 00:53:22.960
+Apply the tools.
+
+00:53:22.960 --> 00:53:25.840
+Trust the first principles
+because they never break.
+
+00:53:25.840 --> 00:53:29.200
+And systematically watch
+out for the traps.
+
+00:53:29.200 --> 00:53:31.295
+Thank you so much for
+joining us on this
+
+00:53:31.295 --> 00:53:33.600
+exhaustive deep dive
+into number properties.
+
+00:53:33.600 --> 00:53:36.640
+We highly encourage you to
+take these X ray skillss, fire
+
+00:53:36.640 --> 00:53:39.680
+up a GMAP practice set right
+now, while this is all fresh
+
+00:53:39.680 --> 00:53:42.880
+in your mind, and see how much faster
+you can cut through the noise.
+
+00:53:42.880 --> 00:53:44.720
+We'll see you on the next deep dive.
+
+00:53:44.720 --> 00:53:46.468
+Keep learning, keep looking deeper,
+
+00:53:46.468 --> 00:53:48.316
+and keep breaking those numbers down.
+

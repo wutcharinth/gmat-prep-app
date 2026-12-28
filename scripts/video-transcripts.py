@@ -5,7 +5,7 @@ root,g=map(P,sys.argv[1:])
 def load(p):return json.loads(p.read_text())
 release=load(P('shared/video-release.json'))
 v=release['videos']
-files=P('public/transcripts');files.mkdir(exist_ok=True)
+files=P('scripts/data/transcripts');files.mkdir(exist_ok=True)
 index={}
 edits=load(P('scripts/transcript-edits.json'))
 def save(k,s,sha):
