@@ -87,8 +87,24 @@
     "4222161cdcde5fcf839b41ea96308007eb25502bb7ffe70a7b30f5a15811ad22",
     "02b347cdff694a8791aa"
   ],
+  "ielts-reading-tfng-ynng-th": [
+    "d12d358487a80f9c0f79f6d59f8cb0733bac80dd97f659c3d4bdf03342438d8b",
+    "14322d4c77987cbc055b"
+  ],
+  "ielts-listening-academic-th": [
+    "6d94003997c9829db8350476cc0e64be5d1565eab5929e024c8af5bf6125df79",
+    "aa3539d27277040ca0b7"
+  ],
+  "ielts-reading-matching-speed-th": [
+    "37a2f7fd7e79e86dce37c6a6cb35c110cdbfa36ee5f7d1a5fbe09f78054f874e",
+    "031e4b41b1eb2ae5bee2"
+  ],
   "ielts-master-overview-th": [
     "0c6fd5c01985c6e3e853aeee377040b58b8377853a71c5765f1781daf359adba",
     "024be536f8441da9557d"
+  ],
+  "ielts-listening-mechanics-th": [
+    "eb606653e76f124a36da4e2b76494189863e955beadbd4f6fb1217370bcc0aa7",
+    "f5f99a240455ca309f62"
   ]
 }
