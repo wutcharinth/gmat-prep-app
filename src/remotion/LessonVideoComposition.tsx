@@ -1,3 +1,6 @@
+import { CueSketch, sketchFor } from './CueSketch';
+import { IdeaFlow, fitsFlow } from './IdeaFlow';
+import { BandAverage } from './BandAverage';
 import React from 'react';
 import {
   AbsoluteFill,
@@ -1174,11 +1177,11 @@ export const LessonVideoComposition: React.FC<LessonVideoTrackProps> = ({
             centeredTitle={slide.kind === 'statement'}
           >
             {slide.kind === 'hero' && <HeroSlide slide={slide} targetBadge={targetBadge} lang={lang} />}
-            {slide.kind === 'statement' && <StatementSlide slide={slide} />}
-            {slide.kind === 'diagram' && <DiagramSlide slide={slide} />}
+            {slide.kind === 'statement' && (trackLabel.includes('IELTS') && !trackLabel.includes('Overview') && sketchFor(slide) ? <CueSketch slide={slide}/> : <StatementSlide slide={slide} />)}
+            {slide.kind === 'diagram' && (trackLabel.includes('IELTS') && fitsFlow(slide) ? <IdeaFlow slide={slide}/> : <DiagramSlide slide={slide} />)}
             {slide.kind === 'comparison' && <ComparisonSlide slide={slide} />}
             {slide.kind === 'chart' && <ChartSlide slide={slide} lang={lang} />}
-            {slide.kind === 'math_board' && <MathBoardSlide slide={slide} lang={lang} />}
+            {slide.kind === 'math_board' && (['en-s37-rounding-725-payoff','th-s39-drill1-math'].includes(slide.id) ? <BandAverage thai={lang==='th'} /> : <MathBoardSlide slide={slide} lang={lang} />)}
             {slide.kind === 'worked_example' && <WorkedExampleSlide slide={slide} />}
             {slide.kind === 'roadmap' && <RoadmapSlide slide={slide} lang={lang} />}
           </SlideShell>

@@ -134,27 +134,27 @@
       "duration": 1380.682
     },
     "ielts-master-overview-en": {
-      "sha": "0e456ae5323ad3de217d80cd3466eb92ecb5e8019761910dd589d616a90f5a33",
-      "bytes": 165818707,
+      "sha": "3437cb5f51ad6bef85f6dfc1d3b7b3d855f1bd4761b81cc9e8e5b6290365ba87",
+      "bytes": 165344240,
       "chunks": 20,
       "duration": 2996.666667
     },
     "ielts-master-overview-th": {
-      "sha": "d6d0f8c6a525308af111f5265bdb75839ab4d990f85e4c026cebc3a5d8e9bf48",
-      "bytes": 87804051,
+      "sha": "0c6fd5c01985c6e3e853aeee377040b58b8377853a71c5765f1781daf359adba",
+      "bytes": 88022948,
       "chunks": 11,
       "duration": 1682.083333
     },
     "ielts-listening-mechanics-en": {
-      "sha": "66c616a13449359728adb7369c8115589b391b6066f34a83da9a3b500da2f5cb",
-      "bytes": 135365782,
+      "sha": "4d97e02948e3ecb53bf0c05ea71b2b503cb3d7c579736246805576de3254858d",
+      "bytes": 137256024,
       "chunks": 17,
       "duration": 3168.625,
       "origin": "https://92778dde.gmat-prep-app-6af.pages.dev"
     },
     "ielts-listening-mechanics-th": {
-      "sha": "32ad7ffb52af5659edae835e549918e129ed7638c9f582f13e1bc3b4b9a713de",
-      "bytes": 80641541,
+      "sha": "eb606653e76f124a36da4e2b76494189863e955beadbd4f6fb1217370bcc0aa7",
+      "bytes": 81978192,
       "chunks": 10,
       "duration": 1710.125,
       "origin": "https://92778dde.gmat-prep-app-6af.pages.dev"
@@ -355,6 +355,15 @@
       "ielts-master-overview-en": "34cacfe94b66a6e8339f534e9f1f3b98feda3fdcf788e305fbcec43cf75baa01",
       "ielts-master-overview-th": "a9d71751031298c0a73722916571767f1e6f40be5957a2a99a30a541880531f0",
       "ielts-reading-tfng-ynng-en": "699ef648bae809b42b374a78e1e319596236c79f1ef898cc25bd9eb455baf5c9"
+    }
+  },
+  "priorVisuals": {
+    "origin": "https://5590ce88.gmat-prep-app-6af.pages.dev",
+    "versions": {
+      "ielts-master-overview-en": "0e456ae5323ad3de217d80cd3466eb92ecb5e8019761910dd589d616a90f5a33",
+      "ielts-master-overview-th": "d6d0f8c6a525308af111f5265bdb75839ab4d990f85e4c026cebc3a5d8e9bf48",
+      "ielts-listening-mechanics-en": "66c616a13449359728adb7369c8115589b391b6066f34a83da9a3b500da2f5cb",
+      "ielts-listening-mechanics-th": "32ad7ffb52af5659edae835e549918e129ed7638c9f582f13e1bc3b4b9a713de"
     }
   }
 }

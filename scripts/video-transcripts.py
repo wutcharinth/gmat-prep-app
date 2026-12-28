@@ -3,12 +3,16 @@ import csv,json,sys,hashlib,re
 from pathlib import Path as P
 root,g=map(P,sys.argv[1:])
 def load(p):return json.loads(p.read_text())
-v=load(P('shared/video-release.json'))['videos']
+release=load(P('shared/video-release.json'))
+v=release['videos']
 files=P('public/transcripts');files.mkdir(exist_ok=True)
 index={}
 edits=load(P('scripts/transcript-edits.json'))
 def save(k,s,sha):
- assert sha==v[k]['sha'],k
+ if sha!=v[k]['sha']:
+  assert release['priorVisuals']['versions'][k]==sha
+  updated=load(root/'visual-out'/(n+'.pass.json'))
+  assert updated['sha']==v[k]['sha'] and updated['aac']==proof.get('aac',proof.get('audio')),k
  duration=v[k]['duration']
  rows=[]
  for a,b,x in s:
@@ -33,7 +37,7 @@ def save(k,s,sha):
  data=json.dumps(rows,ensure_ascii=False,separators=(',',':')).encode()
  name=hashlib.sha256(data).hexdigest()[:20]
  (files/(name+'.json')).write_bytes(data)
- index[k]=[sha,name]
+ index[k]=[v[k]['sha'],name]
  print(k,len(rows),round(max(b[0]-a[1] for a,b in zip(rows,rows[1:])),2))
 for r in csv.DictReader(open(g/'final/verified.csv')):
  k=r['url'].split('key=')[1].split('&')[0];s=load(g/'speech'/(r['id']+'.json'))

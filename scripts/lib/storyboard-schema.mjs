@@ -48,6 +48,8 @@ export function collectSlideRevealOffsets(slide) {
     }
   };
 
+  if (slide.id === 'en-s37-rounding-725-payoff') addArr([11.6, 17]);
+  if (slide.id === 'th-s39-drill1-math') addArr([13.6, 17.3]);
   addOne(slide.guide?.cueSec);
   addOne(slide.guide?.untilSec);
   addArr(slide.revealOffsetsSec);
