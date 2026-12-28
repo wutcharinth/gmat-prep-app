@@ -324,7 +324,7 @@ function SlideShell({
             borderRadius: 14,
             background: BRAND.terracottaSoft,
             border: `1.5px solid ${BRAND.borderLight}`,
-            fontSize: /^(Scoring check|Reading check|Tone check|ข้อควรรู้) ·/.test(factNote) ? 35 : reading ? 36 : 19,
+            fontSize: reading ? 50 : /^(Scoring check|Reading check|Tone check|ข้อควรรู้) ·/.test(factNote) ? 35 : 19,
             fontWeight: 700,
             color: BRAND.ink,
             lineHeight: 1.4,
