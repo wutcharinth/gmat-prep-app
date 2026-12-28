@@ -95,6 +95,10 @@
     "6a9209669b0bf420377cb90090b9fc99ab2a6d8e1e6c922ec013850d1c592a3b",
     "2b68b1d4d3e67190ceac"
   ],
+  "ielts-speaking-p1-p2-th": [
+    "1b175a9d8c3b92b45c00c57913bd3a8e3054d0f71e69faa544a73234a82e13bf",
+    "0ded7e1e1b0af440a0ab"
+  ],
   "ielts-reading-tfng-ynng-th": [
     "d12d358487a80f9c0f79f6d59f8cb0733bac80dd97f659c3d4bdf03342438d8b",
     "14322d4c77987cbc055b"
@@ -107,9 +111,17 @@
     "6d94003997c9829db8350476cc0e64be5d1565eab5929e024c8af5bf6125df79",
     "aa3539d27277040ca0b7"
   ],
+  "ielts-writing-lexis-grammar-th": [
+    "081a2c0349c5a01f7e4168b3c48677364d0789f61a3ad8c185284bef980d8c41",
+    "71cbc32d5fdc2d768738"
+  ],
   "ielts-reading-matching-speed-th": [
     "37a2f7fd7e79e86dce37c6a6cb35c110cdbfa36ee5f7d1a5fbe09f78054f874e",
     "031e4b41b1eb2ae5bee2"
+  ],
+  "ielts-speaking-p3-pronunciation-th": [
+    "7976bbc4289629e945341878d75044d042d5153f0fe363ceb017de8bf32c5e7b",
+    "7ea152830848c758d53a"
   ],
   "ielts-master-overview-th": [
     "0c6fd5c01985c6e3e853aeee377040b58b8377853a71c5765f1781daf359adba",
