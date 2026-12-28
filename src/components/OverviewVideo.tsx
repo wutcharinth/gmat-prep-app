@@ -1,3 +1,4 @@
+import { VideoTranscript } from './VideoTranscript';
 import { IeltsStudyNote } from './IeltsStudyNote';
 import { useEffect, useId, useRef, useState } from 'react';
 import { Share2, Video, X } from 'lucide-react';
@@ -115,6 +116,7 @@ export function OverviewVideo({ lang, isThai, audioPlaying, pauseAudio, mediaKey
       {open && !unavailable && !directVideoPath && <IeltsStudyNote mediaKey={mediaKey} seconds={second} />}
       {unavailable && <p role="status">{isThai ? 'ไม่สามารถเปิดวิดีโอได้ กรุณาลองอีกครั้ง' : 'The video could not be loaded. Please try again.'}</p>}
       <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '0.5rem', marginTop: '0.75rem' }}>
+        {open && video && !unavailable && !directVideoPath && <VideoTranscript key={mediaKey} mediaKey={mediaKey} sha={video.sha} video={videoRef} thai={isThai} />}
         <button type="button" className="btn btn-secondary" onClick={() => void shareVideo()}>
           <Share2 size={16} aria-hidden="true" />
           {isThai ? 'แชร์วิดีโอ' : 'Share video'}
