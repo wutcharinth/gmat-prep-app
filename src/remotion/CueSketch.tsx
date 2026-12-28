@@ -5,7 +5,7 @@ import type {VideoSlideStatement} from './LessonVideoComposition';
 export function sketchFor(s:VideoSlideStatement){
  if(s.guide||s.tiles||s.factNote||s.takeaway||s.lineOffsetsSec?.length!==2||s.lines.length!==2||s.lines.some(x=>x.length>68))return;
  const [a,b]=s.lines;
- if(/[?？]|ไหม|หรือเปล่า/.test(a))return 'question';
+ if(b.startsWith('A fact →'))return; if(/[?？]|ไหม|หรือเปล่า/.test(a))return 'question';
  if(/paraphras|instead of|rephrase|synonym|แทนคำ|ถอดความ|คำพ้อง|พูดใหม่|เปลี่ยนคำ/i.test([s.headline,a,b].join(' ')))return 'rephrase';
  if(/paragraph|thesis|essay|introduction|topic sentence|ย่อหน้า|บทนำ|เรียงความ|บทสรุป/i.test([s.headline,a,b].join(' ')))return 'outline';
  if(/evidence|passage|keyword|หลักฐาน|คำสำคัญ|บทความ|เนื้อเรื่อง|ข้อความ/i.test(a+' '+b))return 'evidence';

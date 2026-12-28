@@ -1,3 +1,4 @@
+import {teachingFigure} from './TeachingFigure';
 import {useCurrentFrame,useVideoConfig} from 'remotion';
 import {AudioLines,ChartNoAxesCombined,Clock3,FilePenLine,MessagesSquare,ScanText,ListChecks,Scale,Search,BookOpen,Target,Link2,UserRound,MapPinned,Lightbulb} from 'lucide-react';
 import type {VideoSlideDiagram} from './LessonVideoComposition';
@@ -28,15 +29,18 @@ export function IdeaFlow({slide}:{slide:VideoSlideDiagram}) {
   const conclusion=slide.calloutOffsetSec ?? slide.durationSec;
   const detail=last<0?'':slide.nodes[last].detail;
   const span=last<0?0:(cues[last+1]??conclusion)-cues[last];
-  const readable=span>=Math.max(3.4,detail.split(/\s+/).length/2.65+.6,detail.length/10+.6);
+  const duplicate=['รูปย่อ|รูปเต็ม','Subject|Verbs','Condition|Consequence'].includes(slide.nodes.map(n=>n.title).join('|'));
+  const readable=!duplicate&&span>=Math.max(3.4,detail.split(/\s+/).length/2.65+.6,detail.length/10+.6);
   return <div style={{position:'relative',height:454}}>
     <svg width="100%" viewBox="0 0 1428 156">
       {cues.map((at,i)=>{
         const x=(i+.5)*1428/count;
         const p=ease(at);
         const Icon=symbol(slide.nodes[i].title);
+        const figure=teachingFigure(slide.nodes.map(n=>n.title).join('|'),i,p);
+        if(figure)return <g data-teaching={i} key={i} opacity={p} transform={'translate('+x+' 78)'}>{figure}</g>;
         return <g key={i}>
-          {i>0&&<path d={'M'+(x-1428/count+65)+' 78H'+(x-65)} stroke="#ac5735" strokeWidth="8" pathLength="1" strokeDasharray="1" strokeDashoffset={1-p}/>}
+          {i>0&&!slide.nodes.some(n=>n.title==="5–30–5 Clock"||n.title==="ลดเวลาเดินทางครึ่งหนึ่ง")&&<path d={'M'+(x-1428/count+65)+' 78H'+(x-65)} stroke="#ac5735" strokeWidth="8" pathLength="1" strokeDasharray="1" strokeDashoffset={1-p}/>}
           <circle cx={x} cy="78" r="62" fill="#eadbd1"/>
           <g opacity={p} transform={'translate('+x+' 78) scale('+(.72+.28*p)+')'}>
             <circle r="62" fill={i===last?'#984629':'#3a241d'}/>
